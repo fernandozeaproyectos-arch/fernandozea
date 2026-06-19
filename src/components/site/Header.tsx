@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import { Menu, X, Mail } from "lucide-react";
+import fzLogo from "@/assets/fz-logo.png.asset.json";
 
 const NAV = [
   { href: "#inicio", label: "Inicio" },
