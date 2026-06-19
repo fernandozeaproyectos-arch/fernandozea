@@ -1,4 +1,5 @@
 import { Mail } from "lucide-react";
+import fzLogo from "@/assets/fz-logo.png.asset.json";
 
 export function Footer() {
   return (
