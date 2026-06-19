@@ -244,13 +244,17 @@ function Home() {
           </h2>
           <div className="grid lg:grid-cols-5 gap-12 mt-14">
             <div className="lg:col-span-2">
-              <div className="aspect-[3/4] bg-gradient-to-br from-card to-background border border-border rounded-md relative overflow-hidden">
-                <div className="absolute inset-0 flex items-center justify-center">
-                  <span className="font-display text-9xl text-gold/20">FZ</span>
-                </div>
-                <div className="absolute bottom-0 left-0 right-0 p-6 bg-gradient-to-t from-background to-transparent">
-                  <p className="font-display text-lg">Fernando Zea</p>
-                  <p className="text-xs uppercase tracking-widest text-gold">Estratega · Conductor · Fundador</p>
+              <div className="aspect-[3/4] bg-gradient-to-br from-card to-background border border-border rounded-md relative overflow-hidden shadow-elevated">
+                <img
+                  src={fzPortraitAbout.url}
+                  alt="Fernando Zea — fotografía editorial"
+                  className="absolute inset-0 w-full h-full object-cover"
+                  loading="lazy"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-background via-background/20 to-transparent" />
+                <div className="absolute bottom-0 left-0 right-0 p-6">
+                  <p className="font-display text-xl text-foreground">Fernando Zea</p>
+                  <p className="text-xs uppercase tracking-widest text-gold mt-1">Estratega · Conductor · Fundador</p>
                 </div>
               </div>
             </div>
