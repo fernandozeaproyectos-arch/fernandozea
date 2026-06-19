@@ -432,11 +432,19 @@ function Home() {
             México y el continente americano. Cuando los medios necesitan una voz especializada en
             comunicación corporativa, negocios y relaciones públicas, nos buscan a nosotros.
           </p>
-          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3 mt-12">
+          <div className="mt-12 space-y-4">
+            <div className="bg-card border border-border rounded-md p-6 lg:p-8">
+              <img src={fzMedios1.url} alt="Logos de medios donde ha aparecido Fernando Zea — parte 1" className="w-full h-auto object-contain" loading="lazy" />
+            </div>
+            <div className="bg-card border border-border rounded-md p-6 lg:p-8">
+              <img src={fzMedios2.url} alt="Logos de medios donde ha aparecido Fernando Zea — parte 2" className="w-full h-auto object-contain" loading="lazy" />
+            </div>
+          </div>
+          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3 mt-6">
             {MEDIA_LOGOS.map((m) => (
-              <div key={m} className="bg-card border border-border p-6 rounded-md text-center hover:border-gold/40 transition">
-                <Newspaper className="h-5 w-5 text-gold/60 mx-auto mb-2" />
-                <span className="text-sm text-muted-foreground">{m}</span>
+              <div key={m} className="bg-card border border-border p-4 rounded-md text-center hover:border-gold/40 transition">
+                <Newspaper className="h-4 w-4 text-gold/60 mx-auto mb-1.5" />
+                <span className="text-xs text-muted-foreground">{m}</span>
               </div>
             ))}
           </div>
