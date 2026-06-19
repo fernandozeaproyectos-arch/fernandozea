@@ -70,7 +70,7 @@ export function Header() {
       {open && (
         <div className="fixed inset-0 z-50 bg-background/98 backdrop-blur-lg">
           <div className="container-px mx-auto max-w-7xl py-6 flex items-center justify-between">
-            <span className="font-display text-xl">Fernando Zea</span>
+            <img src={fzLogo.url} alt="Fernando Zea" className="h-10 w-auto" />
             <button onClick={() => setOpen(false)} aria-label="Cerrar menú" className="p-2">
               <X className="h-6 w-6" />
             </button>
