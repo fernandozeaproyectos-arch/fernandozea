@@ -9,6 +9,10 @@ import { Header } from "@/components/site/Header";
 import { Footer } from "@/components/site/Footer";
 import { FloatingContact } from "@/components/site/FloatingContact";
 import { ContactForm } from "@/components/site/ContactForm";
+import fzPortraitHero from "@/assets/fz-portrait-hero.png.asset.json";
+import fzPortraitAbout from "@/assets/fz-portrait-about.png.asset.json";
+import fzMedios1 from "@/assets/fz-medios-1.png.asset.json";
+import fzMedios2 from "@/assets/fz-medios-2.png.asset.json";
 
 export const Route = createFileRoute("/")({
   head: () => ({
