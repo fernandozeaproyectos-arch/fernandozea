@@ -147,10 +147,23 @@ function Home() {
       <section id="inicio" className="relative min-h-screen flex items-center bg-gradient-hero grain overflow-hidden">
         <div className="absolute inset-0 pointer-events-none">
           <div className="absolute top-1/3 -left-32 w-96 h-96 rounded-full bg-gold/10 blur-3xl" />
-          <div className="absolute bottom-1/4 -right-32 w-96 h-96 rounded-full bg-tech/10 blur-3xl" />
+          <div className="absolute bottom-1/4 -right-32 w-[600px] h-[600px] rounded-full bg-tech/10 blur-3xl" />
         </div>
-        <div className="container-px mx-auto max-w-7xl pt-32 pb-20 relative z-10">
-          <div className="max-w-4xl fade-in-up">
+        {/* Portrait — desktop right side */}
+        <div className="absolute inset-y-0 right-0 hidden lg:block w-1/2 pointer-events-none">
+          <div className="relative h-full">
+            <img
+              src={fzPortraitHero.url}
+              alt="Fernando Zea — estratega de comunicación integral"
+              className="absolute bottom-0 right-0 h-[92%] w-auto object-contain object-bottom"
+              loading="eager"
+              fetchPriority="high"
+            />
+            <div className="absolute inset-0 bg-gradient-to-r from-background via-background/30 to-transparent" />
+          </div>
+        </div>
+        <div className="container-px mx-auto max-w-7xl pt-32 pb-32 relative z-10">
+          <div className="max-w-3xl fade-in-up">
             <SectionLabel>Comunicación Integral · Américas</SectionLabel>
             <h2 className="font-display text-4xl sm:text-6xl lg:text-7xl leading-[1.05] tracking-tight">
               Comunicación que <span className="text-gold italic">posiciona</span>.<br />
@@ -178,7 +191,7 @@ function Home() {
             </div>
           </div>
         </div>
-        <div className="absolute bottom-0 left-0 right-0 border-t border-border/50 bg-background/60 backdrop-blur">
+        <div className="absolute bottom-0 left-0 right-0 border-t border-border/50 bg-background/80 backdrop-blur z-10">
           <div className="container-px mx-auto max-w-7xl py-6">
             <p className="text-[10px] uppercase tracking-[0.3em] text-muted-foreground mb-3">
               Presencia y cobertura en:
