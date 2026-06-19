@@ -9,6 +9,10 @@ import { Header } from "@/components/site/Header";
 import { Footer } from "@/components/site/Footer";
 import { FloatingContact } from "@/components/site/FloatingContact";
 import { ContactForm } from "@/components/site/ContactForm";
+import fzPortraitHero from "@/assets/fz-portrait-hero.png.asset.json";
+import fzPortraitAbout from "@/assets/fz-portrait-about.png.asset.json";
+import fzMedios1 from "@/assets/fz-medios-1.png.asset.json";
+import fzMedios2 from "@/assets/fz-medios-2.png.asset.json";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -143,10 +147,23 @@ function Home() {
       <section id="inicio" className="relative min-h-screen flex items-center bg-gradient-hero grain overflow-hidden">
         <div className="absolute inset-0 pointer-events-none">
           <div className="absolute top-1/3 -left-32 w-96 h-96 rounded-full bg-gold/10 blur-3xl" />
-          <div className="absolute bottom-1/4 -right-32 w-96 h-96 rounded-full bg-tech/10 blur-3xl" />
+          <div className="absolute bottom-1/4 -right-32 w-[600px] h-[600px] rounded-full bg-tech/10 blur-3xl" />
         </div>
-        <div className="container-px mx-auto max-w-7xl pt-32 pb-20 relative z-10">
-          <div className="max-w-4xl fade-in-up">
+        {/* Portrait — desktop right side */}
+        <div className="absolute inset-y-0 right-0 hidden lg:block w-1/2 pointer-events-none">
+          <div className="relative h-full">
+            <img
+              src={fzPortraitHero.url}
+              alt="Fernando Zea — estratega de comunicación integral"
+              className="absolute bottom-0 right-0 h-[92%] w-auto object-contain object-bottom"
+              loading="eager"
+              fetchPriority="high"
+            />
+            <div className="absolute inset-0 bg-gradient-to-r from-background via-background/30 to-transparent" />
+          </div>
+        </div>
+        <div className="container-px mx-auto max-w-7xl pt-32 pb-32 relative z-10">
+          <div className="max-w-3xl fade-in-up">
             <SectionLabel>Comunicación Integral · Américas</SectionLabel>
             <h2 className="font-display text-4xl sm:text-6xl lg:text-7xl leading-[1.05] tracking-tight">
               Comunicación que <span className="text-gold italic">posiciona</span>.<br />
@@ -174,7 +191,7 @@ function Home() {
             </div>
           </div>
         </div>
-        <div className="absolute bottom-0 left-0 right-0 border-t border-border/50 bg-background/60 backdrop-blur">
+        <div className="absolute bottom-0 left-0 right-0 border-t border-border/50 bg-background/80 backdrop-blur z-10">
           <div className="container-px mx-auto max-w-7xl py-6">
             <p className="text-[10px] uppercase tracking-[0.3em] text-muted-foreground mb-3">
               Presencia y cobertura en:
@@ -227,13 +244,17 @@ function Home() {
           </h2>
           <div className="grid lg:grid-cols-5 gap-12 mt-14">
             <div className="lg:col-span-2">
-              <div className="aspect-[3/4] bg-gradient-to-br from-card to-background border border-border rounded-md relative overflow-hidden">
-                <div className="absolute inset-0 flex items-center justify-center">
-                  <span className="font-display text-9xl text-gold/20">FZ</span>
-                </div>
-                <div className="absolute bottom-0 left-0 right-0 p-6 bg-gradient-to-t from-background to-transparent">
-                  <p className="font-display text-lg">Fernando Zea</p>
-                  <p className="text-xs uppercase tracking-widest text-gold">Estratega · Conductor · Fundador</p>
+              <div className="aspect-[3/4] bg-gradient-to-br from-card to-background border border-border rounded-md relative overflow-hidden shadow-elevated">
+                <img
+                  src={fzPortraitAbout.url}
+                  alt="Fernando Zea — fotografía editorial"
+                  className="absolute inset-0 w-full h-full object-cover"
+                  loading="lazy"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-background via-background/20 to-transparent" />
+                <div className="absolute bottom-0 left-0 right-0 p-6">
+                  <p className="font-display text-xl text-foreground">Fernando Zea</p>
+                  <p className="text-xs uppercase tracking-widest text-gold mt-1">Estratega · Conductor · Fundador</p>
                 </div>
               </div>
             </div>
@@ -411,11 +432,19 @@ function Home() {
             México y el continente americano. Cuando los medios necesitan una voz especializada en
             comunicación corporativa, negocios y relaciones públicas, nos buscan a nosotros.
           </p>
-          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3 mt-12">
+          <div className="mt-12 space-y-4">
+            <div className="bg-card border border-border rounded-md p-6 lg:p-8">
+              <img src={fzMedios1.url} alt="Logos de medios donde ha aparecido Fernando Zea — parte 1" className="w-full h-auto object-contain" loading="lazy" />
+            </div>
+            <div className="bg-card border border-border rounded-md p-6 lg:p-8">
+              <img src={fzMedios2.url} alt="Logos de medios donde ha aparecido Fernando Zea — parte 2" className="w-full h-auto object-contain" loading="lazy" />
+            </div>
+          </div>
+          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3 mt-6">
             {MEDIA_LOGOS.map((m) => (
-              <div key={m} className="bg-card border border-border p-6 rounded-md text-center hover:border-gold/40 transition">
-                <Newspaper className="h-5 w-5 text-gold/60 mx-auto mb-2" />
-                <span className="text-sm text-muted-foreground">{m}</span>
+              <div key={m} className="bg-card border border-border p-4 rounded-md text-center hover:border-gold/40 transition">
+                <Newspaper className="h-4 w-4 text-gold/60 mx-auto mb-1.5" />
+                <span className="text-xs text-muted-foreground">{m}</span>
               </div>
             ))}
           </div>

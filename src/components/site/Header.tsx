@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import { Menu, X, Mail } from "lucide-react";
+import fzLogo from "@/assets/fz-logo.png.asset.json";
 
 const NAV = [
   { href: "#inicio", label: "Inicio" },
@@ -30,10 +31,13 @@ export function Header() {
       }`}
     >
       <div className="container-px mx-auto max-w-7xl flex items-center justify-between py-4">
-        <a href="#inicio" className="flex flex-col leading-tight">
-          <span className="font-display text-xl text-foreground">Fernando Zea</span>
-          <span className="text-[10px] uppercase tracking-[0.18em] text-muted-foreground hidden sm:block">
-            Comunicación · Relaciones Públicas · Marketing Digital
+        <a href="#inicio" className="flex items-center gap-3 leading-tight">
+          <img src={fzLogo.url} alt="Fernando Zea" className="h-11 w-auto" />
+          <span className="hidden md:flex flex-col">
+            <span className="font-display text-base text-foreground">Fernando Zea</span>
+            <span className="text-[9px] uppercase tracking-[0.2em] text-muted-foreground">
+              Comunicación · PR · Marketing Digital
+            </span>
           </span>
         </a>
 
@@ -66,7 +70,7 @@ export function Header() {
       {open && (
         <div className="fixed inset-0 z-50 bg-background/98 backdrop-blur-lg">
           <div className="container-px mx-auto max-w-7xl py-6 flex items-center justify-between">
-            <span className="font-display text-xl">Fernando Zea</span>
+            <img src={fzLogo.url} alt="Fernando Zea" className="h-10 w-auto" />
             <button onClick={() => setOpen(false)} aria-label="Cerrar menú" className="p-2">
               <X className="h-6 w-6" />
             </button>
