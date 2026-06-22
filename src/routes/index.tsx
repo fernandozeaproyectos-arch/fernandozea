@@ -149,50 +149,51 @@ function Home() {
           <div className="absolute top-1/3 -left-32 w-96 h-96 rounded-full bg-gold/10 blur-3xl" />
           <div className="absolute bottom-1/4 -right-32 w-[600px] h-[600px] rounded-full bg-tech/10 blur-3xl" />
         </div>
-        {/* Portrait — desktop right side */}
-        <div className="absolute inset-y-0 right-0 hidden lg:block w-1/2 pointer-events-none">
-          <div className="relative h-full">
-            <img
-              src={fzPortraitHero.url}
-              alt="Fernando Zea — estratega de comunicación integral"
-              className="absolute bottom-0 right-0 h-[92%] w-auto object-contain object-bottom"
-              loading="eager"
-              fetchPriority="high"
-            />
-            <div className="absolute inset-0 bg-gradient-to-r from-background via-background/30 to-transparent" />
-          </div>
-        </div>
-        <div className="container-px mx-auto max-w-7xl pt-32 pb-32 relative z-10">
-          <div className="max-w-3xl fade-in-up">
-            <SectionLabel>Comunicación Integral · Américas</SectionLabel>
-            <h2 className="font-display text-4xl sm:text-6xl lg:text-7xl leading-[1.05] tracking-tight">
-              Comunicación que <span className="text-gold italic">posiciona</span>.<br />
-              Estrategia que <span className="text-gold italic">transforma</span>.<br />
-              Tecnología que <span className="text-gold italic">acelera</span>.
-            </h2>
-            <p className="mt-8 text-lg text-muted-foreground max-w-2xl leading-relaxed">
-              Relaciones públicas, posicionamiento en medios, manejo de crisis, desarrollo web,
-              marketing digital e inteligencia artificial para empresas y líderes con presencia
-              en todo el continente americano.
-            </p>
-            <div className="mt-10 flex flex-wrap gap-4">
-              <a
-                href="mailto:contacto@fernandozea.com"
-                className="inline-flex items-center gap-2 bg-gradient-gold text-primary-foreground px-7 py-4 rounded-sm font-medium shadow-gold hover:opacity-90 transition"
-              >
-                <Mail className="h-4 w-4" /> Habla con nosotros
-              </a>
-              <a
-                href="#la-agencia"
-                className="inline-flex items-center gap-2 border border-gold/40 text-gold px-7 py-4 rounded-sm font-medium hover:bg-gold/10 transition"
-              >
-                Conoce la Agencia <ArrowRight className="h-4 w-4" />
-              </a>
+        <div className="container-px mx-auto max-w-7xl pt-32 pb-40 relative z-10">
+          <div className="grid lg:grid-cols-2 gap-12 items-center">
+            <div className="max-w-2xl fade-in-up order-2 lg:order-1">
+              <SectionLabel>Comunicación Integral · Américas</SectionLabel>
+              <p className="text-muted-foreground text-sm mb-1">Hola, soy</p>
+              <p className="font-display text-2xl text-foreground mb-3">Fernando Zea</p>
+              <h2 className="font-display text-4xl sm:text-5xl lg:text-6xl leading-[1.05] tracking-tight">
+                <span className="text-gold italic">Estratega</span> en Comunicación,<br />
+                <span className="text-gold italic">PR</span> & <span className="text-gold italic">Marketing Digital</span>
+              </h2>
+              <p className="mt-6 text-base lg:text-lg text-muted-foreground max-w-xl leading-relaxed">
+                Relaciones públicas, posicionamiento en medios, manejo de crisis, desarrollo web,
+                marketing digital e inteligencia artificial para empresas y líderes con presencia
+                en todo el continente americano.
+              </p>
+              <div className="mt-8 flex flex-wrap gap-4">
+                <a href="mailto:contacto@fernandozea.com" className="inline-flex items-center gap-2 bg-gradient-gold text-primary-foreground px-7 py-4 rounded-sm font-medium shadow-gold hover:opacity-90 transition">
+                  <Mail className="h-4 w-4" /> Habla con nosotros
+                </a>
+                <a href="#la-agencia" className="inline-flex items-center gap-2 border border-gold/40 text-gold px-7 py-4 rounded-sm font-medium hover:bg-gold/10 transition">
+                  Conoce la Agencia <ArrowRight className="h-4 w-4" />
+                </a>
+              </div>
+              <div className="mt-10 grid grid-cols-3 gap-3 max-w-md">
+                {[["+20","Años de trayectoria"],["+10","Países en América"],["350+","Emisiones en vivo"]].map(([n,l]) => (
+                  <div key={l} className="bg-card/60 border border-border rounded-md px-3 py-3 backdrop-blur">
+                    <div className="font-display text-2xl text-gold">{n}</div>
+                    <p className="text-[10px] uppercase tracking-widest text-muted-foreground mt-1 leading-tight">{l}</p>
+                  </div>
+                ))}
+              </div>
+            </div>
+            <div className="relative flex items-center justify-center lg:justify-end order-1 lg:order-2">
+              <div className="absolute inset-0 flex items-center justify-center pointer-events-none">
+                <div className="w-[80%] aspect-square rounded-full bg-gradient-gold opacity-20 blur-3xl" />
+              </div>
+              <div className="relative w-[260px] h-[260px] sm:w-[360px] sm:h-[360px] lg:w-[460px] lg:h-[460px] rounded-full overflow-hidden border-2 border-gold/30 shadow-elevated">
+                <img src={fzPortraitHero.url} alt="Fernando Zea — estratega de comunicación integral" className="w-full h-full object-cover" loading="eager" fetchPriority="high" />
+                <div className="absolute inset-0 rounded-full ring-1 ring-gold/20 pointer-events-none" />
+              </div>
             </div>
           </div>
         </div>
         <div className="absolute bottom-0 left-0 right-0 border-t border-border/50 bg-background/80 backdrop-blur z-10">
-          <div className="container-px mx-auto max-w-7xl py-6">
+          <div className="container-px mx-auto max-w-7xl py-5">
             <p className="text-[10px] uppercase tracking-[0.3em] text-muted-foreground mb-3">
               Presencia y cobertura en:
             </p>
