@@ -156,8 +156,8 @@ function Home() {
               <p className="text-muted-foreground text-sm mb-1">Hola, soy</p>
               <p className="font-display text-2xl text-foreground mb-3">Fernando Zea</p>
               <h2 className="font-display text-4xl sm:text-5xl lg:text-6xl leading-[1.05] tracking-tight">
-                <span className="text-gold italic">Estratega</span> en Comunicación,<br />
-                <span className="text-gold italic">PR</span> & <span className="text-gold italic">Marketing Digital</span>
+                <span className="text-gold">Estratega</span> en Comunicación,<br />
+                <span className="text-gold">PR</span> & <span className="text-gold">Marketing Digital</span>
               </h2>
               <p className="mt-6 text-base lg:text-lg text-muted-foreground max-w-xl leading-relaxed">
                 Relaciones públicas, posicionamiento en medios, manejo de crisis, desarrollo web,
