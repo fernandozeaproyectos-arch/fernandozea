@@ -194,12 +194,24 @@ function Home() {
         </div>
         <div className="absolute bottom-0 left-0 right-0 border-t border-border/50 bg-background/80 backdrop-blur z-10">
           <div className="container-px mx-auto max-w-7xl py-5">
-            <p className="text-[10px] uppercase tracking-[0.3em] text-muted-foreground mb-3">
-              Presencia y cobertura en:
+            <p className="text-[10px] uppercase tracking-[0.3em] text-muted-foreground mb-4">
+              Presencia y cobertura en medios nacionales e internacionales:
             </p>
-            <div className="flex flex-wrap gap-x-6 gap-y-2 text-sm text-muted-foreground/80">
-              {MEDIA_LOGOS.map((m) => (
-                <span key={m} className="hover:text-gold transition-colors">{m}</span>
+            <div className="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-8 gap-3 text-sm text-muted-foreground/90">
+              {[
+                "Televisión",
+                "Radio",
+                "Periódicos y Prensa Escrita",
+                "Revistas Especializadas",
+                "Portales Informativos",
+                "Medios Digitales",
+                "Podcasts",
+                "Plataformas de Contenido y Streaming",
+              ].map((m) => (
+                <div key={m} className="flex items-center gap-2 px-3 py-2 rounded-sm border border-border/50 bg-card/40 hover:border-gold/40 hover:text-gold transition-colors">
+                  <span className="text-gold">•</span>
+                  <span className="text-xs">{m}</span>
+                </div>
               ))}
             </div>
           </div>
