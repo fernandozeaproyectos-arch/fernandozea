@@ -146,7 +146,7 @@ function Home() {
       {/* HERO — cinematic, built around the rim-lit full-body portrait */}
       <section id="inicio" className="relative bg-gradient-hero grain overflow-hidden">
         {/* Atmospheric layer: soft smoke + signature horizontal light streak echoing the portrait */}
-        <div className="absolute inset-0 pointer-events-none">
+        <div className="absolute inset-0 pointer-events-none z-10">
           {/* Cool ambient blooms */}
           <div className="absolute top-[20%] left-[40%] w-[600px] h-[600px] rounded-full bg-tech/15 blur-[140px]" />
           <div className="absolute bottom-[10%] right-[-10%] w-[480px] h-[480px] rounded-full bg-gold/10 blur-[140px]" />
@@ -157,7 +157,21 @@ function Home() {
           <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,transparent_30%,oklch(0.08_0_0)_90%)]" />
         </div>
 
-        <div className="container-px mx-auto max-w-7xl pt-28 lg:pt-32 pb-20 lg:pb-28 relative z-10">
+        {/* Mobile full-bleed portrait — covers the entire hero on mobile */}
+        <div className="lg:hidden absolute inset-0 z-0">
+          <img
+            src={fzPortraitHero.url}
+            alt="Fernando Zea — estratega de comunicación integral"
+            className="w-full h-full object-cover object-top"
+            loading="eager"
+            fetchPriority="high"
+          />
+          <div className="absolute inset-0 bg-gradient-to-t from-background via-background/85 to-background/40" />
+          <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_35%_50%,oklch(0.08_0_0/0.85)_0%,transparent_65%)]" />
+          <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,transparent_30%,oklch(0.08_0_0)_90%)]" />
+        </div>
+
+        <div className="container-px mx-auto max-w-7xl pt-28 lg:pt-32 pb-20 lg:pb-28 relative z-20">
           <div className="grid lg:grid-cols-[1.05fr_1fr] gap-10 lg:gap-16 items-center">
             {/* TEXT */}
             <div className="max-w-2xl fade-in-up order-2 lg:order-1 min-w-0">
