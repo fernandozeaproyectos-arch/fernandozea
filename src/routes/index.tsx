@@ -145,15 +145,17 @@ function Home() {
 
       {/* HERO */}
       <section id="inicio" className="relative min-h-screen flex items-center bg-gradient-hero grain overflow-hidden">
+        {/* Cinematic ambient lights matching portrait rim-light (cool blue + warm amber) */}
         <div className="absolute inset-0 pointer-events-none">
-          <div className="absolute top-1/3 -left-32 w-96 h-96 rounded-full bg-gold/10 blur-3xl" />
-          <div className="absolute bottom-1/4 -right-32 w-[600px] h-[600px] rounded-full bg-tech/10 blur-3xl" />
+          <div className="absolute top-1/4 left-[55%] w-[520px] h-[520px] rounded-full bg-tech/20 blur-[120px]" />
+          <div className="absolute bottom-1/4 right-[5%] w-[420px] h-[420px] rounded-full bg-gold/15 blur-[120px]" />
+          <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,transparent_30%,oklch(0.08_0_0)_85%)]" />
         </div>
         <div className="container-px mx-auto max-w-7xl pt-32 pb-40 relative z-10">
-          <div className="grid lg:grid-cols-2 gap-12 items-center">
+          <div className="grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
             <div className="max-w-2xl fade-in-up order-2 lg:order-1">
               <SectionLabel>Comunicación Integral · Américas</SectionLabel>
-              <p className="text-muted-foreground text-sm mb-1">Hola, soy</p>
+              <p className="text-muted-foreground text-sm mb-1 tracking-wide">Hola, soy</p>
               <p className="font-display text-2xl text-foreground mb-3">Fernando Zea</p>
               <h2 className="font-display text-4xl sm:text-5xl lg:text-6xl leading-[1.05] tracking-tight">
                 <span className="text-gold">Estratega</span> en Comunicación,<br />
@@ -181,13 +183,39 @@ function Home() {
                 ))}
               </div>
             </div>
+
+            {/* Cinematic portrait — rim-lit, edge-blended, no hard frame */}
             <div className="relative flex items-center justify-center lg:justify-end order-1 lg:order-2">
-              <div className="absolute inset-0 flex items-center justify-center pointer-events-none">
-                <div className="w-[80%] aspect-square rounded-full bg-gradient-gold opacity-20 blur-3xl" />
+              {/* Atmospheric glows tuned to the portrait's blue/amber rim light */}
+              <div className="absolute inset-0 pointer-events-none">
+                <div className="absolute top-[10%] left-[10%] w-[60%] h-[60%] rounded-full bg-tech/30 blur-[90px]" />
+                <div className="absolute bottom-[8%] right-[8%] w-[55%] h-[55%] rounded-full bg-gold/25 blur-[90px]" />
               </div>
-              <div className="relative w-[260px] h-[260px] sm:w-[360px] sm:h-[360px] lg:w-[460px] lg:h-[460px] rounded-full overflow-hidden border-2 border-gold/30 shadow-elevated">
-                <img src={fzPortraitHero.url} alt="Fernando Zea — estratega de comunicación integral" className="w-full h-full object-cover" loading="eager" fetchPriority="high" />
-                <div className="absolute inset-0 rounded-full ring-1 ring-gold/20 pointer-events-none" />
+
+              <div className="relative w-full max-w-[420px] lg:max-w-[520px] aspect-square">
+                {/* Soft vignette plate behind image */}
+                <div className="absolute inset-0 rounded-[2rem] bg-[radial-gradient(ellipse_at_center,oklch(0.18_0_0)_0%,transparent_70%)]" />
+
+                {/* The portrait itself — blended into the dark background */}
+                <img
+                  src={fzPortraitHero.url}
+                  alt="Fernando Zea — estratega de comunicación integral"
+                  className="relative w-full h-full object-cover object-center rounded-[2rem] [mask-image:radial-gradient(ellipse_70%_85%_at_50%_50%,black_55%,transparent_95%)]"
+                  loading="eager"
+                  fetchPriority="high"
+                />
+
+                {/* Subtle inner highlight */}
+                <div className="absolute inset-0 rounded-[2rem] pointer-events-none bg-[linear-gradient(180deg,transparent_55%,oklch(0_0_0/0.4)_100%)]" />
+
+                {/* Editorial label — floating signature mark */}
+                <div className="absolute -bottom-2 left-0 right-0 flex items-center justify-between text-[10px] uppercase tracking-[0.3em] text-muted-foreground/70 px-2">
+                  <span className="flex items-center gap-2">
+                    <span className="h-px w-6 bg-gold/60" />
+                    Retrato editorial
+                  </span>
+                  <span className="text-gold/80">FZ · 2026</span>
+                </div>
               </div>
             </div>
           </div>
