@@ -206,7 +206,7 @@ function Home() {
             </div>
 
             {/* PORTRAIT — full-body, edge-blended, with its own light bar + smoke halo */}
-            <div className="relative flex items-center justify-center lg:justify-end order-1 lg:order-2 min-w-0">
+            <div className="hidden lg:flex relative items-center justify-center lg:justify-end order-1 lg:order-2 min-w-0">
               <div className="relative w-full max-w-[360px] sm:max-w-[440px] lg:max-w-[520px] aspect-[3/4]">
                 {/* Cool rim-light bloom behind subject */}
                 <div className="absolute inset-0 pointer-events-none">
@@ -231,15 +231,6 @@ function Home() {
 
                 {/* Bottom fade into page */}
                 <div className="absolute inset-x-0 bottom-0 h-1/3 pointer-events-none bg-[linear-gradient(180deg,transparent_0%,oklch(0.12_0_0)_95%)] rounded-b-[2rem]" />
-
-                {/* Editorial signature */}
-                <div className="absolute -bottom-1 left-0 right-0 flex items-center justify-between text-[10px] uppercase tracking-[0.3em] text-muted-foreground/70 px-3">
-                  <span className="flex items-center gap-2">
-                    <span className="h-px w-6 bg-gold/60" />
-                    Retrato editorial
-                  </span>
-                  <span className="text-gold/80">FZ · 2026</span>
-                </div>
               </div>
             </div>
           </div>
