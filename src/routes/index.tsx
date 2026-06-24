@@ -143,23 +143,30 @@ function Home() {
         Agencia de Relaciones Públicas, Comunicación Integral y Marketing Digital con IA en Estados Unidos, México y América Latina — Fernando Zea
       </h1>
 
-      {/* HERO */}
-      <section id="inicio" className="relative min-h-screen flex items-center bg-gradient-hero grain overflow-hidden">
-        {/* Cinematic ambient lights matching portrait rim-light (cool blue + warm amber) */}
+      {/* HERO — cinematic, built around the rim-lit full-body portrait */}
+      <section id="inicio" className="relative bg-gradient-hero grain overflow-hidden">
+        {/* Atmospheric layer: soft smoke + signature horizontal light streak echoing the portrait */}
         <div className="absolute inset-0 pointer-events-none">
-          <div className="absolute top-1/4 left-[55%] w-[520px] h-[520px] rounded-full bg-tech/20 blur-[120px]" />
-          <div className="absolute bottom-1/4 right-[5%] w-[420px] h-[420px] rounded-full bg-gold/15 blur-[120px]" />
-          <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,transparent_30%,oklch(0.08_0_0)_85%)]" />
+          {/* Cool ambient blooms */}
+          <div className="absolute top-[20%] left-[40%] w-[600px] h-[600px] rounded-full bg-tech/15 blur-[140px]" />
+          <div className="absolute bottom-[10%] right-[-10%] w-[480px] h-[480px] rounded-full bg-gold/10 blur-[140px]" />
+          {/* Horizontal neon light bar — same motif as the portrait backdrop */}
+          <div className="absolute top-1/2 left-0 right-0 -translate-y-1/2 h-px bg-gradient-to-r from-transparent via-white/40 to-transparent" />
+          <div className="absolute top-1/2 left-0 right-0 -translate-y-1/2 h-[3px] bg-gradient-to-r from-transparent via-white/15 to-transparent blur-md" />
+          {/* Page-level vignette */}
+          <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,transparent_30%,oklch(0.08_0_0)_90%)]" />
         </div>
-        <div className="container-px mx-auto max-w-7xl pt-32 pb-40 relative z-10">
-          <div className="grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
-            <div className="max-w-2xl fade-in-up order-2 lg:order-1">
+
+        <div className="container-px mx-auto max-w-7xl pt-28 lg:pt-32 pb-20 lg:pb-28 relative z-10">
+          <div className="grid lg:grid-cols-[1.05fr_1fr] gap-10 lg:gap-16 items-center">
+            {/* TEXT */}
+            <div className="max-w-2xl fade-in-up order-2 lg:order-1 min-w-0">
               <SectionLabel>Comunicación Integral · Américas</SectionLabel>
               <p className="text-muted-foreground text-sm mb-1 tracking-wide">Hola, soy</p>
               <p className="font-display text-2xl text-foreground mb-3">Fernando Zea</p>
               <h2 className="font-display text-4xl sm:text-5xl lg:text-6xl leading-[1.05] tracking-tight">
                 <span className="text-gold">Estratega</span> en Comunicación,<br />
-                <span className="text-gold">PR</span> & <span className="text-gold">Marketing Digital</span>
+                <span className="text-gold">PR</span> &amp; <span className="text-gold">Marketing Digital</span>
               </h2>
               <p className="mt-6 text-base lg:text-lg text-muted-foreground max-w-xl leading-relaxed">
                 Relaciones públicas, posicionamiento en medios, manejo de crisis, desarrollo web,
@@ -184,32 +191,35 @@ function Home() {
               </div>
             </div>
 
-            {/* Cinematic portrait — rim-lit, edge-blended, no hard frame */}
-            <div className="relative flex items-center justify-center lg:justify-end order-1 lg:order-2">
-              {/* Atmospheric glows tuned to the portrait's blue/amber rim light */}
-              <div className="absolute inset-0 pointer-events-none">
-                <div className="absolute top-[10%] left-[10%] w-[60%] h-[60%] rounded-full bg-tech/30 blur-[90px]" />
-                <div className="absolute bottom-[8%] right-[8%] w-[55%] h-[55%] rounded-full bg-gold/25 blur-[90px]" />
-              </div>
+            {/* PORTRAIT — full-body, edge-blended, with its own light bar + smoke halo */}
+            <div className="relative flex items-center justify-center lg:justify-end order-1 lg:order-2 min-w-0">
+              <div className="relative w-full max-w-[360px] sm:max-w-[440px] lg:max-w-[520px] aspect-[3/4]">
+                {/* Cool rim-light bloom behind subject */}
+                <div className="absolute inset-0 pointer-events-none">
+                  <div className="absolute top-[20%] left-1/2 -translate-x-1/2 w-[110%] h-[55%] rounded-full bg-white/[0.06] blur-[80px]" />
+                  <div className="absolute top-1/2 left-0 right-0 -translate-y-1/2 h-[2px] bg-gradient-to-r from-transparent via-white/70 to-transparent" />
+                  <div className="absolute top-1/2 left-0 right-0 -translate-y-1/2 h-[14px] bg-gradient-to-r from-transparent via-white/20 to-transparent blur-md" />
+                  <div className="absolute bottom-[5%] left-[10%] w-[35%] h-[35%] rounded-full bg-tech/30 blur-[70px]" />
+                  <div className="absolute top-[5%] right-[10%] w-[30%] h-[30%] rounded-full bg-gold/20 blur-[70px]" />
+                </div>
 
-              <div className="relative w-full max-w-[420px] lg:max-w-[520px] aspect-square">
-                {/* Soft vignette plate behind image */}
-                <div className="absolute inset-0 rounded-[2rem] bg-[radial-gradient(ellipse_at_center,oklch(0.18_0_0)_0%,transparent_70%)]" />
+                {/* Vignette plate */}
+                <div className="absolute inset-0 rounded-[2rem] bg-[radial-gradient(ellipse_at_50%_45%,oklch(0.18_0_0)_0%,transparent_75%)]" />
 
-                {/* The portrait itself — blended into the dark background */}
+                {/* The portrait — top-aligned for full-body framing, edges softly masked into background */}
                 <img
                   src={fzPortraitHero.url}
                   alt="Fernando Zea — estratega de comunicación integral"
-                  className="relative w-full h-full object-cover object-center rounded-[2rem] [mask-image:radial-gradient(ellipse_70%_85%_at_50%_50%,black_55%,transparent_95%)]"
+                  className="relative w-full h-full object-cover object-top rounded-[2rem] [mask-image:radial-gradient(ellipse_75%_88%_at_50%_50%,black_55%,transparent_98%)]"
                   loading="eager"
                   fetchPriority="high"
                 />
 
-                {/* Subtle inner highlight */}
-                <div className="absolute inset-0 rounded-[2rem] pointer-events-none bg-[linear-gradient(180deg,transparent_55%,oklch(0_0_0/0.4)_100%)]" />
+                {/* Bottom fade into page */}
+                <div className="absolute inset-x-0 bottom-0 h-1/3 pointer-events-none bg-[linear-gradient(180deg,transparent_0%,oklch(0.12_0_0)_95%)] rounded-b-[2rem]" />
 
-                {/* Editorial label — floating signature mark */}
-                <div className="absolute -bottom-2 left-0 right-0 flex items-center justify-between text-[10px] uppercase tracking-[0.3em] text-muted-foreground/70 px-2">
+                {/* Editorial signature */}
+                <div className="absolute -bottom-1 left-0 right-0 flex items-center justify-between text-[10px] uppercase tracking-[0.3em] text-muted-foreground/70 px-3">
                   <span className="flex items-center gap-2">
                     <span className="h-px w-6 bg-gold/60" />
                     Retrato editorial
@@ -220,8 +230,10 @@ function Home() {
             </div>
           </div>
         </div>
-        <div className="absolute bottom-0 left-0 right-0 border-t border-border/50 bg-background/80 backdrop-blur z-10">
-          <div className="container-px mx-auto max-w-7xl py-5">
+
+        {/* Media categories strip — in normal flow (no overlap on mobile) */}
+        <div className="relative z-10 border-t border-border/50 bg-background/80 backdrop-blur">
+          <div className="container-px mx-auto max-w-7xl py-6">
             <p className="text-[10px] uppercase tracking-[0.3em] text-muted-foreground mb-4">
               Presencia y cobertura en medios nacionales e internacionales:
             </p>
