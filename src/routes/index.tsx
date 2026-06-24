@@ -146,7 +146,7 @@ function Home() {
       {/* HERO — cinematic, built around the rim-lit full-body portrait */}
       <section id="inicio" className="relative bg-gradient-hero grain overflow-hidden">
         {/* Atmospheric layer: soft smoke + signature horizontal light streak echoing the portrait */}
-        <div className="absolute inset-0 pointer-events-none">
+        <div className="absolute inset-0 pointer-events-none z-10">
           {/* Cool ambient blooms */}
           <div className="absolute top-[20%] left-[40%] w-[600px] h-[600px] rounded-full bg-tech/15 blur-[140px]" />
           <div className="absolute bottom-[10%] right-[-10%] w-[480px] h-[480px] rounded-full bg-gold/10 blur-[140px]" />
@@ -157,7 +157,21 @@ function Home() {
           <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,transparent_30%,oklch(0.08_0_0)_90%)]" />
         </div>
 
-        <div className="container-px mx-auto max-w-7xl pt-28 lg:pt-32 pb-20 lg:pb-28 relative z-10">
+        {/* Mobile full-bleed portrait — covers the entire hero on mobile */}
+        <div className="lg:hidden absolute inset-0 z-0">
+          <img
+            src={fzPortraitHero.url}
+            alt="Fernando Zea — estratega de comunicación integral"
+            className="w-full h-full object-cover object-top"
+            loading="eager"
+            fetchPriority="high"
+          />
+          <div className="absolute inset-0 bg-gradient-to-t from-background via-background/85 to-background/40" />
+          <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_35%_50%,oklch(0.08_0_0/0.85)_0%,transparent_65%)]" />
+          <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,transparent_30%,oklch(0.08_0_0)_90%)]" />
+        </div>
+
+        <div className="container-px mx-auto max-w-7xl pt-28 lg:pt-32 pb-20 lg:pb-28 relative z-20">
           <div className="grid lg:grid-cols-[1.05fr_1fr] gap-10 lg:gap-16 items-center">
             {/* TEXT */}
             <div className="max-w-2xl fade-in-up order-2 lg:order-1 min-w-0">
@@ -192,7 +206,7 @@ function Home() {
             </div>
 
             {/* PORTRAIT — full-body, edge-blended, with its own light bar + smoke halo */}
-            <div className="relative flex items-center justify-center lg:justify-end order-1 lg:order-2 min-w-0">
+            <div className="hidden lg:flex relative items-center justify-center lg:justify-end order-1 lg:order-2 min-w-0">
               <div className="relative w-full max-w-[360px] sm:max-w-[440px] lg:max-w-[520px] aspect-[3/4]">
                 {/* Cool rim-light bloom behind subject */}
                 <div className="absolute inset-0 pointer-events-none">
@@ -217,15 +231,6 @@ function Home() {
 
                 {/* Bottom fade into page */}
                 <div className="absolute inset-x-0 bottom-0 h-1/3 pointer-events-none bg-[linear-gradient(180deg,transparent_0%,oklch(0.12_0_0)_95%)] rounded-b-[2rem]" />
-
-                {/* Editorial signature */}
-                <div className="absolute -bottom-1 left-0 right-0 flex items-center justify-between text-[10px] uppercase tracking-[0.3em] text-muted-foreground/70 px-3">
-                  <span className="flex items-center gap-2">
-                    <span className="h-px w-6 bg-gold/60" />
-                    Retrato editorial
-                  </span>
-                  <span className="text-gold/80">FZ · 2026</span>
-                </div>
               </div>
             </div>
           </div>
