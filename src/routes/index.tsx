@@ -11,7 +11,92 @@ import { FloatingContact } from "@/components/site/FloatingContact";
 import { ContactForm } from "@/components/site/ContactForm";
 import fzPortraitHero from "@/assets/fz-portrait-hero.png.asset.json";
 import fzPortraitAbout from "@/assets/fz-portrait-about.png.asset.json";
-import mediaLogos from "@/assets/media-logos.jpeg.asset.json";
+
+const MEDIA_OUTLETS: { name: string; domain: string; url: string }[] = [
+  { name: "Forbes", domain: "forbes.com.mx", url: "https://www.forbes.com.mx" },
+  { name: "Expansión", domain: "expansion.mx", url: "https://expansion.mx" },
+  { name: "Rolling Stone", domain: "rollingstone.com", url: "https://www.rollingstone.com" },
+  { name: "MSN", domain: "msn.com", url: "https://www.msn.com" },
+  { name: "Telemundo", domain: "telemundo.com", url: "https://www.telemundo.com" },
+  { name: "Univision", domain: "univision.com", url: "https://www.univision.com" },
+  { name: "Newsweek en Español", domain: "newsweekespanol.com", url: "https://newsweekespanol.com" },
+  { name: "Chicago Tribune", domain: "chicagotribune.com", url: "https://www.chicagotribune.com" },
+  { name: "TV Azteca", domain: "tvazteca.com", url: "https://www.tvazteca.com" },
+  { name: "Caracol Radio", domain: "caracol.com.co", url: "https://caracol.com.co" },
+  { name: "Televisa", domain: "televisa.com", url: "https://www.televisa.com" },
+  { name: "W Radio", domain: "wradio.com.mx", url: "https://wradio.com.mx" },
+  { name: "SDP Noticias", domain: "sdpnoticias.com", url: "https://www.sdpnoticias.com" },
+  { name: "Semana", domain: "semana.com", url: "https://www.semana.com" },
+  { name: "El Universal", domain: "eluniversal.com.mx", url: "https://www.eluniversal.com.mx" },
+  { name: "Mundo Ejecutivo", domain: "mundoejecutivo.com.mx", url: "https://mundoejecutivo.com.mx" },
+  { name: "Quién", domain: "quien.com", url: "https://www.quien.com" },
+  { name: "Canal 13", domain: "albavision.tv", url: "https://www.albavision.tv" },
+  { name: "Reporte Índigo", domain: "reporteindigo.com", url: "https://www.reporteindigo.com" },
+  { name: "Milenio", domain: "milenio.com", url: "https://www.milenio.com" },
+  { name: "La-Lista", domain: "la-lista.com", url: "https://la-lista.com" },
+  { name: "Quiero", domain: "quiero.tv", url: "https://quiero.tv" },
+  { name: "La Nación", domain: "lanacion.com.ar", url: "https://www.lanacion.com.ar" },
+  { name: "Mundo Ejecutivo Express", domain: "mundoejecutivoexpress.mx", url: "https://mundoejecutivoexpress.mx" },
+  { name: "Excélsior", domain: "excelsior.com.mx", url: "https://www.excelsior.com.mx" },
+  { name: "El Heraldo de México", domain: "heraldodemexico.com.mx", url: "https://heraldodemexico.com.mx" },
+  { name: "Imagen", domain: "imagentv.com", url: "https://www.imagentv.com" },
+  { name: "El Sol de México", domain: "elsoldemexico.com.mx", url: "https://www.elsoldemexico.com.mx" },
+  { name: "Telediario", domain: "telediario.mx", url: "https://www.telediario.mx" },
+  { name: "El Economista", domain: "eleconomista.com.mx", url: "https://www.eleconomista.com.mx" },
+  { name: "Crónica", domain: "cronica.com.mx", url: "https://www.cronica.com.mx" },
+  { name: "Diario Las Américas", domain: "diariolasamericas.com", url: "https://www.diariolasamericas.com" },
+  { name: "Diario de México", domain: "diariodemexico.com", url: "https://www.diariodemexico.com" },
+  { name: "ContraRéplica", domain: "contrareplica.mx", url: "https://www.contrareplica.mx" },
+  { name: "El Occidental", domain: "eloccidental.com.mx", url: "https://www.eloccidental.com.mx" },
+  { name: "La Jornada", domain: "jornada.com.mx", url: "https://www.jornada.com.mx" },
+  { name: "¡Hola!", domain: "hola.com", url: "https://www.hola.com" },
+  { name: "Diario Basta!", domain: "diariobasta.com", url: "https://www.diariobasta.com" },
+  { name: "Yahoo News", domain: "news.yahoo.com", url: "https://news.yahoo.com" },
+  { name: "Espacio Televisión", domain: "espaciotelevision.com", url: "https://espaciotelevision.com" },
+  { name: "Referéndum", domain: "referendum.com.mx", url: "https://referendum.com.mx" },
+  { name: "Radio Fórmula", domain: "radioformula.com.mx", url: "https://www.radioformula.com.mx" },
+  { name: "Google News", domain: "news.google.com", url: "https://news.google.com" },
+  { name: "Sinergia Empresarial", domain: "sinergiaempresarial.com.mx", url: "https://sinergiaempresarial.com.mx" },
+  { name: "Dinero y Negocios TV", domain: "dineroynegocios.tv", url: "https://dineroynegocios.tv" },
+  { name: "Periódico Mural", domain: "mural.com.mx", url: "https://www.mural.com.mx" },
+];
+
+function MediaLogosGrid() {
+  const token = import.meta.env.VITE_LOVABLE_CONNECTOR_LOGO_DEV_API_KEY;
+  return (
+    <div className="mt-12 grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-3 sm:gap-4">
+      {MEDIA_OUTLETS.map((o) => (
+        <a
+          key={o.domain}
+          href={o.url}
+          target="_blank"
+          rel="noopener noreferrer"
+          title={o.name}
+          className="group relative bg-white rounded-md border border-border overflow-hidden flex items-center justify-center aspect-[5/3] p-4 transition-all hover:border-gold hover:shadow-lg"
+        >
+          <img
+            src={`https://img.logo.dev/${o.domain}?token=${token}&size=240&format=png&retina=true`}
+            alt={`Logo de ${o.name}`}
+            loading="lazy"
+            className="max-h-full max-w-full object-contain"
+            onError={(e) => {
+              const img = e.currentTarget;
+              img.style.display = "none";
+              const fallback = img.nextElementSibling as HTMLElement | null;
+              if (fallback) fallback.style.display = "flex";
+            }}
+          />
+          <span
+            className="hidden absolute inset-0 items-center justify-center text-center text-xs font-semibold text-foreground px-2"
+          >
+            {o.name}
+          </span>
+        </a>
+      ))}
+    </div>
+  );
+}
+
 
 export const Route = createFileRoute("/")({
   head: () => ({
