@@ -11,6 +11,7 @@ import { FloatingContact } from "@/components/site/FloatingContact";
 import { ContactForm } from "@/components/site/ContactForm";
 import fzPortraitHero from "@/assets/fz-portrait-hero.png.asset.json";
 import fzPortraitAbout from "@/assets/fz-portrait-about.png.asset.json";
+import mediaLogos from "@/assets/media-logos.jpeg.asset.json";
 
 export const Route = createFileRoute("/")({
   head: () => ({
