@@ -11,6 +11,7 @@ import { FloatingContact } from "@/components/site/FloatingContact";
 import { ContactForm } from "@/components/site/ContactForm";
 import fzPortraitHero from "@/assets/fz-portrait-hero.png.asset.json";
 import fzPortraitAbout from "@/assets/fz-portrait-about.png.asset.json";
+import mediaLogos from "@/assets/media-logos.jpeg.asset.json";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -72,60 +73,6 @@ export const Route = createFileRoute("/")({
   component: Home,
 });
 
-type MediaOutlet = {
-  name: string;
-  url: string;
-  domain: string;
-  span?: "wide" | "tall";
-};
-
-const MEDIA_OUTLETS: MediaOutlet[] = [
-  { name: "Forbes", url: "https://www.forbes.com.mx", domain: "forbes.com.mx" },
-  { name: "Expansión", url: "https://expansion.mx", domain: "expansion.mx" },
-  { name: "Rolling Stone", url: "https://www.rollingstone.com", domain: "rollingstone.com" },
-  { name: "MSN", url: "https://www.msn.com/es-mx", domain: "msn.com" },
-  { name: "Telemundo", url: "https://www.telemundo.com", domain: "telemundo.com" },
-  { name: "Univision", url: "https://www.univision.com", domain: "univision.com" },
-  { name: "Newsweek en Español", url: "https://newsweekespanol.com", domain: "newsweekespanol.com" },
-  { name: "Chicago Tribune", url: "https://www.chicagotribune.com", domain: "chicagotribune.com" },
-  { name: "TV Azteca", url: "https://www.tvazteca.com", domain: "tvazteca.com" },
-  { name: "Caracol Radio", url: "https://caracol.com.co", domain: "caracol.com.co" },
-  { name: "Televisa", url: "https://www.televisa.com", domain: "televisa.com" },
-  { name: "W Radio", url: "https://wradio.com.mx", domain: "wradio.com.mx" },
-  { name: "SDP Noticias", url: "https://www.sdpnoticias.com", domain: "sdpnoticias.com" },
-  { name: "Semana", url: "https://www.semana.com", domain: "semana.com" },
-  { name: "El Universal", url: "https://www.eluniversal.com.mx", domain: "eluniversal.com.mx" },
-  { name: "Mundo Ejecutivo", url: "https://mundoejecutivo.com.mx", domain: "mundoejecutivo.com.mx" },
-  { name: "Quién", url: "https://www.quien.com", domain: "quien.com" },
-  { name: "Canal 13 · AlbaVisión", url: "https://www.albavision.tv", domain: "albavision.tv" },
-  { name: "Reporte Indigo", url: "https://www.reporteindigo.com", domain: "reporteindigo.com" },
-  { name: "Milenio", url: "https://www.milenio.com", domain: "milenio.com" },
-  { name: "La-Lista", url: "https://la-lista.com", domain: "la-lista.com" },
-  { name: "Quiero TV", url: "https://www.quiero.tv", domain: "quiero.tv" },
-  { name: "La Nación", url: "https://www.lanacion.com.ar", domain: "lanacion.com.ar" },
-  { name: "Mujer Ejecutiva", url: "https://www.mujerejecutiva.com.mx", domain: "mujerejecutiva.com.mx" },
-  { name: "Excélsior", url: "https://www.excelsior.com.mx", domain: "excelsior.com.mx" },
-  { name: "El Heraldo de México", url: "https://heraldodemexico.com.mx", domain: "heraldodemexico.com.mx" },
-  { name: "Imagen TV", url: "https://www.imagentv.com", domain: "imagentv.com" },
-  { name: "El Sol de México", url: "https://www.elsoldemexico.com.mx", domain: "elsoldemexico.com.mx" },
-  { name: "Telediario", url: "https://www.telediario.mx", domain: "telediario.mx" },
-  { name: "El Economista", url: "https://www.eleconomista.com.mx", domain: "eleconomista.com.mx" },
-  { name: "Crónica", url: "https://www.cronica.com.mx", domain: "cronica.com.mx" },
-  { name: "Diario Las Américas", url: "https://www.diariolasamericas.com", domain: "diariolasamericas.com" },
-  { name: "Diario de México", url: "https://www.diariodemexico.com", domain: "diariodemexico.com" },
-  { name: "Contra Réplica", url: "https://www.contrareplica.mx", domain: "contrareplica.mx" },
-  { name: "El Occidental", url: "https://www.eloccidental.com.mx", domain: "eloccidental.com.mx" },
-  { name: "La Jornada", url: "https://www.jornada.com.mx", domain: "jornada.com.mx" },
-  { name: "¡HOLA!", url: "https://www.hola.com/mx", domain: "hola.com" },
-  { name: "Diario Basta!", url: "https://www.basta.com.mx", domain: "basta.com.mx" },
-  { name: "Yahoo News", url: "https://es-us.noticias.yahoo.com", domain: "yahoo.com" },
-  { name: "Espacio Televisión", url: "https://espaciotv.com", domain: "espaciotv.com" },
-  { name: "Referéndum", url: "https://referendum.mx", domain: "referendum.mx" },
-  { name: "Radio Fórmula", url: "https://www.radioformula.com.mx", domain: "radioformula.com.mx" },
-  { name: "Google News", url: "https://news.google.com", domain: "news.google.com" },
-  { name: "Sinergia Empresarial", url: "https://sinergiaempresarial.mx", domain: "sinergiaempresarial.mx" },
-  { name: "Dinero & Negocios", url: "https://dineroynegocios.tv", domain: "dineroynegocios.tv" },
-];
 
 
 const PILLARS = [
@@ -538,47 +485,13 @@ function Home() {
             México y el continente americano. Cuando los medios necesitan una voz especializada en
             comunicación corporativa, negocios y relaciones públicas, nos buscan a nosotros.
           </p>
-          <div className="mt-12 bg-gradient-to-b from-card/60 to-background border border-border rounded-lg p-5 sm:p-8 lg:p-10">
-            <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-3 sm:gap-4">
-              {MEDIA_OUTLETS.map((o) => {
-                const token = import.meta.env.VITE_LOVABLE_CONNECTOR_LOGO_DEV_API_KEY;
-                const primary = `https://img.logo.dev/${o.domain}?token=${token}&size=240&format=png&retina=true`;
-                const fallback = `https://www.google.com/s2/favicons?domain=${o.domain}&sz=128`;
-                return (
-                  <a
-                    key={o.name}
-                    href={o.url}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    title={o.name}
-                    aria-label={o.name}
-                    className="group relative flex flex-col items-center justify-center min-h-[110px] sm:min-h-[124px] p-3 rounded-md border border-border/60 bg-white hover:border-gold transition-all hover:-translate-y-0.5 shadow-sm hover:shadow-md overflow-hidden"
-                  >
-                    <img
-                      src={primary}
-                      alt={`Logo ${o.name}`}
-                      loading="lazy"
-                      className="max-h-14 sm:max-h-16 w-auto max-w-[85%] object-contain group-hover:scale-105 transition-transform"
-                      onError={(e) => {
-                        const img = e.currentTarget;
-                        if (!img.dataset.fallback) {
-                          img.dataset.fallback = "1";
-                          img.src = fallback;
-                          img.className = "h-10 w-10 object-contain opacity-90";
-                        } else {
-                          img.style.display = "none";
-                          const label = img.nextElementSibling as HTMLElement | null;
-                          if (label) label.style.display = "block";
-                        }
-                      }}
-                    />
-                    <span className="hidden text-center text-sm font-semibold text-neutral-900 px-2">
-                      {o.name}
-                    </span>
-                  </a>
-                );
-              })}
-            </div>
+          <div className="mt-12 rounded-lg overflow-hidden border border-border bg-[#0a1f2a]">
+            <img
+              src={mediaLogos.url}
+              alt="Medios donde ha aparecido Fernando Zea"
+              loading="lazy"
+              className="w-full h-auto object-contain"
+            />
           </div>
           <p className="mt-8 text-sm text-muted-foreground italic">
             Apariciones como fuente especializada, conductor, entrevistado y analista en comunicación,
