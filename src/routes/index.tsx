@@ -12,124 +12,9 @@ import { ContactForm } from "@/components/site/ContactForm";
 import fzPortraitHero from "@/assets/fz-portrait-hero.png.asset.json";
 import fzPortraitAbout from "@/assets/fz-portrait-about.png.asset.json";
 
-import logoForbes from "@/assets/medios/forbes.png.asset.json";
-import logoExpansion from "@/assets/medios/expansion.png.asset.json";
-import logoRollingStone from "@/assets/medios/rolling-stone.png.asset.json";
-import logoMsn from "@/assets/medios/msn.png.asset.json";
-import logoTelemundo from "@/assets/medios/telemundo.png.asset.json";
-import logoUnivision from "@/assets/medios/univision.png.asset.json";
-import logoNewsweek from "@/assets/medios/newsweek.png.asset.json";
-import logoChicagoTribune from "@/assets/medios/chicago-tribune.png.asset.json";
-import logoTvAzteca from "@/assets/medios/tv-azteca.png.asset.json";
-import logoCaracolRadio from "@/assets/medios/caracol-radio.png.asset.json";
-import logoTelevisa from "@/assets/medios/televisa.png.asset.json";
-import logoWRadio from "@/assets/medios/w-radio.png.asset.json";
-import logoSdpNoticias from "@/assets/medios/sdp-noticias.png.asset.json";
-import logoSemana from "@/assets/medios/semana.png.asset.json";
-import logoElUniversal from "@/assets/medios/el-universal.png.asset.json";
-import logoMundoEjecutivo from "@/assets/medios/mundo-ejecutivo.png.asset.json";
-import logoQuien from "@/assets/medios/quien.png.asset.json";
-import logoCanal13 from "@/assets/medios/canal-13.png.asset.json";
-import logoReporteIndigo from "@/assets/medios/reporte-indigo.png.asset.json";
-import logoMilenio from "@/assets/medios/milenio.png.asset.json";
-import logoLaLista from "@/assets/medios/la-lista.png.asset.json";
-import logoQuiero from "@/assets/medios/quiero.png.asset.json";
-import logoLaNacion from "@/assets/medios/la-nacion.png.asset.json";
-import logoExcelsior from "@/assets/medios/excelsior.png.asset.json";
-import logoElHeraldo from "@/assets/medios/el-heraldo.png.asset.json";
-import logoImagen from "@/assets/medios/imagen.png.asset.json";
-import logoElSol from "@/assets/medios/el-sol-de-mexico.png.asset.json";
-import logoTelediario from "@/assets/medios/telediario.png.asset.json";
-import logoElEconomista from "@/assets/medios/el-economista.png.asset.json";
-import logoCronica from "@/assets/medios/cronica.png.asset.json";
-import logoDiarioAmericas from "@/assets/medios/diario-las-americas.png.asset.json";
-import logoDdmx from "@/assets/medios/diario-de-mexico.png.asset.json";
-import logoContrareplica from "@/assets/medios/contrareplica.png.asset.json";
-import logoElOccidental from "@/assets/medios/el-occidental.png.asset.json";
-import logoLaJornada from "@/assets/medios/la-jornada.png.asset.json";
-import logoHola from "@/assets/medios/hola.png.asset.json";
-import logoBasta from "@/assets/medios/basta.png.asset.json";
-import logoYahooNews from "@/assets/medios/yahoo-news.png.asset.json";
-import logoEspacioTv from "@/assets/medios/espacio-television.png.asset.json";
-import logoReferendum from "@/assets/medios/referendum.png.asset.json";
-import logoRadioFormula from "@/assets/medios/radio-formula.png.asset.json";
-import logoGoogleNews from "@/assets/medios/google-news.png.asset.json";
-import logoSinergia from "@/assets/medios/sinergia-empresarial.png.asset.json";
-import logoDineroNegocios from "@/assets/medios/dinero-y-negocios.png.asset.json";
-import logoP from "@/assets/medios/p-logo.png.asset.json";
+import mediaLogos from "@/assets/media-logos.jpeg.asset.json";
 
-const MEDIA_OUTLETS: { name: string; url: string; logo: string }[] = [
-  { name: "Forbes", url: "https://www.forbes.com.mx", logo: logoForbes.url },
-  { name: "Expansión", url: "https://expansion.mx", logo: logoExpansion.url },
-  { name: "Rolling Stone", url: "https://www.rollingstone.com", logo: logoRollingStone.url },
-  { name: "MSN", url: "https://www.msn.com", logo: logoMsn.url },
-  { name: "Telemundo", url: "https://www.telemundo.com", logo: logoTelemundo.url },
-  { name: "Univision", url: "https://www.univision.com", logo: logoUnivision.url },
-  { name: "Newsweek en Español", url: "https://newsweekespanol.com", logo: logoNewsweek.url },
-  { name: "Chicago Tribune", url: "https://www.chicagotribune.com", logo: logoChicagoTribune.url },
-  { name: "TV Azteca", url: "https://www.tvazteca.com", logo: logoTvAzteca.url },
-  { name: "Caracol Radio", url: "https://caracol.com.co", logo: logoCaracolRadio.url },
-  { name: "Televisa", url: "https://www.televisa.com", logo: logoTelevisa.url },
-  { name: "W Radio", url: "https://wradio.com.mx", logo: logoWRadio.url },
-  { name: "SDP Noticias", url: "https://www.sdpnoticias.com", logo: logoSdpNoticias.url },
-  { name: "Semana", url: "https://www.semana.com", logo: logoSemana.url },
-  { name: "El Universal", url: "https://www.eluniversal.com.mx", logo: logoElUniversal.url },
-  { name: "Mundo Ejecutivo", url: "https://mundoejecutivo.com.mx", logo: logoMundoEjecutivo.url },
-  { name: "Quién", url: "https://www.quien.com", logo: logoQuien.url },
-  { name: "Canal 13", url: "https://www.albavision.tv", logo: logoCanal13.url },
-  { name: "Reporte Índigo", url: "https://www.reporteindigo.com", logo: logoReporteIndigo.url },
-  { name: "Milenio", url: "https://www.milenio.com", logo: logoMilenio.url },
-  { name: "La-Lista", url: "https://la-lista.com", logo: logoLaLista.url },
-  { name: "Quiero", url: "https://quiero.tv", logo: logoQuiero.url },
-  { name: "La Nación", url: "https://www.lanacion.com.ar", logo: logoLaNacion.url },
-  { name: "Excélsior", url: "https://www.excelsior.com.mx", logo: logoExcelsior.url },
-  { name: "El Heraldo de México", url: "https://heraldodemexico.com.mx", logo: logoElHeraldo.url },
-  { name: "Imagen", url: "https://www.imagentv.com", logo: logoImagen.url },
-  { name: "El Sol de México", url: "https://www.elsoldemexico.com.mx", logo: logoElSol.url },
-  { name: "Telediario", url: "https://www.telediario.mx", logo: logoTelediario.url },
-  { name: "El Economista", url: "https://www.eleconomista.com.mx", logo: logoElEconomista.url },
-  { name: "Crónica", url: "https://www.cronica.com.mx", logo: logoCronica.url },
-  { name: "Diario Las Américas", url: "https://www.diariolasamericas.com", logo: logoDiarioAmericas.url },
-  { name: "Diario de México", url: "https://www.diariodemexico.com", logo: logoDdmx.url },
-  { name: "ContraRéplica", url: "https://www.contrareplica.mx", logo: logoContrareplica.url },
-  { name: "El Occidental", url: "https://www.eloccidental.com.mx", logo: logoElOccidental.url },
-  { name: "La Jornada", url: "https://www.jornada.com.mx", logo: logoLaJornada.url },
-  { name: "¡Hola!", url: "https://www.hola.com", logo: logoHola.url },
-  { name: "Diario Basta!", url: "https://www.diariobasta.com", logo: logoBasta.url },
-  { name: "Yahoo News", url: "https://news.yahoo.com", logo: logoYahooNews.url },
-  { name: "Espacio Televisión", url: "https://espaciotelevision.com", logo: logoEspacioTv.url },
-  { name: "Referéndum", url: "https://referendum.com.mx", logo: logoReferendum.url },
-  { name: "Radio Fórmula", url: "https://www.radioformula.com.mx", logo: logoRadioFormula.url },
-  { name: "Google News", url: "https://news.google.com", logo: logoGoogleNews.url },
-  { name: "Sinergia Empresarial", url: "https://sinergiaempresarial.com.mx", logo: logoSinergia.url },
-  { name: "Dinero y Negocios TV", url: "https://dineroynegocios.tv", logo: logoDineroNegocios.url },
-  { name: "Publimetro", url: "https://www.publimetro.com.mx", logo: logoP.url },
-];
 
-function MediaLogosGrid() {
-  return (
-    <div className="mt-12 grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-3 sm:gap-4">
-      {MEDIA_OUTLETS.map((o) => (
-        <a
-          key={o.name}
-          href={o.url}
-          target="_blank"
-          rel="noopener noreferrer"
-          title={o.name}
-          aria-label={o.name}
-          className="group relative bg-[#0a1f2a] rounded-md border border-border overflow-hidden flex items-center justify-center aspect-[5/3] p-4 transition-all hover:border-gold hover:shadow-lg"
-        >
-          <img
-            src={o.logo}
-            alt={`Logo de ${o.name}`}
-            loading="lazy"
-            className="max-h-full max-w-full object-contain"
-          />
-        </a>
-      ))}
-    </div>
-  );
-}
 
 
 export const Route = createFileRoute("/")({
@@ -604,7 +489,14 @@ function Home() {
             México y el continente americano. Cuando los medios necesitan una voz especializada en
             comunicación corporativa, negocios y relaciones públicas, nos buscan a nosotros.
           </p>
-          <MediaLogosGrid />
+          <div className="mt-12 rounded-md border border-border overflow-hidden bg-card">
+            <img
+              src={mediaLogos.url}
+              alt="Medios de comunicación donde ha aparecido Fernando Zea"
+              loading="lazy"
+              className="w-full h-auto"
+            />
+          </div>
           <p className="mt-8 text-sm text-muted-foreground italic">
             Apariciones como fuente especializada, conductor, entrevistado y analista en comunicación,
             negocios, tecnología y relaciones corporativas.
