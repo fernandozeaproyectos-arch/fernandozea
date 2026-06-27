@@ -240,7 +240,7 @@ function Home() {
         <div className="relative z-10 border-t border-border/50 bg-background/80 backdrop-blur">
           <div className="container-px mx-auto max-w-7xl py-6">
             <p className="text-[10px] uppercase tracking-[0.3em] text-muted-foreground mb-4">
-              Presencia y cobertura en medios nacionales e internacionales:
+              Alcance en medios nacionales e internacionales:
             </p>
             <div className="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-8 gap-3 text-sm text-muted-foreground/90">
               {[
