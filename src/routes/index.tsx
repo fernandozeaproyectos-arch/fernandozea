@@ -540,41 +540,44 @@ function Home() {
           </p>
           <div className="mt-12 bg-gradient-to-b from-card/60 to-background border border-border rounded-lg p-5 sm:p-8 lg:p-10">
             <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-3 sm:gap-4">
-              {MEDIA_OUTLETS.map((o) => (
-                <a
-                  key={o.name}
-                  href={o.url}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  title={o.name}
-                  aria-label={o.name}
-                  className="group relative flex items-center justify-center min-h-[96px] sm:min-h-[110px] px-4 py-5 rounded-md border border-border/60 bg-white/[0.04] hover:bg-white/[0.08] hover:border-gold/50 transition-all hover:-translate-y-0.5"
-                >
-                  <img
-                    src={`https://logo.clearbit.com/${o.domain}`}
-                    alt={`Logo ${o.name}`}
-                    loading="lazy"
-                    className="max-h-12 sm:max-h-14 w-auto max-w-full object-contain group-hover:scale-105 transition-transform"
-                    onError={(e) => {
-                      const img = e.currentTarget;
-                      const fallback = `https://www.google.com/s2/favicons?domain=${o.domain}&sz=128`;
-                      if (img.src !== fallback) {
-                        img.src = fallback;
-                        img.className = "h-10 w-10 object-contain opacity-90";
-                      } else {
-                        img.style.display = "none";
-                        const label = img.nextElementSibling as HTMLElement | null;
-                        if (label) label.style.display = "block";
-                      }
-                    }}
-                  />
-                  <span
-                    className="hidden text-center text-sm font-semibold text-foreground"
+              {MEDIA_OUTLETS.map((o) => {
+                const token = import.meta.env.VITE_LOVABLE_CONNECTOR_LOGO_DEV_API_KEY;
+                const primary = `https://img.logo.dev/${o.domain}?token=${token}&size=240&format=png&retina=true`;
+                const fallback = `https://www.google.com/s2/favicons?domain=${o.domain}&sz=128`;
+                return (
+                  <a
+                    key={o.name}
+                    href={o.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    title={o.name}
+                    aria-label={o.name}
+                    className="group relative flex flex-col items-center justify-center min-h-[110px] sm:min-h-[124px] p-3 rounded-md border border-border/60 bg-white hover:border-gold transition-all hover:-translate-y-0.5 shadow-sm hover:shadow-md overflow-hidden"
                   >
-                    {o.name}
-                  </span>
-                </a>
-              ))}
+                    <img
+                      src={primary}
+                      alt={`Logo ${o.name}`}
+                      loading="lazy"
+                      className="max-h-14 sm:max-h-16 w-auto max-w-[85%] object-contain group-hover:scale-105 transition-transform"
+                      onError={(e) => {
+                        const img = e.currentTarget;
+                        if (!img.dataset.fallback) {
+                          img.dataset.fallback = "1";
+                          img.src = fallback;
+                          img.className = "h-10 w-10 object-contain opacity-90";
+                        } else {
+                          img.style.display = "none";
+                          const label = img.nextElementSibling as HTMLElement | null;
+                          if (label) label.style.display = "block";
+                        }
+                      }}
+                    />
+                    <span className="hidden text-center text-sm font-semibold text-neutral-900 px-2">
+                      {o.name}
+                    </span>
+                  </a>
+                );
+              })}
             </div>
           </div>
           <p className="mt-8 text-sm text-muted-foreground italic">
