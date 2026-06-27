@@ -543,21 +543,41 @@ function Home() {
             México y el continente americano. Cuando los medios necesitan una voz especializada en
             comunicación corporativa, negocios y relaciones públicas, nos buscan a nosotros.
           </p>
-          <div className="mt-12 space-y-4">
-            <div className="bg-card border border-border rounded-md p-6 lg:p-8">
-              <img src={fzMedios1.url} alt="Logos de medios donde ha aparecido Fernando Zea — parte 1" className="w-full h-auto object-contain" loading="lazy" />
+          <div className="mt-12 bg-gradient-to-b from-card/60 to-background border border-border rounded-lg p-5 sm:p-8 lg:p-10">
+            <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-3 sm:gap-4">
+              {MEDIA_OUTLETS.map((o) => {
+                const sizeCls =
+                  o.size === "lg" ? "text-2xl sm:text-3xl" :
+                  o.size === "md" ? "text-lg sm:text-xl" :
+                  "text-sm sm:text-base";
+                const fontCls =
+                  o.font === "serif" ? "font-serif" :
+                  o.font === "display" ? "font-display" :
+                  "font-sans";
+                const weightCls =
+                  o.weight === "black" ? "font-black" :
+                  o.weight === "bold" ? "font-bold" :
+                  "font-normal";
+                return (
+                  <a
+                    key={o.name}
+                    href={o.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    title={o.name}
+                    className="group relative flex items-center justify-center min-h-[80px] sm:min-h-[96px] px-3 py-4 rounded-md border border-border/60 bg-black/60 hover:border-gold/50 hover:bg-black/80 transition-all hover:-translate-y-0.5"
+                    style={o.bg ? { backgroundColor: o.bg } : undefined}
+                  >
+                    <span
+                      className={`${sizeCls} ${fontCls} ${weightCls} ${o.italic ? "italic" : ""} text-center leading-none tracking-tight`}
+                      style={{ color: o.fg ?? "#ffffff" }}
+                    >
+                      {o.name}
+                    </span>
+                  </a>
+                );
+              })}
             </div>
-            <div className="bg-card border border-border rounded-md p-6 lg:p-8">
-              <img src={fzMedios2.url} alt="Logos de medios donde ha aparecido Fernando Zea — parte 2" className="w-full h-auto object-contain" loading="lazy" />
-            </div>
-          </div>
-          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3 mt-6">
-            {MEDIA_LOGOS.map((m) => (
-              <div key={m} className="bg-card border border-border p-4 rounded-md text-center hover:border-gold/40 transition">
-                <Newspaper className="h-4 w-4 text-gold/60 mx-auto mb-1.5" />
-                <span className="text-xs text-muted-foreground">{m}</span>
-              </div>
-            ))}
           </div>
           <p className="mt-8 text-sm text-muted-foreground italic">
             Apariciones como fuente especializada, conductor, entrevistado y analista en comunicación,
