@@ -175,7 +175,7 @@ function Home() {
           <div className="grid lg:grid-cols-[1.05fr_1fr] gap-10 lg:gap-16 items-center">
             {/* TEXT */}
             <div className="max-w-2xl fade-in-up order-2 lg:order-1 min-w-0">
-              <SectionLabel>Comunicación Integral · Américas</SectionLabel>
+              <SectionLabel>Comunicación Integral</SectionLabel>
               <p className="text-muted-foreground text-sm mb-1 tracking-wide">Hola, soy</p>
               <p className="font-display text-2xl text-foreground mb-3">Fernando Zea</p>
               <h2 className="font-display text-4xl sm:text-5xl lg:text-6xl leading-[1.05] tracking-tight">
