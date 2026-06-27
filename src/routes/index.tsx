@@ -540,38 +540,41 @@ function Home() {
           </p>
           <div className="mt-12 bg-gradient-to-b from-card/60 to-background border border-border rounded-lg p-5 sm:p-8 lg:p-10">
             <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-3 sm:gap-4">
-              {MEDIA_OUTLETS.map((o) => {
-                const sizeCls =
-                  o.size === "lg" ? "text-2xl sm:text-3xl" :
-                  o.size === "md" ? "text-lg sm:text-xl" :
-                  "text-sm sm:text-base";
-                const fontCls =
-                  o.font === "serif" ? "font-serif" :
-                  o.font === "display" ? "font-display" :
-                  "font-sans";
-                const weightCls =
-                  o.weight === "black" ? "font-black" :
-                  o.weight === "bold" ? "font-bold" :
-                  "font-normal";
-                return (
-                  <a
-                    key={o.name}
-                    href={o.url}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    title={o.name}
-                    className="group relative flex items-center justify-center min-h-[80px] sm:min-h-[96px] px-3 py-4 rounded-md border border-border/60 bg-black/60 hover:border-gold/50 hover:bg-black/80 transition-all hover:-translate-y-0.5"
-                    style={o.bg ? { backgroundColor: o.bg } : undefined}
+              {MEDIA_OUTLETS.map((o) => (
+                <a
+                  key={o.name}
+                  href={o.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  title={o.name}
+                  aria-label={o.name}
+                  className="group relative flex items-center justify-center min-h-[96px] sm:min-h-[110px] px-4 py-5 rounded-md border border-border/60 bg-white/[0.04] hover:bg-white/[0.08] hover:border-gold/50 transition-all hover:-translate-y-0.5"
+                >
+                  <img
+                    src={`https://logo.clearbit.com/${o.domain}`}
+                    alt={`Logo ${o.name}`}
+                    loading="lazy"
+                    className="max-h-12 sm:max-h-14 w-auto max-w-full object-contain group-hover:scale-105 transition-transform"
+                    onError={(e) => {
+                      const img = e.currentTarget;
+                      const fallback = `https://www.google.com/s2/favicons?domain=${o.domain}&sz=128`;
+                      if (img.src !== fallback) {
+                        img.src = fallback;
+                        img.className = "h-10 w-10 object-contain opacity-90";
+                      } else {
+                        img.style.display = "none";
+                        const label = img.nextElementSibling as HTMLElement | null;
+                        if (label) label.style.display = "block";
+                      }
+                    }}
+                  />
+                  <span
+                    className="hidden text-center text-sm font-semibold text-foreground"
                   >
-                    <span
-                      className={`${sizeCls} ${fontCls} ${weightCls} ${o.italic ? "italic" : ""} text-center leading-none tracking-tight`}
-                      style={{ color: o.fg ?? "#ffffff" }}
-                    >
-                      {o.name}
-                    </span>
-                  </a>
-                );
-              })}
+                    {o.name}
+                  </span>
+                </a>
+              ))}
             </div>
           </div>
           <p className="mt-8 text-sm text-muted-foreground italic">
