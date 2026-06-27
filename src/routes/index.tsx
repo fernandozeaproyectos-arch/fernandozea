@@ -196,7 +196,7 @@ function Home() {
                 </a>
               </div>
               <div className="mt-10 grid grid-cols-3 gap-3 max-w-md">
-                {[["+20","Años de trayectoria"],["+10","Países en América"],["350+","Emisiones en vivo"]].map(([n,l]) => (
+                {[["3","Medios de comunicación fundados"],["12","Años de experiencia"],["+50","Medios aliados en América"]].map(([n,l]) => (
                   <div key={l} className="bg-card/60 border border-border rounded-md px-3 py-3 backdrop-blur">
                     <div className="font-display text-2xl text-gold">{n}</div>
                     <p className="text-[10px] uppercase tracking-widest text-muted-foreground mt-1 leading-tight">{l}</p>
