@@ -73,60 +73,6 @@ export const Route = createFileRoute("/")({
   component: Home,
 });
 
-type MediaOutlet = {
-  name: string;
-  url: string;
-  domain: string;
-  span?: "wide" | "tall";
-};
-
-const MEDIA_OUTLETS: MediaOutlet[] = [
-  { name: "Forbes", url: "https://www.forbes.com.mx", domain: "forbes.com.mx" },
-  { name: "Expansión", url: "https://expansion.mx", domain: "expansion.mx" },
-  { name: "Rolling Stone", url: "https://www.rollingstone.com", domain: "rollingstone.com" },
-  { name: "MSN", url: "https://www.msn.com/es-mx", domain: "msn.com" },
-  { name: "Telemundo", url: "https://www.telemundo.com", domain: "telemundo.com" },
-  { name: "Univision", url: "https://www.univision.com", domain: "univision.com" },
-  { name: "Newsweek en Español", url: "https://newsweekespanol.com", domain: "newsweekespanol.com" },
-  { name: "Chicago Tribune", url: "https://www.chicagotribune.com", domain: "chicagotribune.com" },
-  { name: "TV Azteca", url: "https://www.tvazteca.com", domain: "tvazteca.com" },
-  { name: "Caracol Radio", url: "https://caracol.com.co", domain: "caracol.com.co" },
-  { name: "Televisa", url: "https://www.televisa.com", domain: "televisa.com" },
-  { name: "W Radio", url: "https://wradio.com.mx", domain: "wradio.com.mx" },
-  { name: "SDP Noticias", url: "https://www.sdpnoticias.com", domain: "sdpnoticias.com" },
-  { name: "Semana", url: "https://www.semana.com", domain: "semana.com" },
-  { name: "El Universal", url: "https://www.eluniversal.com.mx", domain: "eluniversal.com.mx" },
-  { name: "Mundo Ejecutivo", url: "https://mundoejecutivo.com.mx", domain: "mundoejecutivo.com.mx" },
-  { name: "Quién", url: "https://www.quien.com", domain: "quien.com" },
-  { name: "Canal 13 · AlbaVisión", url: "https://www.albavision.tv", domain: "albavision.tv" },
-  { name: "Reporte Indigo", url: "https://www.reporteindigo.com", domain: "reporteindigo.com" },
-  { name: "Milenio", url: "https://www.milenio.com", domain: "milenio.com" },
-  { name: "La-Lista", url: "https://la-lista.com", domain: "la-lista.com" },
-  { name: "Quiero TV", url: "https://www.quiero.tv", domain: "quiero.tv" },
-  { name: "La Nación", url: "https://www.lanacion.com.ar", domain: "lanacion.com.ar" },
-  { name: "Mujer Ejecutiva", url: "https://www.mujerejecutiva.com.mx", domain: "mujerejecutiva.com.mx" },
-  { name: "Excélsior", url: "https://www.excelsior.com.mx", domain: "excelsior.com.mx" },
-  { name: "El Heraldo de México", url: "https://heraldodemexico.com.mx", domain: "heraldodemexico.com.mx" },
-  { name: "Imagen TV", url: "https://www.imagentv.com", domain: "imagentv.com" },
-  { name: "El Sol de México", url: "https://www.elsoldemexico.com.mx", domain: "elsoldemexico.com.mx" },
-  { name: "Telediario", url: "https://www.telediario.mx", domain: "telediario.mx" },
-  { name: "El Economista", url: "https://www.eleconomista.com.mx", domain: "eleconomista.com.mx" },
-  { name: "Crónica", url: "https://www.cronica.com.mx", domain: "cronica.com.mx" },
-  { name: "Diario Las Américas", url: "https://www.diariolasamericas.com", domain: "diariolasamericas.com" },
-  { name: "Diario de México", url: "https://www.diariodemexico.com", domain: "diariodemexico.com" },
-  { name: "Contra Réplica", url: "https://www.contrareplica.mx", domain: "contrareplica.mx" },
-  { name: "El Occidental", url: "https://www.eloccidental.com.mx", domain: "eloccidental.com.mx" },
-  { name: "La Jornada", url: "https://www.jornada.com.mx", domain: "jornada.com.mx" },
-  { name: "¡HOLA!", url: "https://www.hola.com/mx", domain: "hola.com" },
-  { name: "Diario Basta!", url: "https://www.basta.com.mx", domain: "basta.com.mx" },
-  { name: "Yahoo News", url: "https://es-us.noticias.yahoo.com", domain: "yahoo.com" },
-  { name: "Espacio Televisión", url: "https://espaciotv.com", domain: "espaciotv.com" },
-  { name: "Referéndum", url: "https://referendum.mx", domain: "referendum.mx" },
-  { name: "Radio Fórmula", url: "https://www.radioformula.com.mx", domain: "radioformula.com.mx" },
-  { name: "Google News", url: "https://news.google.com", domain: "news.google.com" },
-  { name: "Sinergia Empresarial", url: "https://sinergiaempresarial.mx", domain: "sinergiaempresarial.mx" },
-  { name: "Dinero & Negocios", url: "https://dineroynegocios.tv", domain: "dineroynegocios.tv" },
-];
 
 
 const PILLARS = [
