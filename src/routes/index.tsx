@@ -16,6 +16,7 @@ import mediaLogos from "@/assets/media-logos.jpeg.asset.json";
 
 
 
+
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
