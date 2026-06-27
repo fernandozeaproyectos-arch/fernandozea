@@ -485,14 +485,7 @@ function Home() {
             México y el continente americano. Cuando los medios necesitan una voz especializada en
             comunicación corporativa, negocios y relaciones públicas, nos buscan a nosotros.
           </p>
-          <div className="mt-12 rounded-lg overflow-hidden border border-border bg-[#0a1f2a]">
-            <img
-              src={mediaLogos.url}
-              alt="Medios donde ha aparecido Fernando Zea"
-              loading="lazy"
-              className="w-full h-auto object-contain"
-            />
-          </div>
+          <MediaLogosGrid />
           <p className="mt-8 text-sm text-muted-foreground italic">
             Apariciones como fuente especializada, conductor, entrevistado y analista en comunicación,
             negocios, tecnología y relaciones corporativas.
