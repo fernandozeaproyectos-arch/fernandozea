@@ -2,7 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import {
   Mail, Globe, Radio, ShieldAlert, Sparkles, Code2, Search,
   Gauge, Palette, Brain, Workflow, Share2, Megaphone, BarChart3,
-  ShoppingCart, BookOpen, Compass, Users, Building2, Newspaper,
+  ShoppingCart, BookOpen, Compass, Users, Building2,
   Mic, Crown, Landmark, FileText, PackageCheck, Network, ArrowRight,
 } from "lucide-react";
 import { Header } from "@/components/site/Header";
@@ -11,8 +11,6 @@ import { FloatingContact } from "@/components/site/FloatingContact";
 import { ContactForm } from "@/components/site/ContactForm";
 import fzPortraitHero from "@/assets/fz-portrait-hero.png.asset.json";
 import fzPortraitAbout from "@/assets/fz-portrait-about.png.asset.json";
-import fzMedios1 from "@/assets/fz-medios-1.png.asset.json";
-import fzMedios2 from "@/assets/fz-medios-2.png.asset.json";
 
 export const Route = createFileRoute("/")({
   head: () => ({
