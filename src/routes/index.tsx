@@ -74,10 +74,63 @@ export const Route = createFileRoute("/")({
   component: Home,
 });
 
-const MEDIA_LOGOS = [
-  "Univisión", "Newsweek", "Yahoo", "Grupo Radio Fórmula", "Telediario",
-  "Canal 13", "Grupo Reforma", "Periódico Mural", "Multimedios",
-  "Talent Land", "InstaFest", "Innovation Fest", "AEM", "Expo Guadalajara",
+type MediaOutlet = {
+  name: string;
+  url: string;
+  bg?: string;
+  fg?: string;
+  font?: "serif" | "sans" | "display";
+  weight?: "normal" | "bold" | "black";
+  italic?: boolean;
+  size?: "sm" | "md" | "lg";
+};
+
+const MEDIA_OUTLETS: MediaOutlet[] = [
+  { name: "Forbes", url: "https://www.forbes.com.mx", fg: "#ffffff", font: "serif", weight: "black", size: "lg" },
+  { name: "EXPANSIÓN", url: "https://expansion.mx", bg: "#e30613", fg: "#ffffff", weight: "black", size: "lg" },
+  { name: "Rolling Stone", url: "https://www.rollingstone.com", fg: "#e30613", font: "serif", weight: "black", italic: true, size: "md" },
+  { name: "msn", url: "https://www.msn.com/es-mx", fg: "#ffffff", weight: "bold", size: "lg" },
+  { name: "TELEMUNDO", url: "https://www.telemundo.com", fg: "#ffffff", weight: "black", size: "md" },
+  { name: "UNIVISION", url: "https://www.univision.com", fg: "#ffffff", weight: "black", size: "lg" },
+  { name: "Newsweek", url: "https://newsweekespanol.com", fg: "#e30613", font: "serif", weight: "black", italic: true, size: "md" },
+  { name: "Chicago Tribune", url: "https://www.chicagotribune.com", fg: "#ffffff", font: "serif", weight: "bold", size: "md" },
+  { name: "tv azteca", url: "https://www.tvazteca.com", fg: "#ffffff", weight: "bold", size: "md" },
+  { name: "CARACOL RADIO", url: "https://caracol.com.co", fg: "#ffffff", weight: "black", size: "sm" },
+  { name: "Televisa", url: "https://www.televisa.com", fg: "#ffffff", weight: "bold", size: "md" },
+  { name: "W RADIO", url: "https://wradio.com.mx", fg: "#e30613", weight: "black", size: "md" },
+  { name: "SDP noticias", url: "https://www.sdpnoticias.com", fg: "#ffffff", weight: "bold", size: "sm" },
+  { name: "Semana", url: "https://www.semana.com", fg: "#e30613", font: "serif", weight: "black", italic: true, size: "md" },
+  { name: "EL UNIVERSAL", url: "https://www.eluniversal.com.mx", fg: "#ffffff", font: "serif", weight: "black", size: "md" },
+  { name: "MUNDO EJECUTIVO", url: "https://mundoejecutivo.com.mx", fg: "#ffffff", weight: "black", size: "sm" },
+  { name: "Quién", url: "https://www.quien.com", fg: "#ffffff", font: "serif", weight: "black", italic: true, size: "md" },
+  { name: "Canal 13", url: "https://www.albavision.tv", fg: "#16a34a", weight: "black", size: "md" },
+  { name: "Reporte Indigo", url: "https://www.reporteindigo.com", fg: "#ffffff", weight: "bold", size: "sm" },
+  { name: "MILENIO", url: "https://www.milenio.com", fg: "#ffffff", font: "serif", weight: "black", size: "md" },
+  { name: "La-Lista", url: "https://la-lista.com", fg: "#ffffff", weight: "black", size: "sm" },
+  { name: "Quiero", url: "https://www.quiero.tv", fg: "#ec4899", weight: "bold", size: "sm" },
+  { name: "LA NACION", url: "https://www.lanacion.com.ar", fg: "#ffffff", font: "serif", weight: "black", size: "md" },
+  { name: "ME", url: "https://www.mujerejecutiva.com.mx", bg: "#e30613", fg: "#ffffff", weight: "black", size: "sm" },
+  { name: "EXCELSIOR", url: "https://www.excelsior.com.mx", fg: "#ffffff", weight: "black", size: "md" },
+  { name: "EL HERALDO DE MÉXICO", url: "https://heraldodemexico.com.mx", fg: "#ffffff", font: "serif", weight: "black", size: "sm" },
+  { name: "IMAGEN", url: "https://www.imagentv.com", fg: "#ffffff", weight: "bold", size: "sm" },
+  { name: "El Sol de México", url: "https://www.elsoldemexico.com.mx", fg: "#ffffff", font: "serif", weight: "black", italic: true, size: "sm" },
+  { name: "TELEDIARIO", url: "https://www.telediario.mx", fg: "#ffffff", weight: "black", size: "md" },
+  { name: "EL ECONOMISTA", url: "https://www.eleconomista.com.mx", fg: "#ffffff", font: "serif", weight: "black", size: "md" },
+  { name: "CRÓNICA", url: "https://www.cronica.com.mx", fg: "#ffffff", font: "serif", weight: "black", size: "sm" },
+  { name: "Diario Las Américas", url: "https://www.diariolasamericas.com", fg: "#ffffff", font: "serif", weight: "bold", italic: true, size: "sm" },
+  { name: "ddmx", url: "https://www.diariodemexico.com", fg: "#ffffff", weight: "black", size: "sm" },
+  { name: "Contra Réplica", url: "https://www.contrareplica.mx", fg: "#e30613", font: "serif", weight: "black", size: "sm" },
+  { name: "EL OCCIDENTAL", url: "https://www.eloccidental.com.mx", fg: "#ffffff", weight: "black", size: "md" },
+  { name: "La Jornada", url: "https://www.jornada.com.mx", fg: "#e30613", font: "serif", weight: "black", italic: true, size: "sm" },
+  { name: "¡HOLA!", url: "https://www.hola.com/mx", fg: "#e30613", weight: "black", size: "md" },
+  { name: "diario Basta!", url: "https://www.basta.com.mx", fg: "#3b82f6", weight: "black", italic: true, size: "sm" },
+  { name: "yahoo! news", url: "https://es-us.noticias.yahoo.com", fg: "#7c3aed", weight: "black", italic: true, size: "md" },
+  { name: "ESPACIO TELEVISION", url: "https://espaciotv.com", fg: "#ffffff", weight: "bold", size: "sm" },
+  { name: "Referéndum", url: "https://referendum.mx", fg: "#ffffff", weight: "bold", italic: true, size: "sm" },
+  { name: "Radio Fórmula.mx", url: "https://www.radioformula.com.mx", fg: "#ffffff", weight: "bold", size: "sm" },
+  { name: "Google News", url: "https://news.google.com", fg: "#ffffff", weight: "bold", size: "sm" },
+  { name: "SINERGIA EMPRESARIAL", url: "https://sinergiaempresarial.mx", fg: "#22d3ee", weight: "black", size: "sm" },
+  { name: "DINERO & NEGOCIOS", url: "https://dineroynegocios.tv", fg: "#ffffff", weight: "black", size: "sm" },
 ];
 
 const PILLARS = [
