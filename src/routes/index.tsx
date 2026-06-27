@@ -2,7 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import {
   Mail, Globe, Radio, ShieldAlert, Sparkles, Code2, Search,
   Gauge, Palette, Brain, Workflow, Share2, Megaphone, BarChart3,
-  ShoppingCart, BookOpen, Compass, Users, Building2, Newspaper,
+  ShoppingCart, BookOpen, Compass, Users, Building2,
   Mic, Crown, Landmark, FileText, PackageCheck, Network, ArrowRight,
 } from "lucide-react";
 import { Header } from "@/components/site/Header";
@@ -11,8 +11,6 @@ import { FloatingContact } from "@/components/site/FloatingContact";
 import { ContactForm } from "@/components/site/ContactForm";
 import fzPortraitHero from "@/assets/fz-portrait-hero.png.asset.json";
 import fzPortraitAbout from "@/assets/fz-portrait-about.png.asset.json";
-import fzMedios1 from "@/assets/fz-medios-1.png.asset.json";
-import fzMedios2 from "@/assets/fz-medios-2.png.asset.json";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -74,10 +72,63 @@ export const Route = createFileRoute("/")({
   component: Home,
 });
 
-const MEDIA_LOGOS = [
-  "Univisión", "Newsweek", "Yahoo", "Grupo Radio Fórmula", "Telediario",
-  "Canal 13", "Grupo Reforma", "Periódico Mural", "Multimedios",
-  "Talent Land", "InstaFest", "Innovation Fest", "AEM", "Expo Guadalajara",
+type MediaOutlet = {
+  name: string;
+  url: string;
+  bg?: string;
+  fg?: string;
+  font?: "serif" | "sans" | "display";
+  weight?: "normal" | "bold" | "black";
+  italic?: boolean;
+  size?: "sm" | "md" | "lg";
+};
+
+const MEDIA_OUTLETS: MediaOutlet[] = [
+  { name: "Forbes", url: "https://www.forbes.com.mx", fg: "#ffffff", font: "serif", weight: "black", size: "lg" },
+  { name: "EXPANSIÓN", url: "https://expansion.mx", bg: "#e30613", fg: "#ffffff", weight: "black", size: "lg" },
+  { name: "Rolling Stone", url: "https://www.rollingstone.com", fg: "#e30613", font: "serif", weight: "black", italic: true, size: "md" },
+  { name: "msn", url: "https://www.msn.com/es-mx", fg: "#ffffff", weight: "bold", size: "lg" },
+  { name: "TELEMUNDO", url: "https://www.telemundo.com", fg: "#ffffff", weight: "black", size: "md" },
+  { name: "UNIVISION", url: "https://www.univision.com", fg: "#ffffff", weight: "black", size: "lg" },
+  { name: "Newsweek", url: "https://newsweekespanol.com", fg: "#e30613", font: "serif", weight: "black", italic: true, size: "md" },
+  { name: "Chicago Tribune", url: "https://www.chicagotribune.com", fg: "#ffffff", font: "serif", weight: "bold", size: "md" },
+  { name: "tv azteca", url: "https://www.tvazteca.com", fg: "#ffffff", weight: "bold", size: "md" },
+  { name: "CARACOL RADIO", url: "https://caracol.com.co", fg: "#ffffff", weight: "black", size: "sm" },
+  { name: "Televisa", url: "https://www.televisa.com", fg: "#ffffff", weight: "bold", size: "md" },
+  { name: "W RADIO", url: "https://wradio.com.mx", fg: "#e30613", weight: "black", size: "md" },
+  { name: "SDP noticias", url: "https://www.sdpnoticias.com", fg: "#ffffff", weight: "bold", size: "sm" },
+  { name: "Semana", url: "https://www.semana.com", fg: "#e30613", font: "serif", weight: "black", italic: true, size: "md" },
+  { name: "EL UNIVERSAL", url: "https://www.eluniversal.com.mx", fg: "#ffffff", font: "serif", weight: "black", size: "md" },
+  { name: "MUNDO EJECUTIVO", url: "https://mundoejecutivo.com.mx", fg: "#ffffff", weight: "black", size: "sm" },
+  { name: "Quién", url: "https://www.quien.com", fg: "#ffffff", font: "serif", weight: "black", italic: true, size: "md" },
+  { name: "Canal 13", url: "https://www.albavision.tv", fg: "#16a34a", weight: "black", size: "md" },
+  { name: "Reporte Indigo", url: "https://www.reporteindigo.com", fg: "#ffffff", weight: "bold", size: "sm" },
+  { name: "MILENIO", url: "https://www.milenio.com", fg: "#ffffff", font: "serif", weight: "black", size: "md" },
+  { name: "La-Lista", url: "https://la-lista.com", fg: "#ffffff", weight: "black", size: "sm" },
+  { name: "Quiero", url: "https://www.quiero.tv", fg: "#ec4899", weight: "bold", size: "sm" },
+  { name: "LA NACION", url: "https://www.lanacion.com.ar", fg: "#ffffff", font: "serif", weight: "black", size: "md" },
+  { name: "ME", url: "https://www.mujerejecutiva.com.mx", bg: "#e30613", fg: "#ffffff", weight: "black", size: "sm" },
+  { name: "EXCELSIOR", url: "https://www.excelsior.com.mx", fg: "#ffffff", weight: "black", size: "md" },
+  { name: "EL HERALDO DE MÉXICO", url: "https://heraldodemexico.com.mx", fg: "#ffffff", font: "serif", weight: "black", size: "sm" },
+  { name: "IMAGEN", url: "https://www.imagentv.com", fg: "#ffffff", weight: "bold", size: "sm" },
+  { name: "El Sol de México", url: "https://www.elsoldemexico.com.mx", fg: "#ffffff", font: "serif", weight: "black", italic: true, size: "sm" },
+  { name: "TELEDIARIO", url: "https://www.telediario.mx", fg: "#ffffff", weight: "black", size: "md" },
+  { name: "EL ECONOMISTA", url: "https://www.eleconomista.com.mx", fg: "#ffffff", font: "serif", weight: "black", size: "md" },
+  { name: "CRÓNICA", url: "https://www.cronica.com.mx", fg: "#ffffff", font: "serif", weight: "black", size: "sm" },
+  { name: "Diario Las Américas", url: "https://www.diariolasamericas.com", fg: "#ffffff", font: "serif", weight: "bold", italic: true, size: "sm" },
+  { name: "ddmx", url: "https://www.diariodemexico.com", fg: "#ffffff", weight: "black", size: "sm" },
+  { name: "Contra Réplica", url: "https://www.contrareplica.mx", fg: "#e30613", font: "serif", weight: "black", size: "sm" },
+  { name: "EL OCCIDENTAL", url: "https://www.eloccidental.com.mx", fg: "#ffffff", weight: "black", size: "md" },
+  { name: "La Jornada", url: "https://www.jornada.com.mx", fg: "#e30613", font: "serif", weight: "black", italic: true, size: "sm" },
+  { name: "¡HOLA!", url: "https://www.hola.com/mx", fg: "#e30613", weight: "black", size: "md" },
+  { name: "diario Basta!", url: "https://www.basta.com.mx", fg: "#3b82f6", weight: "black", italic: true, size: "sm" },
+  { name: "yahoo! news", url: "https://es-us.noticias.yahoo.com", fg: "#7c3aed", weight: "black", italic: true, size: "md" },
+  { name: "ESPACIO TELEVISION", url: "https://espaciotv.com", fg: "#ffffff", weight: "bold", size: "sm" },
+  { name: "Referéndum", url: "https://referendum.mx", fg: "#ffffff", weight: "bold", italic: true, size: "sm" },
+  { name: "Radio Fórmula.mx", url: "https://www.radioformula.com.mx", fg: "#ffffff", weight: "bold", size: "sm" },
+  { name: "Google News", url: "https://news.google.com", fg: "#ffffff", weight: "bold", size: "sm" },
+  { name: "SINERGIA EMPRESARIAL", url: "https://sinergiaempresarial.mx", fg: "#22d3ee", weight: "black", size: "sm" },
+  { name: "DINERO & NEGOCIOS", url: "https://dineroynegocios.tv", fg: "#ffffff", weight: "black", size: "sm" },
 ];
 
 const PILLARS = [
@@ -175,7 +226,7 @@ function Home() {
           <div className="grid lg:grid-cols-[1.05fr_1fr] gap-10 lg:gap-16 items-center">
             {/* TEXT */}
             <div className="max-w-2xl fade-in-up order-2 lg:order-1 min-w-0">
-              <SectionLabel>Comunicación Integral · Américas</SectionLabel>
+              <SectionLabel>Comunicación Integral</SectionLabel>
               <p className="text-muted-foreground text-sm mb-1 tracking-wide">Hola, soy</p>
               <p className="font-display text-2xl text-foreground mb-3">Fernando Zea</p>
               <h2 className="font-display text-4xl sm:text-5xl lg:text-6xl leading-[1.05] tracking-tight">
@@ -196,7 +247,7 @@ function Home() {
                 </a>
               </div>
               <div className="mt-10 grid grid-cols-3 gap-3 max-w-md">
-                {[["+20","Años de trayectoria"],["+10","Países en América"],["350+","Emisiones en vivo"]].map(([n,l]) => (
+                {[["3","Medios de comunicación fundados"],["12","Años de experiencia"],["+50","Medios aliados en América"]].map(([n,l]) => (
                   <div key={l} className="bg-card/60 border border-border rounded-md px-3 py-3 backdrop-blur">
                     <div className="font-display text-2xl text-gold">{n}</div>
                     <p className="text-[10px] uppercase tracking-widest text-muted-foreground mt-1 leading-tight">{l}</p>
@@ -240,7 +291,7 @@ function Home() {
         <div className="relative z-10 border-t border-border/50 bg-background/80 backdrop-blur">
           <div className="container-px mx-auto max-w-7xl py-6">
             <p className="text-[10px] uppercase tracking-[0.3em] text-muted-foreground mb-4">
-              Presencia y cobertura en medios nacionales e internacionales:
+              Alcance en medios nacionales e internacionales:
             </p>
             <div className="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-8 gap-3 text-sm text-muted-foreground/90">
               {[
@@ -490,21 +541,41 @@ function Home() {
             México y el continente americano. Cuando los medios necesitan una voz especializada en
             comunicación corporativa, negocios y relaciones públicas, nos buscan a nosotros.
           </p>
-          <div className="mt-12 space-y-4">
-            <div className="bg-card border border-border rounded-md p-6 lg:p-8">
-              <img src={fzMedios1.url} alt="Logos de medios donde ha aparecido Fernando Zea — parte 1" className="w-full h-auto object-contain" loading="lazy" />
+          <div className="mt-12 bg-gradient-to-b from-card/60 to-background border border-border rounded-lg p-5 sm:p-8 lg:p-10">
+            <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-3 sm:gap-4">
+              {MEDIA_OUTLETS.map((o) => {
+                const sizeCls =
+                  o.size === "lg" ? "text-2xl sm:text-3xl" :
+                  o.size === "md" ? "text-lg sm:text-xl" :
+                  "text-sm sm:text-base";
+                const fontCls =
+                  o.font === "serif" ? "font-serif" :
+                  o.font === "display" ? "font-display" :
+                  "font-sans";
+                const weightCls =
+                  o.weight === "black" ? "font-black" :
+                  o.weight === "bold" ? "font-bold" :
+                  "font-normal";
+                return (
+                  <a
+                    key={o.name}
+                    href={o.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    title={o.name}
+                    className="group relative flex items-center justify-center min-h-[80px] sm:min-h-[96px] px-3 py-4 rounded-md border border-border/60 bg-black/60 hover:border-gold/50 hover:bg-black/80 transition-all hover:-translate-y-0.5"
+                    style={o.bg ? { backgroundColor: o.bg } : undefined}
+                  >
+                    <span
+                      className={`${sizeCls} ${fontCls} ${weightCls} ${o.italic ? "italic" : ""} text-center leading-none tracking-tight`}
+                      style={{ color: o.fg ?? "#ffffff" }}
+                    >
+                      {o.name}
+                    </span>
+                  </a>
+                );
+              })}
             </div>
-            <div className="bg-card border border-border rounded-md p-6 lg:p-8">
-              <img src={fzMedios2.url} alt="Logos de medios donde ha aparecido Fernando Zea — parte 2" className="w-full h-auto object-contain" loading="lazy" />
-            </div>
-          </div>
-          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3 mt-6">
-            {MEDIA_LOGOS.map((m) => (
-              <div key={m} className="bg-card border border-border p-4 rounded-md text-center hover:border-gold/40 transition">
-                <Newspaper className="h-4 w-4 text-gold/60 mx-auto mb-1.5" />
-                <span className="text-xs text-muted-foreground">{m}</span>
-              </div>
-            ))}
           </div>
           <p className="mt-8 text-sm text-muted-foreground italic">
             Apariciones como fuente especializada, conductor, entrevistado y analista en comunicación,
