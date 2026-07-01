@@ -1,5 +1,7 @@
 import { Mail } from "lucide-react";
+import { Link } from "@tanstack/react-router";
 import fzLogo from "@/assets/fz-logo.png.asset.json";
+
 
 export function Footer() {
   return (
@@ -33,13 +35,13 @@ export function Footer() {
           <div>
             <h3 className="font-display text-base mb-3 text-gold">Navegación</h3>
             <ul className="space-y-2 text-sm text-muted-foreground">
-              <li><a href="#la-agencia" className="hover:text-gold">La Agencia</a></li>
-              <li><a href="#comunicacion-pr" className="hover:text-gold">Comunicación & PR</a></li>
-              <li><a href="#marketing-tecnologia" className="hover:text-gold">Marketing & Tecnología</a></li>
-              <li><a href="#medios" className="hover:text-gold">Presencia en Medios</a></li>
-              <li><a href="#ecosistema" className="hover:text-gold">Ecosistema Editorial</a></li>
-              <li><a href="#alianzas" className="hover:text-gold">Alianzas</a></li>
-              <li><a href="#contacto" className="hover:text-gold">Contacto</a></li>
+              <li><Link to="/agencia" className="hover:text-gold">La Agencia</Link></li>
+              <li><Link to="/servicios/comunicacion-pr" className="hover:text-gold">Comunicación & PR</Link></li>
+              <li><Link to="/servicios/marketing-digital" className="hover:text-gold">Marketing Digital</Link></li>
+              <li><Link to="/medios" className="hover:text-gold">Presencia en Medios</Link></li>
+              <li><Link to="/ecosistema" className="hover:text-gold">Ecosistema Editorial</Link></li>
+              <li><Link to="/alianzas" className="hover:text-gold">Alianzas</Link></li>
+              <li><Link to="/contacto" className="hover:text-gold">Contacto</Link></li>
             </ul>
           </div>
           <div>

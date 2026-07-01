@@ -1,5 +1,7 @@
 import { useState } from "react";
+import { Link } from "@tanstack/react-router";
 import { Mail, MessageCircle, X } from "lucide-react";
+
 
 export function FloatingContact() {
   const [open, setOpen] = useState(false);
@@ -19,13 +21,13 @@ export function FloatingContact() {
           >
             <Mail className="h-4 w-4" /> Escribirnos
           </a>
-          <a
-            href="#contacto"
+          <Link
+            to="/contacto"
             onClick={() => setOpen(false)}
             className="flex items-center gap-2 text-sm text-foreground hover:text-gold py-2"
           >
             <MessageCircle className="h-4 w-4" /> Llenar formulario
-          </a>
+          </Link>
           <p className="mt-3 text-[11px] text-muted-foreground break-all">
             contacto@fernandozea.com
           </p>
