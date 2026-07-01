@@ -167,6 +167,68 @@ function Home() {
         </div>
       </section>
 
+      {/* SERVICIOS RESUMIDOS */}
+      <section className="py-24 lg:py-32">
+        <div className="container-px mx-auto max-w-7xl">
+          <div className="grid lg:grid-cols-[1.35fr_1fr] gap-10 lg:gap-16 items-center">
+            <div className="order-2 lg:order-1">
+              <SectionLabel>Servicios</SectionLabel>
+              <h2 className="font-display text-3xl lg:text-4xl leading-tight">
+                Estrategias que comunican, protegen y crecen
+              </h2>
+              <p className="mt-5 text-muted-foreground leading-relaxed">
+                Un portafolio enfocado en cuatro áreas clave para posicionar marcas, líderes y empresas en todo el continente.
+              </p>
+              <div className="mt-8 grid sm:grid-cols-2 gap-5">
+                <Link to="/servicios/comunicacion-pr" className="group flex items-start gap-4 p-4 rounded-md bg-card border border-border hover:border-gold/40 transition-all">
+                  <div className="p-2 rounded bg-gold/10 shrink-0">
+                    <Megaphone className="h-5 w-5 text-gold" />
+                  </div>
+                  <div>
+                    <h3 className="font-display text-base mb-1">Comunicación &amp; PR</h3>
+                    <p className="text-sm text-muted-foreground">Relaciones públicas y posicionamiento en medios.</p>
+                  </div>
+                </Link>
+                <Link to="/servicios/comunicacion-pr" className="group flex items-start gap-4 p-4 rounded-md bg-card border border-border hover:border-gold/40 transition-all">
+                  <div className="p-2 rounded bg-gold/10 shrink-0">
+                    <ShieldAlert className="h-5 w-5 text-gold" />
+                  </div>
+                  <div>
+                    <h3 className="font-display text-base mb-1">Manejo de Crisis</h3>
+                    <p className="text-sm text-muted-foreground">Contención mediática y recuperación de imagen.</p>
+                  </div>
+                </Link>
+                <Link to="/servicios/marketing-digital" className="group flex items-start gap-4 p-4 rounded-md bg-card border border-border hover:border-gold/40 transition-all">
+                  <div className="p-2 rounded bg-gold/10 shrink-0">
+                    <Code2 className="h-5 w-5 text-gold" />
+                  </div>
+                  <div>
+                    <h3 className="font-display text-base mb-1">Web &amp; Digital</h3>
+                    <p className="text-sm text-muted-foreground">Desarrollo web, SEO, publicidad y analítica.</p>
+                  </div>
+                </Link>
+                <Link to="/servicios/marketing-digital" className="group flex items-start gap-4 p-4 rounded-md bg-card border border-border hover:border-gold/40 transition-all">
+                  <div className="p-2 rounded bg-gold/10 shrink-0">
+                    <Brain className="h-5 w-5 text-gold" />
+                  </div>
+                  <div>
+                    <h3 className="font-display text-base mb-1">IA Aplicada</h3>
+                    <p className="text-sm text-muted-foreground">Inteligencia artificial para marketing y automatización.</p>
+                  </div>
+                </Link>
+              </div>
+              <Link to="/servicios/comunicacion-pr" className="inline-flex items-center gap-2 mt-8 text-gold font-medium hover:gap-3 transition-all">
+                Ver todos los servicios <ArrowRight className="h-4 w-4" />
+              </Link>
+            </div>
+            <div className="order-1 lg:order-2 relative aspect-[3/4] max-w-sm mx-auto lg:max-w-none w-full rounded-md overflow-hidden border border-border shadow-elevated bg-gradient-to-br from-card to-background">
+              <img src={servicesPreview.url} alt="Vista previa de servicios de comunicación y marketing digital" className="absolute inset-0 w-full h-full object-cover" loading="lazy" />
+              <div className="absolute inset-0 bg-gradient-to-t from-background via-background/20 to-transparent" />
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* CTA */}
       <section className="pb-24 lg:pb-32">
         <div className="container-px mx-auto max-w-7xl">
