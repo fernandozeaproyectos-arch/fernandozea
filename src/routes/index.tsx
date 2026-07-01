@@ -2,6 +2,7 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { Mail, ArrowRight, Globe, Radio, ShieldAlert, Sparkles, Code2, Brain } from "lucide-react";
 import { PageShell, SectionLabel } from "@/components/site/PageShell";
 import fzPortraitHero from "@/assets/fz-portrait-hero.png.asset.json";
+import fzPortraitAbout from "@/assets/fz-portrait-about.png.asset.json";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -134,6 +135,33 @@ function Home() {
                 </span>
               </Link>
             ))}
+          </div>
+        </div>
+      </section>
+
+      {/* BREVE SOBRE FERNANDO */}
+      <section className="py-24 lg:py-32 bg-card/30 border-y border-border">
+        <div className="container-px mx-auto max-w-7xl">
+          <div className="grid lg:grid-cols-[1fr_1.35fr] gap-10 lg:gap-16 items-center">
+            <div className="relative aspect-[3/4] max-w-sm mx-auto lg:max-w-none w-full rounded-md overflow-hidden border border-border shadow-elevated bg-gradient-to-br from-card to-background">
+              <img src={fzPortraitAbout.url} alt="Fernando Zea" className="absolute inset-0 w-full h-full object-cover" loading="lazy" />
+              <div className="absolute inset-0 bg-gradient-to-t from-background via-background/20 to-transparent" />
+            </div>
+            <div>
+              <SectionLabel>Sobre Fernando</SectionLabel>
+              <h2 className="font-display text-3xl lg:text-4xl leading-tight">
+                Estratega de comunicación con red en toda América
+              </h2>
+              <p className="mt-5 text-muted-foreground leading-relaxed">
+                Fernando Zea es ingeniero, agente de negocios y estratega de comunicación con más de una década de experiencia en medios, corporativo y marketing digital. Ha colaborado con marcas, líderes y organizaciones en México, Estados Unidos y Latinoamérica.
+              </p>
+              <p className="mt-4 text-muted-foreground leading-relaxed">
+                Su trabajo combina relaciones públicas, acceso a medios, manejo de crisis y tecnología avanzada para construir autoridad y resultados medibles.
+              </p>
+              <Link to="/agencia" className="inline-flex items-center gap-2 mt-6 text-gold font-medium hover:gap-3 transition-all">
+                Conoce la trayectoria <ArrowRight className="h-4 w-4" />
+              </Link>
+            </div>
           </div>
         </div>
       </section>
