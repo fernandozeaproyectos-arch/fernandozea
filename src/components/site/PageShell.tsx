@@ -1,0 +1,24 @@
+import type { ReactNode } from "react";
+import { Header } from "./Header";
+import { Footer } from "./Footer";
+import { FloatingContact } from "./FloatingContact";
+
+export function PageShell({ children }: { children: ReactNode }) {
+  return (
+    <div className="min-h-screen bg-background text-foreground">
+      <Header />
+      <FloatingContact />
+      <main className="pt-24">{children}</main>
+      <Footer />
+    </div>
+  );
+}
+
+export function SectionLabel({ children }: { children: ReactNode }) {
+  return (
+    <div className="inline-flex items-center gap-3 mb-6">
+      <span className="h-px w-10 bg-gold" />
+      <span className="text-xs uppercase tracking-[0.25em] text-gold">{children}</span>
+    </div>
+  );
+}
