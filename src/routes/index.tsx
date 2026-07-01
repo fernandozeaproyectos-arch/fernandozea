@@ -173,7 +173,7 @@ function Home() {
       {/* SERVICIOS RESUMIDOS */}
       <section className="py-24 lg:py-32">
         <div className="container-px mx-auto max-w-7xl">
-          <SectionLabel className="mb-4">Servicios</SectionLabel>
+          <SectionLabel>Servicios</SectionLabel>
           <h2 className="font-display text-3xl lg:text-4xl leading-tight max-w-2xl">
             Estrategias que comunican, protegen y crecen
           </h2>
