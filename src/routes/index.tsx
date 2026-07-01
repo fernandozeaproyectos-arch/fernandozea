@@ -2,6 +2,7 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { Mail, ArrowRight, Globe, Radio, ShieldAlert, Sparkles, Code2, Brain } from "lucide-react";
 import { PageShell, SectionLabel } from "@/components/site/PageShell";
 import fzPortraitHero from "@/assets/fz-portrait-hero.png.asset.json";
+import fzPortraitAbout from "@/assets/fz-portrait-about.png.asset.json";
 
 export const Route = createFileRoute("/")({
   head: () => ({
