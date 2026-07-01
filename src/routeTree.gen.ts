@@ -9,38 +9,169 @@
 // Additionally, you should also exclude this file from your linter and/or formatter to prevent it from being checked or modified.
 
 import { Route as rootRouteImport } from './routes/__root'
+import { Route as MediosRouteImport } from './routes/medios'
+import { Route as EcosistemaRouteImport } from './routes/ecosistema'
+import { Route as ContactoRouteImport } from './routes/contacto'
+import { Route as AlianzasRouteImport } from './routes/alianzas'
+import { Route as AgenciaRouteImport } from './routes/agencia'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as ServiciosMarketingDigitalRouteImport } from './routes/servicios.marketing-digital'
+import { Route as ServiciosComunicacionPrRouteImport } from './routes/servicios.comunicacion-pr'
 
+const MediosRoute = MediosRouteImport.update({
+  id: '/medios',
+  path: '/medios',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const EcosistemaRoute = EcosistemaRouteImport.update({
+  id: '/ecosistema',
+  path: '/ecosistema',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ContactoRoute = ContactoRouteImport.update({
+  id: '/contacto',
+  path: '/contacto',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AlianzasRoute = AlianzasRouteImport.update({
+  id: '/alianzas',
+  path: '/alianzas',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AgenciaRoute = AgenciaRouteImport.update({
+  id: '/agencia',
+  path: '/agencia',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ServiciosMarketingDigitalRoute =
+  ServiciosMarketingDigitalRouteImport.update({
+    id: '/servicios/marketing-digital',
+    path: '/servicios/marketing-digital',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ServiciosComunicacionPrRoute = ServiciosComunicacionPrRouteImport.update({
+  id: '/servicios/comunicacion-pr',
+  path: '/servicios/comunicacion-pr',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/agencia': typeof AgenciaRoute
+  '/alianzas': typeof AlianzasRoute
+  '/contacto': typeof ContactoRoute
+  '/ecosistema': typeof EcosistemaRoute
+  '/medios': typeof MediosRoute
+  '/servicios/comunicacion-pr': typeof ServiciosComunicacionPrRoute
+  '/servicios/marketing-digital': typeof ServiciosMarketingDigitalRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/agencia': typeof AgenciaRoute
+  '/alianzas': typeof AlianzasRoute
+  '/contacto': typeof ContactoRoute
+  '/ecosistema': typeof EcosistemaRoute
+  '/medios': typeof MediosRoute
+  '/servicios/comunicacion-pr': typeof ServiciosComunicacionPrRoute
+  '/servicios/marketing-digital': typeof ServiciosMarketingDigitalRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/agencia': typeof AgenciaRoute
+  '/alianzas': typeof AlianzasRoute
+  '/contacto': typeof ContactoRoute
+  '/ecosistema': typeof EcosistemaRoute
+  '/medios': typeof MediosRoute
+  '/servicios/comunicacion-pr': typeof ServiciosComunicacionPrRoute
+  '/servicios/marketing-digital': typeof ServiciosMarketingDigitalRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/'
+  fullPaths:
+    | '/'
+    | '/agencia'
+    | '/alianzas'
+    | '/contacto'
+    | '/ecosistema'
+    | '/medios'
+    | '/servicios/comunicacion-pr'
+    | '/servicios/marketing-digital'
   fileRoutesByTo: FileRoutesByTo
-  to: '/'
-  id: '__root__' | '/'
+  to:
+    | '/'
+    | '/agencia'
+    | '/alianzas'
+    | '/contacto'
+    | '/ecosistema'
+    | '/medios'
+    | '/servicios/comunicacion-pr'
+    | '/servicios/marketing-digital'
+  id:
+    | '__root__'
+    | '/'
+    | '/agencia'
+    | '/alianzas'
+    | '/contacto'
+    | '/ecosistema'
+    | '/medios'
+    | '/servicios/comunicacion-pr'
+    | '/servicios/marketing-digital'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  AgenciaRoute: typeof AgenciaRoute
+  AlianzasRoute: typeof AlianzasRoute
+  ContactoRoute: typeof ContactoRoute
+  EcosistemaRoute: typeof EcosistemaRoute
+  MediosRoute: typeof MediosRoute
+  ServiciosComunicacionPrRoute: typeof ServiciosComunicacionPrRoute
+  ServiciosMarketingDigitalRoute: typeof ServiciosMarketingDigitalRoute
 }
 
 declare module '@tanstack/react-router' {
   interface FileRoutesByPath {
+    '/medios': {
+      id: '/medios'
+      path: '/medios'
+      fullPath: '/medios'
+      preLoaderRoute: typeof MediosRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/ecosistema': {
+      id: '/ecosistema'
+      path: '/ecosistema'
+      fullPath: '/ecosistema'
+      preLoaderRoute: typeof EcosistemaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/contacto': {
+      id: '/contacto'
+      path: '/contacto'
+      fullPath: '/contacto'
+      preLoaderRoute: typeof ContactoRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/alianzas': {
+      id: '/alianzas'
+      path: '/alianzas'
+      fullPath: '/alianzas'
+      preLoaderRoute: typeof AlianzasRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/agencia': {
+      id: '/agencia'
+      path: '/agencia'
+      fullPath: '/agencia'
+      preLoaderRoute: typeof AgenciaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/': {
       id: '/'
       path: '/'
@@ -48,11 +179,32 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/servicios/marketing-digital': {
+      id: '/servicios/marketing-digital'
+      path: '/servicios/marketing-digital'
+      fullPath: '/servicios/marketing-digital'
+      preLoaderRoute: typeof ServiciosMarketingDigitalRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/servicios/comunicacion-pr': {
+      id: '/servicios/comunicacion-pr'
+      path: '/servicios/comunicacion-pr'
+      fullPath: '/servicios/comunicacion-pr'
+      preLoaderRoute: typeof ServiciosComunicacionPrRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  AgenciaRoute: AgenciaRoute,
+  AlianzasRoute: AlianzasRoute,
+  ContactoRoute: ContactoRoute,
+  EcosistemaRoute: EcosistemaRoute,
+  MediosRoute: MediosRoute,
+  ServiciosComunicacionPrRoute: ServiciosComunicacionPrRoute,
+  ServiciosMarketingDigitalRoute: ServiciosMarketingDigitalRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
