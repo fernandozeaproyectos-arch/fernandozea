@@ -58,7 +58,9 @@ function Medios() {
 
       <section className="py-24 lg:py-32 bg-card/30 border-y border-border">
         <div className="container-px mx-auto max-w-7xl">
-          <SectionLabel>Casos destacados</SectionLabel>
+          <div className="flex justify-center">
+            <SectionLabel textClassName="text-sm">Casos destacados</SectionLabel>
+          </div>
           <Carousel opts={{ loop: true }} className="mt-8 mx-auto max-w-4xl">
             <CarouselContent>
               {casos.map((caso) => (
