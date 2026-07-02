@@ -58,24 +58,29 @@ function Medios() {
 
       <section className="py-24 lg:py-32 bg-card/30 border-y border-border">
         <div className="container-px mx-auto max-w-7xl">
-          <SectionLabel>Caso destacado</SectionLabel>
-          <div className="mt-8 bg-card border border-gold/30 p-8 rounded-md">
-            <h2 className="font-display text-2xl mb-4">Dirección de Comunicación Corporativa · Celion International</h2>
-            <p className="text-muted-foreground leading-relaxed">
-              Diseño y ejecución de la estrategia integral de comunicación corporativa para Celion International,
-              con operaciones en México, Estados Unidos y Colombia. Transmisión de la visión del fundador,
-              conducción de eventos internacionales, documentación corporativa oficial, comunicación con sector
-              público, campañas con influencers y supervisión de cumplimiento regulatorio bajo estándares FDA, FTC,
-              Cofepris e Invima.
-            </p>
-            <a href="https://celionworld.com" target="_blank" rel="noopener noreferrer" className="mt-4 inline-flex items-center gap-2 text-gold text-sm hover:underline">
-              celionworld.com <ArrowRight className="h-3 w-3" />
-            </a>
-          </div>
-          <div className="mt-8 flex flex-wrap items-center gap-4">
+          <SectionLabel>Casos destacados</SectionLabel>
+          <Carousel opts={{ loop: true }} className="mt-8 mx-auto max-w-4xl">
+            <CarouselContent>
+              {casos.map((caso) => (
+                <CarouselItem key={caso.title}>
+                  <div className="bg-card border border-gold/30 p-8 lg:p-10 rounded-md h-full">
+                    <h2 className="font-display text-2xl mb-4">{caso.title}</h2>
+                    <p className="text-muted-foreground leading-relaxed">{caso.description}</p>
+                    <a href={caso.url} target="_blank" rel="noopener noreferrer" className="mt-4 inline-flex items-center gap-2 text-gold text-sm hover:underline">
+                      {caso.label} <ArrowRight className="h-3 w-3" />
+                    </a>
+                  </div>
+                </CarouselItem>
+              ))}
+            </CarouselContent>
+            <CarouselPrevious />
+            <CarouselNext />
+          </Carousel>
+          <div className="mt-12 flex flex-wrap items-center gap-4">
             <p className="text-foreground">¿Quieres ser el próximo caso de éxito?</p>
             <Link to="/contacto" className="text-gold hover:underline">Escríbenos →</Link>
           </div>
+
         </div>
       </section>
     </PageShell>
