@@ -14,9 +14,9 @@ export function PageShell({ children }: { children: ReactNode }) {
   );
 }
 
-export function SectionLabel({ children }: { children: ReactNode }) {
+export function SectionLabel({ children, className }: { children: ReactNode; className?: string }) {
   return (
-    <div className="inline-flex items-center gap-3 mb-6">
+    <div className={`inline-flex items-center gap-3 mb-6 ${className || ""}`}>
       <span className="h-px w-10 bg-gold" />
       <span className="text-xs uppercase tracking-[0.25em] text-gold">{children}</span>
     </div>
