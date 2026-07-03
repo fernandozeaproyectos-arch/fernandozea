@@ -47,6 +47,7 @@ export function Header() {
   }, [open]);
 
   return (
+    <>
     <header
       className={`fixed top-0 inset-x-0 z-50 transition-all duration-300 ${
         scrolled ? "bg-background/95 backdrop-blur border-b border-border" : "bg-transparent"
@@ -120,55 +121,56 @@ export function Header() {
         </button>
       </div>
 
-      {open && (
-        <div className="fixed inset-0 z-[60] bg-background overflow-y-auto">
-          <div className="container-px mx-auto max-w-7xl py-6 flex items-center justify-between">
-            <Link to="/" onClick={() => setOpen(false)}>
-              <img src={fzLogo.url} alt="Fernando Zea" className="h-10 w-auto" />
-            </Link>
-            <button onClick={() => setOpen(false)} aria-label="Cerrar menú" className="p-2">
-              <X className="h-6 w-6" />
-            </button>
-          </div>
-          <nav className="container-px mx-auto max-w-7xl mt-8 flex flex-col gap-6 pb-12">
-            {NAV.map((n) =>
-              n.children ? (
-                <div key={n.label} className="flex flex-col gap-3">
-                  <span className="font-display text-3xl text-foreground">{n.label}</span>
-                  <div className="flex flex-col gap-3 pl-4 border-l border-border">
-                    {n.children.map((c) => (
-                      <Link
-                        key={c.to}
-                        to={c.to}
-                        onClick={() => setOpen(false)}
-                        className="text-lg text-muted-foreground hover:text-gold transition-colors"
-                      >
-                        {c.label}
-                      </Link>
-                    ))}
-                  </div>
-                </div>
-              ) : (
-                <Link
-                  key={n.to}
-                  to={n.to}
-                  onClick={() => setOpen(false)}
-                  className="font-display text-3xl text-foreground hover:text-gold transition-colors"
-                >
-                  {n.label}
-                </Link>
-              ),
-            )}
-            <div className="gold-divider my-4" />
-            <a
-              href="mailto:contacto@fernandozea.com"
-              className="inline-flex items-center gap-2 text-gold text-lg"
-            >
-              <Mail className="h-5 w-5" /> contacto@fernandozea.com
-            </a>
-          </nav>
-        </div>
-      )}
     </header>
+    {open && (
+      <div className="fixed inset-0 z-[60] bg-background overflow-y-auto">
+        <div className="container-px mx-auto max-w-7xl py-6 flex items-center justify-between">
+          <Link to="/" onClick={() => setOpen(false)}>
+            <img src={fzLogo.url} alt="Fernando Zea" className="h-10 w-auto" />
+          </Link>
+          <button onClick={() => setOpen(false)} aria-label="Cerrar menú" className="p-2">
+            <X className="h-6 w-6" />
+          </button>
+        </div>
+        <nav className="container-px mx-auto max-w-7xl mt-8 flex flex-col gap-6 pb-12">
+          {NAV.map((n) =>
+            n.children ? (
+              <div key={n.label} className="flex flex-col gap-3">
+                <span className="font-display text-3xl text-foreground">{n.label}</span>
+                <div className="flex flex-col gap-3 pl-4 border-l border-border">
+                  {n.children.map((c) => (
+                    <Link
+                      key={c.to}
+                      to={c.to}
+                      onClick={() => setOpen(false)}
+                      className="text-lg text-muted-foreground hover:text-gold transition-colors"
+                    >
+                      {c.label}
+                    </Link>
+                  ))}
+                </div>
+              </div>
+            ) : (
+              <Link
+                key={n.to}
+                to={n.to}
+                onClick={() => setOpen(false)}
+                className="font-display text-3xl text-foreground hover:text-gold transition-colors"
+              >
+                {n.label}
+              </Link>
+            ),
+          )}
+          <div className="gold-divider my-4" />
+          <a
+            href="mailto:contacto@fernandozea.com"
+            className="inline-flex items-center gap-2 text-gold text-lg"
+          >
+            <Mail className="h-5 w-5" /> contacto@fernandozea.com
+          </a>
+        </nav>
+      </div>
+    )}
+    </>
   );
 }
