@@ -3,8 +3,8 @@ import { Mail, ArrowRight, Globe, Radio, ShieldAlert, Sparkles, Code2, Brain } f
 import { PageShell, SectionLabel } from "@/components/site/PageShell";
 import fzPortraitHero from "@/assets/fz-portrait-hero.png.asset.json";
 import fzPortraitAbout from "@/assets/fz-portrait-about.png.asset.json";
-import imgComunicacionPR from "@/assets/comunicacion-pr.jpg.asset.json";
-import imgManejoCrisis from "@/assets/manejo-crisis.jpg.asset.json";
+import imgComunicacionPR from "@/assets/comunicacion-pr-v2.jpeg.asset.json";
+import imgManejoCrisis from "@/assets/manejo-crisis-v2.jpeg.asset.json";
 import imgWebDigital from "@/assets/web-digital.jpg.asset.json";
 import imgIAAplicada from "@/assets/ia-aplicada.jpg.asset.json";
 
