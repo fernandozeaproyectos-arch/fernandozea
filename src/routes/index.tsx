@@ -6,7 +6,7 @@ import fzPortraitAbout from "@/assets/fz-portrait-about.png.asset.json";
 import imgComunicacionPR from "@/assets/comunicacion-pr-v2.jpeg.asset.json";
 import imgManejoCrisis from "@/assets/manejo-crisis-v2.jpeg.asset.json";
 import imgWebDigital from "@/assets/web-digital.jpg.asset.json";
-import imgIAAplicada from "@/assets/ia-aplicada.jpg.asset.json";
+import imgIAAplicada from "@/assets/ia-aplicada-v2.jpeg.asset.json";
 
 export const Route = createFileRoute("/")({
   head: () => ({
