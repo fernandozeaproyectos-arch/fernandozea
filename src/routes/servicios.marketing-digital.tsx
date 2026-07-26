@@ -46,9 +46,10 @@ function MarketingDigital() {
             Marketing Digital Avanzado, Desarrollo Web e Inteligencia Artificial para Empresas
           </h1>
           <p className="mt-6 text-muted-foreground max-w-3xl leading-relaxed">
-            La comunicación sin tecnología es incompleta. Integramos las herramientas más avanzadas de
-            marketing digital, desarrollo web e inteligencia artificial para que nuestros clientes construyan,
-            distribuyan y escalen su narrativa.
+            Si tu sitio recibe visitas pero no genera conversaciones comerciales, o tu equipo pierde horas
+            en tareas repetitivas, el problema es de sistema, no de esfuerzo. Construimos sitios que
+            convierten, campañas medibles y automatizaciones con IA para fundadores, firmas profesionales
+            y corporativos en expansión hacia México, Estados Unidos y Colombia.
           </p>
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-5 mt-12">
             {TECH_SERVICES.map((s) => (
