@@ -16,19 +16,43 @@ export const Route = createFileRoute("/servicios/marketing-digital")({
   component: MarketingDigital,
 });
 
-const TECH_SERVICES = [
-  { icon: Code2, t: "Desarrollo Web Profesional y Avanzado", d: "Sitios corporativos, landing pages de alto impacto y portales institucionales. Arquitectura escalable, rendimiento optimizado y UX que convierte." },
-  { icon: Search, t: "Posicionamiento Web (SEO)", d: "SEO técnico y de contenido para posicionar en Google: auditorías, keywords, on-page, link building y reportes." },
-  { icon: Gauge, t: "Optimización (CRO y Rendimiento)", d: "Auditorías técnicas (Core Web Vitals), optimización de código, mejora de UX/UI y tests A/B." },
-  { icon: Palette, t: "Diseño Digital y Branding Visual", d: "Identidad visual, logotipos, manuales de marca, presentaciones ejecutivas y activos gráficos de alto impacto." },
-  { icon: Brain, t: "Inteligencia Artificial Aplicada", d: "Generación de contenido asistida por IA, análisis predictivo, chatbots inteligentes y personalización masiva." },
-  { icon: Workflow, t: "Automatización de Marketing", d: "Secuencias de email, nurturing de leads, automatización de redes sociales y CRM inteligente en piloto automático." },
-  { icon: Share2, t: "Gestión de Redes Sociales", d: "Estrategia, producción y gestión en Instagram, LinkedIn, Facebook, TikTok, YouTube y X." },
-  { icon: Megaphone, t: "Publicidad Digital (SEM, Meta, Programática)", d: "Google Ads, Meta Ads, LinkedIn Ads y redes programáticas con optimización continua." },
-  { icon: BarChart3, t: "Analítica Digital y Reportes", d: "GA4, Looker Studio y dashboards personalizados con insights accionables." },
-  { icon: ShoppingCart, t: "E-commerce y Ventas Online", d: "Tiendas en línea, estrategias de conversión y optimización de embudos de venta digital." },
-  { icon: BookOpen, t: "Contenido y Marketing de Atracción", d: "Inbound Marketing: blogs, videos, podcasts e infografías que construyen autoridad." },
-  { icon: Compass, t: "Consultoría en Transformación Digital", d: "Diagnóstico, hoja de ruta, selección de herramientas y formación de equipos." },
+const GROUPS = [
+  {
+    id: "web-seo",
+    label: "Desarrollo Web y SEO",
+    items: [
+      { icon: Code2, t: "Desarrollo Web Profesional y Avanzado", d: "Sitios corporativos, landing pages de alto impacto y portales institucionales. Arquitectura escalable, rendimiento optimizado y UX que convierte." },
+      { icon: Search, t: "Posicionamiento Web (SEO)", d: "SEO técnico y de contenido para posicionar en Google: auditorías, keywords, on-page, link building y reportes." },
+      { icon: Gauge, t: "Optimización (CRO y Rendimiento)", d: "Auditorías técnicas (Core Web Vitals), optimización de código, mejora de UX/UI y tests A/B." },
+      { icon: Palette, t: "Diseño Digital y Branding Visual", d: "Identidad visual, logotipos, manuales de marca, presentaciones ejecutivas y activos gráficos de alto impacto." },
+    ],
+  },
+  {
+    id: "publicidad-redes",
+    label: "Publicidad y Redes Sociales",
+    items: [
+      { icon: Share2, t: "Gestión de Redes Sociales", d: "Estrategia, producción y gestión en Instagram, LinkedIn, Facebook, TikTok, YouTube y X." },
+      { icon: Megaphone, t: "Publicidad Digital (SEM, Meta, Programática)", d: "Google Ads, Meta Ads, LinkedIn Ads y redes programáticas con optimización continua." },
+      { icon: BookOpen, t: "Contenido y Marketing de Atracción", d: "Inbound Marketing: blogs, videos, podcasts e infografías que construyen autoridad." },
+    ],
+  },
+  {
+    id: "ia-automatizacion",
+    label: "IA y Automatización",
+    items: [
+      { icon: Brain, t: "Inteligencia Artificial Aplicada", d: "Generación de contenido asistida por IA, análisis predictivo, chatbots inteligentes y personalización masiva." },
+      { icon: Workflow, t: "Automatización de Marketing", d: "Secuencias de email, nurturing de leads, automatización de redes sociales y CRM inteligente en piloto automático." },
+      { icon: Compass, t: "Consultoría en Transformación Digital", d: "Diagnóstico, hoja de ruta, selección de herramientas y formación de equipos." },
+    ],
+  },
+  {
+    id: "analitica-ecommerce",
+    label: "Analítica y E-commerce",
+    items: [
+      { icon: BarChart3, t: "Analítica Digital y Reportes", d: "GA4, Looker Studio y dashboards personalizados con insights accionables." },
+      { icon: ShoppingCart, t: "E-commerce y Ventas Online", d: "Tiendas en línea, estrategias de conversión y optimización de embudos de venta digital." },
+    ],
+  },
 ];
 
 function MarketingDigital() {
@@ -51,15 +75,25 @@ function MarketingDigital() {
             convierten, campañas medibles y automatizaciones con IA para fundadores, firmas profesionales
             y corporativos en expansión hacia México, Estados Unidos y Colombia.
           </p>
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-5 mt-12">
-            {TECH_SERVICES.map((s) => (
-              <article key={s.t} className="group bg-card border border-border p-6 rounded-md hover:border-tech/60 hover:-translate-y-1 transition-all">
-                <div className="inline-flex p-2 rounded bg-tech/10 mb-4">
-                  <s.icon className="h-6 w-6 text-tech" />
+          <div className="mt-12 space-y-14">
+            {GROUPS.map((g) => (
+              <div key={g.id} id={g.id} className="scroll-mt-28">
+                <div className="flex items-center gap-3 mb-6">
+                  <span className="h-px w-8 bg-tech" />
+                  <h2 className="font-display text-2xl lg:text-3xl">{g.label}</h2>
                 </div>
-                <h3 className="font-display text-lg mb-3 leading-snug">{s.t}</h3>
-                <p className="text-sm text-muted-foreground leading-relaxed">{s.d}</p>
-              </article>
+                <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-5">
+                  {g.items.map((s) => (
+                    <article key={s.t} className="group bg-card border border-border p-6 rounded-md hover:border-tech/60 hover:-translate-y-1 transition-all">
+                      <div className="inline-flex p-2 rounded bg-tech/10 mb-4">
+                        <s.icon className="h-6 w-6 text-tech" />
+                      </div>
+                      <h3 className="font-display text-lg mb-3 leading-snug">{s.t}</h3>
+                      <p className="text-sm text-muted-foreground leading-relaxed">{s.d}</p>
+                    </article>
+                  ))}
+                </div>
+              </div>
             ))}
           </div>
           <div className="mt-12 flex flex-col sm:flex-row items-start sm:items-center gap-4 p-6 bg-card border border-tech/30 rounded-md">
