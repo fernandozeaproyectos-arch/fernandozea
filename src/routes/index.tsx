@@ -1,6 +1,9 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { Mail, ArrowRight, Globe, Radio, ShieldAlert, Sparkles, Code2, Brain } from "lucide-react";
+import { Mail, ArrowRight, Globe, Radio, ShieldAlert, Sparkles, Code2, Brain, Newspaper } from "lucide-react";
 import { PageShell, SectionLabel } from "@/components/site/PageShell";
+import { WhatsAppButton } from "@/components/site/WhatsAppButton";
+import { Testimonials } from "@/components/site/Testimonials";
+import { LeadMagnet } from "@/components/site/LeadMagnet";
 import fzPortraitHero from "@/assets/fz-portrait-hero.png.asset.json";
 import fzPortraitAbout from "@/assets/fz-portrait-about.png.asset.json";
 import imgComunicacionPR from "@/assets/comunicacion-pr-v2.jpeg.asset.json";
@@ -11,14 +14,14 @@ import imgIAAplicada from "@/assets/ia-aplicada-v2.jpeg.asset.json";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Fernando Zea | Comunicación, Relaciones Públicas y Marketing Digital · Américas" },
+      { title: "Agencia de Relaciones Públicas en Guadalajara y México | Fernando Zea" },
       {
         name: "description",
         content:
-          "Agencia de relaciones públicas, comunicación integral y marketing digital con IA. Cobertura en México, EUA y América Latina.",
+          "Agencia de relaciones públicas en Guadalajara y México con red editorial propia. Cobertura en Estados Unidos, Colombia y América Latina.",
       },
-      { property: "og:title", content: "Fernando Zea | PR · Comunicación · Marketing Digital con IA" },
-      { property: "og:description", content: "Comunicación estratégica, PR, manejo de crisis y marketing digital avanzado." },
+      { property: "og:title", content: "Agencia de Relaciones Públicas en Guadalajara y México | Fernando Zea" },
+      { property: "og:description", content: "PR, manejo de crisis, marketing digital y publicación en nuestra red de 3 medios propios." },
       { property: "og:type", content: "website" },
       { property: "og:locale", content: "es_MX" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -29,12 +32,19 @@ export const Route = createFileRoute("/")({
 });
 
 const HIGHLIGHTS = [
+  { icon: Newspaper, t: "Medios Propios", d: "Publica tu marca en nuestros 3 medios digitales propios.", to: "/medios-propios" },
   { icon: Globe, t: "Cobertura Continental", d: "Red activa en México, EUA, Colombia y +10 países.", to: "/agencia" },
   { icon: Radio, t: "Acceso Directo a Medios", d: "Relaciones con TV, radio, prensa y digital.", to: "/medios" },
   { icon: ShieldAlert, t: "Manejo de Crisis", d: "Contención mediática en tiempo real.", to: "/servicios/comunicacion-pr" },
   { icon: Sparkles, t: "Marketing Digital", d: "Estrategias data-driven de alto impacto.", to: "/servicios/marketing-digital" },
   { icon: Code2, t: "Desarrollo Web", d: "Sitios de alto rendimiento y diseño premium.", to: "/servicios/marketing-digital" },
   { icon: Brain, t: "IA Aplicada", d: "Inteligencia artificial al servicio del marketing.", to: "/servicios/marketing-digital" },
+] as const;
+
+const MEDIOS_PROPIOS = [
+  { name: "SinergiaEmpresarial.mx", url: "https://sinergiaempresarial.mx", tag: "Negocios" },
+  { name: "DelDeporte.com", url: "https://deldeporte.com", tag: "Deportes" },
+  { name: "GlamouryEstilo.com", url: "https://glamouryestilo.com", tag: "Lifestyle" },
 ] as const;
 
 function Home() {
@@ -78,6 +88,7 @@ function Home() {
                 <Link to="/contacto" className="inline-flex items-center gap-2 bg-gradient-gold text-primary-foreground px-7 py-4 rounded-sm font-medium shadow-gold hover:opacity-90 transition">
                   <Mail className="h-4 w-4" /> Habla con nosotros
                 </Link>
+                <WhatsAppButton asunto="mi proyecto" />
                 <Link to="/agencia" className="inline-flex items-center gap-2 border border-gold/40 text-gold px-7 py-4 rounded-sm font-medium hover:bg-gold/10 transition">
                   Conoce la Agencia <ArrowRight className="h-4 w-4" />
                 </Link>
@@ -122,7 +133,7 @@ function Home() {
             Comunicación estratégica y marketing digital para líderes de las Américas
           </h2>
           <p className="mt-6 text-muted-foreground max-w-3xl leading-relaxed">
-            Explora cada área para conocer nuestros servicios en detalle.
+            Nuestra prioridad comercial es nuestra red editorial propia; alrededor de ella construimos PR, manejo de crisis y marketing digital. Explora cada área en detalle.
           </p>
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5 mt-12">
             {HIGHLIGHTS.map((p) => (
@@ -139,6 +150,55 @@ function Home() {
                 </span>
               </Link>
             ))}
+          </div>
+        </div>
+      </section>
+
+
+      {/* OFERTA DESTACADA: RED EDITORIAL PROPIA */}
+      <section className="pb-8 lg:pb-12">
+        <div className="container-px mx-auto max-w-7xl">
+          <div className="relative overflow-hidden rounded-lg border border-gold/40 bg-card p-8 lg:p-14 shadow-gold">
+            <div className="absolute -top-24 -right-24 w-[420px] h-[420px] rounded-full bg-gold/10 blur-[120px] pointer-events-none" />
+            <div className="relative">
+              <SectionLabel>Oferta destacada</SectionLabel>
+              <h2 className="font-display text-3xl lg:text-5xl max-w-3xl leading-tight">
+                Publica tu marca en nuestra red de 3 medios propios
+              </h2>
+              <p className="mt-5 text-muted-foreground max-w-3xl leading-relaxed text-base lg:text-lg">
+                Fernando Zea es fundador y director general de tres medios digitales propios con alcance
+                en México, Estados Unidos y Colombia. Al ser medios propios, tu marca obtiene publicación
+                más rápida, mayor flexibilidad editorial y mejores condiciones comerciales.
+              </p>
+              <div className="grid sm:grid-cols-3 gap-4 mt-9">
+                {MEDIOS_PROPIOS.map((m) => (
+                  <a
+                    key={m.name}
+                    href={m.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="bg-background/60 border border-border rounded-md p-5 hover:border-gold/50 transition-all group"
+                  >
+                    <p className="text-[10px] uppercase tracking-widest text-gold">{m.tag}</p>
+                    <h3 className="font-display text-lg mt-2">{m.name}</h3>
+                    <span className="inline-flex items-center gap-1 text-xs text-muted-foreground mt-3 group-hover:text-gold transition-colors">
+                      Visitar <ArrowRight className="h-3 w-3" />
+                    </span>
+                  </a>
+                ))}
+              </div>
+              <div className="mt-9 flex flex-wrap gap-4">
+                <WhatsAppButton message="Hola, quiero información sobre publicar en la red de medios de Fernando Zea">
+                  Cotiza tu presencia editorial
+                </WhatsAppButton>
+                <Link
+                  to="/medios-propios"
+                  className="inline-flex items-center gap-2 border border-gold/40 text-gold px-7 py-4 rounded-sm font-medium hover:bg-gold/10 transition"
+                >
+                  Ver la oferta completa <ArrowRight className="h-4 w-4" />
+                </Link>
+              </div>
+            </div>
           </div>
         </div>
       </section>
@@ -184,7 +244,7 @@ function Home() {
                 Relaciones Públicas y Posicionamiento en Medios
               </h2>
               <p className="mt-5 text-muted-foreground leading-relaxed">
-                Estrategias de posicionamiento en medios, relaciones públicas y narrativa corporativa para construir autoridad y visibilidad en México, Estados Unidos y América Latina.
+                Si eres fundador o directivo y tus clientes potenciales no saben que existes, el problema no es el producto: es la ausencia de terceros que hablen de ti. Colocamos tu voz en prensa, radio y TV en México, EUA y Colombia, con ángulos que le importan al editor y a tu comprador.
               </p>
               <Link to="/servicios/comunicacion-pr" className="inline-flex items-center gap-2 mt-6 text-gold font-medium hover:gap-3 transition-all">
                 Ver más <ArrowRight className="h-4 w-4" />
@@ -204,7 +264,7 @@ function Home() {
                 Contención Mediática y Recuperación de Imagen
               </h2>
               <p className="mt-5 text-muted-foreground leading-relaxed">
-                Protocolos de respuesta, monitoreo de percepción en tiempo real y estrategias de recuperación de imagen para situaciones de tensión corporativa o reputacional.
+                Cuando una nota negativa o una conversación en redes se sale de control, el costo lo define la primera respuesta. Definimos vocero, mensajes verificados y monitoreo desde la primera hora, y acompañamos la recuperación de la narrativa con hechos.
               </p>
               <Link to="/servicios/comunicacion-pr" className="inline-flex items-center gap-2 mt-6 text-gold font-medium hover:gap-3 transition-all">
                 Ver más <ArrowRight className="h-4 w-4" />
@@ -232,7 +292,7 @@ function Home() {
                 Marketing Digital y Desarrollo Web
               </h2>
               <p className="mt-5 text-muted-foreground leading-relaxed">
-                Desarrollo web, SEO, publicidad digital, analítica y automatización para escalar la presencia online de empresas, marcas y líderes de opinión.
+                Sitios que sí venden y campañas que generan conversaciones comerciales, no solo clics. Trabajamos con corporativos en expansión y firmas profesionales que necesitan medir cada peso invertido en México, Estados Unidos y Colombia.
               </p>
               <Link to="/servicios/marketing-digital" className="inline-flex items-center gap-2 mt-6 text-gold font-medium hover:gap-3 transition-all">
                 Ver más <ArrowRight className="h-4 w-4" />
@@ -252,7 +312,7 @@ function Home() {
                 Inteligencia Artificial para Comunicación y Marketing
               </h2>
               <p className="mt-5 text-muted-foreground leading-relaxed">
-                Soluciones de IA para generación de contenido, personalización masiva, chatbots inteligentes y automatización de procesos de marketing.
+                Automatizamos lo repetitivo —respuesta a prospectos, seguimiento, generación de contenido y reportes— para que tu equipo dedique el tiempo a cerrar negocio. Implementaciones acotadas, medibles y sin sustituir el criterio humano.
               </p>
               <Link to="/servicios/marketing-digital" className="inline-flex items-center gap-2 mt-6 text-gold font-medium hover:gap-3 transition-all">
                 Ver más <ArrowRight className="h-4 w-4" />
@@ -267,6 +327,10 @@ function Home() {
       </section>
 
 
+      <Testimonials />
+
+      <LeadMagnet />
+
       {/* CTA */}
       <section className="pb-24 lg:pb-32">
         <div className="container-px mx-auto max-w-7xl">
@@ -275,9 +339,12 @@ function Home() {
               <h3 className="font-display text-2xl lg:text-3xl">¿Tienes un reto de comunicación o marketing?</h3>
               <p className="text-muted-foreground mt-2">Respondemos en máximo 24 horas hábiles.</p>
             </div>
-            <Link to="/contacto" className="bg-gradient-gold text-primary-foreground px-7 py-4 rounded-sm font-medium shadow-gold inline-flex items-center gap-2">
-              <Mail className="h-4 w-4" /> Contactar ahora
-            </Link>
+            <div className="flex flex-wrap gap-3">
+              <Link to="/contacto" className="bg-gradient-gold text-primary-foreground px-7 py-4 rounded-sm font-medium shadow-gold inline-flex items-center gap-2">
+                <Mail className="h-4 w-4" /> Contactar ahora
+              </Link>
+              <WhatsAppButton asunto="mi proyecto" />
+            </div>
           </div>
         </div>
       </section>
