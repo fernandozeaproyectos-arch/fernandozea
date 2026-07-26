@@ -8,7 +8,7 @@ import { whatsappUrl, WHATSAPP_DISPLAY, CONTACT_EMAIL } from "@/lib/contact";
 type NavItem = {
   to: string;
   label: string;
-  children?: { to: string; label: string }[];
+  children?: { to: string; label: string; hash?: string; sub?: { to: string; hash: string; label: string }[] }[];
 };
 
 const NAV: NavItem[] = [
@@ -18,7 +18,16 @@ const NAV: NavItem[] = [
     label: "Servicios",
     children: [
       { to: "/servicios/comunicacion-pr", label: "Comunicación y PR" },
-      { to: "/servicios/marketing-digital", label: "Marketing Digital" },
+      {
+        to: "/servicios/marketing-digital",
+        label: "Marketing Digital",
+        sub: [
+          { to: "/servicios/marketing-digital", hash: "web-seo", label: "Desarrollo Web y SEO" },
+          { to: "/servicios/marketing-digital", hash: "publicidad-redes", label: "Publicidad y Redes Sociales" },
+          { to: "/servicios/marketing-digital", hash: "ia-automatizacion", label: "IA y Automatización" },
+          { to: "/servicios/marketing-digital", hash: "analitica-ecommerce", label: "Analítica y E-commerce" },
+        ],
+      },
     ],
   },
   { to: "/medios-propios", label: "Medios Propios" },
@@ -76,14 +85,29 @@ export function Header() {
                 <div className="absolute left-1/2 -translate-x-1/2 top-full pt-3 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition">
                   <div className="min-w-[240px] bg-background border border-border rounded-md shadow-elevated py-2">
                     {n.children.map((c) => (
-                      <Link
-                        key={c.to}
-                        to={c.to}
-                        className="block px-4 py-2 text-sm text-muted-foreground hover:text-gold hover:bg-card transition-colors"
-                        activeProps={{ className: "block px-4 py-2 text-sm text-gold bg-card" }}
-                      >
-                        {c.label}
-                      </Link>
+                      <div key={c.label}>
+                        <Link
+                          to={c.to}
+                          className="block px-4 py-2 text-sm text-muted-foreground hover:text-gold hover:bg-card transition-colors"
+                          activeProps={{ className: "block px-4 py-2 text-sm text-gold bg-card" }}
+                        >
+                          {c.label}
+                        </Link>
+                        {c.sub && (
+                          <div className="pb-2">
+                            {c.sub.map((sc) => (
+                              <Link
+                                key={sc.hash}
+                                to={sc.to}
+                                hash={sc.hash}
+                                className="block pl-8 pr-4 py-1.5 text-xs text-muted-foreground/80 hover:text-gold hover:bg-card transition-colors"
+                              >
+                                {sc.label}
+                              </Link>
+                            ))}
+                          </div>
+                        )}
+                      </div>
                     ))}
                   </div>
                 </div>
@@ -149,14 +173,30 @@ export function Header() {
                 <span className="font-display text-3xl text-foreground">{n.label}</span>
                 <div className="flex flex-col gap-3 pl-4 border-l border-border">
                   {n.children.map((c) => (
-                    <Link
-                      key={c.to}
-                      to={c.to}
-                      onClick={() => setOpen(false)}
-                      className="text-lg text-muted-foreground hover:text-gold transition-colors"
-                    >
-                      {c.label}
-                    </Link>
+                    <div key={c.label} className="flex flex-col gap-2">
+                      <Link
+                        to={c.to}
+                        onClick={() => setOpen(false)}
+                        className="text-lg text-muted-foreground hover:text-gold transition-colors"
+                      >
+                        {c.label}
+                      </Link>
+                      {c.sub && (
+                        <div className="flex flex-col gap-2 pl-4">
+                          {c.sub.map((sc) => (
+                            <Link
+                              key={sc.hash}
+                              to={sc.to}
+                              hash={sc.hash}
+                              onClick={() => setOpen(false)}
+                              className="text-sm text-muted-foreground/80 hover:text-gold transition-colors"
+                            >
+                              {sc.label}
+                            </Link>
+                          ))}
+                        </div>
+                      )}
+                    </div>
                   ))}
                 </div>
               </div>
