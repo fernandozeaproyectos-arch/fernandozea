@@ -135,8 +135,9 @@ export function Header() {
       <div className="fixed inset-0 z-[60] bg-background overflow-y-auto">
         <div className="container-px mx-auto max-w-7xl py-6 flex items-center justify-between">
           <Link to="/" onClick={() => setOpen(false)}>
-            <img src={fzLogo.url} alt="Fernando Zea" className="h-10 w-auto" />
+            <img src={fzLogo.url} alt="Fernando Zea" className="h-12 w-auto" />
           </Link>
+
           <button onClick={() => setOpen(false)} aria-label="Cerrar menú" className="p-2">
             <X className="h-6 w-6" />
           </button>
