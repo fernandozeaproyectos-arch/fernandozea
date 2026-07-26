@@ -9,6 +9,7 @@
 // Additionally, you should also exclude this file from your linter and/or formatter to prevent it from being checked or modified.
 
 import { Route as rootRouteImport } from './routes/__root'
+import { Route as MediosPropiosRouteImport } from './routes/medios-propios'
 import { Route as MediosRouteImport } from './routes/medios'
 import { Route as EcosistemaRouteImport } from './routes/ecosistema'
 import { Route as ContactoRouteImport } from './routes/contacto'
@@ -18,6 +19,11 @@ import { Route as IndexRouteImport } from './routes/index'
 import { Route as ServiciosMarketingDigitalRouteImport } from './routes/servicios.marketing-digital'
 import { Route as ServiciosComunicacionPrRouteImport } from './routes/servicios.comunicacion-pr'
 
+const MediosPropiosRoute = MediosPropiosRouteImport.update({
+  id: '/medios-propios',
+  path: '/medios-propios',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const MediosRoute = MediosRouteImport.update({
   id: '/medios',
   path: '/medios',
@@ -67,6 +73,7 @@ export interface FileRoutesByFullPath {
   '/contacto': typeof ContactoRoute
   '/ecosistema': typeof EcosistemaRoute
   '/medios': typeof MediosRoute
+  '/medios-propios': typeof MediosPropiosRoute
   '/servicios/comunicacion-pr': typeof ServiciosComunicacionPrRoute
   '/servicios/marketing-digital': typeof ServiciosMarketingDigitalRoute
 }
@@ -77,6 +84,7 @@ export interface FileRoutesByTo {
   '/contacto': typeof ContactoRoute
   '/ecosistema': typeof EcosistemaRoute
   '/medios': typeof MediosRoute
+  '/medios-propios': typeof MediosPropiosRoute
   '/servicios/comunicacion-pr': typeof ServiciosComunicacionPrRoute
   '/servicios/marketing-digital': typeof ServiciosMarketingDigitalRoute
 }
@@ -88,6 +96,7 @@ export interface FileRoutesById {
   '/contacto': typeof ContactoRoute
   '/ecosistema': typeof EcosistemaRoute
   '/medios': typeof MediosRoute
+  '/medios-propios': typeof MediosPropiosRoute
   '/servicios/comunicacion-pr': typeof ServiciosComunicacionPrRoute
   '/servicios/marketing-digital': typeof ServiciosMarketingDigitalRoute
 }
@@ -100,6 +109,7 @@ export interface FileRouteTypes {
     | '/contacto'
     | '/ecosistema'
     | '/medios'
+    | '/medios-propios'
     | '/servicios/comunicacion-pr'
     | '/servicios/marketing-digital'
   fileRoutesByTo: FileRoutesByTo
@@ -110,6 +120,7 @@ export interface FileRouteTypes {
     | '/contacto'
     | '/ecosistema'
     | '/medios'
+    | '/medios-propios'
     | '/servicios/comunicacion-pr'
     | '/servicios/marketing-digital'
   id:
@@ -120,6 +131,7 @@ export interface FileRouteTypes {
     | '/contacto'
     | '/ecosistema'
     | '/medios'
+    | '/medios-propios'
     | '/servicios/comunicacion-pr'
     | '/servicios/marketing-digital'
   fileRoutesById: FileRoutesById
@@ -131,12 +143,20 @@ export interface RootRouteChildren {
   ContactoRoute: typeof ContactoRoute
   EcosistemaRoute: typeof EcosistemaRoute
   MediosRoute: typeof MediosRoute
+  MediosPropiosRoute: typeof MediosPropiosRoute
   ServiciosComunicacionPrRoute: typeof ServiciosComunicacionPrRoute
   ServiciosMarketingDigitalRoute: typeof ServiciosMarketingDigitalRoute
 }
 
 declare module '@tanstack/react-router' {
   interface FileRoutesByPath {
+    '/medios-propios': {
+      id: '/medios-propios'
+      path: '/medios-propios'
+      fullPath: '/medios-propios'
+      preLoaderRoute: typeof MediosPropiosRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/medios': {
       id: '/medios'
       path: '/medios'
@@ -203,6 +223,7 @@ const rootRouteChildren: RootRouteChildren = {
   ContactoRoute: ContactoRoute,
   EcosistemaRoute: EcosistemaRoute,
   MediosRoute: MediosRoute,
+  MediosPropiosRoute: MediosPropiosRoute,
   ServiciosComunicacionPrRoute: ServiciosComunicacionPrRoute,
   ServiciosMarketingDigitalRoute: ServiciosMarketingDigitalRoute,
 }
