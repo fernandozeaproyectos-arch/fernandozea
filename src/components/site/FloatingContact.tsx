@@ -7,7 +7,7 @@ import { whatsappUrl, WHATSAPP_DISPLAY, CONTACT_EMAIL } from "@/lib/contact";
 export function FloatingContact() {
   const [open, setOpen] = useState(false);
   return (
-    <div className="fixed bottom-6 right-6 z-40 flex flex-col items-end gap-3">
+    <div data-track-location="floating" className="fixed bottom-6 right-6 z-40 flex flex-col items-end gap-3">
       {open && (
         <div className="w-64 rounded-md bg-card border border-border shadow-elevated p-4 fade-in-up">
           <div className="flex items-center justify-between mb-3">

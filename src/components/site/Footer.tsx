@@ -7,7 +7,7 @@ import fzLogo from "@/assets/fz-logo.png.asset.json";
 
 export function Footer() {
   return (
-    <footer className="border-t border-border bg-card/40 mt-24">
+    <footer data-track-location="footer" className="border-t border-border bg-card/40 mt-24">
       <div className="container-px mx-auto max-w-7xl py-16">
         <h2 className="sr-only">
           Agencia de Relaciones Públicas, Marketing Digital e Inteligencia Artificial — Fernando Zea · Américas

@@ -1,5 +1,6 @@
-import { useState } from "react";
+import { useRef, useState } from "react";
 import { CheckCircle2 } from "lucide-react";
+import { trackFormStart, trackFormSubmit } from "@/lib/analytics";
 
 const SERVICES = [
   "Relaciones Públicas y Posicionamiento en Medios",
@@ -23,6 +24,13 @@ const SERVICES = [
 
 export function ContactForm() {
   const [sent, setSent] = useState(false);
+  const startedRef = useRef(false);
+
+  function onFirstInteraction() {
+    if (startedRef.current) return;
+    startedRef.current = true;
+    trackFormStart("contacto");
+  }
 
   function onSubmit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault();
@@ -34,6 +42,11 @@ export function ContactForm() {
       .map(([k, v]) => `${k}: ${v}`)
       .join("\n");
     const subject = encodeURIComponent(`Consulta de ${data.get("nombre") || "sitio web"}`);
+    trackFormSubmit("contacto", {
+      servicio: String(data.get("servicio") || ""),
+      origen: String(data.get("origen") || ""),
+      pais: String(data.get("pais") || ""),
+    });
     window.location.href = `mailto:contacto@fernandozea.com?subject=${subject}&body=${encodeURIComponent(body)}`;
     setSent(true);
   }
@@ -56,7 +69,7 @@ export function ContactForm() {
   const labelCls = "block text-xs uppercase tracking-widest text-muted-foreground mb-2";
 
   return (
-    <form onSubmit={onSubmit} className="bg-card border border-border rounded-md p-6 md:p-8 space-y-5">
+    <form onSubmit={onSubmit} onFocusCapture={onFirstInteraction} onInputCapture={onFirstInteraction} data-track-location="form-contacto" className="bg-card border border-border rounded-md p-6 md:p-8 space-y-5">
       <input type="text" name="website" className="hidden" tabIndex={-1} autoComplete="off" />
       <div className="grid sm:grid-cols-2 gap-4">
         <div>
