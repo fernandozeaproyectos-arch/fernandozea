@@ -1,6 +1,6 @@
 import { useEffect, useRef } from "react";
 import { useRouterState } from "@tanstack/react-router";
-import { GA4_ID, META_PIXEL_ID, trackPageView } from "@/lib/analytics";
+import { GA4_ID, META_PIXEL_ID, trackPageView, trackWhatsAppClick, trackContactClick } from "@/lib/analytics";
 
 function injectGA4() {
   if (!GA4_ID || document.getElementById("ga4-src")) return;
@@ -55,6 +55,23 @@ export function Analytics() {
   useEffect(() => {
     trackPageView(pathname);
   }, [pathname]);
+
+  // Captura global de clics en WhatsApp, teléfono y correo (cualquier enlace del sitio)
+  useEffect(() => {
+    function onClick(e: MouseEvent) {
+      const el = (e.target as HTMLElement | null)?.closest?.("a[href]") as HTMLAnchorElement | null;
+      if (!el) return;
+      const href = el.getAttribute("href") || "";
+      const where = el.closest("[data-track-location]")?.getAttribute("data-track-location")
+        || el.getAttribute("data-track-location")
+        || window.location.pathname;
+      if (/^https?:\/\/(api\.whatsapp\.com|wa\.me)/i.test(href)) trackWhatsAppClick(where, href);
+      else if (href.startsWith("tel:")) trackContactClick("phone", where, href.slice(4));
+      else if (href.startsWith("mailto:")) trackContactClick("email", where, href.slice(7).split("?")[0]);
+    }
+    document.addEventListener("click", onClick, true);
+    return () => document.removeEventListener("click", onClick, true);
+  }, []);
 
   return null;
 }

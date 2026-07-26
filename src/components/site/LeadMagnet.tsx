@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { Download, Check } from "lucide-react";
 import { SectionLabel } from "./PageShell";
+import { trackFormStart, trackFormSubmit } from "@/lib/analytics";
 
 export function LeadMagnet() {
   const [email, setEmail] = useState("");
@@ -36,6 +37,7 @@ export function LeadMagnet() {
             <form
               onSubmit={(e) => {
                 e.preventDefault();
+                trackFormSubmit("lead_magnet_guia_pr", { email_domain: email.split("@")[1] || "" });
                 setSent(true);
               }}
               className="space-y-3"
@@ -48,6 +50,7 @@ export function LeadMagnet() {
                 type="email"
                 required
                 value={email}
+                onFocus={() => trackFormStart("lead_magnet_guia_pr")}
                 onChange={(e) => setEmail(e.target.value)}
                 placeholder="nombre@empresa.com"
                 className="w-full bg-background border border-border rounded-sm px-4 py-3 text-sm outline-none focus:border-gold transition"
