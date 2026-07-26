@@ -62,9 +62,7 @@ export function Header() {
           <img src={fzLogo.url} alt="Fernando Zea" className="h-12 md:h-14 lg:h-16 w-auto" />
         </Link>
 
-
-
-        <nav className="hidden xl:flex items-center gap-5 2xl:gap-7 text-sm whitespace-nowrap">
+        <nav className="hidden xl:flex items-center gap-4 2xl:gap-6 text-sm whitespace-nowrap">
           {NAV.map((n) =>
             n.children ? (
               <div key={n.label} className="relative group">
@@ -105,22 +103,23 @@ export function Header() {
           )}
         </nav>
 
-        <div className="hidden lg:flex items-center gap-3">
+        <div className="hidden lg:flex items-center gap-2">
           <a
             href={whatsappUrl("mi proyecto")}
             target="_blank"
             rel="noopener noreferrer"
-            className="hidden 2xl:inline-flex items-center gap-2 border border-[#25D366]/50 text-[#25D366] px-4 py-2.5 rounded-sm text-sm font-medium hover:bg-[#25D366]/10 transition"
+            className="hidden 2xl:inline-flex items-center gap-2 border border-[#25D366]/50 text-[#25D366] px-3 py-2 rounded-sm text-sm font-medium hover:bg-[#25D366]/10 transition"
           >
             <WhatsAppIcon className="h-4 w-4" /> WhatsApp
           </a>
           <Link
             to="/contacto"
-            className="inline-flex items-center gap-2 bg-gradient-gold text-primary-foreground px-5 py-2.5 rounded-sm text-sm font-medium shadow-gold whitespace-nowrap hover:opacity-90 transition"
+            className="inline-flex items-center gap-2 bg-gradient-gold text-primary-foreground px-4 py-2 rounded-sm text-sm font-medium shadow-gold whitespace-nowrap hover:opacity-90 transition"
           >
             <Mail className="h-4 w-4" /> Contactar Ahora
           </Link>
         </div>
+
 
         <button
           onClick={() => setOpen(true)}
