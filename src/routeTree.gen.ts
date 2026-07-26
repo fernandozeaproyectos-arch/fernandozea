@@ -16,6 +16,7 @@ import { Route as ContactoRouteImport } from './routes/contacto'
 import { Route as AlianzasRouteImport } from './routes/alianzas'
 import { Route as AgenciaRouteImport } from './routes/agencia'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as InsightsIndexRouteImport } from './routes/insights.index'
 import { Route as ServiciosMarketingDigitalRouteImport } from './routes/servicios.marketing-digital'
 import { Route as ServiciosComunicacionPrRouteImport } from './routes/servicios.comunicacion-pr'
 
@@ -54,6 +55,11 @@ const IndexRoute = IndexRouteImport.update({
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const InsightsIndexRoute = InsightsIndexRouteImport.update({
+  id: '/insights/',
+  path: '/insights/',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const ServiciosMarketingDigitalRoute =
   ServiciosMarketingDigitalRouteImport.update({
     id: '/servicios/marketing-digital',
@@ -76,6 +82,7 @@ export interface FileRoutesByFullPath {
   '/medios-propios': typeof MediosPropiosRoute
   '/servicios/comunicacion-pr': typeof ServiciosComunicacionPrRoute
   '/servicios/marketing-digital': typeof ServiciosMarketingDigitalRoute
+  '/insights/': typeof InsightsIndexRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
@@ -87,6 +94,7 @@ export interface FileRoutesByTo {
   '/medios-propios': typeof MediosPropiosRoute
   '/servicios/comunicacion-pr': typeof ServiciosComunicacionPrRoute
   '/servicios/marketing-digital': typeof ServiciosMarketingDigitalRoute
+  '/insights': typeof InsightsIndexRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
@@ -99,6 +107,7 @@ export interface FileRoutesById {
   '/medios-propios': typeof MediosPropiosRoute
   '/servicios/comunicacion-pr': typeof ServiciosComunicacionPrRoute
   '/servicios/marketing-digital': typeof ServiciosMarketingDigitalRoute
+  '/insights/': typeof InsightsIndexRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
@@ -112,6 +121,7 @@ export interface FileRouteTypes {
     | '/medios-propios'
     | '/servicios/comunicacion-pr'
     | '/servicios/marketing-digital'
+    | '/insights/'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
@@ -123,6 +133,7 @@ export interface FileRouteTypes {
     | '/medios-propios'
     | '/servicios/comunicacion-pr'
     | '/servicios/marketing-digital'
+    | '/insights'
   id:
     | '__root__'
     | '/'
@@ -134,6 +145,7 @@ export interface FileRouteTypes {
     | '/medios-propios'
     | '/servicios/comunicacion-pr'
     | '/servicios/marketing-digital'
+    | '/insights/'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
@@ -146,6 +158,7 @@ export interface RootRouteChildren {
   MediosPropiosRoute: typeof MediosPropiosRoute
   ServiciosComunicacionPrRoute: typeof ServiciosComunicacionPrRoute
   ServiciosMarketingDigitalRoute: typeof ServiciosMarketingDigitalRoute
+  InsightsIndexRoute: typeof InsightsIndexRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -199,6 +212,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/insights/': {
+      id: '/insights/'
+      path: '/insights'
+      fullPath: '/insights/'
+      preLoaderRoute: typeof InsightsIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/servicios/marketing-digital': {
       id: '/servicios/marketing-digital'
       path: '/servicios/marketing-digital'
@@ -226,6 +246,7 @@ const rootRouteChildren: RootRouteChildren = {
   MediosPropiosRoute: MediosPropiosRoute,
   ServiciosComunicacionPrRoute: ServiciosComunicacionPrRoute,
   ServiciosMarketingDigitalRoute: ServiciosMarketingDigitalRoute,
+  InsightsIndexRoute: InsightsIndexRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
