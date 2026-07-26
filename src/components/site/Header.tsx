@@ -98,7 +98,9 @@ export function Header() {
               <Link
                 key={n.to}
                 to={n.to}
-                className="text-muted-foreground hover:text-gold transition-colors"
+                className={`text-muted-foreground hover:text-gold transition-colors ${
+                  n.to === "/contacto" ? "hidden 2xl:inline" : ""
+                }`}
                 activeProps={{ className: "text-gold" }}
               >
                 {n.label}
