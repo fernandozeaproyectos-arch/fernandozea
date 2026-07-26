@@ -19,6 +19,7 @@ import { Route as IndexRouteImport } from './routes/index'
 import { Route as InsightsIndexRouteImport } from './routes/insights.index'
 import { Route as ServiciosMarketingDigitalRouteImport } from './routes/servicios.marketing-digital'
 import { Route as ServiciosComunicacionPrRouteImport } from './routes/servicios.comunicacion-pr'
+import { Route as InsightsSlugRouteImport } from './routes/insights.$slug'
 
 const MediosPropiosRoute = MediosPropiosRouteImport.update({
   id: '/medios-propios',
@@ -71,6 +72,11 @@ const ServiciosComunicacionPrRoute = ServiciosComunicacionPrRouteImport.update({
   path: '/servicios/comunicacion-pr',
   getParentRoute: () => rootRouteImport,
 } as any)
+const InsightsSlugRoute = InsightsSlugRouteImport.update({
+  id: '/insights/$slug',
+  path: '/insights/$slug',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
@@ -80,6 +86,7 @@ export interface FileRoutesByFullPath {
   '/ecosistema': typeof EcosistemaRoute
   '/medios': typeof MediosRoute
   '/medios-propios': typeof MediosPropiosRoute
+  '/insights/$slug': typeof InsightsSlugRoute
   '/servicios/comunicacion-pr': typeof ServiciosComunicacionPrRoute
   '/servicios/marketing-digital': typeof ServiciosMarketingDigitalRoute
   '/insights/': typeof InsightsIndexRoute
@@ -92,6 +99,7 @@ export interface FileRoutesByTo {
   '/ecosistema': typeof EcosistemaRoute
   '/medios': typeof MediosRoute
   '/medios-propios': typeof MediosPropiosRoute
+  '/insights/$slug': typeof InsightsSlugRoute
   '/servicios/comunicacion-pr': typeof ServiciosComunicacionPrRoute
   '/servicios/marketing-digital': typeof ServiciosMarketingDigitalRoute
   '/insights': typeof InsightsIndexRoute
@@ -105,6 +113,7 @@ export interface FileRoutesById {
   '/ecosistema': typeof EcosistemaRoute
   '/medios': typeof MediosRoute
   '/medios-propios': typeof MediosPropiosRoute
+  '/insights/$slug': typeof InsightsSlugRoute
   '/servicios/comunicacion-pr': typeof ServiciosComunicacionPrRoute
   '/servicios/marketing-digital': typeof ServiciosMarketingDigitalRoute
   '/insights/': typeof InsightsIndexRoute
@@ -119,6 +128,7 @@ export interface FileRouteTypes {
     | '/ecosistema'
     | '/medios'
     | '/medios-propios'
+    | '/insights/$slug'
     | '/servicios/comunicacion-pr'
     | '/servicios/marketing-digital'
     | '/insights/'
@@ -131,6 +141,7 @@ export interface FileRouteTypes {
     | '/ecosistema'
     | '/medios'
     | '/medios-propios'
+    | '/insights/$slug'
     | '/servicios/comunicacion-pr'
     | '/servicios/marketing-digital'
     | '/insights'
@@ -143,6 +154,7 @@ export interface FileRouteTypes {
     | '/ecosistema'
     | '/medios'
     | '/medios-propios'
+    | '/insights/$slug'
     | '/servicios/comunicacion-pr'
     | '/servicios/marketing-digital'
     | '/insights/'
@@ -156,6 +168,7 @@ export interface RootRouteChildren {
   EcosistemaRoute: typeof EcosistemaRoute
   MediosRoute: typeof MediosRoute
   MediosPropiosRoute: typeof MediosPropiosRoute
+  InsightsSlugRoute: typeof InsightsSlugRoute
   ServiciosComunicacionPrRoute: typeof ServiciosComunicacionPrRoute
   ServiciosMarketingDigitalRoute: typeof ServiciosMarketingDigitalRoute
   InsightsIndexRoute: typeof InsightsIndexRoute
@@ -233,6 +246,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ServiciosComunicacionPrRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/insights/$slug': {
+      id: '/insights/$slug'
+      path: '/insights/$slug'
+      fullPath: '/insights/$slug'
+      preLoaderRoute: typeof InsightsSlugRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
@@ -244,6 +264,7 @@ const rootRouteChildren: RootRouteChildren = {
   EcosistemaRoute: EcosistemaRoute,
   MediosRoute: MediosRoute,
   MediosPropiosRoute: MediosPropiosRoute,
+  InsightsSlugRoute: InsightsSlugRoute,
   ServiciosComunicacionPrRoute: ServiciosComunicacionPrRoute,
   ServiciosMarketingDigitalRoute: ServiciosMarketingDigitalRoute,
   InsightsIndexRoute: InsightsIndexRoute,

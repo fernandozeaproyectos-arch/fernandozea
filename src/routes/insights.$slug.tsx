@@ -71,7 +71,7 @@ function PostPage() {
           <p className="mt-5 text-lg text-muted-foreground leading-relaxed">{post.summary}</p>
           <div className="gold-divider my-10" />
           <div className="space-y-6 text-[15px] leading-relaxed text-muted-foreground">
-            {post.body.map((p) => (
+            {post.body.map((p: string) => (
               <p key={p.slice(0, 32)}>{p}</p>
             ))}
           </div>
