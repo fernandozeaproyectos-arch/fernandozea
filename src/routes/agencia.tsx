@@ -1,14 +1,16 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { Globe, Radio, ShieldAlert, Sparkles, Code2, Brain, Mail } from "lucide-react";
 import { PageShell, SectionLabel } from "@/components/site/PageShell";
+import { Testimonials } from "@/components/site/Testimonials";
+import { WhatsAppButton } from "@/components/site/WhatsAppButton";
 import fzPortraitAbout from "@/assets/fz-portrait-about.png.asset.json";
 
 export const Route = createFileRoute("/agencia")({
   head: () => ({
     meta: [
-      { title: "La Agencia — Fernando Zea | Comunicación Integral en las Américas" },
-      { name: "description", content: "Agencia de comunicación integral, relaciones públicas y marketing digital con cobertura en México, EUA y América Latina." },
-      { property: "og:title", content: "La Agencia — Fernando Zea" },
+      { title: "Agencia de Relaciones Públicas en Guadalajara y México | Fernando Zea" },
+      { name: "description", content: "Agencia de relaciones públicas en Guadalajara y México, con cobertura en Estados Unidos, Colombia y América Latina. PR, crisis, medios propios y marketing digital." },
+      { property: "og:title", content: "Agencia de Relaciones Públicas en Guadalajara y México | Fernando Zea" },
       { property: "og:description", content: "Comunicación integral, PR y marketing digital con IA en las Américas." },
     ],
   }),
@@ -90,9 +92,15 @@ function Agencia() {
             <Link to="/contacto" className="inline-flex items-center gap-2 bg-gradient-gold text-primary-foreground px-6 py-3 rounded-sm font-medium shadow-gold">
               <Mail className="h-4 w-4" /> Hablemos de tu proyecto
             </Link>
+            <WhatsAppButton asunto="mi proyecto" className="!px-6 !py-3" />
           </div>
         </div>
       </section>
+
+      <Testimonials
+        label="Casos y resultados"
+        title="Ejemplos Representativos de lo que Hacemos por Nuestros Clientes"
+      />
     </PageShell>
   );
 }

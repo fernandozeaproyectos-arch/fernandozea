@@ -3,6 +3,7 @@ import {
   Megaphone, ShieldAlert, Building2, Network, Compass, Mic, Users, Crown, Landmark, FileText, PackageCheck,
 } from "lucide-react";
 import { PageShell, SectionLabel } from "@/components/site/PageShell";
+import { WhatsAppButton } from "@/components/site/WhatsAppButton";
 
 export const Route = createFileRoute("/servicios/comunicacion-pr")({
   head: () => ({
@@ -40,10 +41,19 @@ function ComunicacionPR() {
             Servicios de Relaciones Públicas, Comunicación Estratégica y Manejo de Crisis
           </h1>
           <p className="mt-6 text-muted-foreground max-w-3xl leading-relaxed">
-            Construimos narrativas que posicionan, protegen y generan valor. Con relaciones directas en
-            los principales medios del continente americano y experiencia comprobada en manejo de crisis,
-            diseñamos estrategias que generan resultados reales.
+            Trabajamos con fundadores, directivos y corporativos en expansión en México, Estados Unidos y
+            Colombia que enfrentan dos problemas concretos: nadie externo habla de ellos, o alguien está
+            hablando mal de ellos. Para el primero colocamos su voz en medios con ángulos que el editor
+            acepta; para el segundo activamos vocería, mensajes verificados y monitoreo desde la primera
+            hora. Además podemos garantizar presencia base en nuestra red editorial propia mientras se
+            construye la cobertura externa.
           </p>
+          <div className="mt-8 flex flex-wrap gap-4">
+            <WhatsAppButton asunto="relaciones públicas" />
+            <Link to="/medios-propios" className="inline-flex items-center gap-2 border border-gold/40 text-gold px-7 py-4 rounded-sm font-medium hover:bg-gold/10 transition">
+              Ver red editorial propia
+            </Link>
+          </div>
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-5 mt-12">
             {PR_SERVICES.map((s) => (
               <article key={s.t} className="group bg-card border border-border p-6 rounded-md hover:border-gold/50 hover:-translate-y-1 transition-all">

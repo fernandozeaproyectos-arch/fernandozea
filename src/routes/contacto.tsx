@@ -1,6 +1,8 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { PageShell, SectionLabel } from "@/components/site/PageShell";
 import { ContactForm } from "@/components/site/ContactForm";
+import { WhatsAppButton } from "@/components/site/WhatsAppButton";
+import { WHATSAPP_DISPLAY } from "@/lib/contact";
 
 export const Route = createFileRoute("/contacto")({
   head: () => ({
@@ -23,6 +25,16 @@ function Contacto() {
           <h1 className="font-display text-3xl lg:text-5xl max-w-4xl leading-tight">
             Contacta Nuestra Agencia — Respuesta en 24 Horas
           </h1>
+          <div className="mt-8 bg-card border border-[#25D366]/40 rounded-md p-6 lg:p-8 flex flex-col lg:flex-row lg:items-center gap-5">
+            <div className="flex-1">
+              <h2 className="font-display text-xl lg:text-2xl">¿Prefieres algo más directo?</h2>
+              <p className="text-muted-foreground text-sm mt-1">
+                Escríbenos por WhatsApp al {WHATSAPP_DISPLAY} y te respondemos sin llenar formularios.
+              </p>
+            </div>
+            <WhatsAppButton asunto="mi proyecto" />
+          </div>
+
           <div className="grid lg:grid-cols-2 gap-12 mt-12">
             <div>
               <h2 className="font-display text-2xl mb-5">¿Listo para construir tu estrategia?</h2>
@@ -37,6 +49,8 @@ function Contacto() {
                 <a href="mailto:contacto@fernandozea.com" className="font-display text-2xl text-foreground hover:text-gold transition break-all">
                   contacto@fernandozea.com
                 </a>
+                <p className="text-xs uppercase tracking-widest text-gold mt-5 mb-1">WhatsApp</p>
+                <p className="font-display text-xl text-foreground">{WHATSAPP_DISPLAY}</p>
               </div>
 
               <div className="space-y-3 text-sm">

@@ -2,6 +2,8 @@ import { useEffect, useState } from "react";
 import { Link } from "@tanstack/react-router";
 import { Menu, X, Mail, ChevronDown } from "lucide-react";
 import fzLogo from "@/assets/fz-logo.png.asset.json";
+import { WhatsAppIcon } from "./WhatsAppIcon";
+import { whatsappUrl, WHATSAPP_DISPLAY, CONTACT_EMAIL } from "@/lib/contact";
 
 type NavItem = {
   to: string;
@@ -19,7 +21,9 @@ const NAV: NavItem[] = [
       { to: "/servicios/marketing-digital", label: "Marketing Digital" },
     ],
   },
+  { to: "/medios-propios", label: "Medios Propios" },
   { to: "/medios", label: "Medios" },
+  { to: "/insights", label: "Insights" },
   { to: "/ecosistema", label: "Ecosistema" },
   { to: "/alianzas", label: "Alianzas" },
   { to: "/contacto", label: "Contacto" },
@@ -64,7 +68,7 @@ export function Header() {
           </span>
         </Link>
 
-        <nav className="hidden xl:flex items-center gap-7 text-sm">
+        <nav className="hidden xl:flex items-center gap-5 2xl:gap-7 text-sm whitespace-nowrap">
           {NAV.map((n) =>
             n.children ? (
               <div key={n.label} className="relative group">
@@ -94,7 +98,9 @@ export function Header() {
               <Link
                 key={n.to}
                 to={n.to}
-                className="text-muted-foreground hover:text-gold transition-colors"
+                className={`text-muted-foreground hover:text-gold transition-colors ${
+                  n.to === "/contacto" ? "hidden 2xl:inline" : ""
+                }`}
                 activeProps={{ className: "text-gold" }}
               >
                 {n.label}
@@ -103,10 +109,18 @@ export function Header() {
           )}
         </nav>
 
-        <div className="hidden lg:flex items-center gap-4">
+        <div className="hidden lg:flex items-center gap-3">
+          <a
+            href={whatsappUrl("mi proyecto")}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="hidden 2xl:inline-flex items-center gap-2 border border-[#25D366]/50 text-[#25D366] px-4 py-2.5 rounded-sm text-sm font-medium hover:bg-[#25D366]/10 transition"
+          >
+            <WhatsAppIcon className="h-4 w-4" /> WhatsApp
+          </a>
           <Link
             to="/contacto"
-            className="inline-flex items-center gap-2 bg-gradient-gold text-primary-foreground px-5 py-2.5 rounded-sm text-sm font-medium shadow-gold hover:opacity-90 transition"
+            className="inline-flex items-center gap-2 bg-gradient-gold text-primary-foreground px-5 py-2.5 rounded-sm text-sm font-medium shadow-gold whitespace-nowrap hover:opacity-90 transition"
           >
             <Mail className="h-4 w-4" /> Contactar Ahora
           </Link>
@@ -163,10 +177,18 @@ export function Header() {
           )}
           <div className="gold-divider my-4" />
           <a
-            href="mailto:contacto@fernandozea.com"
+            href={whatsappUrl("mi proyecto")}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-2 text-[#25D366] text-lg"
+          >
+            <WhatsAppIcon className="h-5 w-5" /> {WHATSAPP_DISPLAY}
+          </a>
+          <a
+            href={`mailto:${CONTACT_EMAIL}`}
             className="inline-flex items-center gap-2 text-gold text-lg"
           >
-            <Mail className="h-5 w-5" /> contacto@fernandozea.com
+            <Mail className="h-5 w-5" /> {CONTACT_EMAIL}
           </a>
         </nav>
       </div>

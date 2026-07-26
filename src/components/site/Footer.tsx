@@ -1,4 +1,6 @@
 import { Mail } from "lucide-react";
+import { WhatsAppIcon } from "./WhatsAppIcon";
+import { whatsappUrl, WHATSAPP_DISPLAY } from "@/lib/contact";
 import { Link } from "@tanstack/react-router";
 import fzLogo from "@/assets/fz-logo.png.asset.json";
 
@@ -23,6 +25,7 @@ export function Footer() {
           <div>
             <h3 className="font-display text-base mb-3 text-gold">Servicios</h3>
             <ul className="space-y-2 text-sm text-muted-foreground">
+              <li>Publicidad en Medios Propios</li>
               <li>Relaciones Públicas</li>
               <li>Manejo de Crisis</li>
               <li>Relaciones Corporativas</li>
@@ -38,7 +41,9 @@ export function Footer() {
               <li><Link to="/agencia" className="hover:text-gold">La Agencia</Link></li>
               <li><Link to="/servicios/comunicacion-pr" className="hover:text-gold">Comunicación & PR</Link></li>
               <li><Link to="/servicios/marketing-digital" className="hover:text-gold">Marketing Digital</Link></li>
+              <li><Link to="/medios-propios" className="hover:text-gold">Medios Propios</Link></li>
               <li><Link to="/medios" className="hover:text-gold">Presencia en Medios</Link></li>
+              <li><Link to="/insights" className="hover:text-gold">Insights</Link></li>
               <li><Link to="/ecosistema" className="hover:text-gold">Ecosistema Editorial</Link></li>
               <li><Link to="/alianzas" className="hover:text-gold">Alianzas</Link></li>
               <li><Link to="/contacto" className="hover:text-gold">Contacto</Link></li>
@@ -51,6 +56,14 @@ export function Footer() {
               className="inline-flex items-center gap-2 text-sm text-foreground hover:text-gold break-all"
             >
               <Mail className="h-4 w-4 shrink-0" /> contacto@fernandozea.com
+            </a>
+            <a
+              href={whatsappUrl("mi proyecto")}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="mt-3 inline-flex items-center gap-2 text-sm text-[#25D366] hover:opacity-80"
+            >
+              <WhatsAppIcon className="h-4 w-4 shrink-0" /> {WHATSAPP_DISPLAY}
             </a>
             <p className="text-xs text-muted-foreground mt-3">Atendemos en español e inglés</p>
             <p className="text-xs text-muted-foreground">Respuesta en 24 horas hábiles</p>
