@@ -68,7 +68,7 @@ export function Header() {
           </span>
         </Link>
 
-        <nav className="hidden xl:flex items-center gap-7 text-sm">
+        <nav className="hidden xl:flex items-center gap-5 2xl:gap-7 text-sm whitespace-nowrap">
           {NAV.map((n) =>
             n.children ? (
               <div key={n.label} className="relative group">
@@ -112,13 +112,13 @@ export function Header() {
             href={whatsappUrl("mi proyecto")}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 border border-[#25D366]/50 text-[#25D366] px-4 py-2.5 rounded-sm text-sm font-medium hover:bg-[#25D366]/10 transition"
+            className="hidden 2xl:inline-flex items-center gap-2 border border-[#25D366]/50 text-[#25D366] px-4 py-2.5 rounded-sm text-sm font-medium hover:bg-[#25D366]/10 transition"
           >
             <WhatsAppIcon className="h-4 w-4" /> WhatsApp
           </a>
           <Link
             to="/contacto"
-            className="inline-flex items-center gap-2 bg-gradient-gold text-primary-foreground px-5 py-2.5 rounded-sm text-sm font-medium shadow-gold hover:opacity-90 transition"
+            className="inline-flex items-center gap-2 bg-gradient-gold text-primary-foreground px-5 py-2.5 rounded-sm text-sm font-medium shadow-gold whitespace-nowrap hover:opacity-90 transition"
           >
             <Mail className="h-4 w-4" /> Contactar Ahora
           </Link>
