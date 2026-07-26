@@ -36,3 +36,31 @@ export function trackPageView(path: string) {
   if (GA4_ID) window.gtag?.("config", GA4_ID, { page_path: path });
   if (META_PIXEL_ID) window.fbq?.("track", "PageView");
 }
+
+// ---------------------------------------------------------------------------
+// Eventos de conversión
+// ---------------------------------------------------------------------------
+
+/** Clic en un enlace de WhatsApp (wa.me). */
+export function trackWhatsAppClick(location: string, url?: string) {
+  trackEvent("whatsapp_click", { method: "whatsapp", location, link_url: url });
+  trackLead({ method: "whatsapp", location });
+}
+
+/** Clic en un teléfono (tel:) o correo (mailto:). */
+export function trackContactClick(channel: "phone" | "email", location: string, value?: string) {
+  trackEvent(`${channel}_click`, { method: channel, location, contact: value });
+  trackLead({ method: channel, location });
+}
+
+/** El usuario empieza a llenar el formulario (una sola vez por sesión de página). */
+export function trackFormStart(formName: string) {
+  trackEvent("form_start", { form_name: formName });
+}
+
+/** Envío exitoso de un formulario → conversión. */
+export function trackFormSubmit(formName: string, params: Record<string, unknown> = {}) {
+  trackEvent("form_submit", { form_name: formName, ...params });
+  trackLead({ method: "form", form_name: formName, ...params });
+  if (typeof window !== "undefined") window.fbq?.("track", "Contact", { form_name: formName });
+}
