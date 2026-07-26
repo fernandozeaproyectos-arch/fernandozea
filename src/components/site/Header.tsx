@@ -54,13 +54,14 @@ export function Header() {
     <>
     <header
       className={`fixed top-0 inset-x-0 z-50 transition-all duration-300 ${
-        scrolled ? "bg-background/95 backdrop-blur border-b border-border" : "bg-background/80 backdrop-blur"
+        scrolled ? "bg-background/95 backdrop-blur border-b border-border" : "bg-transparent"
       }`}
     >
       <div className="container-px mx-auto max-w-7xl flex items-center justify-between py-3 lg:py-4">
         <Link to="/" className="flex items-center leading-tight">
           <img src={fzLogo.url} alt="Fernando Zea" className="h-12 md:h-14 lg:h-16 w-auto" />
         </Link>
+
 
 
         <nav className="hidden xl:flex items-center gap-5 2xl:gap-7 text-sm whitespace-nowrap">
