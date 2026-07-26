@@ -54,19 +54,14 @@ export function Header() {
     <>
     <header
       className={`fixed top-0 inset-x-0 z-50 transition-all duration-300 ${
-        scrolled ? "bg-background/95 backdrop-blur border-b border-border" : "bg-transparent"
+        scrolled ? "bg-background/95 backdrop-blur border-b border-border" : "bg-background/80 backdrop-blur"
       }`}
     >
-      <div className="container-px mx-auto max-w-7xl flex items-center justify-between py-4">
-        <Link to="/" className="flex items-center gap-3 leading-tight">
-          <img src={fzLogo.url} alt="Fernando Zea" className="h-11 w-auto" />
-          <span className="hidden md:flex flex-col">
-            <span className="font-display text-base text-foreground">Fernando Zea</span>
-            <span className="text-[9px] uppercase tracking-[0.2em] text-muted-foreground">
-              Comunicación · PR · Marketing Digital
-            </span>
-          </span>
+      <div className="container-px mx-auto max-w-7xl flex items-center justify-between py-3 lg:py-4">
+        <Link to="/" className="flex items-center leading-tight">
+          <img src={fzLogo.url} alt="Fernando Zea" className="h-12 md:h-14 lg:h-16 w-auto" />
         </Link>
+
 
         <nav className="hidden xl:flex items-center gap-5 2xl:gap-7 text-sm whitespace-nowrap">
           {NAV.map((n) =>
