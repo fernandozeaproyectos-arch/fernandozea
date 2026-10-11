@@ -1,11 +1,20 @@
+export type CtaTo = "/servicios/comunicacion-pr" | "/servicios/marketing-digital" | "/medios-propios";
+
 export type Post = {
   slug: string;
   title: string;
   summary: string;
-  date: string;
-  dateLabel: string;
+  category: string;
+  /** Fecha técnica interna (no se muestra). */
+  date?: string;
+  dateLabel?: string;
+  /** Párrafos; los que empiezan con "## " se muestran como subtítulo. */
   body: string[];
+  cta: { label: string; to: CtaTo };
 };
+
+const PR = { label: "Ver servicio de Comunicación y PR", to: "/servicios/comunicacion-pr" } as const;
+const MD = { label: "Ver servicio de Marketing Digital", to: "/servicios/marketing-digital" } as const;
 
 export const POSTS: Post[] = [
   {
