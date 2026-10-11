@@ -45,7 +45,6 @@ const REFS: Ref[] = [
 ];
 
 const CATS: Cat[] = ["Entrevistas y perfiles", "Prensa, radio y video", "Conferencias y eventos", "Colaboraciones en medios vinculados"];
-const YEARS = Array.from(new Set(REFS.map((r) => r.year).filter(Boolean) as string[])).sort().reverse();
 
 export const Route = createFileRoute("/prensa")({
   head: () => ({
@@ -74,9 +73,8 @@ function Chip({ active, onClick, children }: { active: boolean; onClick: () => v
 }
 
 function Prensa() {
-  const [year, setYear] = useState("Todas");
   const [cat, setCat] = useState<string>("Todas");
-  const list = REFS.filter((r) => (year === "Todas" || r.year === year) && (cat === "Todas" || r.cat === cat));
+  const list = REFS.filter((r) => cat === "Todas" || r.cat === cat);
 
   return (
     <PageShell>
@@ -90,15 +88,9 @@ function Prensa() {
           </p>
           <Link to="/medios" className="mt-4 inline-block text-sm text-gold hover:underline">Consultar casos profesionales →</Link>
 
-          <div className="mt-10 space-y-4">
-            <div className="flex flex-wrap gap-2">
-              <Chip active={cat === "Todas"} onClick={() => setCat("Todas")}>Todas</Chip>
-              {CATS.map((c) => <Chip key={c} active={cat === c} onClick={() => setCat(c)}>{c}</Chip>)}
-            </div>
-            <div className="flex flex-wrap gap-2">
-              <Chip active={year === "Todas"} onClick={() => setYear("Todas")}>Todos los años</Chip>
-              {YEARS.map((y) => <Chip key={y} active={year === y} onClick={() => setYear(y)}>{y}</Chip>)}
-            </div>
+          <div className="mt-10 flex flex-wrap gap-2">
+            <Chip active={cat === "Todas"} onClick={() => setCat("Todas")}>Todas</Chip>
+            {CATS.map((c) => <Chip key={c} active={cat === c} onClick={() => setCat(c)}>{c}</Chip>)}
           </div>
 
           <p className="mt-6 text-sm text-muted-foreground">{list.length} de {REFS.length} referencias</p>
@@ -128,7 +120,7 @@ function Prensa() {
             ))}
           </div>
           {list.length === 0 && (
-            <p className="mt-6 text-muted-foreground">No hay referencias con estos filtros. <button className="text-gold underline" onClick={() => { setYear("Todas"); setCat("Todas"); }}>Ver todas</button></p>
+            <p className="mt-6 text-muted-foreground">No hay referencias con estos filtros. <button className="text-gold underline" onClick={() => setCat("Todas")}>Ver todas</button></p>
           )}
         </div>
       </section>
