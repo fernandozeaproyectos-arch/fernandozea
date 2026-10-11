@@ -31,7 +31,7 @@ const NAV: NavItem[] = [
     ],
   },
   { to: "/medios-propios", label: "Medios Propios" },
-  { to: "/medios", label: "Medios" },
+  { to: "/prensa", label: "Prensa y colaboraciones" },
   { to: "/insights", label: "Insights" },
   { to: "/ecosistema", label: "Ecosistema" },
   { to: "/alianzas", label: "Alianzas" },
