@@ -8,3 +8,5 @@
 > Commits you push to the connected branch sync back to Lovable and show up in
 > the editor, so keep the branch in a working state.
 <!-- LOVABLE:END -->
+
+- Keep desktop and mobile header navigation driven by the same item list, using existing dropdown controls and collapsed mobile groups, so all destinations remain available without crowding the header.

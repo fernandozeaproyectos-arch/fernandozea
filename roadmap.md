@@ -1,0 +1,3 @@
+- [x] Convert the existing logo favicon to black while preserving transparency.
+- [x] Shorten header navigation and retain all destinations in desktop dropdowns and mobile expandable groups.
+- [x] Verify favicon delivery and desktop/mobile navigation in one final browser check.

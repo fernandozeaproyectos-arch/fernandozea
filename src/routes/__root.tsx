@@ -89,12 +89,10 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { name: "twitter:title", content: "Fernando Zea | Relaciones Públicas, Comunicación Integral, Marketing Digital e IA · Américas" },
       { property: "og:description", content: "Agencia de relaciones públicas, comunicación integral, marketing digital avanzado e inteligencia artificial con cobertura en México, EUA y América Latina." },
       { name: "twitter:description", content: "Agencia de relaciones públicas, comunicación integral, marketing digital avanzado e inteligencia artificial con cobertura en México, EUA y América Latina." },
-      { property: "og:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/66b79657-058a-4f15-8183-62e720419ce7/id-preview-3f7e4b2f--801cfc8b-25e6-4ff3-98bf-bef1d7e8f375.lovable.app-1781912758062.png" },
-      { name: "twitter:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/66b79657-058a-4f15-8183-62e720419ce7/id-preview-3f7e4b2f--801cfc8b-25e6-4ff3-98bf-bef1d7e8f375.lovable.app-1781912758062.png" },
     ],
     links: [
       { rel: "stylesheet", href: appCss },
-      { rel: "icon", type: "image/png", href: "/favicon.png?v=20261011" },
+      { rel: "icon", type: "image/png", href: "/favicon.png?v=20261011-black" },
       { rel: "apple-touch-icon", href: "/apple-touch-icon.png?v=20261011" },
       { rel: "preconnect", href: "https://fonts.googleapis.com" },
       { rel: "preconnect", href: "https://fonts.gstatic.com", crossOrigin: "anonymous" },
