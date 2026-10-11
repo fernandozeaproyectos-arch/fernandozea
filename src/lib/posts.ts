@@ -22,6 +22,8 @@ export const POSTS: Post[] = [
     title: "Cómo elegir una agencia de relaciones públicas en México",
     summary:
       "Qué preguntar, qué señales de alerta identificar y cómo saber si una agencia realmente tiene acceso a medios en México, EUA y Colombia.",
+    category: "Relaciones Públicas",
+    cta: PR,
     date: "2026-06-18",
     dateLabel: "18 de junio, 2026",
     body: [
@@ -38,6 +40,8 @@ export const POSTS: Post[] = [
     title: "Qué hacer en las primeras 24 horas de una crisis de reputación",
     summary:
       "El protocolo mínimo para contener una crisis: quién habla, qué se dice y qué nunca se debe hacer durante el primer día.",
+    category: "Manejo de Crisis",
+    cta: PR,
     date: "2026-07-02",
     dateLabel: "2 de julio, 2026",
     body: [
