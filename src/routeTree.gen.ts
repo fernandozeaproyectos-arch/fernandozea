@@ -9,6 +9,7 @@
 // Additionally, you should also exclude this file from your linter and/or formatter to prevent it from being checked or modified.
 
 import { Route as rootRouteImport } from './routes/__root'
+import { Route as PrensaRouteImport } from './routes/prensa'
 import { Route as MediosPropiosRouteImport } from './routes/medios-propios'
 import { Route as MediosRouteImport } from './routes/medios'
 import { Route as EcosistemaRouteImport } from './routes/ecosistema'
@@ -21,6 +22,11 @@ import { Route as ServiciosMarketingDigitalRouteImport } from './routes/servicio
 import { Route as ServiciosComunicacionPrRouteImport } from './routes/servicios.comunicacion-pr'
 import { Route as InsightsSlugRouteImport } from './routes/insights.$slug'
 
+const PrensaRoute = PrensaRouteImport.update({
+  id: '/prensa',
+  path: '/prensa',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const MediosPropiosRoute = MediosPropiosRouteImport.update({
   id: '/medios-propios',
   path: '/medios-propios',
@@ -86,6 +92,7 @@ export interface FileRoutesByFullPath {
   '/ecosistema': typeof EcosistemaRoute
   '/medios': typeof MediosRoute
   '/medios-propios': typeof MediosPropiosRoute
+  '/prensa': typeof PrensaRoute
   '/insights/$slug': typeof InsightsSlugRoute
   '/servicios/comunicacion-pr': typeof ServiciosComunicacionPrRoute
   '/servicios/marketing-digital': typeof ServiciosMarketingDigitalRoute
@@ -99,6 +106,7 @@ export interface FileRoutesByTo {
   '/ecosistema': typeof EcosistemaRoute
   '/medios': typeof MediosRoute
   '/medios-propios': typeof MediosPropiosRoute
+  '/prensa': typeof PrensaRoute
   '/insights/$slug': typeof InsightsSlugRoute
   '/servicios/comunicacion-pr': typeof ServiciosComunicacionPrRoute
   '/servicios/marketing-digital': typeof ServiciosMarketingDigitalRoute
@@ -113,6 +121,7 @@ export interface FileRoutesById {
   '/ecosistema': typeof EcosistemaRoute
   '/medios': typeof MediosRoute
   '/medios-propios': typeof MediosPropiosRoute
+  '/prensa': typeof PrensaRoute
   '/insights/$slug': typeof InsightsSlugRoute
   '/servicios/comunicacion-pr': typeof ServiciosComunicacionPrRoute
   '/servicios/marketing-digital': typeof ServiciosMarketingDigitalRoute
@@ -128,6 +137,7 @@ export interface FileRouteTypes {
     | '/ecosistema'
     | '/medios'
     | '/medios-propios'
+    | '/prensa'
     | '/insights/$slug'
     | '/servicios/comunicacion-pr'
     | '/servicios/marketing-digital'
@@ -141,6 +151,7 @@ export interface FileRouteTypes {
     | '/ecosistema'
     | '/medios'
     | '/medios-propios'
+    | '/prensa'
     | '/insights/$slug'
     | '/servicios/comunicacion-pr'
     | '/servicios/marketing-digital'
@@ -154,6 +165,7 @@ export interface FileRouteTypes {
     | '/ecosistema'
     | '/medios'
     | '/medios-propios'
+    | '/prensa'
     | '/insights/$slug'
     | '/servicios/comunicacion-pr'
     | '/servicios/marketing-digital'
@@ -168,6 +180,7 @@ export interface RootRouteChildren {
   EcosistemaRoute: typeof EcosistemaRoute
   MediosRoute: typeof MediosRoute
   MediosPropiosRoute: typeof MediosPropiosRoute
+  PrensaRoute: typeof PrensaRoute
   InsightsSlugRoute: typeof InsightsSlugRoute
   ServiciosComunicacionPrRoute: typeof ServiciosComunicacionPrRoute
   ServiciosMarketingDigitalRoute: typeof ServiciosMarketingDigitalRoute
@@ -176,6 +189,13 @@ export interface RootRouteChildren {
 
 declare module '@tanstack/react-router' {
   interface FileRoutesByPath {
+    '/prensa': {
+      id: '/prensa'
+      path: '/prensa'
+      fullPath: '/prensa'
+      preLoaderRoute: typeof PrensaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/medios-propios': {
       id: '/medios-propios'
       path: '/medios-propios'
@@ -264,6 +284,7 @@ const rootRouteChildren: RootRouteChildren = {
   EcosistemaRoute: EcosistemaRoute,
   MediosRoute: MediosRoute,
   MediosPropiosRoute: MediosPropiosRoute,
+  PrensaRoute: PrensaRoute,
   InsightsSlugRoute: InsightsSlugRoute,
   ServiciosComunicacionPrRoute: ServiciosComunicacionPrRoute,
   ServiciosMarketingDigitalRoute: ServiciosMarketingDigitalRoute,
