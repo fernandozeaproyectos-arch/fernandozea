@@ -120,7 +120,7 @@ function MediosPropios() {
           <div>
             <SectionLabel>Por qué medios propios</SectionLabel>
             <h2 className="font-display text-3xl lg:text-4xl leading-tight">
-              La ventaja de publicar con el dueño del medio
+              La ventaja de publicar con el fundador del medio
             </h2>
             <div className="mt-8 space-y-5">
               {VENTAJAS.map((v) => (
