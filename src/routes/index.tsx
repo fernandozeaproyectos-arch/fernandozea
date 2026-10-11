@@ -21,24 +21,37 @@ export const Route = createFileRoute("/")({
           "Agencia de relaciones públicas en Guadalajara y México con red editorial propia. Cobertura en Estados Unidos, Colombia y América Latina.",
       },
       { property: "og:title", content: "Agencia de Relaciones Públicas en Guadalajara y México | Fernando Zea" },
-      { property: "og:description", content: "PR, manejo de crisis, marketing digital y publicación en nuestra red de 3 medios propios." },
+      { property: "og:description", content: "Comunicación corporativa, relaciones públicas, presencia en medios y consultoría de reputación para empresas, marcas y líderes." },
       { property: "og:type", content: "website" },
+      { property: "og:url", content: "https://fernandozea.com/" },
       { property: "og:locale", content: "es_MX" },
+      { property: "og:image", content: "https://fernandozea.com/og-home.png" },
+      { property: "og:image:width", content: "1200" },
+      { property: "og:image:height", content: "630" },
+      { property: "og:image:type", content: "image/png" },
       { name: "twitter:card", content: "summary_large_image" },
+      { name: "twitter:title", content: "Agencia de Relaciones Públicas en Guadalajara y México | Fernando Zea" },
+      { name: "twitter:description", content: "Comunicación corporativa, relaciones públicas, presencia en medios y consultoría de reputación para empresas, marcas y líderes." },
+      { name: "twitter:image", content: "https://fernandozea.com/og-home.png" },
     ],
-    links: [{ rel: "canonical", href: "/" }],
+    links: [{ rel: "canonical", href: "https://fernandozea.com/" }],
   }),
   component: Home,
 });
 
 const HIGHLIGHTS = [
-  { icon: Newspaper, t: "Medios Propios", d: "Publica tu marca en nuestros 3 medios digitales propios.", to: "/medios-propios" },
-  { icon: Globe, t: "Cobertura Continental", d: "Red activa en México, EUA, Colombia y +10 países.", to: "/agencia" },
-  { icon: Radio, t: "Acceso Directo a Medios", d: "Relaciones con TV, radio, prensa y digital.", to: "/medios" },
-  { icon: ShieldAlert, t: "Manejo de Crisis", d: "Contención mediática en tiempo real.", to: "/servicios/comunicacion-pr" },
-  { icon: Sparkles, t: "Marketing Digital", d: "Estrategias data-driven de alto impacto.", to: "/servicios/marketing-digital" },
-  { icon: Code2, t: "Desarrollo Web", d: "Sitios de alto rendimiento y diseño premium.", to: "/servicios/marketing-digital" },
-  { icon: Brain, t: "IA Aplicada", d: "Inteligencia artificial al servicio del marketing.", to: "/servicios/marketing-digital" },
+  { icon: Radio, t: "Comunicación Corporativa y PR", d: "Nuestro servicio central: estrategia, mensajes y relaciones públicas para empresas y líderes.", to: "/servicios/comunicacion-pr" },
+  { icon: Globe, t: "Posicionamiento en Medios", d: "Relación con prensa, radio, TV y medios digitales en México y el extranjero.", to: "/medios" },
+  { icon: ShieldAlert, t: "Consultoría de Comunicación y Reputación", d: "Diagnóstico, vocería y manejo de crisis para proteger tu reputación.", to: "/servicios/comunicacion-pr" },
+  { icon: Newspaper, t: "Publicaciones en Medios Propios", d: "Espacios comerciales en nuestros 3 medios digitales, identificados como contenido contratado.", to: "/medios-propios" },
+  { icon: Sparkles, t: "Complementarios: Digital, Web e IA", d: "Marketing digital, desarrollo web e inteligencia artificial en apoyo a la estrategia de comunicación.", to: "/servicios/marketing-digital" },
+] as const;
+
+const CREDENCIALES = [
+  "Colaborador editorial de MVS Negocios",
+  "Corresponsal en Jalisco y aliado comercial de Grupo Mundo Ejecutivo",
+  "Más de 300 emisiones de Capitaliza tu Talento en Grupo Fórmula",
+  "Fundador y director de tres medios digitales propios",
 ] as const;
 
 const MEDIOS_PROPIOS = [
