@@ -33,7 +33,6 @@ export const Route = createFileRoute("/insights/$slug")({
             "@type": "Article",
             headline: post.title,
             description: post.summary,
-            datePublished: post.date,
             author: { "@type": "Person", name: "Fernando Zea" },
           }),
         },
@@ -66,15 +65,22 @@ function PostPage() {
           <Link to="/insights" className="inline-flex items-center gap-2 text-sm text-muted-foreground hover:text-gold mb-8">
             <ArrowLeft className="h-4 w-4" /> Insights
           </Link>
-          <SectionLabel>{post.dateLabel}</SectionLabel>
+          <SectionLabel>{post.category}</SectionLabel>
           <h1 className="font-display text-3xl lg:text-5xl leading-tight">{post.title}</h1>
           <p className="mt-5 text-lg text-muted-foreground leading-relaxed">{post.summary}</p>
           <div className="gold-divider my-10" />
           <div className="space-y-6 text-[15px] leading-relaxed text-muted-foreground">
-            {post.body.map((p: string) => (
-              <p key={p.slice(0, 32)}>{p}</p>
-            ))}
+            {post.body.map((p: string) =>
+              p.startsWith("## ") ? (
+                <h2 key={p} className="font-display text-xl lg:text-2xl text-foreground pt-4">{p.slice(3)}</h2>
+              ) : (
+                <p key={p.slice(0, 32)}>{p}</p>
+              ),
+            )}
           </div>
+          <Link to={post.cta.to} className="mt-10 inline-flex items-center gap-2 text-gold text-sm font-medium hover:underline">
+            {post.cta.label} →
+          </Link>
           <div className="mt-12 bg-card border border-gold/30 rounded-md p-8">
             <h2 className="font-display text-2xl">¿Tienes un caso parecido?</h2>
             <p className="text-muted-foreground mt-2 text-sm">Respondemos en máximo 24 horas hábiles.</p>

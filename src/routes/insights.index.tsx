@@ -32,16 +32,14 @@ function Insights() {
             Ideas Aplicables sobre Comunicación, Crisis y Marketing
           </h1>
           <p className="mt-6 text-muted-foreground max-w-3xl leading-relaxed">
-            Publicamos lo que aplicamos con clientes: criterios de decisión, protocolos y aprendizajes
-            de campo. Sin humo y sin cifras infladas.
+            Una biblioteca de contenido práctico y atemporal: criterios de decisión, protocolos y
+            aprendizajes de campo. Sin humo y sin cifras infladas.
           </p>
 
           <div className="grid md:grid-cols-2 gap-6 mt-12">
             {POSTS.map((p) => (
               <article key={p.slug} className="bg-card border border-border p-7 rounded-md hover:border-gold/40 transition flex flex-col">
-                <time dateTime={p.date} className="text-xs uppercase tracking-widest text-muted-foreground">
-                  {p.dateLabel}
-                </time>
+                <span className="text-xs uppercase tracking-widest text-gold">{p.category}</span>
                 <h2 className="font-display text-2xl mt-3 leading-tight">{p.title}</h2>
                 <p className="text-sm text-muted-foreground mt-3 leading-relaxed flex-1">{p.summary}</p>
                 <Link
