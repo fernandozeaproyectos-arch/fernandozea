@@ -14,7 +14,7 @@ export function Footer() {
         </h2>
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
           <div>
-            <img src={fzLogo.url} alt="Fernando Zea" className="h-12 w-auto mb-3" />
+            <img src={fzLogo.url} alt="Fernando Zea" width={962} height={900} className="h-12 w-auto object-contain mb-3" />
             <p className="text-sm text-muted-foreground leading-relaxed">
               Comunicación Integral · Relaciones Públicas · Marketing Digital & IA
             </p>

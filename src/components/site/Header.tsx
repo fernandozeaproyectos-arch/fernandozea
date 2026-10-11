@@ -67,8 +67,8 @@ export function Header() {
       }`}
     >
       <div className="container-px mx-auto max-w-7xl flex items-center justify-between py-3 lg:py-4">
-        <Link to="/" className="flex items-center leading-tight">
-          <img src={fzLogo.url} alt="Fernando Zea" className="h-12 md:h-14 lg:h-16 w-auto" />
+        <Link to="/" className="flex shrink-0 items-center leading-tight">
+          <img src={fzLogo.url} alt="Fernando Zea" width={962} height={900} className="h-12 md:h-14 lg:h-16 w-auto shrink-0 object-contain" />
         </Link>
 
         <nav className="hidden xl:flex items-center gap-4 2xl:gap-6 text-sm whitespace-nowrap">
@@ -159,7 +159,7 @@ export function Header() {
       <div className="fixed inset-0 z-[60] bg-background overflow-y-auto">
         <div className="container-px mx-auto max-w-7xl py-6 flex items-center justify-between">
           <Link to="/" onClick={() => setOpen(false)}>
-            <img src={fzLogo.url} alt="Fernando Zea" className="h-12 w-auto" />
+            <img src={fzLogo.url} alt="Fernando Zea" width={962} height={900} className="h-12 w-auto shrink-0 object-contain" />
           </Link>
 
           <button onClick={() => setOpen(false)} aria-label="Cerrar menú" className="p-2">
