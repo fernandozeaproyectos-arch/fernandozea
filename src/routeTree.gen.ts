@@ -9,41 +9,22 @@
 // Additionally, you should also exclude this file from your linter and/or formatter to prevent it from being checked or modified.
 
 import { Route as rootRouteImport } from './routes/__root'
-import { Route as MediosPropiosRouteImport } from './routes/medios-propios'
-import { Route as MediosRouteImport } from './routes/medios'
-import { Route as EcosistemaRouteImport } from './routes/ecosistema'
-import { Route as ContactoRouteImport } from './routes/contacto'
-import { Route as AlianzasRouteImport } from './routes/alianzas'
-import { Route as AgenciaRouteImport } from './routes/agencia'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as AgenciaRouteImport } from './routes/agencia'
+import { Route as AlianzasRouteImport } from './routes/alianzas'
+import { Route as ContactoRouteImport } from './routes/contacto'
+import { Route as EcosistemaRouteImport } from './routes/ecosistema'
+import { Route as MediosRouteImport } from './routes/medios'
+import { Route as MediosPropiosRouteImport } from './routes/medios-propios'
+import { Route as PrensaRouteImport } from './routes/prensa'
 import { Route as InsightsIndexRouteImport } from './routes/insights.index'
-import { Route as ServiciosMarketingDigitalRouteImport } from './routes/servicios.marketing-digital'
-import { Route as ServiciosComunicacionPrRouteImport } from './routes/servicios.comunicacion-pr'
 import { Route as InsightsSlugRouteImport } from './routes/insights.$slug'
+import { Route as ServiciosComunicacionPrRouteImport } from './routes/servicios.comunicacion-pr'
+import { Route as ServiciosMarketingDigitalRouteImport } from './routes/servicios.marketing-digital'
 
-const MediosPropiosRoute = MediosPropiosRouteImport.update({
-  id: '/medios-propios',
-  path: '/medios-propios',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const MediosRoute = MediosRouteImport.update({
-  id: '/medios',
-  path: '/medios',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const EcosistemaRoute = EcosistemaRouteImport.update({
-  id: '/ecosistema',
-  path: '/ecosistema',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const ContactoRoute = ContactoRouteImport.update({
-  id: '/contacto',
-  path: '/contacto',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const AlianzasRoute = AlianzasRouteImport.update({
-  id: '/alianzas',
-  path: '/alianzas',
+const IndexRoute = IndexRouteImport.update({
+  id: '/',
+  path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
 const AgenciaRoute = AgenciaRouteImport.update({
@@ -51,14 +32,49 @@ const AgenciaRoute = AgenciaRouteImport.update({
   path: '/agencia',
   getParentRoute: () => rootRouteImport,
 } as any)
-const IndexRoute = IndexRouteImport.update({
-  id: '/',
-  path: '/',
+const AlianzasRoute = AlianzasRouteImport.update({
+  id: '/alianzas',
+  path: '/alianzas',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ContactoRoute = ContactoRouteImport.update({
+  id: '/contacto',
+  path: '/contacto',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const EcosistemaRoute = EcosistemaRouteImport.update({
+  id: '/ecosistema',
+  path: '/ecosistema',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const MediosRoute = MediosRouteImport.update({
+  id: '/medios',
+  path: '/medios',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const MediosPropiosRoute = MediosPropiosRouteImport.update({
+  id: '/medios-propios',
+  path: '/medios-propios',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PrensaRoute = PrensaRouteImport.update({
+  id: '/prensa',
+  path: '/prensa',
   getParentRoute: () => rootRouteImport,
 } as any)
 const InsightsIndexRoute = InsightsIndexRouteImport.update({
   id: '/insights/',
   path: '/insights/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const InsightsSlugRoute = InsightsSlugRouteImport.update({
+  id: '/insights/$slug',
+  path: '/insights/$slug',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ServiciosComunicacionPrRoute = ServiciosComunicacionPrRouteImport.update({
+  id: '/servicios/comunicacion-pr',
+  path: '/servicios/comunicacion-pr',
   getParentRoute: () => rootRouteImport,
 } as any)
 const ServiciosMarketingDigitalRoute =
@@ -67,16 +83,6 @@ const ServiciosMarketingDigitalRoute =
     path: '/servicios/marketing-digital',
     getParentRoute: () => rootRouteImport,
   } as any)
-const ServiciosComunicacionPrRoute = ServiciosComunicacionPrRouteImport.update({
-  id: '/servicios/comunicacion-pr',
-  path: '/servicios/comunicacion-pr',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const InsightsSlugRoute = InsightsSlugRouteImport.update({
-  id: '/insights/$slug',
-  path: '/insights/$slug',
-  getParentRoute: () => rootRouteImport,
-} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
@@ -86,6 +92,7 @@ export interface FileRoutesByFullPath {
   '/ecosistema': typeof EcosistemaRoute
   '/medios': typeof MediosRoute
   '/medios-propios': typeof MediosPropiosRoute
+  '/prensa': typeof PrensaRoute
   '/insights/$slug': typeof InsightsSlugRoute
   '/servicios/comunicacion-pr': typeof ServiciosComunicacionPrRoute
   '/servicios/marketing-digital': typeof ServiciosMarketingDigitalRoute
@@ -99,6 +106,7 @@ export interface FileRoutesByTo {
   '/ecosistema': typeof EcosistemaRoute
   '/medios': typeof MediosRoute
   '/medios-propios': typeof MediosPropiosRoute
+  '/prensa': typeof PrensaRoute
   '/insights/$slug': typeof InsightsSlugRoute
   '/servicios/comunicacion-pr': typeof ServiciosComunicacionPrRoute
   '/servicios/marketing-digital': typeof ServiciosMarketingDigitalRoute
@@ -113,6 +121,7 @@ export interface FileRoutesById {
   '/ecosistema': typeof EcosistemaRoute
   '/medios': typeof MediosRoute
   '/medios-propios': typeof MediosPropiosRoute
+  '/prensa': typeof PrensaRoute
   '/insights/$slug': typeof InsightsSlugRoute
   '/servicios/comunicacion-pr': typeof ServiciosComunicacionPrRoute
   '/servicios/marketing-digital': typeof ServiciosMarketingDigitalRoute
@@ -128,6 +137,7 @@ export interface FileRouteTypes {
     | '/ecosistema'
     | '/medios'
     | '/medios-propios'
+    | '/prensa'
     | '/insights/$slug'
     | '/servicios/comunicacion-pr'
     | '/servicios/marketing-digital'
@@ -141,6 +151,7 @@ export interface FileRouteTypes {
     | '/ecosistema'
     | '/medios'
     | '/medios-propios'
+    | '/prensa'
     | '/insights/$slug'
     | '/servicios/comunicacion-pr'
     | '/servicios/marketing-digital'
@@ -154,6 +165,7 @@ export interface FileRouteTypes {
     | '/ecosistema'
     | '/medios'
     | '/medios-propios'
+    | '/prensa'
     | '/insights/$slug'
     | '/servicios/comunicacion-pr'
     | '/servicios/marketing-digital'
@@ -168,6 +180,7 @@ export interface RootRouteChildren {
   EcosistemaRoute: typeof EcosistemaRoute
   MediosRoute: typeof MediosRoute
   MediosPropiosRoute: typeof MediosPropiosRoute
+  PrensaRoute: typeof PrensaRoute
   InsightsSlugRoute: typeof InsightsSlugRoute
   ServiciosComunicacionPrRoute: typeof ServiciosComunicacionPrRoute
   ServiciosMarketingDigitalRoute: typeof ServiciosMarketingDigitalRoute
@@ -176,39 +189,11 @@ export interface RootRouteChildren {
 
 declare module '@tanstack/react-router' {
   interface FileRoutesByPath {
-    '/medios-propios': {
-      id: '/medios-propios'
-      path: '/medios-propios'
-      fullPath: '/medios-propios'
-      preLoaderRoute: typeof MediosPropiosRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/medios': {
-      id: '/medios'
-      path: '/medios'
-      fullPath: '/medios'
-      preLoaderRoute: typeof MediosRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/ecosistema': {
-      id: '/ecosistema'
-      path: '/ecosistema'
-      fullPath: '/ecosistema'
-      preLoaderRoute: typeof EcosistemaRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/contacto': {
-      id: '/contacto'
-      path: '/contacto'
-      fullPath: '/contacto'
-      preLoaderRoute: typeof ContactoRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/alianzas': {
-      id: '/alianzas'
-      path: '/alianzas'
-      fullPath: '/alianzas'
-      preLoaderRoute: typeof AlianzasRouteImport
+    '/': {
+      id: '/'
+      path: '/'
+      fullPath: '/'
+      preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/agencia': {
@@ -218,11 +203,46 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AgenciaRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/': {
-      id: '/'
-      path: '/'
-      fullPath: '/'
-      preLoaderRoute: typeof IndexRouteImport
+    '/alianzas': {
+      id: '/alianzas'
+      path: '/alianzas'
+      fullPath: '/alianzas'
+      preLoaderRoute: typeof AlianzasRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/contacto': {
+      id: '/contacto'
+      path: '/contacto'
+      fullPath: '/contacto'
+      preLoaderRoute: typeof ContactoRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/ecosistema': {
+      id: '/ecosistema'
+      path: '/ecosistema'
+      fullPath: '/ecosistema'
+      preLoaderRoute: typeof EcosistemaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/medios': {
+      id: '/medios'
+      path: '/medios'
+      fullPath: '/medios'
+      preLoaderRoute: typeof MediosRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/medios-propios': {
+      id: '/medios-propios'
+      path: '/medios-propios'
+      fullPath: '/medios-propios'
+      preLoaderRoute: typeof MediosPropiosRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/prensa': {
+      id: '/prensa'
+      path: '/prensa'
+      fullPath: '/prensa'
+      preLoaderRoute: typeof PrensaRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/insights/': {
@@ -232,11 +252,11 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof InsightsIndexRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/servicios/marketing-digital': {
-      id: '/servicios/marketing-digital'
-      path: '/servicios/marketing-digital'
-      fullPath: '/servicios/marketing-digital'
-      preLoaderRoute: typeof ServiciosMarketingDigitalRouteImport
+    '/insights/$slug': {
+      id: '/insights/$slug'
+      path: '/insights/$slug'
+      fullPath: '/insights/$slug'
+      preLoaderRoute: typeof InsightsSlugRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/servicios/comunicacion-pr': {
@@ -246,11 +266,11 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ServiciosComunicacionPrRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/insights/$slug': {
-      id: '/insights/$slug'
-      path: '/insights/$slug'
-      fullPath: '/insights/$slug'
-      preLoaderRoute: typeof InsightsSlugRouteImport
+    '/servicios/marketing-digital': {
+      id: '/servicios/marketing-digital'
+      path: '/servicios/marketing-digital'
+      fullPath: '/servicios/marketing-digital'
+      preLoaderRoute: typeof ServiciosMarketingDigitalRouteImport
       parentRoute: typeof rootRouteImport
     }
   }
@@ -264,6 +284,7 @@ const rootRouteChildren: RootRouteChildren = {
   EcosistemaRoute: EcosistemaRoute,
   MediosRoute: MediosRoute,
   MediosPropiosRoute: MediosPropiosRoute,
+  PrensaRoute: PrensaRoute,
   InsightsSlugRoute: InsightsSlugRoute,
   ServiciosComunicacionPrRoute: ServiciosComunicacionPrRoute,
   ServiciosMarketingDigitalRoute: ServiciosMarketingDigitalRoute,
