@@ -94,8 +94,8 @@ function Home() {
               </h2>
               <p className="mt-6 text-base lg:text-lg text-muted-foreground max-w-xl leading-relaxed">
                 Relaciones públicas, posicionamiento en medios, manejo de crisis, desarrollo web,
-                marketing digital e inteligencia artificial para empresas y líderes con presencia
-                en todo el continente americano.
+                marketing digital e inteligencia artificial para empresas, marcas y líderes en México,
+                Estados Unidos y Latinoamérica.
               </p>
               <div className="mt-8 flex flex-wrap gap-4">
                 <Link to="/contacto" className="inline-flex items-center gap-2 bg-gradient-gold text-primary-foreground px-7 py-4 rounded-sm font-medium shadow-gold hover:opacity-90 transition">
@@ -107,7 +107,7 @@ function Home() {
                 </Link>
               </div>
               <div className="mt-10 grid grid-cols-3 gap-3 max-w-md">
-                {[["3","Medios fundados"],["12","Años de experiencia"],["+50","Medios aliados"]].map(([n,l]) => (
+                {[["20","Años de trayectoria"],["+300","Emisiones en Grupo Fórmula"],["3","Medios propios"]].map(([n,l]) => (
                   <div key={l} className="bg-card/60 border border-border rounded-md px-3 py-3 backdrop-blur">
                     <div className="font-display text-2xl text-gold">{n}</div>
                     <p className="text-[10px] uppercase tracking-widest text-muted-foreground mt-1 leading-tight">{l}</p>
@@ -143,10 +143,10 @@ function Home() {
         <div className="container-px mx-auto max-w-7xl">
           <SectionLabel>Qué hacemos</SectionLabel>
           <h2 className="font-display text-3xl lg:text-5xl max-w-3xl leading-tight">
-            Comunicación estratégica y marketing digital para líderes de las Américas
+            Comunicación corporativa y relaciones públicas, con servicios que la complementan
           </h2>
           <p className="mt-6 text-muted-foreground max-w-3xl leading-relaxed">
-            Nuestra prioridad comercial es nuestra red editorial propia; alrededor de ella construimos PR, manejo de crisis y marketing digital. Explora cada área en detalle.
+            El eje es la comunicación corporativa y las relaciones públicas. A partir de ahí trabajamos el posicionamiento en medios, la consultoría de reputación y las publicaciones en nuestros medios propios. Marketing digital, web e IA se suman como apoyo a esa estrategia.
           </p>
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5 mt-12">
             {HIGHLIGHTS.map((p) => (
@@ -230,8 +230,13 @@ function Home() {
                 Estratega de comunicación con red en toda América
               </h2>
               <p className="mt-5 text-muted-foreground leading-relaxed">
-                Fernando Zea es ingeniero, agente de negocios y estratega de comunicación con más de una década de experiencia en medios, corporativo y marketing digital. Ha colaborado con marcas, líderes y organizaciones en México, Estados Unidos y Latinoamérica.
+                Fernando Zea es estratega de comunicación con 20 años de trayectoria en medios, comunicación corporativa y marketing digital, con experiencia en el sector de venta directa y network marketing.
               </p>
+              <ul className="mt-5 space-y-2 text-sm text-foreground/90">
+                {CREDENCIALES.map((c) => (
+                  <li key={c} className="flex gap-2"><span className="text-gold">—</span>{c}</li>
+                ))}
+              </ul>
               <p className="mt-4 text-muted-foreground leading-relaxed">
                 Su trabajo combina relaciones públicas, acceso a medios, manejo de crisis y tecnología avanzada para construir autoridad y resultados medibles.
               </p>
@@ -240,6 +245,17 @@ function Home() {
               </Link>
             </div>
           </div>
+        </div>
+      </section>
+
+      {/* ESPECIALIDAD SECTORIAL */}
+      <section className="py-20 lg:py-24">
+        <div className="container-px mx-auto max-w-7xl">
+          <SectionLabel>Especialidad sectorial</SectionLabel>
+          <h2 className="font-display text-3xl lg:text-4xl leading-tight max-w-3xl">Experiencia en empresas de venta directa y network marketing</h2>
+          <p className="mt-5 text-foreground/80 max-w-3xl leading-relaxed">
+            Conocemos cómo se comunica una empresa cuya fuerza está en su red de distribuidores. Acompañamos la comunicación corporativa, el posicionamiento de marca y producto, la comunicación con distribuidores y líderes, y los lanzamientos y eventos. No ofrecemos asesoría legal ni regulatoria.
+          </p>
         </div>
       </section>
 
