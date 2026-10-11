@@ -147,7 +147,7 @@ export function Header() {
 
         <button
           onClick={() => setOpen(true)}
-          className="lg:hidden text-foreground p-2"
+          className="xl:hidden text-foreground p-2"
           aria-label="Abrir menú"
         >
           <Menu className="h-6 w-6" />
