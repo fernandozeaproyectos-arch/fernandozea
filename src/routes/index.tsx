@@ -4,7 +4,7 @@ import { PageShell, SectionLabel } from "@/components/site/PageShell";
 import { WhatsAppButton } from "@/components/site/WhatsAppButton";
 import { Testimonials } from "@/components/site/Testimonials";
 import { LeadMagnet } from "@/components/site/LeadMagnet";
-import fzPortraitHero from "@/assets/fz-portrait-hero.png.asset.json";
+import fzPortraitHero from "@/assets/fz-hero-portrait-bw.jpg.asset.json";
 import fzPortraitAbout from "@/assets/fz-portrait-about.png.asset.json";
 import imgComunicacionPR from "@/assets/comunicacion-pr-v2.jpeg.asset.json";
 import imgManejoCrisis from "@/assets/manejo-crisis-v2.jpeg.asset.json";
@@ -72,12 +72,11 @@ function Home() {
         <div className="absolute inset-0 pointer-events-none z-10">
           <div className="absolute top-[20%] left-[40%] w-[600px] h-[600px] rounded-full bg-tech/15 blur-[140px]" />
           <div className="absolute bottom-[10%] right-[-10%] w-[480px] h-[480px] rounded-full bg-gold/10 blur-[140px]" />
-          <div className="absolute top-1/2 left-0 right-0 -translate-y-1/2 h-px bg-gradient-to-r from-transparent via-white/40 to-transparent" />
           <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,transparent_30%,oklch(0.08_0_0)_90%)]" />
         </div>
 
         <div className="lg:hidden absolute inset-0 z-0">
-          <img src={fzPortraitHero.url} alt="Fernando Zea" className="w-full h-full object-cover object-top" loading="eager" />
+          <img src={fzPortraitHero.url} alt="Fernando Zea" className="w-full h-full object-cover object-[60%_15%]" loading="eager" />
           <div className="absolute inset-0 bg-gradient-to-t from-background via-background/85 to-background/40" />
           <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,transparent_30%,oklch(0.08_0_0)_90%)]" />
         </div>
@@ -117,21 +116,15 @@ function Home() {
             </div>
 
             <div className="hidden lg:flex relative items-center justify-center lg:justify-end order-1 lg:order-2 min-w-0">
-              <div className="relative w-full max-w-[360px] sm:max-w-[440px] lg:max-w-[520px] aspect-[3/4]">
-                <div className="absolute inset-0 pointer-events-none">
-                  <div className="absolute top-[20%] left-1/2 -translate-x-1/2 w-[110%] h-[55%] rounded-full bg-white/[0.06] blur-[80px]" />
-                  <div className="absolute top-1/2 left-0 right-0 -translate-y-1/2 h-[2px] bg-gradient-to-r from-transparent via-white/70 to-transparent" />
-                  <div className="absolute bottom-[5%] left-[10%] w-[35%] h-[35%] rounded-full bg-tech/30 blur-[70px]" />
-                  <div className="absolute top-[5%] right-[10%] w-[30%] h-[30%] rounded-full bg-gold/20 blur-[70px]" />
-                </div>
-                <div className="absolute inset-0 rounded-[2rem] bg-[radial-gradient(ellipse_at_50%_45%,oklch(0.18_0_0)_0%,transparent_75%)]" />
+              <div className="relative w-full max-w-[360px] sm:max-w-[440px] lg:max-w-[520px] aspect-[864/1184]">
                 <img
                   src={fzPortraitHero.url}
                   alt="Fernando Zea"
-                  className="relative w-full h-full object-cover object-top rounded-[2rem] [mask-image:radial-gradient(ellipse_75%_88%_at_50%_50%,black_55%,transparent_98%)]"
+                  width={864}
+                  height={1184}
+                  className="w-full h-full object-cover object-top [mask-image:linear-gradient(to_bottom,black_70%,transparent),linear-gradient(to_right,transparent,black_18%,black_88%,transparent)] [mask-composite:intersect]"
                   loading="eager"
                 />
-                <div className="absolute inset-x-0 bottom-0 h-1/3 pointer-events-none bg-[linear-gradient(180deg,transparent_0%,oklch(0.12_0_0)_95%)] rounded-b-[2rem]" />
               </div>
             </div>
           </div>
@@ -220,9 +213,8 @@ function Home() {
       <section className="py-24 lg:py-32 bg-card/30 border-y border-border">
         <div className="container-px mx-auto max-w-7xl">
           <div className="grid lg:grid-cols-[1fr_1.35fr] gap-10 lg:gap-16 items-center">
-            <div className="relative aspect-[3/4] max-w-sm mx-auto lg:max-w-none w-full rounded-md overflow-hidden border border-border shadow-elevated bg-gradient-to-br from-card to-background">
-              <img src={fzPortraitAbout.url} alt="Fernando Zea" className="absolute inset-0 w-full h-full object-cover" loading="lazy" />
-              <div className="absolute inset-0 bg-gradient-to-t from-background via-background/20 to-transparent" />
+            <div className="relative aspect-[3/4] max-w-sm mx-auto lg:max-w-none w-full overflow-hidden">
+              <img src={fzPortraitAbout.url} alt="Fernando Zea" className="absolute inset-0 w-full h-full object-cover [mask-image:radial-gradient(ellipse_70%_75%_at_50%_40%,black_55%,transparent_100%)]" loading="lazy" />
             </div>
             <div>
               <SectionLabel>Sobre Fernando</SectionLabel>
