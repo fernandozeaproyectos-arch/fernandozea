@@ -122,7 +122,7 @@ function Home() {
                   alt="Fernando Zea"
                   width={864}
                   height={1184}
-                  className="w-full h-full object-cover object-top [mask-image:linear-gradient(to_bottom,black_70%,transparent),linear-gradient(to_right,transparent,black_18%,black_88%,transparent)] [mask-composite:intersect]"
+                  className="w-full h-full object-cover object-top [mask-image:linear-gradient(to_bottom,transparent,black_18%,black_70%,transparent),linear-gradient(to_right,transparent,black_18%,black_88%,transparent)] [mask-composite:intersect]"
                   loading="eager"
                 />
               </div>
