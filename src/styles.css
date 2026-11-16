@@ -39,26 +39,26 @@
 :root {
   --radius: 0.5rem;
   --background: oklch(0.145 0 0);
-  --foreground: oklch(0.97 0.005 90);
+  --foreground: #F5F6F7;
   --card: oklch(0.19 0 0);
-  --card-foreground: oklch(0.97 0.005 90);
+  --card-foreground: #F5F6F7;
   --popover: oklch(0.19 0 0);
-  --popover-foreground: oklch(0.97 0.005 90);
-  --primary: oklch(0.78 0.12 85);
+  --popover-foreground: #F5F6F7;
+  --primary: #C19A60;
   --primary-foreground: oklch(0.145 0 0);
   --secondary: oklch(0.25 0 0);
-  --secondary-foreground: oklch(0.97 0.005 90);
+  --secondary-foreground: #F5F6F7;
   --muted: oklch(0.22 0 0);
-  --muted-foreground: oklch(0.76 0.005 90);
-  --accent: oklch(0.78 0.12 85);
+  --muted-foreground: oklch(0.74 0.015 250);
+  --accent: #C19A60;
   --accent-foreground: oklch(0.145 0 0);
-  --tech: oklch(0.65 0.16 230);
-  --tech-foreground: oklch(0.97 0.005 90);
+  --tech: oklch(0.74 0.03 245);
+  --tech-foreground: #F5F6F7;
   --destructive: oklch(0.6 0.22 27);
-  --destructive-foreground: oklch(0.97 0.005 90);
+  --destructive-foreground: #F5F6F7;
   --border: oklch(0.27 0 0);
   --input: oklch(0.27 0 0);
-  --ring: oklch(0.78 0.12 85);
+  --ring: #C19A60;
   --surface: oklch(0.19 0 0);
   --chart-1: oklch(0.78 0.12 85);
   --chart-2: oklch(0.65 0.16 230);
@@ -67,9 +67,9 @@
   --chart-5: oklch(0.5 0.1 230);
 
   --gradient-hero: radial-gradient(ellipse at top, oklch(0.22 0.02 230 / 0.4), transparent 60%), linear-gradient(180deg, oklch(0.145 0 0), oklch(0.12 0 0));
-  --gradient-gold: linear-gradient(135deg, oklch(0.82 0.13 85), oklch(0.7 0.13 75));
-  --gradient-tech: linear-gradient(135deg, oklch(0.65 0.16 230), oklch(0.55 0.14 210));
-  --shadow-gold: 0 10px 40px -10px oklch(0.78 0.12 85 / 0.35);
+  --gradient-gold: linear-gradient(135deg, #C19A60, #C19A60);
+  --gradient-tech: linear-gradient(135deg, #263D55, #263D55);
+  --shadow-gold: 0 10px 30px -12px oklch(0 0 0 / 0.5);
   --shadow-elevated: 0 30px 80px -20px oklch(0 0 0 / 0.6);
 }
 

@@ -61,7 +61,7 @@ export function Footer() {
               href={whatsappUrl("mi proyecto")}
               target="_blank"
               rel="noopener noreferrer"
-              className="mt-3 inline-flex items-center gap-2 text-sm text-[#25D366] hover:opacity-80"
+              className="mt-3 inline-flex items-center gap-2 text-sm text-foreground hover:text-gold"
             >
               <WhatsAppIcon className="h-4 w-4 shrink-0" /> {WHATSAPP_DISPLAY}
             </a>
