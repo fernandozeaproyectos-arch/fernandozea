@@ -20,7 +20,7 @@ export function WhatsAppButton({
   const styles =
     variant === "solid"
       ? "bg-[#25D366] text-black hover:opacity-90 shadow-elevated"
-      : "border border-[#25D366]/50 text-[#25D366] hover:bg-[#25D366]/10";
+      : "border border-border text-foreground hover:border-gold";
   return (
     <a href={href} target="_blank" rel="noopener noreferrer" className={`${base} ${styles} ${className}`}>
       <WhatsAppIcon className="h-5 w-5" />
