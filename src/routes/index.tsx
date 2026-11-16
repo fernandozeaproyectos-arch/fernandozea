@@ -122,7 +122,8 @@ function Home() {
                   alt="Fernando Zea"
                   width={864}
                   height={1184}
-                  className="w-full h-full object-cover object-top [mask-image:linear-gradient(to_bottom,transparent,black_18%,black_70%,transparent),linear-gradient(to_right,transparent,black_18%,black_88%,transparent)] [mask-composite:intersect]"
+                  className="w-full h-full object-cover object-top"
+                  style={{ maskImage: "radial-gradient(ellipse 62% 60% at 55% 42%, black 45%, transparent 100%)", WebkitMaskImage: "radial-gradient(ellipse 62% 60% at 55% 42%, black 45%, transparent 100%)" }}
                   loading="eager"
                 />
               </div>
@@ -214,7 +215,7 @@ function Home() {
         <div className="container-px mx-auto max-w-7xl">
           <div className="grid lg:grid-cols-[1fr_1.35fr] gap-10 lg:gap-16 items-center">
             <div className="relative aspect-[3/4] max-w-sm mx-auto lg:max-w-none w-full overflow-hidden">
-              <img src={fzPortraitAbout.url} alt="Fernando Zea" className="absolute inset-0 w-full h-full object-cover [mask-image:radial-gradient(ellipse_70%_75%_at_50%_40%,black_55%,transparent_100%)]" loading="lazy" />
+              <img src={fzPortraitAbout.url} alt="Fernando Zea" className="absolute inset-0 w-full h-full object-cover" style={{ maskImage: "radial-gradient(ellipse 60% 62% at 50% 42%, black 45%, transparent 100%)", WebkitMaskImage: "radial-gradient(ellipse 60% 62% at 50% 42%, black 45%, transparent 100%)" }} loading="lazy" />
             </div>
             <div>
               <SectionLabel>Sobre Fernando</SectionLabel>
