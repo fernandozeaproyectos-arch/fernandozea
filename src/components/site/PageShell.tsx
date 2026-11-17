@@ -2,13 +2,15 @@ import type { ReactNode } from "react";
 import { Header } from "./Header";
 import { Footer } from "./Footer";
 import { FloatingContact } from "./FloatingContact";
+import { usePageMotion } from "@/hooks/use-page-motion";
 
 export function PageShell({ children }: { children: ReactNode }) {
+  const motionRef = usePageMotion();
   return (
     <div className="min-h-screen bg-background text-foreground">
       <Header />
       <FloatingContact />
-      <main className="pt-24">{children}</main>
+      <main ref={motionRef} className="pt-24">{children}</main>
       <Footer />
     </div>
   );
