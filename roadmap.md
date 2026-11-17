@@ -1,2 +1,3 @@
 - [x] Correct shared palette and reduce decorative accents without changing content or functionality.
 - [x] Verify full home and interior pages on desktop/mobile, and compare published version.
+- [ ] Complete all-article and full-page visual checks, including header contrast and both carousel slides.

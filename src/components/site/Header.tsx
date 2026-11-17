@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { Link } from "@tanstack/react-router";
+import { Link, useLocation } from "@tanstack/react-router";
 import { Menu, X, Mail, ChevronDown } from "lucide-react";
 import fzLogo from "@/assets/fz-logo.png.asset.json";
 import { Button } from "@/components/ui/button";
@@ -43,6 +43,7 @@ const NAV: NavItem[] = [
 ];
 
 export function Header() {
+  const { pathname } = useLocation();
   const [scrolled, setScrolled] = useState(false);
   const [open, setOpen] = useState(false);
   const [expanded, setExpanded] = useState<string | null>(null);
@@ -72,7 +73,7 @@ export function Header() {
 
   return (
     <>
-      <header data-track-location="header" className={`fixed top-0 inset-x-0 z-50 transition-all duration-300 ${scrolled ? "bg-background/95 backdrop-blur border-b border-border" : "bg-transparent"}`}>
+      <header data-track-location="header" className={`fixed top-0 inset-x-0 z-50 transition-all duration-300 ${scrolled || pathname !== "/" ? "bg-background/95 backdrop-blur border-b border-border" : "bg-transparent"}`}>
         <div className="container-px mx-auto max-w-7xl flex items-center justify-between gap-4 py-3 lg:py-4">
           <Link to="/" className="flex shrink-0 items-center leading-tight">
             <img src={fzLogo.url} alt="Fernando Zea" width={962} height={900} className="h-12 md:h-14 lg:h-16 w-auto shrink-0 object-contain" />

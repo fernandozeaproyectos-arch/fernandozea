@@ -63,7 +63,7 @@ function Medios() {
           <div className="flex justify-center">
             <SectionLabel textClassName="text-sm">Casos destacados</SectionLabel>
           </div>
-          <Carousel opts={{ loop: true }} className="mt-8 mx-auto max-w-4xl">
+          <Carousel opts={{ loop: true }} className="mt-8 mx-auto max-w-4xl pb-12 sm:pb-0">
             <CarouselContent>
               {casos.map((caso) => (
                 <CarouselItem key={caso.title}>
@@ -77,8 +77,8 @@ function Medios() {
                 </CarouselItem>
               ))}
             </CarouselContent>
-            <CarouselPrevious />
-            <CarouselNext />
+            <CarouselPrevious className="left-0 top-auto bottom-0 translate-y-0 sm:-left-12 sm:top-1/2 sm:bottom-auto sm:-translate-y-1/2" />
+            <CarouselNext className="right-0 top-auto bottom-0 translate-y-0 sm:-right-12 sm:top-1/2 sm:bottom-auto sm:-translate-y-1/2" />
           </Carousel>
           <div className="mt-12 flex flex-wrap items-center gap-4">
             <p className="text-foreground">¿Quieres ser el próximo caso de éxito?</p>
