@@ -213,7 +213,7 @@ function Home() {
       {/* BREVE SOBRE FERNANDO */}
       <section className="py-24 lg:py-32 bg-card/30 border-y border-border">
         <div className="container-px mx-auto max-w-7xl">
-          <div className="grid lg:grid-cols-[1.2fr_1fr] gap-10 lg:gap-16 items-center">
+          <div className="grid lg:grid-cols-[1fr_1.35fr] gap-10 lg:gap-16 items-center">
             <div className="relative aspect-[16/9] w-full overflow-hidden" style={{ WebkitMaskImage: "radial-gradient(ellipse 75% 70% at 50% 50%, #000 55%, transparent 100%)", maskImage: "radial-gradient(ellipse 75% 70% at 50% 50%, #000 55%, transparent 100%)" }}>
               <img src={imgComunicacionPR.url} alt="Micrófonos de Sinergia Empresarial, DelDeporte.com, GlamouryEstilo y ZonaDeAutos.com" className="absolute inset-0 w-full h-full object-cover" loading="lazy" />
             </div>
