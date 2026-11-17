@@ -40,6 +40,7 @@ const NAV: NavItem[] = [
   { to: "/medios-propios", label: "Medios Propios" },
   { to: "/prensa", label: "Prensa" },
   { to: "/insights", label: "Insights" },
+  { to: "/academia", label: "Academia" },
 ];
 
 export function Header() {

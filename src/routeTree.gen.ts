@@ -10,6 +10,7 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as AcademiaRouteImport } from './routes/academia'
 import { Route as AgenciaRouteImport } from './routes/agencia'
 import { Route as AlianzasRouteImport } from './routes/alianzas'
 import { Route as ContactoRouteImport } from './routes/contacto'
@@ -25,6 +26,11 @@ import { Route as ServiciosMarketingDigitalRouteImport } from './routes/servicio
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AcademiaRoute = AcademiaRouteImport.update({
+  id: '/academia',
+  path: '/academia',
   getParentRoute: () => rootRouteImport,
 } as any)
 const AgenciaRoute = AgenciaRouteImport.update({
@@ -86,6 +92,7 @@ const ServiciosMarketingDigitalRoute =
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/academia': typeof AcademiaRoute
   '/agencia': typeof AgenciaRoute
   '/alianzas': typeof AlianzasRoute
   '/contacto': typeof ContactoRoute
@@ -100,6 +107,7 @@ export interface FileRoutesByFullPath {
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/academia': typeof AcademiaRoute
   '/agencia': typeof AgenciaRoute
   '/alianzas': typeof AlianzasRoute
   '/contacto': typeof ContactoRoute
@@ -115,6 +123,7 @@ export interface FileRoutesByTo {
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/academia': typeof AcademiaRoute
   '/agencia': typeof AgenciaRoute
   '/alianzas': typeof AlianzasRoute
   '/contacto': typeof ContactoRoute
@@ -131,6 +140,7 @@ export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
   fullPaths:
     | '/'
+    | '/academia'
     | '/agencia'
     | '/alianzas'
     | '/contacto'
@@ -145,6 +155,7 @@ export interface FileRouteTypes {
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
+    | '/academia'
     | '/agencia'
     | '/alianzas'
     | '/contacto'
@@ -159,6 +170,7 @@ export interface FileRouteTypes {
   id:
     | '__root__'
     | '/'
+    | '/academia'
     | '/agencia'
     | '/alianzas'
     | '/contacto'
@@ -174,6 +186,7 @@ export interface FileRouteTypes {
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  AcademiaRoute: typeof AcademiaRoute
   AgenciaRoute: typeof AgenciaRoute
   AlianzasRoute: typeof AlianzasRoute
   ContactoRoute: typeof ContactoRoute
@@ -194,6 +207,13 @@ declare module '@tanstack/react-router' {
       path: '/'
       fullPath: '/'
       preLoaderRoute: typeof IndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/academia': {
+      id: '/academia'
+      path: '/academia'
+      fullPath: '/academia'
+      preLoaderRoute: typeof AcademiaRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/agencia': {
@@ -278,6 +298,7 @@ declare module '@tanstack/react-router' {
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  AcademiaRoute: AcademiaRoute,
   AgenciaRoute: AgenciaRoute,
   AlianzasRoute: AlianzasRoute,
   ContactoRoute: ContactoRoute,
