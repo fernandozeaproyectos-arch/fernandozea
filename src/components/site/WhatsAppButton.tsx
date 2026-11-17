@@ -19,7 +19,7 @@ export function WhatsAppButton({
     "inline-flex items-center gap-2 px-7 py-4 rounded-sm font-medium transition text-sm sm:text-base";
   const styles =
     variant === "solid"
-      ? "bg-[#25D366] text-black hover:opacity-90 shadow-elevated"
+      ? "bg-whatsapp text-whatsapp-foreground hover:opacity-90 shadow-elevated"
       : "border border-border text-foreground hover:border-gold";
   return (
     <a href={href} target="_blank" rel="noopener noreferrer" className={`${base} ${styles} ${className}`}>

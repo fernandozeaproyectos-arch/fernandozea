@@ -8,6 +8,8 @@ import fzPortraitAbout from "@/assets/fz-portrait-about.png.asset.json";
 export const Route = createFileRoute("/agencia")({
   head: () => ({
     meta: [
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
       { title: "Agencia de Relaciones Públicas en Guadalajara y México | Fernando Zea" },
       { name: "description", content: "Agencia de relaciones públicas en Guadalajara y México, con cobertura en Estados Unidos, Colombia y América Latina. PR, crisis, medios propios y marketing digital." },
       { property: "og:title", content: "Agencia de Relaciones Públicas en Guadalajara y México | Fernando Zea" },
@@ -44,7 +46,7 @@ function Agencia() {
             <div className="grid sm:grid-cols-2 gap-4">
               {PILLARS.map((p) => (
                 <div key={p.t} className="bg-card border border-border p-5 rounded-md hover:border-gold/40 transition">
-                  <p.icon className="h-7 w-7 text-gold mb-3" />
+                  <p.icon className="h-7 w-7 text-foreground mb-3" />
                   <h3 className="font-display text-base mb-2">{p.t}</h3>
                   <p className="text-sm text-muted-foreground">{p.d}</p>
                 </div>
@@ -68,7 +70,7 @@ function Agencia() {
                 <div className="absolute inset-0 bg-gradient-to-t from-background via-background/20 to-transparent" />
                 <div className="absolute bottom-0 left-0 right-0 p-6">
                   <p className="font-display text-xl text-foreground">Fernando Zea</p>
-                  <p className="text-xs uppercase tracking-widest text-gold mt-1">Estratega · Conductor · Fundador</p>
+                  <p className="text-xs uppercase tracking-widest text-foreground mt-1">Estratega · Conductor · Fundador</p>
                 </div>
               </div>
             </div>
@@ -83,7 +85,7 @@ function Agencia() {
           <div className="grid grid-cols-2 lg:grid-cols-5 gap-6 mt-14 pt-10 border-t border-border">
             {[["+10", "países de presencia"],["350+", "emisiones de radio en vivo"],["+20", "años de trayectoria"],["3", "plataformas de medios fundadas"],["M+", "personas alcanzadas"]].map(([n, l]) => (
               <div key={l}>
-                <div className="font-display text-4xl lg:text-5xl text-gold">{n}</div>
+                <div className="font-display text-4xl lg:text-5xl text-foreground">{n}</div>
                 <p className="text-xs uppercase tracking-widest text-muted-foreground mt-2">{l}</p>
               </div>
             ))}

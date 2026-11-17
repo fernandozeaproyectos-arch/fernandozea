@@ -1,3 +1,3 @@
-- [x] Convert the existing logo favicon to black while preserving transparency.
-- [x] Shorten header navigation and retain all destinations in desktop dropdowns and mobile expandable groups.
-- [x] Verify favicon delivery and desktop/mobile navigation in one final browser check.
+- [x] Correct shared palette and reduce decorative accents without changing content or functionality.
+- [x] Verify full home and interior pages on desktop/mobile, and compare published version.
+- [x] Complete all-article and full-page visual checks, including header contrast and both carousel slides.

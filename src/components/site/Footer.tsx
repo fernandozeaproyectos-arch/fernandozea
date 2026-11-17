@@ -23,7 +23,7 @@ export function Footer() {
             </p>
           </div>
           <div>
-            <h3 className="font-display text-base mb-3 text-gold">Servicios</h3>
+            <h3 className="font-display text-base mb-3 text-foreground">Servicios</h3>
             <ul className="space-y-2 text-sm text-muted-foreground">
               <li>Publicidad en Medios Propios</li>
               <li>Relaciones Públicas</li>
@@ -36,7 +36,7 @@ export function Footer() {
             </ul>
           </div>
           <div>
-            <h3 className="font-display text-base mb-3 text-gold">Navegación</h3>
+            <h3 className="font-display text-base mb-3 text-foreground">Navegación</h3>
             <ul className="space-y-2 text-sm text-muted-foreground">
               <li><Link to="/agencia" className="hover:text-gold">La Agencia</Link></li>
               <li><Link to="/servicios/comunicacion-pr" className="hover:text-gold">Comunicación & PR</Link></li>
@@ -50,7 +50,7 @@ export function Footer() {
             </ul>
           </div>
           <div>
-            <h3 className="font-display text-base mb-3 text-gold">Contacto</h3>
+            <h3 className="font-display text-base mb-3 text-foreground">Contacto</h3>
             <a
               href="mailto:contacto@fernandozea.com"
               className="inline-flex items-center gap-2 text-sm text-foreground hover:text-gold break-all"

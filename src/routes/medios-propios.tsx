@@ -81,7 +81,7 @@ function MediosPropios() {
             <WhatsAppButton message={WA_MSG}>Cotiza tu presencia editorial</WhatsAppButton>
             <Link
               to="/contacto"
-              className="inline-flex items-center gap-2 border border-gold/40 text-gold px-7 py-4 rounded-sm font-medium hover:bg-gold/10 transition"
+              className="inline-flex items-center gap-2 border border-border text-foreground px-7 py-4 rounded-sm font-medium hover:bg-gold/10 transition"
             >
               Solicitar propuesta <ArrowRight className="h-4 w-4" />
             </Link>
@@ -97,15 +97,15 @@ function MediosPropios() {
           </h2>
           <div className="grid md:grid-cols-3 gap-6 mt-12">
             {MEDIOS.map((m) => (
-              <article key={m.name} className="bg-card border border-gold/30 p-7 rounded-md flex flex-col hover:shadow-gold transition">
-                <span className="text-xs uppercase tracking-widest text-gold">{m.tag}</span>
+              <article key={m.name} className="bg-card border border-border p-7 rounded-md flex flex-col hover:shadow-gold transition">
+                <span className="text-xs uppercase tracking-widest text-foreground">{m.tag}</span>
                 <h3 className="font-display text-2xl mt-3 mb-3">{m.name}</h3>
                 <p className="text-sm text-muted-foreground leading-relaxed flex-1">{m.desc}</p>
                 <a
                   href={m.url}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="mt-6 inline-flex items-center gap-2 text-gold hover:gap-3 transition-all text-sm font-medium"
+                  className="mt-6 inline-flex items-center gap-2 text-foreground hover:gap-3 transition-all text-sm font-medium"
                 >
                   Visitar el medio <ArrowRight className="h-4 w-4" />
                 </a>
@@ -125,7 +125,7 @@ function MediosPropios() {
             <div className="mt-8 space-y-5">
               {VENTAJAS.map((v) => (
                 <div key={v.t} className="flex gap-4">
-                  <v.icon className="h-6 w-6 text-gold shrink-0 mt-1" />
+                  <v.icon className="h-6 w-6 text-foreground shrink-0 mt-1" />
                   <div>
                     <h3 className="font-display text-lg">{v.t}</h3>
                     <p className="text-sm text-muted-foreground mt-1 leading-relaxed">{v.d}</p>
@@ -139,7 +139,7 @@ function MediosPropios() {
             <ul className="space-y-3">
               {INCLUYE.map((i) => (
                 <li key={i} className="flex gap-3 text-sm text-muted-foreground">
-                  <Check className="h-4 w-4 text-gold shrink-0 mt-0.5" /> {i}
+                  <Check className="h-4 w-4 text-foreground shrink-0 mt-0.5" /> {i}
                 </li>
               ))}
             </ul>

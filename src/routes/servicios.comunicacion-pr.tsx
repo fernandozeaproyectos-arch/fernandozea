@@ -8,6 +8,8 @@ import { WhatsAppButton } from "@/components/site/WhatsAppButton";
 export const Route = createFileRoute("/servicios/comunicacion-pr")({
   head: () => ({
     meta: [
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
       { title: "Comunicación y PR — Fernando Zea | Relaciones Públicas y Manejo de Crisis" },
       { name: "description", content: "Servicios de relaciones públicas, comunicación estratégica, posicionamiento en medios y manejo de crisis en las Américas." },
       { property: "og:title", content: "Comunicación y Relaciones Públicas — Fernando Zea" },
@@ -50,14 +52,14 @@ function ComunicacionPR() {
           </p>
           <div className="mt-8 flex flex-wrap gap-4">
             <WhatsAppButton asunto="relaciones públicas" />
-            <Link to="/medios-propios" className="inline-flex items-center gap-2 border border-gold/40 text-gold px-7 py-4 rounded-sm font-medium hover:bg-gold/10 transition">
+            <Link to="/medios-propios" className="inline-flex items-center gap-2 border border-border text-foreground px-7 py-4 rounded-sm font-medium hover:bg-gold/10 transition">
               Ver red editorial propia
             </Link>
           </div>
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-5 mt-12">
             {PR_SERVICES.map((s) => (
               <article key={s.t} className="group bg-card border border-border p-6 rounded-md hover:border-gold/50 hover:-translate-y-1 transition-all">
-                <s.icon className="h-8 w-8 text-gold mb-4" />
+                <s.icon className="h-8 w-8 text-foreground mb-4" />
                 <h3 className="font-display text-lg mb-3 leading-snug">{s.t}</h3>
                 <p className="text-sm text-muted-foreground leading-relaxed">{s.d}</p>
               </article>

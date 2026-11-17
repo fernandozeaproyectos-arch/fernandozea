@@ -24,6 +24,8 @@ const casos = [
 export const Route = createFileRoute("/medios")({
   head: () => ({
     meta: [
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
       { title: "Presencia en Medios — Fernando Zea" },
       { name: "description", content: "Presencia en medios de comunicación nacionales e internacionales en México, EUA y América Latina." },
       { property: "og:title", content: "Presencia en Medios — Fernando Zea" },
@@ -61,26 +63,26 @@ function Medios() {
           <div className="flex justify-center">
             <SectionLabel textClassName="text-sm">Casos destacados</SectionLabel>
           </div>
-          <Carousel opts={{ loop: true }} className="mt-8 mx-auto max-w-4xl">
+          <Carousel opts={{ loop: true }} className="mt-8 mx-auto max-w-4xl pb-12 sm:pb-0">
             <CarouselContent>
               {casos.map((caso) => (
                 <CarouselItem key={caso.title}>
-                  <div className="bg-card border border-gold/30 p-8 lg:p-10 rounded-md h-full">
+                  <div className="bg-card border border-border p-8 lg:p-10 rounded-md h-full">
                     <h2 className="font-display text-2xl mb-4">{caso.title}</h2>
                     <p className="text-muted-foreground leading-relaxed">{caso.description}</p>
-                    <a href={caso.url} target="_blank" rel="noopener noreferrer" className="mt-4 inline-flex items-center gap-2 text-gold text-sm hover:underline">
+                    <a href={caso.url} target="_blank" rel="noopener noreferrer" className="mt-4 inline-flex items-center gap-2 text-foreground text-sm hover:underline">
                       {caso.label} <ArrowRight className="h-3 w-3" />
                     </a>
                   </div>
                 </CarouselItem>
               ))}
             </CarouselContent>
-            <CarouselPrevious />
-            <CarouselNext />
+            <CarouselPrevious className="left-0 top-auto bottom-0 translate-y-0 sm:-left-12 sm:top-1/2 sm:bottom-auto sm:-translate-y-1/2" />
+            <CarouselNext className="right-0 top-auto bottom-0 translate-y-0 sm:-right-12 sm:top-1/2 sm:bottom-auto sm:-translate-y-1/2" />
           </Carousel>
           <div className="mt-12 flex flex-wrap items-center gap-4">
             <p className="text-foreground">¿Quieres ser el próximo caso de éxito?</p>
-            <Link to="/contacto" className="text-gold hover:underline">Escríbenos →</Link>
+            <Link to="/contacto" className="text-foreground hover:underline">Escríbenos →</Link>
           </div>
 
         </div>

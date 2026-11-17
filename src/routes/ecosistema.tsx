@@ -5,6 +5,8 @@ import { PageShell, SectionLabel } from "@/components/site/PageShell";
 export const Route = createFileRoute("/ecosistema")({
   head: () => ({
     meta: [
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
       { title: "Ecosistema Editorial — Fernando Zea" },
       { name: "description", content: "Tres plataformas de medios fundadas por Fernando Zea: Sinergia Empresarial, Glamour & Estilo y Del Deporte." },
       { property: "og:title", content: "Ecosistema Editorial Propio — Fernando Zea" },
@@ -35,12 +37,12 @@ function Ecosistema() {
           </p>
           <div className="grid md:grid-cols-3 gap-6 mt-12">
             {MEDIA_PLATFORMS.map((p) => (
-              <article key={p.name} className="bg-card border border-gold/30 p-7 rounded-md flex flex-col hover:shadow-gold transition">
-                <span className="text-xs uppercase tracking-widest text-gold font-mono">{p.tag}</span>
+              <article key={p.name} className="bg-card border border-border p-7 rounded-md flex flex-col hover:shadow-gold transition">
+                <span className="text-xs uppercase tracking-widest text-muted-foreground font-mono">{p.tag}</span>
                 <h3 className="font-display text-2xl mt-3 mb-2">{p.name}</h3>
                 <p className="text-xs text-muted-foreground font-mono mb-4">{p.domain}</p>
                 <p className="text-sm text-muted-foreground leading-relaxed flex-1">{p.desc}</p>
-                <a href={p.url} target="_blank" rel="noopener noreferrer" className="mt-6 inline-flex items-center gap-2 text-gold hover:gap-3 transition-all text-sm font-medium">
+                <a href={p.url} target="_blank" rel="noopener noreferrer" className="mt-6 inline-flex items-center gap-2 text-foreground hover:gap-3 transition-all text-sm font-medium">
                   Visitar {p.name} <ArrowRight className="h-4 w-4" />
                 </a>
               </article>

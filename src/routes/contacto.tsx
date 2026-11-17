@@ -7,6 +7,8 @@ import { WHATSAPP_DISPLAY } from "@/lib/contact";
 export const Route = createFileRoute("/contacto")({
   head: () => ({
     meta: [
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
       { title: "Contacto — Fernando Zea | Respuesta en 24 horas" },
       { name: "description", content: "Contáctanos para relaciones públicas, comunicación, manejo de crisis, marketing digital, desarrollo web e IA." },
       { property: "og:title", content: "Contacto — Fernando Zea" },
@@ -44,12 +46,12 @@ function Contacto() {
               </p>
               <p className="text-sm text-muted-foreground mb-8">Atendemos en español e inglés. Respondemos en máximo 24 horas hábiles.</p>
 
-              <div className="bg-card border border-gold/30 p-6 rounded-md mb-6">
-                <p className="text-xs uppercase tracking-widest text-gold mb-2">Email</p>
+              <div className="bg-card border border-border p-6 rounded-md mb-6">
+                <p className="text-xs uppercase tracking-widest text-foreground mb-2">Email</p>
                 <a href="mailto:contacto@fernandozea.com" className="font-display text-2xl text-foreground hover:text-gold transition break-all">
                   contacto@fernandozea.com
                 </a>
-                <p className="text-xs uppercase tracking-widest text-gold mt-5 mb-1">WhatsApp</p>
+                <p className="text-xs uppercase tracking-widest text-foreground mt-5 mb-1">WhatsApp</p>
                 <p className="font-display text-xl text-foreground">{WHATSAPP_DISPLAY}</p>
               </div>
 

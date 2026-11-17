@@ -65,7 +65,7 @@ function Chip({ active, onClick, children }: { active: boolean; onClick: () => v
     <button
       type="button"
       onClick={onClick}
-      className={`px-4 py-2 min-h-10 rounded-sm text-sm border transition ${active ? "border-gold text-gold bg-card" : "border-border text-muted-foreground hover:text-gold"}`}
+      className={`px-4 py-2 min-h-10 rounded-sm text-sm border transition ${active ? "border-border text-foreground bg-card" : "border-border text-muted-foreground hover:text-gold"}`}
     >
       {children}
     </button>
@@ -86,7 +86,7 @@ function Prensa() {
           <p className="mt-4 text-muted-foreground max-w-3xl leading-relaxed">
             Un registro de publicaciones y espacios en los que Fernando Zea ha participado como entrevistado, especialista, conferencista, conductor o entrevistador.
           </p>
-          <Link to="/medios" className="mt-4 inline-block text-sm text-gold hover:underline">Consultar casos profesionales →</Link>
+          <Link to="/medios" className="mt-4 inline-block text-sm text-foreground hover:underline">Consultar casos profesionales →</Link>
 
           <div className="mt-10 flex flex-wrap gap-2">
             <Chip active={cat === "Todas"} onClick={() => setCat("Todas")}>Todas</Chip>
@@ -98,16 +98,16 @@ function Prensa() {
           <div className="mt-6 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
             {list.map((r) => (
               <article key={r.url} className="bg-card border border-border rounded-md p-6 flex flex-col">
-                <div className="flex flex-wrap items-center gap-2 text-xs uppercase tracking-wider text-gold">
+                <div className="flex flex-wrap items-center gap-2 text-xs uppercase tracking-wider text-foreground">
                   <span>{r.medio}</span>
-                  {r.tag && <span className="px-2 py-0.5 border border-gold/40 rounded-sm normal-case tracking-normal">{r.tag}</span>}
+                  {r.tag && <span className="px-2 py-0.5 border border-border rounded-sm normal-case tracking-normal">{r.tag}</span>}
                 </div>
                 <h2 className="mt-3 font-display text-lg leading-snug">{r.title}</h2>
                 {r.date && <p className="mt-2 text-sm text-muted-foreground">{r.date}</p>}
                 <p className="mt-2 text-sm text-muted-foreground"><span className="text-foreground">Papel:</span> {r.role}</p>
                 <p className="mt-1 text-xs text-muted-foreground/80">{r.cat}</p>
                 <div className="mt-auto pt-5 flex flex-wrap gap-3">
-                  <a href={r.url} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 min-h-11 px-4 border border-gold/50 text-gold rounded-sm text-sm hover:bg-gold/10 transition">
+                  <a href={r.url} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 min-h-11 px-4 border border-border text-foreground rounded-sm text-sm hover:bg-gold/10 transition">
                     Ver publicación <ExternalLink className="h-3.5 w-3.5" />
                   </a>
                   {r.extra && (
@@ -120,7 +120,7 @@ function Prensa() {
             ))}
           </div>
           {list.length === 0 && (
-            <p className="mt-6 text-muted-foreground">No hay referencias con estos filtros. <button className="text-gold underline" onClick={() => setCat("Todas")}>Ver todas</button></p>
+            <p className="mt-6 text-muted-foreground">No hay referencias con estos filtros. <button className="text-foreground underline" onClick={() => setCat("Todas")}>Ver todas</button></p>
           )}
         </div>
       </section>
