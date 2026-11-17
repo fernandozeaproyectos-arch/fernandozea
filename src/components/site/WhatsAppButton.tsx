@@ -1,5 +1,6 @@
 import { WhatsAppIcon } from "./WhatsAppIcon";
 import { whatsappUrl, whatsappUrlRaw } from "@/lib/contact";
+import { Button } from "@/components/ui/button";
 
 export function WhatsAppButton({
   children = "Escríbenos por WhatsApp",
@@ -16,15 +17,17 @@ export function WhatsAppButton({
 }) {
   const href = message ? whatsappUrlRaw(message) : whatsappUrl(asunto);
   const base =
-    "inline-flex items-center gap-2 px-7 py-4 rounded-sm font-medium transition text-sm sm:text-base";
+    "h-auto whitespace-normal justify-start px-7 py-4 rounded-sm font-medium transition text-sm sm:text-base";
   const styles =
     variant === "solid"
-      ? "bg-whatsapp text-whatsapp-foreground hover:opacity-90 shadow-elevated"
-      : "border border-border text-foreground hover:border-gold";
+      ? "bg-whatsapp text-whatsapp-foreground hover:bg-secondary shadow-gold"
+      : "bg-background text-foreground hover:bg-secondary";
   return (
-    <a href={href} target="_blank" rel="noopener noreferrer" className={`${base} ${styles} ${className}`}>
+    <Button asChild variant="outline" className={`${base} ${styles} ${className}`}>
+    <a href={href} target="_blank" rel="noopener noreferrer">
       <WhatsAppIcon className="h-5 w-5" />
       {children}
     </a>
+    </Button>
   );
 }

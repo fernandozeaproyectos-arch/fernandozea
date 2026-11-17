@@ -25,7 +25,7 @@ export const Route = createFileRoute("/insights/")({
 function Insights() {
   return (
     <PageShell>
-      <section className="surface-light py-16 lg:py-24">
+      <section className="surface-navy py-16 lg:py-24">
         <div className="container-px mx-auto max-w-7xl">
           <SectionLabel>Insights</SectionLabel>
           <h1 className="font-display text-3xl lg:text-5xl max-w-4xl leading-tight">
