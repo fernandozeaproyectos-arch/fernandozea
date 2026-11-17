@@ -58,7 +58,10 @@ GRANT EXECUTE ON FUNCTION auth.uid() TO anon, authenticated, service_role;
 
     @classmethod
     def command(cls, args, input=None):
-        return subprocess.run(args, input=input, text=True, capture_output=True, env=cls.environment, check=True)
+        result = subprocess.run(args, input=input, text=True, capture_output=True, env=cls.environment)
+        if result.returncode:
+            raise RuntimeError(result.stderr)
+        return result
 
     @classmethod
     def sql(cls, query, user=None, role="authenticated", deny=False):
