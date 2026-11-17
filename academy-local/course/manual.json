@@ -1,0 +1,1545 @@
+{
+  "title": "MÉTODO FERNANDO ZEA",
+  "sourceSha256": "c683b51a4c9fd9657af67757e836b507606817ecafbb27e52008ed081e1774e2",
+  "sourcePageCount": 25,
+  "units": [
+    {
+      "id": "intro-1",
+      "kind": "introduction",
+      "title": "MÉTODO FERNANDO ZEA",
+      "sourcePages": [
+        1
+      ],
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "MANUAL DE LA PARTICIPANTE · Cuaderno de trabajo Pensar. Cuestionar. Comunicar."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Programa de oratoria, pensamiento crítico y comunicación de alto impacto para certámenes de belleza"
+        },
+        {
+          "kind": "paragraph",
+          "text": "12 clases de 75 minutos | 15 horas de entrenamiento | Práctica continua"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Fernando Zea • fernandozea.com • @fernandoszea"
+        }
+      ]
+    },
+    {
+      "id": "intro-2",
+      "kind": "introduction",
+      "title": "Mi perfil como participante",
+      "sourcePages": [
+        2
+      ],
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "Ficha personal · Completa los campos antes de la primera sesión"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Nombre y apellidos"
+        },
+        {
+          "kind": "prompt",
+          "text": "¿Cómo te gusta que te llamen?"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Edad (años)"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Certamen para el que te preparas"
+        },
+        {
+          "kind": "prompt",
+          "text": "¿Qué estudias o cuál es tu último grado de estudios?"
+        },
+        {
+          "kind": "prompt",
+          "text": "¿A qué te dedicas actualmente?"
+        },
+        {
+          "kind": "prompt",
+          "text": "¿A qué te gustaría dedicarte profesionalmente?"
+        },
+        {
+          "kind": "heading",
+          "text": "Experiencia previa"
+        },
+        {
+          "kind": "prompt",
+          "text": "¿Has participado antes en certámenes de belleza?"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Sí                       No"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Si respondiste sí, ¿en cuáles y en qué años?"
+        },
+        {
+          "kind": "prompt",
+          "text": "¿Has tomado clases de oratoria o comunicación?"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Sí                       No"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Si respondiste sí, ¿qué aprendiste o te gustaría reforzar?"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Tus respuestas ayudan a adaptar los ejercicios; evita compartir datos que no desees proporcionar."
+        }
+      ]
+    },
+    {
+      "id": "intro-3",
+      "kind": "introduction",
+      "title": "Mi punto de partida",
+      "sourcePages": [
+        3
+      ],
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "Autoevaluación · No hay respuestas correctas o incorrectas"
+        },
+        {
+          "kind": "paragraph",
+          "text": "1. ¿Cómo calificas hoy tus habilidades de comunicación?"
+        },
+        {
+          "kind": "paragraph",
+          "text": "1             2             3             4           5            6   7   8   9   10"
+        },
+        {
+          "kind": "paragraph",
+          "text": "1 = necesito mejorar mucho    10 = me comunico con mucha facilidad"
+        },
+        {
+          "kind": "paragraph",
+          "text": "2. ¿Qué tanta confianza tienes al hablar en público?"
+        },
+        {
+          "kind": "paragraph",
+          "text": "1             2             3             4           5            6   7   8   9   10"
+        },
+        {
+          "kind": "paragraph",
+          "text": "1 = muy poca confianza    10 = muchísima confianza"
+        },
+        {
+          "kind": "paragraph",
+          "text": "3. ¿Qué te gustaría mejorar primero?"
+        },
+        {
+          "kind": "paragraph",
+          "text": "4. ¿Qué consideras tu mayor fortaleza al comunicar?"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Volveremos a responder las preguntas 1 y 2 al terminar las 12 clases."
+        },
+        {
+          "kind": "paragraph",
+          "text": "La autopercepción no sustituye la evaluación práctica del instructor."
+        },
+        {
+          "kind": "heading",
+          "text": "Comparación al finalizar el curso"
+        },
+        {
+          "kind": "prompt",
+          "text": "Mis habilidades de comunicación al terminar:"
+        },
+        {
+          "kind": "paragraph",
+          "text": "1             2             3             4           5            6   7   8   9   10"
+        },
+        {
+          "kind": "prompt",
+          "text": "Mi confianza para hablar en público al terminar:"
+        },
+        {
+          "kind": "paragraph",
+          "text": "1             2             3             4           5            6   7   8   9   10"
+        }
+      ]
+    },
+    {
+      "id": "intro-4",
+      "kind": "introduction",
+      "title": "Mis muletillas: observar y mejorar",
+      "sourcePages": [
+        4
+      ],
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "Registro inicial y seguimiento · Clases 1, 4 y 12"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Una muletilla es una palabra, sonido, expresión o movimiento que repetimos de manera habitual y que, cuando no aporta al mensaje o distrae, puede afectar la claridad de nuestra comunicación."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Verbales o vocales: «eh», «este», «o sea», «pues», sonidos de relleno. Físicas o gestuales: tocarse constantemente el cabello, jugar con el tacón, balancearse, ajustar la ropa o manipular objetos sin propósito comunicativo."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Un gesto aislado no prueba nerviosismo. Observa su frecuencia y contexto. El objetivo es comunicar con naturalidad, no quedarse inmóvil."
+        },
+        {
+          "kind": "prompt",
+          "text": "¿Qué muletillas verbales o vocales identifico?"
+        },
+        {
+          "kind": "prompt",
+          "text": "¿Qué muletillas físicas o gestuales identifico?"
+        },
+        {
+          "kind": "prompt",
+          "text": "¿En qué situaciones aparecen?"
+        },
+        {
+          "kind": "prompt",
+          "text": "¿Qué haré en su lugar? (pausa, respiración, gesto intencional...)"
+        },
+        {
+          "kind": "prompt",
+          "text": "¿Qué hábito trabajaré primero esta semana?"
+        }
+      ]
+    },
+    {
+      "id": "intro-5",
+      "kind": "introduction",
+      "title": "Este manual es tu espacio de entrenamiento",
+      "sourcePages": [
+        5
+      ],
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "Este es un manual de trabajo original diseñado y redactado por Fernando Zea para acompañarte durante las 12 clases y después de ellas. No fue creado solo para leer: úsalo, cuestiónalo, responde, escribe y vuelve a practicar."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Usa un MARCATEXTOS para señalar palabras, frases y ejercicios que tengan especial significado para ti, así como los temas en los que necesitas entrenar más. Tus anotaciones son parte del aprendizaje."
+        },
+        {
+          "kind": "paragraph",
+          "text": "© 2026 Fernando Zea. Todos los derechos reservados. Material entregado para uso personal de participantes. Se agradece no divulgarlo, reproducirlo, distribuirlo ni utilizarlo para impartir cursos sin autorización escrita del autor, salvo usos permitidos por la ley. Las técnicas generales y las fuentes externas conservan su atribución correspondiente."
+        },
+        {
+          "kind": "heading",
+          "text": "Una invitación personal"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Si este curso te ayuda a fortalecer tu seguridad, desarrollar tus ideas y comunicarte mejor, te invito a compartir tu experiencia y recomendar esta formación. Tu recomendación me permite llevar la comunicación efectiva a más personas. Conoce mi trabajo en fernandozea.com y sígueme en redes como @fernandoszea."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Este curso consta de 12 clases de 75 minutos, pero el entrenamiento continúa durante toda la vida, especialmente en las habilidades que más necesitas desarrollar."
+        },
+        {
+          "kind": "heading",
+          "text": "La filosofía del método"
+        },
+        {
+          "kind": "paragraph",
+          "text": "La oratoria es como el gimnasio: nadie se gradúa de entrenar. No existe la perfección absoluta. Incluso quien enseña o trabaja profesionalmente en comunicación necesita practicar, escuchar y corregir de forma constante."
+        },
+        {
+          "kind": "paragraph",
+          "text": "“Nadie puede tener buena oratoria si no sabe qué decir”. Por eso este método entrena tanto la capacidad de pensar como la de expresar. Leer, escuchar, investigar, distinguir hechos de opiniones y cuestionar ideas heredadas son parte del entrenamiento."
+        },
+        {
+          "kind": "paragraph",
+          "text": "“Donde todo el mundo piensa igual, realmente nadie está pensando mucho”. No buscamos imponer posturas; buscamos aprender a sostener ideas propias con argumentos, apertura y respeto."
+        },
+        {
+          "kind": "heading",
+          "text": "Seis principios de trabajo"
+        },
+        {
+          "kind": "paragraph",
+          "text": "   Conocimiento: aprender antes de afirmar.    Pensamiento crítico: cuestionar, contrastar y reconocer sesgos.    Autoconocimiento: reconocer fortalezas y áreas de oportunidad.    Entrenamiento: repetir, grabar, observar y mejorar.    Impacto: conectar con frase, historia, dato, analogía o pregunta.    Evolución: adaptar la comunicación al medio y practicar toda la vida."
+        }
+      ]
+    },
+    {
+      "id": "intro-6",
+      "kind": "introduction",
+      "title": "Cinco recursos para captar la atención",
+      "sourcePages": [
+        6
+      ],
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "Frase"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Introduce una idea memorable. “El secreto de la riqueza es la gratitud”. Debe conectar con la pregunta, nunca sustituir la respuesta."
+        },
+        {
+          "kind": "heading",
+          "text": "Historia"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Humaniza y facilita recordar. Una experiencia breve y auténtica: situación, aprendizaje y vínculo con la pregunta."
+        },
+        {
+          "kind": "heading",
+          "text": "Dato o estadística"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Da fundamento si es verificable. Aprende cifra, fuente, año, población y significado. Nunca inventes porcentajes."
+        },
+        {
+          "kind": "heading",
+          "text": "Ejemplo o analogía"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Aclara lo abstracto. “La confianza es como un músculo: se fortalece con práctica”."
+        },
+        {
+          "kind": "heading",
+          "text": "Pregunta"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Activa la curiosidad. “¿De qué sirve una voz poderosa sin una idea que compartir?”"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Frases comodín: memoriza una o dos frases significativas, pero úsalas solo cuando sean pertinentes. Ejemplo adicional: “No podemos elegir todas nuestras circunstancias, pero sí cómo respondemos a ellas”. La respuesta debe atender primero lo preguntado."
+        },
+        {
+          "kind": "heading",
+          "text": "La comunicación cambia con el contexto"
+        },
+        {
+          "kind": "heading",
+          "text": "Una persona"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Escucha bidireccional, cercanía y turnos naturales."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Atención especial: Evita monopolizar; pregunta y verifica comprensión."
+        },
+        {
+          "kind": "heading",
+          "text": "Diez personas"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Mirada distribuida, interacción y ejemplos compartidos."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Atención especial: No hables solo a una persona; adapta el nivel de detalle."
+        },
+        {
+          "kind": "heading",
+          "text": "Auditorio"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Proyección, pausas, estructura, gestos visibles y ritmo."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Atención especial: No aceleres ni dependas de leer diapositivas."
+        },
+        {
+          "kind": "heading",
+          "text": "Radio"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Voz, ritmo, pronunciación y descripciones auditivas."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Atención especial: Evita “como pueden ver”; contextualiza nombres y cifras."
+        },
+        {
+          "kind": "heading",
+          "text": "Televisión"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Postura, mirada, gestos, vestuario y mensajes concisos."
+        }
+      ]
+    },
+    {
+      "id": "intro-7",
+      "kind": "introduction",
+      "title": "Atención especial: Cuida expresiones faciales y frases que puedan sacarse de contexto.",
+      "sourcePages": [
+        7
+      ],
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "Transmisión en vivo"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Claridad, escucha, improvisación y prudencia verbal."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Atención especial: No afirmes datos sin comprobar ni reveles información privada."
+        },
+        {
+          "kind": "heading",
+          "text": "Reel grabado"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Gancho inicial, una idea, lenguaje directo, subtítulos y cierre."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Atención especial: No confundas velocidad con claridad; evita promesas engañosas."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Antes de comunicar: ¿a quién me dirijo?, ¿qué necesita saber?, ¿qué quiero que comprenda, sienta o haga?, ¿cuánto tiempo tengo?, ¿qué tono, palabras, ritmo y lenguaje corporal requiere este canal?"
+        },
+        {
+          "kind": "heading",
+          "text": "Mi diagnóstico de comunicación"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Marca tus fortalezas actuales: sonrisa, historias, memoria de datos, frases, analogías, preguntas, escucha, voz, postura, improvisación. Identifica dos fortalezas para convertirlas en tu sello personal y dos áreas de oportunidad para trabajar hasta que dejen de interferir con tu mensaje."
+        },
+        {
+          "kind": "prompt",
+          "text": "Mis dos fortalezas principales son…"
+        },
+        {
+          "kind": "prompt",
+          "text": "Mi sello personal al comunicar será…"
+        },
+        {
+          "kind": "prompt",
+          "text": "Mis dos áreas de oportunidad son…"
+        },
+        {
+          "kind": "prompt",
+          "text": "Cuando hablo, quiero que los demás perciban…"
+        },
+        {
+          "kind": "prompt",
+          "text": "Fuera del certamen, quiero comunicar mejor cuando…"
+        }
+      ]
+    },
+    {
+      "id": "clase-01",
+      "kind": "session",
+      "title": "CLASE 01 · Diagnóstico, autoconocimiento y primera impresión",
+      "sourcePages": [
+        9
+      ],
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "REFLEXIÓN PARA PENSAR Y SUBRAYAR"
+        },
+        {
+          "kind": "paragraph",
+          "text": "“La palabra revela lo que la mente ha cultivado; antes de aspirar a ser escuchada, procura tener algo valioso que decir.”"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Propósito: Presentarte con autenticidad, reconocer fortalezas y áreas de oportunidad y establecer una línea base."
+        },
+        {
+          "kind": "heading",
+          "text": "Entrenamiento de hoy"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Presentación de 45 segundos; grabación diagnóstica; sonrisa, mirada, respiración y dicción; reflexión de fortalezas."
+        },
+        {
+          "kind": "heading",
+          "text": "Mi práctica"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Preséntate en 45 segundos. Grábate. Observa mirada, sonrisa, ritmo, postura, claridad y muletillas. Calienta con vocales A-E-I-O-U y con “Tres tristes tigres tragan trigo en un trigal”, sin forzar mandíbula ni garganta."
+        },
+        {
+          "kind": "prompt",
+          "text": "¿Qué aprendí al realizar este ejercicio?"
+        },
+        {
+          "kind": "prompt",
+          "text": "¿Qué rasgo de mi comunicación deseo que recuerden?"
+        },
+        {
+          "kind": "prompt",
+          "text": "¿Qué deseo proyectar durante mi certamen y en mi vida cotidiana?"
+        },
+        {
+          "kind": "prompt",
+          "text": "Mi fortaleza de hoy / mi siguiente mejora:"
+        }
+      ],
+      "sessionNumber": 1
+    },
+    {
+      "id": "clase-02",
+      "kind": "session",
+      "title": "CLASE 02 · Seguridad y confianza entrenable",
+      "sourcePages": [
+        10
+      ],
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "REFLEXIÓN PARA PENSAR Y SUBRAYAR"
+        },
+        {
+          "kind": "paragraph",
+          "text": "“Quien reconoce lo que ignora conserva la libertad de aprender.”"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Propósito: Distinguir nervios normales de conductas entrenables y construir seguridad mediante repetición."
+        },
+        {
+          "kind": "heading",
+          "text": "Entrenamiento de hoy"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Postura estable; respiración; presentación en tres versiones; exposición gradual; retroalimentación específica."
+        },
+        {
+          "kind": "heading",
+          "text": "Mi práctica"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Realiza el ejercicio principal, graba una versión, escucha o mira el resultado y repítelo aplicando una corrección concreta."
+        },
+        {
+          "kind": "prompt",
+          "text": "¿Qué aprendí al realizar este ejercicio?"
+        },
+        {
+          "kind": "prompt",
+          "text": "¿Qué puedo hacer incluso cuando siento nervios?"
+        },
+        {
+          "kind": "prompt",
+          "text": "¿Qué deseo proyectar durante mi certamen y en mi vida cotidiana?"
+        },
+        {
+          "kind": "prompt",
+          "text": "Mi fortaleza de hoy / mi siguiente mejora:"
+        }
+      ],
+      "sessionNumber": 2
+    },
+    {
+      "id": "clase-03",
+      "kind": "session",
+      "title": "CLASE 03 · Voz, respiración, articulación y ritmo",
+      "sourcePages": [
+        11
+      ],
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "REFLEXIÓN PARA PENSAR Y SUBRAYAR"
+        },
+        {
+          "kind": "paragraph",
+          "text": "“Una idea necesita palabras para existir ante los demás, pero necesita intención para permanecer en su memoria.”"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Propósito: Dominar volumen, dicción, énfasis y ritmo según el contexto."
+        },
+        {
+          "kind": "heading",
+          "text": "Entrenamiento de hoy"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Lectura con intención; trabalenguas; vocales; respiración sin forzar; prueba de radio."
+        },
+        {
+          "kind": "heading",
+          "text": "Mi práctica"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Lee el mismo texto en tres versiones: conversación, radio y auditorio. Marca pausas y énfasis. Practica: “Pablito clavó un clavito” y “El cielo está enladrillado”. El lápiz entre dientes es opcional, breve, sin apretar ni dolor, y no sustituye ejercicios normales de articulación."
+        },
+        {
+          "kind": "prompt",
+          "text": "¿Qué aprendí al realizar este ejercicio?"
+        },
+        {
+          "kind": "prompt",
+          "text": "¿Qué transmite mi voz además de las palabras?"
+        },
+        {
+          "kind": "prompt",
+          "text": "¿Qué deseo proyectar durante mi certamen y en mi vida cotidiana?"
+        },
+        {
+          "kind": "prompt",
+          "text": "Mi fortaleza de hoy / mi siguiente mejora:"
+        }
+      ],
+      "sessionNumber": 3
+    },
+    {
+      "id": "clase-04",
+      "kind": "session",
+      "title": "CLASE 04 · Muletillas, pausas y escucha",
+      "sourcePages": [
+        12
+      ],
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "REFLEXIÓN PARA PENSAR Y SUBRAYAR"
+        },
+        {
+          "kind": "paragraph",
+          "text": "“El dominio de la palabra comienza cuando dejamos de temerle al silencio.”"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Propósito: Reducir muletillas y sustituirlas por pausas naturales."
+        },
+        {
+          "kind": "heading",
+          "text": "Entrenamiento de hoy"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Respuestas grabadas; conteo de muletillas; pausa de dos segundos; escucha activa en parejas o con instructor."
+        },
+        {
+          "kind": "heading",
+          "text": "Mi práctica"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Realiza el ejercicio principal, graba una versión, escucha o mira el resultado y repítelo aplicando una corrección concreta."
+        },
+        {
+          "kind": "prompt",
+          "text": "¿Qué aprendí al realizar este ejercicio?"
+        },
+        {
+          "kind": "prompt",
+          "text": "¿Qué silencio me cuesta tolerar y por qué?"
+        },
+        {
+          "kind": "prompt",
+          "text": "¿Qué deseo proyectar durante mi certamen y en mi vida cotidiana?"
+        },
+        {
+          "kind": "prompt",
+          "text": "Mi fortaleza de hoy / mi siguiente mejora:"
+        }
+      ],
+      "sessionNumber": 4
+    },
+    {
+      "id": "clase-05",
+      "kind": "session",
+      "title": "CLASE 05 · Mensajes claros y cinco recursos de impacto",
+      "sourcePages": [
+        13
+      ],
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "REFLEXIÓN PARA PENSAR Y SUBRAYAR"
+        },
+        {
+          "kind": "paragraph",
+          "text": "“La profundidad de una idea se aprecia en la claridad con la que podemos explicarla.”"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Propósito: Responder primero y desarrollar una idea mediante frase, historia, dato, analogía o pregunta."
+        },
+        {
+          "kind": "heading",
+          "text": "Entrenamiento de hoy"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Respuesta en tres partes; cinco aperturas para un mismo tema; ficha de fuentes y frase comodín."
+        },
+        {
+          "kind": "heading",
+          "text": "Mi práctica"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Responde “¿Qué es el éxito?” cinco veces, iniciando con una frase, una historia, un dato comprobado, una analogía y una pregunta. Escribe fuente y año de cualquier estadística. Elige el recurso que más se adapte a tu personalidad."
+        },
+        {
+          "kind": "prompt",
+          "text": "¿Qué aprendí al realizar este ejercicio?"
+        },
+        {
+          "kind": "prompt",
+          "text": "¿Cuál recurso me resulta natural y cuál debo entrenar?"
+        },
+        {
+          "kind": "prompt",
+          "text": "¿Qué deseo proyectar durante mi certamen y en mi vida cotidiana?"
+        },
+        {
+          "kind": "prompt",
+          "text": "Mi fortaleza de hoy / mi siguiente mejora:"
+        }
+      ],
+      "sessionNumber": 5
+    },
+    {
+      "id": "clase-06",
+      "kind": "session",
+      "title": "CLASE 06 · Agilidad mental I: pensar bajo presión",
+      "sourcePages": [
+        14
+      ],
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "REFLEXIÓN PARA PENSAR Y SUBRAYAR"
+        },
+        {
+          "kind": "paragraph",
+          "text": "“La mente ágil no es la que responde primero, sino la que encuentra claridad bajo presión.”"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Propósito: Organizar ideas sin depender de guiones memorizados."
+        },
+        {
+          "kind": "heading",
+          "text": "Entrenamiento de hoy"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Asociación inmediata; respuestas de 15 y 45 segundos; tres palabras, una historia; cambio de tema."
+        },
+        {
+          "kind": "heading",
+          "text": "Mi práctica"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Realiza el ejercicio principal, graba una versión, escucha o mira el resultado y repítelo aplicando una corrección concreta."
+        },
+        {
+          "kind": "prompt",
+          "text": "¿Qué aprendí al realizar este ejercicio?"
+        },
+        {
+          "kind": "prompt",
+          "text": "¿Qué hago cuando no tengo una respuesta inmediata?"
+        },
+        {
+          "kind": "prompt",
+          "text": "¿Qué deseo proyectar durante mi certamen y en mi vida cotidiana?"
+        },
+        {
+          "kind": "prompt",
+          "text": "Mi fortaleza de hoy / mi siguiente mejora:"
+        }
+      ],
+      "sessionNumber": 6
+    },
+    {
+      "id": "clase-07",
+      "kind": "session",
+      "title": "CLASE 07 · Agilidad mental II: sesgos y debate",
+      "sourcePages": [
+        15
+      ],
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "REFLEXIÓN PARA PENSAR Y SUBRAYAR"
+        },
+        {
+          "kind": "paragraph",
+          "text": "“Una convicción que nunca ha sido cuestionada puede ser una idea que aprendimos a repetir.”"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Propósito: Distinguir hechos, opiniones y creencias heredadas; argumentar y considerar perspectivas contrarias."
+        },
+        {
+          "kind": "heading",
+          "text": "Entrenamiento de hoy"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Cinco preguntas socráticas; sesgos; debate guiado con repreguntas y escucha respetuosa."
+        },
+        {
+          "kind": "heading",
+          "text": "Mi práctica"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Elige una creencia propia. Pregunta: ¿qué afirmo?, ¿por qué lo creo?, ¿cómo lo sé?, ¿qué diría quien discrepa?, ¿qué me haría cambiar de opinión? Distingue hechos, opiniones y creencias heredadas."
+        },
+        {
+          "kind": "prompt",
+          "text": "¿Qué aprendí al realizar este ejercicio?"
+        },
+        {
+          "kind": "prompt",
+          "text": "¿Qué idea reconsideré después de escuchar a otra persona?"
+        },
+        {
+          "kind": "prompt",
+          "text": "¿Qué deseo proyectar durante mi certamen y en mi vida cotidiana?"
+        },
+        {
+          "kind": "prompt",
+          "text": "Mi fortaleza de hoy / mi siguiente mejora:"
+        }
+      ],
+      "sessionNumber": 7
+    },
+    {
+      "id": "clase-08",
+      "kind": "session",
+      "title": "CLASE 08 · Lenguaje corporal y expresión congruente",
+      "sourcePages": [
+        16
+      ],
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "REFLEXIÓN PARA PENSAR Y SUBRAYAR"
+        },
+        {
+          "kind": "paragraph",
+          "text": "“La coherencia de quien comunica también se aprecia en la manera en que expresa sus ideas.”"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Propósito: Usar mirada, manos, sonrisa, postura y desplazamiento con naturalidad."
+        },
+        {
+          "kind": "heading",
+          "text": "Entrenamiento de hoy"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Video sin sonido; revisión de gestos; sonrisa contextual; presentación de pie y sentada."
+        },
+        {
+          "kind": "heading",
+          "text": "Mi práctica"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Realiza el ejercicio principal, graba una versión, escucha o mira el resultado y repítelo aplicando una corrección concreta."
+        },
+        {
+          "kind": "prompt",
+          "text": "¿Qué aprendí al realizar este ejercicio?"
+        },
+        {
+          "kind": "prompt",
+          "text": "¿Qué comunica mi cuerpo cuando estoy en silencio?"
+        },
+        {
+          "kind": "prompt",
+          "text": "¿Qué deseo proyectar durante mi certamen y en mi vida cotidiana?"
+        },
+        {
+          "kind": "prompt",
+          "text": "Mi fortaleza de hoy / mi siguiente mejora:"
+        }
+      ],
+      "sessionNumber": 8
+    },
+    {
+      "id": "clase-09",
+      "kind": "session",
+      "title": "CLASE 09 · Presencia escénica y adaptación a medios",
+      "sourcePages": [
+        17
+      ],
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "REFLEXIÓN PARA PENSAR Y SUBRAYAR"
+        },
+        {
+          "kind": "paragraph",
+          "text": "“La presencia no consiste en ocupar el escenario, sino en dar espacio a las ideas.”"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Propósito: Adaptar la comunicación a conversación, grupo, auditorio, radio, televisión, directo y Reel."
+        },
+        {
+          "kind": "heading",
+          "text": "Entrenamiento de hoy"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Un mensaje en siete formatos; simulación de radio y televisión; Reel de 30 segundos."
+        },
+        {
+          "kind": "heading",
+          "text": "Mi práctica"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Explica una misma idea en siete formatos: a una persona, a diez, en auditorio, radio, televisión, directo y Reel de 30 segundos. Ajusta duración, ritmo, postura, vocabulario y apertura."
+        },
+        {
+          "kind": "prompt",
+          "text": "¿Qué aprendí al realizar este ejercicio?"
+        },
+        {
+          "kind": "prompt",
+          "text": "¿Qué cambia cuando cambia mi audiencia o mi canal?"
+        },
+        {
+          "kind": "prompt",
+          "text": "¿Qué deseo proyectar durante mi certamen y en mi vida cotidiana?"
+        },
+        {
+          "kind": "prompt",
+          "text": "Mi fortaleza de hoy / mi siguiente mejora:"
+        }
+      ],
+      "sessionNumber": 9
+    },
+    {
+      "id": "clase-10",
+      "kind": "session",
+      "title": "CLASE 10 · Entrevistas y preguntas del jurado",
+      "sourcePages": [
+        18
+      ],
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "REFLEXIÓN PARA PENSAR Y SUBRAYAR"
+        },
+        {
+          "kind": "paragraph",
+          "text": "“Quien escucha para comprender descubre nuevas formas de pensar.”"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Propósito: Escuchar la pregunta exacta, responder con claridad y sostener repreguntas."
+        },
+        {
+          "kind": "heading",
+          "text": "Entrenamiento de hoy"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Entrevista simulada; escucha antes de contestar; repreguntas difíciles; respuesta honesta cuando no se sabe."
+        },
+        {
+          "kind": "heading",
+          "text": "Mi práctica"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Realiza el ejercicio principal, graba una versión, escucha o mira el resultado y repítelo aplicando una corrección concreta."
+        },
+        {
+          "kind": "prompt",
+          "text": "¿Qué aprendí al realizar este ejercicio?"
+        },
+        {
+          "kind": "prompt",
+          "text": "¿Respondí la pregunta o hablé de lo que quería hablar?"
+        },
+        {
+          "kind": "prompt",
+          "text": "¿Qué deseo proyectar durante mi certamen y en mi vida cotidiana?"
+        },
+        {
+          "kind": "prompt",
+          "text": "Mi fortaleza de hoy / mi siguiente mejora:"
+        }
+      ],
+      "sessionNumber": 10
+    },
+    {
+      "id": "clase-11",
+      "kind": "session",
+      "title": "CLASE 11 · Pregunta final: criterio, impacto y síntesis",
+      "sourcePages": [
+        19
+      ],
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "REFLEXIÓN PARA PENSAR Y SUBRAYAR"
+        },
+        {
+          "kind": "paragraph",
+          "text": "“Las palabras pueden impresionar un instante; las ideas invitan a reflexionar después.”"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Propósito: Construir respuestas memorables, pertinentes y respetuosas en tiempo limitado."
+        },
+        {
+          "kind": "heading",
+          "text": "Entrenamiento de hoy"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Preguntas finales aleatorias; cronómetro; cinco recursos; cierre sin frases vacías."
+        },
+        {
+          "kind": "heading",
+          "text": "Mi práctica"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Realiza el ejercicio principal, graba una versión, escucha o mira el resultado y repítelo aplicando una corrección concreta."
+        },
+        {
+          "kind": "prompt",
+          "text": "¿Qué aprendí al realizar este ejercicio?"
+        },
+        {
+          "kind": "prompt",
+          "text": "¿Qué quiero que el jurado recuerde de mí?"
+        },
+        {
+          "kind": "prompt",
+          "text": "¿Qué deseo proyectar durante mi certamen y en mi vida cotidiana?"
+        },
+        {
+          "kind": "prompt",
+          "text": "Mi fortaleza de hoy / mi siguiente mejora:"
+        }
+      ],
+      "sessionNumber": 11
+    },
+    {
+      "id": "clase-12",
+      "kind": "session",
+      "title": "CLASE 12 · Simulación final y plan de continuidad",
+      "sourcePages": [
+        20
+      ],
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "REFLEXIÓN PARA PENSAR Y SUBRAYAR"
+        },
+        {
+          "kind": "paragraph",
+          "text": "“El triunfo de la oratoria es aprender a pensar por ti misma y expresarlo con libertad.”"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Propósito: Comparar el diagnóstico inicial con la actuación final y diseñar una práctica sostenible."
+        },
+        {
+          "kind": "heading",
+          "text": "Entrenamiento de hoy"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Simulación integral; video; rúbrica; feedback; plan de entrenamiento de 30 días."
+        },
+        {
+          "kind": "heading",
+          "text": "Mi práctica"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Compara tu grabación inicial con la final. Elige tres mejoras observables y un hábito para los próximos 30 días."
+        },
+        {
+          "kind": "prompt",
+          "text": "¿Qué aprendí al realizar este ejercicio?"
+        },
+        {
+          "kind": "prompt",
+          "text": "¿Qué seguiré entrenando después de estas 12 clases?"
+        },
+        {
+          "kind": "prompt",
+          "text": "¿Qué deseo proyectar durante mi certamen y en mi vida cotidiana?"
+        },
+        {
+          "kind": "prompt",
+          "text": "Mi fortaleza de hoy / mi siguiente mejora:"
+        }
+      ],
+      "sessionNumber": 12
+    },
+    {
+      "id": "anexo-a",
+      "kind": "annex",
+      "title": "ANEXO A · 50 preguntas para practicar",
+      "sourcePages": [
+        21,
+        22,
+        23
+      ],
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "Practica respuestas de 30, 45 y 60 segundos. Responde la pregunta concreta, justifica, ofrece ejemplo cuando corresponda y concluye. No memorices respuestas completas."
+        },
+        {
+          "kind": "heading",
+          "text": "Identidad y desarrollo personal"
+        },
+        {
+          "kind": "paragraph",
+          "text": "1. ¿Quién eres más allá de tu apariencia?"
+        },
+        {
+          "kind": "paragraph",
+          "text": "2. ¿Cuál es tu mayor fortaleza?"
+        },
+        {
+          "kind": "paragraph",
+          "text": "3. ¿Qué habilidad necesitas mejorar?"
+        },
+        {
+          "kind": "paragraph",
+          "text": "4. ¿Qué significa el éxito para ti?"
+        },
+        {
+          "kind": "paragraph",
+          "text": "5. ¿Cuál ha sido tu mayor aprendizaje?"
+        },
+        {
+          "kind": "paragraph",
+          "text": "6. ¿A quién admiras y por qué?"
+        },
+        {
+          "kind": "paragraph",
+          "text": "7. ¿Qué te hace diferente?"
+        },
+        {
+          "kind": "paragraph",
+          "text": "8. ¿Cómo enfrentas el fracaso?"
+        },
+        {
+          "kind": "paragraph",
+          "text": "9. ¿Qué significa ser auténtica?"
+        },
+        {
+          "kind": "paragraph",
+          "text": "10. ¿Qué le dirías a tu yo de niña?"
+        },
+        {
+          "kind": "heading",
+          "text": "Certámenes y belleza"
+        },
+        {
+          "kind": "paragraph",
+          "text": "11. ¿Por qué quieres ganar esta corona?"
+        },
+        {
+          "kind": "paragraph",
+          "text": "12. ¿Qué significa la belleza para ti?"
+        },
+        {
+          "kind": "paragraph",
+          "text": "13. ¿Qué representa ser una reina de belleza?"
+        },
+        {
+          "kind": "paragraph",
+          "text": "14. ¿Qué cambiarías de los certámenes?"
+        },
+        {
+          "kind": "paragraph",
+          "text": "15. ¿Cómo utilizarías tu título?"
+        },
+        {
+          "kind": "paragraph",
+          "text": "16. ¿Qué cualidad debe tener una reina?"
+        },
+        {
+          "kind": "paragraph",
+          "text": "17. ¿Qué has aprendido de tus compañeras?"
+        },
+        {
+          "kind": "paragraph",
+          "text": "18. ¿Qué harías si no ganas?"
+        },
+        {
+          "kind": "paragraph",
+          "text": "19. ¿Cómo representarías a tu estado?"
+        },
+        {
+          "kind": "paragraph",
+          "text": "20. ¿Qué mensaje quieres dejar al público?"
+        },
+        {
+          "kind": "heading",
+          "text": "Sociedad y liderazgo"
+        },
+        {
+          "kind": "paragraph",
+          "text": "21. ¿Qué significa empoderar a una mujer?"
+        },
+        {
+          "kind": "paragraph",
+          "text": "22. ¿Cuál es el mayor reto de los jóvenes?"
+        },
+        {
+          "kind": "paragraph",
+          "text": "23. ¿Cómo combatirías la discriminación?"
+        },
+        {
+          "kind": "paragraph",
+          "text": "24. ¿Qué significa igualdad de oportunidades?"
+        },
+        {
+          "kind": "paragraph",
+          "text": "25. ¿Qué significa ser líder?"
+        },
+        {
+          "kind": "paragraph",
+          "text": "26. ¿Cómo promoverías la educación?"
+        },
+        {
+          "kind": "paragraph",
+          "text": "27. ¿Qué cambiarías de tu comunidad?"
+        },
+        {
+          "kind": "paragraph",
+          "text": "28. ¿Qué causa social defenderías?"
+        },
+        {
+          "kind": "paragraph",
+          "text": "29. ¿Cómo apoyarías a otras mujeres?"
+        },
+        {
+          "kind": "paragraph",
+          "text": "30. ¿Qué responsabilidad tienen los jóvenes?"
+        },
+        {
+          "kind": "heading",
+          "text": "Actualidad y tecnología"
+        },
+        {
+          "kind": "paragraph",
+          "text": "31. ¿Las redes sociales hacen más bien que mal?"
+        },
+        {
+          "kind": "paragraph",
+          "text": "32. ¿Qué opinas de la inteligencia artificial?"
+        },
+        {
+          "kind": "paragraph",
+          "text": "33. ¿Cómo combatirías el acoso digital?"
+        },
+        {
+          "kind": "paragraph",
+          "text": "34. ¿Cómo enfrentarías la desinformación?"
+        },
+        {
+          "kind": "paragraph",
+          "text": "35. ¿Cómo protegerías el medio ambiente?"
+        },
+        {
+          "kind": "paragraph",
+          "text": "36. ¿Qué opinas de los influencers?"
+        },
+        {
+          "kind": "paragraph",
+          "text": "37. ¿La tecnología nos acerca o nos aleja?"
+        },
+        {
+          "kind": "paragraph",
+          "text": "38. ¿Cómo fomentarías la lectura?"
+        },
+        {
+          "kind": "paragraph",
+          "text": "39. ¿Qué significa la educación digital?"
+        },
+        {
+          "kind": "paragraph",
+          "text": "40. ¿Cómo usarías tus redes para ayudar?"
+        },
+        {
+          "kind": "heading",
+          "text": "Valores y pregunta final"
+        },
+        {
+          "kind": "paragraph",
+          "text": "41. ¿Qué es más importante: amor o éxito?"
+        },
+        {
+          "kind": "paragraph",
+          "text": "42. ¿Qué significa la libertad?"
+        },
+        {
+          "kind": "paragraph",
+          "text": "43. ¿Qué valor necesita más la sociedad?"
+        },
+        {
+          "kind": "paragraph",
+          "text": "44. ¿Qué significa la gratitud?"
+        },
+        {
+          "kind": "paragraph",
+          "text": "45. ¿Qué le dirías al mundo?"
+        },
+        {
+          "kind": "paragraph",
+          "text": "46. ¿Qué es la verdadera felicidad?"
+        },
+        {
+          "kind": "paragraph",
+          "text": "47. ¿Qué significa tener propósito?"
+        },
+        {
+          "kind": "paragraph",
+          "text": "48. ¿Qué legado quieres construir?"
+        },
+        {
+          "kind": "paragraph",
+          "text": "49. ¿Qué cambiarías hoy en tu comunidad?"
+        },
+        {
+          "kind": "paragraph",
+          "text": "50. ¿Por qué mereces ser la ganadora?"
+        },
+        {
+          "kind": "heading",
+          "text": "Mi respuesta que quiero seguir trabajando"
+        },
+        {
+          "kind": "prompt",
+          "text": "Pregunta elegida:"
+        },
+        {
+          "kind": "prompt",
+          "text": "Mi postura y argumento:"
+        },
+        {
+          "kind": "prompt",
+          "text": "Mi ejemplo o dato verificable:"
+        }
+      ]
+    },
+    {
+      "id": "anexo-b",
+      "kind": "annex",
+      "title": "ANEXO B · Juegos de agilidad mental",
+      "sourcePages": [
+        23
+      ],
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "Asociación inmediata"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Escucha una palabra y expresa la primera asociación; después explica en 20 segundos."
+        },
+        {
+          "kind": "heading",
+          "text": "Preguntas relámpago"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Contesta en 15 segundos y amplía la misma idea en 45."
+        },
+        {
+          "kind": "heading",
+          "text": "Basta / Stop"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Con una letra completa nombre, ciudad o país, animal, flor o fruto, objeto y valor; después construye una frase con tres respuestas."
+        },
+        {
+          "kind": "heading",
+          "text": "Tres palabras, una historia"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Conecta tres palabras aleatorias en una historia con inicio, desarrollo y cierre."
+        },
+        {
+          "kind": "heading",
+          "text": "La conexión imposible"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Relaciona dos conceptos lejanos en 30 segundos sin perder lógica."
+        },
+        {
+          "kind": "heading",
+          "text": "Cinco aperturas"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Abre una misma respuesta con frase, historia, dato, analogía y pregunta."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Fácil: amor, familia, éxito, belleza, amistad, sonrisa, futuro, confianza, educación, salud"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Intermedio: libertad, liderazgo, justicia, gratitud, disciplina, identidad, empatía, diversidad, propósito, cambio"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Avanzado: paradigma, ética, contradicción, sesgo, autonomía, polarización, resiliencia, neuroplasticidad, equidad, conciencia"
+        }
+      ]
+    },
+    {
+      "id": "anexo-c",
+      "kind": "annex",
+      "title": "ANEXO C · Bitácora de entrenamiento",
+      "sourcePages": [
+        23,
+        24
+      ],
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "Rutina sugerida de 15 minutos: 3 de articulación, 4 de lectura/escucha, 3 de respuesta espontánea, 3 de recurso de impacto y 2 de autoevaluación."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Práctica 1 | Fecha: __________ | Habilidad: __________________ | Aprendizaje: __________________"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Práctica 2 | Fecha: __________ | Habilidad: __________________ | Aprendizaje: __________________"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Práctica 3 | Fecha: __________ | Habilidad: __________________ | Aprendizaje: __________________"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Práctica 4 | Fecha: __________ | Habilidad: __________________ | Aprendizaje: __________________"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Práctica 5 | Fecha: __________ | Habilidad: __________________ | Aprendizaje: __________________"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Práctica 6 | Fecha: __________ | Habilidad: __________________ | Aprendizaje: __________________"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Práctica 7 | Fecha: __________ | Habilidad: __________________ | Aprendizaje: __________________"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Práctica 8 | Fecha: __________ | Habilidad: __________________ | Aprendizaje: __________________"
+        }
+      ]
+    },
+    {
+      "id": "anexo-d",
+      "kind": "annex",
+      "title": "ANEXO D · Mis fuentes y estadísticas",
+      "sourcePages": [
+        24,
+        25
+      ],
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "Dato 1: _______________________ Fuente: _______________________ Año: ______"
+        },
+        {
+          "kind": "prompt",
+          "text": "¿A quién se refiere? ¿Qué significa? ¿En qué pregunta lo utilizaría?"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Dato 2: _______________________ Fuente: _______________________ Año: ______"
+        },
+        {
+          "kind": "prompt",
+          "text": "¿A quién se refiere? ¿Qué significa? ¿En qué pregunta lo utilizaría?"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Dato 3: _______________________ Fuente: _______________________ Año: ______"
+        },
+        {
+          "kind": "prompt",
+          "text": "¿A quién se refiere? ¿Qué significa? ¿En qué pregunta lo utilizaría?"
+        },
+        {
+          "kind": "paragraph",
+          "text": "Dato 4: _______________________ Fuente: _______________________ Año: ______"
+        },
+        {
+          "kind": "prompt",
+          "text": "¿A quién se refiere? ¿Qué significa? ¿En qué pregunta lo utilizaría?"
+        },
+        {
+          "kind": "heading",
+          "text": "Mi compromiso de continuidad"
+        },
+        {
+          "kind": "prompt",
+          "text": "Al terminar estas 12 clases seguiré entrenando…"
+        }
+      ]
+    }
+  ]
+}
