@@ -46,7 +46,7 @@
   --paper: oklch(0.97266617 0.00171126 247.83921202);
   --paper-card: oklch(1 0 0);
   --ink: oklch(0.25136448 0.04628731 259.13086789);
-  --paper-muted: oklch(0.55439100 0.04071702 257.41661275);
+  --paper-muted: oklch(0.50 0.035 257.41661275);
   --paper-border: oklch(0.8 0.015 250);
   --background: var(--ink);
   --foreground: var(--paper);
