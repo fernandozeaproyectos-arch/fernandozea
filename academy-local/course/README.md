@@ -1,6 +1,7 @@
 # Official course — isolated local preparation
 
 Not connected to any route, public asset, application import, or hosted service.
+The Vite development server also explicitly denies `academy-local` file access.
 Never upload these materials to public CDN storage or import `manual.json` into
 the public client graph. This is source preparation, NOT authenticated access.
 
