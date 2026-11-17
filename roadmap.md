@@ -2,4 +2,4 @@
 - [x] Verify full home and interior pages on desktop/mobile, and compare published version.
 - [x] Complete all-article and full-page visual checks, including header contrast and both carousel slides.
 - [x] Apply the approved dark-only palette and unify contact controls without new motion or content changes.
-- [ ] Verify all pages and articles on desktop/mobile, interactive states, preserved content and published comparison.
+- [x] Verify all pages and articles on desktop/mobile, interactive states, preserved content and published comparison.
