@@ -10,6 +10,10 @@ import imgComunicacionPR from "@/assets/pr-microfonos-medios.jpeg.asset.json";
 import imgManejoCrisis from "@/assets/manejo-crisis-v2.jpeg.asset.json";
 import imgWebDigital from "@/assets/web-digital.jpg.asset.json";
 import imgIAAplicada from "@/assets/ia-aplicada-v2.jpeg.asset.json";
+import logoSinergia from "@/assets/sinergia-empresarial-logo.jpeg.asset.json";
+import logoGlamour from "@/assets/glamour-estilo-logo.jpeg.asset.json";
+import logoDeporte from "@/assets/del-deporte-logo.jpeg.asset.json";
+import logoAutos from "@/assets/zona-de-autos-logo.jpeg.asset.json";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -55,9 +59,10 @@ const CREDENCIALES = [
 ] as const;
 
 const MEDIOS_PROPIOS = [
-  { name: "SinergiaEmpresarial.mx", url: "https://sinergiaempresarial.mx", tag: "Negocios" },
-  { name: "DelDeporte.com", url: "https://deldeporte.com", tag: "Deportes" },
-  { name: "GlamouryEstilo.com", url: "https://glamouryestilo.com", tag: "Lifestyle" },
+  { name: "SinergiaEmpresarial.mx", url: "https://sinergiaempresarial.mx", tag: "Negocios", logo: logoSinergia.url },
+  { name: "GlamouryEstilo.com", url: "https://glamouryestilo.com", tag: "Lifestyle", logo: logoGlamour.url },
+  { name: "DelDeporte.com", url: "https://deldeporte.com", tag: "Deportes", logo: logoDeporte.url },
+  { name: "ZonaDeAutos.com", url: "https://zonadeautos.com", tag: "Automovilismo", logo: logoAutos.url },
 ] as const;
 
 function Home() {
@@ -161,33 +166,57 @@ function Home() {
 
 
       {/* OFERTA DESTACADA: RED EDITORIAL PROPIA */}
-      <section className="pb-8 lg:pb-12">
+      <section className="py-16 lg:py-24 bg-secondary/40" aria-labelledby="oferta-destacada">
         <div className="container-px mx-auto max-w-7xl">
-          <div className="relative overflow-hidden rounded-lg border border-border bg-card p-8 lg:p-14 shadow-gold">
+          <div className="relative">
             <div className="relative">
               <SectionLabel>Oferta destacada</SectionLabel>
-              <h2 className="font-display text-3xl lg:text-5xl max-w-3xl leading-tight">
-                Publica tu marca en nuestra red de 3 medios propios
+              <h2 id="oferta-destacada" className="font-display text-3xl lg:text-5xl max-w-4xl leading-tight">
+                Publica tu marca en nuestra red medios propios
               </h2>
-              <p className="mt-5 text-muted-foreground max-w-3xl leading-relaxed text-base lg:text-lg">
-                Fernando Zea es fundador y director general de tres medios digitales propios con alcance
-                en México, Estados Unidos y Colombia. Al ser medios propios, tu marca obtiene publicación
-                más rápida, mayor flexibilidad editorial y mejores condiciones comerciales.
+              <p className="mt-5 text-muted-foreground max-w-4xl leading-relaxed text-base lg:text-lg">
+                Fernando Zea es fundador y director general de cuatro medios digitales propios: SinergiaEmpresarial.mx, GlamouryEstilo.com, DelDeporte.com y ZonaDeAutos.com, con presencia y alcance en México, Estados Unidos y Latinoamérica.
               </p>
-              <div className="grid sm:grid-cols-3 gap-4 mt-9">
+              <p className="mt-5 text-muted-foreground max-w-4xl leading-relaxed text-base lg:text-lg">
+                Esta plataforma de medios ofrece a las marcas una ventaja estratégica: mayor agilidad de publicación, flexibilidad editorial, soluciones publicitarias personalizadas y condiciones comerciales competitivas, facilitando campañas de comunicación con mayor proyección y oportunidades de posicionamiento en distintos mercados.
+              </p>
+              <div className="grid sm:grid-cols-2 gap-6 lg:gap-8 mt-10">
                 {MEDIOS_PROPIOS.map((m) => (
                   <a
                     key={m.name}
                     href={m.url}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="bg-background/60 border border-border rounded-md p-5 hover:border-gold/50 transition-all group"
+                    aria-label={`Visitar ${m.name}`}
+                    className="min-w-0 overflow-hidden bg-background border border-border rounded-lg shadow-elevated hover:border-gold/50 focus-visible:outline-2 focus-visible:outline-ring focus-visible:outline-offset-4 transition-colors group"
                   >
-                    <p className="text-[10px] uppercase tracking-widest text-foreground">{m.tag}</p>
-                    <h3 className="font-display text-lg mt-2">{m.name}</h3>
-                    <span className="inline-flex items-center gap-1 text-xs text-muted-foreground mt-3 group-hover:text-gold transition-colors">
-                      Visitar <ArrowRight className="h-3 w-3" />
-                    </span>
+                    <div className="flex items-center gap-3 border-b border-border bg-secondary px-4 py-3">
+                      <div className="flex gap-1.5 shrink-0" aria-hidden="true">
+                        {[0, 1, 2].map((dot) => <span key={dot} className="h-1.5 w-1.5 rounded-full bg-muted-foreground/50" />)}
+                      </div>
+                      <span className="min-w-0 flex-1 truncate text-center text-xs text-muted-foreground">{m.name}</span>
+                      <Globe className="h-3 w-3 shrink-0 text-muted-foreground" />
+                    </div>
+                    <div className="media-home-logo flex items-center justify-center aspect-[3.6/1] px-5">
+                      <img src={m.logo} alt={`Logotipo de ${m.name}`} className="w-full h-full object-contain" loading="lazy" />
+                    </div>
+                    <div className="flex items-center justify-between gap-3 border-y border-border px-5 py-2.5 text-[10px] uppercase tracking-widest">
+                      <span className="text-foreground">Inicio</span>
+                      <span className="text-muted-foreground">{m.tag}</span>
+                    </div>
+                    <div className="grid grid-cols-[1.7fr_1fr] gap-4 p-5" aria-hidden="true">
+                      <div className="bg-secondary aspect-[2.3/1] flex flex-col justify-end p-3 gap-2">
+                        <div className="h-1.5 w-3/4 bg-muted-foreground/25" />
+                        <div className="h-1.5 w-1/2 bg-muted-foreground/15" />
+                      </div>
+                      <div className="flex flex-col justify-between py-1 gap-3">
+                        {[0, 1].map((row) => <div key={row} className="space-y-2"><div className="h-1.5 w-full bg-muted-foreground/25" /><div className="h-1.5 w-2/3 bg-muted-foreground/15" /></div>)}
+                      </div>
+                    </div>
+                    <div className="flex items-center justify-between gap-2 px-5 pb-4">
+                      <h3 className="font-display text-sm sm:text-base break-all">{m.name}</h3>
+                      <ArrowRight className="h-4 w-4 shrink-0 text-muted-foreground group-hover:text-gold transition-colors" />
+                    </div>
                   </a>
                 ))}
               </div>
