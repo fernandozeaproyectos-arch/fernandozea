@@ -17,3 +17,4 @@
 - Keep unapproved academy SQL in database/academy/drafts outside hosted migration discovery; use identity-bound RLS helpers and privileged-only role writes so local preparation cannot deploy or grant access implicitly.
 - Test academy RLS with the actual draft in disposable PostgreSQL via explicit Unix sockets and non-owner roles; discard PG environment defaults and remove the cluster afterward to prevent hosted access or persistent test accounts.
 - Keep official course preparation in academy-local outside src/public and unimported by application routes; pass authorized data into the shared reader only after real server-side authorization, so hidden pages cannot leak course bodies through public bundles.
+- Keep offline campus access contracts in academy-local with no default provider or demo sessions; reuse identity-bound academy SQL before private reads, so local preparation cannot imply authenticated access or expose content.
