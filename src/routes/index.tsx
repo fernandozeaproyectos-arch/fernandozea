@@ -59,10 +59,10 @@ const CREDENCIALES = [
 ] as const;
 
 const MEDIOS_PROPIOS = [
-  { name: "SinergiaEmpresarial.mx", url: "https://sinergiaempresarial.mx", tag: "Negocios", logo: logoSinergia.url },
-  { name: "GlamouryEstilo.com", url: "https://glamouryestilo.com", tag: "Lifestyle", logo: logoGlamour.url },
-  { name: "DelDeporte.com", url: "https://deldeporte.com", tag: "Deportes", logo: logoDeporte.url },
-  { name: "ZonaDeAutos.com", url: "https://zonadeautos.com", tag: "Automovilismo", logo: logoAutos.url },
+  { name: "SinergiaEmpresarial.mx", url: "https://sinergiaempresarial.mx", tag: "Negocios", logo: logoSinergia.url, desc: "Negocios y emprendimiento para empresarios, directivos y cámaras. Ideal para posicionar liderazgo, expansión e inversión." },
+  { name: "GlamouryEstilo.com", url: "https://glamouryestilo.com", tag: "Lifestyle", logo: logoGlamour.url, desc: "Moda, belleza y lifestyle en América Latina. Ideal para lanzamientos de producto, certámenes y campañas de consumo." },
+  { name: "DelDeporte.com", url: "https://deldeporte.com", tag: "Deportes", logo: logoDeporte.url, desc: "Cobertura deportiva de alto nivel. Ideal para patrocinios, marcas deportivas, atletas y activaciones de marca." },
+  { name: "ZonaDeAutos.com", url: "https://zonadeautos.com", tag: "Automovilismo", logo: logoAutos.url, desc: "Automovilismo y mundo motor. Ideal para lanzamientos de vehículos, agencias y marcas del sector automotriz." },
 ] as const;
 
 function Home() {
@@ -204,15 +204,7 @@ function Home() {
                       <span className="text-foreground">Inicio</span>
                       <span className="text-muted-foreground">{m.tag}</span>
                     </div>
-                    <div className="grid grid-cols-[1.7fr_1fr] gap-4 p-5" aria-hidden="true">
-                      <div className="bg-secondary aspect-[2.3/1] flex flex-col justify-end p-3 gap-2">
-                        <div className="h-1.5 w-3/4 bg-muted-foreground/25" />
-                        <div className="h-1.5 w-1/2 bg-muted-foreground/15" />
-                      </div>
-                      <div className="flex flex-col justify-between py-1 gap-3">
-                        {[0, 1].map((row) => <div key={row} className="space-y-2"><div className="h-1.5 w-full bg-muted-foreground/25" /><div className="h-1.5 w-2/3 bg-muted-foreground/15" /></div>)}
-                      </div>
-                    </div>
+                    <p className="px-5 py-4 text-sm text-muted-foreground leading-relaxed">{m.desc}</p>
                     <div className="flex items-center justify-between gap-2 px-5 pb-4">
                       <h3 className="font-display text-sm sm:text-base break-all">{m.name}</h3>
                       <ArrowRight className="h-4 w-4 shrink-0 text-muted-foreground group-hover:text-gold transition-colors" />
