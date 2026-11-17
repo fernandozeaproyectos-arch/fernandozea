@@ -25,7 +25,7 @@ function Contacto() {
           <h1 className="font-display text-3xl lg:text-5xl max-w-4xl leading-tight">
             Contacta Nuestra Agencia — Respuesta en 24 Horas
           </h1>
-          <div className="mt-8 bg-card border border-[#25D366]/40 rounded-md p-6 lg:p-8 flex flex-col lg:flex-row lg:items-center gap-5">
+          <div className="mt-8 bg-card border border-border rounded-md p-6 lg:p-8 flex flex-col lg:flex-row lg:items-center gap-5">
             <div className="flex-1">
               <h2 className="font-display text-xl lg:text-2xl">¿Prefieres algo más directo?</h2>
               <p className="text-muted-foreground text-sm mt-1">

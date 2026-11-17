@@ -38,17 +38,17 @@
 
 :root {
   --radius: 0.5rem;
-  --background: oklch(0.145 0 0);
+  --background: #142238;
   --foreground: #F5F6F7;
-  --card: oklch(0.19 0 0);
+  --card: #1a2b42;
   --card-foreground: #F5F6F7;
   --popover: oklch(0.19 0 0);
   --popover-foreground: #F5F6F7;
   --primary: #C19A60;
   --primary-foreground: oklch(0.145 0 0);
-  --secondary: oklch(0.25 0 0);
+  --secondary: #263D55;
   --secondary-foreground: #F5F6F7;
-  --muted: oklch(0.22 0 0);
+  --muted: #263D55;
   --muted-foreground: oklch(0.74 0.015 250);
   --accent: #C19A60;
   --accent-foreground: oklch(0.145 0 0);
