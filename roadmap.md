@@ -5,4 +5,4 @@
 - [x] Verify all pages and articles on desktop/mobile, interactive states, preserved content and published comparison.
 - [x] Update only the featured offer with supplied copy and four logo-led homepage screen mockups; verify desktop/mobile.
 - [x] Audit existing motion and implement only the approved phase 1: cinematic homepage entry and shared one-time scroll reveals.
-- [ ] Verify phase 1 on desktop/mobile, reduced motion, no-JavaScript visibility and navigation without publishing.
+- [x] Verify phase 1 on desktop/mobile, reduced motion, no-JavaScript visibility and navigation without publishing.
