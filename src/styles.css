@@ -41,20 +41,20 @@
 
 :root {
   --radius: 0.5rem;
-  --whatsapp: oklch(0.759 0.201 149.6);
+  --whatsapp: oklch(0.76095262 0.20146044 149.74029693);
   --whatsapp-foreground: oklch(0.145 0 0);
-  --paper: oklch(0.973 0.002 247.8);
+  --paper: oklch(0.97266617 0.00171126 247.83921202);
   --paper-card: oklch(1 0 0);
-  --ink: oklch(0.251 0.046 259.8);
-  --paper-muted: oklch(0.47 0.03 255);
+  --ink: oklch(0.25136448 0.04628731 259.13086789);
+  --paper-muted: oklch(0.55439100 0.04071702 257.41661275);
   --paper-border: oklch(0.8 0.015 250);
-  --background: oklch(0.251 0.046 259.8);
-  --foreground: oklch(0.973 0.002 247.8);
-  --card: oklch(0.352 0.052 250.3);
+  --background: var(--ink);
+  --foreground: var(--paper);
+  --card: oklch(0.35245625 0.05110564 250.44728118);
   --card-foreground: var(--foreground);
   --popover: var(--card);
   --popover-foreground: var(--foreground);
-  --primary: oklch(0.710 0.089 75.5);
+  --primary: oklch(0.70942216 0.08877541 76.45338457);
   --primary-foreground: var(--background);
   --secondary: var(--card);
   --secondary-foreground: var(--foreground);
