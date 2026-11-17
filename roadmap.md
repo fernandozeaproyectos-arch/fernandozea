@@ -10,3 +10,4 @@
 - [x] Verify academy layout, navigation, contact links and compilation without publishing or starting authentication.
 - [x] Prepare only academy local task 1: unapplied foundation SQL, security policies and first-admin operator procedure.
 - [x] Apply and behavior-test academy SQL in a disposable local PostgreSQL database: 15 behavioral and 5 static tests passed; cluster removed, no hosted activation or phase 02-B.
+- [ ] Structure the complete official manual in isolated local files and prepare one reusable reading template with index/navigation; verify fidelity and isolation without public routes or authentication.
