@@ -197,8 +197,8 @@ function Home() {
                       <span className="min-w-0 flex-1 truncate text-center text-xs text-muted-foreground">{m.name}</span>
                       <Globe className="h-3 w-3 shrink-0 text-muted-foreground" />
                     </div>
-                    <div className="media-home-logo flex items-center justify-center aspect-[3.6/1] px-5">
-                      <img src={m.logo} alt={`Logotipo de ${m.name}`} className="w-full h-full object-contain" loading="lazy" />
+                    <div className="media-home-logo relative aspect-[3.6/1]">
+                      <img src={m.logo} alt={`Logotipo de ${m.name}`} className="absolute inset-0 w-full h-full object-contain px-5" loading="lazy" />
                     </div>
                     <div className="flex items-center justify-between gap-3 border-y border-border px-5 py-2.5 text-[10px] uppercase tracking-widest">
                       <span className="text-foreground">Inicio</span>
