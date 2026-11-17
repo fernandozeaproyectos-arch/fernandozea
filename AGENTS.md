@@ -11,3 +11,4 @@
 
 - Keep desktop and mobile header navigation driven by the same item list, using existing dropdown controls and collapsed mobile groups, so all destinations remain available without crowding the header.
 - Use scoped semantic token overrides for tonal content bands and shared semantic tokens for contact controls, so existing components retain their behavior and theme contrast.
+- Keep the featured-offer homepage screen mockups driven by their existing media list and supplied logo assets, so they never imply fabricated news or actual site captures.
