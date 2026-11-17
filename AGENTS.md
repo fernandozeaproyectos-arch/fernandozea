@@ -10,4 +10,4 @@
 <!-- LOVABLE:END -->
 
 - Keep desktop and mobile header navigation driven by the same item list, using existing dropdown controls and collapsed mobile groups, so all destinations remain available without crowding the header.
-- Use scoped semantic token overrides for light content bands and shared brand-color tokens for external-brand controls, so existing components retain their behavior and theme contrast.
+- Use scoped semantic token overrides for tonal content bands and shared semantic tokens for contact controls, so existing components retain their behavior and theme contrast.

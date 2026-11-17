@@ -32,6 +32,7 @@
   --color-ring: var(--ring);
   --color-surface: var(--surface);
   --color-gold: var(--primary);
+  --color-gold-dark: var(--gold-dark);
   --color-whatsapp: var(--whatsapp);
   --color-whatsapp-foreground: var(--whatsapp-foreground);
   --font-display: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
@@ -41,32 +42,33 @@
 
 :root {
   --radius: 0.5rem;
-  --whatsapp: oklch(0.76095262 0.20146044 149.74029693);
-  --whatsapp-foreground: oklch(0.145 0 0);
-  --paper: oklch(0.97266617 0.00171126 247.83921202);
-  --paper-card: oklch(1 0 0);
-  --ink: oklch(0.25136448 0.04628731 259.13086789);
-  --paper-muted: oklch(0.50 0.035 257.41661275);
-  --paper-border: oklch(0.8 0.015 250);
-  --background: var(--ink);
-  --foreground: var(--paper);
-  --card: oklch(0.35245625 0.05110564 250.44728118);
+  --charcoal: oklch(0.17786923 0.00637028 271.04219604);
+  --navy: oklch(0.25136448 0.04628731 259.13086789);
+  --navy-secondary: oklch(0.32017033 0.04607308 253.99791704);
+  --warm-white: oklch(0.95529273 0.00699471 88.64326823);
+  --silver: oklch(0.78185896 0.01216403 264.49663588);
+  --gold-dark: oklch(0.59614753 0.06773564 77.01111531);
+  --whatsapp: var(--navy);
+  --whatsapp-foreground: var(--warm-white);
+  --background: var(--charcoal);
+  --foreground: var(--warm-white);
+  --card: var(--navy-secondary);
   --card-foreground: var(--foreground);
   --popover: var(--card);
   --popover-foreground: var(--foreground);
-  --primary: oklch(0.70942216 0.08877541 76.45338457);
-  --primary-foreground: var(--background);
-  --secondary: var(--card);
+  --primary: oklch(0.70004116 0.07255546 80.56964581);
+  --primary-foreground: var(--charcoal);
+  --secondary: var(--navy);
   --secondary-foreground: var(--foreground);
   --muted: var(--card);
-  --muted-foreground: oklch(0.74 0.015 250);
-  --accent: var(--primary);
-  --accent-foreground: var(--primary-foreground);
-  --tech: oklch(0.74 0.03 245);
+  --muted-foreground: var(--silver);
+  --accent: var(--navy-secondary);
+  --accent-foreground: var(--foreground);
+  --tech: var(--silver);
   --tech-foreground: var(--foreground);
   --destructive: oklch(0.6 0.22 27);
   --destructive-foreground: var(--foreground);
-  --border: oklch(0.46 0.027 250);
+  --border: color-mix(in oklab, var(--gold-dark) 42%, var(--navy-secondary));
   --input: var(--border);
   --ring: var(--primary);
   --surface: var(--card);
@@ -76,21 +78,15 @@
   --chart-4: oklch(0.7 0.1 85);
   --chart-5: oklch(0.5 0.1 230);
 
-  --gradient-hero: radial-gradient(ellipse at top, oklch(0.22 0.02 230 / 0.4), transparent 60%), linear-gradient(180deg, oklch(0.145 0 0), oklch(0.12 0 0));
+  --gradient-hero: linear-gradient(var(--charcoal), var(--charcoal));
   --gradient-gold: linear-gradient(var(--primary), var(--primary));
   --gradient-tech: linear-gradient(var(--secondary), var(--secondary));
   --shadow-gold: 0 3px 10px -6px oklch(0 0 0 / 0.18);
   --shadow-elevated: 0 8px 24px -12px oklch(0 0 0 / 0.25);
 }
 
-.surface-light {
-  --background: var(--paper);
-  --foreground: var(--ink);
-  --card: var(--paper-card);
-  --card-foreground: var(--ink);
-  --muted-foreground: var(--paper-muted);
-  --border: var(--paper-border);
-  --primary-foreground: var(--ink);
+.surface-navy {
+  --background: var(--navy);
   background-color: var(--background);
   color: var(--foreground);
 }
@@ -99,6 +95,7 @@
   * { border-color: var(--color-border); }
   html { scroll-behavior: smooth; }
   body {
+    color-scheme: dark;
     background-color: var(--color-background);
     color: var(--color-foreground);
     font-family: var(--font-sans);
