@@ -1,7 +1,8 @@
 # Academy foundation — local draft only
 
-Status: prepared, NOT executed, NOT deployed. No Cloud, auth accounts, seeds,
-private files, invitations, lessons or public-page changes are included.
+Status: applied and tested ONLY in a disposable local PostgreSQL 17 database;
+NOT deployed. No Cloud, real auth accounts, private files, invitations, lessons
+or public-page changes are included. Test fixtures are temporary and deleted.
 The `drafts` folder is intentionally outside hosted migration discovery paths.
 Do not move or apply it without a separately approved task.
 
@@ -88,14 +89,41 @@ COMMIT;
 
 ## Validation boundary
 
-`tests/test_draft_contract.py` checks draft structure and the presence of safety
-guards only. It does NOT execute SQL, authenticate users, or prove RLS behavior.
-No live database was contacted. No migrations were executed.
+`tests/test_draft_contract.py` provides five static checks, not RLS proof.
+`tests/test_local_permissions.py` applies the actual migration in temporary
+PostgreSQL and runs 15 behavioral tests using non-owner `authenticated`/`anon`
+roles. Five fictional user rows emulate student, instructor and admin identities.
+Every authenticated test sets identity only in the trusted local harness;
+this is NOT a JWT verification or real auth-provider implementation.
 
-Task local 2, still unauthorized, must apply this draft in a temporary local
-database with auth-compatible roles and identities, then test actual SELECT,
-INSERT and UPDATE behavior as multiple users, including assignment isolation,
-suspension/revocation, active enrollment requirements and rejected role grants.
-Also test disabled programs, validity dates, recursive-policy behavior, trigger
-constraints, administrator operations and rollback/cleanup. End-to-end auth,
-hosted policies and private storage remain later-phase checks.
+Run without installing dependencies:
+
+```sh
+PYTHONDONTWRITEBYTECODE=1 python3 -m unittest discover -s database/academy/tests -v
+```
+
+The runner requires existing PostgreSQL tools, Linux setpriv and UID/GID 1000.
+It removes PG environment variables, explicitly targets its own Unix socket,
+disables TCP listening and destroys the temporary cluster in class cleanup.
+Local trust authentication is solely for these fictional test rows, never a
+configuration to use for the actual academy. No hosted database is contacted.
+
+Result: 20 tests passed (5 static + 15 real database behavioral tests), including
+student isolation, own-profile editing, instructor assignment isolation,
+suspended/revoked/expired access denial, future/disabled program denial, no
+enrollment access, role insert/update/delete rejection for all five users,
+anonymous denial, enrollment reactivation rejection for students, instructor
+self-assignment rejection and immediate effects of admin state changes and
+assignment removal. Unauthorized SELECT/UPDATE can legitimately return zero
+rows under RLS rather than an exception; rejected role writes and anonymous
+reads return permission errors, while unauthorized assignment INSERT returns
+a row-level-security error.
+
+Initial harness startup failed because runuser's PAM environment was unavailable;
+using existing setpriv for the unprivileged process resolved it without installs.
+No migration correction was required by the executed scenarios.
+
+Pending: end-to-end verified authentication/JWTs, hosted grants/policies,
+storage protection, role-removal behavior, relationship constraint edge cases,
+bootstrap administrator execution, and concurrency/cache revocation handling.
+No approval for phase 02-B or hosted activation is implied by these tests.

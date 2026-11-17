@@ -9,4 +9,4 @@
 - [x] Create only the authorized public academy page and its shared desktop/mobile navigation entry, using direct WhatsApp contact.
 - [x] Verify academy layout, navigation, contact links and compilation without publishing or starting authentication.
 - [x] Prepare only academy local task 1: unapplied foundation SQL, security policies and first-admin operator procedure.
-- [ ] Apply and behavior-test academy SQL in a temporary local database — blocked pending explicit authorization for local task 2.
+- [x] Apply and behavior-test academy SQL in a disposable local PostgreSQL database: 15 behavioral and 5 static tests passed; cluster removed, no hosted activation or phase 02-B.
