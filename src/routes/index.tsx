@@ -73,20 +73,20 @@ function Home() {
       </h1>
 
       {/* HERO */}
-      <section className="relative bg-gradient-hero grain overflow-hidden -mt-24 pt-24">
+      <section data-motion-hero className="relative bg-gradient-hero grain overflow-hidden -mt-24 pt-24">
         <div className="absolute inset-0 pointer-events-none z-10">
           <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,transparent_30%,oklch(0.08_0_0)_90%)]" />
         </div>
 
         <div className="lg:hidden absolute inset-0 z-0">
-          <img src={fzPortraitHero.url} alt="Fernando Zea" className="w-full h-full object-cover object-[60%_15%]" loading="eager" />
+          <img data-motion-photo src={fzPortraitHero.url} alt="Fernando Zea" className="w-full h-full object-cover object-[60%_15%]" loading="eager" />
           <div className="absolute inset-0 bg-gradient-to-t from-background via-background/85 to-background/40" />
           <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,transparent_30%,oklch(0.08_0_0)_90%)]" />
         </div>
 
         <div className="container-px mx-auto max-w-7xl pt-16 lg:pt-20 pb-20 lg:pb-28 relative z-20">
           <div className="grid lg:grid-cols-[1.05fr_1fr] gap-10 lg:gap-16 items-center">
-            <div className="max-w-2xl fade-in-up order-2 lg:order-1 min-w-0">
+            <div data-motion-sequence className="max-w-2xl order-2 lg:order-1 min-w-0">
               <SectionLabel>Comunicación Integral</SectionLabel>
               <p className="text-muted-foreground text-sm mb-1 tracking-wide">Hola, soy</p>
               <p className="font-display text-2xl text-foreground mb-3">Fernando Zea</p>
@@ -121,6 +121,7 @@ function Home() {
             <div className="hidden lg:flex relative items-center justify-center lg:justify-end order-1 lg:order-2 min-w-0">
               <div className="relative w-full max-w-[360px] sm:max-w-[440px] lg:max-w-[520px] aspect-[864/1184]">
                 <img
+                  data-motion-photo
                   src={fzPortraitHero.url}
                   alt="Fernando Zea"
                   width={864}

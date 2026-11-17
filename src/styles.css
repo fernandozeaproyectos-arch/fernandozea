@@ -126,10 +126,9 @@
   }
   .container-px { padding-left: 1.5rem; padding-right: 1.5rem; }
   @media (min-width: 1024px) { .container-px { padding-left: 4rem; padding-right: 4rem; } }
-  .fade-in-up { animation: fadeInUp 0.8s ease-out both; }
   @keyframes fadeInUp {
-    from { opacity: 0; transform: translateY(20px); }
-    to { opacity: 1; transform: translateY(0); }
+    from { opacity: 0; translate: 0 20px; }
+    to { opacity: 1; translate: 0 0; }
   }
   .grain::before {
     content: "";
@@ -137,5 +136,42 @@
     background-image: radial-gradient(oklch(1 0 0 / 0.02) 1px, transparent 1px);
     background-size: 3px 3px;
     pointer-events: none;
+  }
+}
+
+@keyframes portraitEntrance {
+  from { opacity: 0; transform: scale(1.03); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  [data-motion-ready] [data-motion-sequence] > * {
+    animation: fadeInUp 750ms cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+  [data-motion-ready] [data-motion-sequence] > :nth-child(2) { animation-delay: 40ms; }
+  [data-motion-ready] [data-motion-sequence] > :nth-child(3) { animation-delay: 70ms; }
+  [data-motion-ready] [data-motion-sequence] > :nth-child(4) { animation-delay: 100ms; }
+  [data-motion-ready] [data-motion-sequence] > :nth-child(5) { animation-delay: 160ms; }
+  [data-motion-ready] [data-motion-sequence] > :nth-child(6) { animation-delay: 220ms; }
+  [data-motion-ready] [data-motion-sequence] > :nth-child(7) { animation-delay: 260ms; }
+  [data-motion-ready] [data-motion-photo] {
+    animation: portraitEntrance 850ms cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+  [data-motion-state] {
+    transition: opacity 700ms cubic-bezier(0.22, 1, 0.36, 1),
+      translate 700ms cubic-bezier(0.22, 1, 0.36, 1);
+    transition-delay: var(--motion-delay, 0ms);
+  }
+  [data-motion-state="pending"] { opacity: 0; translate: 0 20px; }
+  [data-motion-state="visible"] { opacity: 1; translate: 0 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  [data-motion-state], [data-motion-sequence] > *, [data-motion-photo] {
+    animation: none;
+    transition: none;
+    opacity: 1;
+    translate: none;
   }
 }
