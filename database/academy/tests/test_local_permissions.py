@@ -16,14 +16,14 @@ def uid(number):
 class LocalPermissions(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        for tool in ("initdb", "pg_ctl", "psql", "runuser"):
+        for tool in ("initdb", "pg_ctl", "psql", "setpriv"):
             if not shutil.which(tool):
                 raise RuntimeError(f"Missing {tool}; installation requires separate approval")
         cls.directory = Path(tempfile.mkdtemp(prefix="academy-rls-", dir="/tmp"))
         os.chown(cls.directory, 1000, 1000)
         cls.environment = {k: v for k, v in os.environ.items() if not k.startswith("PG")}
         cls.environment["LC_ALL"] = "C"
-        cls.prefix = ["runuser", "-u", "lovable", "--"]
+        cls.prefix = ["setpriv", "--reuid=1000", "--regid=1000", "--clear-groups", "--"]
         cls.addClassCleanup(cls.cleanup)
         cls.command(cls.prefix + ["initdb", "-D", str(cls.directory / "data"), "-A", "trust", "-U", "local_operator", "--no-locale"])
         cls.command(cls.prefix + ["pg_ctl", "-D", str(cls.directory / "data"), "-l", str(cls.directory / "server.log"), "-o", f"-k {cls.directory} -p 55439 -c listen_addresses=''", "-w", "start"])
