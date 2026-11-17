@@ -6,7 +6,7 @@ import { Testimonials } from "@/components/site/Testimonials";
 import { LeadMagnet } from "@/components/site/LeadMagnet";
 import fzPortraitHero from "@/assets/fz-hero-portrait-bw.jpg.asset.json";
 import fzPortraitAbout from "@/assets/fz-portrait-about.png.asset.json";
-import imgComunicacionPR from "@/assets/comunicacion-pr-v2.jpeg.asset.json";
+import imgComunicacionPR from "@/assets/pr-microfonos-medios.jpeg.asset.json";
 import imgManejoCrisis from "@/assets/manejo-crisis-v2.jpeg.asset.json";
 import imgWebDigital from "@/assets/web-digital.jpg.asset.json";
 import imgIAAplicada from "@/assets/ia-aplicada-v2.jpeg.asset.json";
@@ -256,9 +256,8 @@ function Home() {
       <section className="py-24 lg:py-32 bg-card/30 border-y border-border">
         <div className="container-px mx-auto max-w-7xl">
           <div className="grid lg:grid-cols-[1fr_1.35fr] gap-10 lg:gap-16 items-center">
-            <div className="relative aspect-[3/4] max-w-sm mx-auto lg:max-w-none w-full rounded-md overflow-hidden border border-border shadow-elevated bg-gradient-to-br from-card to-background">
-              <img src={imgComunicacionPR.url} alt="Comunicación y relaciones públicas" className="absolute inset-0 w-full h-full object-cover" loading="lazy" />
-              <div className="absolute inset-0 bg-gradient-to-t from-background via-background/20 to-transparent" />
+            <div className="relative aspect-[16/9] w-full overflow-hidden" style={{ WebkitMaskImage: "radial-gradient(ellipse 62% 62% at 50% 50%, #000 40%, transparent 100%)", maskImage: "radial-gradient(ellipse 62% 62% at 50% 50%, #000 40%, transparent 100%)" }}>
+              <img src={imgComunicacionPR.url} alt="Micrófonos de Sinergia Empresarial, DelDeporte.com, GlamouryEstilo y ZonaDeAutos.com" className="absolute inset-0 w-full h-full object-cover" loading="lazy" />
             </div>
             <div>
               <SectionLabel>Comunicación &amp; PR</SectionLabel>
