@@ -71,7 +71,7 @@ export function Testimonials({
                 key={t.who + t.quote}
                 className="bg-card border border-border p-6 rounded-md hover:border-gold/40 transition-all flex flex-col"
               >
-                <span className="inline-flex items-center gap-2 text-[10px] uppercase tracking-widest text-gold mb-4">
+                <span className="inline-flex items-center gap-2 text-[10px] uppercase tracking-widest text-muted-foreground mb-4">
                   <Icon className="h-4 w-4" /> {t.tag}
                 </span>
                 <blockquote className="text-[15px] leading-relaxed text-foreground flex-1">

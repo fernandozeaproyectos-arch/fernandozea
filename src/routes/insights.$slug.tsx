@@ -48,7 +48,7 @@ function PostNotFound() {
     <PageShell>
       <section className="py-24 container-px mx-auto max-w-3xl">
         <h1 className="font-display text-3xl">Artículo no encontrado</h1>
-        <Link to="/insights" className="text-gold mt-6 inline-block">
+        <Link to="/insights" className="text-foreground mt-6 inline-block">
           Volver a Insights
         </Link>
       </section>
@@ -78,15 +78,15 @@ function PostPage() {
               ),
             )}
           </div>
-          <Link to={post.cta.to} className="mt-10 inline-flex items-center gap-2 text-gold text-sm font-medium hover:underline">
+          <Link to={post.cta.to} className="mt-10 inline-flex items-center gap-2 text-foreground text-sm font-medium hover:underline">
             {post.cta.label} →
           </Link>
-          <div className="mt-12 bg-card border border-gold/30 rounded-md p-8">
+          <div className="mt-12 bg-card border border-border rounded-md p-8">
             <h2 className="font-display text-2xl">¿Tienes un caso parecido?</h2>
             <p className="text-muted-foreground mt-2 text-sm">Respondemos en máximo 24 horas hábiles.</p>
             <div className="mt-6 flex flex-wrap gap-4">
               <WhatsAppButton asunto="un tema de comunicación" />
-              <Link to="/contacto" className="inline-flex items-center gap-2 border border-gold/40 text-gold px-7 py-4 rounded-sm font-medium hover:bg-gold/10 transition">
+              <Link to="/contacto" className="inline-flex items-center gap-2 border border-border text-foreground px-7 py-4 rounded-sm font-medium hover:bg-gold/10 transition">
                 Escribir por formulario
               </Link>
             </div>

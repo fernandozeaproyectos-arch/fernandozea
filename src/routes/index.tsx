@@ -70,8 +70,6 @@ function Home() {
       {/* HERO */}
       <section className="relative bg-gradient-hero grain overflow-hidden -mt-24 pt-24">
         <div className="absolute inset-0 pointer-events-none z-10">
-          <div className="absolute top-[20%] left-[40%] w-[600px] h-[600px] rounded-full bg-tech/15 blur-[140px]" />
-          <div className="absolute bottom-[10%] right-[-10%] w-[480px] h-[480px] rounded-full bg-gold/10 blur-[140px]" />
           <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,transparent_30%,oklch(0.08_0_0)_90%)]" />
         </div>
 
@@ -101,14 +99,14 @@ function Home() {
                   <Mail className="h-4 w-4" /> Habla con nosotros
                 </Link>
                 <WhatsAppButton asunto="mi proyecto" />
-                <Link to="/agencia" className="inline-flex items-center gap-2 border border-gold/40 text-gold px-7 py-4 rounded-sm font-medium hover:bg-gold/10 transition">
+                <Link to="/agencia" className="inline-flex items-center gap-2 border border-border text-foreground px-7 py-4 rounded-sm font-medium hover:bg-gold/10 transition">
                   Conoce la Agencia <ArrowRight className="h-4 w-4" />
                 </Link>
               </div>
               <div className="mt-10 grid grid-cols-3 gap-3 max-w-md">
                 {[["20","Años de trayectoria"],["+300","Emisiones en Grupo Fórmula"],["3","Medios propios"]].map(([n,l]) => (
                   <div key={l} className="bg-card/60 border border-border rounded-md px-3 py-3 backdrop-blur">
-                    <div className="font-display text-2xl text-gold">{n}</div>
+                    <div className="font-display text-2xl text-foreground">{n}</div>
                     <p className="text-[10px] uppercase tracking-widest text-muted-foreground mt-1 leading-tight">{l}</p>
                   </div>
                 ))}
@@ -133,7 +131,7 @@ function Home() {
       </section>
 
       {/* HIGHLIGHTS */}
-      <section className="py-24 lg:py-32">
+      <section className="surface-light py-24 lg:py-32">
         <div className="container-px mx-auto max-w-7xl">
           <SectionLabel>Qué hacemos</SectionLabel>
           <h2 className="font-display text-3xl lg:text-5xl max-w-3xl leading-tight">
@@ -149,10 +147,10 @@ function Home() {
                 to={p.to}
                 className="bg-card border border-border p-6 rounded-md hover:border-gold/40 hover:-translate-y-1 transition-all group"
               >
-                <p.icon className="h-7 w-7 text-gold mb-3" />
+                <p.icon className="h-7 w-7 text-foreground mb-3" />
                 <h3 className="font-display text-lg mb-2">{p.t}</h3>
                 <p className="text-sm text-muted-foreground">{p.d}</p>
-                <span className="inline-flex items-center gap-1 text-xs text-gold mt-4 group-hover:gap-2 transition-all">
+                <span className="inline-flex items-center gap-1 text-xs text-foreground mt-4 group-hover:gap-2 transition-all">
                   Ver más <ArrowRight className="h-3 w-3" />
                 </span>
               </Link>
@@ -165,8 +163,7 @@ function Home() {
       {/* OFERTA DESTACADA: RED EDITORIAL PROPIA */}
       <section className="pb-8 lg:pb-12">
         <div className="container-px mx-auto max-w-7xl">
-          <div className="relative overflow-hidden rounded-lg border border-gold/40 bg-card p-8 lg:p-14 shadow-gold">
-            <div className="absolute -top-24 -right-24 w-[420px] h-[420px] rounded-full bg-gold/10 blur-[120px] pointer-events-none" />
+          <div className="relative overflow-hidden rounded-lg border border-border bg-card p-8 lg:p-14 shadow-gold">
             <div className="relative">
               <SectionLabel>Oferta destacada</SectionLabel>
               <h2 className="font-display text-3xl lg:text-5xl max-w-3xl leading-tight">
@@ -186,7 +183,7 @@ function Home() {
                     rel="noopener noreferrer"
                     className="bg-background/60 border border-border rounded-md p-5 hover:border-gold/50 transition-all group"
                   >
-                    <p className="text-[10px] uppercase tracking-widest text-gold">{m.tag}</p>
+                    <p className="text-[10px] uppercase tracking-widest text-foreground">{m.tag}</p>
                     <h3 className="font-display text-lg mt-2">{m.name}</h3>
                     <span className="inline-flex items-center gap-1 text-xs text-muted-foreground mt-3 group-hover:text-gold transition-colors">
                       Visitar <ArrowRight className="h-3 w-3" />
@@ -200,7 +197,7 @@ function Home() {
                 </WhatsAppButton>
                 <Link
                   to="/medios-propios"
-                  className="inline-flex items-center gap-2 border border-gold/40 text-gold px-7 py-4 rounded-sm font-medium hover:bg-gold/10 transition"
+                  className="inline-flex items-center gap-2 border border-border text-foreground px-7 py-4 rounded-sm font-medium hover:bg-gold/10 transition"
                 >
                   Ver la oferta completa <ArrowRight className="h-4 w-4" />
                 </Link>
@@ -227,13 +224,13 @@ function Home() {
               </p>
               <ul className="mt-5 space-y-2 text-sm text-foreground/90">
                 {CREDENCIALES.map((c) => (
-                  <li key={c} className="flex gap-2"><span className="text-gold">—</span>{c}</li>
+                  <li key={c} className="flex gap-2"><span className="text-foreground">—</span>{c}</li>
                 ))}
               </ul>
               <p className="mt-4 text-muted-foreground leading-relaxed">
                 Su trabajo combina relaciones públicas, acceso a medios, manejo de crisis y tecnología avanzada para construir autoridad y resultados medibles.
               </p>
-              <Link to="/agencia" className="inline-flex items-center gap-2 mt-6 text-gold font-medium hover:gap-3 transition-all">
+              <Link to="/agencia" className="inline-flex items-center gap-2 mt-6 text-foreground font-medium hover:gap-3 transition-all">
                 Conoce la trayectoria <ArrowRight className="h-4 w-4" />
               </Link>
             </div>
@@ -267,7 +264,7 @@ function Home() {
               <p className="mt-5 text-muted-foreground leading-relaxed">
                 Si eres fundador o directivo y tus clientes potenciales no saben que existes, el problema no es el producto: es la ausencia de terceros que hablen de ti. Colocamos tu voz en prensa, radio y TV en México, EUA y Colombia, con ángulos que le importan al editor y a tu comprador.
               </p>
-              <Link to="/servicios/comunicacion-pr" className="inline-flex items-center gap-2 mt-6 text-gold font-medium hover:gap-3 transition-all">
+              <Link to="/servicios/comunicacion-pr" className="inline-flex items-center gap-2 mt-6 text-foreground font-medium hover:gap-3 transition-all">
                 Ver más <ArrowRight className="h-4 w-4" />
               </Link>
             </div>
@@ -287,7 +284,7 @@ function Home() {
               <p className="mt-5 text-muted-foreground leading-relaxed">
                 Cuando una nota negativa o una conversación en redes se sale de control, el costo lo define la primera respuesta. Definimos vocero, mensajes verificados y monitoreo desde la primera hora, y acompañamos la recuperación de la narrativa con hechos.
               </p>
-              <Link to="/servicios/comunicacion-pr" className="inline-flex items-center gap-2 mt-6 text-gold font-medium hover:gap-3 transition-all">
+              <Link to="/servicios/comunicacion-pr" className="inline-flex items-center gap-2 mt-6 text-foreground font-medium hover:gap-3 transition-all">
                 Ver más <ArrowRight className="h-4 w-4" />
               </Link>
             </div>
@@ -315,7 +312,7 @@ function Home() {
               <p className="mt-5 text-muted-foreground leading-relaxed">
                 Sitios que sí venden y campañas que generan conversaciones comerciales, no solo clics. Trabajamos con corporativos en expansión y firmas profesionales que necesitan medir cada peso invertido en México, Estados Unidos y Colombia.
               </p>
-              <Link to="/servicios/marketing-digital" className="inline-flex items-center gap-2 mt-6 text-gold font-medium hover:gap-3 transition-all">
+              <Link to="/servicios/marketing-digital" className="inline-flex items-center gap-2 mt-6 text-foreground font-medium hover:gap-3 transition-all">
                 Ver más <ArrowRight className="h-4 w-4" />
               </Link>
             </div>
@@ -335,7 +332,7 @@ function Home() {
               <p className="mt-5 text-muted-foreground leading-relaxed">
                 Automatizamos lo repetitivo —respuesta a prospectos, seguimiento, generación de contenido y reportes— para que tu equipo dedique el tiempo a cerrar negocio. Implementaciones acotadas, medibles y sin sustituir el criterio humano.
               </p>
-              <Link to="/servicios/marketing-digital" className="inline-flex items-center gap-2 mt-6 text-gold font-medium hover:gap-3 transition-all">
+              <Link to="/servicios/marketing-digital" className="inline-flex items-center gap-2 mt-6 text-foreground font-medium hover:gap-3 transition-all">
                 Ver más <ArrowRight className="h-4 w-4" />
               </Link>
             </div>
@@ -355,7 +352,7 @@ function Home() {
       {/* CTA */}
       <section className="pb-24 lg:pb-32">
         <div className="container-px mx-auto max-w-7xl">
-          <div className="bg-card border border-gold/30 p-8 lg:p-12 rounded-md flex flex-col lg:flex-row items-start lg:items-center gap-6">
+          <div className="bg-card border border-border p-8 lg:p-12 rounded-md flex flex-col lg:flex-row items-start lg:items-center gap-6">
             <div className="flex-1">
               <h3 className="font-display text-2xl lg:text-3xl">¿Tienes un reto de comunicación o marketing?</h3>
               <p className="text-muted-foreground mt-2">Respondemos en máximo 24 horas hábiles.</p>

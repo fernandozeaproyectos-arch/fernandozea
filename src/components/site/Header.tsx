@@ -89,7 +89,7 @@ export function Header() {
                   {n.children?.map((c) => (
                     <div key={c.label}>
                       <DropdownMenuItem asChild className="py-3 text-muted-foreground focus:text-gold">
-                        <Link to={c.to} activeProps={{ className: "text-gold" }}>{c.label}</Link>
+                        <Link to={c.to} activeProps={{ className: "text-foreground" }}>{c.label}</Link>
                       </DropdownMenuItem>
                       {c.sub && (
                         <DropdownMenuSub>
@@ -110,7 +110,7 @@ export function Header() {
                 </DropdownMenuContent>
               </DropdownMenu>
             ) : (
-              <Link key={n.to} to={n.to} className={`${n.to === "/medios-propios" ? "text-gold" : "text-muted-foreground"} hover:text-gold transition-colors`} activeProps={{ className: "text-gold" }}>{n.label}</Link>
+              <Link key={n.to} to={n.to} className={`${n.to === "/medios-propios" ? "text-foreground" : "text-muted-foreground"} hover:text-gold transition-colors`} activeProps={{ className: "text-foreground" }}>{n.label}</Link>
             ))}
           </nav>
           <div className="flex items-center gap-2">
@@ -154,11 +154,11 @@ export function Header() {
                 )}
               </div>
             ) : (
-              <Link key={n.to} to={n.to} onClick={closeMenu} className={`flex min-h-14 items-center border-b border-border font-display text-2xl ${n.to === "/medios-propios" ? "text-gold" : "text-foreground"} hover:text-gold`}>{n.label}</Link>
+              <Link key={n.to} to={n.to} onClick={closeMenu} className={`flex min-h-14 items-center border-b border-border font-display text-2xl ${n.to === "/medios-propios" ? "text-foreground" : "text-foreground"} hover:text-gold`}>{n.label}</Link>
             ))}
             <Button asChild className="mt-6 self-start bg-gradient-gold text-primary-foreground shadow-gold hover:opacity-90"><Link to="/contacto" onClick={closeMenu}><Mail />Contactar Ahora</Link></Button>
-            <a href={whatsappUrl("mi proyecto")} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 text-gold min-h-11 mt-4"><WhatsAppIcon className="h-5 w-5" />{WHATSAPP_DISPLAY}</a>
-            <a href={`mailto:${CONTACT_EMAIL}`} className="inline-flex items-center gap-2 text-gold min-h-11 break-all"><Mail className="h-5 w-5 shrink-0" />{CONTACT_EMAIL}</a>
+            <a href={whatsappUrl("mi proyecto")} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 text-foreground min-h-11 mt-4"><WhatsAppIcon className="h-5 w-5" />{WHATSAPP_DISPLAY}</a>
+            <a href={`mailto:${CONTACT_EMAIL}`} className="inline-flex items-center gap-2 text-foreground min-h-11 break-all"><Mail className="h-5 w-5 shrink-0" />{CONTACT_EMAIL}</a>
           </nav>
         </div>
       )}

@@ -19,7 +19,7 @@ export function FloatingContact() {
         target="_blank"
         rel="noopener noreferrer"
         aria-label="Escríbenos por WhatsApp"
-        className="rounded-full p-3 shadow-elevated bg-[#25D366] text-black hover:scale-105 transition"
+        className="rounded-full p-3 shadow-elevated bg-whatsapp text-whatsapp-foreground hover:scale-105 transition"
       >
         <WhatsAppIcon className="h-5 w-5" />
       </a>

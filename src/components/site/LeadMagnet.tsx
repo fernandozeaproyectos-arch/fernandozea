@@ -11,7 +11,7 @@ export function LeadMagnet() {
   return (
     <section className="py-20 lg:py-28">
       <div className="container-px mx-auto max-w-7xl">
-        <div className="bg-card border border-gold/30 rounded-md p-8 lg:p-12 grid lg:grid-cols-[1.2fr_1fr] gap-10 items-center">
+        <div className="bg-card border border-border rounded-md p-8 lg:p-12 grid lg:grid-cols-[1.2fr_1fr] gap-10 items-center">
           <div>
             <SectionLabel>Recurso gratuito</SectionLabel>
             <h2 className="font-display text-2xl lg:text-3xl leading-tight">
@@ -28,7 +28,7 @@ export function LeadMagnet() {
           </div>
 
           {sent ? (
-            <div className="flex items-center gap-3 text-gold">
+            <div className="flex items-center gap-3 text-foreground">
               <Check className="h-6 w-6" />
               <p className="text-sm">
                 ¡Listo! Enviaremos la guía a <span className="font-medium">{email}</span>.

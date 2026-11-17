@@ -18,7 +18,7 @@ export function SectionLabel({ children, className, textClassName }: { children:
   return (
     <div className={`inline-flex items-center gap-3 mb-6 ${className || ""}`}>
       <span className="h-px w-10 bg-gold" />
-      <span className={`text-xs uppercase tracking-[0.25em] text-gold ${textClassName || ""}`}>{children}</span>
+      <span className={`text-xs uppercase tracking-[0.25em] text-muted-foreground ${textClassName || ""}`}>{children}</span>
     </div>
   );
 }

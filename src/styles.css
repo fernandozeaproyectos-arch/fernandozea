@@ -31,6 +31,9 @@
   --color-input: var(--input);
   --color-ring: var(--ring);
   --color-surface: var(--surface);
+  --color-gold: var(--primary);
+  --color-whatsapp: var(--whatsapp);
+  --color-whatsapp-foreground: var(--whatsapp-foreground);
   --font-display: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
   --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
   --font-mono: "JetBrains Mono", ui-monospace, monospace;
@@ -38,28 +41,35 @@
 
 :root {
   --radius: 0.5rem;
-  --background: #142238;
-  --foreground: #F5F6F7;
-  --card: #1a2b42;
-  --card-foreground: #F5F6F7;
-  --popover: oklch(0.19 0 0);
-  --popover-foreground: #F5F6F7;
-  --primary: #C19A60;
-  --primary-foreground: oklch(0.145 0 0);
-  --secondary: #263D55;
-  --secondary-foreground: #F5F6F7;
-  --muted: #263D55;
+  --whatsapp: oklch(0.759 0.201 149.6);
+  --whatsapp-foreground: oklch(0.145 0 0);
+  --paper: oklch(0.973 0.002 247.8);
+  --paper-card: oklch(1 0 0);
+  --ink: oklch(0.251 0.046 259.8);
+  --paper-muted: oklch(0.47 0.03 255);
+  --paper-border: oklch(0.8 0.015 250);
+  --background: oklch(0.251 0.046 259.8);
+  --foreground: oklch(0.973 0.002 247.8);
+  --card: oklch(0.352 0.052 250.3);
+  --card-foreground: var(--foreground);
+  --popover: var(--card);
+  --popover-foreground: var(--foreground);
+  --primary: oklch(0.710 0.089 75.5);
+  --primary-foreground: var(--background);
+  --secondary: var(--card);
+  --secondary-foreground: var(--foreground);
+  --muted: var(--card);
   --muted-foreground: oklch(0.74 0.015 250);
-  --accent: #C19A60;
-  --accent-foreground: oklch(0.145 0 0);
+  --accent: var(--primary);
+  --accent-foreground: var(--primary-foreground);
   --tech: oklch(0.74 0.03 245);
-  --tech-foreground: #F5F6F7;
+  --tech-foreground: var(--foreground);
   --destructive: oklch(0.6 0.22 27);
-  --destructive-foreground: #F5F6F7;
-  --border: oklch(0.27 0 0);
-  --input: oklch(0.27 0 0);
-  --ring: #C19A60;
-  --surface: oklch(0.19 0 0);
+  --destructive-foreground: var(--foreground);
+  --border: oklch(0.46 0.027 250);
+  --input: var(--border);
+  --ring: var(--primary);
+  --surface: var(--card);
   --chart-1: oklch(0.78 0.12 85);
   --chart-2: oklch(0.65 0.16 230);
   --chart-3: oklch(0.55 0.12 200);
@@ -67,10 +77,22 @@
   --chart-5: oklch(0.5 0.1 230);
 
   --gradient-hero: radial-gradient(ellipse at top, oklch(0.22 0.02 230 / 0.4), transparent 60%), linear-gradient(180deg, oklch(0.145 0 0), oklch(0.12 0 0));
-  --gradient-gold: linear-gradient(135deg, #C19A60, #C19A60);
-  --gradient-tech: linear-gradient(135deg, #263D55, #263D55);
-  --shadow-gold: 0 10px 30px -12px oklch(0 0 0 / 0.5);
-  --shadow-elevated: 0 30px 80px -20px oklch(0 0 0 / 0.6);
+  --gradient-gold: linear-gradient(var(--primary), var(--primary));
+  --gradient-tech: linear-gradient(var(--secondary), var(--secondary));
+  --shadow-gold: 0 3px 10px -6px oklch(0 0 0 / 0.18);
+  --shadow-elevated: 0 8px 24px -12px oklch(0 0 0 / 0.25);
+}
+
+.surface-light {
+  --background: var(--paper);
+  --foreground: var(--ink);
+  --card: var(--paper-card);
+  --card-foreground: var(--ink);
+  --muted-foreground: var(--paper-muted);
+  --border: var(--paper-border);
+  --primary-foreground: var(--ink);
+  background-color: var(--background);
+  color: var(--foreground);
 }
 
 @layer base {
@@ -99,7 +121,7 @@
   .shadow-elevated { box-shadow: var(--shadow-elevated); }
   .gold-divider {
     height: 1px;
-    background: linear-gradient(90deg, transparent, var(--primary), transparent);
+    background: var(--border);
   }
   .container-px { padding-left: 1.5rem; padding-right: 1.5rem; }
   @media (min-width: 1024px) { .container-px { padding-left: 4rem; padding-right: 4rem; } }

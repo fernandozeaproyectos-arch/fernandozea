@@ -24,6 +24,8 @@ const casos = [
 export const Route = createFileRoute("/medios")({
   head: () => ({
     meta: [
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
       { title: "Presencia en Medios — Fernando Zea" },
       { name: "description", content: "Presencia en medios de comunicación nacionales e internacionales en México, EUA y América Latina." },
       { property: "og:title", content: "Presencia en Medios — Fernando Zea" },
@@ -65,10 +67,10 @@ function Medios() {
             <CarouselContent>
               {casos.map((caso) => (
                 <CarouselItem key={caso.title}>
-                  <div className="bg-card border border-gold/30 p-8 lg:p-10 rounded-md h-full">
+                  <div className="bg-card border border-border p-8 lg:p-10 rounded-md h-full">
                     <h2 className="font-display text-2xl mb-4">{caso.title}</h2>
                     <p className="text-muted-foreground leading-relaxed">{caso.description}</p>
-                    <a href={caso.url} target="_blank" rel="noopener noreferrer" className="mt-4 inline-flex items-center gap-2 text-gold text-sm hover:underline">
+                    <a href={caso.url} target="_blank" rel="noopener noreferrer" className="mt-4 inline-flex items-center gap-2 text-foreground text-sm hover:underline">
                       {caso.label} <ArrowRight className="h-3 w-3" />
                     </a>
                   </div>
@@ -80,7 +82,7 @@ function Medios() {
           </Carousel>
           <div className="mt-12 flex flex-wrap items-center gap-4">
             <p className="text-foreground">¿Quieres ser el próximo caso de éxito?</p>
-            <Link to="/contacto" className="text-gold hover:underline">Escríbenos →</Link>
+            <Link to="/contacto" className="text-foreground hover:underline">Escríbenos →</Link>
           </div>
 
         </div>

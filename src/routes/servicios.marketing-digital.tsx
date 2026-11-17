@@ -7,6 +7,8 @@ import { PageShell } from "@/components/site/PageShell";
 export const Route = createFileRoute("/servicios/marketing-digital")({
   head: () => ({
     meta: [
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
       { title: "Marketing Digital, Web e IA — Fernando Zea" },
       { name: "description", content: "Desarrollo web, SEO, marketing digital avanzado e inteligencia artificial aplicada al marketing y la comunicación." },
       { property: "og:title", content: "Marketing Digital · Web · IA — Fernando Zea" },
@@ -60,7 +62,6 @@ function MarketingDigital() {
     <PageShell>
       <section className="py-16 lg:py-24 relative overflow-hidden">
         <div className="absolute inset-0 bg-gradient-to-br from-tech/5 via-background to-background pointer-events-none" />
-        <div className="absolute top-20 right-0 w-[500px] h-[500px] bg-tech/10 rounded-full blur-3xl pointer-events-none" />
         <div className="container-px mx-auto max-w-7xl relative z-10">
           <div className="inline-flex items-center gap-3 mb-6">
             <span className="h-px w-10 bg-tech" />
