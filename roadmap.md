@@ -1,2 +1,2 @@
 - [x] Correct shared palette and reduce decorative accents without changing content or functionality.
-- [ ] Verify full home and interior pages on desktop/mobile, and compare published version.
+- [x] Verify full home and interior pages on desktop/mobile, and compare published version.
