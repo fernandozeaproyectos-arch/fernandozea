@@ -6,3 +6,5 @@
 - [x] Update only the featured offer with supplied copy and four logo-led homepage screen mockups; verify desktop/mobile.
 - [x] Audit existing motion and implement only the approved phase 1: cinematic homepage entry and shared one-time scroll reveals.
 - [x] Verify phase 1 on desktop/mobile, reduced motion, no-JavaScript visibility and navigation without publishing.
+- [x] Create only the authorized public academy page and its shared desktop/mobile navigation entry, using direct WhatsApp contact.
+- [ ] Verify academy layout, navigation, contact links and compilation without publishing or starting authentication.
