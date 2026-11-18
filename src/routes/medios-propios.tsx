@@ -2,6 +2,10 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowRight, Check, Newspaper, Zap, Handshake } from "lucide-react";
 import { PageShell, SectionLabel } from "@/components/site/PageShell";
 import { WhatsAppButton } from "@/components/site/WhatsAppButton";
+import logoSinergia from "@/assets/sinergia-empresarial-logo.jpeg.asset.json";
+import logoGlamour from "@/assets/glamour-estilo-logo.jpeg.asset.json";
+import logoDeporte from "@/assets/del-deporte-logo.jpeg.asset.json";
+import logoAutos from "@/assets/zona-de-autos-logo.jpeg.asset.json";
 
 export const Route = createFileRoute("/medios-propios")({
   head: () => ({
@@ -10,12 +14,12 @@ export const Route = createFileRoute("/medios-propios")({
       {
         name: "description",
         content:
-          "Espacios editoriales, cobertura y colaboraciones en tres medios digitales propios: SinergiaEmpresarial.mx, DelDeporte.com y GlamouryEstilo.com. México, EUA y Colombia.",
+          "Espacios editoriales, cobertura y colaboraciones en cuatro medios digitales propios: SinergiaEmpresarial.mx, DelDeporte.com, GlamouryEstilo.com y ZonaDeAutos.com. México, EUA y Colombia.",
       },
       { property: "og:title", content: "Red Editorial Propia — Publica tu Marca | Fernando Zea" },
       {
         property: "og:description",
-        content: "Tres medios digitales propios con alcance en México, EUA y Colombia. Publicación rápida y condiciones directas.",
+        content: "Cuatro medios digitales propios con alcance en México, EUA y Colombia. Publicación rápida y condiciones directas.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -30,19 +34,29 @@ const MEDIOS = [
     name: "SinergiaEmpresarial.mx",
     url: "https://sinergiaempresarial.mx",
     tag: "Negocios y emprendimiento",
+    logo: logoSinergia.url,
     desc: "Audiencia de empresarios, directivos, cámaras y asociaciones. Ideal para posicionar liderazgo, expansión, inversión y casos de negocio.",
   },
   {
     name: "DelDeporte.com",
     url: "https://deldeporte.com",
     tag: "Deportes",
+    logo: logoDeporte.url,
     desc: "Cobertura deportiva de alto nivel. Ideal para patrocinios, marcas deportivas, atletas, eventos y activaciones de marca.",
   },
   {
     name: "GlamouryEstilo.com",
     url: "https://glamouryestilo.com",
     tag: "Lifestyle y moda",
+    logo: logoGlamour.url,
     desc: "Moda, belleza, lifestyle e influencers en América Latina. Ideal para lanzamientos de producto, certámenes y campañas de consumo.",
+  },
+  {
+    name: "ZonaDeAutos.com",
+    url: "https://zonadeautos.com",
+    tag: "Automovilismo",
+    logo: logoAutos.url,
+    desc: "Automovilismo y mundo motor. Ideal para lanzamientos de vehículos, agencias, pruebas de manejo y marcas del sector automotriz.",
   },
 ];
 
@@ -73,7 +87,7 @@ function MediosPropios() {
             Publica tu Marca en Nuestra Red Editorial Propia
           </h1>
           <p className="mt-6 text-muted-foreground max-w-3xl leading-relaxed text-lg">
-            Fernando Zea es fundador y director general de tres medios digitales propios. Eso significa
+            Fernando Zea es fundador y director general de cuatro medios digitales propios. Eso significa
             que tu marca no depende de la agenda de un tercero: publicamos, coordinamos y amplificamos
             directamente, con alcance en México, Estados Unidos y Colombia.
           </p>
@@ -91,13 +105,16 @@ function MediosPropios() {
 
       <section className="py-16 lg:py-24 bg-card/30 border-y border-border">
         <div className="container-px mx-auto max-w-7xl">
-          <SectionLabel>Los tres medios</SectionLabel>
+          <SectionLabel>Los cuatro medios</SectionLabel>
           <h2 className="font-display text-3xl lg:text-4xl max-w-3xl leading-tight">
-            Tres audiencias distintas, un solo punto de contacto
+            Cuatro audiencias distintas, un solo punto de contacto
           </h2>
-          <div className="grid md:grid-cols-3 gap-6 mt-12">
+          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6 mt-12">
             {MEDIOS.map((m) => (
               <article key={m.name} className="bg-card border border-border p-7 rounded-md flex flex-col hover:shadow-gold transition">
+                <div className="h-14 flex items-center mb-4">
+                  <img src={m.logo} alt={`Logotipo de ${m.name}`} loading="lazy" className="max-h-14 w-auto object-contain" />
+                </div>
                 <span className="text-xs uppercase tracking-widest text-foreground">{m.tag}</span>
                 <h3 className="font-display text-2xl mt-3 mb-3">{m.name}</h3>
                 <p className="text-sm text-muted-foreground leading-relaxed flex-1">{m.desc}</p>

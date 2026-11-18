@@ -1,6 +1,10 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { ArrowRight } from "lucide-react";
 import { PageShell, SectionLabel } from "@/components/site/PageShell";
+import logoSinergia from "@/assets/sinergia-empresarial-logo.jpeg.asset.json";
+import logoGlamour from "@/assets/glamour-estilo-logo.jpeg.asset.json";
+import logoDeporte from "@/assets/del-deporte-logo.jpeg.asset.json";
+import logoAutos from "@/assets/zona-de-autos-logo.jpeg.asset.json";
 
 export const Route = createFileRoute("/ecosistema")({
   head: () => ({
@@ -8,7 +12,7 @@ export const Route = createFileRoute("/ecosistema")({
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
       { title: "Ecosistema Editorial — Fernando Zea" },
-      { name: "description", content: "Tres plataformas de medios fundadas por Fernando Zea: Sinergia Empresarial, Glamour & Estilo y Del Deporte." },
+      { name: "description", content: "Cuatro plataformas de medios fundadas por Fernando Zea: Sinergia Empresarial, Glamour & Estilo, Del Deporte y Zona de Autos." },
       { property: "og:title", content: "Ecosistema Editorial Propio — Fernando Zea" },
       { property: "og:description", content: "Plataformas digitales de medios con amplio alcance en las Américas." },
     ],
@@ -17,9 +21,10 @@ export const Route = createFileRoute("/ecosistema")({
 });
 
 const MEDIA_PLATFORMS = [
-  { name: "Sinergia Empresarial", url: "https://sinergiaempresarial.mx", domain: "sinergiaempresarial.mx", tag: "Negocios", desc: "Plataforma de referencia para el ecosistema empresarial mexicano. Cubre las actividades de las principales cámaras y asociaciones empresariales. Reconocida por Univisión, Newsweek y Yahoo." },
-  { name: "Glamour & Estilo", url: "https://glamouryestilo.com", domain: "glamouryestilo.com", tag: "Lifestyle", desc: "Plataforma editorial especializada en moda, belleza, lifestyle e influencers en América Latina. Cubre certámenes internacionales y activaciones con influencers." },
-  { name: "Del Deporte", url: "https://deldeporte.com", domain: "deldeporte.com", tag: "Deportes", desc: "Plataforma digital especializada en cobertura deportiva de alto nivel, con énfasis en fútbol y las principales disciplinas y figuras del deporte mundial." },
+  { name: "Sinergia Empresarial", url: "https://sinergiaempresarial.mx", domain: "sinergiaempresarial.mx", tag: "Negocios", logo: logoSinergia.url, desc: "Plataforma de referencia para el ecosistema empresarial mexicano. Cubre las actividades de las principales cámaras y asociaciones empresariales. Reconocida por Univisión, Newsweek y Yahoo." },
+  { name: "Glamour & Estilo", url: "https://glamouryestilo.com", domain: "glamouryestilo.com", tag: "Lifestyle", logo: logoGlamour.url, desc: "Plataforma editorial especializada en moda, belleza, lifestyle e influencers en América Latina. Cubre certámenes internacionales y activaciones con influencers." },
+  { name: "Del Deporte", url: "https://deldeporte.com", domain: "deldeporte.com", tag: "Deportes", logo: logoDeporte.url, desc: "Plataforma digital especializada en cobertura deportiva de alto nivel, con énfasis en fútbol y las principales disciplinas y figuras del deporte mundial." },
+  { name: "Zona de Autos", url: "https://zonadeautos.com", domain: "zonadeautos.com", tag: "Automovilismo", logo: logoAutos.url, desc: "Plataforma digital especializada en automovilismo y mundo motor: lanzamientos de vehículos, agencias, pruebas de manejo y marcas del sector automotriz." },
 ];
 
 function Ecosistema() {
@@ -29,15 +34,18 @@ function Ecosistema() {
         <div className="container-px mx-auto max-w-7xl">
           <SectionLabel>Ecosistema Editorial Propio</SectionLabel>
           <h1 className="font-display text-3xl lg:text-5xl max-w-4xl leading-tight">
-            Tres Plataformas de Medios Fundadas por Fernando Zea
+            Cuatro Plataformas de Medios Fundadas por Fernando Zea
           </h1>
           <p className="mt-6 text-muted-foreground max-w-3xl leading-relaxed">
             Una ventaja que distingue a nuestra agencia: capacidad editorial propia para amplificar el
             posicionamiento de nuestros clientes.
           </p>
-          <div className="grid md:grid-cols-3 gap-6 mt-12">
+          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6 mt-12">
             {MEDIA_PLATFORMS.map((p) => (
               <article key={p.name} className="bg-card border border-border p-7 rounded-md flex flex-col hover:shadow-gold transition">
+                <div className="h-14 flex items-center mb-4">
+                  <img src={p.logo} alt={`Logotipo de ${p.name}`} loading="lazy" className="max-h-14 w-auto object-contain" />
+                </div>
                 <span className="text-xs uppercase tracking-widest text-muted-foreground font-mono">{p.tag}</span>
                 <h3 className="font-display text-2xl mt-3 mb-2">{p.name}</h3>
                 <p className="text-xs text-muted-foreground font-mono mb-4">{p.domain}</p>

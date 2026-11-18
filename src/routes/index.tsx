@@ -47,7 +47,7 @@ const HIGHLIGHTS = [
   { icon: Radio, t: "Comunicación Corporativa y PR", d: "Nuestro servicio central: estrategia, mensajes y relaciones públicas para empresas y líderes.", to: "/servicios/comunicacion-pr" },
   { icon: Globe, t: "Posicionamiento en Medios", d: "Relación con prensa, radio, TV y medios digitales en México y el extranjero.", to: "/medios" },
   { icon: ShieldAlert, t: "Consultoría de Comunicación y Reputación", d: "Diagnóstico, vocería y manejo de crisis para proteger tu reputación.", to: "/servicios/comunicacion-pr" },
-  { icon: Newspaper, t: "Publicaciones en Medios Propios", d: "Espacios comerciales en nuestros 3 medios digitales, identificados como contenido contratado.", to: "/medios-propios" },
+  { icon: Newspaper, t: "Publicaciones en Medios Propios", d: "Espacios comerciales en nuestros 4 medios digitales, identificados como contenido contratado.", to: "/medios-propios" },
   { icon: Sparkles, t: "Complementarios: Digital, Web e IA", d: "Marketing digital, desarrollo web e inteligencia artificial en apoyo a la estrategia de comunicación.", to: "/servicios/marketing-digital" },
 ] as const;
 
@@ -55,7 +55,7 @@ const CREDENCIALES = [
   "Colaborador editorial de MVS Negocios",
   "Corresponsal en Jalisco y aliado comercial de Grupo Mundo Ejecutivo",
   "Más de 300 emisiones de Capitaliza tu Talento en Grupo Fórmula",
-  "Fundador y director de tres medios digitales propios",
+  "Fundador y director de cuatro medios digitales propios",
 ] as const;
 
 const MEDIOS_PROPIOS = [

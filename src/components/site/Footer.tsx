@@ -73,6 +73,7 @@ export function Footer() {
                 <li><a href="https://sinergiaempresarial.mx" target="_blank" rel="noopener noreferrer" className="hover:text-gold">sinergiaempresarial.mx</a></li>
                 <li><a href="https://glamouryestilo.com" target="_blank" rel="noopener noreferrer" className="hover:text-gold">glamouryestilo.com</a></li>
                 <li><a href="https://deldeporte.com" target="_blank" rel="noopener noreferrer" className="hover:text-gold">deldeporte.com</a></li>
+                <li><a href="https://zonadeautos.com" target="_blank" rel="noopener noreferrer" className="hover:text-gold">zonadeautos.com</a></li>
               </ul>
             </div>
           </div>
