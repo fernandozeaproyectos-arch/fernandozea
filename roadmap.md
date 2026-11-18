@@ -13,7 +13,7 @@
 - [x] Structure all 12 official classes, seven introduction/sheet units and four annexes locally; isolated reader navigation and 4 content/isolation tests passed, no public route or authentication.
 - [x] Prepare isolated email/password form, fail-closed server access and paid-student invitation request; 14 boundary tests, existing 20 SQL tests and 4 content tests passed, desktop/mobile checked without provider activation, real accounts or public routes.
 - [x] Add invitation-only Cloud sign-in, password activation/recovery and private profiles; verify desktop/mobile public states and account-rule tests without publishing or enabling course access.
-- [ ] Verify invitation activation and password-based sign-in, profile read and sign-out: requires exercising the account's invitation/password flow; restored-session campus check does not verify these separate flows.
+- [ ] Verify invitation activation and password-based sign-in/profile view: requires the account's invitation/password flow; real authorized-session campus access and logout verified, but this does not verify password entry or email delivery.
 - [x] Correct campus session loss and silent loading; real account now reaches an explicit course-unavailable response instead of returning silently to login; invalid credentials verified, no course activation or publishing.
-- [ ] Complete authorized private campus: hosted access schema, active test enrollment and private manual upload.
-- [ ] Verify all 12 classes and four annexes, logout and anonymous/unenrolled direct-access blocking, then publish and repeat on the live site.
+- [x] Complete authorized private campus: hosted access schema reuses profiles/roles, active test enrollment restored and private manual uploaded.
+- [x] Publish and verify all 23 units including 12 classes/four annexes at FernandoZea.com on desktop/mobile, real-session logout, anonymous 401, real account with enrollment removed 403, and private storage direct-read denial; restore original active enrollment afterward.
