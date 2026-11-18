@@ -2,10 +2,10 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowRight, Check, Newspaper, Zap, Handshake } from "lucide-react";
 import { PageShell, SectionLabel } from "@/components/site/PageShell";
 import { WhatsAppButton } from "@/components/site/WhatsAppButton";
-import logoSinergia from "@/assets/sinergia-empresarial-logo.jpeg.asset.json";
-import logoGlamour from "@/assets/glamour-estilo-logo.jpeg.asset.json";
-import logoDeporte from "@/assets/del-deporte-logo.jpeg.asset.json";
-import logoAutos from "@/assets/zona-de-autos-logo.jpeg.asset.json";
+import logoSinergia from "@/assets/logo-sinergia.png.asset.json";
+import logoGlamour from "@/assets/logo-glamour.png.asset.json";
+import logoDeporte from "@/assets/logo-deldeporte.png.asset.json";
+import logoAutos from "@/assets/logo-zonaautos.png.asset.json";
 
 export const Route = createFileRoute("/medios-propios")({
   head: () => ({
@@ -111,12 +111,19 @@ function MediosPropios() {
           </h2>
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6 mt-12">
             {MEDIOS.map((m) => (
-              <article key={m.name} className="bg-card border border-border p-7 rounded-md flex flex-col hover:shadow-gold transition">
-                <div className="h-14 flex items-center mb-4">
-                  <img src={m.logo} alt={`Logotipo de ${m.name}`} loading="lazy" className="max-h-14 w-auto object-contain" />
+              <article key={m.name} className="bg-card border border-border p-7 rounded-md flex flex-col min-w-0 overflow-hidden hover:shadow-gold transition">
+                <div className="h-16 flex items-center mb-5">
+                  <img
+                    src={m.logo}
+                    alt={`Logotipo de ${m.name}`}
+                    loading="lazy"
+                    className="max-h-14 max-w-full w-auto object-contain"
+                  />
                 </div>
                 <span className="text-xs uppercase tracking-widest text-foreground">{m.tag}</span>
-                <h3 className="font-display text-2xl mt-3 mb-3">{m.name}</h3>
+                <h3 className="font-display text-lg mt-3 mb-3 [overflow-wrap:anywhere]">
+                  {m.name.replace(/(\.\w{2,})$/i, "\u200b$1")}
+                </h3>
                 <p className="text-sm text-muted-foreground leading-relaxed flex-1">{m.desc}</p>
                 <a
                   href={m.url}
