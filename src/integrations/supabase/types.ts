@@ -14,6 +14,84 @@ export type Database = {
   }
   public: {
     Tables: {
+      academy_enrollments: {
+        Row: {
+          created_at: string
+          ends_at: string | null
+          id: string
+          program_id: string
+          starts_at: string
+          status: Database["public"]["Enums"]["academy_enrollment_status"]
+          student_id: string
+        }
+        Insert: {
+          created_at?: string
+          ends_at?: string | null
+          id?: string
+          program_id: string
+          starts_at?: string
+          status?: Database["public"]["Enums"]["academy_enrollment_status"]
+          student_id: string
+        }
+        Update: {
+          created_at?: string
+          ends_at?: string | null
+          id?: string
+          program_id?: string
+          starts_at?: string
+          status?: Database["public"]["Enums"]["academy_enrollment_status"]
+          student_id?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "academy_enrollments_program_id_fkey"
+            columns: ["program_id"]
+            isOneToOne: false
+            referencedRelation: "academy_programs"
+            referencedColumns: ["id"]
+          },
+          {
+            foreignKeyName: "academy_enrollments_student_id_fkey"
+            columns: ["student_id"]
+            isOneToOne: false
+            referencedRelation: "academy_profiles"
+            referencedColumns: ["user_id"]
+          },
+        ]
+      }
+      academy_instructor_assignments: {
+        Row: {
+          created_at: string
+          enrollment_id: string
+          instructor_id: string
+        }
+        Insert: {
+          created_at?: string
+          enrollment_id: string
+          instructor_id: string
+        }
+        Update: {
+          created_at?: string
+          enrollment_id?: string
+          instructor_id?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "academy_instructor_assignments_enrollment_id_fkey"
+            columns: ["enrollment_id"]
+            isOneToOne: false
+            referencedRelation: "academy_enrollments"
+            referencedColumns: ["id"]
+          },
+          {
+            foreignKeyName: "academy_instructor_assignments_instructor_id_fkey"
+            columns: ["instructor_id"]
+            isOneToOne: false
+            referencedRelation: "academy_profiles"
+            referencedColumns: ["user_id"]
+          },
+        ]
+      }
       academy_profiles: {
         Row: {
           created_at: string
@@ -32,6 +110,30 @@ export type Database = {
           full_name?: string
           preferred_name?: string | null
           user_id?: string
+        }
+        Relationships: []
+      }
+      academy_programs: {
+        Row: {
+          created_at: string
+          enabled: boolean
+          id: string
+          slug: string
+          title: string
+        }
+        Insert: {
+          created_at?: string
+          enabled?: boolean
+          id?: string
+          slug: string
+          title: string
+        }
+        Update: {
+          created_at?: string
+          enabled?: boolean
+          id?: string
+          slug?: string
+          title?: string
         }
         Relationships: []
       }
@@ -66,9 +168,22 @@ export type Database = {
       [_ in never]: never
     }
     Functions: {
-      [_ in never]: never
+      academy_can_access_program: {
+        Args: { target_program: string }
+        Returns: boolean
+      }
+      academy_can_view_enrollment: {
+        Args: { target_id: string }
+        Returns: boolean
+      }
+      academy_can_view_student: {
+        Args: { target_user: string }
+        Returns: boolean
+      }
+      academy_is_admin: { Args: never; Returns: boolean }
     }
     Enums: {
+      academy_enrollment_status: "active" | "suspended" | "revoked"
       academy_role: "admin" | "instructor" | "student"
     }
     CompositeTypes: {
@@ -197,6 +312,7 @@ export type CompositeTypes<
 export const Constants = {
   public: {
     Enums: {
+      academy_enrollment_status: ["active", "suspended", "revoked"],
       academy_role: ["admin", "instructor", "student"],
     },
   },

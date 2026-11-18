@@ -15,3 +15,5 @@
 - [x] Add invitation-only Cloud sign-in, password activation/recovery and private profiles; verify desktop/mobile public states and account-rule tests without publishing or enabling course access.
 - [ ] Verify invitation activation and password-based sign-in, profile read and sign-out: requires exercising the account's invitation/password flow; restored-session campus check does not verify these separate flows.
 - [x] Correct campus session loss and silent loading; real account now reaches an explicit course-unavailable response instead of returning silently to login; invalid credentials verified, no course activation or publishing.
+- [ ] Complete authorized private campus: hosted access schema, active test enrollment and private manual upload.
+- [ ] Verify all 12 classes and four annexes, logout and anonymous/unenrolled direct-access blocking, then publish and repeat on the live site.

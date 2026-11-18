@@ -8,6 +8,13 @@
       "when": 1794977828401,
       "tag": "0000_academy_invited_accounts",
       "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1794981776175,
+      "tag": "0001_academy_private_course_access",
+      "breakpoints": true
     }
   ]
 }

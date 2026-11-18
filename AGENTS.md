@@ -19,6 +19,6 @@
 - Keep official course preparation in academy-local outside src/public and unimported by application routes; pass authorized data into the shared reader only after real server-side authorization, so hidden pages cannot leak course bodies through public bundles.
 - Keep offline campus access contracts in academy-local with no default provider or demo sessions; reuse identity-bound academy SQL before private reads, so local preparation cannot imply authenticated access or expose content.
 - Keep account authentication on the public /auth surface with one root session subscriber; read private profiles through authenticated server functions and keep course authorization separate from account sign-in.
-- Hosted account preparation applies only profile and role schema; later course migrations must reuse those tables rather than apply the complete offline foundation draft unchanged.
+- Hosted campus migrations reuse existing profiles and protected roles, adding only program/enrollment/assignment schema; keep course files in private storage with direct browser reads denied and serve them after identity-bound authorization.
 - Validate campus login with only public auth configuration; require private storage and program configuration only for course reads, so unfinished course setup cannot block account authentication.
 - Reuse account authentication for campus browser sign-in and send its bearer on private reads; verify identity and enrollment server-side rather than relying on third-party preview cookies.
