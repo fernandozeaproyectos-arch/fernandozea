@@ -1,16 +1,54 @@
-import { useRef, useState } from "react";
-import { ArrowLeft, ArrowRight, BookOpen } from "lucide-react";
+import { useEffect, useRef, useState } from "react";
+import { ArrowLeft, ArrowRight, BookOpen, FileText, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Label } from "@/components/ui/label";
 import { Textarea } from "@/components/ui/textarea";
 import type { Course } from "./types";
 
 // The campus server supplies course data after checking the current enrollment.
-export function CourseReader({ course, onLogout }: { course: Course; onLogout?: () => void }) {
+export function CourseReader({
+  course,
+  onLogout,
+  loadManual,
+}: {
+  course: Course;
+  onLogout?: () => void;
+  // Fetches the private PDF with the current session and returns a local object URL.
+  loadManual?: () => Promise<string>;
+}) {
   const [selected, setSelected] = useState(0);
   const [notes, setNotes] = useState<Record<string, string>>({});
+  const [manual, setManual] = useState<{ status: "closed" | "loading" | "error" } | { status: "open"; url: string }>({ status: "closed" });
   const heading = useRef<HTMLHeadingElement>(null);
   const unit = course.units[selected];
+
+  useEffect(() => {
+    return () => {
+      setManual((current) => {
+        if (current.status === "open") URL.revokeObjectURL(current.url);
+        return current;
+      });
+    };
+  }, []);
+
+  async function openManual() {
+    if (!loadManual) return;
+    setManual({ status: "loading" });
+    try {
+      const url = await loadManual();
+      setManual({ status: "open", url });
+    } catch {
+      setManual({ status: "error" });
+    }
+  }
+
+  function closeManual() {
+    setManual((current) => {
+      if (current.status === "open") URL.revokeObjectURL(current.url);
+      return { status: "closed" };
+    });
+  }
+
   if (!unit) return null;
   const choose = (index: number) => {
     if (index < 0 || index >= course.units.length) return;
@@ -27,12 +65,52 @@ export function CourseReader({ course, onLogout }: { course: Course; onLogout?: 
           <p className="font-display text-xl font-semibold">Academia Fernando Zea</p>
           <p className="mt-1 text-sm text-muted-foreground">Pensar. Cuestionar. Comunicar.</p>
         </div>
-        {onLogout && (
-          <Button variant="outline" onClick={onLogout}>
-            Cerrar sesión
-          </Button>
-        )}
+        <div className="flex flex-wrap items-center gap-3">
+          {loadManual && (
+            <Button
+              variant="outline"
+              onClick={() => void openManual()}
+              disabled={manual.status === "loading"}
+            >
+              <FileText aria-hidden="true" />
+              {manual.status === "loading" ? "Cargando manual…" : "Manual en PDF"}
+            </Button>
+          )}
+          {onLogout && (
+            <Button variant="outline" onClick={onLogout}>
+              Cerrar sesión
+            </Button>
+          )}
+        </div>
       </header>
+      {manual.status === "open" && (
+        <section
+          aria-label="Manual del participante en PDF"
+          className="border-b border-border bg-secondary px-4 py-4 lg:px-10"
+        >
+          <div className="mx-auto max-w-7xl">
+            <div className="mb-3 flex items-center justify-between gap-3">
+              <p className="text-sm text-muted-foreground">
+                Manual del participante. Documento de uso personal.
+              </p>
+              <Button variant="ghost" size="sm" onClick={closeManual}>
+                <X aria-hidden="true" />
+                Cerrar manual
+              </Button>
+            </div>
+            <iframe
+              title="Manual del participante en PDF"
+              src={manual.url}
+              className="h-[75vh] w-full rounded-md border border-border bg-background"
+            />
+          </div>
+        </section>
+      )}
+      {manual.status === "error" && (
+        <p role="alert" className="border-b border-border px-6 py-3 text-sm text-muted-foreground lg:px-10">
+          No se pudo cargar el manual. Intenta de nuevo.
+        </p>
+      )}
       <div className="mx-auto grid max-w-7xl lg:grid-cols-[19rem_minmax(0,1fr)]">
         <nav
           aria-label="Índice del curso"

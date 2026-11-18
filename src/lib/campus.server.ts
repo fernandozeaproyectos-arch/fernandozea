@@ -2,6 +2,7 @@ import { z } from "zod";
 import {
   AccessDenied,
   loadAuthorizedCourse,
+  loadAuthorizedManual,
   type ServerDependencies,
 } from "../../academy-local/access/access.server";
 
@@ -77,7 +78,8 @@ function sessionCookie(url: URL, token: string, maxAge: number) {
 export async function handleCampus(request: Request, env: unknown): Promise<Response> {
   const url = new URL(request.url);
   const endpoint = url.pathname;
-  const method = endpoint === "/api/campus/course" ? "GET" : "POST";
+  const method =
+    endpoint === "/api/campus/course" || endpoint === "/api/campus/manual" ? "GET" : "POST";
   if (request.method !== method) return reply(405, { error: "method" });
   if (method === "POST" && request.headers.get("origin") !== url.origin) {
     return reply(403, { error: "origin" });
@@ -181,9 +183,35 @@ export async function handleCampus(request: Request, env: unknown): Promise<Resp
         if (!response.ok) throw new Error("Course unavailable");
         return courseSchema.parse(await response.json());
       },
+      async readManual(programId) {
+        const key = privateConfig.data.ACADEMY_SUPABASE_SERVICE_KEY;
+        const response = await upstream(
+          `/storage/v1/object/authenticated/academy-private/${programId}.pdf`,
+          key,
+          { headers: key.startsWith("sb_") ? {} : { Authorization: `Bearer ${key}` } },
+        );
+        if (!response.ok) throw new Error("Manual unavailable");
+        return response.arrayBuffer();
+      },
     };
 
     if (!session.success) return reply(401, { error: "session" });
+    if (endpoint === "/api/campus/manual") {
+      const manual = await loadAuthorizedManual(
+        session.data,
+        privateConfig.data.ACADEMY_PROGRAM_ID,
+        deps,
+      );
+      return new Response(manual, {
+        status: 200,
+        headers: {
+          "Content-Type": "application/pdf",
+          "Cache-Control": "private, no-store",
+          "X-Content-Type-Options": "nosniff",
+          "Content-Disposition": 'inline; filename="manual.pdf"',
+        },
+      });
+    }
     const course = await loadAuthorizedCourse(session.data, privateConfig.data.ACADEMY_PROGRAM_ID, deps);
     return reply(200, course);
   } catch (error) {

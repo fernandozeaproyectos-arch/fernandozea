@@ -1,6 +1,6 @@
 import { describe, expect, test } from "bun:test";
 import { submitAccess } from "../../src/components/campus/contracts";
-import { AccessDenied, loadAuthorizedCourse, preparePaidInvitation, type ServerDependencies } from "./access.server";
+import { AccessDenied, loadAuthorizedCourse, loadAuthorizedManual, preparePaidInvitation, type ServerDependencies } from "./access.server";
 import type { Course } from "../../src/components/campus/types";
 
 // Unit-test doubles, never real auth or a browser session; SQL is tested separately.
@@ -75,6 +75,24 @@ describe("offline campus boundary", () => {
   test("permission service error denies content", async () => {
     const s = setup(); s.deps.verifyBearer = async () => ({ rpc: async () => ({ data: true, error: "failure" }) });
     await expect(loadAuthorizedCourse("test-only", "test-program", s.deps)).rejects.toBeInstanceOf(AccessDenied); expect(s.reads()).toBe(0);
+  });
+  test("anonymous request cannot read the PDF manual", async () => {
+    const s = setup();
+    await expect(loadAuthorizedManual(undefined, "test-program", s.deps)).rejects.toBeInstanceOf(AccessDenied);
+  });
+  test("account without permission cannot read the PDF manual", async () => {
+    const s = setup(false);
+    await expect(loadAuthorizedManual("test-only", "test-program", s.deps)).rejects.toBeInstanceOf(AccessDenied);
+  });
+  test("manual reads use the same identity-bound check and never run without a private store", async () => {
+    const s = setup();
+    await expect(loadAuthorizedManual("test-only", "test-program", s.deps)).rejects.toBeInstanceOf(AccessDenied);
+    const bytes = new ArrayBuffer(4);
+    let reads = 0;
+    s.deps.readManual = async () => { reads++; return bytes; };
+    expect(await loadAuthorizedManual("test-only", "test-program", s.deps)).toBe(bytes);
+    expect(s.calls.every((call) => (call as { name: string }).name === "academy_can_access_program")).toBe(true);
+    expect(reads).toBe(1);
   });
   test("student cannot prepare invitation", async () => {
     await expect(preparePaidInvitation("test-only", request, setup(false).deps)).rejects.toBeInstanceOf(AccessDenied);

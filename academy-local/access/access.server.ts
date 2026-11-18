@@ -11,6 +11,8 @@ export type ServerDependencies = {
   verifyBearer: (bearer: string) => Promise<VerifiedClient | null>;
   // Private server content store; never a public URL or browser import.
   readCourse: (programId: string) => Promise<Course>;
+  // Private PDF manual bytes; same authorization as the course, never a public URL.
+  readManual?: (programId: string) => Promise<ArrayBuffer>;
 };
 
 export class AccessDenied extends Error {
@@ -37,6 +39,15 @@ export async function loadAuthorizedCourse(bearer: string | undefined, programId
   await requirePermission(client, "academy_can_access_program", { target_program: programId });
   if (!deps) throw new AccessDenied();
   return deps.readCourse(programId);
+}
+
+export async function loadAuthorizedManual(bearer: string | undefined, programId: string, deps?: ServerDependencies): Promise<ArrayBuffer> {
+  if (!programId.trim()) throw new AccessDenied();
+  const client = await verifiedClient(bearer, deps);
+  // Same identity-bound check as the course, rechecked on EVERY request.
+  await requirePermission(client, "academy_can_access_program", { target_program: programId });
+  if (!deps?.readManual) throw new AccessDenied();
+  return deps.readManual(programId);
 }
 
 export type PaidInvitationRequest = {

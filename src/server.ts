@@ -43,7 +43,7 @@ export default {
   async fetch(request: Request, env: unknown, ctx: unknown) {
     try {
       const { pathname } = new URL(request.url);
-      if (["/api/campus/login", "/api/campus/course", "/api/campus/logout"].includes(pathname)) {
+      if (["/api/campus/login", "/api/campus/course", "/api/campus/logout", "/api/campus/manual"].includes(pathname)) {
         return await handleCampus(request, env);
       }
       const handler = await getServerEntry();

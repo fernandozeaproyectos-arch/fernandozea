@@ -107,7 +107,23 @@ function Campus() {
   }
 
   if (state.status === "ready") {
-    return <CourseReader course={state.course} onLogout={() => void logout()} />;
+    return (
+      <CourseReader
+        course={state.course}
+        onLogout={() => void logout()}
+        loadManual={async () => {
+          const { data, error } = await supabase.auth.getSession();
+          if (error || !data.session) throw new Error("session");
+          const response = await fetch("/api/campus/manual", {
+            cache: "no-store",
+            headers: { Authorization: `Bearer ${data.session.access_token}` },
+            signal: AbortSignal.timeout(15000),
+          });
+          if (!response.ok) throw new Error("manual");
+          return URL.createObjectURL(await response.blob());
+        }}
+      />
+    );
   }
 
   const messages = {
