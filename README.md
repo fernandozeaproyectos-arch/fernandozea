@@ -16,7 +16,7 @@ Diseña y construye un sitio web de máximo nivel profesional para **FernandoZea
 
 2. **Agencia de Marketing Digital Avanzado e Inteligencia Artificial** — Desarrollo web, posicionamiento en buscadores (SEO), diseño digital, automatización y soluciones con IA aplicada al marketing y la comunicación.
 
-3. **Hub de Contenido y Ecosistema de Medios** — Tres plataformas de medios digitales fundadas por Fernando Zea que amplían el alcance editorial de cada cliente.
+3. **Hub de Contenido y Ecosistema de Medios** — Cuatro plataformas de medios digitales fundadas por Fernando Zea que amplían el alcance editorial de cada cliente.
 
 **El eje del sitio es Fernando Zea**, estratega en comunicación integral y marketing avanzado con presencia en todo el continente americano. La narrativa debe estar construida como la de una **agencia profesional internacional de alto nivel**, no como un portafolio personal.
 
@@ -392,10 +392,10 @@ Invitamos a agencias de comunicación, relaciones públicas, marketing digital y
 
 ### SECCIÓN 7 — ECOSISTEMA DE MEDIOS PROPIOS
 ID: #ecosistema
-H2: "Ecosistema Editorial Propio — Tres Plataformas de Medios Fundadas por Fernando Zea"
+H2: "Ecosistema Editorial Propio — Cuatro Plataformas de Medios Fundadas por Fernando Zea"
 
 Intro:
-"Una ventaja que distingue a nuestra agencia: Fernando Zea es fundador y director de tres plataformas digitales de medios con amplio alcance, lo que nos da capacidad editorial propia para amplificar el posicionamiento de nuestros clientes más allá de los medios convencionales."
+"Una ventaja que distingue a nuestra agencia: Fernando Zea es fundador y director de cuatro plataformas digitales de medios con amplio alcance, lo que nos da capacidad editorial propia para amplificar el posicionamiento de nuestros clientes más allá de los medios convencionales."
 
 **3 tarjetas grandes con borde dorado sutil:**
 
