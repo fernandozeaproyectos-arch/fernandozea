@@ -14,6 +14,9 @@ const configSchema = z.object({
       return url?.protocol === "https:" && url.origin === value;
     }),
   ACADEMY_SUPABASE_PUBLIC_KEY: z.string().min(1),
+});
+
+const privateCourseConfigSchema = z.object({
   ACADEMY_SUPABASE_SERVICE_KEY: z.string().min(1),
   ACADEMY_PROGRAM_ID: z.string().uuid(),
 });
@@ -99,9 +102,6 @@ export async function handleCampus(request: Request, env: unknown): Promise<Resp
       bindings.SUPABASE_PUBLISHABLE_KEY ??
       bindings.SUPABASE_ANON_KEY ??
       bindings.ACADEMY_SUPABASE_PUBLIC_KEY,
-    ACADEMY_SUPABASE_SERVICE_KEY:
-      bindings.SUPABASE_SERVICE_ROLE_KEY ?? bindings.ACADEMY_SUPABASE_SERVICE_KEY,
-    ACADEMY_PROGRAM_ID: bindings.ACADEMY_PROGRAM_ID,
   });
   if (!config.success) return reply(503, { error: "unavailable" });
 
@@ -110,7 +110,7 @@ export async function handleCampus(request: Request, env: unknown): Promise<Resp
     fetch(`${settings.ACADEMY_SUPABASE_URL}${path}`, {
       ...init,
       headers: { apikey: key, ...init.headers },
-      redirect: "error",
+      redirect: "manual",
       signal: AbortSignal.timeout(8000),
     });
   const publicKey = settings.ACADEMY_SUPABASE_PUBLIC_KEY;
@@ -143,6 +143,13 @@ export async function handleCampus(request: Request, env: unknown): Promise<Resp
       );
     }
 
+    const privateConfig = privateCourseConfigSchema.safeParse({
+      ACADEMY_SUPABASE_SERVICE_KEY:
+        bindings.SUPABASE_SERVICE_ROLE_KEY ?? bindings.ACADEMY_SUPABASE_SERVICE_KEY,
+      ACADEMY_PROGRAM_ID: bindings.ACADEMY_PROGRAM_ID,
+    });
+    if (!privateConfig.success) return reply(503, { error: "unavailable" });
+
     const deps: ServerDependencies = {
       async verifyBearer(bearer) {
         const authorization = { Authorization: `Bearer ${bearer}` };
@@ -162,11 +169,11 @@ export async function handleCampus(request: Request, env: unknown): Promise<Resp
         };
       },
       async readCourse(programId) {
-        const key = settings.ACADEMY_SUPABASE_SERVICE_KEY;
+        const key = privateConfig.data.ACADEMY_SUPABASE_SERVICE_KEY;
         const response = await upstream(
           `/storage/v1/object/authenticated/academy-private/${programId}.json`,
           key,
-          { headers: { Authorization: `Bearer ${key}` } },
+          { headers: key.startsWith("sb_") ? {} : { Authorization: `Bearer ${key}` } },
         );
         if (!response.ok) throw new Error("Course unavailable");
         return courseSchema.parse(await response.json());
@@ -174,7 +181,7 @@ export async function handleCampus(request: Request, env: unknown): Promise<Resp
     };
 
     if (!session.success) return reply(401, { error: "session" });
-    const course = await loadAuthorizedCourse(session.data, settings.ACADEMY_PROGRAM_ID, deps);
+    const course = await loadAuthorizedCourse(session.data, privateConfig.data.ACADEMY_PROGRAM_ID, deps);
     return reply(200, course);
   } catch (error) {
     if (error instanceof AccessDenied) return reply(403, { error: "access" });

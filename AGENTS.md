@@ -20,3 +20,4 @@
 - Keep offline campus access contracts in academy-local with no default provider or demo sessions; reuse identity-bound academy SQL before private reads, so local preparation cannot imply authenticated access or expose content.
 - Keep account authentication on the public /auth surface with one root session subscriber; read private profiles through authenticated server functions and keep course authorization separate from account sign-in.
 - Hosted account preparation applies only profile and role schema; later course migrations must reuse those tables rather than apply the complete offline foundation draft unchanged.
+- Validate campus login with only public auth configuration; require private storage and program configuration only for course reads, so unfinished course setup cannot block account authentication.

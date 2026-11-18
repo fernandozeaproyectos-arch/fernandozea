@@ -10,6 +10,11 @@ export const Route = createFileRoute("/academia_/campus")({
   head: () => ({
     meta: [
       { title: "Campus | Academia Fernando Zea" },
+      { name: "description", content: "Campus privado de oratoria para participantes autorizados de Academia Fernando Zea." },
+      { property: "og:title", content: "Campus | Academia Fernando Zea" },
+      { property: "og:description", content: "Acceso privado a las clases de oratoria de Academia Fernando Zea." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary" },
       { name: "robots", content: "noindex, nofollow" },
     ],
   }),

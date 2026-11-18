@@ -60,6 +60,21 @@ test("login sets an HttpOnly session and keeps tokens out of the response body",
   );
 });
 
+test("login checks credentials without requiring course configuration or a privileged key", async () => {
+  const fetchMock = mock(async () => Response.json({ error: "invalid_credentials" }, { status: 400 }));
+  globalThis.fetch = fetchMock as unknown as typeof fetch;
+  const response = await handleCampus(
+    new Request(`${origin}/api/campus/login`, {
+      method: "POST",
+      headers: { origin, "content-type": "application/json" },
+      body: JSON.stringify({ email: "student@example.test", password: "wrong-password" }),
+    }),
+    { SUPABASE_URL: config.SUPABASE_URL, SUPABASE_PUBLISHABLE_KEY: config.SUPABASE_PUBLISHABLE_KEY },
+  );
+  expect(response.status).toBe(401);
+  expect(fetchMock).toHaveBeenCalledTimes(1);
+});
+
 test("course is read only after verifying identity and the configured program", async () => {
   let enrolled = false;
   let reads = 0;
