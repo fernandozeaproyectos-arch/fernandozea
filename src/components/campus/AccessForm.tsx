@@ -1,4 +1,4 @@
-import { useState, type FormEvent } from "react";
+import { useState, type FormEvent, type ReactNode } from "react";
 import { Eye, EyeOff, LockKeyhole, LogIn } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
@@ -6,7 +6,7 @@ import { Label } from "@/components/ui/label";
 import { submitAccess, type SignIn } from "./contracts";
 
 // The caller supplies sign-in without exposing provider tokens to the form.
-export function AccessForm({ signIn, onAccepted }: { signIn?: SignIn; onAccepted?: () => void }) {
+export function AccessForm({ signIn, onAccepted, title = 'Acceso al campus', footer }: { signIn?: SignIn; onAccepted?: () => void; title?: string; footer?: ReactNode }) {
   const [visible, setVisible] = useState(false);
   const [busy, setBusy] = useState(false);
   const [message, setMessage] = useState("");
@@ -40,7 +40,7 @@ export function AccessForm({ signIn, onAccepted }: { signIn?: SignIn; onAccepted
         <LockKeyhole aria-hidden="true" className="mb-6 size-8 text-primary" />
         <p className="mb-3 text-sm text-muted-foreground">Academia Fernando Zea</p>
         <h1 className="font-display text-3xl font-semibold leading-tight tracking-normal">
-          Acceso al campus
+          {title}
         </h1>
         <p className="mt-4 text-sm leading-relaxed text-muted-foreground">
           Exclusivo para participantes con inscripción autorizada.
@@ -104,6 +104,7 @@ export function AccessForm({ signIn, onAccepted }: { signIn?: SignIn; onAccepted
             {busy ? "Verificando…" : "Ingresar"}
           </Button>
         </form>
+        {footer && <div className="mt-4 flex flex-col items-center gap-2">{footer}</div>}
       </div>
     </main>
   );

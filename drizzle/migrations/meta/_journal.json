@@ -1,5 +1,13 @@
 {
   "version": "7",
   "dialect": "postgresql",
-  "entries": []
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1794977828401,
+      "tag": "0000_academy_invited_accounts",
+      "breakpoints": true
+    }
+  ]
 }

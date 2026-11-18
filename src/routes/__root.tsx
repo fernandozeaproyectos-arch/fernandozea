@@ -7,11 +7,14 @@ import {
   HeadContent,
   Scripts,
 } from "@tanstack/react-router";
-import { useEffect, type ReactNode } from "react";
+import { useEffect, useState, type ReactNode } from "react";
 
 import appCss from "../styles.css?url";
 import { reportLovableError } from "../lib/lovable-error-reporting";
 import { Analytics } from "@/components/site/Analytics";
+import { supabase } from '@/integrations/supabase/client';
+import { AccountContext } from '@/lib/account-context';
+import { passwordLinkType } from '@/lib/account-rules';
 
 
 function NotFoundComponent() {
@@ -124,12 +127,30 @@ function RootShell({ children }: { children: ReactNode }) {
 
 function RootComponent() {
   const { queryClient } = Route.useRouteContext();
+  const router = useRouter();
+  const [signedIn, setSignedIn] = useState(false);
+  useEffect(() => {
+    if (passwordLinkType(window.location.hash) && window.location.pathname !== '/auth' && window.location.pathname !== '/reset-password') {
+      void router.navigate({ to: '/auth', hash: window.location.hash.slice(1), replace: true });
+    }
+    void supabase.auth.getUser().then(({ data }) => setSignedIn(!!data.user)).catch(() => setSignedIn(false));
+    const { data } = supabase.auth.onAuthStateChange((event) => {
+      if (event !== 'SIGNED_IN' && event !== 'SIGNED_OUT' && event !== 'USER_UPDATED') return;
+      setSignedIn(event !== 'SIGNED_OUT');
+      void router.invalidate();
+      if (event === 'SIGNED_OUT') queryClient.clear();
+      else void queryClient.invalidateQueries();
+    });
+    return () => data.subscription.unsubscribe();
+  }, [queryClient, router]);
 
   return (
     <QueryClientProvider client={queryClient}>
+      <AccountContext.Provider value={{ signedIn }}>
       <Analytics />
       {/* Required: nested routes render here. Removing <Outlet /> breaks all child routes. */}
       <Outlet />
+      </AccountContext.Provider>
     </QueryClientProvider>
 
   );

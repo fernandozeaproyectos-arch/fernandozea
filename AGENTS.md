@@ -18,3 +18,5 @@
 - Test academy RLS with the actual draft in disposable PostgreSQL via explicit Unix sockets and non-owner roles; discard PG environment defaults and remove the cluster afterward to prevent hosted access or persistent test accounts.
 - Keep official course preparation in academy-local outside src/public and unimported by application routes; pass authorized data into the shared reader only after real server-side authorization, so hidden pages cannot leak course bodies through public bundles.
 - Keep offline campus access contracts in academy-local with no default provider or demo sessions; reuse identity-bound academy SQL before private reads, so local preparation cannot imply authenticated access or expose content.
+- Keep account authentication on the public /auth surface with one root session subscriber; read private profiles through authenticated server functions and keep course authorization separate from account sign-in.
+- Hosted account preparation applies only profile and role schema; later course migrations must reuse those tables rather than apply the complete offline foundation draft unchanged.

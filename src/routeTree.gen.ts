@@ -13,11 +13,13 @@ import { Route as IndexRouteImport } from './routes/index'
 import { Route as AcademiaRouteImport } from './routes/academia'
 import { Route as AgenciaRouteImport } from './routes/agencia'
 import { Route as AlianzasRouteImport } from './routes/alianzas'
+import { Route as AuthRouteImport } from './routes/auth'
 import { Route as ContactoRouteImport } from './routes/contacto'
 import { Route as EcosistemaRouteImport } from './routes/ecosistema'
 import { Route as MediosRouteImport } from './routes/medios'
 import { Route as MediosPropiosRouteImport } from './routes/medios-propios'
 import { Route as PrensaRouteImport } from './routes/prensa'
+import { Route as ResetPasswordRouteImport } from './routes/reset-password'
 import { Route as AcademiaCampusRouteImport } from './routes/academia_.campus'
 import { Route as InsightsIndexRouteImport } from './routes/insights.index'
 import { Route as InsightsSlugRouteImport } from './routes/insights.$slug'
@@ -44,6 +46,11 @@ const AlianzasRoute = AlianzasRouteImport.update({
   path: '/alianzas',
   getParentRoute: () => rootRouteImport,
 } as any)
+const AuthRoute = AuthRouteImport.update({
+  id: '/auth',
+  path: '/auth',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const ContactoRoute = ContactoRouteImport.update({
   id: '/contacto',
   path: '/contacto',
@@ -67,6 +74,11 @@ const MediosPropiosRoute = MediosPropiosRouteImport.update({
 const PrensaRoute = PrensaRouteImport.update({
   id: '/prensa',
   path: '/prensa',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ResetPasswordRoute = ResetPasswordRouteImport.update({
+  id: '/reset-password',
+  path: '/reset-password',
   getParentRoute: () => rootRouteImport,
 } as any)
 const AcademiaCampusRoute = AcademiaCampusRouteImport.update({
@@ -101,11 +113,13 @@ export interface FileRoutesByFullPath {
   '/academia': typeof AcademiaRoute
   '/agencia': typeof AgenciaRoute
   '/alianzas': typeof AlianzasRoute
+  '/auth': typeof AuthRoute
   '/contacto': typeof ContactoRoute
   '/ecosistema': typeof EcosistemaRoute
   '/medios': typeof MediosRoute
   '/medios-propios': typeof MediosPropiosRoute
   '/prensa': typeof PrensaRoute
+  '/reset-password': typeof ResetPasswordRoute
   '/academia/campus': typeof AcademiaCampusRoute
   '/insights/$slug': typeof InsightsSlugRoute
   '/servicios/comunicacion-pr': typeof ServiciosComunicacionPrRoute
@@ -117,11 +131,13 @@ export interface FileRoutesByTo {
   '/academia': typeof AcademiaRoute
   '/agencia': typeof AgenciaRoute
   '/alianzas': typeof AlianzasRoute
+  '/auth': typeof AuthRoute
   '/contacto': typeof ContactoRoute
   '/ecosistema': typeof EcosistemaRoute
   '/medios': typeof MediosRoute
   '/medios-propios': typeof MediosPropiosRoute
   '/prensa': typeof PrensaRoute
+  '/reset-password': typeof ResetPasswordRoute
   '/academia/campus': typeof AcademiaCampusRoute
   '/insights/$slug': typeof InsightsSlugRoute
   '/servicios/comunicacion-pr': typeof ServiciosComunicacionPrRoute
@@ -134,11 +150,13 @@ export interface FileRoutesById {
   '/academia': typeof AcademiaRoute
   '/agencia': typeof AgenciaRoute
   '/alianzas': typeof AlianzasRoute
+  '/auth': typeof AuthRoute
   '/contacto': typeof ContactoRoute
   '/ecosistema': typeof EcosistemaRoute
   '/medios': typeof MediosRoute
   '/medios-propios': typeof MediosPropiosRoute
   '/prensa': typeof PrensaRoute
+  '/reset-password': typeof ResetPasswordRoute
   '/academia_/campus': typeof AcademiaCampusRoute
   '/insights/$slug': typeof InsightsSlugRoute
   '/servicios/comunicacion-pr': typeof ServiciosComunicacionPrRoute
@@ -152,11 +170,13 @@ export interface FileRouteTypes {
     | '/academia'
     | '/agencia'
     | '/alianzas'
+    | '/auth'
     | '/contacto'
     | '/ecosistema'
     | '/medios'
     | '/medios-propios'
     | '/prensa'
+    | '/reset-password'
     | '/academia/campus'
     | '/insights/$slug'
     | '/servicios/comunicacion-pr'
@@ -168,11 +188,13 @@ export interface FileRouteTypes {
     | '/academia'
     | '/agencia'
     | '/alianzas'
+    | '/auth'
     | '/contacto'
     | '/ecosistema'
     | '/medios'
     | '/medios-propios'
     | '/prensa'
+    | '/reset-password'
     | '/academia/campus'
     | '/insights/$slug'
     | '/servicios/comunicacion-pr'
@@ -184,11 +206,13 @@ export interface FileRouteTypes {
     | '/academia'
     | '/agencia'
     | '/alianzas'
+    | '/auth'
     | '/contacto'
     | '/ecosistema'
     | '/medios'
     | '/medios-propios'
     | '/prensa'
+    | '/reset-password'
     | '/academia_/campus'
     | '/insights/$slug'
     | '/servicios/comunicacion-pr'
@@ -201,11 +225,13 @@ export interface RootRouteChildren {
   AcademiaRoute: typeof AcademiaRoute
   AgenciaRoute: typeof AgenciaRoute
   AlianzasRoute: typeof AlianzasRoute
+  AuthRoute: typeof AuthRoute
   ContactoRoute: typeof ContactoRoute
   EcosistemaRoute: typeof EcosistemaRoute
   MediosRoute: typeof MediosRoute
   MediosPropiosRoute: typeof MediosPropiosRoute
   PrensaRoute: typeof PrensaRoute
+  ResetPasswordRoute: typeof ResetPasswordRoute
   AcademiaCampusRoute: typeof AcademiaCampusRoute
   InsightsSlugRoute: typeof InsightsSlugRoute
   ServiciosComunicacionPrRoute: typeof ServiciosComunicacionPrRoute
@@ -243,6 +269,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AlianzasRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/auth': {
+      id: '/auth'
+      path: '/auth'
+      fullPath: '/auth'
+      preLoaderRoute: typeof AuthRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/contacto': {
       id: '/contacto'
       path: '/contacto'
@@ -276,6 +309,13 @@ declare module '@tanstack/react-router' {
       path: '/prensa'
       fullPath: '/prensa'
       preLoaderRoute: typeof PrensaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/reset-password': {
+      id: '/reset-password'
+      path: '/reset-password'
+      fullPath: '/reset-password'
+      preLoaderRoute: typeof ResetPasswordRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/academia_/campus': {
@@ -321,11 +361,13 @@ const rootRouteChildren: RootRouteChildren = {
   AcademiaRoute: AcademiaRoute,
   AgenciaRoute: AgenciaRoute,
   AlianzasRoute: AlianzasRoute,
+  AuthRoute: AuthRoute,
   ContactoRoute: ContactoRoute,
   EcosistemaRoute: EcosistemaRoute,
   MediosRoute: MediosRoute,
   MediosPropiosRoute: MediosPropiosRoute,
   PrensaRoute: PrensaRoute,
+  ResetPasswordRoute: ResetPasswordRoute,
   AcademiaCampusRoute: AcademiaCampusRoute,
   InsightsSlugRoute: InsightsSlugRoute,
   ServiciosComunicacionPrRoute: ServiciosComunicacionPrRoute,

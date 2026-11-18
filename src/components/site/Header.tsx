@@ -1,6 +1,7 @@
-import { useEffect, useState } from "react";
+import { useContext, useEffect, useState } from "react";
 import { Link, useLocation } from "@tanstack/react-router";
-import { Menu, X, Mail, ChevronDown } from "lucide-react";
+import { Menu, X, Mail, ChevronDown, UserRound, LogIn } from "lucide-react";
+import { AccountContext } from '@/lib/account-context';
 import fzLogo from "@/assets/fz-logo.png.asset.json";
 import { Button } from "@/components/ui/button";
 import { DropdownMenu, DropdownMenuTrigger, DropdownMenuContent, DropdownMenuItem, DropdownMenuSub, DropdownMenuSubTrigger, DropdownMenuSubContent, DropdownMenuPortal } from "@/components/ui/dropdown-menu";
@@ -44,6 +45,7 @@ const NAV: NavItem[] = [
 ];
 
 export function Header() {
+  const { signedIn } = useContext(AccountContext);
   const { pathname } = useLocation();
   const [scrolled, setScrolled] = useState(false);
   const [open, setOpen] = useState(false);
@@ -116,6 +118,9 @@ export function Header() {
             ))}
           </nav>
           <div className="flex items-center gap-2">
+            <Button asChild variant="ghost" size="icon" title={signedIn ? 'Mi cuenta' : 'Ingresar'} aria-label={signedIn ? 'Mi cuenta' : 'Ingresar'}>
+              <Link to="/auth">{signedIn ? <UserRound aria-hidden="true" /> : <LogIn aria-hidden="true" />}</Link>
+            </Button>
             <Button asChild className="hidden lg:inline-flex bg-gradient-gold text-primary-foreground rounded-sm shadow-gold hover:opacity-90">
               <Link to="/contacto"><Mail className="h-4 w-4" />Contactar Ahora</Link>
             </Button>

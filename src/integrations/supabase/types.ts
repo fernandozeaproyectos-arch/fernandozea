@@ -14,7 +14,53 @@ export type Database = {
   }
   public: {
     Tables: {
-      [_ in never]: never
+      academy_profiles: {
+        Row: {
+          created_at: string
+          full_name: string
+          preferred_name: string | null
+          user_id: string
+        }
+        Insert: {
+          created_at?: string
+          full_name: string
+          preferred_name?: string | null
+          user_id: string
+        }
+        Update: {
+          created_at?: string
+          full_name?: string
+          preferred_name?: string | null
+          user_id?: string
+        }
+        Relationships: []
+      }
+      academy_user_roles: {
+        Row: {
+          created_at: string
+          role: Database["public"]["Enums"]["academy_role"]
+          user_id: string
+        }
+        Insert: {
+          created_at?: string
+          role: Database["public"]["Enums"]["academy_role"]
+          user_id: string
+        }
+        Update: {
+          created_at?: string
+          role?: Database["public"]["Enums"]["academy_role"]
+          user_id?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "academy_user_roles_user_id_fkey"
+            columns: ["user_id"]
+            isOneToOne: false
+            referencedRelation: "academy_profiles"
+            referencedColumns: ["user_id"]
+          },
+        ]
+      }
     }
     Views: {
       [_ in never]: never
@@ -23,7 +69,7 @@ export type Database = {
       [_ in never]: never
     }
     Enums: {
-      [_ in never]: never
+      academy_role: "admin" | "instructor" | "student"
     }
     CompositeTypes: {
       [_ in never]: never
@@ -150,6 +196,8 @@ export type CompositeTypes<
 
 export const Constants = {
   public: {
-    Enums: {},
+    Enums: {
+      academy_role: ["admin", "instructor", "student"],
+    },
   },
 } as const
