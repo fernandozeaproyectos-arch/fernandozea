@@ -92,7 +92,10 @@ export async function handleCampus(request: Request, env: unknown): Promise<Resp
     .map((value) => value.trim())
     .find((value) => value.startsWith(`${cookieName}=`))
     ?.slice(cookieName.length + 1);
-  const session = tokenSchema.safeParse(cookie);
+  // Browser-managed account sessions work even when preview iframe cookies are blocked.
+  const authorization = request.headers.get("authorization");
+  const bearer = authorization?.startsWith("Bearer ") ? authorization.slice(7) : undefined;
+  const session = tokenSchema.safeParse(bearer ?? cookie);
   if (method === "GET" && !session.success) return reply(401, { error: "session" });
 
   const bindings = { ...process.env, ...(env as Record<string, unknown>) };

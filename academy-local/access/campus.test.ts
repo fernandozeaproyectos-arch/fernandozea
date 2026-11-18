@@ -124,3 +124,33 @@ test("logout requires the same origin and expires the session cookie", async () 
   expect(response.status).toBe(200);
   expect(response.headers.get("Set-Cookie")).toContain("Max-Age=0");
 });
+
+test("account bearer sessions authorize course reads without iframe cookies", async () => {
+  let reads = 0;
+  globalThis.fetch = mock(async (input: string, init: RequestInit) => {
+    const path = new URL(input).pathname;
+    if (path === "/auth/v1/user") {
+      expect(new Headers(init.headers).get("Authorization")).toBe(`Bearer ${token}`);
+      return Response.json({ id: "student" });
+    }
+    if (path === "/rest/v1/rpc/academy_can_access_program") return Response.json(true);
+    reads++;
+    return Response.json(course);
+  }) as unknown as typeof fetch;
+  const response = await handleCampus(new Request(`${origin}/api/campus/course`, {
+    headers: { Authorization: `Bearer ${token}` },
+  }), config);
+  expect(response.status).toBe(200);
+  expect(await response.json()).toEqual(course);
+  expect(reads).toBe(1);
+});
+
+test("invalid bearer sessions cannot use a cookie to bypass identity verification", async () => {
+  const fetchMock = mock(() => Promise.reject(new Error("unexpected fetch")));
+  globalThis.fetch = fetchMock as unknown as typeof fetch;
+  const response = await handleCampus(new Request(`${origin}/api/campus/course`, {
+    headers: { Authorization: "Bearer invalid", cookie: `academy_session=${token}` },
+  }), config);
+  expect(response.status).toBe(401);
+  expect(fetchMock).not.toHaveBeenCalled();
+});

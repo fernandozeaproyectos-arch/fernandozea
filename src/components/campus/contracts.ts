@@ -15,7 +15,17 @@ export async function submitAccess(
   if (!validCredentials(credentials)) return { status: "denied" };
   if (!signIn) return { status: "unavailable" };
   try {
-    return await signIn({ email: credentials.email.trim(), password: credentials.password });
+    let timer: ReturnType<typeof setTimeout> | undefined;
+    try {
+      return await Promise.race([
+        signIn({ email: credentials.email.trim(), password: credentials.password }),
+        new Promise<AccessResult>((resolve) => {
+          timer = setTimeout(() => resolve({ status: "unavailable" }), 12000);
+        }),
+      ]);
+    } finally {
+      clearTimeout(timer);
+    }
   } catch {
     // Do not expose provider errors, email existence, credentials or tokens.
     return { status: "unavailable" };

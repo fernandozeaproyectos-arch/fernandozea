@@ -30,7 +30,7 @@ export function AccessForm({ signIn, onAccepted, title = 'Acceso al campus', foo
     } else
       setMessage(
         result.status === "unavailable"
-          ? "El acceso todavía no está habilitado."
+          ? "No se pudo completar el ingreso. El servicio no responde o está temporalmente indisponible. Intenta de nuevo."
           : "No se pudo autorizar el acceso. Verifica tus datos o consulta a la academia.",
       );
   }

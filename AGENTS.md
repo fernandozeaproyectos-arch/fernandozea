@@ -21,3 +21,4 @@
 - Keep account authentication on the public /auth surface with one root session subscriber; read private profiles through authenticated server functions and keep course authorization separate from account sign-in.
 - Hosted account preparation applies only profile and role schema; later course migrations must reuse those tables rather than apply the complete offline foundation draft unchanged.
 - Validate campus login with only public auth configuration; require private storage and program configuration only for course reads, so unfinished course setup cannot block account authentication.
+- Reuse account authentication for campus browser sign-in and send its bearer on private reads; verify identity and enrollment server-side rather than relying on third-party preview cookies.

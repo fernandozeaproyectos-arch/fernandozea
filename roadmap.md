@@ -13,4 +13,5 @@
 - [x] Structure all 12 official classes, seven introduction/sheet units and four annexes locally; isolated reader navigation and 4 content/isolation tests passed, no public route or authentication.
 - [x] Prepare isolated email/password form, fail-closed server access and paid-student invitation request; 14 boundary tests, existing 20 SQL tests and 4 content tests passed, desktop/mobile checked without provider activation, real accounts or public routes.
 - [x] Add invitation-only Cloud sign-in, password activation/recovery and private profiles; verify desktop/mobile public states and account-rule tests without publishing or enabling course access.
-- [ ] Verify successful invitation activation, real sign-in, profile read and sign-out: blocked by zero hosted accounts and unavailable temporary-account minting; requires an invited account.
+- [ ] Verify invitation activation and password-based sign-in, profile read and sign-out: requires exercising the account's invitation/password flow; restored-session campus check does not verify these separate flows.
+- [x] Correct campus session loss and silent loading; real account now reaches an explicit course-unavailable response instead of returning silently to login; invalid credentials verified, no course activation or publishing.

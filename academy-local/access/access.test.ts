@@ -32,6 +32,22 @@ describe("offline campus boundary", () => {
     const result = await submitAccess({ email: request.email, password: "  exact  " }, async c => { actual = c.password; throw new Error("secret provider detail"); });
     expect(actual).toBe("  exact  "); expect(result).toEqual({ status: "unavailable" });
   });
+  test("a nonresponding sign-in stops waiting after twelve seconds", async () => {
+    const original = globalThis.setTimeout;
+    let delay: number | undefined;
+    globalThis.setTimeout = ((callback: () => void, milliseconds?: number) => {
+      delay = milliseconds;
+      queueMicrotask(callback);
+      return 0;
+    }) as unknown as typeof setTimeout;
+    try {
+      const result = await submitAccess({ email: request.email, password: "test-only" }, () => new Promise(() => {}));
+      expect(delay).toBe(12000);
+      expect(result).toEqual({ status: "unavailable" });
+    } finally {
+      globalThis.setTimeout = original;
+    }
+  });
   test("unconfigured server denies content", async () => {
     await expect(loadAuthorizedCourse("test-only", "test-program")).rejects.toBeInstanceOf(AccessDenied);
   });
