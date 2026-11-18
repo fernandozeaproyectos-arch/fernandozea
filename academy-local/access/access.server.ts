@@ -1,6 +1,5 @@
-// NOT mounted or imported by the app. Future use belongs inside a server handler.
-// This orchestrator is not JWT validation: the future adapter MUST provide that.
-import type { Course } from "../course/types";
+// The campus handler supplies the provider and user-scoped database adapters.
+import type { Course } from "../../src/components/campus/types";
 
 type RpcResult = { data: unknown; error: unknown };
 export type VerifiedClient = {

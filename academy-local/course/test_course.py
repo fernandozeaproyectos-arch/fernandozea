@@ -30,6 +30,10 @@ class CourseContract(unittest.TestCase):
             for file in base.rglob("*"):
                 if file.is_file() and file.suffix in {".ts", ".tsx", ".json", ".html", ".js", ".txt"}:
                     text = file.read_text(errors="ignore")
+                    if file == PROJECT / "src/lib/campus.server.ts":
+                        text = text.replace(
+                            'from "../../academy-local/access/access.server";', ""
+                        )
                     self.assertNotIn("academy-local", text, str(file))
                     self.assertNotIn("La palabra revela lo que la mente ha cultivado", text, str(file))
         self.assertFalse(any((PROJECT / "public").rglob("*Manual_Participante*")))

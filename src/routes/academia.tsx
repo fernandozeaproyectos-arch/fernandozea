@@ -1,4 +1,4 @@
-import { createFileRoute } from "@tanstack/react-router";
+import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowDown, MessageSquare, BriefcaseBusiness, Mic2, UserRound, MapPin, Video, BookOpen, PencilLine, MessagesSquare } from "lucide-react";
 import { PageShell, SectionLabel } from "@/components/site/PageShell";
 import { WhatsAppButton } from "@/components/site/WhatsAppButton";
@@ -62,8 +62,7 @@ function Academia() {
             <h1 className="font-display text-4xl sm:text-5xl lg:text-6xl leading-tight">Academia<br />Fernando Zea</h1>
             <p className="mt-6 font-display text-xl sm:text-2xl text-gold">Pensar. Cuestionar. Comunicar.</p>
             <p className="mt-6 max-w-xl text-base sm:text-lg text-foreground leading-relaxed">Formación práctica en oratoria, pensamiento crítico, comunicación efectiva y seguridad para expresarte ante diferentes audiencias.</p>
-            {/* This action group can host student access in a later authorized phase. */}
-            <div data-track-location="academia-portada" className="mt-8 flex flex-wrap items-center gap-4"><InformationButton /></div>
+            <div data-track-location="academia-portada" className="mt-8 flex flex-wrap items-center gap-4"><InformationButton /><Button asChild variant="outline"><Link to="/academia/campus">Ingresar al campus</Link></Button></div>
             <Button asChild variant="ghost" className="mt-8 h-auto px-0 text-muted-foreground hover:bg-transparent hover:text-foreground">
               <a href="#metodo">El Método Fernando Zea<ArrowDown className="h-4 w-4" /></a>
             </Button>
