@@ -131,7 +131,8 @@ function RootComponent() {
   const [signedIn, setSignedIn] = useState(false);
   useEffect(() => {
     if (passwordLinkType(window.location.hash) && window.location.pathname !== '/auth' && window.location.pathname !== '/reset-password') {
-      void router.navigate({ to: '/auth', hash: window.location.hash.slice(1), replace: true });
+      window.location.replace(`/auth${window.location.hash}`);
+      return;
     }
     void supabase.auth.getUser().then(({ data }) => setSignedIn(!!data.user)).catch(() => setSignedIn(false));
     const { data } = supabase.auth.onAuthStateChange((event) => {
@@ -141,7 +142,9 @@ function RootComponent() {
       if (event === 'SIGNED_OUT') queryClient.clear();
       else void queryClient.invalidateQueries();
     });
-    return () => data.subscription.unsubscribe();
+    return () => {
+      data.subscription.unsubscribe();
+    };
   }, [queryClient, router]);
 
   return (
