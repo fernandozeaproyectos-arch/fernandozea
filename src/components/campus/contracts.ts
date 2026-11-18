@@ -1,4 +1,4 @@
-// Offline contracts only. No provider, credentials, storage or account creation.
+// The contract carries form input, never provider tokens or persisted credentials.
 export type Credentials = { email: string; password: string };
 export type AccessResult = { status: "accepted" | "denied" | "unavailable" };
 export type SignIn = (credentials: Credentials) => Promise<AccessResult>;
@@ -8,7 +8,10 @@ export function validCredentials({ email, password }: Credentials): boolean {
   return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.trim()) && password.length > 0;
 }
 
-export async function submitAccess(credentials: Credentials, signIn?: SignIn): Promise<AccessResult> {
+export async function submitAccess(
+  credentials: Credentials,
+  signIn?: SignIn,
+): Promise<AccessResult> {
   if (!validCredentials(credentials)) return { status: "denied" };
   if (!signIn) return { status: "unavailable" };
   try {

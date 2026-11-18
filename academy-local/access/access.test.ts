@@ -1,7 +1,7 @@
 import { describe, expect, test } from "bun:test";
-import { submitAccess } from "./contracts";
+import { submitAccess } from "../../src/components/campus/contracts";
 import { AccessDenied, loadAuthorizedCourse, preparePaidInvitation, type ServerDependencies } from "./access.server";
-import type { Course } from "../course/types";
+import type { Course } from "../../src/components/campus/types";
 
 // Unit-test doubles, never real auth or a browser session; SQL is tested separately.
 const course: Course = { title: "Test only", sourceSha256: "", sourcePageCount: 0, units: [] };

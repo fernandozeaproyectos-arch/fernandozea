@@ -18,6 +18,7 @@ import { Route as EcosistemaRouteImport } from './routes/ecosistema'
 import { Route as MediosRouteImport } from './routes/medios'
 import { Route as MediosPropiosRouteImport } from './routes/medios-propios'
 import { Route as PrensaRouteImport } from './routes/prensa'
+import { Route as AcademiaCampusRouteImport } from './routes/academia_.campus'
 import { Route as InsightsIndexRouteImport } from './routes/insights.index'
 import { Route as InsightsSlugRouteImport } from './routes/insights.$slug'
 import { Route as ServiciosComunicacionPrRouteImport } from './routes/servicios.comunicacion-pr'
@@ -68,6 +69,11 @@ const PrensaRoute = PrensaRouteImport.update({
   path: '/prensa',
   getParentRoute: () => rootRouteImport,
 } as any)
+const AcademiaCampusRoute = AcademiaCampusRouteImport.update({
+  id: '/academia_/campus',
+  path: '/academia/campus',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const InsightsIndexRoute = InsightsIndexRouteImport.update({
   id: '/insights/',
   path: '/insights/',
@@ -100,6 +106,7 @@ export interface FileRoutesByFullPath {
   '/medios': typeof MediosRoute
   '/medios-propios': typeof MediosPropiosRoute
   '/prensa': typeof PrensaRoute
+  '/academia/campus': typeof AcademiaCampusRoute
   '/insights/$slug': typeof InsightsSlugRoute
   '/servicios/comunicacion-pr': typeof ServiciosComunicacionPrRoute
   '/servicios/marketing-digital': typeof ServiciosMarketingDigitalRoute
@@ -115,6 +122,7 @@ export interface FileRoutesByTo {
   '/medios': typeof MediosRoute
   '/medios-propios': typeof MediosPropiosRoute
   '/prensa': typeof PrensaRoute
+  '/academia/campus': typeof AcademiaCampusRoute
   '/insights/$slug': typeof InsightsSlugRoute
   '/servicios/comunicacion-pr': typeof ServiciosComunicacionPrRoute
   '/servicios/marketing-digital': typeof ServiciosMarketingDigitalRoute
@@ -131,6 +139,7 @@ export interface FileRoutesById {
   '/medios': typeof MediosRoute
   '/medios-propios': typeof MediosPropiosRoute
   '/prensa': typeof PrensaRoute
+  '/academia_/campus': typeof AcademiaCampusRoute
   '/insights/$slug': typeof InsightsSlugRoute
   '/servicios/comunicacion-pr': typeof ServiciosComunicacionPrRoute
   '/servicios/marketing-digital': typeof ServiciosMarketingDigitalRoute
@@ -148,6 +157,7 @@ export interface FileRouteTypes {
     | '/medios'
     | '/medios-propios'
     | '/prensa'
+    | '/academia/campus'
     | '/insights/$slug'
     | '/servicios/comunicacion-pr'
     | '/servicios/marketing-digital'
@@ -163,6 +173,7 @@ export interface FileRouteTypes {
     | '/medios'
     | '/medios-propios'
     | '/prensa'
+    | '/academia/campus'
     | '/insights/$slug'
     | '/servicios/comunicacion-pr'
     | '/servicios/marketing-digital'
@@ -178,6 +189,7 @@ export interface FileRouteTypes {
     | '/medios'
     | '/medios-propios'
     | '/prensa'
+    | '/academia_/campus'
     | '/insights/$slug'
     | '/servicios/comunicacion-pr'
     | '/servicios/marketing-digital'
@@ -194,6 +206,7 @@ export interface RootRouteChildren {
   MediosRoute: typeof MediosRoute
   MediosPropiosRoute: typeof MediosPropiosRoute
   PrensaRoute: typeof PrensaRoute
+  AcademiaCampusRoute: typeof AcademiaCampusRoute
   InsightsSlugRoute: typeof InsightsSlugRoute
   ServiciosComunicacionPrRoute: typeof ServiciosComunicacionPrRoute
   ServiciosMarketingDigitalRoute: typeof ServiciosMarketingDigitalRoute
@@ -265,6 +278,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof PrensaRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/academia_/campus': {
+      id: '/academia_/campus'
+      path: '/academia/campus'
+      fullPath: '/academia/campus'
+      preLoaderRoute: typeof AcademiaCampusRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/insights/': {
       id: '/insights/'
       path: '/insights'
@@ -306,6 +326,7 @@ const rootRouteChildren: RootRouteChildren = {
   MediosRoute: MediosRoute,
   MediosPropiosRoute: MediosPropiosRoute,
   PrensaRoute: PrensaRoute,
+  AcademiaCampusRoute: AcademiaCampusRoute,
   InsightsSlugRoute: InsightsSlugRoute,
   ServiciosComunicacionPrRoute: ServiciosComunicacionPrRoute,
   ServiciosMarketingDigitalRoute: ServiciosMarketingDigitalRoute,
