@@ -1,3 +1,4 @@
+import { Link } from "@tanstack/react-router";
 import { useAnswers } from "./Stage";
 import { practiceRequest } from "@/lib/campus-practice-client";
 import type { PracticeAttempt } from "@/lib/campus-practice";
@@ -17,17 +18,20 @@ export function CourseReader({
   course,
   onLogout,
   participantName,
+  preview = false,
   accountId,
 }: {
   course: Course;
   participantName?: string;
   accountId: string;
+  preview?: boolean;
   onLogout?: () => void;
 }) {
   const [selected, setSelected] = useState(0);
   const storageKey = `campus-respuestas:${accountId}:${course.sourceSha256}`;
-  const { answers: savedAnswers, saveAnswer, saving } = useAnswers(accountId);
+  const { answers: savedAnswers, saveAnswer, saving } = useAnswers(accountId, !preview);
   const [drafts, setAnswers] = useState<Record<string, string>>(() => {
+    if (preview) return {};
     try {
       const saved: unknown = JSON.parse(sessionStorage.getItem(storageKey) ?? "{}");
       if (!saved || typeof saved !== "object" || Array.isArray(saved)) return {};
@@ -45,7 +49,7 @@ export function CourseReader({
   const [practiceInProgress, setPracticeInProgress] = useState(false);
   const [completed, setCompleted] = useState<number[]>([]);
   useEffect(() => {
-    if (!course.unlockedLessons?.length) return;
+    if (preview || !course.unlockedLessons?.length) return;
     let active = true;
     void practiceRequest<PracticeAttempt[]>()
       .then((attempts) => {
@@ -59,7 +63,7 @@ export function CourseReader({
     return () => {
       active = false;
     };
-  }, [course.unlockedLessons]);
+  }, [course.unlockedLessons, preview]);
 
   function completeLesson(lesson: number) {
     setCompleted((current) => (current.includes(lesson) ? current : [...current, lesson]));
@@ -92,6 +96,7 @@ export function CourseReader({
   function answer(unitId: string, key: string, value: string) {
     const next = { ...drafts, [key]: value };
     setAnswers(next);
+    if (preview) return;
     const field = key.startsWith(`${unitId}:`) ? key.slice(unitId.length + 1) : key;
     saveAnswer(unitId, `${version}${field}`, value);
     try {
@@ -104,7 +109,7 @@ export function CourseReader({
 
   function endSession() {
     try {
-      sessionStorage.removeItem(storageKey);
+      if (!preview) sessionStorage.removeItem(storageKey);
     } catch {
       // Storage can be disabled in the browser.
     } finally {
@@ -160,6 +165,17 @@ export function CourseReader({
   }
   return (
     <div className="min-h-screen bg-background text-foreground print:hidden">
+      {preview && (
+        <div className="sticky top-0 z-30 flex flex-wrap items-center justify-between gap-3 border-b border-border bg-card px-6 py-3">
+          <p className="text-sm">
+            <strong>Vista de estudiante</strong> · Simulación con acceso completo. Los cambios de
+            esta vista son temporales.
+          </p>
+          <Button asChild size="sm">
+            <Link to="/academia/admin">Volver al panel administrativo</Link>
+          </Button>
+        </div>
+      )}
       <header className="flex flex-wrap items-center justify-between gap-4 border-b border-border px-6 py-6 lg:px-10">
         <div className="flex items-center gap-4">
           <img
@@ -341,6 +357,7 @@ export function CourseReader({
               <PracticeStudio
                 key={unit.sessionNumber}
                 lesson={unit.sessionNumber}
+                preview={preview}
                 onDraftChange={setPracticeInProgress}
                 onSubmitted={completeLesson}
               />
@@ -384,15 +401,17 @@ export function CourseReader({
                   className="mb-4 text-xs text-slate-300"
                   role={saving === "error" || storageFailed ? "alert" : "status"}
                 >
-                  {saving === "saving"
-                    ? "Guardando respuesta…"
-                    : saving === "saved"
-                      ? "Respuesta guardada en tu cuenta."
-                      : saving === "error"
-                        ? storageFailed
-                          ? "No se pudo guardar la respuesta."
-                          : "La respuesta quedó como borrador en esta pestaña."
-                        : "Las respuestas se guardan en tu cuenta."}
+                  {preview
+                    ? "Respuesta de prueba · solo en esta vista."
+                    : saving === "saving"
+                      ? "Guardando respuesta…"
+                      : saving === "saved"
+                        ? "Respuesta guardada en tu cuenta."
+                        : saving === "error"
+                          ? storageFailed
+                            ? "No se pudo guardar la respuesta."
+                            : "La respuesta quedó como borrador en esta pestaña."
+                          : "Las respuestas se guardan en tu cuenta."}
                 </p>
               )}
               <div className="flex items-center justify-between gap-3">

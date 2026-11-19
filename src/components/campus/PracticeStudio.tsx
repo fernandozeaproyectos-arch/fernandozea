@@ -25,10 +25,12 @@ function clock(seconds: number) {
 
 export function PracticeStudio({
   lesson,
+  preview = false,
   onDraftChange,
   onSubmitted,
 }: {
   lesson: number;
+  preview?: boolean;
   onDraftChange: (locked: boolean) => void;
   onSubmitted: (lesson: number) => void;
 }) {
@@ -42,7 +44,7 @@ export function PracticeStudio({
   const [ready, setReady] = useState(false);
   const [message, setMessage] = useState("");
   const [seconds, setSeconds] = useState(0);
-  const preview = useRef<HTMLVideoElement>(null);
+  const videoPreview = useRef<HTMLVideoElement>(null);
   const media = useRef<MediaStream>(null);
   const recorder = useRef<MediaRecorder>(null);
   const mounted = useRef(false);
@@ -64,6 +66,7 @@ export function PracticeStudio({
   }, [hasDraft, onDraftChange]);
 
   useEffect(() => {
+    if (preview) return;
     mounted.current = true;
     void practiceRequest<PracticeAttempt[]>(undefined, lesson)
       .then((attempts) => {
@@ -84,7 +87,7 @@ export function PracticeStudio({
       }
       media.current?.getTracks().forEach((track) => track.stop());
     };
-  }, [lesson]);
+  }, [lesson, preview]);
 
   useEffect(
     () => () => {
@@ -104,6 +107,19 @@ export function PracticeStudio({
   }, [recording]);
 
   async function reveal() {
+    if (preview) {
+      setQuestion({
+        id: "preview",
+        category,
+        difficulty,
+        prompt:
+          category === "certamen"
+            ? "¿Qué idea te gustaría que el jurado recordara de ti?"
+            : "¿Cómo explicarías una idea difícil en un minuto?",
+      });
+      setSeconds(0);
+      return;
+    }
     setBusy(true);
     setMessage("");
     try {
@@ -129,6 +145,7 @@ export function PracticeStudio({
   }
 
   async function start() {
+    if (preview) return;
     const mimeType =
       typeof MediaRecorder !== "undefined"
         ? mimeCandidates.find((mime) => MediaRecorder.isTypeSupported(mime))
@@ -155,9 +172,9 @@ export function PracticeStudio({
       ) {
         throw new Error("Se necesitan cámara y micrófono activos.");
       }
-      if (preview.current) {
-        preview.current.srcObject = stream;
-        void preview.current.play().catch(() => {});
+      if (videoPreview.current) {
+        videoPreview.current.srcObject = stream;
+        void videoPreview.current.play().catch(() => {});
       }
       const capture = new MediaRecorder(stream, {
         mimeType,
@@ -203,7 +220,7 @@ export function PracticeStudio({
   }
 
   async function submit() {
-    if (!question || !clip) return;
+    if (preview || !question || !clip) return;
     setBusy(true);
     setMessage("");
     try {
@@ -302,7 +319,7 @@ export function PracticeStudio({
           </fieldset>
           <Button
             className="bg-cyan-200 text-slate-950 hover:bg-cyan-100"
-            disabled={busy || !ready}
+            disabled={busy || (!preview && !ready)}
             onClick={() => void reveal()}
           >
             <Sparkles /> Revelar pregunta <ArrowRight />
@@ -343,7 +360,7 @@ export function PracticeStudio({
             />
           )}
           <video
-            ref={preview}
+            ref={videoPreview}
             hidden={!recording}
             muted
             playsInline
@@ -392,7 +409,7 @@ export function PracticeStudio({
             ) : (
               <>
                 <Button
-                  disabled={busy}
+                  disabled={busy || preview}
                   className="bg-cyan-200 text-slate-950 hover:bg-cyan-100"
                   onClick={() => void start()}
                 >
@@ -403,23 +420,24 @@ export function PracticeStudio({
                   disabled={busy}
                   className="bg-slate-900 text-white"
                   onClick={() => {
-                    setHistory((current) =>
-                      current.some(({ id }) => id === question.id)
-                        ? current
-                        : [
-                            {
-                              ...question,
-                              lesson,
-                              submitted_at: null,
-                              duration_seconds: null,
-                              scores: null,
-                              feedback: null,
-                              full_name: "",
-                              student_id: "",
-                            },
-                            ...current,
-                          ],
-                    );
+                    if (!preview)
+                      setHistory((current) =>
+                        current.some(({ id }) => id === question.id)
+                          ? current
+                          : [
+                              {
+                                ...question,
+                                lesson,
+                                submitted_at: null,
+                                duration_seconds: null,
+                                scores: null,
+                                feedback: null,
+                                full_name: "",
+                                student_id: "",
+                              },
+                              ...current,
+                            ],
+                      );
                     setQuestion(undefined);
                   }}
                 >
@@ -428,7 +446,12 @@ export function PracticeStudio({
               </>
             )}
           </div>
-          {!recording && !clip && (
+          {preview && (
+            <p className="text-sm text-slate-300">
+              Pregunta de ejemplo. La cámara y las entregas están desactivadas en esta vista.
+            </p>
+          )}
+          {!preview && !recording && !clip && (
             <p className="text-sm text-slate-300">
               Tu instructor tendrá acceso a la grabación que entregues. El límite de grabación es de
               tres minutos.

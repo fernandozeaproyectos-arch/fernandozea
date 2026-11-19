@@ -91,9 +91,11 @@ function Admin() {
           height={900}
           className="h-16 w-auto object-contain"
         />
-        <Link to="/academia/campus" className="text-sm underline">
-          Volver al campus
-        </Link>
+        <Button asChild variant="outline">
+          <Link to="/academia/campus" search={{ preview: true }}>
+            Ver como estudiante
+          </Link>
+        </Button>
         <h1 className="font-display text-3xl sm:text-4xl">Administración del campus</h1>
       </header>
       <nav aria-label="Administración" className="flex flex-wrap gap-3 border-b border-border pb-4">

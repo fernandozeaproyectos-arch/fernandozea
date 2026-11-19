@@ -305,3 +305,61 @@ test("the admin panel distinguishes an unset program from missing database migra
   expect(noMigration.status).toBe(503);
   expect(await noMigration.json()).toEqual({ error: "campus-migrations" });
 });
+
+test("student preview denies a non-admin before reading private course material", async () => {
+  const upstream = mock(async (input: string) => {
+    expect(new URL(input).pathname).toBe("/rest/v1/rpc/academy_is_admin");
+    return Response.json(false);
+  });
+  globalThis.fetch = upstream as unknown as typeof fetch;
+  const response = await handleCampus(
+    new Request(`${origin}/api/campus/course?view=student-preview`, {
+      headers: { Authorization: `Bearer ${token}` },
+    }),
+    config,
+  );
+  expect(response.status).toBe(403);
+  expect(upstream).toHaveBeenCalledTimes(1);
+});
+
+test("admin student preview loads all classes without requiring an enrollment or issuing writes", async () => {
+  const paths: string[] = [];
+  globalThis.fetch = mock(async (input: string, init: RequestInit) => {
+    const path = new URL(input).pathname;
+    paths.push(path);
+    if (path.endsWith("/academy_is_admin")) {
+      expect(new Headers(init.headers).get("authorization")).toBe(`Bearer ${token}`);
+      return Response.json(true);
+    }
+    if (path.endsWith("/academy_read_question_edits")) return Response.json([]);
+    return Response.json({
+      ...course,
+      units: [
+        ...course.units,
+        {
+          id: "clase-12",
+          kind: "session",
+          sessionNumber: 12,
+          title: "Clase 12",
+          sourcePages: [],
+          blocks: [],
+        },
+      ],
+    });
+  }) as unknown as typeof fetch;
+  const response = await handleCampus(
+    new Request(`${origin}/api/campus/course?view=student-preview`, {
+      headers: { Authorization: `Bearer ${token}` },
+    }),
+    config,
+  );
+  expect(response.status).toBe(200);
+  const preview = await response.json();
+  expect(preview.unlockedLessons).toHaveLength(12);
+  expect(preview.units.map(({ id }: { id: string }) => id)).toContain("clase-12");
+  expect(paths).toEqual([
+    "/rest/v1/rpc/academy_is_admin",
+    `/storage/v1/object/authenticated/academy-private/${program}.json`,
+    "/rest/v1/rpc/academy_read_question_edits",
+  ]);
+});

@@ -10,7 +10,7 @@ type Answers = Record<string, string>;
 const PREFERRED = "intro-2:b2"; // "¿Cómo te gusta que te llamen?"
 
 // Loads and saves the signed-in participant's own answers; RLS limits rows to that account.
-export function useAnswers(accountId?: string) {
+export function useAnswers(accountId?: string, enabled = true) {
   const [answers, setAnswers] = useState<Answers>({});
   const [profileName, setProfileName] = useState("");
   const [saving, setSaving] = useState<"idle" | "saving" | "saved" | "error">("idle");
@@ -18,6 +18,7 @@ export function useAnswers(accountId?: string) {
   const timers = useRef<Record<string, ReturnType<typeof setTimeout>>>({});
 
   useEffect(() => {
+    if (!enabled) return;
     let active = true;
     void (async () => {
       const { data } = await supabase.auth.getUser();
@@ -42,29 +43,27 @@ export function useAnswers(accountId?: string) {
     return () => {
       active = false;
     };
-  }, [accountId]);
+  }, [accountId, enabled]);
 
   const saveAnswer = useCallback(
     (unitId: string, key: string, value: string) => {
       const id = `${unitId}:${key}`;
       setAnswers((current) => ({ ...current, [id]: value }));
-      if (!userId) return;
+      if (!enabled || !userId) return;
       clearTimeout(timers.current[id]);
       setSaving("saving");
       timers.current[id] = setTimeout(async () => {
-        const { error } = await supabase
-          .from("academy_answers")
-          .upsert({
-            user_id: userId,
-            unit_id: unitId,
-            field_key: key,
-            value: value.slice(0, 5000),
-            updated_at: new Date().toISOString(),
-          });
+        const { error } = await supabase.from("academy_answers").upsert({
+          user_id: userId,
+          unit_id: unitId,
+          field_key: key,
+          value: value.slice(0, 5000),
+          updated_at: new Date().toISOString(),
+        });
         setSaving(error ? "error" : "saved");
       }, 700);
     },
-    [userId],
+    [enabled, userId],
   );
 
   const name = firstName(answers[PREFERRED]) || profileName;

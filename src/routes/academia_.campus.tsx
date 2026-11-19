@@ -10,6 +10,8 @@ import { Button } from "@/components/ui/button";
 import { supabase } from "@/integrations/supabase/client";
 
 export const Route = createFileRoute("/academia_/campus")({
+  validateSearch: (search): { preview?: boolean } =>
+    search.preview === true ? { preview: true } : {},
   head: () => ({
     meta: [
       { title: "Campus | Academia Fernando Zea" },
@@ -55,6 +57,11 @@ type CampusState =
   | { status: "ready"; course: Course; accountId: string };
 
 function Campus() {
+  const { preview } = Route.useSearch();
+  return <CampusMode key={preview ? "preview" : "student"} preview={preview === true} />;
+}
+
+function CampusMode({ preview }: { preview: boolean }) {
   const [state, setState] = useState<CampusState>({ status: "loading" });
   const [attempt, setAttempt] = useState(0);
   const [participantName, setParticipantName] = useState("");
@@ -76,11 +83,14 @@ function Campus() {
             setState({ status: attempt > 0 ? "session-lost" : "signed-out" });
           return;
         }
-        const response = await fetch("/api/campus/course", {
-          cache: "no-store",
-          headers: { Authorization: `Bearer ${data.session.access_token}` },
-          signal: AbortSignal.any([controller.signal, AbortSignal.timeout(12000)]),
-        });
+        const response = await fetch(
+          preview ? "/api/campus/course?view=student-preview" : "/api/campus/course",
+          {
+            cache: "no-store",
+            headers: { Authorization: `Bearer ${data.session.access_token}` },
+            signal: AbortSignal.any([controller.signal, AbortSignal.timeout(12000)]),
+          },
+        );
         if (response.ok) {
           const course: Course = await response.json();
           if (controller.signal.aborted) return;
@@ -115,7 +125,7 @@ function Campus() {
     }
     void loadCourse();
     return () => controller.abort();
-  }, [attempt, readAccount]);
+  }, [attempt, preview, readAccount]);
 
   useEffect(() => {
     function restore(event: PageTransitionEvent) {
@@ -167,6 +177,7 @@ function Campus() {
         course={state.course}
         accountId={state.accountId}
         participantName={participantName}
+        preview={preview}
         onLogout={() => void logout()}
       />
     );
@@ -176,8 +187,9 @@ function Campus() {
     loading: "Comprobando tu acceso…",
     "session-lost":
       "No se pudo mantener tu sesión. Vuelve a iniciar sesión; si el problema continúa, consulta a la academia.",
-    denied:
-      "Tu cuenta aún no tiene una inscripción vigente. Si acabas de registrarte, confirma tu correo y espera a que la academia apruebe tu solicitud.",
+    denied: preview
+      ? "La vista de estudiante para revisión requiere una cuenta con el rol de administrador."
+      : "Tu cuenta aún no tiene una inscripción vigente. Si acabas de registrarte, confirma tu correo y espera a que la academia apruebe tu solicitud.",
     unavailable:
       "No se pudo cargar el curso. El servicio o la configuración del campus no están disponibles en este momento.",
     "logout-failed": "No se pudo cerrar la sesión. Intenta de nuevo.",
@@ -194,7 +206,12 @@ function Campus() {
           </Button>
         )}
         {state.status === "unavailable" && <Button onClick={reloadCourse}>Reintentar</Button>}
-        {state.status === "denied" && (
+        {preview && (
+          <Button asChild variant="outline">
+            <Link to="/academia/admin">Volver al panel administrativo</Link>
+          </Button>
+        )}
+        {state.status === "denied" && !preview && (
           <>
             <Button onClick={reloadCourse}>Revisar mi acceso</Button>
             <Button asChild variant="outline">

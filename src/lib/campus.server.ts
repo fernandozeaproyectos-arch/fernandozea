@@ -368,10 +368,22 @@ export async function handleCampus(request: Request, env: unknown): Promise<Resp
         },
       });
     }
-    const course = await loadAuthorizedCourse(session.data, programId, deps);
-    const grants = await rpc("academy_my_lessons", { target_program: programId });
-    if (!grants.ok) return adminRpcError(grants);
-    const unlockedLessons = z.array(z.number().int().min(1).max(12)).parse(await grants.json());
+    const studentPreview = url.searchParams.get("view") === "student-preview";
+    if (studentPreview) {
+      const permission = await rpc("academy_is_admin", {});
+      if (!permission.ok) return adminRpcError(permission);
+      if ((await permission.json()) !== true) return reply(403, { error: "access" });
+    }
+
+    const course = studentPreview
+      ? await deps.readCourse(programId)
+      : await loadAuthorizedCourse(session.data, programId, deps);
+    let unlockedLessons = Array.from({ length: 12 }, (_, index) => index + 1);
+    if (!studentPreview) {
+      const grants = await rpc("academy_my_lessons", { target_program: programId });
+      if (!grants.ok) return adminRpcError(grants);
+      unlockedLessons = z.array(z.number().int().min(1).max(12)).parse(await grants.json());
+    }
     const units = course.units.filter(
       (unit) =>
         unit.kind === "introduction" ||
