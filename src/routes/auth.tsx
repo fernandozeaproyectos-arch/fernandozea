@@ -124,6 +124,18 @@ export function AccountAccess({ recovery = false }: { recovery?: boolean }) {
       </form> : <>
         <p className="break-words text-muted-foreground">{identity?.email}</p>
         <p>{account.isPending ? 'Cargando perfil…' : account.data?.profile?.preferred_name || account.data?.profile?.full_name || 'No se pudo cargar tu perfil.'}</p>
+        {!account.isPending && (
+          <p className="text-sm text-muted-foreground">
+            {account.data?.isAdmin === true
+              ? 'Rol de la Academia: Administrador'
+              : account.data?.isAdmin === false
+                ? 'Esta cuenta no tiene el rol de administrador de la Academia.'
+                : 'No se pudo verificar tu rol en la Academia.'}
+          </p>
+        )}
+        {account.data?.isAdmin === true && (
+          <Button asChild><Link to="/academia/admin">Abrir panel administrativo</Link></Button>
+        )}
         <Button variant="outline" disabled={busy} onClick={() => void logout()}><LogOut aria-hidden="true" />Cerrar sesión</Button>
       </>}
       <p role="status" className="text-sm text-muted-foreground">{message}</p>
