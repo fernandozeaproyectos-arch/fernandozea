@@ -223,7 +223,8 @@ test("admin access decisions use the caller token and configured program, withou
 
 test("enrollment does not grant access to the instructor PDF", async () => {
   const upstream = mock(async (input: string) => {
-    if (new URL(input).pathname === "/auth/v1/user") return Response.json({ id: "b72db7d5-cba0-4043-b6ba-5f90899817c4" });
+    if (new URL(input).pathname === "/auth/v1/user")
+      return Response.json({ id: "b72db7d5-cba0-4043-b6ba-5f90899817c4" });
     expect(new URL(input).pathname).toBe("/rest/v1/academy_user_roles");
     return Response.json([{ role: "student" }]);
   });
@@ -363,4 +364,25 @@ test("admin student preview loads all classes without requiring an enrollment or
     `/storage/v1/object/authenticated/academy-private/${program}.json`,
     "/rest/v1/rpc/academy_read_question_edits",
   ]);
+});
+
+test("admin answer review calls the applicant-scoped RPC with the current token", async () => {
+  const student = "903d14a8-2fff-44a4-aac4-50ddca5da86d";
+  const request = new Request(`${origin}/api/campus/admin?view=answers&student=${student}`, {
+    headers: { Authorization: `Bearer ${token}` },
+  });
+  const rows = [{ unit_id: "perfil-participante", field_key: "edad", value: "22" }];
+  globalThis.fetch = mock(async (input: string, init: RequestInit) => {
+    expect(new URL(input).pathname).toBe("/rest/v1/rpc/academy_admin_answers");
+    expect(new Headers(init.headers).get("authorization")).toBe(`Bearer ${token}`);
+    expect(JSON.parse(String(init.body))).toEqual({
+      target_program: program,
+      target_user: student,
+    });
+    return Response.json(rows);
+  }) as unknown as typeof fetch;
+  const response = await handleCampus(request, config);
+  expect(response.status).toBe(200);
+  expect(response.headers.get("Cache-Control")).toBe("private, no-store");
+  expect(await response.json()).toEqual(rows);
 });

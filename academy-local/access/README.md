@@ -6,7 +6,7 @@
 
 ## Activar en Lovable Cloud
 
-1. Aplica mediante el flujo de despliegue las migraciones registradas en `drizzle/migrations` hasta `0004_academy_practice.sql`. El borrador histórico de `database/academy/drafts` se mantiene fuera de este flujo.
+1. Aplica mediante el flujo de despliegue las migraciones registradas en `drizzle/migrations` hasta `0005_academy_admin_answers.sql`. El borrador histórico de `database/academy/drafts` se mantiene fuera de este flujo.
 2. En el Supabase del sitio, habilita el alta por correo y contraseña, la confirmación obligatoria de correo y el envío de mensajes de Auth. Autoriza como URL de retorno el origen del sitio seguido de `/academia/campus`. Configura los límites de registro y envío de Supabase para el volumen previsto.
 3. En el SQL Editor del Supabase conectado a Lovable, ejecuta [la asignación de administrador para Fernando](../../database/academy/grant-fernando-admin.sql) y comprueba que devuelva `contacto@fernandozea.com` con el rol `admin`. El script exige una cuenta única con correo confirmado y perfil existente. Después inicia sesión y abre `/academia/admin` para gestionar las solicitudes. El registro público se limita a crear el perfil y la solicitud. Los permisos se asignan mediante el flujo de aprobación.
 4. Habilita el programa del curso en `academy_programs`. En el bucket **privado** `academy-private`, guarda el JSON de la participante como `<UUID del programa>.json` y el PDF del instructor como `<UUID del programa>-instructor.pdf`. Para regenerar el JSON ejecuta `python3 academy-local/course/extract_revised.py <manual-participante.pdf> <salida.json>`. El campus muestra las secciones autorizadas y la API no entrega el archivo PDF a las alumnas. Las personalizaciones de preguntas quedan asociadas a la versión del manual.
@@ -26,6 +26,7 @@ Antes de abrir el curso, registra una cuenta de prueba y comprueba que recibe el
 
 ## Operación del curso
 
+- En **Alumnas → Ver ficha y respuestas**, el administrador puede consultar la ficha y las respuestas escritas. Las alumnas pueden editar su ficha desde **Mi ficha** en el campus.
 - Después de aprobar una inscripción, abre **Alumnas → Gestionar clases**. Selecciona la clase pagada o el curso completo y guarda el acceso. El pago se comprueba fuera de la plataforma. Una inscripción aprobada abre la introducción. Las clases requieren selección explícita y los anexos complementarios se habilitan con el curso completo.
 - En cada clase, la participante elige categoría y dificultad en **Práctica oral**. El sistema entrega una pregunta no vista de esa combinación. Mantiene el historial de preguntas reveladas, incluso si se interrumpe la sesión. Puede retomar una pregunta pendiente o entregar un nuevo ejercicio con otra pregunta.
 - En **Evaluación**, abre el video privado, califica los cinco criterios del manual de 1 a 5 y deja retroalimentación. El gráfico compara el promedio de la última entrega calificada de cada clase. La alumna puede consultar su retroalimentación dentro de la práctica.

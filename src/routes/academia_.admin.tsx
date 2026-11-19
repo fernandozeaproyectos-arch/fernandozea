@@ -1,3 +1,10 @@
+import {
+  participantFields,
+  participantProfileUnit,
+  previousProfileLabel,
+  readParticipantProfile,
+  type SavedAnswer,
+} from "@/lib/academy-profile";
 import fzLogo from "@/assets/fz-logo.png.asset.json";
 import { ManualReader } from "@/components/campus/ManualReader";
 import { ClassAccess, InstructorStudio } from "@/components/campus/InstructorStudio";
@@ -18,9 +25,15 @@ export const Route = createFileRoute("/academia_/admin")({
   head: () => ({
     meta: [
       { title: "Administración del campus | Academia Fernando Zea" },
-      { name: "description", content: "Administración privada de alumnas, clases y materiales de Academia Fernando Zea." },
+      {
+        name: "description",
+        content: "Administración privada de alumnas, clases y materiales de Academia Fernando Zea.",
+      },
       { property: "og:title", content: "Administración del campus | Academia Fernando Zea" },
-      { property: "og:description", content: "Panel privado de administración de Academia Fernando Zea." },
+      {
+        property: "og:description",
+        content: "Panel privado de administración de Academia Fernando Zea.",
+      },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },
       { name: "robots", content: "noindex, nofollow" },
@@ -39,10 +52,13 @@ async function adminRequest<T>(
   view: string,
   signal?: AbortSignal,
   mutation?: AdminMutation,
+  studentId?: string,
 ): Promise<T> {
   const { data, error } = await supabase.auth.getSession();
   if (error || !data.session) throw new Error("Inicia sesión con tu cuenta de administrador.");
-  const response = await fetch(`/api/campus/admin?view=${view}`, {
+  const query = new URLSearchParams({ view });
+  if (studentId) query.set("student", studentId);
+  const response = await fetch(`/api/campus/admin?${query}`, {
     method: mutation ? "POST" : "GET",
     cache: "no-store",
     headers: {
@@ -177,6 +193,7 @@ function Applicants() {
   const { data, error, refresh } = useAdminData<Applicant[]>("applicants");
   const [filter, setFilter] = useState("all");
   const [manageAccess, setManageAccess] = useState("");
+  const [reviewStudent, setReviewStudent] = useState("");
   const [pending, setPending] = useState("");
   const [notice, setNotice] = useState("");
   const [failure, setFailure] = useState("");
@@ -252,6 +269,15 @@ function Applicants() {
             </p>
           </div>
           <div className="flex flex-wrap gap-2">
+            <Button
+              variant="outline"
+              aria-expanded={reviewStudent === applicant.id}
+              onClick={() => setReviewStudent(reviewStudent === applicant.id ? "" : applicant.id)}
+            >
+              {reviewStudent === applicant.id
+                ? "Cerrar ficha y respuestas"
+                : "Ver ficha y respuestas"}
+            </Button>
             {applicant.status !== "active" && (
               <Button
                 disabled={!!pending || !applicant.confirmed}
@@ -289,11 +315,133 @@ function Applicants() {
               </Button>
             )}
           </div>
+          {reviewStudent === applicant.id && <ApplicantResponses applicant={applicant} />}
           {manageAccess === applicant.id && applicant.status !== "pending" && (
             <ClassAccess student={applicant.id} />
           )}
         </article>
       ))}
+    </section>
+  );
+}
+
+function ApplicantResponses({ applicant }: { applicant: Applicant }) {
+  const [rows, setRows] = useState<SavedAnswer[]>();
+  const [catalog, setCatalog] = useState<QuestionCatalog>();
+  const [error, setError] = useState("");
+  const [attempt, setAttempt] = useState(0);
+
+  useEffect(() => {
+    const controller = new AbortController();
+    void adminRequest<SavedAnswer[]>("answers", controller.signal, undefined, applicant.id)
+      .then((result) => {
+        if (!controller.signal.aborted) setRows(result);
+      })
+      .catch((reason: unknown) => {
+        if (!controller.signal.aborted)
+          setError(
+            reason instanceof Error ? reason.message : "No se pudieron cargar las respuestas.",
+          );
+      });
+    void adminRequest<QuestionCatalog>("questions", controller.signal)
+      .then((result) => {
+        if (!controller.signal.aborted) setCatalog(result);
+      })
+      .catch(() => {});
+    return () => controller.abort();
+  }, [applicant.id, attempt]);
+
+  const stored = Object.fromEntries(
+    (rows ?? []).map((row) => [`${row.unit_id}:${row.field_key}`, row.value]),
+  );
+  const profile = readParticipantProfile(
+    stored,
+    applicant.full_name === "Participante" ? "" : applicant.full_name,
+  );
+  const keys = new Map<string, string>();
+  if (catalog) {
+    for (const question of [...catalog.units.flatMap((unit) => unit.questions), ...catalog.edits]) {
+      const prefix = `${question.unit_id}:`;
+      const field = question.field_key.startsWith(prefix)
+        ? question.field_key.slice(prefix.length)
+        : question.field_key;
+      keys.set(`${prefix}${catalog.source.slice(0, 16)}:${field}`, question.label);
+      if (
+        catalog.source === "c683b51a4c9fd9657af67757e836b507606817ecafbb27e52008ed081e1774e2" &&
+        /^\d+$/.test(field)
+      ) {
+        keys.set(`${prefix}b${field}`, question.label);
+      }
+    }
+  }
+  const written = (rows ?? []).filter((row) => row.unit_id !== participantProfileUnit);
+  const sections = [...new Set(written.map((row) => row.unit_id))];
+
+  return (
+    <section
+      aria-label={`Ficha y respuestas de ${applicant.full_name}`}
+      className="w-full space-y-5 border-t border-border pt-5"
+    >
+      {error && (
+        <div className="space-y-2">
+          <p role="alert">{error}</p>
+          <Button
+            size="sm"
+            variant="outline"
+            onClick={() => {
+              setError("");
+              setAttempt((current) => current + 1);
+            }}
+          >
+            Reintentar
+          </Button>
+        </div>
+      )}
+      {!rows && !error && <p role="status">Cargando ficha y respuestas…</p>}
+      {rows && (
+        <>
+          <div className="space-y-3">
+            <h4 className="font-semibold">Ficha de participante</h4>
+            <dl className="grid gap-3 text-sm sm:grid-cols-2">
+              {participantFields
+                .filter(({ key }) => profile[key])
+                .map(({ key, label }) => (
+                  <div key={key} className="min-w-0 rounded-lg border border-border p-3">
+                    <dt className="text-muted-foreground">{label}</dt>
+                    <dd className="mt-1 break-words whitespace-pre-wrap">{profile[key]}</dd>
+                  </div>
+                ))}
+            </dl>
+          </div>
+          <div className="space-y-3">
+            <h4 className="font-semibold">Respuestas escritas</h4>
+            {written.length === 0 && (
+              <p className="text-sm text-muted-foreground">Todavía no hay respuestas guardadas.</p>
+            )}
+            {sections.map((id) => (
+              <details key={id} className="space-y-3 rounded-lg border border-border p-3">
+                <summary className="cursor-pointer text-sm font-medium">
+                  {catalog?.units.find((unit) => unit.id === id)?.title ?? id}
+                </summary>
+                <dl className="space-y-3 text-sm">
+                  {written
+                    .filter((row) => row.unit_id === id)
+                    .map(({ field_key, value }) => (
+                      <div key={field_key} className="min-w-0 border-t border-border pt-2">
+                        <dt className="text-muted-foreground">
+                          {keys.get(`${id}:${field_key}`) ??
+                            previousProfileLabel(id, field_key) ??
+                            `Respuesta (${field_key})`}
+                        </dt>
+                        <dd className="mt-1 break-words whitespace-pre-wrap">{value}</dd>
+                      </div>
+                    ))}
+                </dl>
+              </details>
+            ))}
+          </div>
+        </>
+      )}
     </section>
   );
 }

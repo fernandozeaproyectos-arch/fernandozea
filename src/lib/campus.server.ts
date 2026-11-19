@@ -233,6 +233,16 @@ export async function handleCampus(request: Request, env: unknown): Promise<Resp
         : undefined;
     if (mutation && !mutation.success) return reply(400, { error: "input" });
 
+    if (admin && method === "GET" && url.searchParams.get("view") === "answers") {
+      const student = z.string().uuid().safeParse(url.searchParams.get("student"));
+      if (!student.success) return reply(400, { error: "student" });
+      const answers = await rpc("academy_admin_answers", {
+        target_program: programId,
+        target_user: student.data,
+      });
+      return answers.ok ? reply(200, await answers.json()) : adminRpcError(answers);
+    }
+
     if (admin && method === "GET" && url.searchParams.get("view") !== "questions") {
       const applicants = await rpc("academy_admin_applicants", { target_program: programId });
       if (!applicants.ok) return adminRpcError(applicants);
@@ -352,11 +362,18 @@ export async function handleCampus(request: Request, env: unknown): Promise<Resp
       });
       if (!identity.ok) return reply(401, { error: "session" });
       const user = z.object({ id: z.string().uuid() }).parse(await identity.json());
-      const roleResponse = await upstream(`/rest/v1/academy_user_roles?user_id=eq.${user.id}&select=role`, publicKey, {
-        headers: { Authorization: `Bearer ${session.data}` },
-      });
+      const roleResponse = await upstream(
+        `/rest/v1/academy_user_roles?user_id=eq.${user.id}&select=role`,
+        publicKey,
+        {
+          headers: { Authorization: `Bearer ${session.data}` },
+        },
+      );
       if (!roleResponse.ok) return reply(503, { error: "unavailable" });
-      const roles = z.array(z.object({ role: z.string() })).parse(await roleResponse.json()).map((row) => row.role);
+      const roles = z
+        .array(z.object({ role: z.string() }))
+        .parse(await roleResponse.json())
+        .map((row) => row.role);
       let enrolled = false;
       if (kind === "participant") {
         const access = await rpc("academy_can_access_program", { target_program: programId });
@@ -365,22 +382,42 @@ export async function handleCampus(request: Request, env: unknown): Promise<Resp
       }
       if (!canReadManual(kind, user.id, roles, enrolled)) return reply(403, { error: "access" });
       const key = serviceKey.data;
-      const privateHeaders: Record<string, string> = key.startsWith("sb_") ? {} : { Authorization: `Bearer ${key}` };
+      const privateHeaders: Record<string, string> = key.startsWith("sb_")
+        ? {}
+        : { Authorization: `Bearer ${key}` };
       const base = `/storage/v1/object/authenticated/academy-private/${programId}-manual-${kind}`;
       const manifestResponse = await upstream(`${base}.json`, key, { headers: privateHeaders });
       if (!manifestResponse.ok) return reply(503, { error: "manual-unavailable" });
-      const manifest = z.object({ pages: z.array(z.object({
-        offset: z.number().int().nonnegative(), size: z.number().int().positive(),
-        width: z.number().int().positive(), height: z.number().int().positive(),
-      })).min(1) }).parse(await manifestResponse.json());
+      const manifest = z
+        .object({
+          pages: z
+            .array(
+              z.object({
+                offset: z.number().int().nonnegative(),
+                size: z.number().int().positive(),
+                width: z.number().int().positive(),
+                height: z.number().int().positive(),
+              }),
+            )
+            .min(1),
+        })
+        .parse(await manifestResponse.json());
       const rawPage = url.searchParams.get("page");
       if (rawPage === null) return reply(200, { pageCount: manifest.pages.length });
       const page = Number(rawPage);
-      if (!/^\d+$/.test(rawPage) || !Number.isInteger(page) || page < 1 || page > manifest.pages.length)
+      if (
+        !/^\d+$/.test(rawPage) ||
+        !Number.isInteger(page) ||
+        page < 1 ||
+        page > manifest.pages.length
+      )
         return reply(400, { error: "page" });
       const entry = manifest.pages[page - 1];
       const image = await upstream(`${base}.tar`, key, {
-        headers: { ...privateHeaders, Range: `bytes=${entry.offset}-${entry.offset + entry.size - 1}` },
+        headers: {
+          ...privateHeaders,
+          Range: `bytes=${entry.offset}-${entry.offset + entry.size - 1}`,
+        },
       });
       // Fail closed if storage ignores Range; never return the archive or original PDF.
       if (image.status !== 206) return reply(503, { error: "manual-range" });

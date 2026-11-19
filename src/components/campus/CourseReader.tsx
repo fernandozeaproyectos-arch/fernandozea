@@ -1,3 +1,5 @@
+import { ParticipantProfile } from "./ParticipantProfile";
+import { readParticipantProfile } from "@/lib/academy-profile";
 import { Link } from "@tanstack/react-router";
 import { useAnswers } from "./Stage";
 import { ManualReader } from "./ManualReader";
@@ -49,6 +51,8 @@ export function CourseReader({
   });
   const [storageFailed, setStorageFailed] = useState(false);
   const [showIndex, setShowIndex] = useState(false);
+  const [showProfile, setShowProfile] = useState(false);
+  const [savedProfileName, setSavedProfileName] = useState<string>();
   const [practiceInProgress, setPracticeInProgress] = useState(false);
   const [completed, setCompleted] = useState<number[]>([]);
   useEffect(() => {
@@ -94,7 +98,13 @@ export function CourseReader({
     }),
   );
   const answers = { ...restored, ...drafts };
-  const displayName = answers[preferredNameField]?.trim() || participantName;
+  const profile = readParticipantProfile(savedAnswers);
+  const displayName =
+    savedProfileName ||
+    profile["nombre-preferido"]?.trim() ||
+    profile.nombre?.trim() ||
+    answers[preferredNameField]?.trim() ||
+    participantName;
 
   function answer(unitId: string, key: string, value: string) {
     const next = { ...drafts, [key]: value };
@@ -210,6 +220,14 @@ export function CourseReader({
           <Button
             variant="outline"
             disabled={practiceInProgress}
+            aria-expanded={showProfile}
+            onClick={() => setShowProfile(!showProfile)}
+          >
+            {showProfile ? "Cerrar mi ficha" : "Mi ficha"}
+          </Button>
+          <Button
+            variant="outline"
+            disabled={practiceInProgress}
             aria-expanded={showIndex}
             aria-controls="course-index"
             onClick={() => setShowIndex(!showIndex)}
@@ -228,6 +246,9 @@ export function CourseReader({
           )}
         </div>
       </header>
+      {showProfile && (
+        <ParticipantProfile accountId={accountId} preview={preview} onSaved={setSavedProfileName} />
+      )}
       {studentManual && (
         <div className="mx-auto max-w-6xl px-4 py-5 sm:px-8">
           <ManualReader kind="participant" />
