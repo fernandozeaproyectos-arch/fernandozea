@@ -106,14 +106,16 @@ export async function handleCampus(request: Request, env: unknown): Promise<Resp
     return reply(401, { error: "session" });
 
   const bindings = { ...process.env, ...(env as Record<string, unknown>) };
+  const configuredUrl = bindings.SUPABASE_URL ?? bindings.ACADEMY_SUPABASE_URL;
   const config = configSchema.safeParse({
-    ACADEMY_SUPABASE_URL: bindings.SUPABASE_URL ?? bindings.ACADEMY_SUPABASE_URL,
+    ACADEMY_SUPABASE_URL:
+      typeof configuredUrl === "string" ? configuredUrl.trim().replace(/\/+$/, "") : configuredUrl,
     ACADEMY_SUPABASE_PUBLIC_KEY:
       bindings.SUPABASE_PUBLISHABLE_KEY ??
       bindings.SUPABASE_ANON_KEY ??
       bindings.ACADEMY_SUPABASE_PUBLIC_KEY,
   });
-  if (!config.success) return reply(503, { error: "unavailable" });
+  if (!config.success) return reply(503, { error: "campus-auth-config" });
 
   const settings = config.data;
   const upstream = (path: string, key: string, init: RequestInit = {}) =>
@@ -153,8 +155,9 @@ export async function handleCampus(request: Request, env: unknown): Promise<Resp
       );
     }
 
-    const program = z.string().uuid().safeParse(bindings.ACADEMY_PROGRAM_ID);
-    if (!program.success || !session.success) return reply(503, { error: "unavailable" });
+    if (!session.success) return reply(401, { error: "session" });
+    const program = z.string().trim().uuid().safeParse(bindings.ACADEMY_PROGRAM_ID);
+    if (!program.success) return reply(503, { error: "campus-program-config" });
     const programId = program.data;
     const rpc = (name: string, args: Record<string, unknown>, token = session.data) =>
       upstream(`/rest/v1/rpc/${name}`, publicKey, {
@@ -391,7 +394,11 @@ export async function handleCampus(request: Request, env: unknown): Promise<Resp
   }
 }
 
-function adminRpcError(response: Response) {
+async function adminRpcError(response: Response) {
+  const details: { code?: string } | null = await response.json().catch(() => null);
+  if (details?.code === "PGRST202" || details?.code === "42P01" || details?.code === "42883") {
+    return reply(503, { error: "campus-migrations" });
+  }
   if (response.status === 401) return reply(401, { error: "session" });
   if (response.status === 403) return reply(403, { error: "access" });
   if (response.status === 400) return reply(400, { error: "decision" });

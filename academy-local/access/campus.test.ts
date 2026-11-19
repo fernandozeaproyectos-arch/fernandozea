@@ -285,3 +285,23 @@ test("course response does not include material or question edits for other clas
   expect(body.units.map(({ id }: { id: string }) => id)).toEqual(["intro", "clase-01"]);
   expect(body.questionEdits).toEqual(edits.slice(0, 1));
 });
+
+test("the admin panel distinguishes an unset program from missing database migrations", async () => {
+  const request = new Request(`${origin}/api/campus/admin`, {
+    headers: { Authorization: `Bearer ${token}` },
+  });
+  const noProgram = await handleCampus(request, { ...config, ACADEMY_PROGRAM_ID: "" });
+  expect(noProgram.status).toBe(503);
+  expect(await noProgram.json()).toEqual({ error: "campus-program-config" });
+
+  globalThis.fetch = mock(async (input: string) => {
+    expect(new URL(input).pathname).toBe("/rest/v1/rpc/academy_admin_applicants");
+    return Response.json({ code: "PGRST202", message: "upstream details" }, { status: 404 });
+  }) as unknown as typeof fetch;
+  const noMigration = await handleCampus(request, {
+    ...config,
+    SUPABASE_URL: config.SUPABASE_URL + "/",
+  });
+  expect(noMigration.status).toBe(503);
+  expect(await noMigration.json()).toEqual({ error: "campus-migrations" });
+});

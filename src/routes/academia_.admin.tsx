@@ -55,8 +55,27 @@ async function adminRequest<T>(
     throw new Error(
       "No se pudo guardar el cambio. Revisa los datos y el estado de la inscripción.",
     );
-  if (!response.ok)
-    throw new Error("El servicio de administración no está disponible. Intenta nuevamente.");
+  if (!response.ok) {
+    const details: { error?: string } | null = await response.json().catch(() => null);
+    if (details?.error === "campus-program-config") {
+      throw new Error(
+        "Falta configurar ACADEMY_PROGRAM_ID con el UUID del programa del campus en el servidor. Código ADM-PROGRAMA.",
+      );
+    }
+    if (details?.error === "campus-migrations") {
+      throw new Error(
+        "Faltan funciones de administración en Supabase. Revisa que se hayan aplicado las migraciones del campus. Código ADM-MIGRACIÓN.",
+      );
+    }
+    if (details?.error === "campus-auth-config") {
+      throw new Error(
+        "El servidor del campus necesita la URL y la clave pública de Supabase. Código ADM-CONEXIÓN.",
+      );
+    }
+    throw new Error(
+      "El servicio de administración no está disponible. Intenta nuevamente. Código ADM-SERVICIO.",
+    );
+  }
   return response.json() as Promise<T>;
 }
 
