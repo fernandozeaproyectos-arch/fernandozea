@@ -68,7 +68,7 @@ function Home() {
       </h1>
 
       {/* HERO */}
-      <section data-motion-hero className="relative bg-gradient-hero grain overflow-hidden -mt-24 pt-24">
+      <section data-motion-hero data-motion-pointer className="relative bg-gradient-hero grain overflow-hidden -mt-24 pt-24">
         <div className="absolute inset-0 pointer-events-none z-10">
           <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,transparent_30%,oklch(0.08_0_0)_90%)]" />
         </div>
@@ -79,6 +79,7 @@ function Home() {
           <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,transparent_30%,oklch(0.08_0_0)_90%)]" />
         </div>
 
+        <div data-motion-atmosphere aria-hidden="true" />
         <div className="container-px mx-auto max-w-7xl pt-16 lg:pt-20 pb-20 lg:pb-28 relative z-20">
           <div className="grid lg:grid-cols-[1.05fr_1fr] gap-10 lg:gap-16 items-center">
             <div data-motion-sequence className="max-w-2xl order-2 lg:order-1 min-w-0">
@@ -87,7 +88,7 @@ function Home() {
               <p className="font-display text-2xl text-foreground mb-3">Fernando Zea</p>
               <h2 className="font-display text-4xl sm:text-5xl lg:text-6xl leading-[1.05] tracking-tight">
                 Estratega en Comunicación,<br />
-                PR &amp; <span data-motion-emphasis className="text-gold">Marketing Digital</span>
+                PR &amp; <span data-motion-emphasis data-motion-gold-type className="text-gold">Marketing Digital</span>
               </h2>
               <p className="mt-6 text-base lg:text-lg text-muted-foreground max-w-xl leading-relaxed">
                 Relaciones públicas, posicionamiento en medios, manejo de crisis, desarrollo web,
@@ -95,7 +96,7 @@ function Home() {
                 Estados Unidos y Latinoamérica.
               </p>
               <div className="mt-8 flex flex-wrap gap-4">
-                <Link data-motion-border to="/contacto" className="inline-flex items-center gap-2 bg-gradient-gold text-primary-foreground px-7 py-4 rounded-sm font-medium shadow-gold hover:opacity-90 transition">
+                <Link data-motion-border data-motion-sweep to="/contacto" className="inline-flex items-center gap-2 bg-gradient-gold text-primary-foreground px-7 py-4 rounded-sm font-medium shadow-gold hover:opacity-90 transition">
                   <Mail className="h-4 w-4" /> Habla con nosotros
                 </Link>
                 <WhatsAppButton asunto="mi proyecto" />
@@ -147,6 +148,8 @@ function Home() {
               <Link
                 key={p.t}
                 to={p.to}
+                data-motion-pointer
+                data-motion-card
                 className="bg-card border border-border p-6 rounded-md hover:border-gold/40 hover:-translate-y-1 transition-all group"
               >
                 <p.icon className="h-7 w-7 text-foreground mb-3" />
@@ -187,6 +190,8 @@ function Home() {
                     aria-label={`Visitar ${m.name}`}
                     data-motion-link
                     data-motion-lift
+                    data-motion-pointer
+                    data-motion-card
                     className="min-w-0 overflow-hidden bg-background border border-border rounded-lg shadow-elevated hover:border-gold/50 focus-visible:outline-2 focus-visible:outline-ring focus-visible:outline-offset-4 transition-colors group"
                   >
                     <div className="flex items-center gap-3 border-b border-border bg-secondary px-4 py-3">
@@ -196,7 +201,7 @@ function Home() {
                       <span className="min-w-0 flex-1 truncate text-center text-xs text-muted-foreground">{m.name}</span>
                       <Globe className="h-3 w-3 shrink-0 text-muted-foreground" />
                     </div>
-                    <div className="relative aspect-[3.6/1]">
+                    <div data-motion-media className="relative aspect-[3.6/1] overflow-hidden">
                       <img
                         src={m.logo}
                         alt={`Logotipo de ${m.name}`}
@@ -237,7 +242,7 @@ function Home() {
       <section className="py-24 lg:py-32 bg-card/30 border-y border-border">
         <div className="container-px mx-auto max-w-7xl">
           <div className="grid lg:grid-cols-[1fr_1.35fr] gap-10 lg:gap-16 items-center">
-            <div className="relative aspect-[3/4] max-w-sm mx-auto lg:max-w-none w-full overflow-hidden">
+            <div data-motion-scene className="relative aspect-[3/4] max-w-sm mx-auto lg:max-w-none w-full overflow-hidden">
               <img src={fzPortraitAbout.url} alt="Fernando Zea" className="absolute inset-0 w-full h-full object-cover" style={{ maskImage: "radial-gradient(ellipse 60% 62% at 50% 42%, black 45%, transparent 100%)", WebkitMaskImage: "radial-gradient(ellipse 60% 62% at 50% 42%, black 45%, transparent 100%)" }} loading="lazy" />
             </div>
             <div>
@@ -314,7 +319,7 @@ function Home() {
                 Ver más <ArrowRight className="h-4 w-4" />
               </Link>
             </div>
-            <div className="order-1 lg:order-2 relative aspect-[3/4] max-w-sm mx-auto lg:max-w-none w-full rounded-md overflow-hidden border border-border shadow-elevated bg-gradient-to-br from-card to-background">
+            <div data-motion-scene className="order-1 lg:order-2 relative aspect-[3/4] max-w-sm mx-auto lg:max-w-none w-full rounded-md overflow-hidden border border-border shadow-elevated bg-gradient-to-br from-card to-background">
               <img src={imgManejoCrisis.url} alt="Manejo de crisis y contención mediática" className="absolute inset-0 w-full h-full object-cover" loading="lazy" />
               <div className="absolute inset-0 bg-gradient-to-t from-background via-background/20 to-transparent" />
             </div>
@@ -326,7 +331,7 @@ function Home() {
       <section className="py-24 lg:py-32 bg-card/30 border-y border-border">
         <div className="container-px mx-auto max-w-7xl">
           <div className="grid lg:grid-cols-[1fr_1.35fr] gap-10 lg:gap-16 items-center">
-            <div className="relative aspect-[3/4] max-w-sm mx-auto lg:max-w-none w-full rounded-md overflow-hidden border border-border shadow-elevated bg-gradient-to-br from-card to-background">
+            <div data-motion-scene className="relative aspect-[3/4] max-w-sm mx-auto lg:max-w-none w-full rounded-md overflow-hidden border border-border shadow-elevated bg-gradient-to-br from-card to-background">
               <img src={imgWebDigital.url} alt="Marketing digital y desarrollo web" className="absolute inset-0 w-full h-full object-cover" loading="lazy" />
               <div className="absolute inset-0 bg-gradient-to-t from-background via-background/20 to-transparent" />
             </div>
@@ -362,7 +367,7 @@ function Home() {
                 Ver más <ArrowRight className="h-4 w-4" />
               </Link>
             </div>
-            <div className="order-1 lg:order-2 relative aspect-[3/4] max-w-sm mx-auto lg:max-w-none w-full rounded-md overflow-hidden border border-border shadow-elevated bg-gradient-to-br from-card to-background">
+            <div data-motion-scene className="order-1 lg:order-2 relative aspect-[3/4] max-w-sm mx-auto lg:max-w-none w-full rounded-md overflow-hidden border border-border shadow-elevated bg-gradient-to-br from-card to-background">
               <img src={imgIAAplicada.url} alt="Inteligencia artificial aplicada al marketing" className="absolute inset-0 w-full h-full object-cover" loading="lazy" />
               <div className="absolute inset-0 bg-gradient-to-t from-background via-background/20 to-transparent" />
             </div>
@@ -378,13 +383,13 @@ function Home() {
       {/* CTA */}
       <section className="pb-24 lg:pb-32">
         <div className="container-px mx-auto max-w-7xl">
-          <div className="bg-card border border-border p-8 lg:p-12 rounded-md flex flex-col lg:flex-row items-start lg:items-center gap-6">
+          <div data-motion-pointer data-motion-card className="bg-card border border-border p-8 lg:p-12 rounded-md flex flex-col lg:flex-row items-start lg:items-center gap-6">
             <div className="flex-1">
               <h3 className="font-display text-2xl lg:text-3xl">¿Tienes un reto de comunicación o marketing?</h3>
               <p className="text-muted-foreground mt-2">Respondemos en máximo 24 horas hábiles.</p>
             </div>
             <div className="flex flex-wrap gap-3">
-              <Link to="/contacto" className="bg-gradient-gold text-primary-foreground px-7 py-4 rounded-sm font-medium shadow-gold inline-flex items-center gap-2">
+              <Link data-motion-border data-motion-sweep to="/contacto" className="bg-gradient-gold text-primary-foreground px-7 py-4 rounded-sm font-medium shadow-gold inline-flex items-center gap-2">
                 <Mail className="h-4 w-4" /> Contactar ahora
               </Link>
               <WhatsAppButton asunto="mi proyecto" />

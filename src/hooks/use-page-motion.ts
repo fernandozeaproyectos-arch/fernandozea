@@ -13,12 +13,55 @@ export function usePageMotion() {
     const elements = new Set<HTMLElement>();
     let observer: IntersectionObserver | undefined;
     let mutations: MutationObserver | undefined;
+    const pointer = window.matchMedia("(hover: hover) and (pointer: fine)");
+    let tracked: HTMLElement | null = null;
+    let frame = 0;
+    let clientX = 0;
+    let clientY = 0;
+
+    const clearPointer = () => {
+      if (frame) window.cancelAnimationFrame(frame);
+      frame = 0;
+      if (!tracked) return;
+      delete tracked.dataset.motionTracking;
+      for (const property of ["--motion-x", "--motion-y", "--motion-pitch", "--motion-yaw"]) {
+        tracked.style.removeProperty(property);
+      }
+      tracked = null;
+    };
+    const trackPointer = (event: PointerEvent) => {
+      if (!pointer.matches || preference.matches || event.pointerType === "touch") return;
+      const target =
+        event.target instanceof Element
+          ? event.target.closest<HTMLElement>("[data-motion-pointer]")
+          : null;
+      if (target !== tracked) clearPointer();
+      if (!target || !main.contains(target)) return;
+      tracked = target;
+      clientX = event.clientX;
+      clientY = event.clientY;
+      if (frame) return;
+      frame = window.requestAnimationFrame(() => {
+        frame = 0;
+        if (!tracked) return;
+        const box = tracked.getBoundingClientRect();
+        if (!box.width || !box.height) return;
+        const x = Math.max(0, Math.min(1, (clientX - box.left) / box.width));
+        const y = Math.max(0, Math.min(1, (clientY - box.top) / box.height));
+        tracked.style.setProperty("--motion-x", `${x * 100}%`);
+        tracked.style.setProperty("--motion-y", `${y * 100}%`);
+        tracked.style.setProperty("--motion-pitch", `${(0.5 - y) * 7}deg`);
+        tracked.style.setProperty("--motion-yaw", `${(x - 0.5) * 8}deg`);
+        tracked.dataset.motionTracking = "true";
+      });
+    };
 
     const reveal = (element: HTMLElement) => {
       element.dataset.motionState = "visible";
       observer?.unobserve(element);
     };
     const reset = () => {
+      clearPointer();
       observer?.disconnect();
       mutations?.disconnect();
       elements.forEach((element) => {
@@ -94,10 +137,16 @@ export function usePageMotion() {
     initialize();
     preference.addEventListener("change", initialize);
     main.addEventListener("focusin", onFocus);
+    main.addEventListener("pointermove", trackPointer, { passive: true });
+    main.addEventListener("pointerleave", clearPointer);
+    pointer.addEventListener("change", clearPointer);
     return () => {
       reset();
       preference.removeEventListener("change", initialize);
       main.removeEventListener("focusin", onFocus);
+      main.removeEventListener("pointermove", trackPointer);
+      main.removeEventListener("pointerleave", clearPointer);
+      pointer.removeEventListener("change", clearPointer);
     };
   }, [pathname]);
 

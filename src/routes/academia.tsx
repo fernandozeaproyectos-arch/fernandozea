@@ -96,14 +96,15 @@ function InformationButton() {
 function Academia() {
   return (
     <PageShell>
-      <section data-motion-hero className="relative isolate overflow-hidden border-b border-border">
+      <section data-motion-hero data-motion-pointer className="relative isolate overflow-hidden border-b border-border">
         <img src={portrait.url} alt="Fernando Zea" width={1024} height={1536} fetchPriority="high" className="absolute inset-0 -z-20 h-full w-full object-cover object-top opacity-40 lg:object-contain lg:object-right lg:opacity-70" />
         <div className="absolute inset-0 -z-10 bg-background/55 lg:bg-background/35" />
-        <div className="container-px mx-auto max-w-7xl py-16 lg:py-24">
+        <div data-motion-atmosphere aria-hidden="true" />
+        <div className="container-px relative z-10 mx-auto max-w-7xl py-16 lg:py-24">
           <div data-motion-sequence className="max-w-2xl">
             <SectionLabel>Academia Fernando Zea</SectionLabel>
             <h1 className="font-display text-4xl sm:text-5xl lg:text-6xl leading-tight">{COURSE_NAME}</h1>
-            <p className="mt-6 font-display text-xl sm:text-2xl text-gold"><span data-motion-emphasis>Pensar. Cuestionar. Comunicar.</span></p>
+            <p className="mt-6 font-display text-xl sm:text-2xl text-gold"><span data-motion-emphasis data-motion-gold-type>Pensar. Cuestionar. Comunicar.</span></p>
             <p className="mt-6 max-w-xl text-base sm:text-lg text-foreground leading-relaxed">Aprende a hablar en público con el Método Fernando Zea. Practica cómo organizar tus ideas, usar la voz y el lenguaje corporal, responder preguntas improvisadas y comunicarte con seguridad ante distintas audiencias.</p>
             <div data-track-location="academia-portada" className="mt-8 flex flex-wrap items-center gap-4"><InformationButton /><Button asChild variant="outline"><Link data-motion-border to="/academia/campus">Ingresar al campus</Link></Button><Button asChild variant="ghost"><Link to="/academia/registro">Solicitar acceso</Link></Button></div>
             <Button asChild variant="ghost" className="mt-8 h-auto px-0 text-muted-foreground hover:bg-transparent hover:text-foreground">

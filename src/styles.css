@@ -286,3 +286,127 @@
   .campus-slide { animation: campus-slide-in 0.35s ease-out; }
 }
 @keyframes campus-slide-in { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+
+@keyframes heroLightPass {
+  from { opacity: 0; transform: translate3d(-9%, 7%, 0) scale(0.9); }
+  34% { opacity: 0.95; }
+  to { opacity: 0.58; transform: translate3d(11%, -5%, 0) scale(1.15); }
+}
+
+@keyframes goldTypePass {
+  from { background-position: 125% 50%; }
+  to { background-position: -20% 50%; }
+}
+
+@keyframes buttonLightPass {
+  from { transform: translateX(-150%) skewX(-22deg); }
+  to { transform: translateX(480%) skewX(-22deg); }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  [data-motion-ready] [data-motion-atmosphere] {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    overflow: hidden;
+    pointer-events: none;
+  }
+
+  [data-motion-ready] [data-motion-atmosphere]::before {
+    content: "";
+    position: absolute;
+    inset: -18%;
+    background:
+      radial-gradient(ellipse at 72% 44%, oklch(0.8 0.10 79 / 0.38), transparent 36%),
+      radial-gradient(ellipse at 26% 80%, oklch(0.49 0.13 249 / 0.32), transparent 44%);
+    animation: heroLightPass 4.4s var(--motion-ease) both;
+  }
+
+  [data-motion-ready] [data-motion-gold-type] {
+    background: linear-gradient(105deg, var(--gold) 24%, oklch(0.98 0.05 92) 49%, var(--gold) 73%);
+    background-size: 240% 100%;
+    background-clip: text;
+    color: transparent;
+    animation:
+      headlineResolve 700ms var(--motion-ease) 300ms both,
+      goldTypePass 2.8s var(--motion-ease) 650ms both;
+  }
+
+  [data-motion-ready] [data-motion-sweep] {
+    overflow: hidden;
+  }
+
+  [data-motion-ready] [data-motion-sweep]::before {
+    content: "";
+    position: absolute;
+    inset: 0 auto 0 0;
+    width: 28%;
+    background: linear-gradient(90deg, transparent, oklch(1 0 0 / 0.40), transparent);
+    pointer-events: none;
+    transform: translateX(-150%) skewX(-22deg);
+  }
+
+  [data-motion-ready] [data-motion-sequence] [data-motion-sweep]::before {
+    animation: buttonLightPass 1s var(--motion-ease) 950ms both;
+  }
+
+  [data-motion-ready] [data-motion-sweep]:is(:hover, :focus-visible)::before {
+    animation: buttonLightPass 850ms var(--motion-ease) both;
+  }
+}
+
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  [data-motion-ready] [data-motion-atmosphere]::after,
+  [data-motion-ready] [data-motion-card]::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    background: radial-gradient(
+      circle at var(--motion-x, 50%) var(--motion-y, 50%),
+      oklch(0.81 0.12 83 / 0.22),
+      transparent 19rem
+    );
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 320ms ease;
+  }
+
+  [data-motion-ready] [data-motion-tracking] > [data-motion-atmosphere]::after,
+  [data-motion-ready] [data-motion-card]:is([data-motion-tracking], :focus-visible)::before {
+    opacity: 1;
+  }
+
+  [data-motion-ready] [data-motion-card] {
+    position: relative;
+    isolation: isolate;
+    transform: perspective(850px) rotateX(var(--motion-pitch, 0deg)) rotateY(var(--motion-yaw, 0deg));
+    transition:
+      transform 320ms var(--motion-ease),
+      translate 320ms var(--motion-ease),
+      opacity 600ms var(--reveal-ease),
+      scale 600ms var(--reveal-ease),
+      border-color 260ms var(--motion-ease),
+      box-shadow 260ms var(--motion-ease);
+    transition-delay: 0ms, 0ms, var(--motion-delay, 0ms), var(--motion-delay, 0ms), 0ms, 0ms;
+  }
+
+  [data-motion-ready] [data-motion-card] [data-motion-media] img {
+    transition: scale 420ms var(--motion-ease);
+  }
+
+  [data-motion-ready] [data-motion-card]:is([data-motion-tracking], :focus-visible) [data-motion-media] img {
+    scale: 1.055;
+  }
+}
+
+@keyframes sceneImageReveal {
+  from { clip-path: inset(8% 9% round 5px); scale: 1.13; }
+  to { clip-path: inset(0 round 0); scale: 1; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  [data-motion-ready] [data-motion-scene][data-motion-state="visible"] img {
+    animation: sceneImageReveal 1.1s var(--motion-ease) both;
+  }
+}
