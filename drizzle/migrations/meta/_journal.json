@@ -43,6 +43,13 @@
       "when": 1795064400000,
       "tag": "0005_academy_admin_answers",
       "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "7",
+      "when": 1795068000000,
+      "tag": "0006_academy_native_video",
+      "breakpoints": true
     }
   ]
 }

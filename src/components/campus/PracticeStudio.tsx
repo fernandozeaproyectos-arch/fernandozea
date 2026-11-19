@@ -5,18 +5,26 @@ import {
   Camera,
   CheckCircle2,
   CircleStop,
+  Download,
   Sparkles,
   Timer,
   Upload,
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import {
+  maxRecordingBytes,
+  maxRecordingSeconds,
+  nativeRecordingType,
+  recordingExtension,
+  usesNativeVideoCamera,
+} from "@/lib/campus-native-recording";
 import { practiceRequest } from "@/lib/campus-practice-client";
 import { rubric, type DrawnQuestion, type PracticeAttempt } from "@/lib/campus-practice";
 import { supabase } from "@/integrations/supabase/client";
 
 const categories = { certamen: "Certamen de belleza", criterio: "Pensamiento crítico" };
 const levels = ["Inicial", "Intermedia", "Avanzada"];
-const limit = 180;
+const limit = maxRecordingSeconds;
 const mimeCandidates = ["video/webm;codecs=vp8,opus", "video/webm", "video/mp4"];
 
 function clock(seconds: number) {
@@ -39,12 +47,15 @@ export function PracticeStudio({
   const [question, setQuestion] = useState<DrawnQuestion>();
   const [history, setHistory] = useState<PracticeAttempt[]>([]);
   const [clip, setClip] = useState<{ blob: Blob; seconds: number; url: string }>();
+  const [mobileCamera, setMobileCamera] = useState(false);
+  const [lastDelivered, setLastDelivered] = useState<Blob>();
   const [recording, setRecording] = useState(false);
   const [busy, setBusy] = useState(false);
   const [ready, setReady] = useState(false);
   const [message, setMessage] = useState("");
   const [seconds, setSeconds] = useState(0);
   const videoPreview = useRef<HTMLVideoElement>(null);
+  const captureInput = useRef<HTMLInputElement>(null);
   const media = useRef<MediaStream>(null);
   const recorder = useRef<MediaRecorder>(null);
   const mounted = useRef(false);
@@ -68,6 +79,7 @@ export function PracticeStudio({
   useEffect(() => {
     if (preview) return;
     mounted.current = true;
+    setMobileCamera(usesNativeVideoCamera(navigator.userAgent, navigator.maxTouchPoints));
     void practiceRequest<PracticeAttempt[]>(undefined, lesson)
       .then((attempts) => {
         if (!mounted.current) return;
@@ -142,6 +154,90 @@ export function PracticeStudio({
     } finally {
       setBusy(false);
     }
+  }
+
+  function openNativeCamera() {
+    if (preview || !captureInput.current) return;
+    captureInput.current.value = "";
+    setMessage("");
+    captureInput.current.click();
+  }
+
+  async function acceptNativeVideo(file: File) {
+    if (preview) return;
+    setMessage("");
+    const contentType = nativeRecordingType(file.type, file.name);
+    if (!contentType || !file.size) {
+      setMessage("Elige una grabación en MOV, MP4 o WebM con imagen y voz.");
+      return;
+    }
+    const blob =
+      file.type === contentType ? file : new File([file], file.name, { type: contentType });
+    const url = URL.createObjectURL(blob);
+    const player = document.createElement("video");
+    player.preload = "metadata";
+    setBusy(true);
+    try {
+      await new Promise<void>((resolve, reject) => {
+        const timer = window.setTimeout(
+          () => reject(new Error("No se pudo leer la duración del video.")),
+          12000,
+        );
+        player.onloadedmetadata = () => {
+          window.clearTimeout(timer);
+          resolve();
+        };
+        player.onerror = () => {
+          window.clearTimeout(timer);
+          reject(new Error("No se pudo abrir el video en este navegador."));
+        };
+        player.src = url;
+      });
+      if (!mounted.current) {
+        URL.revokeObjectURL(url);
+        return;
+      }
+      if (!player.videoWidth || !Number.isFinite(player.duration) || player.duration <= 0) {
+        throw new Error("No se pudo validar la duración y la imagen de la grabación.");
+      }
+      const duration = Math.max(1, Math.ceil(player.duration));
+      setSeconds(duration);
+      setClip({ blob, seconds: duration, url });
+    } catch (error) {
+      URL.revokeObjectURL(url);
+      if (mounted.current)
+        setMessage(error instanceof Error ? error.message : "No se pudo preparar el video.");
+    } finally {
+      player.onloadedmetadata = null;
+      player.onerror = null;
+      player.removeAttribute("src");
+      player.load();
+      if (mounted.current) setBusy(false);
+    }
+  }
+
+  async function saveLocalVideo(blob: Blob, downloadOnly = false) {
+    const name = `Academia-Fernando-Zea-clase-${lesson}.${recordingExtension(blob.type)}`;
+    const file = blob instanceof File ? blob : new File([blob], name, { type: blob.type });
+    const files = [file];
+    setMessage("");
+    try {
+      if (!downloadOnly && navigator.canShare?.({ files }) && navigator.share) {
+        await navigator.share({ files });
+        return;
+      }
+    } catch (error) {
+      if (error instanceof DOMException && error.name === "AbortError") return;
+    }
+    const objectUrl = URL.createObjectURL(file);
+    const link = document.createElement("a");
+    link.href = objectUrl;
+    link.download = name;
+    link.click();
+    window.setTimeout(() => URL.revokeObjectURL(objectUrl), 1000);
+    setMessage(
+      "Si tu teléfono guarda el archivo en Descargas, ábrelo desde Archivos para añadirlo a Fotos o Galería.",
+    );
   }
 
   async function start() {
@@ -220,7 +316,8 @@ export function PracticeStudio({
   }
 
   async function submit() {
-    if (preview || !question || !clip) return;
+    if (preview || !question || !clip || clip.seconds > limit || clip.blob.size > maxRecordingBytes)
+      return;
     setBusy(true);
     setMessage("");
     try {
@@ -233,8 +330,14 @@ export function PracticeStudio({
       try {
         await practiceRequest({ action: "submit", attempt: question.id, seconds: clip.seconds });
       } catch (failure) {
-        if (error)
+        if (error) {
+          if ("statusCode" in error && String(error.statusCode) === "413") {
+            throw new Error(
+              "El servidor rechazó el tamaño del video. Guarda la copia y vuelve a grabar en menor resolución o desde el campus.",
+            );
+          }
           throw new Error("No se pudo subir el video. Tu grabación sigue lista para reintentar.");
+        }
         throw failure;
       }
       setHistory((previous) => [
@@ -250,6 +353,7 @@ export function PracticeStudio({
         },
         ...previous.filter(({ id }) => id !== question.id),
       ]);
+      setLastDelivered(clip.blob);
       setClip(undefined);
       setQuestion(undefined);
       setMessage("Grabación entregada. Tu instructor podrá revisarla desde su panel.");
@@ -260,6 +364,14 @@ export function PracticeStudio({
       setBusy(false);
     }
   }
+
+  const clipLimitMessage =
+    clip &&
+    (clip.seconds > limit
+      ? "La grabación supera los tres minutos. Puedes guardar la copia y hacer una toma más corta para entregar."
+      : clip.blob.size > maxRecordingBytes
+        ? "El video supera 150 MB. Puedes guardar una copia y volver a grabar en menor resolución o desde el campus."
+        : "");
 
   return (
     <section
@@ -274,6 +386,19 @@ export function PracticeStudio({
           {history.some((item) => item.submitted_at) ? "Entrega registrada" : "Entrega obligatoria"}
         </span>
       </div>
+      {mobileCamera && !preview && (
+        <input
+          ref={captureInput}
+          type="file"
+          accept="video/*"
+          capture="user"
+          hidden
+          onChange={(event) => {
+            const file = event.currentTarget.files?.[0];
+            if (file) void acceptNativeVideo(file);
+          }}
+        />
+      )}
       {!question ? (
         <div className="space-y-5 motion-safe:animate-in motion-safe:fade-in">
           <h2 id="practice-title" className="font-display text-3xl sm:text-5xl">
@@ -367,6 +492,11 @@ export function PracticeStudio({
             autoPlay
             className="aspect-video w-full max-w-2xl rounded-xl bg-black object-contain"
           />
+          {clipLimitMessage && (
+            <p role="alert" className="text-sm text-amber-200">
+              {clipLimitMessage}
+            </p>
+          )}
           {clip && (
             <video
               controls
@@ -388,12 +518,21 @@ export function PracticeStudio({
             ) : clip ? (
               <>
                 <Button
-                  disabled={busy}
+                  disabled={busy || !!clipLimitMessage}
                   className="bg-cyan-200 text-slate-950 hover:bg-cyan-100"
                   onClick={() => void submit()}
                 >
                   <Upload /> {busy ? "Entregando…" : "Entregar grabación"}
                 </Button>
+                <Button
+                  variant="outline"
+                  disabled={busy}
+                  className="bg-slate-900 text-white"
+                  onClick={() => void saveLocalVideo(clip.blob)}
+                >
+                  <Download /> {mobileCamera ? "Guardar en el teléfono" : "Guardar copia"}
+                </Button>
+
                 <Button
                   variant="outline"
                   disabled={busy}
@@ -411,10 +550,20 @@ export function PracticeStudio({
                 <Button
                   disabled={busy || preview}
                   className="bg-cyan-200 text-slate-950 hover:bg-cyan-100"
-                  onClick={() => void start()}
+                  onClick={() => (mobileCamera ? openNativeCamera() : void start())}
                 >
                   <Camera /> Empezar a grabar
                 </Button>
+                {mobileCamera && !preview && (
+                  <Button
+                    variant="outline"
+                    disabled={busy}
+                    className="bg-slate-900 text-white"
+                    onClick={() => void start()}
+                  >
+                    Grabar en el campus
+                  </Button>
+                )}
                 <Button
                   variant="outline"
                   disabled={busy}
@@ -446,6 +595,16 @@ export function PracticeStudio({
               </>
             )}
           </div>
+          {mobileCamera && clip && (
+            <button
+              type="button"
+              className="text-sm text-slate-200 underline underline-offset-4"
+              disabled={busy}
+              onClick={() => void saveLocalVideo(clip.blob, true)}
+            >
+              Descargar archivo
+            </button>
+          )}
           {preview && (
             <p className="text-sm text-slate-300">
               Pregunta de ejemplo. La cámara y las entregas están desactivadas en esta vista.
@@ -453,11 +612,21 @@ export function PracticeStudio({
           )}
           {!preview && !recording && !clip && (
             <p className="text-sm text-slate-300">
-              Tu instructor tendrá acceso a la grabación que entregues. El límite de grabación es de
-              tres minutos.
+              {mobileCamera
+                ? "Permite el acceso a la cámara y al micrófono si el teléfono lo solicita. Al volver, revisa el video y usa Guardar en el teléfono para conservar una copia en Fotos o Galería."
+                : "Tu instructor tendrá acceso a la grabación que entregues. El límite de grabación es de tres minutos."}
             </p>
           )}
         </div>
+      )}
+      {!question && lastDelivered && (
+        <Button
+          variant="outline"
+          className="bg-slate-900 text-white"
+          onClick={() => void saveLocalVideo(lastDelivered)}
+        >
+          <Download /> Guardar copia de la última entrega
+        </Button>
       )}
       {message && (
         <p role="status" className="rounded-lg border border-cyan-200/30 p-3 text-sm text-cyan-100">

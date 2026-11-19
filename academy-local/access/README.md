@@ -6,11 +6,11 @@
 
 ## Activar en Lovable Cloud
 
-1. Aplica mediante el flujo de despliegue las migraciones registradas en `drizzle/migrations` hasta `0005_academy_admin_answers.sql`. El borrador histórico de `database/academy/drafts` se mantiene fuera de este flujo.
+1. Aplica mediante el flujo de despliegue las migraciones registradas en `drizzle/migrations` hasta `0006_academy_native_video.sql`. El borrador histórico de `database/academy/drafts` se mantiene fuera de este flujo.
 2. En el Supabase del sitio, habilita el alta por correo y contraseña, la confirmación obligatoria de correo y el envío de mensajes de Auth. Autoriza como URL de retorno el origen del sitio seguido de `/academia/campus`. Configura los límites de registro y envío de Supabase para el volumen previsto.
 3. En el SQL Editor del Supabase conectado a Lovable, ejecuta [la asignación de administrador para Fernando](../../database/academy/grant-fernando-admin.sql) y comprueba que devuelva `contacto@fernandozea.com` con el rol `admin`. El script exige una cuenta única con correo confirmado y perfil existente. Después inicia sesión y abre `/academia/admin` para gestionar las solicitudes. El registro público se limita a crear el perfil y la solicitud. Los permisos se asignan mediante el flujo de aprobación.
 4. Habilita el programa del curso en `academy_programs`. En el bucket **privado** `academy-private`, guarda el JSON de la participante como `<UUID del programa>.json` y el PDF del instructor como `<UUID del programa>-instructor.pdf`. Para regenerar el JSON ejecuta `python3 academy-local/course/extract_revised.py <manual-participante.pdf> <salida.json>`. El campus muestra las secciones autorizadas y la API no entrega el archivo PDF a las alumnas. Las personalizaciones de preguntas quedan asociadas a la versión del manual.
-5. La migración crea el bucket privado `academy-recordings` y sus políticas. Comprueba la subida desde el sitio publicado bajo HTTPS con un navegador que admita cámara y micrófono. El límite por video es 45 MB y tres minutos. La revisión y descarga del manual del instructor requieren la cuenta con rol `admin`.
+5. La migración crea el bucket privado `academy-recordings` y sus políticas. Comprueba la subida desde el sitio publicado bajo HTTPS con un navegador que admita cámara y micrófono. Las tomas duran hasta tres minutos. El bucket admite MP4, MOV o WebM y hasta 150 MB. El límite efectivo también depende del límite global de Storage del proyecto. La revisión y descarga del manual del instructor requieren la cuenta con rol `admin`.
 6. Conecta el servidor del sitio a los bindings del mismo backend. Mantén la clave privilegiada exclusivamente en el servidor.
 
 | Variable de servidor | Valor |
