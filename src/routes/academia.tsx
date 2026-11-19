@@ -5,7 +5,9 @@ import { WhatsAppButton } from "@/components/site/WhatsAppButton";
 import { Button } from "@/components/ui/button";
 import portrait from "@/assets/fz-hero-portrait-bw.jpg.asset.json";
 
-const DESCRIPTION = "Academia Fernando Zea: formación práctica en oratoria, pensamiento crítico y comunicación efectiva. Método Pensar. Cuestionar. Comunicar. y modelo híbrido.";
+const COURSE_NAME = "Curso de comunicación, oratoria y hablar en público";
+const TITLE = `${COURSE_NAME} | Academia Fernando Zea`;
+const DESCRIPTION = "Curso de comunicación y oratoria de Fernando Zea. Aprende a hablar en público, estructurar discursos, improvisar y comunicar con claridad y seguridad.";
 
 const ACADEMY_URL = "https://fernandozea.com/academia";
 const SHARE_IMAGE = "https://fernandozea.com/og-academia.jpg";
@@ -13,9 +15,9 @@ const SHARE_IMAGE = "https://fernandozea.com/og-academia.jpg";
 export const Route = createFileRoute("/academia")({
   head: () => ({
     meta: [
-      { title: "Academia Fernando Zea | Pensar. Cuestionar. Comunicar." },
+      { title: TITLE },
       { name: "description", content: DESCRIPTION },
-      { property: "og:title", content: "Academia Fernando Zea | Pensar. Cuestionar. Comunicar." },
+      { property: "og:title", content: TITLE },
       { property: "og:description", content: DESCRIPTION },
       { property: "og:type", content: "website" },
       { property: "og:url", content: ACADEMY_URL },
@@ -23,10 +25,34 @@ export const Route = createFileRoute("/academia")({
       { property: "og:image:type", content: "image/jpeg" },
       { property: "og:image:width", content: "1600" },
       { property: "og:image:height", content: "854" },
+      { property: "og:image:alt", content: "Academia Fernando Zea" },
       { name: "twitter:card", content: "summary_large_image" },
+      { name: "twitter:title", content: TITLE },
+      { name: "twitter:description", content: DESCRIPTION },
       { name: "twitter:image", content: SHARE_IMAGE },
     ],
     links: [{ rel: "canonical", href: ACADEMY_URL }],
+    scripts: [
+      {
+        type: "application/ld+json",
+        children: JSON.stringify({
+          "@context": "https://schema.org",
+          "@type": "Course",
+          "@id": `${ACADEMY_URL}#curso`,
+          name: COURSE_NAME,
+          description: DESCRIPTION,
+          url: ACADEMY_URL,
+          image: SHARE_IMAGE,
+          inLanguage: "es",
+          provider: {
+            "@type": "Organization",
+            name: "Academia Fernando Zea",
+            url: ACADEMY_URL,
+          },
+          teaches: SKILLS.map(({ title }) => title),
+        }),
+      },
+    ],
   }),
   component: Academia,
 });
@@ -36,6 +62,13 @@ const APPROACHES = [
   { icon: BriefcaseBusiness, title: "Negocios y liderazgo", description: "Para empresarios, ejecutivos y emprendedores: presentaciones, negociación, networking y comunicación profesional." },
   { icon: MessageSquare, title: "Comunicación pública", description: "Para políticos y servidores públicos: discursos, entrevistas, debates, argumentación basada en evidencia y rendición de cuentas." },
   { icon: UserRound, title: "Desarrollo personal", description: "Confianza, expresión de ideas, conversaciones, entrevistas laborales y comunicación cotidiana." },
+];
+
+const SKILLS = [
+  { title: "Estructura del discurso", description: "Organiza tus ideas en una apertura, un argumento y un cierre que tu audiencia pueda recordar." },
+  { title: "Voz, pausas y lenguaje corporal", description: "Trabaja la respiración, la dicción, el ritmo y la presencia para hablar en público con más seguridad." },
+  { title: "Improvisación y escucha activa", description: "Responde preguntas inesperadas con claridad y adapta tu mensaje a lo que necesita tu audiencia." },
+  { title: "Comunicación efectiva en situaciones reales", description: "Aplica lo aprendido en presentaciones, entrevistas, conversaciones profesionales y participaciones públicas." },
 ];
 
 const METHOD = [
@@ -54,7 +87,7 @@ const HYBRID = [
 
 function InformationButton() {
   return (
-    <WhatsAppButton message="Hola, quiero solicitar información sobre Academia Fernando Zea y el Método Pensar. Cuestionar. Comunicar.">
+    <WhatsAppButton message="Hola, quiero información sobre el curso de comunicación, oratoria y hablar en público de Academia Fernando Zea.">
       Solicitar información
     </WhatsAppButton>
   );
@@ -68,14 +101,28 @@ function Academia() {
         <div className="absolute inset-0 -z-10 bg-background/55 lg:bg-background/35" />
         <div className="container-px mx-auto max-w-7xl py-16 lg:py-24">
           <div data-motion-sequence className="max-w-2xl">
-            <SectionLabel>Formación en comunicación</SectionLabel>
-            <h1 className="font-display text-4xl sm:text-5xl lg:text-6xl leading-tight">Academia<br />Fernando Zea</h1>
+            <SectionLabel>Academia Fernando Zea</SectionLabel>
+            <h1 className="font-display text-4xl sm:text-5xl lg:text-6xl leading-tight">{COURSE_NAME}</h1>
             <p className="mt-6 font-display text-xl sm:text-2xl text-gold"><span data-motion-emphasis>Pensar. Cuestionar. Comunicar.</span></p>
-            <p className="mt-6 max-w-xl text-base sm:text-lg text-foreground leading-relaxed">Formación práctica en oratoria, pensamiento crítico, comunicación efectiva y seguridad para expresarte ante diferentes audiencias.</p>
+            <p className="mt-6 max-w-xl text-base sm:text-lg text-foreground leading-relaxed">Aprende a hablar en público con el Método Fernando Zea. Practica cómo organizar tus ideas, usar la voz y el lenguaje corporal, responder preguntas improvisadas y comunicarte con seguridad ante distintas audiencias.</p>
             <div data-track-location="academia-portada" className="mt-8 flex flex-wrap items-center gap-4"><InformationButton /><Button asChild variant="outline"><Link data-motion-border to="/academia/campus">Ingresar al campus</Link></Button><Button asChild variant="ghost"><Link to="/academia/registro">Solicitar acceso</Link></Button></div>
             <Button asChild variant="ghost" className="mt-8 h-auto px-0 text-muted-foreground hover:bg-transparent hover:text-foreground">
-              <a href="#metodo">El Método Fernando Zea<ArrowDown className="h-4 w-4" /></a>
+              <a href="#programa">Qué aprenderás en el curso<ArrowDown className="h-4 w-4" /></a>
             </Button>
+          </div>
+        </div>
+      </section>
+
+      <section id="programa" aria-labelledby="programa-titulo" className="py-16 lg:py-24 scroll-mt-28">
+        <div className="container-px mx-auto max-w-7xl">
+          <h2 id="programa-titulo" className="font-display text-3xl lg:text-4xl leading-tight">Qué aprenderás en el curso de oratoria</h2>
+          <div className="mt-10 grid gap-8 sm:grid-cols-2">
+            {SKILLS.map((skill) => (
+              <div key={skill.title} className="border-t border-border pt-5">
+                <h3 className="font-display text-xl">{skill.title}</h3>
+                <p className="mt-3 text-muted-foreground leading-relaxed">{skill.description}</p>
+              </div>
+            ))}
           </div>
         </div>
       </section>
@@ -94,7 +141,7 @@ function Academia() {
       <section className="surface-navy py-16 lg:py-24 border-y border-border">
         <div className="container-px mx-auto max-w-7xl">
           <SectionLabel>Enfoques de formación</SectionLabel>
-          <h2 className="font-display text-3xl lg:text-4xl leading-tight">Un método. Diferentes audiencias.</h2>
+          <h2 className="font-display text-3xl lg:text-4xl leading-tight">¿Para quién es el curso de comunicación y oratoria?</h2>
           <p className="mt-5 max-w-2xl text-muted-foreground leading-relaxed">Una base compartida para desarrollar tu comunicación, con un enfoque acorde a tus objetivos y al contexto en el que te expresas.</p>
           <div className="mt-10 grid sm:grid-cols-2 gap-5">
             {APPROACHES.map((item) => <article key={item.title} className="bg-background border border-border rounded-md p-6 lg:p-8"><item.icon aria-hidden="true" className="h-6 w-6 text-muted-foreground mb-6" /><h3 className="font-display text-xl lg:text-2xl leading-tight">{item.title}</h3><p className="mt-4 text-muted-foreground leading-relaxed">{item.description}</p></article>)}
@@ -105,7 +152,7 @@ function Academia() {
       <section className="py-16 lg:py-24">
         <div className="container-px mx-auto max-w-7xl">
           <SectionLabel>Modelo híbrido</SectionLabel>
-          <h2 className="font-display text-3xl lg:text-4xl leading-tight">La práctica no termina en una clase.</h2>
+          <h2 className="font-display text-3xl lg:text-4xl leading-tight">Cómo se practica el curso para hablar en público</h2>
           <p className="mt-6 max-w-3xl text-muted-foreground leading-relaxed">La academia combina formación presencial, sesiones en vivo, materiales digitales interactivos, ejercicios prácticos y seguimiento personalizado. Un modelo que conecta el aprendizaje con la práctica continua y con situaciones reales de comunicación.</p>
           <div className="mt-12 grid sm:grid-cols-2 lg:grid-cols-3 gap-x-10 gap-y-8">
             {HYBRID.map((item) => <div key={item.title} className="border-t border-border pt-5"><item.icon aria-hidden="true" className="h-5 w-5 text-muted-foreground mb-4" /><h3 className="font-display text-lg">{item.title}</h3><p className="mt-2 text-sm text-muted-foreground leading-relaxed">{item.description}</p></div>)}
