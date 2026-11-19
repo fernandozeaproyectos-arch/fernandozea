@@ -1,3 +1,4 @@
+import { useAnswers } from "./Stage";
 import { practiceRequest } from "@/lib/campus-practice-client";
 import type { PracticeAttempt } from "@/lib/campus-practice";
 import fzLogo from "@/assets/fz-logo.png.asset.json";
@@ -25,7 +26,8 @@ export function CourseReader({
 }) {
   const [selected, setSelected] = useState(0);
   const storageKey = `campus-respuestas:${accountId}:${course.sourceSha256}`;
-  const [answers, setAnswers] = useState<Record<string, string>>(() => {
+  const { answers: savedAnswers, saveAnswer, saving } = useAnswers(accountId);
+  const [drafts, setAnswers] = useState<Record<string, string>>(() => {
     try {
       const saved: unknown = JSON.parse(sessionStorage.getItem(storageKey) ?? "{}");
       if (!saved || typeof saved !== "object" || Array.isArray(saved)) return {};
@@ -63,11 +65,35 @@ export function CourseReader({
     setCompleted((current) => (current.includes(lesson) ? current : [...current, lesson]));
   }
   const [slide, setSlide] = useState(0);
+  const originalManual =
+    course.sourceSha256 === "c683b51a4c9fd9657af67757e836b507606817ecafbb27e52008ed081e1774e2";
+  const version = `${course.sourceSha256.slice(0, 16)}:`;
+  const restored = Object.fromEntries(
+    Object.entries(savedAnswers).flatMap(([key, value]) => {
+      const boundary = key.indexOf(":");
+      const unit = key.slice(0, boundary);
+      const field = key.slice(boundary + 1);
+      if (field.startsWith(version))
+        return [
+          [
+            field.slice(version.length).startsWith("custom:")
+              ? field.slice(version.length)
+              : `${unit}:${field.slice(version.length)}`,
+            value,
+          ],
+        ];
+      if (originalManual && /^b\d+$/.test(field)) return [[`${unit}:${field.slice(1)}`, value]];
+      return [];
+    }),
+  );
+  const answers = { ...restored, ...drafts };
   const displayName = answers[preferredNameField]?.trim() || participantName;
 
-  function answer(key: string, value: string) {
-    const next = { ...answers, [key]: value };
+  function answer(unitId: string, key: string, value: string) {
+    const next = { ...drafts, [key]: value };
     setAnswers(next);
+    const field = key.startsWith(`${unitId}:`) ? key.slice(unitId.length + 1) : key;
+    saveAnswer(unitId, `${version}${field}`, value);
     try {
       sessionStorage.setItem(storageKey, JSON.stringify(next));
       setStorageFailed(false);
@@ -162,7 +188,11 @@ export function CourseReader({
             {showIndex ? "Ocultar índice" : "Índice del curso"}
           </Button>
           {onLogout && (
-            <Button variant="outline" disabled={practiceInProgress} onClick={endSession}>
+            <Button
+              variant="outline"
+              disabled={practiceInProgress || saving === "saving"}
+              onClick={endSession}
+            >
               Cerrar sesión
             </Button>
           )}
@@ -326,7 +356,7 @@ export function CourseReader({
                       key={activeField.key}
                       field={activeField}
                       answers={answers}
-                      onAnswer={answer}
+                      onAnswer={(key, value) => answer(unit.id, key, value)}
                     />
                   </>
                 ) : (
@@ -352,11 +382,17 @@ export function CourseReader({
               {activeField && (
                 <p
                   className="mb-4 text-xs text-slate-300"
-                  role={storageFailed ? "alert" : undefined}
+                  role={saving === "error" || storageFailed ? "alert" : "status"}
                 >
-                  {storageFailed
-                    ? "No se pudo guardar el borrador en esta pestaña."
-                    : "Borrador de esta pestaña · Se borra al cerrar la pestaña o la sesión."}
+                  {saving === "saving"
+                    ? "Guardando respuesta…"
+                    : saving === "saved"
+                      ? "Respuesta guardada en tu cuenta."
+                      : saving === "error"
+                        ? storageFailed
+                          ? "No se pudo guardar la respuesta."
+                          : "La respuesta quedó como borrador en esta pestaña."
+                        : "Las respuestas se guardan en tu cuenta."}
                 </p>
               )}
               <div className="flex items-center justify-between gap-3">

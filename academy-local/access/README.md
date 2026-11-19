@@ -2,7 +2,7 @@
 
 - `/academia/registro` recibe solicitudes de acceso. La alumna crea su cuenta con correo y contraseña en Supabase Auth y confirma el correo.
 - `/academia/campus` permite iniciar sesión. Solo una inscripción activa y vigente para el programa habilitado permite abrir el lector.
-- `/academia/admin` requiere el rol `admin`. En **Alumnas** se pueden aprobar solicitudes confirmadas, rechazarlas, suspender y volver a activar inscripciones. En **Preguntas** se pueden añadir, editar, cambiar el formato, ocultar o restaurar preguntas por sección. Los cambios aparecen cuando la alumna vuelve a cargar el campus. El lector guarda borradores en la pestaña actual.
+- `/academia/admin` requiere el rol `admin`. En **Alumnas** se pueden aprobar solicitudes confirmadas, rechazarlas, suspender y volver a activar inscripciones. En **Preguntas** se pueden añadir, editar, cambiar el formato, ocultar o restaurar preguntas por sección. Los cambios aparecen cuando la alumna vuelve a cargar el campus. El lector conserva las respuestas escritas en la cuenta y mantiene un borrador en la pestaña durante la edición.
 
 ## Activar en Lovable Cloud
 
