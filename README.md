@@ -232,7 +232,7 @@ Link clicable visible: contacto@fernandozea.com
 
 ### SECCIÓN 3 — FERNANDO ZEA
 ID: #el-estratega
-H2: "Fernando Zea — Estratega de Relaciones Públicas, Comunicación Integral y Marketing Digital con Presencia en las Américas"
+H2: "Fernando Zea — Estratega de Relaciones Públicas, Comunicación Integral y Marketing Digital con clientes en Estados Unidos y Latinoamérica"
 
 Layout: Imagen editorial de Fernando a la izquierda (50%), texto y datos a la derecha.
 
@@ -255,7 +255,7 @@ Inició su trayectoria en manufactura electrónica, dirigió comercialmente una 
 - +10 países de presencia en América
 - 500+ emisiones de radio en vivo · Grupo Radio Fórmula
 - +20 años de trayectoria en medios, negocios y comunicación
-- 3 plataformas de medios fundadas (sector empresarial, deportes y espectáculos)
+- 4 plataformas de medios fundadas (sector empresarial, deportes, espectáculos y automovilismo)
 - Millones de personas alcanzadas en estrategias de comunicación
 
 ---
@@ -687,7 +687,7 @@ Medios: Consejo Editorial del Periódico Mural.com · Conductor de Tu Noticiero 
 
 Corporativo: Más de 6 años a nivel directivo en Network Marketing global. Actualmente Director de Comunicación y Relaciones Corporativas de Celion International (México, EUA, Colombia).
 
-Plataformas fundadas: sinergiaempresarial.mx (negocios y cámaras empresariales) · glamouryestilo.com (moda, belleza, lifestyle) · deldeporte.com (cobertura deportiva).
+Plataformas fundadas: sinergiaempresarial.mx (negocios y cámaras empresariales) · glamouryestilo.com (moda, belleza, lifestyle) · deldeporte.com (cobertura deportiva) · zonadeautos.com (automovilismo y mundo motor).
 
 Eventos: Maestro de Ceremonias en Talent Land, Blockchain Land, Premio Adolf Horn, InstaFest, AEM y diversos foros empresariales en Expo Guadalajara. Coach, conductor y juez en Miss Universe, Mexicana Universal, Miss Jalisco, Miss Earth, Teen Universe y Mr. Model.
 
