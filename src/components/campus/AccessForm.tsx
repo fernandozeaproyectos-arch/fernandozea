@@ -6,7 +6,17 @@ import { Label } from "@/components/ui/label";
 import { submitAccess, type SignIn } from "./contracts";
 
 // The caller supplies sign-in without exposing provider tokens to the form.
-export function AccessForm({ signIn, onAccepted, title = 'Acceso al campus', footer }: { signIn?: SignIn; onAccepted?: () => void; title?: string; footer?: ReactNode }) {
+export function AccessForm({
+  signIn,
+  onAccepted,
+  title = "Acceso al campus",
+  footer,
+}: {
+  signIn?: SignIn;
+  onAccepted?: () => void;
+  title?: string;
+  footer?: ReactNode;
+}) {
   const [visible, setVisible] = useState(false);
   const [busy, setBusy] = useState(false);
   const [message, setMessage] = useState("");
@@ -43,7 +53,8 @@ export function AccessForm({ signIn, onAccepted, title = 'Acceso al campus', foo
           {title}
         </h1>
         <p className="mt-4 text-sm leading-relaxed text-muted-foreground">
-          Exclusivo para participantes con inscripción autorizada.
+          Ingresa con el correo de tu cuenta. El curso se habilita cuando la academia aprueba tu
+          inscripción.
         </p>
         <form
           method="post"

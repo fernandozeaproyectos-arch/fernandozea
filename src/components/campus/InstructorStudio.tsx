@@ -1,0 +1,346 @@
+import { useEffect, useState, type FormEvent } from "react";
+import { ClipboardCheck, Download, FileText, Play } from "lucide-react";
+import { Button } from "@/components/ui/button";
+import { Label } from "@/components/ui/label";
+import { Textarea } from "@/components/ui/textarea";
+import {
+  downloadInstructorManual,
+  fetchInstructorManual,
+  practiceRequest,
+} from "@/lib/campus-practice-client";
+import { rubric, type PracticeAttempt } from "@/lib/campus-practice";
+import { supabase } from "@/integrations/supabase/client";
+
+export function ClassAccess({ student }: { student: string }) {
+  const [grants, setGrants] = useState<number[]>();
+  const [busy, setBusy] = useState(false);
+  const [message, setMessage] = useState("");
+  useEffect(() => {
+    let active = true;
+    void practiceRequest<number[]>({ action: "lessons", student })
+      .then((result) => {
+        if (active) setGrants(result);
+      })
+      .catch((error: Error) => {
+        if (active) setMessage(error.message);
+      });
+    return () => {
+      active = false;
+    };
+  }, [student]);
+
+  async function save() {
+    if (!grants) return;
+    setBusy(true);
+    setMessage("");
+    try {
+      setGrants(await practiceRequest<number[]>({ action: "lessons", student, lessons: grants }));
+      setMessage("Acceso actualizado.");
+    } catch (error) {
+      setMessage(error instanceof Error ? error.message : "No se guardaron los cambios.");
+    } finally {
+      setBusy(false);
+    }
+  }
+
+  return (
+    <div className="w-full space-y-3 border-t border-border pt-3">
+      {grants && (
+        <>
+          <fieldset disabled={busy}>
+            <legend className="mb-2 text-sm font-medium">Clases habilitadas</legend>
+            <div className="flex flex-wrap gap-2">
+              {Array.from({ length: 12 }, (_, index) => index + 1).map((number) => (
+                <label
+                  key={number}
+                  className="flex items-center gap-2 rounded border border-border px-2 py-1.5 text-sm"
+                >
+                  <input
+                    type="checkbox"
+                    checked={grants.includes(number)}
+                    onChange={(event) => {
+                      setGrants(
+                        event.currentTarget.checked
+                          ? [...grants, number]
+                          : grants.filter((item) => item !== number),
+                      );
+                    }}
+                  />
+                  Clase {number}
+                </label>
+              ))}
+            </div>
+          </fieldset>
+          <div className="flex flex-wrap gap-2">
+            <Button
+              size="sm"
+              variant="outline"
+              disabled={busy}
+              onClick={() => setGrants(Array.from({ length: 12 }, (_, index) => index + 1))}
+            >
+              Seleccionar curso completo
+            </Button>
+            <Button size="sm" disabled={busy} onClick={() => void save()}>
+              Guardar acceso
+            </Button>
+          </div>
+        </>
+      )}
+      {!grants && !message && <p role="status">Cargando accesos…</p>}
+      {message && (
+        <p role="status" className="text-sm">
+          {message}
+        </p>
+      )}
+    </div>
+  );
+}
+
+export function InstructorStudio() {
+  const [submissions, setSubmissions] = useState<PracticeAttempt[]>();
+  const [selection, setSelection] = useState("");
+  const [error, setError] = useState("");
+  const [downloadBusy, setDownloadBusy] = useState(false);
+  const [manual, setManual] = useState("");
+  useEffect(
+    () => () => {
+      if (manual) URL.revokeObjectURL(manual);
+    },
+    [manual],
+  );
+  const [revision, setRevision] = useState(0);
+  useEffect(() => {
+    let active = true;
+    void practiceRequest<PracticeAttempt[]>(undefined, undefined, true)
+      .then((items) => {
+        if (active) setSubmissions(items.filter((item) => item.submitted_at));
+      })
+      .catch((reason: Error) => {
+        if (active) setError(reason.message);
+      });
+    return () => {
+      active = false;
+    };
+  }, [revision]);
+
+  const people = new Map(submissions?.map((item) => [item.student_id, item.full_name]));
+  const visible = submissions?.filter((item) => !selection || item.student_id === selection);
+  const progression = selection
+    ? Array.from({ length: 12 }, (_, index) => {
+        const latest = visible?.find((item) => item.lesson === index + 1 && item.scores);
+        return latest?.scores ? latest.scores.reduce((total, score) => total + score, 0) / 5 : 0;
+      })
+    : [];
+
+  return (
+    <section className="space-y-6">
+      <div className="flex flex-wrap items-center justify-between gap-3">
+        <h2 className="font-display text-2xl">Grabaciones y evaluación</h2>
+        <div className="flex flex-wrap gap-2">
+          <Button
+            variant="outline"
+            disabled={downloadBusy}
+            onClick={() => {
+              if (manual) {
+                setManual("");
+                return;
+              }
+              setDownloadBusy(true);
+              setError("");
+              void fetchInstructorManual()
+                .then(setManual)
+                .catch((reason: Error) => setError(reason.message))
+                .finally(() => setDownloadBusy(false));
+            }}
+          >
+            <FileText /> {manual ? "Cerrar manual" : "Ver manual del instructor"}
+          </Button>
+          <Button
+            variant="outline"
+            disabled={downloadBusy}
+            onClick={() => {
+              setDownloadBusy(true);
+              setError("");
+              void downloadInstructorManual()
+                .catch((reason: Error) => setError(reason.message))
+                .finally(() => setDownloadBusy(false));
+            }}
+          >
+            <Download /> Descargar PDF
+          </Button>
+        </div>
+      </div>
+      {manual && (
+        <iframe
+          title="Manual privado del instructor"
+          src={manual}
+          className="h-[75vh] w-full rounded-lg border border-border"
+        />
+      )}
+      {error && <p role="alert">{error}</p>}
+      {!submissions && !error && <p role="status">Cargando grabaciones…</p>}
+      {submissions?.length === 0 && <p>Todavía no hay grabaciones entregadas.</p>}
+      {!!people.size && (
+        <div className="space-y-2">
+          <Label htmlFor="evaluation-student">Alumna</Label>
+          <select
+            id="evaluation-student"
+            value={selection}
+            onChange={(event) => setSelection(event.currentTarget.value)}
+            className="block rounded-md border border-input bg-background p-2"
+          >
+            <option value="">Todas las alumnas</option>
+            {[...people].map(([id, name]) => (
+              <option key={id} value={id}>
+                {name}
+              </option>
+            ))}
+          </select>
+        </div>
+      )}
+      {!!progression.length && (
+        <figure className="space-y-3 rounded-xl border border-border p-4">
+          <figcaption className="font-semibold">
+            Progreso por clase · media de la rúbrica sobre 5
+          </figcaption>
+          <div className="grid grid-cols-6 gap-3 sm:grid-cols-12">
+            {progression.map((score, index) => (
+              <div
+                key={index}
+                className="text-center text-xs"
+                title={score ? `Clase ${index + 1}: ${score.toFixed(1)}/5` : "Sin calificar"}
+              >
+                <div className="mx-auto flex h-20 w-5 items-end rounded bg-muted">
+                  <span
+                    className="block w-full rounded bg-primary"
+                    style={{ height: `${score * 20}%` }}
+                  />
+                </div>
+                <span className="mt-2 block">C{index + 1}</span>
+                <span className="block text-muted-foreground">
+                  {score ? score.toFixed(1) : "—"}
+                </span>
+              </div>
+            ))}
+          </div>
+        </figure>
+      )}
+      {visible?.map((attempt) => (
+        <Submission
+          key={attempt.id}
+          attempt={attempt}
+          onSaved={() => setRevision((current) => current + 1)}
+        />
+      ))}
+    </section>
+  );
+}
+
+function Submission({ attempt, onSaved }: { attempt: PracticeAttempt; onSaved: () => void }) {
+  const [url, setUrl] = useState("");
+  const [scores, setScores] = useState(attempt.scores ?? [0, 0, 0, 0, 0]);
+  const [feedback, setFeedback] = useState(attempt.feedback ?? "");
+  const [message, setMessage] = useState("");
+  const [busy, setBusy] = useState(false);
+
+  async function loadVideo() {
+    setMessage("");
+    setBusy(true);
+    try {
+      const { data, error } = await supabase.storage
+        .from("academy-recordings")
+        .createSignedUrl(attempt.id, 300);
+      if (error || !data) throw new Error("No se pudo abrir la grabación.");
+      setUrl(data.signedUrl);
+    } catch (error) {
+      setMessage(error instanceof Error ? error.message : "No se pudo abrir la grabación.");
+    } finally {
+      setBusy(false);
+    }
+  }
+
+  async function grade(event: FormEvent<HTMLFormElement>) {
+    event.preventDefault();
+    setBusy(true);
+    setMessage("");
+    try {
+      await practiceRequest({ action: "grade", attempt: attempt.id, scores, feedback });
+      setMessage("Evaluación guardada.");
+      onSaved();
+    } catch (error) {
+      setMessage(error instanceof Error ? error.message : "No se guardó la evaluación.");
+    } finally {
+      setBusy(false);
+    }
+  }
+
+  return (
+    <details className="space-y-4 rounded-xl border border-border bg-card p-4">
+      <summary className="cursor-pointer font-medium">
+        {attempt.full_name} · Clase {attempt.lesson} · {attempt.duration_seconds} s ·{" "}
+        {attempt.scores ? "Calificada" : "Por evaluar"}
+      </summary>
+      <p className="text-sm">{attempt.prompt}</p>
+      {url && (
+        <video
+          controls
+          playsInline
+          src={url}
+          className="aspect-video w-full max-w-2xl rounded-lg bg-black"
+        />
+      )}
+      <Button size="sm" variant="outline" disabled={busy} onClick={() => void loadVideo()}>
+        <Play /> {url ? "Renovar enlace de video" : "Cargar video"}
+      </Button>
+      <form onSubmit={(event) => void grade(event)} className="space-y-3">
+        <fieldset className="grid gap-2 sm:grid-cols-2" disabled={busy}>
+          <legend className="mb-2 text-sm font-medium">Rúbrica</legend>
+          {rubric.map((criterion, index) => (
+            <label
+              key={criterion}
+              className="flex items-center justify-between gap-2 rounded border border-border p-2 text-sm"
+            >
+              {criterion}
+              <select
+                required
+                value={scores[index] || ""}
+                onChange={(event) =>
+                  setScores(
+                    scores.map((value, position) =>
+                      position === index ? Number(event.currentTarget.value) : value,
+                    ),
+                  )
+                }
+                className="rounded border border-input bg-background p-1.5"
+              >
+                <option value="">—</option>
+                {[1, 2, 3, 4, 5].map((value) => (
+                  <option key={value} value={value}>
+                    {value}/5
+                  </option>
+                ))}
+              </select>
+            </label>
+          ))}
+        </fieldset>
+        <label className="block space-y-2 text-sm">
+          <span>Retroalimentación para la alumna</span>
+          <Textarea
+            value={feedback}
+            disabled={busy}
+            onChange={(event) => setFeedback(event.currentTarget.value)}
+            maxLength={3000}
+          />
+        </label>
+        <Button type="submit" disabled={busy || scores.some((value) => !value)}>
+          <ClipboardCheck /> Guardar evaluación
+        </Button>
+      </form>
+      {message && (
+        <p role="status" className="text-sm">
+          {message}
+        </p>
+      )}
+    </details>
+  );
+}

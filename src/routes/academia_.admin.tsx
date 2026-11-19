@@ -1,0 +1,493 @@
+import fzLogo from "@/assets/fz-logo.png.asset.json";
+import { ClassAccess, InstructorStudio } from "@/components/campus/InstructorStudio";
+import { createFileRoute, Link } from "@tanstack/react-router";
+import { useEffect, useState, type FormEvent } from "react";
+import { Button } from "@/components/ui/button";
+import { Label } from "@/components/ui/label";
+import { Textarea } from "@/components/ui/textarea";
+import { supabase } from "@/integrations/supabase/client";
+import type {
+  AdminMutation,
+  Applicant,
+  QuestionEdit,
+  ResponseType,
+} from "@/lib/campus-admin-contracts";
+
+export const Route = createFileRoute("/academia_/admin")({
+  head: () => ({
+    meta: [
+      { title: "Administración del campus | Academia Fernando Zea" },
+      { name: "robots", content: "noindex, nofollow" },
+    ],
+  }),
+  component: Admin,
+});
+
+type QuestionCatalog = {
+  source: string;
+  units: { id: string; title: string; questions: QuestionEdit[] }[];
+  edits: QuestionEdit[];
+};
+
+async function adminRequest<T>(
+  view: string,
+  signal?: AbortSignal,
+  mutation?: AdminMutation,
+): Promise<T> {
+  const { data, error } = await supabase.auth.getSession();
+  if (error || !data.session) throw new Error("Inicia sesión con tu cuenta de administrador.");
+  const response = await fetch(`/api/campus/admin?view=${view}`, {
+    method: mutation ? "POST" : "GET",
+    cache: "no-store",
+    headers: {
+      Authorization: `Bearer ${data.session.access_token}`,
+      ...(mutation ? { "Content-Type": "application/json" } : {}),
+    },
+    body: mutation ? JSON.stringify(mutation) : undefined,
+    signal: AbortSignal.any([...(signal ? [signal] : []), AbortSignal.timeout(20000)]),
+  });
+  if (response.status === 401) throw new Error("Tu sesión caducó. Vuelve a iniciar sesión.");
+  if (response.status === 403)
+    throw new Error("El acceso a este panel requiere el rol de administrador.");
+  if (response.status === 409)
+    throw new Error("El manual cambió. Actualiza el panel antes de guardar.");
+  if (response.status === 400)
+    throw new Error(
+      "No se pudo guardar el cambio. Revisa los datos y el estado de la inscripción.",
+    );
+  if (!response.ok)
+    throw new Error("El servicio de administración no está disponible. Intenta nuevamente.");
+  return response.json() as Promise<T>;
+}
+
+function Admin() {
+  const [view, setView] = useState<"applicants" | "questions" | "evaluation">("applicants");
+  return (
+    <main className="mx-auto max-w-6xl space-y-8 px-5 py-10 sm:px-8">
+      <header className="space-y-3">
+        <img
+          src={fzLogo.url}
+          alt="Fernando Zea"
+          width={962}
+          height={900}
+          className="h-16 w-auto object-contain"
+        />
+        <Link to="/academia/campus" className="text-sm underline">
+          Volver al campus
+        </Link>
+        <h1 className="font-display text-3xl sm:text-4xl">Administración del campus</h1>
+      </header>
+      <nav aria-label="Administración" className="flex flex-wrap gap-3 border-b border-border pb-4">
+        <Button
+          variant={view === "applicants" ? "default" : "outline"}
+          aria-pressed={view === "applicants"}
+          onClick={() => setView("applicants")}
+        >
+          Alumnas
+        </Button>
+        <Button
+          variant={view === "questions" ? "default" : "outline"}
+          aria-pressed={view === "questions"}
+          onClick={() => setView("questions")}
+        >
+          Preguntas
+        </Button>
+        <Button
+          variant={view === "evaluation" ? "default" : "outline"}
+          aria-pressed={view === "evaluation"}
+          onClick={() => setView("evaluation")}
+        >
+          Evaluación
+        </Button>
+      </nav>
+      {view === "applicants" ? (
+        <Applicants />
+      ) : view === "questions" ? (
+        <Questions />
+      ) : (
+        <InstructorStudio />
+      )}
+    </main>
+  );
+}
+
+function useAdminData<T>(view: string) {
+  const [data, setData] = useState<T>();
+  const [error, setError] = useState("");
+  const [revision, setRevision] = useState(0);
+  useEffect(() => {
+    const controller = new AbortController();
+    void adminRequest<T>(view, controller.signal)
+      .then((result) => {
+        if (!controller.signal.aborted) setData(result);
+      })
+      .catch((reason: unknown) => {
+        if (!controller.signal.aborted)
+          setError(reason instanceof Error ? reason.message : "Error al cargar.");
+      });
+    return () => controller.abort();
+  }, [view, revision]);
+
+  function refresh() {
+    setError("");
+    setData(undefined);
+    setRevision((current) => current + 1);
+  }
+  return { data, error, refresh };
+}
+
+const statuses: Record<Applicant["status"], string> = {
+  pending: "Pendiente",
+  active: "Activa",
+  expired: "Vencida",
+  scheduled: "Programada",
+  suspended: "Suspendida",
+  revoked: "Revocada",
+};
+
+function Applicants() {
+  const { data, error, refresh } = useAdminData<Applicant[]>("applicants");
+  const [filter, setFilter] = useState("all");
+  const [manageAccess, setManageAccess] = useState("");
+  const [pending, setPending] = useState("");
+  const [notice, setNotice] = useState("");
+  const [failure, setFailure] = useState("");
+
+  async function decide(applicant: Applicant, decision: "active" | "suspended" | "revoked") {
+    setNotice("");
+    setFailure("");
+    setPending(applicant.id);
+    try {
+      await adminRequest("applicants", undefined, {
+        action: "access",
+        userId: applicant.id,
+        decision,
+      });
+      setNotice(`Inscripción de ${applicant.full_name}: ${statuses[decision].toLowerCase()}.`);
+      refresh();
+    } catch (reason) {
+      setFailure(reason instanceof Error ? reason.message : "No se pudo guardar.");
+    } finally {
+      setPending("");
+    }
+  }
+
+  const rows = data?.filter(({ status }) => filter === "all" || status === filter);
+  return (
+    <section className="space-y-4" aria-labelledby="applicants-heading">
+      <div className="flex flex-wrap items-end justify-between gap-4">
+        <div className="space-y-2">
+          <h2 id="applicants-heading" className="font-display text-2xl">
+            Solicitudes e inscripciones
+          </h2>
+          <p className="text-sm text-muted-foreground">
+            Solo se puede aprobar un correo confirmado.
+          </p>
+        </div>
+        <div className="flex items-end gap-3">
+          <div className="space-y-2">
+            <Label htmlFor="applicant-status">Estado</Label>
+            <select
+              id="applicant-status"
+              value={filter}
+              onChange={(event) => setFilter(event.currentTarget.value)}
+              className="block rounded-md border border-input bg-background p-2 text-sm"
+            >
+              <option value="all">Todas</option>
+              {Object.entries(statuses).map(([key, label]) => (
+                <option key={key} value={key}>
+                  {label}
+                </option>
+              ))}
+            </select>
+          </div>
+          <Button variant="outline" onClick={refresh} disabled={!!pending}>
+            Actualizar
+          </Button>
+        </div>
+      </div>
+      {notice && <p role="status">{notice}</p>}
+      {(error || failure) && <p role="alert">{error || failure}</p>}
+      {!data && !error && <p role="status">Cargando solicitudes…</p>}
+      {rows?.length === 0 && <p>No hay alumnas con este estado.</p>}
+      {rows?.map((applicant) => (
+        <article
+          key={applicant.id}
+          className="flex flex-wrap items-center justify-between gap-4 rounded-xl border border-border bg-card p-4"
+        >
+          <div className="min-w-0 break-words">
+            <h3 className="font-medium">{applicant.full_name}</h3>
+            <p className="text-sm text-muted-foreground">{applicant.email}</p>
+            <p className="mt-1 text-sm">
+              {statuses[applicant.status]} ·{" "}
+              {applicant.confirmed ? "Correo confirmado" : "Correo sin confirmar"}
+            </p>
+          </div>
+          <div className="flex flex-wrap gap-2">
+            {applicant.status !== "active" && (
+              <Button
+                disabled={!!pending || !applicant.confirmed}
+                onClick={() => void decide(applicant, "active")}
+              >
+                {applicant.status === "pending" ? "Aprobar" : "Activar acceso"}
+              </Button>
+            )}
+            {applicant.status !== "pending" && (
+              <Button
+                variant="outline"
+                aria-expanded={manageAccess === applicant.id}
+                disabled={!!pending}
+                onClick={() => setManageAccess(manageAccess === applicant.id ? "" : applicant.id)}
+              >
+                Gestionar clases
+              </Button>
+            )}
+            {["active", "scheduled"].includes(applicant.status) && (
+              <Button
+                variant="outline"
+                disabled={!!pending}
+                onClick={() => void decide(applicant, "suspended")}
+              >
+                Suspender
+              </Button>
+            )}
+            {applicant.status !== "revoked" && (
+              <Button
+                variant="outline"
+                disabled={!!pending}
+                onClick={() => void decide(applicant, "revoked")}
+              >
+                {applicant.status === "pending" ? "Rechazar" : "Revocar acceso"}
+              </Button>
+            )}
+          </div>
+          {manageAccess === applicant.id && applicant.status !== "pending" && (
+            <ClassAccess student={applicant.id} />
+          )}
+        </article>
+      ))}
+    </section>
+  );
+}
+
+const responseLabels: Record<ResponseType, string> = {
+  original: "Formato original",
+  text: "Texto libre",
+  "yes-no": "Sí o no",
+  scale: "Escala del 1 al 10",
+};
+
+function Questions() {
+  const { data, error, refresh } = useAdminData<QuestionCatalog>("questions");
+  const [selected, setSelected] = useState("");
+  const [editing, setEditing] = useState<QuestionEdit>();
+  const [busy, setBusy] = useState(false);
+  const [notice, setNotice] = useState("");
+  const [failure, setFailure] = useState("");
+  const unit = data?.units.find(({ id }) => id === selected) ?? data?.units[0];
+  const edits = data?.edits.filter(({ unit_id }) => unit_id === unit?.id) ?? [];
+  const questions = [
+    ...(unit?.questions.map(
+      (original) => edits.find(({ field_key }) => field_key === original.field_key) ?? original,
+    ) ?? []),
+    ...edits.filter(({ field_key }) => field_key.startsWith("custom:")),
+  ];
+
+  async function save(reset: boolean) {
+    if (!data || !editing || busy) return;
+    setFailure("");
+    setNotice("");
+    setBusy(true);
+    try {
+      await adminRequest("questions", undefined, {
+        action: "question",
+        source: data.source,
+        question: editing,
+        reset,
+      });
+      setNotice(reset ? "Cambio eliminado." : "Pregunta guardada.");
+      setEditing(undefined);
+      refresh();
+    } catch (reason) {
+      setFailure(reason instanceof Error ? reason.message : "No se pudo guardar.");
+    } finally {
+      setBusy(false);
+    }
+  }
+
+  function submit(event: FormEvent<HTMLFormElement>) {
+    event.preventDefault();
+    void save(false);
+  }
+
+  return (
+    <section className="space-y-4" aria-labelledby="questions-heading">
+      <div className="flex flex-wrap items-center justify-between gap-3">
+        <h2 id="questions-heading" className="font-display text-2xl">
+          Preguntas del curso
+        </h2>
+        <Button
+          variant="outline"
+          disabled={busy}
+          onClick={() => {
+            setEditing(undefined);
+            refresh();
+          }}
+        >
+          Actualizar
+        </Button>
+      </div>
+      {notice && <p role="status">{notice}</p>}
+      {error && <p role="alert">{error}</p>}
+      {!data && !error && <p role="status">Cargando preguntas…</p>}
+      {data && unit && (
+        <>
+          <div className="flex flex-wrap items-end gap-4">
+            <div className="min-w-0 space-y-2">
+              <Label htmlFor="question-unit">Sección del curso</Label>
+              <select
+                id="question-unit"
+                value={unit.id}
+                disabled={busy}
+                onChange={(event) => {
+                  setSelected(event.currentTarget.value);
+                  setEditing(undefined);
+                }}
+                className="block max-w-full rounded-md border border-input bg-background p-2"
+              >
+                {data.units.map(({ id, title }) => (
+                  <option key={id} value={id}>
+                    {title}
+                  </option>
+                ))}
+              </select>
+            </div>
+            <Button
+              disabled={busy}
+              onClick={() => {
+                setFailure("");
+                setEditing({
+                  unit_id: unit.id,
+                  field_key: `custom:${crypto.randomUUID()}`,
+                  label: "",
+                  response_type: "text",
+                  hidden: false,
+                });
+              }}
+            >
+              Añadir pregunta
+            </Button>
+          </div>
+          {editing && (
+            <form
+              onSubmit={submit}
+              className="space-y-4 rounded-xl border border-border bg-card p-4"
+            >
+              <div className="space-y-2">
+                <Label htmlFor="question-label">Pregunta</Label>
+                <Textarea
+                  id="question-label"
+                  maxLength={1000}
+                  required
+                  autoFocus
+                  disabled={busy}
+                  value={editing.label}
+                  onChange={(event) => setEditing({ ...editing, label: event.currentTarget.value })}
+                />
+              </div>
+              <div className="space-y-2">
+                <Label htmlFor="question-type">Tipo de respuesta</Label>
+                <select
+                  id="question-type"
+                  value={editing.response_type}
+                  disabled={busy}
+                  onChange={(event) =>
+                    setEditing({
+                      ...editing,
+                      response_type: event.currentTarget.value as ResponseType,
+                    })
+                  }
+                  className="block rounded-md border border-input bg-background p-2"
+                >
+                  {Object.entries(responseLabels)
+                    .filter(
+                      ([key]) => key !== "original" || !editing.field_key.startsWith("custom:"),
+                    )
+                    .map(([key, label]) => (
+                      <option key={key} value={key}>
+                        {label}
+                      </option>
+                    ))}
+                </select>
+              </div>
+              <label className="flex items-center gap-2 text-sm">
+                <input
+                  type="checkbox"
+                  checked={editing.hidden}
+                  disabled={busy}
+                  onChange={(event) =>
+                    setEditing({ ...editing, hidden: event.currentTarget.checked })
+                  }
+                />{" "}
+                Ocultar a las alumnas
+              </label>
+              {failure && <p role="alert">{failure}</p>}
+              <div className="flex flex-wrap gap-2">
+                <Button type="submit" disabled={busy || !editing.label.trim()}>
+                  {busy ? "Guardando…" : "Guardar pregunta"}
+                </Button>
+                <Button
+                  type="button"
+                  variant="outline"
+                  disabled={busy}
+                  onClick={() => setEditing(undefined)}
+                >
+                  Cancelar
+                </Button>
+                {edits.some(({ field_key }) => field_key === editing.field_key) && (
+                  <Button
+                    type="button"
+                    variant="outline"
+                    disabled={busy}
+                    onClick={() => void save(true)}
+                  >
+                    {editing.field_key.startsWith("custom:")
+                      ? "Eliminar pregunta"
+                      : "Restaurar original"}
+                  </Button>
+                )}
+              </div>
+            </form>
+          )}
+          {!questions.length && <p>Esta sección todavía no tiene preguntas.</p>}
+          <ul className="space-y-2">
+            {questions.map((question) => (
+              <li
+                key={question.field_key}
+                className="flex items-start justify-between gap-4 rounded-lg border border-border p-3"
+              >
+                <div className="min-w-0 break-words">
+                  <p>{question.label}</p>
+                  <p className="text-sm text-muted-foreground">
+                    {question.hidden ? "Oculta" : "Visible"} ·{" "}
+                    {responseLabels[question.response_type]}
+                  </p>
+                </div>
+                <Button
+                  variant="outline"
+                  disabled={busy}
+                  onClick={() => {
+                    setFailure("");
+                    setEditing({ ...question });
+                  }}
+                >
+                  Editar
+                </Button>
+              </li>
+            ))}
+          </ul>
+        </>
+      )}
+    </section>
+  );
+}

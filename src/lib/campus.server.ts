@@ -1,8 +1,10 @@
+import { practiceAction } from "./campus-practice";
+import { courseSlides } from "../components/campus/course-fields";
+import { adminMutationSchema, questionEditSchema } from "./campus-admin-contracts";
 import { z } from "zod";
 import {
   AccessDenied,
   loadAuthorizedCourse,
-  loadAuthorizedManual,
   type ServerDependencies,
 } from "../../academy-local/access/access.server";
 
@@ -15,11 +17,6 @@ const configSchema = z.object({
       return url?.protocol === "https:" && url.origin === value;
     }),
   ACADEMY_SUPABASE_PUBLIC_KEY: z.string().min(1),
-});
-
-const privateCourseConfigSchema = z.object({
-  ACADEMY_SUPABASE_SERVICE_KEY: z.string().min(1),
-  ACADEMY_PROGRAM_ID: z.string().uuid(),
 });
 
 const courseSchema = z.object({
@@ -78,9 +75,16 @@ function sessionCookie(url: URL, token: string, maxAge: number) {
 export async function handleCampus(request: Request, env: unknown): Promise<Response> {
   const url = new URL(request.url);
   const endpoint = url.pathname;
-  const method =
-    endpoint === "/api/campus/course" || endpoint === "/api/campus/manual" ? "GET" : "POST";
-  if (request.method !== method) return reply(405, { error: "method" });
+  const admin = endpoint === "/api/campus/admin";
+  const practice = endpoint === "/api/campus/practice";
+  const method = request.method;
+  const allowed =
+    admin || practice
+      ? ["GET", "POST"]
+      : endpoint === "/api/campus/course" || endpoint === "/api/campus/manual"
+        ? ["GET"]
+        : ["POST"];
+  if (!allowed.includes(method)) return reply(405, { error: "method" });
   if (method === "POST" && request.headers.get("origin") !== url.origin) {
     return reply(403, { error: "origin" });
   }
@@ -98,7 +102,8 @@ export async function handleCampus(request: Request, env: unknown): Promise<Resp
   const authorization = request.headers.get("authorization");
   const bearer = authorization?.startsWith("Bearer ") ? authorization.slice(7) : undefined;
   const session = tokenSchema.safeParse(bearer ?? cookie);
-  if (method === "GET" && !session.success) return reply(401, { error: "session" });
+  if ((method === "GET" || admin || practice) && !session.success)
+    return reply(401, { error: "session" });
 
   const bindings = { ...process.env, ...(env as Record<string, unknown>) };
   const config = configSchema.safeParse({
@@ -148,12 +153,110 @@ export async function handleCampus(request: Request, env: unknown): Promise<Resp
       );
     }
 
-    const privateConfig = privateCourseConfigSchema.safeParse({
-      ACADEMY_SUPABASE_SERVICE_KEY:
-        bindings.SUPABASE_SERVICE_ROLE_KEY ?? bindings.ACADEMY_SUPABASE_SERVICE_KEY,
-      ACADEMY_PROGRAM_ID: bindings.ACADEMY_PROGRAM_ID,
-    });
-    if (!privateConfig.success) return reply(503, { error: "unavailable" });
+    const program = z.string().uuid().safeParse(bindings.ACADEMY_PROGRAM_ID);
+    if (!program.success || !session.success) return reply(503, { error: "unavailable" });
+    const programId = program.data;
+    const rpc = (name: string, args: Record<string, unknown>, token = session.data) =>
+      upstream(`/rest/v1/rpc/${name}`, publicKey, {
+        method: "POST",
+        headers: { Authorization: `Bearer ${token}`, "Content-Type": "application/json" },
+        body: JSON.stringify(args),
+      });
+
+    if (practice) {
+      if (method === "GET") {
+        if (url.searchParams.get("instructor") === "1") {
+          const permission = await rpc("academy_is_admin", {});
+          if (!permission.ok) return adminRpcError(permission);
+          if ((await permission.json()) !== true) return reply(403, { error: "access" });
+        }
+        const rawLesson = url.searchParams.get("lesson");
+        const lesson = rawLesson === null ? null : Number(rawLesson);
+        if (lesson !== null && (!Number.isInteger(lesson) || lesson < 1 || lesson > 12)) {
+          return reply(400, { error: "lesson" });
+        }
+        const result = await rpc("academy_practice_history", {
+          target_program: programId,
+          target_lesson: lesson,
+        });
+        return result.ok ? reply(200, await result.json()) : adminRpcError(result);
+      }
+      const input = practiceAction.safeParse(await request.json().catch(() => null));
+      if (!input.success) return reply(400, { error: "input" });
+      const payload = input.data;
+      const params = { target_program: programId };
+      switch (payload.action) {
+        case "draw": {
+          const result = await rpc("academy_practice_draw", {
+            ...params,
+            target_lesson: payload.lesson,
+            category_choice: payload.category,
+            difficulty_choice: payload.difficulty,
+          });
+          return result.ok ? reply(200, (await result.json())[0] ?? null) : adminRpcError(result);
+        }
+        case "submit": {
+          const result = await rpc("academy_practice_submit", {
+            ...params,
+            target_attempt: payload.attempt,
+            seconds: payload.seconds,
+          });
+          return result.ok ? reply(200, { ok: true }) : adminRpcError(result);
+        }
+        case "lessons": {
+          const result = await rpc("academy_admin_lessons", {
+            ...params,
+            target_user: payload.student,
+            lessons: payload.lessons ?? null,
+          });
+          return result.ok ? reply(200, await result.json()) : adminRpcError(result);
+        }
+        case "grade": {
+          const result = await rpc("academy_practice_grade", {
+            ...params,
+            target_attempt: payload.attempt,
+            ratings: payload.scores,
+            notes: payload.feedback,
+          });
+          return result.ok ? reply(200, { ok: true }) : adminRpcError(result);
+        }
+      }
+    }
+
+    const mutation =
+      admin && method === "POST"
+        ? adminMutationSchema.safeParse(await request.json().catch(() => null))
+        : undefined;
+    if (mutation && !mutation.success) return reply(400, { error: "input" });
+
+    if (admin && method === "GET" && url.searchParams.get("view") !== "questions") {
+      const applicants = await rpc("academy_admin_applicants", { target_program: programId });
+      if (!applicants.ok) return adminRpcError(applicants);
+      return reply(200, await applicants.json());
+    }
+    if (mutation?.data?.action === "access") {
+      const result = await rpc("academy_admin_set_access", {
+        target_program: programId,
+        target_user: mutation.data.userId,
+        decision: mutation.data.decision,
+      });
+      return result.ok ? reply(200, { ok: true }) : adminRpcError(result);
+    }
+
+    const serviceKey = z
+      .string()
+      .min(1)
+      .safeParse(bindings.SUPABASE_SERVICE_ROLE_KEY ?? bindings.ACADEMY_SUPABASE_SERVICE_KEY);
+    if (!serviceKey.success) return reply(503, { error: "unavailable" });
+
+    const readEdits = async (source: string) => {
+      const response = await rpc("academy_read_question_edits", {
+        target_program: programId,
+        target_source: source,
+      });
+      if (!response.ok) throw new Error("Questions unavailable");
+      return z.array(questionEditSchema).parse(await response.json());
+    };
 
     const deps: ServerDependencies = {
       async verifyBearer(bearer) {
@@ -174,7 +277,7 @@ export async function handleCampus(request: Request, env: unknown): Promise<Resp
         };
       },
       async readCourse(programId) {
-        const key = privateConfig.data.ACADEMY_SUPABASE_SERVICE_KEY;
+        const key = serviceKey.data;
         const response = await upstream(
           `/storage/v1/object/authenticated/academy-private/${programId}.json`,
           key,
@@ -184,9 +287,9 @@ export async function handleCampus(request: Request, env: unknown): Promise<Resp
         return courseSchema.parse(await response.json());
       },
       async readManual(programId) {
-        const key = privateConfig.data.ACADEMY_SUPABASE_SERVICE_KEY;
+        const key = serviceKey.data;
         const response = await upstream(
-          `/storage/v1/object/authenticated/academy-private/${programId}.pdf`,
+          `/storage/v1/object/authenticated/academy-private/${programId}-instructor.pdf`,
           key,
           { headers: key.startsWith("sb_") ? {} : { Authorization: `Bearer ${key}` } },
         );
@@ -195,27 +298,102 @@ export async function handleCampus(request: Request, env: unknown): Promise<Resp
       },
     };
 
-    if (!session.success) return reply(401, { error: "session" });
+    if (admin) {
+      const permission = await rpc("academy_is_admin", {});
+      if (!permission.ok) return adminRpcError(permission);
+      if ((await permission.json()) !== true) return reply(403, { error: "access" });
+      const course = await deps.readCourse(programId);
+      const catalog = course.units.map((unit) => ({
+        id: unit.id,
+        title: unit.title,
+        questions: courseSlides(unit).flatMap(({ field }) =>
+          field
+            ? [
+                {
+                  unit_id: unit.id,
+                  field_key: field.key,
+                  label: field.label,
+                  response_type: "original",
+                  hidden: false,
+                },
+              ]
+            : [],
+        ),
+      }));
+      if (mutation?.data?.action === "question") {
+        const { source, question, reset } = mutation.data;
+        if (source !== course.sourceSha256) return reply(409, { error: "course-changed" });
+        const unit = catalog.find(({ id }) => id === question.unit_id);
+        const custom = /^custom:[0-9a-f-]{36}$/i.test(question.field_key);
+        if (
+          !unit ||
+          (!custom && !unit.questions.some(({ field_key }) => field_key === question.field_key))
+        ) {
+          return reply(400, { error: "question" });
+        }
+        const result = await rpc("academy_admin_write_question", {
+          target_program: programId,
+          target_source: source,
+          target_unit: question.unit_id,
+          target_key: question.field_key,
+          question_label: question.label,
+          question_type: question.response_type,
+          question_hidden: question.hidden,
+          reset_question: reset,
+        });
+        return result.ok ? reply(200, { ok: true }) : adminRpcError(result);
+      }
+      return reply(200, {
+        source: course.sourceSha256,
+        units: catalog,
+        edits: await readEdits(course.sourceSha256),
+      });
+    }
+
     if (endpoint === "/api/campus/manual") {
-      const manual = await loadAuthorizedManual(
-        session.data,
-        privateConfig.data.ACADEMY_PROGRAM_ID,
-        deps,
-      );
+      const permission = await rpc("academy_is_admin", {});
+      if (!permission.ok) return adminRpcError(permission);
+      if ((await permission.json()) !== true) return reply(403, { error: "access" });
+      const manual = await deps.readManual!(programId);
       return new Response(manual, {
         status: 200,
         headers: {
           "Content-Type": "application/pdf",
           "Cache-Control": "private, no-store",
           "X-Content-Type-Options": "nosniff",
-          "Content-Disposition": 'inline; filename="manual.pdf"',
+          "Content-Disposition": 'attachment; filename="manual-instructor.pdf"',
         },
       });
     }
-    const course = await loadAuthorizedCourse(session.data, privateConfig.data.ACADEMY_PROGRAM_ID, deps);
-    return reply(200, course);
+    const course = await loadAuthorizedCourse(session.data, programId, deps);
+    const grants = await rpc("academy_my_lessons", { target_program: programId });
+    if (!grants.ok) return adminRpcError(grants);
+    const unlockedLessons = z.array(z.number().int().min(1).max(12)).parse(await grants.json());
+    const units = course.units.filter(
+      (unit) =>
+        unit.kind === "introduction" ||
+        (unit.kind === "session" &&
+          unit.sessionNumber &&
+          unlockedLessons.includes(unit.sessionNumber)) ||
+        (unit.kind === "annex" && unit.id !== "anexo-a" && unlockedLessons.length === 12),
+    );
+    const unitIds = new Set(units.map((unit) => unit.id));
+    const edits = await readEdits(course.sourceSha256);
+    return reply(200, {
+      ...course,
+      units,
+      unlockedLessons,
+      questionEdits: edits.filter((edit) => unitIds.has(edit.unit_id)),
+    });
   } catch (error) {
     if (error instanceof AccessDenied) return reply(403, { error: "access" });
     return reply(503, { error: "unavailable" });
   }
+}
+
+function adminRpcError(response: Response) {
+  if (response.status === 401) return reply(401, { error: "session" });
+  if (response.status === 403) return reply(403, { error: "access" });
+  if (response.status === 400) return reply(400, { error: "decision" });
+  return reply(503, { error: "unavailable" });
 }

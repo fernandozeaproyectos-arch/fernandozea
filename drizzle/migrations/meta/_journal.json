@@ -22,6 +22,20 @@
       "when": 1795048333538,
       "tag": "0002_academy_student_answers",
       "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "7",
+      "when": 1795060800000,
+      "tag": "0003_academy_admin",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "7",
+      "when": 1795060800001,
+      "tag": "0004_academy_practice",
+      "breakpoints": true
     }
   ]
 }

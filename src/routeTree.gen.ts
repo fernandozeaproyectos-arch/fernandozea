@@ -20,7 +20,9 @@ import { Route as MediosRouteImport } from './routes/medios'
 import { Route as MediosPropiosRouteImport } from './routes/medios-propios'
 import { Route as PrensaRouteImport } from './routes/prensa'
 import { Route as ResetPasswordRouteImport } from './routes/reset-password'
+import { Route as AcademiaAdminRouteImport } from './routes/academia_.admin'
 import { Route as AcademiaCampusRouteImport } from './routes/academia_.campus'
+import { Route as AcademiaRegistroRouteImport } from './routes/academia_.registro'
 import { Route as InsightsIndexRouteImport } from './routes/insights.index'
 import { Route as InsightsSlugRouteImport } from './routes/insights.$slug'
 import { Route as ServiciosComunicacionPrRouteImport } from './routes/servicios.comunicacion-pr'
@@ -81,9 +83,19 @@ const ResetPasswordRoute = ResetPasswordRouteImport.update({
   path: '/reset-password',
   getParentRoute: () => rootRouteImport,
 } as any)
+const AcademiaAdminRoute = AcademiaAdminRouteImport.update({
+  id: '/academia_/admin',
+  path: '/academia/admin',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const AcademiaCampusRoute = AcademiaCampusRouteImport.update({
   id: '/academia_/campus',
   path: '/academia/campus',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AcademiaRegistroRoute = AcademiaRegistroRouteImport.update({
+  id: '/academia_/registro',
+  path: '/academia/registro',
   getParentRoute: () => rootRouteImport,
 } as any)
 const InsightsIndexRoute = InsightsIndexRouteImport.update({
@@ -120,7 +132,9 @@ export interface FileRoutesByFullPath {
   '/medios-propios': typeof MediosPropiosRoute
   '/prensa': typeof PrensaRoute
   '/reset-password': typeof ResetPasswordRoute
+  '/academia/admin': typeof AcademiaAdminRoute
   '/academia/campus': typeof AcademiaCampusRoute
+  '/academia/registro': typeof AcademiaRegistroRoute
   '/insights/$slug': typeof InsightsSlugRoute
   '/servicios/comunicacion-pr': typeof ServiciosComunicacionPrRoute
   '/servicios/marketing-digital': typeof ServiciosMarketingDigitalRoute
@@ -138,7 +152,9 @@ export interface FileRoutesByTo {
   '/medios-propios': typeof MediosPropiosRoute
   '/prensa': typeof PrensaRoute
   '/reset-password': typeof ResetPasswordRoute
+  '/academia/admin': typeof AcademiaAdminRoute
   '/academia/campus': typeof AcademiaCampusRoute
+  '/academia/registro': typeof AcademiaRegistroRoute
   '/insights/$slug': typeof InsightsSlugRoute
   '/servicios/comunicacion-pr': typeof ServiciosComunicacionPrRoute
   '/servicios/marketing-digital': typeof ServiciosMarketingDigitalRoute
@@ -157,7 +173,9 @@ export interface FileRoutesById {
   '/medios-propios': typeof MediosPropiosRoute
   '/prensa': typeof PrensaRoute
   '/reset-password': typeof ResetPasswordRoute
+  '/academia_/admin': typeof AcademiaAdminRoute
   '/academia_/campus': typeof AcademiaCampusRoute
+  '/academia_/registro': typeof AcademiaRegistroRoute
   '/insights/$slug': typeof InsightsSlugRoute
   '/servicios/comunicacion-pr': typeof ServiciosComunicacionPrRoute
   '/servicios/marketing-digital': typeof ServiciosMarketingDigitalRoute
@@ -177,7 +195,9 @@ export interface FileRouteTypes {
     | '/medios-propios'
     | '/prensa'
     | '/reset-password'
+    | '/academia/admin'
     | '/academia/campus'
+    | '/academia/registro'
     | '/insights/$slug'
     | '/servicios/comunicacion-pr'
     | '/servicios/marketing-digital'
@@ -195,7 +215,9 @@ export interface FileRouteTypes {
     | '/medios-propios'
     | '/prensa'
     | '/reset-password'
+    | '/academia/admin'
     | '/academia/campus'
+    | '/academia/registro'
     | '/insights/$slug'
     | '/servicios/comunicacion-pr'
     | '/servicios/marketing-digital'
@@ -213,7 +235,9 @@ export interface FileRouteTypes {
     | '/medios-propios'
     | '/prensa'
     | '/reset-password'
+    | '/academia_/admin'
     | '/academia_/campus'
+    | '/academia_/registro'
     | '/insights/$slug'
     | '/servicios/comunicacion-pr'
     | '/servicios/marketing-digital'
@@ -232,7 +256,9 @@ export interface RootRouteChildren {
   MediosPropiosRoute: typeof MediosPropiosRoute
   PrensaRoute: typeof PrensaRoute
   ResetPasswordRoute: typeof ResetPasswordRoute
+  AcademiaAdminRoute: typeof AcademiaAdminRoute
   AcademiaCampusRoute: typeof AcademiaCampusRoute
+  AcademiaRegistroRoute: typeof AcademiaRegistroRoute
   InsightsSlugRoute: typeof InsightsSlugRoute
   ServiciosComunicacionPrRoute: typeof ServiciosComunicacionPrRoute
   ServiciosMarketingDigitalRoute: typeof ServiciosMarketingDigitalRoute
@@ -318,11 +344,25 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ResetPasswordRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/academia_/admin': {
+      id: '/academia_/admin'
+      path: '/academia/admin'
+      fullPath: '/academia/admin'
+      preLoaderRoute: typeof AcademiaAdminRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/academia_/campus': {
       id: '/academia_/campus'
       path: '/academia/campus'
       fullPath: '/academia/campus'
       preLoaderRoute: typeof AcademiaCampusRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/academia_/registro': {
+      id: '/academia_/registro'
+      path: '/academia/registro'
+      fullPath: '/academia/registro'
+      preLoaderRoute: typeof AcademiaRegistroRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/insights/': {
@@ -368,7 +408,9 @@ const rootRouteChildren: RootRouteChildren = {
   MediosPropiosRoute: MediosPropiosRoute,
   PrensaRoute: PrensaRoute,
   ResetPasswordRoute: ResetPasswordRoute,
+  AcademiaAdminRoute: AcademiaAdminRoute,
   AcademiaCampusRoute: AcademiaCampusRoute,
+  AcademiaRegistroRoute: AcademiaRegistroRoute,
   InsightsSlugRoute: InsightsSlugRoute,
   ServiciosComunicacionPrRoute: ServiciosComunicacionPrRoute,
   ServiciosMarketingDigitalRoute: ServiciosMarketingDigitalRoute,

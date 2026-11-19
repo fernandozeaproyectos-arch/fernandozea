@@ -61,7 +61,9 @@ test("login sets an HttpOnly session and keeps tokens out of the response body",
 });
 
 test("login checks credentials without requiring course configuration or a privileged key", async () => {
-  const fetchMock = mock(async () => Response.json({ error: "invalid_credentials" }, { status: 400 }));
+  const fetchMock = mock(async () =>
+    Response.json({ error: "invalid_credentials" }, { status: 400 }),
+  );
   globalThis.fetch = fetchMock as unknown as typeof fetch;
   const response = await handleCampus(
     new Request(`${origin}/api/campus/login`, {
@@ -69,7 +71,10 @@ test("login checks credentials without requiring course configuration or a privi
       headers: { origin, "content-type": "application/json" },
       body: JSON.stringify({ email: "student@example.test", password: "wrong-password" }),
     }),
-    { SUPABASE_URL: config.SUPABASE_URL, SUPABASE_PUBLISHABLE_KEY: config.SUPABASE_PUBLISHABLE_KEY },
+    {
+      SUPABASE_URL: config.SUPABASE_URL,
+      SUPABASE_PUBLISHABLE_KEY: config.SUPABASE_PUBLISHABLE_KEY,
+    },
   );
   expect(response.status).toBe(401);
   expect(fetchMock).toHaveBeenCalledTimes(1);
@@ -91,6 +96,15 @@ test("course is read only after verifying identity and the configured program", 
       expect(JSON.parse(String(init.body))).toEqual({ target_program: program });
       return Response.json(enrolled);
     }
+    if (path === "/rest/v1/rpc/academy_my_lessons") return Response.json([]);
+    if (path === "/rest/v1/rpc/academy_read_question_edits") {
+      expect(headers.get("Authorization")).toBe(`Bearer ${token}`);
+      expect(JSON.parse(String(init.body))).toEqual({
+        target_program: program,
+        target_source: course.sourceSha256,
+      });
+      return Response.json([]);
+    }
     expect(path).toBe(`/storage/v1/object/authenticated/academy-private/${program}.json`);
     expect(headers.get("apikey")).toBe(config.SUPABASE_SERVICE_ROLE_KEY);
     reads++;
@@ -102,7 +116,7 @@ test("course is read only after verifying identity and the configured program", 
   enrolled = true;
   const authorized = await handleCampus(sessionRequest(), config);
   expect(authorized.status).toBe(200);
-  expect(await authorized.json()).toEqual(course);
+  expect(await authorized.json()).toEqual({ ...course, unlockedLessons: [], questionEdits: [] });
   expect(reads).toBe(1);
   enrolled = false;
   expect((await handleCampus(sessionRequest(), config)).status).toBe(403);
@@ -134,23 +148,140 @@ test("account bearer sessions authorize course reads without iframe cookies", as
       return Response.json({ id: "student" });
     }
     if (path === "/rest/v1/rpc/academy_can_access_program") return Response.json(true);
+    if (path === "/rest/v1/rpc/academy_my_lessons") return Response.json([]);
+    if (path === "/rest/v1/rpc/academy_read_question_edits") return Response.json([]);
     reads++;
     return Response.json(course);
   }) as unknown as typeof fetch;
-  const response = await handleCampus(new Request(`${origin}/api/campus/course`, {
-    headers: { Authorization: `Bearer ${token}` },
-  }), config);
+  const response = await handleCampus(
+    new Request(`${origin}/api/campus/course`, {
+      headers: { Authorization: `Bearer ${token}` },
+    }),
+    config,
+  );
   expect(response.status).toBe(200);
-  expect(await response.json()).toEqual(course);
+  expect(await response.json()).toEqual({ ...course, unlockedLessons: [], questionEdits: [] });
   expect(reads).toBe(1);
 });
 
 test("invalid bearer sessions cannot use a cookie to bypass identity verification", async () => {
   const fetchMock = mock(() => Promise.reject(new Error("unexpected fetch")));
   globalThis.fetch = fetchMock as unknown as typeof fetch;
-  const response = await handleCampus(new Request(`${origin}/api/campus/course`, {
-    headers: { Authorization: "Bearer invalid", cookie: `academy_session=${token}` },
-  }), config);
+  const response = await handleCampus(
+    new Request(`${origin}/api/campus/course`, {
+      headers: { Authorization: "Bearer invalid", cookie: `academy_session=${token}` },
+    }),
+    config,
+  );
   expect(response.status).toBe(401);
   expect(fetchMock).not.toHaveBeenCalled();
+});
+
+test("student tokens cannot reach the private question catalog", async () => {
+  const upstream = mock(async (input: string) => {
+    expect(new URL(input).pathname).toBe("/rest/v1/rpc/academy_is_admin");
+    return Response.json(false);
+  });
+  globalThis.fetch = upstream as unknown as typeof fetch;
+  const response = await handleCampus(
+    new Request(`${origin}/api/campus/admin?view=questions`, {
+      headers: { Authorization: `Bearer ${token}` },
+    }),
+    config,
+  );
+  expect(response.status).toBe(403);
+  expect(upstream).toHaveBeenCalledTimes(1);
+});
+
+test("admin access decisions use the caller token and configured program, without the storage key", async () => {
+  const userId = "903d14a8-2fff-44a4-aac4-50ddca5da86d";
+  globalThis.fetch = mock(async (input: string, init: RequestInit) => {
+    expect(new URL(input).pathname).toBe("/rest/v1/rpc/academy_admin_set_access");
+    expect(new Headers(init.headers).get("apikey")).toBe(config.SUPABASE_PUBLISHABLE_KEY);
+    expect(new Headers(init.headers).get("authorization")).toBe(`Bearer ${token}`);
+    expect(JSON.parse(String(init.body))).toEqual({
+      target_program: program,
+      target_user: userId,
+      decision: "active",
+    });
+    return new Response(null, { status: 204 });
+  }) as unknown as typeof fetch;
+  const response = await handleCampus(
+    new Request(`${origin}/api/campus/admin`, {
+      method: "POST",
+      headers: {
+        Authorization: `Bearer ${token}`,
+        Origin: origin,
+        "Content-Type": "application/json",
+      },
+      body: JSON.stringify({ action: "access", userId, decision: "active" }),
+    }),
+    config,
+  );
+  expect(response.status).toBe(200);
+});
+
+test("enrollment does not grant access to the instructor PDF", async () => {
+  const upstream = mock(async (input: string) => {
+    expect(new URL(input).pathname).toBe("/rest/v1/rpc/academy_is_admin");
+    return Response.json(false);
+  });
+  globalThis.fetch = upstream as unknown as typeof fetch;
+  const response = await handleCampus(
+    new Request(`${origin}/api/campus/manual`, {
+      headers: { Authorization: `Bearer ${token}` },
+    }),
+    config,
+  );
+  expect(response.status).toBe(403);
+  expect(upstream).toHaveBeenCalledTimes(1);
+});
+
+test("course response does not include material or question edits for other classes", async () => {
+  const sample = {
+    ...course,
+    units: [
+      ...course.units,
+      {
+        id: "clase-01",
+        kind: "session",
+        title: "Allowed",
+        sourcePages: [2],
+        blocks: [],
+        sessionNumber: 1,
+      },
+      {
+        id: "clase-02",
+        kind: "session",
+        title: "Locked",
+        sourcePages: [3],
+        blocks: [],
+        sessionNumber: 2,
+      },
+      { id: "anexo-a", kind: "annex", title: "Hidden bank", sourcePages: [4], blocks: [] },
+    ],
+  };
+  const edits = [
+    {
+      unit_id: "clase-01",
+      field_key: "q1",
+      label: "Visible",
+      response_type: "text",
+      hidden: false,
+    },
+    { unit_id: "clase-02", field_key: "q2", label: "Locked", response_type: "text", hidden: false },
+  ];
+  globalThis.fetch = mock(async (input: string) => {
+    const path = new URL(input).pathname;
+    if (path.endsWith("/user")) return Response.json({ id: "student" });
+    if (path.endsWith("/academy_can_access_program")) return Response.json(true);
+    if (path.endsWith("/academy_my_lessons")) return Response.json([1]);
+    if (path.endsWith("/academy_read_question_edits")) return Response.json(edits);
+    return Response.json(sample);
+  }) as unknown as typeof fetch;
+  const response = await handleCampus(sessionRequest(), config);
+  expect(response.status).toBe(200);
+  const body = await response.json();
+  expect(body.units.map(({ id }: { id: string }) => id)).toEqual(["intro", "clase-01"]);
+  expect(body.questionEdits).toEqual(edits.slice(0, 1));
 });

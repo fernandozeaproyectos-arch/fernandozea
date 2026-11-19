@@ -1,3 +1,5 @@
+import type { QuestionEdit } from "@/lib/campus-admin-contracts";
+
 export type ReadingBlock = { kind: "heading" | "paragraph" | "prompt"; text: string };
 export type CourseUnit = {
   id: string;
@@ -12,4 +14,6 @@ export type Course = {
   sourceSha256: string;
   sourcePageCount: number;
   units: CourseUnit[];
+  unlockedLessons?: number[];
+  questionEdits?: QuestionEdit[];
 };

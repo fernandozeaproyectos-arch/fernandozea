@@ -1,157 +1,479 @@
+import { practiceRequest } from "@/lib/campus-practice-client";
+import type { PracticeAttempt } from "@/lib/campus-practice";
+import fzLogo from "@/assets/fz-logo.png.asset.json";
+import { PracticeStudio } from "./PracticeStudio";
 import { useEffect, useRef, useState } from "react";
-import { BookOpen, FileText, X } from "lucide-react";
+import { ArrowLeft, ArrowRight, BookOpen, List, LockKeyhole, AudioLines } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import { Stage, useAnswers } from "./Stage";
+import { Input } from "@/components/ui/input";
+import { Label } from "@/components/ui/label";
+import { Textarea } from "@/components/ui/textarea";
+import { courseSlides, preferredNameField, type CourseSlide } from "./course-fields";
 import type { Course } from "./types";
 
 // The campus server supplies course data after checking the current enrollment.
 export function CourseReader({
   course,
   onLogout,
-  loadManual,
+  participantName,
+  accountId,
 }: {
   course: Course;
+  participantName?: string;
+  accountId: string;
   onLogout?: () => void;
-  // Fetches the private PDF with the current session and returns a local object URL.
-  loadManual?: () => Promise<string>;
 }) {
   const [selected, setSelected] = useState(0);
-  const { name, answers, saveAnswer, saving } = useAnswers();
-  const [manual, setManual] = useState<{ status: "closed" | "loading" | "error" } | { status: "open"; url: string }>({ status: "closed" });
-  const heading = useRef<HTMLHeadingElement>(null);
-  const unit = course.units[selected];
-
-  useEffect(() => {
-    return () => {
-      setManual((current) => {
-        if (current.status === "open") URL.revokeObjectURL(current.url);
-        return current;
-      });
-    };
-  }, []);
-
-  async function openManual() {
-    if (!loadManual) return;
-    setManual({ status: "loading" });
+  const storageKey = `campus-respuestas:${accountId}:${course.sourceSha256}`;
+  const [answers, setAnswers] = useState<Record<string, string>>(() => {
     try {
-      const url = await loadManual();
-      setManual({ status: "open", url });
+      const saved: unknown = JSON.parse(sessionStorage.getItem(storageKey) ?? "{}");
+      if (!saved || typeof saved !== "object" || Array.isArray(saved)) return {};
+      return Object.fromEntries(
+        Object.entries(saved).filter(
+          (entry): entry is [string, string] => typeof entry[1] === "string",
+        ),
+      );
     } catch {
-      setManual({ status: "error" });
+      return {};
+    }
+  });
+  const [storageFailed, setStorageFailed] = useState(false);
+  const [showIndex, setShowIndex] = useState(false);
+  const [practiceInProgress, setPracticeInProgress] = useState(false);
+  const [completed, setCompleted] = useState<number[]>([]);
+  useEffect(() => {
+    if (!course.unlockedLessons?.length) return;
+    let active = true;
+    void practiceRequest<PracticeAttempt[]>()
+      .then((attempts) => {
+        if (!active) return;
+        const recorded = attempts.filter((item) => item.submitted_at).map((item) => item.lesson);
+        setCompleted((current) => [...new Set([...current, ...recorded])]);
+      })
+      .catch(() => {
+        // The class practice loads its own submission status and can be retried independently.
+      });
+    return () => {
+      active = false;
+    };
+  }, [course.unlockedLessons]);
+
+  function completeLesson(lesson: number) {
+    setCompleted((current) => (current.includes(lesson) ? current : [...current, lesson]));
+  }
+  const [slide, setSlide] = useState(0);
+  const displayName = answers[preferredNameField]?.trim() || participantName;
+
+  function answer(key: string, value: string) {
+    const next = { ...answers, [key]: value };
+    setAnswers(next);
+    try {
+      sessionStorage.setItem(storageKey, JSON.stringify(next));
+      setStorageFailed(false);
+    } catch {
+      setStorageFailed(true);
     }
   }
 
-  function closeManual() {
-    setManual((current) => {
-      if (current.status === "open") URL.revokeObjectURL(current.url);
-      return { status: "closed" };
-    });
+  function endSession() {
+    try {
+      sessionStorage.removeItem(storageKey);
+    } catch {
+      // Storage can be disabled in the browser.
+    } finally {
+      onLogout?.();
+    }
   }
+  const heading = useRef<HTMLHeadingElement>(null);
+  const unit = course.units[selected];
 
   if (!unit) return null;
-  const choose = (index: number) => {
-    if (index < 0 || index >= course.units.length) return;
-    setSelected(index);
+  const slides = courseSlides(unit, course.questionEdits);
+  const isPractice = !!unit.sessionNumber && slide === slides.length;
+  const slideCount = slides.length + (unit.sessionNumber ? 1 : 0);
+  const currentSlide = slides[slide] ?? { blocks: [] };
+  const visibleBlocks = currentSlide.blocks;
+  const activeField = currentSlide.field;
+  const activeValue = activeField ? answers[activeField.key]?.trim() : undefined;
+  const hasAnswer =
+    activeValue && (!activeField?.options || activeField.options.includes(activeValue));
+  const questionCount = slides.filter((item) => item.field).length;
+  const questionNumber = slides.slice(0, slide + 1).filter((item) => item.field).length;
+
+  function focusStage() {
     requestAnimationFrame(() => {
       heading.current?.focus({ preventScroll: true });
       heading.current?.scrollIntoView({ block: "start", behavior: "instant" });
     });
-  };
+  }
+
+  function choose(index: number, nextSlide = 0) {
+    if (index < 0 || index >= course.units.length) return;
+    setSelected(index);
+    setSlide(nextSlide);
+    focusStage();
+  }
+
+  function move(direction: -1 | 1) {
+    if (practiceInProgress) return;
+    const next = slide + direction;
+    if (next >= 0 && next < slideCount) {
+      setSlide(next);
+      focusStage();
+    } else {
+      const target = course.units[selected + direction];
+      if (target)
+        choose(
+          selected + direction,
+          direction === -1
+            ? courseSlides(target, course.questionEdits).length - (target.sessionNumber ? 0 : 1)
+            : 0,
+        );
+    }
+  }
   return (
-    <div className="min-h-screen bg-background text-foreground">
+    <div className="min-h-screen bg-background text-foreground print:hidden">
       <header className="flex flex-wrap items-center justify-between gap-4 border-b border-border px-6 py-6 lg:px-10">
-        <div>
-          <p className="font-display text-xl font-semibold">Academia Fernando Zea</p>
-          <p className="mt-1 text-sm text-muted-foreground">{name ? `Hola, ${name}. Pensar. Cuestionar. Comunicar.` : "Pensar. Cuestionar. Comunicar."}</p>
+        <div className="flex items-center gap-4">
+          <img
+            src={fzLogo.url}
+            alt="Fernando Zea"
+            width={962}
+            height={900}
+            className="h-14 w-auto object-contain"
+          />
+          <div>
+            <p className="font-display text-xl font-semibold">Academia Fernando Zea</p>
+            <p className="mt-1 text-sm text-muted-foreground">
+              {displayName ? `Hola, ${displayName}` : "Pensar. Cuestionar. Comunicar."}
+            </p>
+          </div>
         </div>
         <div className="flex flex-wrap items-center gap-3">
-          {loadManual && (
-            <Button
-              variant="outline"
-              onClick={() => void openManual()}
-              disabled={manual.status === "loading"}
-            >
-              <FileText aria-hidden="true" />
-              {manual.status === "loading" ? "Cargando manual…" : "Manual en PDF"}
-            </Button>
-          )}
+          <Button
+            variant="outline"
+            disabled={practiceInProgress}
+            aria-expanded={showIndex}
+            aria-controls="course-index"
+            onClick={() => setShowIndex(!showIndex)}
+          >
+            <List aria-hidden="true" />
+            {showIndex ? "Ocultar índice" : "Índice del curso"}
+          </Button>
           {onLogout && (
-            <Button variant="outline" onClick={onLogout}>
+            <Button variant="outline" disabled={practiceInProgress} onClick={endSession}>
               Cerrar sesión
             </Button>
           )}
         </div>
       </header>
-      {manual.status === "open" && (
-        <section
-          aria-label="Manual del participante en PDF"
-          className="border-b border-border bg-secondary px-4 py-4 lg:px-10"
-        >
-          <div className="mx-auto max-w-7xl">
-            <div className="mb-3 flex items-center justify-between gap-3">
-              <p className="text-sm text-muted-foreground">
-                Manual del participante. Documento de uso personal.
+      <div
+        className={
+          showIndex
+            ? "mx-auto grid max-w-7xl lg:grid-cols-[17rem_minmax(0,1fr)]"
+            : "mx-auto max-w-6xl"
+        }
+      >
+        {showIndex && (
+          <nav
+            id="course-index"
+            aria-label="Índice del curso"
+            className="min-w-0 border-b border-border bg-secondary px-4 py-6 lg:border-r lg:border-b-0"
+          >
+            <p className="mb-5 flex items-center gap-2 px-2 font-display text-lg">
+              <BookOpen aria-hidden="true" />
+              Método Fernando Zea
+            </p>
+            {course.unlockedLessons && (
+              <div className="mb-4 rounded-lg border border-border p-3 text-sm">
+                <p className="font-medium">
+                  {course.unlockedLessons.length} de 12 clases habilitadas
+                </p>
+                <p className="mt-1 text-muted-foreground">
+                  {completed.length} prácticas entregadas
+                </p>
+                <div className="mt-2 grid grid-cols-4 gap-1.5">
+                  {Array.from({ length: 12 }, (_, index) => {
+                    const number = index + 1;
+                    const position = course.units.findIndex(
+                      (item) => item.sessionNumber === number,
+                    );
+                    return position < 0 ? (
+                      <span
+                        key={number}
+                        title={`Clase ${number} bloqueada`}
+                        className="flex items-center justify-center gap-1 rounded border border-border py-2 text-muted-foreground"
+                      >
+                        {number}
+                        <LockKeyhole size={12} aria-label="Bloqueada" />
+                      </span>
+                    ) : (
+                      <Button
+                        key={number}
+                        aria-label={`Ir a clase ${number}${completed.includes(number) ? ", práctica entregada" : ""}`}
+                        size="sm"
+                        variant="outline"
+                        onClick={() => {
+                          setShowIndex(false);
+                          choose(position);
+                        }}
+                      >
+                        {number}
+                        {completed.includes(number) && <span aria-hidden="true"> ✓</span>}
+                      </Button>
+                    );
+                  })}
+                </div>
+              </div>
+            )}
+
+            {(["introduction", "session", "annex"] as const).map((kind) => (
+              <section key={kind} className="mb-6">
+                <h2 className="px-2 pb-2 text-xs font-medium uppercase tracking-normal text-muted-foreground">
+                  {kind === "introduction"
+                    ? "Introducción y fichas"
+                    : kind === "session"
+                      ? "Clases"
+                      : "Anexos"}
+                </h2>
+                <ul className="space-y-1">
+                  {course.units.map(
+                    (item, index) =>
+                      item.kind === kind && (
+                        <li key={item.id}>
+                          <Button
+                            variant={selected === index ? "secondary" : "ghost"}
+                            aria-current={selected === index ? "step" : undefined}
+                            onClick={() => {
+                              setShowIndex(false);
+                              choose(index);
+                            }}
+                            className={`h-auto min-h-10 w-full justify-start whitespace-normal px-3 py-2 text-left text-sm leading-relaxed ${selected === index ? "border border-border bg-accent text-foreground" : "text-muted-foreground"}`}
+                          >
+                            {item.title}
+                          </Button>
+                        </li>
+                      ),
+                  )}
+                </ul>
+              </section>
+            ))}
+          </nav>
+        )}
+        <main className="min-w-0 px-4 py-6 sm:px-8 lg:py-10">
+          <article
+            className="mx-auto overflow-hidden rounded-2xl border border-slate-700 bg-slate-950 text-slate-100 shadow-xl"
+            aria-labelledby="course-unit-title"
+            onKeyDown={(event) => {
+              if (
+                event.target !== heading.current ||
+                event.altKey ||
+                event.ctrlKey ||
+                event.metaKey ||
+                event.shiftKey
+              )
+                return;
+              if (event.key === "ArrowLeft" || event.key === "ArrowRight") {
+                event.preventDefault();
+                move(event.key === "ArrowLeft" ? -1 : 1);
+              }
+            }}
+          >
+            <div className="border-b border-slate-700 bg-slate-900 px-5 py-4 sm:px-10">
+              <p className="mb-2 text-sm font-semibold text-sky-300">
+                {unit.sessionNumber
+                  ? `Clase ${String(unit.sessionNumber).padStart(2, "0")} / 12`
+                  : unit.kind === "annex"
+                    ? "Anexo"
+                    : "Introducción y fichas"}
               </p>
-              <Button variant="ghost" size="sm" onClick={closeManual}>
-                <X aria-hidden="true" />
-                Cerrar manual
-              </Button>
+              <h1
+                id="course-unit-title"
+                ref={heading}
+                tabIndex={-1}
+                className="scroll-mt-5 break-words font-display text-xl leading-tight tracking-normal outline-none sm:text-2xl"
+              >
+                {unit.title}
+              </h1>
+              <p className="mt-2 text-sm text-slate-300">
+                Sección {selected + 1} de {course.units.length}
+                {` · Diapositiva ${slide + 1} de ${slideCount}`}
+              </p>
+              <progress
+                className="mt-3 h-1.5 w-full max-w-xs accent-sky-400"
+                aria-label="Progreso de la sección"
+                value={slide + 1}
+                max={slideCount}
+              />
             </div>
-            <iframe
-              title="Manual del participante en PDF"
-              src={manual.url}
-              className="h-[75vh] w-full rounded-md border border-border bg-background"
-            />
-          </div>
-        </section>
-      )}
-      {manual.status === "error" && (
-        <p role="alert" className="border-b border-border px-6 py-3 text-sm text-muted-foreground lg:px-10">
-          No se pudo cargar el manual. Intenta de nuevo.
-        </p>
-      )}
-      <div className="mx-auto grid max-w-7xl lg:grid-cols-[19rem_minmax(0,1fr)]">
-        <nav
-          aria-label="Índice del curso"
-          className="min-w-0 border-b border-border bg-secondary px-4 py-6 lg:border-r lg:border-b-0"
-        >
-          <p className="mb-5 flex items-center gap-2 px-2 font-display text-lg">
-            <BookOpen aria-hidden="true" />
-            Método de Fernando Zea
-          </p>
-          {(["introduction", "session", "annex"] as const).map((kind) => (
-            <section key={kind} className="mb-6">
-              <h2 className="px-2 pb-2 text-xs font-medium uppercase tracking-normal text-muted-foreground">
-                {kind === "introduction"
-                  ? "Introducción y fichas"
-                  : kind === "session"
-                    ? "Clases"
-                    : "Anexos"}
-              </h2>
-              <ul className="space-y-1">
-                {course.units.map(
-                  (item, index) =>
-                    item.kind === kind && (
-                      <li key={item.id}>
-                        <Button
-                          variant={selected === index ? "secondary" : "ghost"}
-                          aria-current={selected === index ? "step" : undefined}
-                          onClick={() => choose(index)}
-                          className={`h-auto min-h-10 w-full justify-start whitespace-normal px-3 py-2 text-left text-sm leading-relaxed ${selected === index ? "border border-border bg-accent text-foreground" : "text-muted-foreground"}`}
-                        >
-                          {item.title.replace(/^MÉTODO FERNANDO ZEA$/, "MÉTODO DE FERNANDO ZEA")}
-                        </Button>
-                      </li>
-                    ),
+            {isPractice && unit.sessionNumber ? (
+              <PracticeStudio
+                key={unit.sessionNumber}
+                lesson={unit.sessionNumber}
+                onDraftChange={setPracticeInProgress}
+                onSubmitted={completeLesson}
+              />
+            ) : (
+              <div className="flex min-h-[20rem] flex-col justify-center space-y-5 bg-gradient-to-br from-slate-950 via-slate-950 to-blue-950 px-5 py-8 text-base leading-relaxed sm:px-10 sm:py-12 sm:text-lg">
+                {activeField ? (
+                  <>
+                    <p className="text-sm font-medium text-sky-300">
+                      Actividad {questionNumber} de {questionCount}
+                      {hasAnswer && " · Respondida"}
+                    </p>
+                    <SlideResponse
+                      key={activeField.key}
+                      field={activeField}
+                      answers={answers}
+                      onAnswer={answer}
+                    />
+                  </>
+                ) : (
+                  visibleBlocks.map((index) => {
+                    const block = unit.blocks[index];
+                    return block.kind === "heading" ? (
+                      <h2
+                        key={index}
+                        className="font-display text-3xl font-semibold text-sky-200 sm:text-4xl"
+                      >
+                        {block.text}
+                      </h2>
+                    ) : (
+                      <p key={index} className="max-w-3xl break-words text-slate-100 sm:text-xl">
+                        {block.text}
+                      </p>
+                    );
+                  })
                 )}
-              </ul>
-            </section>
-          ))}
-        </nav>
-        <main className="min-w-0 px-4 py-8 lg:px-10 lg:py-10">
-          <Stage key={unit.id} unit={unit} name={name} answers={answers} onAnswer={saveAnswer} saving={saving} isFirst={selected === 0} isLast={selected === course.units.length - 1} onPrev={() => choose(selected - 1)} onNext={() => choose(selected + 1)} headingRef={heading} />
+              </div>
+            )}
+            <footer className="border-t border-slate-700 bg-slate-900 px-5 py-4 sm:px-10">
+              {activeField && (
+                <p
+                  className="mb-4 text-xs text-slate-300"
+                  role={storageFailed ? "alert" : undefined}
+                >
+                  {storageFailed
+                    ? "No se pudo guardar el borrador en esta pestaña."
+                    : "Borrador de esta pestaña · Se borra al cerrar la pestaña o la sesión."}
+                </p>
+              )}
+              <div className="flex items-center justify-between gap-3">
+                <Button
+                  variant="outline"
+                  className="border-slate-500 bg-slate-900 text-white hover:bg-slate-800 hover:text-white"
+                  disabled={practiceInProgress || (selected === 0 && slide === 0)}
+                  onClick={() => move(-1)}
+                >
+                  <ArrowLeft aria-hidden="true" />
+                  Anterior
+                </Button>
+                <Button
+                  className="bg-sky-300 text-slate-950 hover:bg-sky-200"
+                  disabled={
+                    practiceInProgress ||
+                    (selected === course.units.length - 1 && slide === slideCount - 1)
+                  }
+                  onClick={() => move(1)}
+                >
+                  Siguiente
+                  <ArrowRight aria-hidden="true" />
+                </Button>
+              </div>
+              {unit.sessionNumber && !isPractice && (
+                <Button
+                  variant="ghost"
+                  className="mt-2 text-cyan-200 hover:bg-slate-800 hover:text-white"
+                  onClick={() => {
+                    setSlide(slides.length);
+                    focusStage();
+                  }}
+                >
+                  <AudioLines /> Ir a la práctica oral
+                </Button>
+              )}
+              <p className="mt-4 text-xs text-slate-400">
+                © 2026 Fernando Zea. Material de uso personal de participantes.
+              </p>
+            </footer>
+          </article>
         </main>
       </div>
+    </div>
+  );
+}
+
+function SlideResponse({
+  field,
+  answers,
+  onAnswer,
+}: {
+  field: NonNullable<CourseSlide["field"]>;
+  answers: Record<string, string>;
+  onAnswer: (key: string, value: string) => void;
+}) {
+  const id = `answer-${field.key}`;
+  const value = answers[field.key] ?? "";
+  if (field.options) {
+    return (
+      <fieldset>
+        <legend className="mb-5 font-display text-2xl leading-snug sm:text-4xl">
+          {field.label}
+        </legend>
+        {field.context && <p className="mb-4 text-sm text-slate-300">{field.context}</p>}
+        <div className="flex flex-wrap gap-2 sm:gap-3">
+          {field.options.map((option) => (
+            <label key={option} className="cursor-pointer">
+              <input
+                type="radio"
+                name={id}
+                value={option}
+                checked={value === option}
+                onChange={() => onAnswer(field.key, option)}
+                className="peer sr-only"
+              />
+              <span className="flex min-h-12 min-w-12 items-center justify-center rounded-lg border border-slate-500 bg-slate-900 px-3 font-semibold text-white peer-checked:border-sky-300 peer-checked:bg-sky-300 peer-checked:text-slate-950 peer-focus-visible:ring-2 peer-focus-visible:ring-sky-300">
+                {option}
+              </span>
+            </label>
+          ))}
+        </div>
+      </fieldset>
+    );
+  }
+  return (
+    <div className="space-y-2">
+      <Label htmlFor={id} className="block font-display text-2xl leading-snug sm:text-4xl">
+        {field.label}
+      </Label>
+      {field.context && <p className="text-sm text-slate-300">{field.context}</p>}
+      {field.type === "textarea" ? (
+        <Textarea
+          id={id}
+          rows={4}
+          className="bg-slate-900 text-base text-white"
+          placeholder={
+            field.disabledWhen && answers[field.disabledWhen] !== "Sí"
+              ? "Disponible si respondiste «Sí»"
+              : "Escribe tu respuesta"
+          }
+          maxLength={4000}
+          disabled={!!field.disabledWhen && answers[field.disabledWhen] !== "Sí"}
+          value={value}
+          onChange={(event) => onAnswer(field.key, event.currentTarget.value)}
+        />
+      ) : (
+        <Input
+          id={id}
+          type={field.type}
+          className="max-w-lg bg-slate-900 text-base text-white"
+          maxLength={150}
+          min={field.type === "number" ? 0 : undefined}
+          value={value}
+          onChange={(event) => onAnswer(field.key, event.currentTarget.value)}
+        />
+      )}
     </div>
   );
 }

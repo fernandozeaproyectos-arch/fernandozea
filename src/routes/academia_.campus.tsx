@@ -1,4 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
+import { useServerFn } from "@tanstack/react-start";
+import { getOwnAccount } from "@/lib/account.functions";
 import { useEffect, useState } from "react";
 import { AccessForm } from "@/components/campus/AccessForm";
 import type { SignIn } from "@/components/campus/contracts";
@@ -11,9 +13,16 @@ export const Route = createFileRoute("/academia_/campus")({
   head: () => ({
     meta: [
       { title: "Campus | Academia Fernando Zea" },
-      { name: "description", content: "Campus privado de oratoria para participantes autorizados de Academia Fernando Zea." },
+      {
+        name: "description",
+        content:
+          "Campus privado de oratoria para participantes autorizados de Academia Fernando Zea.",
+      },
       { property: "og:title", content: "Campus | Academia Fernando Zea" },
-      { property: "og:description", content: "Acceso privado a las clases de oratoria de Academia Fernando Zea." },
+      {
+        property: "og:description",
+        content: "Acceso privado a las clases de oratoria de Academia Fernando Zea.",
+      },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },
       { name: "robots", content: "noindex, nofollow" },
@@ -34,12 +43,22 @@ const signIn: SignIn = async (credentials) => {
 };
 
 type CampusState =
-  | { status: "loading" | "signed-out" | "session-lost" | "denied" | "unavailable" | "logout-failed" }
-  | { status: "ready"; course: Course };
+  | {
+      status:
+        | "loading"
+        | "signed-out"
+        | "session-lost"
+        | "denied"
+        | "unavailable"
+        | "logout-failed";
+    }
+  | { status: "ready"; course: Course; accountId: string };
 
 function Campus() {
   const [state, setState] = useState<CampusState>({ status: "loading" });
   const [attempt, setAttempt] = useState(0);
+  const [participantName, setParticipantName] = useState("");
+  const readAccount = useServerFn(getOwnAccount);
 
   function reloadCourse() {
     setState({ status: "loading" });
@@ -53,7 +72,8 @@ function Campus() {
         const { data, error } = await supabase.auth.getSession();
         if (error) throw error;
         if (!data.session) {
-          if (!controller.signal.aborted) setState({ status: attempt > 0 ? "session-lost" : "signed-out" });
+          if (!controller.signal.aborted)
+            setState({ status: attempt > 0 ? "session-lost" : "signed-out" });
           return;
         }
         const response = await fetch("/api/campus/course", {
@@ -63,7 +83,22 @@ function Campus() {
         });
         if (response.ok) {
           const course: Course = await response.json();
-          if (!controller.signal.aborted) setState({ status: "ready", course });
+          if (controller.signal.aborted) return;
+          setParticipantName("");
+          setState({ status: "ready", course, accountId: data.session.user.id });
+          void readAccount()
+            .then(({ profile }) => {
+              if (!controller.signal.aborted) {
+                setParticipantName(
+                  profile?.preferred_name?.trim() ||
+                    profile?.full_name?.trim().split(/\s+/)[0] ||
+                    "",
+                );
+              }
+            })
+            .catch(() => {
+              // A missing profile name does not affect the authorized course.
+            });
         } else if (!controller.signal.aborted) {
           setState({
             status:
@@ -80,7 +115,7 @@ function Campus() {
     }
     void loadCourse();
     return () => controller.abort();
-  }, [attempt]);
+  }, [attempt, readAccount]);
 
   useEffect(() => {
     function restore(event: PageTransitionEvent) {
@@ -95,7 +130,11 @@ function Campus() {
     try {
       const { error } = await supabase.auth.signOut({ scope: "local" });
       if (error) throw error;
-      const response = await fetch("/api/campus/logout", { method: "POST", cache: "no-store", signal: AbortSignal.timeout(12000) });
+      const response = await fetch("/api/campus/logout", {
+        method: "POST",
+        cache: "no-store",
+        signal: AbortSignal.timeout(12000),
+      });
       setState({ status: response.ok ? "signed-out" : "logout-failed" });
     } catch {
       setState({ status: "logout-failed" });
@@ -103,35 +142,44 @@ function Campus() {
   }
 
   if (state.status === "signed-out") {
-    return <AccessForm signIn={signIn} onAccepted={reloadCourse} />;
+    return (
+      <AccessForm
+        signIn={signIn}
+        onAccepted={reloadCourse}
+        footer={
+          <>
+            <Link to="/academia/registro" className="underline">
+              Crear cuenta y solicitar acceso
+            </Link>
+            <Link to="/academia/admin" className="text-sm underline">
+              Administración del campus
+            </Link>
+          </>
+        }
+      />
+    );
   }
 
   if (state.status === "ready") {
     return (
       <CourseReader
+        key={state.accountId}
         course={state.course}
+        accountId={state.accountId}
+        participantName={participantName}
         onLogout={() => void logout()}
-        loadManual={async () => {
-          const { data, error } = await supabase.auth.getSession();
-          if (error || !data.session) throw new Error("session");
-          const response = await fetch("/api/campus/manual", {
-            cache: "no-store",
-            headers: { Authorization: `Bearer ${data.session.access_token}` },
-            signal: AbortSignal.timeout(15000),
-          });
-          if (!response.ok) throw new Error("manual");
-          return URL.createObjectURL(await response.blob());
-        }}
       />
     );
   }
 
   const messages = {
     loading: "Comprobando tu acceso…",
-    "session-lost": "No se pudo mantener tu sesión. Vuelve a iniciar sesión; si el problema continúa, consulta a la academia.",
+    "session-lost":
+      "No se pudo mantener tu sesión. Vuelve a iniciar sesión; si el problema continúa, consulta a la academia.",
     denied:
-      "Tu sesión no tiene acceso vigente al curso. Si ya tienes inscripción, consulta a la academia.",
-    unavailable: "No se pudo cargar el curso. El servicio o la configuración del campus no están disponibles en este momento.",
+      "Tu cuenta aún no tiene una inscripción vigente. Si acabas de registrarte, confirma tu correo y espera a que la academia apruebe tu solicitud.",
+    unavailable:
+      "No se pudo cargar el curso. El servicio o la configuración del campus no están disponibles en este momento.",
     "logout-failed": "No se pudo cerrar la sesión. Intenta de nuevo.",
   };
 
@@ -140,8 +188,20 @@ function Campus() {
       <h1 className="font-display text-3xl">Campus de oratoria</h1>
       <p role="status">{messages[state.status]}</p>
       <div className="flex flex-wrap gap-3">
-        {state.status === "session-lost" && <Button onClick={() => setState({ status: "signed-out" })}>Volver a iniciar sesión</Button>}
+        {state.status === "session-lost" && (
+          <Button onClick={() => setState({ status: "signed-out" })}>
+            Volver a iniciar sesión
+          </Button>
+        )}
         {state.status === "unavailable" && <Button onClick={reloadCourse}>Reintentar</Button>}
+        {state.status === "denied" && (
+          <>
+            <Button onClick={reloadCourse}>Revisar mi acceso</Button>
+            <Button asChild variant="outline">
+              <Link to="/academia/admin">Administración del campus</Link>
+            </Button>
+          </>
+        )}
         {(state.status === "denied" || state.status === "logout-failed") && (
           <Button onClick={() => void logout()}>Cerrar sesión</Button>
         )}
