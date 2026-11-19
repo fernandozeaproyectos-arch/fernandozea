@@ -45,7 +45,7 @@ export function AccessForm({
       );
   }
   return (
-    <main className="flex min-h-screen items-center justify-center bg-background px-6 py-12 text-foreground">
+    <main data-academy-mobile className="flex min-h-dvh items-center justify-center bg-background px-6 py-12 text-foreground">
       <div className="w-full max-w-md">
         <LockKeyhole aria-hidden="true" className="mb-6 size-8 text-primary" />
         <p className="mb-3 text-sm text-muted-foreground">Academia Fernando Zea</p>
@@ -97,7 +97,7 @@ export function AccessForm({
                 onClick={() => setVisible(!visible)}
                 aria-label={visible ? "Ocultar contraseña" : "Mostrar contraseña"}
                 title={visible ? "Ocultar contraseña" : "Mostrar contraseña"}
-                className="absolute right-1 top-1"
+                className="absolute inset-y-0 right-0 h-full w-11"
               >
                 {visible ? <EyeOff aria-hidden="true" /> : <Eye aria-hidden="true" />}
               </Button>

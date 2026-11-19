@@ -200,7 +200,7 @@ function CampusMode({ preview }: { preview: boolean }) {
   };
 
   return (
-    <main className="mx-auto max-w-xl space-y-6 px-6 py-20">
+    <main data-academy-mobile className="mx-auto max-w-xl space-y-6 px-6 py-20">
       <h1 className="font-display text-3xl">Campus de oratoria</h1>
       <p role="status">{messages[state.status]}</p>
       <div className="flex flex-wrap gap-3">

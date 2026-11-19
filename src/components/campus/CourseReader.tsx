@@ -188,7 +188,7 @@ export function CourseReader({
     }
   }
   return (
-    <div className="min-h-screen bg-background text-foreground print:hidden">
+    <div data-academy-mobile className="min-h-dvh bg-background text-foreground print:hidden">
       {preview && (
         <div className="sticky top-0 z-30 flex flex-wrap items-center justify-between gap-3 border-b border-border bg-card px-6 py-3">
           <p className="text-sm">

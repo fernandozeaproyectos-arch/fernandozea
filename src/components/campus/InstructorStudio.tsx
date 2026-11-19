@@ -53,7 +53,7 @@ export function ClassAccess({ student }: { student: string }) {
               {Array.from({ length: 12 }, (_, index) => index + 1).map((number) => (
                 <label
                   key={number}
-                  className="flex items-center gap-2 rounded border border-border px-2 py-1.5 text-sm"
+                  className="flex min-h-11 items-center gap-2 rounded border border-border px-2 py-1.5 text-sm sm:min-h-0"
                 >
                   <input
                     type="checkbox"

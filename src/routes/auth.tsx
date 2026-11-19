@@ -109,7 +109,7 @@ export function AccountAccess({ recovery = false }: { recovery?: boolean }) {
       <Button asChild variant="link"><Link to="/">Volver a Fernando Zea</Link></Button>
   </>} />;
 
-  return <main className="flex min-h-screen items-center justify-center bg-background px-6 py-12 text-foreground">
+  return <main data-academy-mobile className="flex min-h-dvh items-center justify-center bg-background px-6 py-12 text-foreground">
     <div className="w-full max-w-md space-y-6">
       <LockKeyhole aria-hidden="true" className="size-8 text-primary" />
       <p className="text-sm text-muted-foreground">Academia Fernando Zea</p>

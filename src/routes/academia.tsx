@@ -96,7 +96,7 @@ function InformationButton() {
 function Academia() {
   return (
     <PageShell>
-      <section data-motion-hero data-motion-pointer className="relative isolate overflow-hidden border-b border-border">
+      <section data-academy-mobile data-motion-hero data-motion-pointer className="relative isolate overflow-hidden border-b border-border">
         <img src={portrait.url} alt="Fernando Zea" width={1024} height={1536} fetchPriority="high" className="absolute inset-0 -z-20 h-full w-full object-cover object-top opacity-40 lg:object-contain lg:object-right lg:opacity-70" />
         <div className="absolute inset-0 -z-10 bg-background/55 lg:bg-background/35" />
         <div data-motion-atmosphere aria-hidden="true" />
@@ -161,7 +161,7 @@ function Academia() {
         </div>
       </section>
 
-      <section className="surface-navy py-16 lg:py-20 border-t border-border" data-track-location="academia-contacto">
+      <section data-academy-mobile className="surface-navy py-16 lg:py-20 border-t border-border" data-track-location="academia-contacto">
         <div className="container-px mx-auto max-w-7xl flex flex-col lg:flex-row lg:items-center lg:justify-between gap-8">
           <div className="max-w-2xl"><h2 className="font-display text-3xl lg:text-4xl leading-tight">Dale voz a tus ideas.</h2><p className="mt-4 text-muted-foreground leading-relaxed">Conoce el Método Fernando Zea y los enfoques de formación de la academia.</p></div>
           <div className="shrink-0"><InformationButton /><p className="mt-3 text-xs text-muted-foreground">Contacto directo por WhatsApp</p></div>

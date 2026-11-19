@@ -104,7 +104,7 @@ async function adminRequest<T>(
 function Admin() {
   const [view, setView] = useState<"applicants" | "questions" | "evaluation">("applicants");
   return (
-    <main className="mx-auto max-w-6xl space-y-8 px-5 py-10 sm:px-8">
+    <main data-academy-mobile className="mx-auto max-w-6xl space-y-8 px-5 py-10 sm:px-8">
       <header className="space-y-3">
         <img
           src={fzLogo.url}
@@ -121,7 +121,7 @@ function Admin() {
         <h1 className="font-display text-3xl sm:text-4xl">Administración del campus</h1>
       </header>
       <ManualReader kind="instructor" />
-      <nav aria-label="Administración" className="flex flex-wrap gap-3 border-b border-border pb-4">
+      <nav aria-label="Administración" className="grid grid-cols-3 gap-2 border-b border-border pb-4 sm:flex sm:flex-wrap sm:gap-3 [&>button]:px-2 sm:[&>button]:px-4">
         <Button
           variant={view === "applicants" ? "default" : "outline"}
           aria-pressed={view === "applicants"}
@@ -262,7 +262,7 @@ function Applicants() {
         >
           <div className="min-w-0 break-words">
             <h3 className="font-medium">{applicant.full_name}</h3>
-            <p className="text-sm text-muted-foreground">{applicant.email}</p>
+            <p className="text-sm text-muted-foreground [overflow-wrap:anywhere]">{applicant.email}</p>
             <p className="mt-1 text-sm">
               {statuses[applicant.status]} ·{" "}
               {applicant.confirmed ? "Correo confirmado" : "Correo sin confirmar"}
