@@ -5,7 +5,7 @@ import { practiceRequest } from "@/lib/campus-practice-client";
 import type { PracticeAttempt } from "@/lib/campus-practice";
 import fzLogo from "@/assets/fz-logo.png.asset.json";
 import { PracticeStudio } from "./PracticeStudio";
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { ArrowLeft, ArrowRight, BookOpen, List, LockKeyhole, AudioLines } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
@@ -120,10 +120,21 @@ export function CourseReader({
     }
   }
   const heading = useRef<HTMLHeadingElement>(null);
+  const slidesByUnit = useMemo(
+    () => course.units.map((item) => courseSlides(item, course.questionEdits)),
+    [course.units, course.questionEdits],
+  );
+  const questionGroups = useMemo(
+    () =>
+      slidesByUnit.map((entries) =>
+        entries.flatMap(({ field }, position) => (field ? [{ position, label: field.label }] : [])),
+      ),
+    [slidesByUnit],
+  );
   const unit = course.units[selected];
 
   if (!unit) return null;
-  const slides = courseSlides(unit, course.questionEdits);
+  const slides = slidesByUnit[selected];
   const isPractice = !!unit.sessionNumber && slide === slides.length;
   const slideCount = slides.length + (unit.sessionNumber ? 1 : 0);
   const currentSlide = slides[slide] ?? { blocks: [] };
@@ -161,7 +172,7 @@ export function CourseReader({
         choose(
           selected + direction,
           direction === -1
-            ? courseSlides(target, course.questionEdits).length - (target.sessionNumber ? 0 : 1)
+            ? slidesByUnit[selected + direction].length - (target.sessionNumber ? 0 : 1)
             : 0,
         );
     }
@@ -217,7 +228,11 @@ export function CourseReader({
           )}
         </div>
       </header>
-      {studentManual && <div className="mx-auto max-w-6xl px-4 py-5 sm:px-8"><ManualReader kind="participant" /></div>}
+      {studentManual && (
+        <div className="mx-auto max-w-6xl px-4 py-5 sm:px-8">
+          <ManualReader kind="participant" />
+        </div>
+      )}
       <div
         className={
           showIndex
@@ -313,7 +328,7 @@ export function CourseReader({
         )}
         <main className="min-w-0 px-4 py-6 sm:px-8 lg:py-10">
           <article
-            className="mx-auto overflow-hidden rounded-2xl border border-slate-700 bg-slate-950 text-slate-100 shadow-xl"
+            className="mx-auto overflow-clip rounded-2xl border border-slate-700 bg-slate-950 text-slate-100 shadow-xl"
             aria-labelledby="course-unit-title"
             onKeyDown={(event) => {
               if (
@@ -357,6 +372,60 @@ export function CourseReader({
                 max={slideCount}
               />
             </div>
+            <nav
+              aria-label="Navegación de diapositivas"
+              className={`z-20 grid grid-cols-2 gap-2 border-b border-slate-700 bg-slate-900 px-5 py-3 sm:grid-cols-[auto_minmax(0,1fr)_auto] sm:items-center sm:gap-4 sm:px-10 ${preview ? "" : "sticky top-0"}`}
+            >
+              <Button
+                variant="outline"
+                className="justify-self-start border-slate-500 bg-slate-900 text-white hover:bg-slate-800 hover:text-white"
+                disabled={practiceInProgress || (selected === 0 && slide === 0)}
+                onClick={() => move(-1)}
+              >
+                <ArrowLeft aria-hidden="true" />
+                Anterior
+              </Button>
+              <select
+                aria-label="Ir a una pregunta"
+                className="col-span-2 row-start-2 w-full min-w-0 rounded-md border border-slate-500 bg-slate-950 px-3 py-2 text-sm text-slate-100 focus-visible:outline-2 focus-visible:outline-sky-300 sm:col-span-1 sm:row-start-1 sm:col-start-2"
+                value={activeField ? `${selected}:${slide}` : ""}
+                disabled={practiceInProgress || !questionGroups.some((group) => group.length)}
+                onChange={(event) => {
+                  const [target, position] = event.currentTarget.value.split(":").map(Number);
+                  if (slidesByUnit[target]?.[position]?.field) choose(target, position);
+                }}
+              >
+                <option value="" disabled>
+                  Ir a una pregunta
+                </option>
+                {questionGroups.map(
+                  (group, unitIndex) =>
+                    group.length > 0 && (
+                      <optgroup
+                        key={course.units[unitIndex].id}
+                        label={course.units[unitIndex].title}
+                      >
+                        {group.map(({ position, label }, number) => (
+                          <option key={position} value={`${unitIndex}:${position}`}>
+                            {number + 1}. {label}
+                          </option>
+                        ))}
+                      </optgroup>
+                    ),
+                )}
+              </select>
+              <Button
+                className="justify-self-end bg-sky-300 text-slate-950 hover:bg-sky-200"
+                disabled={
+                  practiceInProgress ||
+                  (selected === course.units.length - 1 && slide === slideCount - 1)
+                }
+                onClick={() => move(1)}
+              >
+                Siguiente
+                <ArrowRight aria-hidden="true" />
+              </Button>
+            </nav>
             {isPractice && unit.sessionNumber ? (
               <PracticeStudio
                 key={unit.sessionNumber}
@@ -418,28 +487,6 @@ export function CourseReader({
                           : "Las respuestas se guardan en tu cuenta."}
                 </p>
               )}
-              <div className="flex items-center justify-between gap-3">
-                <Button
-                  variant="outline"
-                  className="border-slate-500 bg-slate-900 text-white hover:bg-slate-800 hover:text-white"
-                  disabled={practiceInProgress || (selected === 0 && slide === 0)}
-                  onClick={() => move(-1)}
-                >
-                  <ArrowLeft aria-hidden="true" />
-                  Anterior
-                </Button>
-                <Button
-                  className="bg-sky-300 text-slate-950 hover:bg-sky-200"
-                  disabled={
-                    practiceInProgress ||
-                    (selected === course.units.length - 1 && slide === slideCount - 1)
-                  }
-                  onClick={() => move(1)}
-                >
-                  Siguiente
-                  <ArrowRight aria-hidden="true" />
-                </Button>
-              </div>
               {unit.sessionNumber && !isPractice && (
                 <Button
                   variant="ghost"
