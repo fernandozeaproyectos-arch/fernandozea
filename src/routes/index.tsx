@@ -10,10 +10,10 @@ import imgComunicacionPR from "@/assets/pr-microfonos-medios.jpeg.asset.json";
 import imgManejoCrisis from "@/assets/manejo-crisis-v2.jpeg.asset.json";
 import imgWebDigital from "@/assets/web-digital.jpg.asset.json";
 import imgIAAplicada from "@/assets/ia-aplicada-v2.jpeg.asset.json";
-import logoSinergia from "@/assets/sinergia-empresarial-logo.jpeg.asset.json";
-import logoGlamour from "@/assets/glamour-estilo-logo.jpeg.asset.json";
-import logoDeporte from "@/assets/del-deporte-logo.jpeg.asset.json";
-import logoAutos from "@/assets/zona-de-autos-logo.jpeg.asset.json";
+import logoSinergia from "@/assets/logo-sinergia.png.asset.json";
+import logoGlamour from "@/assets/logo-glamour.png.asset.json";
+import logoDeporte from "@/assets/logo-deldeporte.png.asset.json";
+import logoAutos from "@/assets/logo-zonaautos.png.asset.json";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -54,11 +54,11 @@ const CREDENCIALES = [
 ] as const;
 
 const MEDIOS_PROPIOS = [
-  { name: "SinergiaEmpresarial.mx", url: "https://sinergiaempresarial.mx", tag: "Negocios", logo: logoSinergia.url, desc: "Negocios y emprendimiento para empresarios, directivos y cámaras. Ideal para posicionar liderazgo, expansión e inversión." },
+  { name: "SinergiaEmpresarial.mx", url: "https://sinergiaempresarial.mx", tag: "Negocios", logo: logoSinergia.url, lightLogo: true, desc: "Negocios y emprendimiento para empresarios, directivos y cámaras. Ideal para posicionar liderazgo, expansión e inversión." },
   { name: "GlamouryEstilo.com", url: "https://glamouryestilo.com", tag: "Lifestyle", logo: logoGlamour.url, desc: "Moda, belleza y lifestyle en América Latina. Ideal para lanzamientos de producto, certámenes y campañas de consumo." },
-  { name: "DelDeporte.com", url: "https://deldeporte.com", tag: "Deportes", logo: logoDeporte.url, desc: "Cobertura deportiva de alto nivel. Ideal para patrocinios, marcas deportivas, atletas y activaciones de marca." },
+  { name: "DelDeporte.com", url: "https://deldeporte.com", tag: "Deportes", logo: logoDeporte.url, lightLogo: true, desc: "Cobertura deportiva de alto nivel. Ideal para patrocinios, marcas deportivas, atletas y activaciones de marca." },
   { name: "ZonaDeAutos.com", url: "https://zonadeautos.com", tag: "Automovilismo", logo: logoAutos.url, desc: "Automovilismo y mundo motor. Ideal para lanzamientos de vehículos, agencias y marcas del sector automotriz." },
-] as const;
+];
 
 function Home() {
   return (
@@ -196,8 +196,14 @@ function Home() {
                       <span className="min-w-0 flex-1 truncate text-center text-xs text-muted-foreground">{m.name}</span>
                       <Globe className="h-3 w-3 shrink-0 text-muted-foreground" />
                     </div>
-                    <div className="media-home-logo relative aspect-[3.6/1]">
-                      <img src={m.logo} alt={`Logotipo de ${m.name}`} className="absolute inset-0 w-full h-full object-contain px-5" loading="lazy" />
+                    <div className="relative aspect-[3.6/1]">
+                      <img
+                        src={m.logo}
+                        alt={`Logotipo de ${m.name}`}
+                        className={`absolute inset-0 h-full w-full object-contain px-8 py-3 ${m.lightLogo ? "brightness-0 invert" : ""}`}
+                        loading="lazy"
+                        decoding="async"
+                      />
                     </div>
                     <div className="flex items-center justify-between gap-3 border-y border-border px-5 py-2.5 text-[10px] uppercase tracking-widest">
                       <span className="text-foreground">Inicio</span>

@@ -91,10 +91,6 @@
   color: var(--foreground);
 }
 
-.media-home-logo {
-  background-color: oklch(0 0 0);
-}
-
 @layer base {
   * { border-color: var(--color-border); }
   html { scroll-behavior: smooth; }
