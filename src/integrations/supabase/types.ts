@@ -14,6 +14,38 @@ export type Database = {
   }
   public: {
     Tables: {
+      academy_answers: {
+        Row: {
+          field_key: string
+          unit_id: string
+          updated_at: string
+          user_id: string
+          value: string
+        }
+        Insert: {
+          field_key: string
+          unit_id: string
+          updated_at?: string
+          user_id: string
+          value?: string
+        }
+        Update: {
+          field_key?: string
+          unit_id?: string
+          updated_at?: string
+          user_id?: string
+          value?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "academy_answers_user_id_fkey"
+            columns: ["user_id"]
+            isOneToOne: false
+            referencedRelation: "academy_profiles"
+            referencedColumns: ["user_id"]
+          },
+        ]
+      }
       academy_enrollments: {
         Row: {
           created_at: string
@@ -180,6 +212,7 @@ export type Database = {
         Args: { target_user: string }
         Returns: boolean
       }
+      academy_has_active_access: { Args: never; Returns: boolean }
       academy_is_admin: { Args: never; Returns: boolean }
     }
     Enums: {

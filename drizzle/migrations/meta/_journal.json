@@ -15,6 +15,13 @@
       "when": 1794981776175,
       "tag": "0001_academy_private_course_access",
       "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1795048333538,
+      "tag": "0002_academy_student_answers",
+      "breakpoints": true
     }
   ]
 }

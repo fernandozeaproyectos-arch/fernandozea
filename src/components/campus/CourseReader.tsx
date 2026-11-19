@@ -1,8 +1,7 @@
 import { useEffect, useRef, useState } from "react";
-import { ArrowLeft, ArrowRight, BookOpen, FileText, X } from "lucide-react";
+import { BookOpen, FileText, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import { Label } from "@/components/ui/label";
-import { Textarea } from "@/components/ui/textarea";
+import { Stage, useAnswers } from "./Stage";
 import type { Course } from "./types";
 
 // The campus server supplies course data after checking the current enrollment.
@@ -17,7 +16,7 @@ export function CourseReader({
   loadManual?: () => Promise<string>;
 }) {
   const [selected, setSelected] = useState(0);
-  const [notes, setNotes] = useState<Record<string, string>>({});
+  const { name, answers, saveAnswer, saving } = useAnswers();
   const [manual, setManual] = useState<{ status: "closed" | "loading" | "error" } | { status: "open"; url: string }>({ status: "closed" });
   const heading = useRef<HTMLHeadingElement>(null);
   const unit = course.units[selected];
@@ -63,7 +62,7 @@ export function CourseReader({
       <header className="flex flex-wrap items-center justify-between gap-4 border-b border-border px-6 py-6 lg:px-10">
         <div>
           <p className="font-display text-xl font-semibold">Academia Fernando Zea</p>
-          <p className="mt-1 text-sm text-muted-foreground">Pensar. Cuestionar. Comunicar.</p>
+          <p className="mt-1 text-sm text-muted-foreground">{name ? `Hola, ${name}. Pensar. Cuestionar. Comunicar.` : "Pensar. Cuestionar. Comunicar."}</p>
         </div>
         <div className="flex flex-wrap items-center gap-3">
           {loadManual && (
@@ -118,7 +117,7 @@ export function CourseReader({
         >
           <p className="mb-5 flex items-center gap-2 px-2 font-display text-lg">
             <BookOpen aria-hidden="true" />
-            Método Fernando Zea
+            Método de Fernando Zea
           </p>
           {(["introduction", "session", "annex"] as const).map((kind) => (
             <section key={kind} className="mb-6">
@@ -140,7 +139,7 @@ export function CourseReader({
                           onClick={() => choose(index)}
                           className={`h-auto min-h-10 w-full justify-start whitespace-normal px-3 py-2 text-left text-sm leading-relaxed ${selected === index ? "border border-border bg-accent text-foreground" : "text-muted-foreground"}`}
                         >
-                          {item.title}
+                          {item.title.replace(/^MÉTODO FERNANDO ZEA$/, "MÉTODO DE FERNANDO ZEA")}
                         </Button>
                       </li>
                     ),
@@ -149,86 +148,8 @@ export function CourseReader({
             </section>
           ))}
         </nav>
-        <main className="min-w-0 px-6 py-10 lg:px-12 lg:py-12">
-          <article className="mx-auto max-w-2xl" aria-labelledby="course-unit-title">
-            <p className="mb-4 text-sm text-primary">
-              {unit.sessionNumber
-                ? `Clase ${String(unit.sessionNumber).padStart(2, "0")} / 12`
-                : unit.kind === "annex"
-                  ? "Anexo"
-                  : "Introducción y fichas"}
-            </p>
-            <h1
-              id="course-unit-title"
-              ref={heading}
-              tabIndex={-1}
-              className="scroll-mt-6 break-words font-display text-3xl leading-tight tracking-normal outline-none sm:text-4xl"
-            >
-              {unit.title}
-            </h1>
-            <div className="mt-8 space-y-5 text-base leading-loose">
-              {unit.blocks.map((block, index) =>
-                block.kind === "heading" ? (
-                  <h2
-                    key={index}
-                    className="pt-4 font-display text-xl font-semibold leading-snug tracking-normal"
-                  >
-                    {block.text}
-                  </h2>
-                ) : block.kind === "prompt" ? (
-                  <p key={index} className="border-l-2 border-border pl-4 font-medium">
-                    {block.text}
-                  </p>
-                ) : (
-                  <p key={index} className="break-words text-muted-foreground">
-                    {block.text}
-                  </p>
-                ),
-              )}
-            </div>
-            {unit.blocks.some((block) => block.kind === "prompt") && (
-              <div className="mt-10 space-y-3">
-                <Label htmlFor="course-notes">Mis notas y respuestas</Label>
-                <Textarea
-                  id="course-notes"
-                  value={notes[unit.id] ?? ""}
-                  onChange={(event) => {
-                    const value = event.currentTarget.value;
-                    setNotes((current) => ({ ...current, [unit.id]: value }));
-                  }}
-                  aria-describedby="course-notes-help"
-                  rows={5}
-                />
-                <p id="course-notes-help" className="text-sm text-muted-foreground">
-                  Las notas se conservan al cambiar de clase en esta página. Se borran al salir del
-                  lector.
-                </p>
-              </div>
-            )}
-            <footer className="mt-12 border-t border-border pt-6">
-              <div className="flex items-center justify-between gap-3">
-                <Button
-                  variant="outline"
-                  disabled={selected === 0}
-                  onClick={() => choose(selected - 1)}
-                >
-                  <ArrowLeft aria-hidden="true" />
-                  Anterior
-                </Button>
-                <Button
-                  variant="outline"
-                  disabled={selected === course.units.length - 1}
-                  onClick={() => choose(selected + 1)}
-                >
-                  Siguiente
-                  <ArrowRight aria-hidden="true" />
-                </Button>
-              </div>
-              <p className="mt-6 text-xs text-muted-foreground">
-                © 2026 Fernando Zea. Material de uso personal de participantes.
-              </p>
-            </footer>
-          </article>
+        <main className="min-w-0 px-4 py-8 lg:px-10 lg:py-10">
+          <Stage key={unit.id} unit={unit} name={name} answers={answers} onAnswer={saveAnswer} saving={saving} isFirst={selected === 0} isLast={selected === course.units.length - 1} onPrev={() => choose(selected - 1)} onNext={() => choose(selected + 1)} headingRef={heading} />
         </main>
       </div>
     </div>
