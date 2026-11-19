@@ -34,12 +34,13 @@ const signIn: SignIn = async ({ email, password }) => {
   } catch { return { status: 'unavailable' }; }
 };
 
-export function AccountAccess({ recovery = false }: { recovery?: boolean }) {
+export function AccountAccess({ recovery = false, requestRecovery = false }: { recovery?: boolean; requestRecovery?: boolean }) {
   const { queryClient } = useRouteContext({ from: '__root__' });
   const [identity, setIdentity] = useState<{ id: string; email?: string } | null>(null);
   const [checking, setChecking] = useState(true);
-  const [forgot, setForgot] = useState(false);
+  const [forgot, setForgot] = useState(requestRecovery);
   const [activation, setActivation] = useState(false);
+  const [passwordUserId, setPasswordUserId] = useState<string | null>(null);
   const [busy, setBusy] = useState(false);
   const [message, setMessage] = useState('');
   const readAccount = useServerFn(getOwnAccount);
@@ -52,9 +53,37 @@ export function AccountAccess({ recovery = false }: { recovery?: boolean }) {
   }
 
   useEffect(() => {
-    const link = passwordLinkType(window.location.hash);
+    const hash = window.location.hash;
+    const link = passwordLinkType(hash);
+    const hashToken = link ? new URLSearchParams(hash.slice(1)).get('access_token') : null;
+    let active = true;
+
     if (link || recovery) setActivation(true);
-    void refreshIdentity().catch(() => { setIdentity(null); setChecking(false); });
+    const { data: listener } = supabase.auth.onAuthStateChange((event, session) => {
+      if (!active || event !== 'PASSWORD_RECOVERY' || !session) return;
+      setActivation(true);
+      setPasswordUserId(session.user.id);
+      setIdentity(session.user);
+      setChecking(false);
+    });
+    void (async () => {
+      try {
+        if (hashToken) {
+          const { data } = await supabase.auth.getSession();
+          if (active && data.session?.access_token === hashToken) setPasswordUserId(data.session.user.id);
+        }
+        const { data, error } = await supabase.auth.getUser();
+        if (active) setIdentity(error ? null : data.user);
+      } catch {
+        if (active) setIdentity(null);
+      } finally {
+        if (active) setChecking(false);
+      }
+    })();
+    return () => {
+      active = false;
+      listener.subscription.unsubscribe();
+    };
   }, [recovery]);
 
   async function submitRecovery(event: FormEvent<HTMLFormElement>) {
@@ -64,7 +93,10 @@ export function AccountAccess({ recovery = false }: { recovery?: boolean }) {
     setBusy(true);
     try {
       const { error } = await supabase.auth.resetPasswordForEmail(email, { redirectTo: `${window.location.origin}/reset-password` });
-      setMessage(error ? 'No se pudo enviar la solicitud. Intenta más tarde.' : 'Si existe una cuenta para este correo, recibirás un enlace para recuperar tu contraseña.');
+      setMessage(error
+        ? error.status === 429 ? 'Espera unos minutos antes de pedir otro enlace.' : 'No se pudo enviar la solicitud. Intenta más tarde.'
+        : 'Si existe una cuenta para este correo, recibirás un enlace. Revisa tu bandeja de entrada y la carpeta de spam.');
+
     } catch { setMessage('No se pudo enviar la solicitud. Intenta más tarde.'); }
     finally { setBusy(false); }
   }
@@ -79,12 +111,18 @@ export function AccountAccess({ recovery = false }: { recovery?: boolean }) {
     }
     setBusy(true);
     try {
+      const { data } = await supabase.auth.getUser();
+      if (!passwordUserId || data.user?.id !== passwordUserId) {
+        setMessage('La sesión de recuperación ya no está disponible. Solicita un nuevo enlace.');
+        return;
+      }
       const { error } = await supabase.auth.updateUser({ password });
       if (error) { setMessage('No se pudo guardar la contraseña. Solicita un nuevo enlace.'); return; }
       form.reset();
       window.history.replaceState(null, '', window.location.pathname);
       setActivation(false);
-      setMessage('Tu contraseña se guardó.');
+      setPasswordUserId(null);
+      setMessage('Tu contraseña se guardó. Ya puedes volver al campus.');
       await refreshIdentity();
     } catch { setMessage('No se pudo guardar la contraseña. Intenta más tarde.'); }
     finally { setBusy(false); }
@@ -105,7 +143,7 @@ export function AccountAccess({ recovery = false }: { recovery?: boolean }) {
 
   if (checking) return <main className="flex min-h-screen items-center justify-center bg-background text-foreground"><p role="status">Comprobando tu cuenta…</p></main>;
   if (!identity && !forgot && !activation) return <AccessForm signIn={signIn} onAccepted={() => void refreshIdentity()} title="Acceso individual" footer={<>
-      <Button variant="link" onClick={() => { setForgot(true); setMessage(''); }}>Olvidé mi contraseña</Button>
+      <Button variant="link" onClick={() => { setForgot(true); setMessage(''); }}>No recuerdo mi contraseña</Button>
       <Button asChild variant="link"><Link to="/">Volver a Fernando Zea</Link></Button>
   </>} />;
 
@@ -114,11 +152,15 @@ export function AccountAccess({ recovery = false }: { recovery?: boolean }) {
       <LockKeyhole aria-hidden="true" className="size-8 text-primary" />
       <p className="text-sm text-muted-foreground">Academia Fernando Zea</p>
       <h1 className="font-display text-3xl font-semibold">{activation ? 'Crear contraseña' : forgot ? 'Recuperar contraseña' : 'Mi cuenta'}</h1>
-      {activation ? identity ? <form onSubmit={savePassword} className="space-y-5">
+      {activation ? identity && identity.id === passwordUserId ? <form method="post" onSubmit={savePassword} className="space-y-5">
         <div className="space-y-2"><Label htmlFor="new-password">Nueva contraseña</Label><Input id="new-password" name="password" type="password" autoComplete="new-password" minLength={8} required disabled={busy} /></div>
         <div className="space-y-2"><Label htmlFor="confirm-password">Confirmar contraseña</Label><Input id="confirm-password" name="confirmation" type="password" autoComplete="new-password" minLength={8} required disabled={busy} /></div>
         <Button type="submit" disabled={busy} className="w-full">{busy ? 'Guardando…' : 'Guardar contraseña'}</Button>
-      </form> : <p>El enlace no es válido o ha caducado. Solicita una nueva invitación o recupera tu contraseña.</p> : forgot ? <form onSubmit={submitRecovery} className="space-y-5">
+      </form> : <div className="space-y-3">
+        <p>El enlace no es válido o ha caducado.</p>
+        <Button asChild variant="outline"><Link to="/reset-password" search={{ solicitar: true }}>Solicitar un nuevo enlace</Link></Button>
+      </div> : forgot ? <form method="post" onSubmit={submitRecovery} className="space-y-5">
+        <p className="text-sm text-muted-foreground">Escribe el correo con el que creaste tu cuenta. Abre el enlace que recibas para elegir una contraseña nueva.</p>
         <div className="space-y-2"><Label htmlFor="recovery-email">Correo electrónico</Label><Input id="recovery-email" name="email" type="email" autoComplete="email" required disabled={busy} /></div>
         <Button type="submit" disabled={busy} className="w-full">{busy ? 'Enviando…' : 'Enviar enlace'}</Button>
       </form> : <>
@@ -139,7 +181,8 @@ export function AccountAccess({ recovery = false }: { recovery?: boolean }) {
         <Button variant="outline" disabled={busy} onClick={() => void logout()}><LogOut aria-hidden="true" />Cerrar sesión</Button>
       </>}
       <p role="status" className="text-sm text-muted-foreground">{message}</p>
-      {(forgot || activation) && <Button variant="link" onClick={() => { setForgot(false); setActivation(false); setMessage(''); }}>Volver al acceso</Button>}
+      {(recovery || requestRecovery) && <Button asChild variant="link"><Link to="/academia/campus">Volver al acceso del campus</Link></Button>}
+      {!recovery && !requestRecovery && (forgot || activation) && <Button variant="link" onClick={() => { setForgot(false); setActivation(false); setMessage(''); }}>Volver al acceso</Button>}
       <Button asChild variant="link"><Link to="/">Volver a Fernando Zea</Link></Button>
     </div>
   </main>;

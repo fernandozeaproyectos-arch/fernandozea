@@ -161,6 +161,9 @@ function CampusMode({ preview }: { preview: boolean }) {
         onAccepted={reloadCourse}
         footer={
           <>
+            <Link to="/reset-password" search={{ solicitar: true }} className="inline-flex items-center underline">
+              No recuerdo mi contraseña
+            </Link>
             <Link to="/academia/registro" className="underline">
               Crear cuenta y solicitar acceso
             </Link>
@@ -207,6 +210,11 @@ function CampusMode({ preview }: { preview: boolean }) {
         {state.status === "session-lost" && (
           <Button onClick={() => setState({ status: "signed-out" })}>
             Volver a iniciar sesión
+          </Button>
+        )}
+        {state.status === "session-lost" && (
+          <Button asChild variant="outline">
+            <Link to="/reset-password" search={{ solicitar: true }}>No recuerdo mi contraseña</Link>
           </Button>
         )}
         {state.status === "unavailable" && <Button onClick={reloadCourse}>Reintentar</Button>}

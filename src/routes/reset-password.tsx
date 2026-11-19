@@ -2,6 +2,7 @@ import { createFileRoute } from '@tanstack/react-router';
 import { AccountAccess } from './auth';
 
 export const Route = createFileRoute('/reset-password')({
+  validateSearch: (search): { solicitar?: boolean } => search.solicitar === true ? { solicitar: true } : {},
   head: () => ({ meta: [
     { title: 'Recuperar contraseña | Academia Fernando Zea' },
     { name: 'description', content: 'Recuperación segura de la contraseña de tu cuenta de Academia Fernando Zea.' },
@@ -15,5 +16,6 @@ export const Route = createFileRoute('/reset-password')({
 });
 
 function ResetPassword() {
-  return <AccountAccess recovery />;
+  const { solicitar } = Route.useSearch();
+  return <AccountAccess key={solicitar ? 'request' : 'recovery'} recovery={!solicitar} requestRecovery={solicitar === true} />;
 }

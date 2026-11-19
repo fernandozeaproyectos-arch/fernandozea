@@ -138,7 +138,7 @@ function Register() {
         <Link to="/academia/campus" className="underline">
           Iniciar sesión
         </Link>
-        <Link to="/auth" className="underline">
+        <Link to="/reset-password" search={{ solicitar: true }} className="underline">
           Recuperar contraseña
         </Link>
       </div>
