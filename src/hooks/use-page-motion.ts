@@ -1,5 +1,6 @@
 import { useEffect, useRef } from "react";
 import { useLocation } from "@tanstack/react-router";
+import { countAtProgress } from "@/lib/site-metrics";
 
 /** Progressive enhancement: server-rendered content is always visible. */
 export function usePageMotion() {
@@ -12,6 +13,9 @@ export function usePageMotion() {
     const preference = window.matchMedia("(prefers-reduced-motion: reduce)");
     const elements = new Set<HTMLElement>();
     let observer: IntersectionObserver | undefined;
+    let counterObserver: IntersectionObserver | undefined;
+    const counters = new Map<HTMLElement, string>();
+    const countFrames = new Set<number>();
     let mutations: MutationObserver | undefined;
     const pointer = window.matchMedia("(hover: hover) and (pointer: fine)");
     let tracked: HTMLElement | null = null;
@@ -63,6 +67,11 @@ export function usePageMotion() {
     const reset = () => {
       clearPointer();
       observer?.disconnect();
+      counterObserver?.disconnect();
+      countFrames.forEach((id) => window.cancelAnimationFrame(id));
+      countFrames.clear();
+      counters.forEach((text, element) => { element.textContent = text; });
+      counters.clear();
       mutations?.disconnect();
       elements.forEach((element) => {
         delete element.dataset.motionState;
@@ -75,6 +84,28 @@ export function usePageMotion() {
     const initialize = () => {
       reset();
       if (preference.matches) return;
+      counterObserver = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (!entry.isIntersecting || !(entry.target instanceof HTMLElement)) return;
+          const element = entry.target;
+          counterObserver?.unobserve(element);
+          const target = Number(element.dataset.motionCount);
+          if (!Number.isFinite(target)) return;
+          const prefix = element.dataset.motionPrefix ?? "";
+          let start: number | undefined;
+          const tick = (time: number) => {
+            start ??= time;
+            const progress = Math.min(1, (time - start) / 1100);
+            element.textContent = `${prefix}${countAtProgress(target, progress)}`;
+            if (progress < 1) schedule();
+          };
+          const schedule = () => {
+            const id = window.requestAnimationFrame((time) => { countFrames.delete(id); tick(time); });
+            countFrames.add(id);
+          };
+          schedule();
+        });
+      }, { threshold: 0.6 });
       observer = new IntersectionObserver(
         (entries) => {
           entries.forEach((entry) => {
@@ -85,6 +116,11 @@ export function usePageMotion() {
       );
 
       const register = () => {
+        main.querySelectorAll<HTMLElement>("[data-motion-count]").forEach((element) => {
+          if (counters.has(element)) return;
+          counters.set(element, element.textContent ?? "");
+          counterObserver?.observe(element);
+        });
         for (const element of elements) {
           if (main.contains(element)) continue;
           observer?.unobserve(element);

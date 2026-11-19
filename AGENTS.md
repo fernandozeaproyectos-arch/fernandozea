@@ -13,6 +13,7 @@
 - Use scoped semantic token overrides for tonal content bands and shared semantic tokens for contact controls, so existing components retain their behavior and theme contrast.
 - Keep the featured-offer homepage screen mockups driven by their existing media list and supplied logo assets, so they never imply fabricated news or actual site captures.
 - Enhance page motion through the shared PageShell hook and opt-in CSS attributes; keep initial HTML visible, observe reveals once, and respect reduced motion without adding animation dependencies.
+- Keep public trajectory metrics in a shared browser-safe data module and animate only opted-in counters through the PageShell hook; preserve final server-rendered values and accessible labels to avoid divergent figures or motion-dependent content.
 - Keep the public academy in its own route using the existing PageShell and contact controls; reserve private student features for separately authorized phases to isolate changes from the existing site.
 - Keep unapproved academy SQL in database/academy/drafts outside hosted migration discovery; use identity-bound RLS helpers and privileged-only role writes so local preparation cannot deploy or grant access implicitly.
 - Test academy RLS with the actual draft in disposable PostgreSQL via explicit Unix sockets and non-owner roles; discard PG environment defaults and remove the cluster afterward to prevent hosted access or persistent test accounts.

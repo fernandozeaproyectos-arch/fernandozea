@@ -14,6 +14,7 @@ import logoSinergia from "@/assets/logo-sinergia.png.asset.json";
 import logoGlamour from "@/assets/logo-glamour.png.asset.json";
 import logoDeporte from "@/assets/logo-deldeporte.png.asset.json";
 import logoAutos from "@/assets/logo-zonaautos.png.asset.json";
+import { TRAJECTORY } from "@/lib/site-metrics";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -22,18 +23,28 @@ export const Route = createFileRoute("/")({
       {
         name: "description",
         content:
-          "Agencia de relaciones públicas en Guadalajara y México con red editorial propia. Cobertura en Estados Unidos, Colombia y América Latina.",
+          "Relaciones públicas y comunicación estratégica en Guadalajara y México. 20 años de trayectoria, más de 300 emisiones en vivo y 4 medios propios.",
       },
       { property: "og:title", content: "Agencia de Relaciones Públicas en Guadalajara y México | Fernando Zea" },
-      { property: "og:description", content: "Comunicación corporativa, relaciones públicas, presencia en medios y consultoría de reputación para empresas, marcas y líderes." },
+      { property: "og:description", content: "Posicionamos empresas, marcas y líderes con relaciones públicas, presencia en medios, 20 años de trayectoria y un ecosistema editorial propio." },
       { property: "og:type", content: "website" },
       { property: "og:url", content: "https://fernandozea.com/" },
       { property: "og:locale", content: "es_MX" },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:title", content: "Agencia de Relaciones Públicas en Guadalajara y México | Fernando Zea" },
-      { name: "twitter:description", content: "Comunicación corporativa, relaciones públicas, presencia en medios y consultoría de reputación para empresas, marcas y líderes." },
+      { name: "twitter:description", content: "Comunicación estratégica y relaciones públicas respaldadas por 20 años de trayectoria y 4 medios propios." },
     ],
     links: [{ rel: "canonical", href: "https://fernandozea.com/" }],
+    scripts: [{ type: "application/ld+json", children: JSON.stringify({
+      "@context": "https://schema.org", "@type": "ProfessionalService",
+      "@id": "https://fernandozea.com/#agency", name: "Fernando Zea",
+      url: "https://fernandozea.com/", description: "Relaciones públicas, comunicación estratégica y posicionamiento en medios para empresas, marcas y líderes.",
+      areaServed: ["México", "Estados Unidos", "Latinoamérica"],
+      hasOfferCatalog: { "@type": "OfferCatalog", name: "Comunicación estratégica", itemListElement: [
+        { "@type": "Offer", itemOffered: { "@type": "Service", name: "Relaciones públicas y comunicación corporativa", url: "https://fernandozea.com/servicios/comunicacion-pr" } },
+        { "@type": "Offer", itemOffered: { "@type": "Service", name: "Publicaciones en medios propios", url: "https://fernandozea.com/medios-propios" } }
+      ] }
+    }) }],
   }),
   component: Home,
 });
@@ -63,10 +74,6 @@ const MEDIOS_PROPIOS = [
 function Home() {
   return (
     <PageShell>
-      <h1 className="sr-only">
-        Agencia de Relaciones Públicas, Comunicación Integral y Marketing Digital con IA · Fernando Zea
-      </h1>
-
       {/* HERO */}
       <section data-motion-hero data-motion-pointer className="relative bg-gradient-hero grain overflow-hidden -mt-24 pt-24">
         <div className="absolute inset-0 pointer-events-none z-10">
@@ -86,14 +93,11 @@ function Home() {
               <SectionLabel>Comunicación Integral</SectionLabel>
               <p className="text-muted-foreground text-sm mb-1 tracking-wide">Hola, soy</p>
               <p className="font-display text-2xl text-foreground mb-3">Fernando Zea</p>
-              <h2 className="font-display text-4xl sm:text-5xl lg:text-6xl leading-[1.05] tracking-tight">
-                Estratega en Comunicación,<br />
-                PR &amp; <span data-motion-emphasis data-motion-gold-type className="text-gold">Marketing Digital</span>
-              </h2>
+              <h1 className="font-display text-4xl sm:text-5xl lg:text-5xl leading-[1.12] tracking-normal [overflow-wrap:anywhere]">
+                Comunicación estratégica. <span data-motion-emphasis>Relaciones que generan <span className="text-gold">oportunidades.</span></span>
+              </h1>
               <p className="mt-6 text-base lg:text-lg text-muted-foreground max-w-xl leading-relaxed">
-                Relaciones públicas, posicionamiento en medios, manejo de crisis, desarrollo web,
-                marketing digital e inteligencia artificial para empresas, marcas y líderes en México,
-                Estados Unidos y Latinoamérica.
+                Posicionamos empresas, marcas y líderes mediante relaciones públicas, presencia en medios y estrategias de comunicación respaldadas por 20 años de trayectoria y un ecosistema editorial propio.
               </p>
               <div className="mt-8 flex flex-wrap gap-4">
                 <Link data-motion-border data-motion-sweep to="/contacto" className="inline-flex items-center gap-2 bg-gradient-gold text-primary-foreground px-7 py-4 rounded-sm font-medium shadow-gold hover:opacity-90 transition">
@@ -104,11 +108,11 @@ function Home() {
                   Conoce la Agencia <ArrowRight data-motion-arrow className="h-4 w-4" />
                 </Link>
               </div>
-              <div className="mt-10 grid grid-cols-3 gap-3 max-w-md">
-                {[["20","Años de trayectoria"],["+300","Emisiones en Grupo Fórmula"],["3","Medios propios"]].map(([n,l]) => (
-                  <div key={l} className="bg-card/60 border border-border rounded-md px-3 py-3 backdrop-blur">
-                    <div className="font-display text-2xl text-foreground">{n}</div>
-                    <p className="text-[10px] uppercase tracking-widest text-muted-foreground mt-1 leading-tight">{l}</p>
+              <div className="mt-10 grid grid-cols-3 gap-3 max-w-xl">
+                {[[TRAJECTORY.years,"Años de trayectoria",""],[TRAJECTORY.liveBroadcasts,"Emisiones en vivo en radio","+"],[TRAJECTORY.ownedMedia,"Medios de comunicación propios",""]].map(([n,l,prefix]) => (
+                  <div data-motion-pointer data-motion-card key={l} className="min-w-0 bg-card/60 border border-border rounded-md px-3 py-4 backdrop-blur" aria-label={`${prefix}${n} ${l}`}>
+                    <div data-motion-count={n} data-motion-prefix={prefix} aria-hidden="true" className="font-display text-3xl text-foreground tabular-nums">{prefix}{n}</div>
+                    <p aria-hidden="true" className="text-xs text-muted-foreground mt-2 leading-relaxed">{l}</p>
                   </div>
                 ))}
               </div>
@@ -172,7 +176,7 @@ function Home() {
             <div className="relative">
               <SectionLabel>Oferta destacada</SectionLabel>
               <h2 id="oferta-destacada" className="font-display text-3xl lg:text-5xl max-w-4xl leading-tight">
-                Publica tu marca en nuestra red medios propios
+                Publica tu marca en nuestra red de medios propios
               </h2>
               <p className="mt-5 text-muted-foreground max-w-4xl leading-relaxed text-base lg:text-lg">
                 Fernando Zea es fundador y director general de cuatro medios digitales propios: SinergiaEmpresarial.mx, GlamouryEstilo.com, DelDeporte.com y ZonaDeAutos.com, con presencia y alcance en México, Estados Unidos y Latinoamérica.
