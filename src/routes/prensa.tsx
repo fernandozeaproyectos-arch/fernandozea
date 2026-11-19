@@ -44,6 +44,50 @@ const REFS: Ref[] = [
   { cat: "Colaboraciones en medios vinculados", medio: "FRANJAL", title: "Agradecimiento por la entrevista a Gabriela Zavala para Dinero & Negocios", role: "Entrevistador", tag: "Medio vinculado", url: "https://www.linkedin.com/posts/asociaci%C3%B3n-de-franquicias-de-jalisco-franjal-624307266_gabriela-zavala-presidenta-franjal-activity-7174950553326628864-z24_" },
 ];
 
+type PressLogo = {
+  file: string;
+  treatment?: "light" | "dark" | "silhouette" | "red";
+  scale?: "scale-110" | "scale-125" | "scale-150";
+};
+
+const LOGOS: Readonly<Record<string, PressLogo>> = {
+  "Latitud Megalópolis": { file: "latitud-megalopolis.png", treatment: "silhouette", scale: "scale-110" },
+  "Diario Basta!": { file: "diario-basta.png", scale: "scale-110" },
+  "NW Noticias": { file: "nw-noticias.png", treatment: "red" },
+  "YouTube · Notitrece de la noche": { file: "notitrece.jpg", treatment: "light", scale: "scale-125" },
+  "Gobierno de Zapopan": { file: "zapopan.png", treatment: "silhouette" },
+  "Revista EBC · Ventana núm. 97": { file: "ebc.png", treatment: "light", scale: "scale-150" },
+  "MVS Negocios": { file: "mvs-negocios.jpg", treatment: "light", scale: "scale-110" },
+  "Blockchain Land Nuevo León": { file: "blockchain-land.jpg", treatment: "dark", scale: "scale-150" },
+  "Mundo Ejecutivo Estado de México": { file: "mundo-ejecutivo.png", treatment: "light", scale: "scale-110" },
+  "Referéndum": { file: "referendum.png", treatment: "silhouette" },
+  "Innovation Fest Jalisco": { file: "innovation-fest.png" },
+  "Noti.mx": { file: "notimx.jpg", treatment: "dark" },
+  "Sinergia Empresarial": { file: "sinergia-empresarial.webp", treatment: "silhouette", scale: "scale-110" },
+};
+
+const logoTreatment = {
+  light: "filter-[grayscale(1)_invert(1)_contrast(1.25)_brightness(1.4)] mix-blend-screen",
+  dark: "grayscale contrast-150 mix-blend-screen",
+  silhouette: "brightness-0 invert",
+  red: "",
+};
+
+function PressLogo({ logo }: { logo: PressLogo }) {
+  return (
+    <div className="flex h-14 w-40 max-w-full items-center justify-start overflow-hidden">
+      <img
+        src={`/press/${logo.file}`}
+        alt=""
+        loading="lazy"
+        decoding="async"
+        style={logo.treatment === "red" ? { filter: "url(#press-remove-red)" } : undefined}
+        className={`h-11 w-36 max-w-full origin-center object-contain ${logo.scale ?? ""} ${logo.treatment ? logoTreatment[logo.treatment] : ""}`}
+      />
+    </div>
+  );
+}
+
 const CATS: Cat[] = ["Entrevistas y perfiles", "Prensa, radio y video", "Conferencias y eventos", "Colaboraciones en medios vinculados"];
 
 export const Route = createFileRoute("/prensa")({
@@ -95,9 +139,19 @@ function Prensa() {
 
           <p className="mt-6 text-sm text-muted-foreground">{list.length} de {REFS.length} referencias</p>
 
+          <svg aria-hidden="true" className="absolute size-0" focusable="false">
+            <filter id="press-remove-red" colorInterpolationFilters="sRGB">
+              <feColorMatrix type="matrix" values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  -1.6 1.6 0 1 0" />
+            </filter>
+          </svg>
           <div className="mt-6 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
             {list.map((r) => (
               <article key={r.url} className="bg-card border border-border rounded-md p-6 flex flex-col">
+                {LOGOS[r.medio] && (
+                  <div className="mb-3">
+                    <PressLogo logo={LOGOS[r.medio]} />
+                  </div>
+                )}
                 <div className="flex flex-wrap items-center gap-2 text-xs uppercase tracking-wider text-foreground">
                   <span>{r.medio}</span>
                   {r.tag && <span className="px-2 py-0.5 border border-border rounded-sm normal-case tracking-normal">{r.tag}</span>}
