@@ -27,6 +27,7 @@ export function CourseReader({
   participantName?: string;
   accountId: string;
   preview?: boolean;
+  studentManual?: boolean;
   onLogout?: () => void;
 }) {
   const [selected, setSelected] = useState(0);

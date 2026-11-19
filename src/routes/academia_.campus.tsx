@@ -181,6 +181,7 @@ function CampusMode({ preview }: { preview: boolean }) {
         accountId={state.accountId}
         participantName={participantName}
         preview={preview}
+        studentManual={studentManual && !preview}
         onLogout={() => void logout()}
       />
     );
