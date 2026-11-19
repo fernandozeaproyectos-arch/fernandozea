@@ -46,6 +46,32 @@ export type Database = {
           },
         ]
       }
+      academy_class_access: {
+        Row: {
+          lesson: number
+          program_id: string
+          student_id: string
+        }
+        Insert: {
+          lesson: number
+          program_id: string
+          student_id: string
+        }
+        Update: {
+          lesson?: number
+          program_id?: string
+          student_id?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "academy_class_access_student_id_program_id_fkey"
+            columns: ["student_id", "program_id"]
+            isOneToOne: false
+            referencedRelation: "academy_enrollments"
+            referencedColumns: ["student_id", "program_id"]
+          },
+        ]
+      }
       academy_enrollments: {
         Row: {
           created_at: string
@@ -124,6 +150,91 @@ export type Database = {
           },
         ]
       }
+      academy_practice_attempts: {
+        Row: {
+          duration_seconds: number | null
+          feedback: string | null
+          graded_at: string | null
+          id: string
+          program_id: string
+          question_id: number
+          revealed_at: string
+          scores: number[] | null
+          student_id: string
+          submitted_at: string | null
+        }
+        Insert: {
+          duration_seconds?: number | null
+          feedback?: string | null
+          graded_at?: string | null
+          id?: string
+          program_id: string
+          question_id: number
+          revealed_at?: string
+          scores?: number[] | null
+          student_id: string
+          submitted_at?: string | null
+        }
+        Update: {
+          duration_seconds?: number | null
+          feedback?: string | null
+          graded_at?: string | null
+          id?: string
+          program_id?: string
+          question_id?: number
+          revealed_at?: string
+          scores?: number[] | null
+          student_id?: string
+          submitted_at?: string | null
+        }
+        Relationships: [
+          {
+            foreignKeyName: "academy_practice_attempts_program_id_fkey"
+            columns: ["program_id"]
+            isOneToOne: false
+            referencedRelation: "academy_programs"
+            referencedColumns: ["id"]
+          },
+          {
+            foreignKeyName: "academy_practice_attempts_question_id_fkey"
+            columns: ["question_id"]
+            isOneToOne: false
+            referencedRelation: "academy_practice_questions"
+            referencedColumns: ["id"]
+          },
+          {
+            foreignKeyName: "academy_practice_attempts_student_id_fkey"
+            columns: ["student_id"]
+            isOneToOne: false
+            referencedRelation: "academy_profiles"
+            referencedColumns: ["user_id"]
+          },
+        ]
+      }
+      academy_practice_questions: {
+        Row: {
+          category: string
+          difficulty: number
+          id: number
+          lesson: number
+          prompt: string
+        }
+        Insert: {
+          category: string
+          difficulty: number
+          id?: never
+          lesson: number
+          prompt: string
+        }
+        Update: {
+          category?: string
+          difficulty?: number
+          id?: never
+          lesson?: number
+          prompt?: string
+        }
+        Relationships: []
+      }
       academy_profiles: {
         Row: {
           created_at: string
@@ -169,6 +280,44 @@ export type Database = {
         }
         Relationships: []
       }
+      academy_question_edits: {
+        Row: {
+          field_key: string
+          hidden: boolean
+          label: string
+          program_id: string
+          response_type: string
+          source_version: string
+          unit_id: string
+        }
+        Insert: {
+          field_key: string
+          hidden?: boolean
+          label: string
+          program_id: string
+          response_type: string
+          source_version: string
+          unit_id: string
+        }
+        Update: {
+          field_key?: string
+          hidden?: boolean
+          label?: string
+          program_id?: string
+          response_type?: string
+          source_version?: string
+          unit_id?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "academy_question_edits_program_id_fkey"
+            columns: ["program_id"]
+            isOneToOne: false
+            referencedRelation: "academy_programs"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
       academy_user_roles: {
         Row: {
           created_at: string
@@ -200,6 +349,42 @@ export type Database = {
       [_ in never]: never
     }
     Functions: {
+      academy_admin_applicants: {
+        Args: { target_program: string }
+        Returns: {
+          confirmed: boolean
+          email: string
+          full_name: string
+          id: string
+          registered_at: string
+          status: string
+        }[]
+      }
+      academy_admin_lessons: {
+        Args: {
+          lessons?: number[]
+          target_program: string
+          target_user: string
+        }
+        Returns: number[]
+      }
+      academy_admin_set_access: {
+        Args: { decision: string; target_program: string; target_user: string }
+        Returns: undefined
+      }
+      academy_admin_write_question: {
+        Args: {
+          question_hidden: boolean
+          question_label: string
+          question_type: string
+          reset_question: boolean
+          target_key: string
+          target_program: string
+          target_source: string
+          target_unit: string
+        }
+        Returns: undefined
+      }
       academy_can_access_program: {
         Args: { target_program: string }
         Returns: boolean
@@ -214,6 +399,80 @@ export type Database = {
       }
       academy_has_active_access: { Args: never; Returns: boolean }
       academy_is_admin: { Args: never; Returns: boolean }
+      academy_my_lessons: {
+        Args: { target_program: string }
+        Returns: number[]
+      }
+      academy_practice_draw: {
+        Args: {
+          category_choice: string
+          difficulty_choice: number
+          target_lesson: number
+          target_program: string
+        }
+        Returns: {
+          category: string
+          difficulty: number
+          id: string
+          prompt: string
+        }[]
+      }
+      academy_practice_grade: {
+        Args: {
+          notes: string
+          ratings: number[]
+          target_attempt: string
+          target_program: string
+        }
+        Returns: undefined
+      }
+      academy_practice_history: {
+        Args: { target_lesson?: number; target_program: string }
+        Returns: {
+          category: string
+          difficulty: number
+          duration_seconds: number
+          feedback: string
+          full_name: string
+          graded_at: string
+          id: string
+          lesson: number
+          prompt: string
+          scores: number[]
+          student_id: string
+          submitted_at: string
+        }[]
+      }
+      academy_practice_submit: {
+        Args: {
+          seconds: number
+          target_attempt: string
+          target_program: string
+        }
+        Returns: undefined
+      }
+      academy_read_question_edits: {
+        Args: { target_program: string; target_source: string }
+        Returns: {
+          field_key: string
+          hidden: boolean
+          label: string
+          program_id: string
+          response_type: string
+          source_version: string
+          unit_id: string
+        }[]
+        SetofOptions: {
+          from: "*"
+          to: "academy_question_edits"
+          isOneToOne: false
+          isSetofReturn: true
+        }
+      }
+      academy_recording_access: {
+        Args: { object_name: string; writing: boolean }
+        Returns: boolean
+      }
     }
     Enums: {
       academy_enrollment_status: "active" | "suspended" | "revoked"
