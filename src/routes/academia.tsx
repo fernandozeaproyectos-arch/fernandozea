@@ -7,6 +7,9 @@ import portrait from "@/assets/fz-hero-portrait-bw.jpg.asset.json";
 
 const DESCRIPTION = "Academia Fernando Zea: formación práctica en oratoria, pensamiento crítico y comunicación efectiva. Método Pensar. Cuestionar. Comunicar. y modelo híbrido.";
 
+const ACADEMY_URL = "https://fernandozea.com/academia";
+const SHARE_IMAGE = "https://fernandozea.com/og-academia.jpg";
+
 export const Route = createFileRoute("/academia")({
   head: () => ({
     meta: [
@@ -15,8 +18,15 @@ export const Route = createFileRoute("/academia")({
       { property: "og:title", content: "Academia Fernando Zea | Pensar. Cuestionar. Comunicar." },
       { property: "og:description", content: DESCRIPTION },
       { property: "og:type", content: "website" },
+      { property: "og:url", content: ACADEMY_URL },
+      { property: "og:image", content: SHARE_IMAGE },
+      { property: "og:image:type", content: "image/jpeg" },
+      { property: "og:image:width", content: "1600" },
+      { property: "og:image:height", content: "854" },
       { name: "twitter:card", content: "summary_large_image" },
+      { name: "twitter:image", content: SHARE_IMAGE },
     ],
+    links: [{ rel: "canonical", href: ACADEMY_URL }],
   }),
   component: Academia,
 });
