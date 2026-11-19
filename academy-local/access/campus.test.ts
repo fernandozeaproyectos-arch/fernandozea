@@ -223,8 +223,9 @@ test("admin access decisions use the caller token and configured program, withou
 
 test("enrollment does not grant access to the instructor PDF", async () => {
   const upstream = mock(async (input: string) => {
-    expect(new URL(input).pathname).toBe("/rest/v1/rpc/academy_is_admin");
-    return Response.json(false);
+    if (new URL(input).pathname === "/auth/v1/user") return Response.json({ id: "b72db7d5-cba0-4043-b6ba-5f90899817c4" });
+    expect(new URL(input).pathname).toBe("/rest/v1/academy_user_roles");
+    return Response.json([{ role: "student" }]);
   });
   globalThis.fetch = upstream as unknown as typeof fetch;
   const response = await handleCampus(
@@ -234,7 +235,7 @@ test("enrollment does not grant access to the instructor PDF", async () => {
     config,
   );
   expect(response.status).toBe(403);
-  expect(upstream).toHaveBeenCalledTimes(1);
+  expect(upstream).toHaveBeenCalledTimes(2);
 });
 
 test("course response does not include material or question edits for other classes", async () => {

@@ -99,9 +99,9 @@ function CampusMode({ preview }: { preview: boolean }) {
           setStudentManual(false);
           setState({ status: "ready", course, accountId: data.session.user.id });
           void readAccount()
-            .then(({ profile, roles }) => {
+            .then(({ profile, isAdmin }) => {
               if (!controller.signal.aborted) {
-                setStudentManual(roles.includes("student"));
+                setStudentManual(isAdmin === false);
                 setParticipantName(
                   profile?.preferred_name?.trim() ||
                     profile?.full_name?.trim().split(/\s+/)[0] ||

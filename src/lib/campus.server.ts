@@ -365,7 +365,7 @@ export async function handleCampus(request: Request, env: unknown): Promise<Resp
       }
       if (!canReadManual(kind, user.id, roles, enrolled)) return reply(403, { error: "access" });
       const key = serviceKey.data;
-      const privateHeaders = key.startsWith("sb_") ? {} : { Authorization: `Bearer ${key}` };
+      const privateHeaders: Record<string, string> = key.startsWith("sb_") ? {} : { Authorization: `Bearer ${key}` };
       const base = `/storage/v1/object/authenticated/academy-private/${programId}-manual-${kind}`;
       const manifestResponse = await upstream(`${base}.json`, key, { headers: privateHeaders });
       if (!manifestResponse.ok) return reply(503, { error: "manual-unavailable" });
