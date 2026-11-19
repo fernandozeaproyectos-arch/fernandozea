@@ -17,3 +17,5 @@
 - [x] Correct campus session loss and silent loading; real account now reaches an explicit course-unavailable response instead of returning silently to login; invalid credentials verified, no course activation or publishing.
 - [x] Complete authorized private campus: hosted access schema reuses profiles/roles, active test enrollment restored and private manual uploaded.
 - [x] Publish and verify all 23 units including 12 classes/four annexes at FernandoZea.com on desktop/mobile, real-session logout, anonymous 401, real account with enrollment removed 403, and private storage direct-read denial; restore original active enrollment afterward.
+- [ ] Attach the two supplied manuals privately; restrict instructor pages to the designated owner and participant pages to enrolled students, without sending original PDFs to browsers.
+- [ ] Verify real-session page reading, denied identities, private storage and desktop/mobile viewer behavior.

@@ -1,4 +1,5 @@
 import fzLogo from "@/assets/fz-logo.png.asset.json";
+import { ManualReader } from "@/components/campus/ManualReader";
 import { ClassAccess, InstructorStudio } from "@/components/campus/InstructorStudio";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useEffect, useState, type FormEvent } from "react";
@@ -17,6 +18,11 @@ export const Route = createFileRoute("/academia_/admin")({
   head: () => ({
     meta: [
       { title: "Administración del campus | Academia Fernando Zea" },
+      { name: "description", content: "Administración privada de alumnas, clases y materiales de Academia Fernando Zea." },
+      { property: "og:title", content: "Administración del campus | Academia Fernando Zea" },
+      { property: "og:description", content: "Panel privado de administración de Academia Fernando Zea." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary" },
       { name: "robots", content: "noindex, nofollow" },
     ],
   }),
@@ -98,6 +104,7 @@ function Admin() {
         </Button>
         <h1 className="font-display text-3xl sm:text-4xl">Administración del campus</h1>
       </header>
+      <ManualReader kind="instructor" />
       <nav aria-label="Administración" className="flex flex-wrap gap-3 border-b border-border pb-4">
         <Button
           variant={view === "applicants" ? "default" : "outline"}

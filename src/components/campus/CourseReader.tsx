@@ -1,5 +1,6 @@
 import { Link } from "@tanstack/react-router";
 import { useAnswers } from "./Stage";
+import { ManualReader } from "./ManualReader";
 import { practiceRequest } from "@/lib/campus-practice-client";
 import type { PracticeAttempt } from "@/lib/campus-practice";
 import fzLogo from "@/assets/fz-logo.png.asset.json";
@@ -20,6 +21,7 @@ export function CourseReader({
   participantName,
   preview = false,
   accountId,
+  studentManual = false,
 }: {
   course: Course;
   participantName?: string;
@@ -214,6 +216,7 @@ export function CourseReader({
           )}
         </div>
       </header>
+      {studentManual && <div className="mx-auto max-w-6xl px-4 py-5 sm:px-8"><ManualReader kind="participant" /></div>}
       <div
         className={
           showIndex

@@ -22,3 +22,4 @@
 - Hosted campus migrations reuse existing profiles and protected roles, adding only program/enrollment/assignment schema; keep course files in private storage with direct browser reads denied and serve them after identity-bound authorization.
 - Validate campus login with only public auth configuration; require private storage and program configuration only for course reads, so unfinished course setup cannot block account authentication.
 - Reuse account authentication for campus browser sign-in and send its bearer on private reads; verify identity and enrollment server-side rather than relying on third-party preview cookies.
+- Serve private manuals as individually authorized raster pages using byte ranges into private archives; never serve original PDFs, archives, manifests or signed storage URLs to browser clients. Recheck identity, roles and access on every page request.

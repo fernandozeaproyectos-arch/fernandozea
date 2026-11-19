@@ -65,6 +65,7 @@ function CampusMode({ preview }: { preview: boolean }) {
   const [state, setState] = useState<CampusState>({ status: "loading" });
   const [attempt, setAttempt] = useState(0);
   const [participantName, setParticipantName] = useState("");
+  const [studentManual, setStudentManual] = useState(false);
   const readAccount = useServerFn(getOwnAccount);
 
   function reloadCourse() {
@@ -95,10 +96,12 @@ function CampusMode({ preview }: { preview: boolean }) {
           const course: Course = await response.json();
           if (controller.signal.aborted) return;
           setParticipantName("");
+          setStudentManual(false);
           setState({ status: "ready", course, accountId: data.session.user.id });
           void readAccount()
-            .then(({ profile }) => {
+            .then(({ profile, roles }) => {
               if (!controller.signal.aborted) {
+                setStudentManual(roles.includes("student"));
                 setParticipantName(
                   profile?.preferred_name?.trim() ||
                     profile?.full_name?.trim().split(/\s+/)[0] ||

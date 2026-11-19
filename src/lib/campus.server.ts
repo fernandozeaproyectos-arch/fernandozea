@@ -1,4 +1,5 @@
 import { practiceAction } from "./campus-practice";
+import { canReadManual } from "./manual-access";
 import { courseSlides } from "../components/campus/course-fields";
 import { adminMutationSchema, questionEditSchema } from "./campus-admin-contracts";
 import { z } from "zod";
@@ -289,16 +290,6 @@ export async function handleCampus(request: Request, env: unknown): Promise<Resp
         if (!response.ok) throw new Error("Course unavailable");
         return courseSchema.parse(await response.json());
       },
-      async readManual(programId) {
-        const key = serviceKey.data;
-        const response = await upstream(
-          `/storage/v1/object/authenticated/academy-private/${programId}-instructor.pdf`,
-          key,
-          { headers: key.startsWith("sb_") ? {} : { Authorization: `Bearer ${key}` } },
-        );
-        if (!response.ok) throw new Error("Manual unavailable");
-        return response.arrayBuffer();
-      },
     };
 
     if (admin) {
@@ -354,17 +345,55 @@ export async function handleCampus(request: Request, env: unknown): Promise<Resp
     }
 
     if (endpoint === "/api/campus/manual") {
-      const permission = await rpc("academy_is_admin", {});
-      if (!permission.ok) return adminRpcError(permission);
-      if ((await permission.json()) !== true) return reply(403, { error: "access" });
-      const manual = await deps.readManual!(programId);
-      return new Response(manual, {
+      const kind = url.searchParams.get("kind") ?? "instructor";
+      if (kind !== "instructor" && kind !== "participant") return reply(400, { error: "manual" });
+      const identity = await upstream("/auth/v1/user", publicKey, {
+        headers: { Authorization: `Bearer ${session.data}` },
+      });
+      if (!identity.ok) return reply(401, { error: "session" });
+      const user = z.object({ id: z.string().uuid() }).parse(await identity.json());
+      const roleResponse = await upstream(`/rest/v1/academy_user_roles?user_id=eq.${user.id}&select=role`, publicKey, {
+        headers: { Authorization: `Bearer ${session.data}` },
+      });
+      if (!roleResponse.ok) return reply(503, { error: "unavailable" });
+      const roles = z.array(z.object({ role: z.string() })).parse(await roleResponse.json()).map((row) => row.role);
+      let enrolled = false;
+      if (kind === "participant") {
+        const access = await rpc("academy_can_access_program", { target_program: programId });
+        if (!access.ok) return adminRpcError(access);
+        enrolled = (await access.json()) === true;
+      }
+      if (!canReadManual(kind, user.id, roles, enrolled)) return reply(403, { error: "access" });
+      const key = serviceKey.data;
+      const privateHeaders = key.startsWith("sb_") ? {} : { Authorization: `Bearer ${key}` };
+      const base = `/storage/v1/object/authenticated/academy-private/${programId}-manual-${kind}`;
+      const manifestResponse = await upstream(`${base}.json`, key, { headers: privateHeaders });
+      if (!manifestResponse.ok) return reply(503, { error: "manual-unavailable" });
+      const manifest = z.object({ pages: z.array(z.object({
+        offset: z.number().int().nonnegative(), size: z.number().int().positive(),
+        width: z.number().int().positive(), height: z.number().int().positive(),
+      })).min(1) }).parse(await manifestResponse.json());
+      const rawPage = url.searchParams.get("page");
+      if (rawPage === null) return reply(200, { pageCount: manifest.pages.length });
+      const page = Number(rawPage);
+      if (!/^\d+$/.test(rawPage) || !Number.isInteger(page) || page < 1 || page > manifest.pages.length)
+        return reply(400, { error: "page" });
+      const entry = manifest.pages[page - 1];
+      const image = await upstream(`${base}.tar`, key, {
+        headers: { ...privateHeaders, Range: `bytes=${entry.offset}-${entry.offset + entry.size - 1}` },
+      });
+      // Fail closed if storage ignores Range; never return the archive or original PDF.
+      if (image.status !== 206) return reply(503, { error: "manual-range" });
+      const bytes = await image.arrayBuffer();
+      if (bytes.byteLength !== entry.size) return reply(503, { error: "manual-page" });
+      return new Response(bytes, {
         status: 200,
         headers: {
-          "Content-Type": "application/pdf",
+          "Content-Type": "image/webp",
           "Cache-Control": "private, no-store",
           "X-Content-Type-Options": "nosniff",
-          "Content-Disposition": 'attachment; filename="manual-instructor.pdf"',
+          "Cross-Origin-Resource-Policy": "same-origin",
+          "X-Robots-Tag": "noindex, nofollow, noarchive",
         },
       });
     }
