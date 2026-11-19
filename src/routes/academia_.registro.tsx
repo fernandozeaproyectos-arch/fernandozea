@@ -4,6 +4,7 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { supabase } from "@/integrations/supabase/client";
+import { registrationErrorMessage } from "@/lib/campus-registration";
 import { validNewPassword } from "@/lib/account-rules";
 
 export const Route = createFileRoute("/academia_/registro")({
@@ -49,20 +50,14 @@ function Register() {
         },
       });
       if (error) {
-        setMessage(
-          error.status === 429
-            ? "Se alcanzó el límite de solicitudes. Intenta más tarde."
-            : error.code === "weak_password"
-              ? "Elige una contraseña más segura e intenta de nuevo."
-              : "No se pudo completar la solicitud. Si ya tienes cuenta, puedes iniciar sesión o recuperar tu contraseña.",
-        );
+        setMessage(registrationErrorMessage(error));
         return;
       }
       form.reset();
       if (data.session) await navigate({ to: "/academia/campus" });
       else setSubmitted(true);
     } catch {
-      setMessage("El servicio no está disponible en este momento. Intenta de nuevo.");
+      setMessage(registrationErrorMessage({ status: 0 }));
     } finally {
       setBusy(false);
     }
