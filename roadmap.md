@@ -20,3 +20,4 @@
 - [x] Attach all 52 instructor and 44 participant pages privately; instructor access is identity-and-role-bound to the designated owner, participant access requires student role and active program permission; original PDFs are not served.
 - [x] Verify real owner/student page navigation, anonymous and student-instructor denial, logout, direct storage denial, desktop/mobile rendering and 38 boundary/regression tests; visually review all converted pages without conversion defects.
 - [x] Update approved Home/Agency copy, one-time animated metrics and SEO for those two pages only; verified at 1280/778/390 px, reduced motion and Home-to-Agency navigation; 4 metric tests passed, preview build OK. No publication or campus changes.
+- [x] Update public figures to +500 radio broadcasts and the strategist headline; verified home and agencia on desktop/mobile.

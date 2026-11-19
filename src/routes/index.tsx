@@ -23,7 +23,7 @@ export const Route = createFileRoute("/")({
       {
         name: "description",
         content:
-          "Relaciones públicas y comunicación estratégica en Guadalajara y México. 20 años de trayectoria, más de 300 emisiones en vivo y 4 medios propios.",
+          "Relaciones públicas y comunicación estratégica en Guadalajara y México. 20 años de trayectoria, más de 500 emisiones de radio en vivo y 4 medios propios.",
       },
       { property: "og:title", content: "Agencia de Relaciones Públicas en Guadalajara y México | Fernando Zea" },
       { property: "og:description", content: "Posicionamos empresas, marcas y líderes con relaciones públicas, presencia en medios, 20 años de trayectoria y un ecosistema editorial propio." },
@@ -60,7 +60,7 @@ const HIGHLIGHTS = [
 const CREDENCIALES = [
   "Colaborador editorial de MVS Negocios",
   "Corresponsal en Jalisco y aliado comercial de Grupo Mundo Ejecutivo",
-  "Más de 300 emisiones de Capitaliza tu Talento en Grupo Fórmula",
+  "Más de 500 emisiones de Capitaliza tu Talento en Grupo Fórmula",
   "Fundador y director de cuatro medios digitales propios",
 ] as const;
 
@@ -109,7 +109,7 @@ function Home() {
                 </Link>
               </div>
               <div className="mt-10 grid grid-cols-3 gap-3 max-w-xl">
-                {[[TRAJECTORY.years,"Años de trayectoria",""],[TRAJECTORY.liveBroadcasts,"Emisiones en vivo en radio","+"],[TRAJECTORY.ownedMedia,"Medios de comunicación propios",""]].map(([n,l,prefix]) => (
+                {[[TRAJECTORY.years,"Años de trayectoria",""],[TRAJECTORY.liveBroadcasts,"Emisiones de radio en vivo","+"],[TRAJECTORY.ownedMedia,"Medios de comunicación propios",""]].map(([n,l,prefix]) => (
                   <div data-motion-pointer data-motion-card key={l} className="min-w-0 bg-card/60 border border-border rounded-md px-3 py-4 backdrop-blur" aria-label={`${prefix}${n} ${l}`}>
                     <div data-motion-count={n} data-motion-prefix={prefix} aria-hidden="true" className="font-display text-3xl text-foreground tabular-nums">{prefix}{n}</div>
                     <p aria-hidden="true" className="text-xs text-muted-foreground mt-2 leading-relaxed">{l}</p>

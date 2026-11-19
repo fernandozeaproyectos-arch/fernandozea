@@ -12,13 +12,13 @@ export const Route = createFileRoute("/agencia")({
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
       { title: "Nuestra Agencia y Trayectoria en Comunicación | Fernando Zea" },
-      { name: "description", content: "Conoce la agencia de Fernando Zea: 20 años de trayectoria, 4 plataformas de medios fundadas y más de 300 emisiones en vivo. Guadalajara, México y América." },
+      { name: "description", content: "Conoce la agencia de Fernando Zea: 20 años de trayectoria, 4 plataformas de medios fundadas y más de 500 emisiones de radio en vivo. Guadalajara, México y América." },
       { property: "og:title", content: "Nuestra Agencia y Trayectoria en Comunicación | Fernando Zea" },
-      { property: "og:description", content: "Comunicación estratégica y relaciones públicas con 20 años de trayectoria, 4 plataformas de medios fundadas y más de 300 emisiones en vivo." },
+      { property: "og:description", content: "Comunicación estratégica y relaciones públicas con 20 años de trayectoria, 4 plataformas de medios fundadas y más de 500 emisiones de radio en vivo." },
       { property: "og:url", content: "https://fernandozea.com/agencia" },
       { property: "og:locale", content: "es_MX" },
       { name: "twitter:title", content: "Nuestra Agencia y Trayectoria en Comunicación | Fernando Zea" },
-      { name: "twitter:description", content: "20 años de trayectoria, 4 plataformas de medios fundadas y más de 300 emisiones en vivo." },
+      { name: "twitter:description", content: "20 años de trayectoria, 4 plataformas de medios fundadas y más de 500 emisiones de radio en vivo." },
     ],
     links: [{ rel: "canonical", href: "https://fernandozea.com/agencia" }],
     scripts: [{ type: "application/ld+json", children: JSON.stringify({
@@ -75,7 +75,7 @@ function Agencia() {
         <div className="container-px mx-auto max-w-7xl">
           <SectionLabel>El estratega detrás de la agencia</SectionLabel>
           <h2 className="font-display text-3xl lg:text-5xl max-w-4xl leading-tight">
-            Fernando Zea — Estratega con Presencia en las Américas
+            Fernando Zea — Estratega con clientes en Estados Unidos y Latinoamérica
           </h2>
           <div className="grid lg:grid-cols-5 gap-12 mt-14">
             <div className="lg:col-span-2">
@@ -92,12 +92,12 @@ function Agencia() {
               <p>Fernando Zea es Ingeniero Industrial, agente de negocios y estratega de comunicación integral con una trayectoria que atraviesa la industria manufacturera, los medios de comunicación, el sector público y la alta dirección corporativa con clientes en Estados Unidos, Latinoamérica y Europa.</p>
               <p>Ha construido una de las redes de contacto más sólidas y diversas en el continente americano: vínculos con líderes del sector privado, tomadores de decisión en organismos públicos, directores de medios de comunicación, presidentes de cámaras empresariales, y figuras de primer nivel en entretenimiento, deporte y política.</p>
               <p>Durante más de seis años ha operado a nivel corporativo en la industria global del Network Marketing, liderando de forma integral la comunicación estratégica, el marketing digital y el posicionamiento de marca en mercados como México, Estados Unidos y Colombia.</p>
-              <p>Su presencia en medios como Grupo Radio Fórmula (más de 300 emisiones en vivo), Tv Azteca, Telediario de Multimedios, Canal 13 de AlbaVisión, Periódico Mural de Grupo Reforma y plataformas internacionales como Univisión, Newsweek y Yahoo lo consolidan como una voz de autoridad reconocida.</p>
+              <p>Su presencia en medios como Grupo Radio Fórmula (más de 500 emisiones de radio en vivo), MVS Radio, Tv Azteca, Telediario de Multimedios, Canal 13, Periódico Mural de Grupo Reforma, Revista Mundo Ejecutivo y plataformas internacionales como Univisión, Newsweek y Yahoo lo consolidan como una voz de autoridad reconocida.</p>
               <p>Ha sido Maestro de Ceremonias en Talent Land y Blockchain Land, Premio Adolf Horn, AEM, conductor del programa Capitaliza tu Talento en Grupo Radio Fórmula, y juez y coach en certámenes internacionales como Miss Universe, Mexicana Universal, Miss Earth y Teen Universe.</p>
             </div>
           </div>
           <div className="grid grid-cols-2 lg:grid-cols-5 gap-6 mt-14 pt-10 border-t border-border">
-            {[[10, "países de presencia", "+"],[TRAJECTORY.liveBroadcasts, "emisiones en vivo", "+"],[TRAJECTORY.years, "años de trayectoria", ""],[TRAJECTORY.ownedMedia, "plataformas de medios fundadas", ""],[null, "personas alcanzadas", "M+"]].map(([n, l, prefix]) => (
+            {[[10, "países de presencia", "+"],[TRAJECTORY.liveBroadcasts, "emisiones de radio en vivo", "+"],[TRAJECTORY.years, "años de trayectoria", ""],[TRAJECTORY.ownedMedia, "plataformas de medios fundadas", ""],[null, "personas alcanzadas", "M+"]].map(([n, l, prefix]) => (
               <div key={l} className="min-w-0" aria-label={`${prefix}${n ?? ""} ${l}`}>
                 <div data-motion-count={n ?? undefined} data-motion-prefix={prefix} aria-hidden="true" className="font-display text-4xl lg:text-5xl text-foreground tabular-nums">{prefix}{n}</div>
                 <p aria-hidden="true" className="text-xs uppercase tracking-normal text-muted-foreground mt-2 leading-relaxed">{l}</p>

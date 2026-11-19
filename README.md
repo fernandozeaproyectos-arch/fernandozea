@@ -245,7 +245,7 @@ Ha construido una de las redes de contacto más sólidas y diversas en el contin
 
 Durante más de seis años ha operado a nivel corporativo en la industria global del Network Marketing, liderando de forma integral la comunicación estratégica, el marketing digital y el posicionamiento de marca en mercados como México, Estados Unidos y Colombia.
 
-Su presencia en medios como Grupo Radio Fórmula (más de 350 emisiones en vivo), participaciones en Tv Azteca, Telediario de Multimedios, Canal 13 de AlbaVisión, Periódico Mural de Grupo Reforma y plataformas internacionales como Univisión, Newsweek y Yahoo lo consolidan como una voz de autoridad reconocida en comunicación de negocios, relaciones públicas y relaciones corporativas.
+Su presencia en medios como Grupo Radio Fórmula (más de 500 emisiones de radio en vivo), participaciones en Tv Azteca, Telediario de Multimedios, Canal 13 de AlbaVisión, Periódico Mural de Grupo Reforma y plataformas internacionales como Univisión, Newsweek y Yahoo lo consolidan como una voz de autoridad reconocida en comunicación de negocios, relaciones públicas y relaciones corporativas.
 
 Ha sido Maestro de Ceremonias en Talent Land y Blockchain Land — los principales foros de tecnología e innovación de México —, Premio Adolf Horn, AEM (Asociación de Empresarios Mexicanos en Estados Unidos), conductor del programa Capitaliza tu Talento en Grupo Radio Fórmula, y juez y coach en certámenes internacionales como Miss Universe, Mexicana Universal y Miss Earth y Teen Universe, entre otros.
 
@@ -253,7 +253,7 @@ Inició su trayectoria en manufactura electrónica, dirigió comercialmente una 
 
 **Stats visuales en dorado (números grandes):**
 - +10 países de presencia en América
-- 350+ emisiones de radio en vivo · Grupo Radio Fórmula
+- 500+ emisiones de radio en vivo · Grupo Radio Fórmula
 - +20 años de trayectoria en medios, negocios y comunicación
 - 3 plataformas de medios fundadas (sector empresarial, deportes y espectáculos)
 - Millones de personas alcanzadas en estrategias de comunicación
@@ -683,7 +683,7 @@ Implementar de forma natural en títulos H2/H3 y primeros párrafos de cada secc
 
 Fernando Zea es Ingeniero Industrial, agente de negocios y estratega de comunicación integral y marketing digital. Su trayectoria cubre: manufactura electrónica (materiales, compras, cadena de suministro), bienes raíces (Dirección Comercial de firma de Fideicomisos de Inversión), sector público (Secretaría de Desarrollo Económico de Jalisco, Instituto Jalisciense del Emprendedor), y más de dos décadas en medios y comunicación corporativa.
 
-Medios: Consejo Editorial del Periódico Mural.com · Conductor de Tu Noticiero Express en Tráfico ZMG · Director General de Dinero & Negocios · Colaborador en Telediario y Canal 13· Más de 350 emisiones en Grupo Radio Fórmula (programa Capitaliza tu Talento) · Canal de YouTube +10,000 suscriptores · Entrevistado por Univisión, Newsweek y Yahoo.
+Medios: Consejo Editorial del Periódico Mural.com · Conductor de Tu Noticiero Express en Tráfico ZMG · Director General de Dinero & Negocios · Colaborador en Telediario y Canal 13· Más de 500 emisiones en Grupo Radio Fórmula (programa Capitaliza tu Talento) · Canal de YouTube +10,000 suscriptores · Entrevistado por Univisión, Newsweek y Yahoo.
 
 Corporativo: Más de 6 años a nivel directivo en Network Marketing global. Actualmente Director de Comunicación y Relaciones Corporativas de Celion International (México, EUA, Colombia).
 
