@@ -87,7 +87,7 @@ function Home() {
               <p className="font-display text-2xl text-foreground mb-3">Fernando Zea</p>
               <h2 className="font-display text-4xl sm:text-5xl lg:text-6xl leading-[1.05] tracking-tight">
                 Estratega en Comunicación,<br />
-                PR &amp; <span className="text-gold">Marketing Digital</span>
+                PR &amp; <span data-motion-emphasis className="text-gold">Marketing Digital</span>
               </h2>
               <p className="mt-6 text-base lg:text-lg text-muted-foreground max-w-xl leading-relaxed">
                 Relaciones públicas, posicionamiento en medios, manejo de crisis, desarrollo web,
@@ -95,12 +95,12 @@ function Home() {
                 Estados Unidos y Latinoamérica.
               </p>
               <div className="mt-8 flex flex-wrap gap-4">
-                <Link to="/contacto" className="inline-flex items-center gap-2 bg-gradient-gold text-primary-foreground px-7 py-4 rounded-sm font-medium shadow-gold hover:opacity-90 transition">
+                <Link data-motion-border to="/contacto" className="inline-flex items-center gap-2 bg-gradient-gold text-primary-foreground px-7 py-4 rounded-sm font-medium shadow-gold hover:opacity-90 transition">
                   <Mail className="h-4 w-4" /> Habla con nosotros
                 </Link>
                 <WhatsAppButton asunto="mi proyecto" />
-                <Link to="/agencia" className="inline-flex items-center gap-2 border border-border text-foreground px-7 py-4 rounded-sm font-medium hover:bg-gold/10 transition">
-                  Conoce la Agencia <ArrowRight className="h-4 w-4" />
+                <Link data-motion-link data-motion-border to="/agencia" className="inline-flex items-center gap-2 border border-border text-foreground px-7 py-4 rounded-sm font-medium hover:bg-gold/10 transition">
+                  Conoce la Agencia <ArrowRight data-motion-arrow className="h-4 w-4" />
                 </Link>
               </div>
               <div className="mt-10 grid grid-cols-3 gap-3 max-w-md">
@@ -117,6 +117,7 @@ function Home() {
               <div className="relative w-full max-w-[360px] sm:max-w-[440px] lg:max-w-[520px] aspect-[864/1184]">
                 <img
                   data-motion-photo
+                  data-motion-depth
                   src={fzPortraitHero.url}
                   alt="Fernando Zea"
                   width={864}
@@ -184,6 +185,8 @@ function Home() {
                     target="_blank"
                     rel="noopener noreferrer"
                     aria-label={`Visitar ${m.name}`}
+                    data-motion-link
+                    data-motion-lift
                     className="min-w-0 overflow-hidden bg-background border border-border rounded-lg shadow-elevated hover:border-gold/50 focus-visible:outline-2 focus-visible:outline-ring focus-visible:outline-offset-4 transition-colors group"
                   >
                     <div className="flex items-center gap-3 border-b border-border bg-secondary px-4 py-3">
@@ -203,7 +206,7 @@ function Home() {
                     <p className="px-5 py-4 text-sm text-muted-foreground leading-relaxed">{m.desc}</p>
                     <div className="flex items-center justify-between gap-2 px-5 pb-4">
                       <h3 className="font-display text-sm sm:text-base break-all">{m.name}</h3>
-                      <ArrowRight className="h-4 w-4 shrink-0 text-muted-foreground group-hover:text-gold transition-colors" />
+                      <ArrowRight data-motion-arrow className="h-4 w-4 shrink-0 text-muted-foreground group-hover:text-gold transition-colors" />
                     </div>
                   </a>
                 ))}

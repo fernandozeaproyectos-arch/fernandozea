@@ -70,9 +70,9 @@ function Academia() {
           <div data-motion-sequence className="max-w-2xl">
             <SectionLabel>Formación en comunicación</SectionLabel>
             <h1 className="font-display text-4xl sm:text-5xl lg:text-6xl leading-tight">Academia<br />Fernando Zea</h1>
-            <p className="mt-6 font-display text-xl sm:text-2xl text-gold">Pensar. Cuestionar. Comunicar.</p>
+            <p className="mt-6 font-display text-xl sm:text-2xl text-gold"><span data-motion-emphasis>Pensar. Cuestionar. Comunicar.</span></p>
             <p className="mt-6 max-w-xl text-base sm:text-lg text-foreground leading-relaxed">Formación práctica en oratoria, pensamiento crítico, comunicación efectiva y seguridad para expresarte ante diferentes audiencias.</p>
-            <div data-track-location="academia-portada" className="mt-8 flex flex-wrap items-center gap-4"><InformationButton /><Button asChild variant="outline"><Link to="/academia/campus">Ingresar al campus</Link></Button><Button asChild variant="ghost"><Link to="/academia/registro">Solicitar acceso</Link></Button></div>
+            <div data-track-location="academia-portada" className="mt-8 flex flex-wrap items-center gap-4"><InformationButton /><Button asChild variant="outline"><Link data-motion-border to="/academia/campus">Ingresar al campus</Link></Button><Button asChild variant="ghost"><Link to="/academia/registro">Solicitar acceso</Link></Button></div>
             <Button asChild variant="ghost" className="mt-8 h-auto px-0 text-muted-foreground hover:bg-transparent hover:text-foreground">
               <a href="#metodo">El Método Fernando Zea<ArrowDown className="h-4 w-4" /></a>
             </Button>
