@@ -21,3 +21,5 @@
 - [x] Verify real owner/student page navigation, anonymous and student-instructor denial, logout, direct storage denial, desktop/mobile rendering and 38 boundary/regression tests; visually review all converted pages without conversion defects.
 - [x] Update approved Home/Agency copy, one-time animated metrics and SEO for those two pages only; verified at 1280/778/390 px, reduced motion and Home-to-Agency navigation; 4 metric tests passed, preview build OK. No publication or campus changes.
 - [x] Update public figures to +500 radio broadcasts and the strategist headline; verified home and agencia on desktop/mobile.
+- [x] Inspect production answer counts and administrator RPC without changing existing responses or permissions; verify current student save/reload and anonymous/student admin denial.
+- [x] Verify legacy browser draft recovery without overwriting remote answers; show synchronized counts in the administrator panel; 16 regression tests pass. Production returns 0 answers for each of the three non-admin accounts; actual local copies require their original browser/tab, so recoverable totals remain unknown. Preview notice updated; not published.
