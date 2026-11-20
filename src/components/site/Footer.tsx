@@ -9,7 +9,7 @@ const EXPLORE = [
   { to: "/", label: "Inicio" },
   { to: "/servicios/comunicacion-pr", label: "Servicios" },
   { to: "/medios-propios", label: "Medios Propios" },
-  { to: "/academia", label: "Academia" },
+  { to: "/academia", label: "Academia Fernando Zea" },
   { to: "/agencia", label: "Trayectoria" },
   { to: "/contacto", label: "Contacto" },
 ] as const;
@@ -64,54 +64,30 @@ export function Footer() {
               ))}
             </ul>
           </nav>
-          <div className="space-y-4">
-            <nav aria-labelledby="footer-academy">
-              <h2 id="footer-academy" className="font-display text-base">
-                Academia
-              </h2>
-              <ul className="mt-1 text-sm text-muted-foreground">
-                <li>
-                  <Link to="/academia" className={footerLink}>
-                    Academia Fernando Zea
-                  </Link>
-                </li>
-                <li>
-                  <Link to="/academia" hash="metodo" className={footerLink}>
-                    Método Fernando Zea
-                  </Link>
-                </li>
-                <li>
-                  <Link to="/academia" hash="programa" className={footerLink}>
-                    Programas de Formación
-                  </Link>
-                </li>
-              </ul>
-            </nav>
-            <div>
-              <h2 className="font-display text-base">Contacto</h2>
-              <ul className="mt-1 text-sm text-muted-foreground">
-                <li>
-                  <a
-                    href={`mailto:${CONTACT_EMAIL}`}
-                    className={`${footerLink} gap-2 [overflow-wrap:anywhere]`}
-                  >
-                    <Mail aria-hidden="true" className="size-4 shrink-0" />
-                    {CONTACT_EMAIL}
-                  </a>
-                </li>
-                <li>
-                  <a
-                    href={whatsappUrl("mi proyecto")}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className={`${footerLink} gap-2`}
-                  >
-                    <WhatsAppIcon className="size-4 shrink-0" />
-                    {WHATSAPP_DISPLAY}
-                  </a>
-                </li>
-              </ul>
-            </div>
+          <div>
+            <h2 className="font-display text-base">Contacto</h2>
+            <ul className="mt-1 text-sm text-muted-foreground">
+              <li>
+                <a
+                  href={`mailto:${CONTACT_EMAIL}`}
+                  className={`${footerLink} gap-2 [overflow-wrap:anywhere]`}
+                >
+                  <Mail aria-hidden="true" className="size-4 shrink-0" />
+                  {CONTACT_EMAIL}
+                </a>
+              </li>
+              <li>
+                <a
+                  href={whatsappUrl("mi proyecto")}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className={`${footerLink} gap-2`}
+                >
+                  <WhatsAppIcon className="size-4 shrink-0" />
+                  {WHATSAPP_DISPLAY}
+                </a>
+              </li>
+            </ul>
           </div>
         </div>
         <div className="gold-divider my-6" />
