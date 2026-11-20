@@ -131,13 +131,6 @@ const EVIDENCE = [
   },
 ] as const;
 
-const CREDENCIALES = [
-  "Colaborador editorial de MVS Negocios",
-  "Corresponsal en Jalisco y aliado comercial de Grupo Mundo Ejecutivo",
-  "Más de 500 emisiones de Capitaliza tu Talento en Grupo Fórmula",
-  "Fundador y director de cuatro medios digitales propios",
-] as const;
-
 function Home() {
   return (
     <PageShell>
@@ -406,24 +399,46 @@ function Home() {
             <div>
               <SectionLabel>Sobre Fernando</SectionLabel>
               <h2 className="font-display text-3xl lg:text-4xl leading-tight">
-                Estratega de comunicación con red en toda América
+                Estrategia, comunicación y conexiones que generan valor
               </h2>
               <p className="mt-5 text-muted-foreground leading-relaxed">
-                Fernando Zea es ingeniero industrial, empresario y estratega de comunicación. Su
-                trayectoria reúne dirección comercial, desarrollo de negocios, comunicación
-                corporativa y conducción de radio.
+                Fernando Zea es empresario, estratega de comunicación y especialista en relaciones
+                públicas, posicionamiento de marcas y desarrollo de negocios. Su trayectoria combina
+                experiencia directiva, visión comercial y una sólida red de relaciones empresariales
+                en México, Estados Unidos y Latinoamérica.
               </p>
-              <ul className="mt-5 space-y-2 text-sm text-foreground/90">
-                {CREDENCIALES.map((c) => (
-                  <li key={c} className="flex gap-2">
-                    <span className="text-foreground">—</span>
-                    {c}
-                  </li>
-                ))}
+              <ul className="mt-5 list-disc space-y-2 pl-5 text-sm leading-relaxed text-foreground/90">
+                <li>
+                  <strong>
+                    Fundador y director de cuatro medios digitales y aliado estratégico de diversos
+                    medios de comunicación.
+                  </strong>
+                </li>
+                <li>
+                  <strong>Especialista en comunicación estratégica y relaciones públicas</strong>,
+                  con experiencia en posicionamiento corporativo, vinculación empresarial y
+                  desarrollo de alianzas.
+                </li>
+                <li>
+                  <strong>
+                    Corresponsal en Jalisco de MVS Negocios y aliado comercial de Grupo Mundo
+                    Ejecutivo
+                  </strong>
+                  .
+                </li>
+                <li>
+                  <strong>Más de 500 emisiones de radio en vivo</strong>, principalmente en Grupo
+                  Fórmula, con experiencia en conducción, entrevistas y comunicación empresarial.
+                </li>
+                <li>
+                  <strong>Fundador de Academia Fernando Zea</strong>, donde desarrolla su propio
+                  método de formación en oratoria, comunicación y expresión en público.
+                </li>
               </ul>
               <p className="mt-4 text-muted-foreground leading-relaxed">
-                Su experiencia ejecutiva y editorial respalda su trabajo en comunicación, relaciones
-                empresariales y formación profesional.
+                Ingeniero industrial de formación, integra su experiencia empresarial, trayectoria
+                en medios y red de relaciones estratégicas para impulsar la visibilidad, reputación
+                y crecimiento de empresas, marcas y profesionales.
               </p>
               <Link
                 to="/prensa"
