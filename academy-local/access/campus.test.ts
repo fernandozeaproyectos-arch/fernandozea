@@ -586,3 +586,74 @@ test("reading edits are authorized and returned only for unlocked course units",
   expect((await (await handleCampus(sessionRequest(), config)).json()).units).toEqual([]);
   expect((await handleCampus(adminRequest(renamed), config)).status).toBe(400);
 });
+
+test("method sections are separate in both catalogs and keep existing reading edits", async () => {
+  const training = {
+    ...course.units[0],
+    id: "intro-5",
+    title: "Este manual es tu espacio de entrenamiento",
+    blocks: [
+      { kind: "paragraph", text: "Bienvenida" },
+      { kind: "heading", text: "La filosofía del método" },
+      { kind: "paragraph", text: "Filosofía" },
+      { kind: "heading", text: "Seis principios de trabajo" },
+      { kind: "paragraph", text: "Principios" },
+    ],
+  };
+  const ids = ["intro-5", "intro-5-filosofia", "intro-5-principios", "intro"];
+  globalThis.fetch = mock(async (input: string, init: RequestInit) => {
+    const path = new URL(input).pathname;
+    if (path.endsWith("/academy_is_admin")) return Response.json(true);
+    if (path.endsWith("/academy_read_question_edits")) return Response.json([]);
+    if (path.endsWith("/academy_reading_edits"))
+      return Response.json([
+        { unit_id: sectionOrderUnit, block_index: sectionOrderIndex, body: '["intro-5","intro"]' },
+        { unit_id: "intro-5", block_index: 2, body: "Filosofía editada" },
+      ]);
+    if (path.endsWith("/academy_admin_write_reading")) {
+      expect(JSON.parse(String(init.body))).toMatchObject({
+        target_unit: "intro-5",
+        target_block: 2,
+        new_body: "Otra edición",
+      });
+      return Response.json(null);
+    }
+    return Response.json({ ...course, units: [...course.units, training] });
+  }) as unknown as typeof fetch;
+
+  const headers = { Authorization: `Bearer ${token}` };
+  for (const path of [
+    "admin?view=reading",
+    "admin?view=questions",
+    "course?view=student-preview",
+  ]) {
+    const response = await handleCampus(
+      new Request(`${origin}/api/campus/${path}`, { headers }),
+      config,
+    );
+    expect(response.status).toBe(200);
+    const { units } = await response.json();
+    expect(units.map(({ id }: { id: string }) => id)).toEqual(ids);
+    if (path.endsWith("reading")) expect(units[1].blocks[2].edited).toBe("Filosofía editada");
+    if (path.startsWith("course")) {
+      expect(units[0].blocks).toEqual(training.blocks.slice(0, 1));
+      expect(units[1].readingEdits).toEqual({ 1: "Filosofía editada" });
+      expect(units[2].blocks).toEqual(training.blocks.slice(3));
+    }
+  }
+
+  const update = await handleCampus(
+    new Request(`${origin}/api/campus/admin?view=reading`, {
+      method: "POST",
+      headers: { ...headers, origin, "content-type": "application/json" },
+      body: JSON.stringify({
+        action: "reading",
+        source: course.sourceSha256,
+        reset: false,
+        edit: { unit_id: ids[1], block_index: 1, body: "Otra edición" },
+      }),
+    }),
+    config,
+  );
+  expect(update.status).toBe(200);
+});
