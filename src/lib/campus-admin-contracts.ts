@@ -14,6 +14,7 @@ export type QuestionEdit = z.infer<typeof questionEditSchema>;
 
 // Reserved integer key for the section title in the existing reading edits table.
 export const sectionTitleIndex = 2147483647;
+export const deletedSectionIndex = 2147483646;
 export const sectionTitleMaxLength = 240;
 // A separate row lets restoring a hidden block retain its last edited text.
 export const hiddenBlockOffset = 1073741824;

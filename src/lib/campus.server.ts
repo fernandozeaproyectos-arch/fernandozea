@@ -7,6 +7,7 @@ import {
   readingEditSchema,
   hiddenBlockOffset,
   sectionTitleIndex,
+  deletedSectionIndex,
   sectionTitleMaxLength,
 } from "./campus-admin-contracts";
 import { z } from "zod";
@@ -331,8 +332,28 @@ export async function handleCampus(request: Request, env: unknown): Promise<Resp
       if (!permission.ok) return adminRpcError(permission);
       if ((await permission.json()) !== true) return reply(403, { error: "access" });
       const course = await deps.readCourse(programId);
-      if (url.searchParams.get("view") === "reading" || mutation?.data?.action === "reading") {
-        const units = course.units
+      const readingResponse = await readReadingEdits(course.sourceSha256);
+      const readingView =
+        url.searchParams.get("view") === "reading" || mutation?.data?.action === "reading";
+      if (!readingResponse.ok) {
+        const details = await readingResponse
+          .clone()
+          .json()
+          .catch(() => null);
+        if (readingView || !["42P01", "PGRST205"].includes(details?.code))
+          return adminRpcError(readingResponse);
+      }
+      const readingEdits = readingResponse.ok
+        ? z.array(readingEditSchema).parse(await readingResponse.json())
+        : [];
+      const byBlock = new Map(
+        readingEdits.map((edit) => [`${edit.unit_id}:${edit.block_index}`, edit.body]),
+      );
+      const activeUnits = course.units.filter(
+        ({ id }) => !byBlock.has(`${id}:${deletedSectionIndex}`),
+      );
+      if (readingView) {
+        const units = activeUnits
           .filter(({ id }) => id !== "anexo-a")
           .map((unit) => ({
             id: unit.id,
@@ -352,11 +373,18 @@ export async function handleCampus(request: Request, env: unknown): Promise<Resp
           const { source, edit, reset, hidden } = mutation.data;
           if (source !== course.sourceSha256) return reply(409, { error: "course-changed" });
           const unit = units.find(({ id }) => id === edit.unit_id);
-          if (!unit?.blocks.some(({ index }) => index === edit.block_index))
+          const deleting = edit.block_index === deletedSectionIndex;
+          const sectionTitle = edit.block_index === sectionTitleIndex;
+          if (deleting || sectionTitle) {
+            if (
+              !activeUnits.some(({ id }) => id === edit.unit_id) ||
+              hidden !== undefined ||
+              (deleting && reset)
+            )
+              return reply(400, { error: "reading" });
+          } else if (!unit?.blocks.some(({ index }) => index === edit.block_index)) {
             return reply(400, { error: "reading" });
-
-          if (hidden !== undefined && edit.block_index === sectionTitleIndex)
-            return reply(400, { error: "reading" });
+          }
           if (
             !reset &&
             edit.block_index === sectionTitleIndex &&
@@ -370,18 +398,12 @@ export async function handleCampus(request: Request, env: unknown): Promise<Resp
             target_unit: edit.unit_id,
             target_block:
               hidden === undefined ? edit.block_index : hiddenBlockOffset + edit.block_index,
-            new_body: hidden === undefined ? edit.body : "hidden",
+            new_body: deleting ? "deleted" : hidden === undefined ? edit.body : "hidden",
             reset_block: hidden === undefined ? reset : !hidden,
           });
           return result.ok ? reply(200, { ok: true }) : adminRpcError(result);
         }
 
-        const response = await readReadingEdits(course.sourceSha256);
-        if (!response.ok) return adminRpcError(response);
-        const edits = z.array(readingEditSchema).parse(await response.json());
-        const byBlock = new Map(
-          edits.map((edit) => [`${edit.unit_id}:${edit.block_index}`, edit.body]),
-        );
         return reply(200, {
           source: course.sourceSha256,
           units: units.map((unit) => ({
@@ -395,9 +417,9 @@ export async function handleCampus(request: Request, env: unknown): Promise<Resp
           })),
         });
       }
-      const catalog = course.units.map((unit) => ({
+      const catalog = activeUnits.map((unit) => ({
         id: unit.id,
-        title: unit.title,
+        title: byBlock.get(`${unit.id}:${sectionTitleIndex}`) ?? unit.title,
         questions: courseSlides(unit).flatMap(({ field }) =>
           field
             ? [
@@ -438,7 +460,9 @@ export async function handleCampus(request: Request, env: unknown): Promise<Resp
       return reply(200, {
         source: course.sourceSha256,
         units: catalog,
-        edits: await readEdits(course.sourceSha256),
+        edits: (await readEdits(course.sourceSha256)).filter((edit) =>
+          catalog.some(({ id }) => id === edit.unit_id),
+        ),
       });
     }
 
@@ -563,11 +587,16 @@ export async function handleCampus(request: Request, env: unknown): Promise<Resp
     const readingEdits = readingResponse.ok
       ? z.array(readingEditSchema).parse(await readingResponse.json())
       : [];
+    const deleted = new Set(
+      readingEdits
+        .filter(({ block_index }) => block_index === deletedSectionIndex)
+        .map(({ unit_id }) => unit_id),
+    );
     const titles = new Map<string, string>();
     const hiddenByUnit = new Map<string, number[]>();
     const readingByUnit = new Map<string, Record<number, string>>();
     for (const edit of readingEdits) {
-      if (!unitIds.has(edit.unit_id)) continue;
+      if (!unitIds.has(edit.unit_id) || deleted.has(edit.unit_id)) continue;
       if (edit.block_index === sectionTitleIndex) {
         titles.set(edit.unit_id, edit.body);
         continue;
@@ -584,14 +613,18 @@ export async function handleCampus(request: Request, env: unknown): Promise<Resp
     }
     return reply(200, {
       ...course,
-      units: units.map((unit) => ({
-        ...unit,
-        title: titles.get(unit.id) ?? unit.title,
-        readingEdits: readingByUnit.get(unit.id),
-        hiddenReadingBlocks: hiddenByUnit.get(unit.id),
-      })),
+      units: units
+        .filter(({ id }) => !deleted.has(id))
+        .map((unit) => ({
+          ...unit,
+          title: titles.get(unit.id) ?? unit.title,
+          readingEdits: readingByUnit.get(unit.id),
+          hiddenReadingBlocks: hiddenByUnit.get(unit.id),
+        })),
       unlockedLessons,
-      questionEdits: edits.filter((edit) => unitIds.has(edit.unit_id)),
+      questionEdits: edits.filter(
+        (edit) => unitIds.has(edit.unit_id) && !deleted.has(edit.unit_id),
+      ),
     });
   } catch (error) {
     if (error instanceof AccessDenied) return reply(403, { error: "access" });

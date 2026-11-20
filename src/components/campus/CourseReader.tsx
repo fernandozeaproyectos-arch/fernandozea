@@ -43,9 +43,13 @@ export function CourseReader({
   const storageKey = `campus-respuestas:${accountId}:${course.sourceSha256}`;
   const version = `${course.sourceSha256.slice(0, 16)}:`;
   const [completed, setCompleted] = useState<number[]>([]);
-  const courseComplete = Array.from({ length: 12 }, (_, index) => index + 1).every((lesson) =>
-    completed.includes(lesson),
+  const requiredLessons = course.units.flatMap(({ sessionNumber }) =>
+    sessionNumber ? [sessionNumber] : [],
   );
+  const courseComplete =
+    course.unlockedLessons?.length === 12 &&
+    requiredLessons.length > 0 &&
+    requiredLessons.every((lesson) => completed.includes(lesson));
   const slidesByUnit = useMemo(
     () =>
       course.units.map((item) =>
@@ -155,7 +159,10 @@ export function CourseReader({
     ) ?? -1;
   const unit = course.units[selected];
 
-  if (!unit) return null;
+  if (!unit)
+    return (
+      <p className="p-6 text-muted-foreground">El curso todavía no tiene secciones disponibles.</p>
+    );
   const slides = slidesByUnit[selected];
   const isPractice = !!unit.sessionNumber && slide === slides.length;
   const slideCount = slides.length + (unit.sessionNumber ? 1 : 0);

@@ -1,6 +1,10 @@
 import { afterEach, expect, mock, test } from "bun:test";
 import { courseSlides } from "../../src/components/campus/course-fields";
-import { hiddenBlockOffset, sectionTitleIndex } from "../../src/lib/campus-admin-contracts";
+import {
+  deletedSectionIndex,
+  hiddenBlockOffset,
+  sectionTitleIndex,
+} from "../../src/lib/campus-admin-contracts";
 import { handleCampus } from "../../src/lib/campus.server";
 
 const origin = "https://academy.example.test";
@@ -401,6 +405,7 @@ test("reading edits are authorized and returned only for unlocked course units",
   const reading = { unit_id: "intro", block_index: 0, body: "Texto actualizado" };
   const renamed = { ...reading, block_index: sectionTitleIndex, body: "Nueva introducción" };
   let hidden = false;
+  let deleted = false;
   let savedTitle: string | undefined;
   const units = [
     {
@@ -435,6 +440,7 @@ test("reading edits are authorized and returned only for unlocked course units",
       expect(url.searchParams.get("program_id")).toBe(`eq.${program}`);
       return Response.json([
         reading,
+        ...(deleted ? [{ ...reading, block_index: deletedSectionIndex, body: "deleted" }] : []),
         ...(hidden ? [{ ...reading, block_index: hiddenBlockOffset, body: "hidden" }] : []),
         ...(savedTitle ? [{ ...renamed, body: savedTitle }] : []),
         { ...renamed, unit_id: "clase-12" },
@@ -446,6 +452,9 @@ test("reading edits are authorized and returned only for unlocked course units",
       const request = JSON.parse(String(init.body));
       if (request.target_block === sectionTitleIndex) {
         savedTitle = request.reset_block ? undefined : request.new_body;
+      } else if (request.target_block === deletedSectionIndex) {
+        expect(request.reset_block).toBe(false);
+        deleted = true;
       } else if (request.target_block === hiddenBlockOffset) {
         hidden = !request.reset_block;
       } else {
@@ -520,4 +529,26 @@ test("reading edits are authorized and returned only for unlocked course units",
   expect(restoredUnit.title).toBe(units[0].title);
   expect(restoredUnit.readingEdits).toEqual({ 0: reading.body });
   expect(courseSlides(restoredUnit)[0].blocks).toEqual([0]);
+  const getCatalog = (view: string) =>
+    handleCampus(
+      new Request(`${origin}/api/campus/admin?view=${view}`, {
+        headers: { Authorization: `Bearer ${token}` },
+      }),
+      config,
+    );
+  expect((await handleCampus(adminRequest(renamed), config)).status).toBe(200);
+  expect((await (await getCatalog("questions")).json()).units[0].title).toBe(renamed.body);
+
+  const deletion = { ...reading, block_index: deletedSectionIndex };
+  expect(
+    (await handleCampus(adminRequest(deletion, course.sourceSha256, true), config)).status,
+  ).toBe(400);
+  expect((await handleCampus(adminRequest(deletion), config)).status).toBe(200);
+  for (const view of ["questions", "reading"]) {
+    const result = await getCatalog(view);
+    expect(result.status).toBe(200);
+    expect((await result.json()).units.map(({ id }: { id: string }) => id)).not.toContain("intro");
+  }
+  expect((await (await handleCampus(sessionRequest(), config)).json()).units).toEqual([]);
+  expect((await handleCampus(adminRequest(renamed), config)).status).toBe(400);
 });

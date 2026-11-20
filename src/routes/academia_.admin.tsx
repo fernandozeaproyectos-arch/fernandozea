@@ -1,4 +1,8 @@
-import { sectionTitleIndex, sectionTitleMaxLength } from "@/lib/campus-admin-contracts";
+import {
+  deletedSectionIndex,
+  sectionTitleIndex,
+  sectionTitleMaxLength,
+} from "@/lib/campus-admin-contracts";
 import { ChevronDown, ChevronUp } from "lucide-react";
 import { ReadingText, resizeReadingSelection } from "@/components/campus/ReadingText";
 import {
@@ -481,6 +485,113 @@ const responseLabels: Record<ResponseType, string> = {
   scale: "Escala del 1 al 10",
 };
 
+function SectionActions({
+  unit,
+  source,
+  refresh,
+  disabled,
+  editTitle = false,
+}: {
+  unit: { id: string; title: string };
+  source: string;
+  refresh: () => void;
+  disabled: boolean;
+  editTitle?: boolean;
+}) {
+  const [title, setTitle] = useState<string>();
+  const [busy, setBusy] = useState(false);
+  const [error, setError] = useState("");
+
+  async function change(index: number, body: string) {
+    setBusy(true);
+    setError("");
+    try {
+      await adminRequest("reading", undefined, {
+        action: "reading",
+        source,
+        edit: { unit_id: unit.id, block_index: index, body },
+        reset: false,
+      });
+      setTitle(undefined);
+      refresh();
+    } catch (reason) {
+      setError(reason instanceof Error ? reason.message : "No se pudo actualizar la sección.");
+    } finally {
+      setBusy(false);
+    }
+  }
+
+  return (
+    <div className="space-y-3">
+      <div className="flex flex-wrap gap-2">
+        {editTitle && (
+          <Button
+            variant="outline"
+            disabled={disabled || busy || title !== undefined}
+            onClick={() => setTitle(unit.title)}
+          >
+            Editar título de sección
+          </Button>
+        )}
+        <Button
+          variant="outline"
+          disabled={disabled || busy || title !== undefined}
+          onClick={() => {
+            if (
+              window.confirm(
+                `¿Seguro que quieres eliminar «${unit.title}»? La sección desaparecerá del campus. La eliminación es definitiva en el panel.`,
+              )
+            ) {
+              void change(deletedSectionIndex, "deleted");
+            }
+          }}
+        >
+          Eliminar sección
+        </Button>
+      </div>
+      {title !== undefined && (
+        <form
+          className="space-y-2"
+          onSubmit={(event) => {
+            event.preventDefault();
+            if (!disabled && !busy && title.trim() && title.trim() !== unit.title)
+              void change(sectionTitleIndex, title.trim());
+          }}
+        >
+          <Label htmlFor="section-title">Título de sección</Label>
+          <input
+            id="section-title"
+            autoFocus
+            required
+            maxLength={sectionTitleMaxLength}
+            disabled={disabled || busy}
+            value={title}
+            onChange={(event) => setTitle(event.currentTarget.value)}
+            className="block w-full rounded-md border border-input bg-background p-2"
+          />
+          <div className="flex flex-wrap gap-2">
+            <Button
+              type="submit"
+              disabled={disabled || busy || !title.trim() || title.trim() === unit.title}
+            >
+              Guardar título
+            </Button>
+            <Button
+              type="button"
+              variant="outline"
+              disabled={busy}
+              onClick={() => setTitle(undefined)}
+            >
+              Cancelar
+            </Button>
+          </div>
+        </form>
+      )}
+      {error && <p role="alert">{error}</p>}
+    </div>
+  );
+}
+
 function Questions() {
   const { data, error, refresh } = useAdminData<QuestionCatalog>("questions");
   const [selected, setSelected] = useState("");
@@ -545,6 +656,7 @@ function Questions() {
       {error && <p role="alert">{error}</p>}
       {failure && <p role="alert">{failure}</p>}
       {!data && !error && <p role="status">Cargando preguntas…</p>}
+      {data && !unit && <p>No hay secciones disponibles.</p>}
       {data && unit && (
         <>
           <div className="flex flex-wrap items-end gap-4">
@@ -583,6 +695,14 @@ function Questions() {
               Añadir pregunta
             </Button>
           </div>
+          <SectionActions
+            key={unit.id}
+            unit={unit}
+            source={data.source}
+            refresh={refresh}
+            disabled={busy || !!editing}
+            editTitle
+          />
           {editing && (
             <form
               onSubmit={submit}
@@ -862,6 +982,13 @@ function ReadingEditor() {
               ))}
             </select>
           </div>
+          <SectionActions
+            key={unit.id}
+            unit={unit}
+            source={data.source}
+            refresh={refresh}
+            disabled={busy || !!editing}
+          />
           <div className="divide-y divide-border rounded-xl border border-border bg-card px-4 sm:px-6">
             {unit.blocks.map((block) => {
               const current = block.edited ?? block.original;
