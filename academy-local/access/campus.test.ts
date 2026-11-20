@@ -1,4 +1,5 @@
 import { afterEach, expect, mock, test } from "bun:test";
+import { sectionTitleIndex } from "../../src/lib/campus-admin-contracts";
 import { handleCampus } from "../../src/lib/campus.server";
 
 const origin = "https://academy.example.test";
@@ -397,6 +398,8 @@ test("admin answer review calls the applicant-scoped RPC with the current token"
 test("reading edits are authorized and returned only for unlocked course units", async () => {
   let admin = false;
   const reading = { unit_id: "intro", block_index: 0, body: "Texto actualizado" };
+  const renamed = { ...reading, block_index: sectionTitleIndex, body: "Nueva introducción" };
+  let savedTitle: string | undefined;
   const units = [
     {
       ...course.units[0],
@@ -430,24 +433,28 @@ test("reading edits are authorized and returned only for unlocked course units",
       expect(url.searchParams.get("program_id")).toBe(`eq.${program}`);
       return Response.json([
         reading,
+        ...(savedTitle ? [{ ...renamed, body: savedTitle }] : []),
+        { ...renamed, unit_id: "clase-12" },
         { ...reading, unit_id: "clase-12", body: "Texto restringido" },
       ]);
     }
     if (url.pathname.endsWith("/academy_admin_write_reading")) {
       writes++;
-      expect(JSON.parse(String(init.body))).toMatchObject({
-        target_block: 0,
-        new_body: reading.body,
-      });
+      const request = JSON.parse(String(init.body));
+      if (request.target_block === sectionTitleIndex) {
+        savedTitle = request.reset_block ? undefined : request.new_body;
+      } else {
+        expect(request).toMatchObject({ target_block: 0, new_body: reading.body });
+      }
       return Response.json(null);
     }
     return Response.json({ ...course, units });
   }) as unknown as typeof fetch;
-  const adminRequest = (edit = reading, source = course.sourceSha256) =>
+  const adminRequest = (edit = reading, source = course.sourceSha256, reset = false) =>
     new Request(`${origin}/api/campus/admin?view=reading`, {
       method: "POST",
       headers: { origin, "content-type": "application/json", Authorization: `Bearer ${token}` },
-      body: JSON.stringify({ action: "reading", source, edit, reset: false }),
+      body: JSON.stringify({ action: "reading", source, edit, reset }),
     });
 
   expect((await handleCampus(adminRequest(), config)).status).toBe(403);
@@ -459,9 +466,31 @@ test("reading edits are authorized and returned only for unlocked course units",
   expect((await handleCampus(adminRequest(), config)).status).toBe(200);
   expect(writes).toBe(1);
 
+  expect((await handleCampus(adminRequest({ ...renamed, body: "A\nB" }), config)).status).toBe(400);
+  expect((await handleCampus(adminRequest(renamed), config)).status).toBe(200);
+  const catalog = await handleCampus(
+    new Request(`${origin}/api/campus/admin?view=reading`, {
+      headers: { Authorization: `Bearer ${token}` },
+    }),
+    config,
+  );
+  expect(catalog.status).toBe(200);
+  expect((await catalog.json()).units[0]).toMatchObject({
+    title: renamed.body,
+    blocks: [
+      { index: sectionTitleIndex, original: units[0].title, edited: renamed.body },
+      { index: 0 },
+    ],
+  });
   const response = await handleCampus(sessionRequest(), config);
   expect(response.status).toBe(200);
   expect((await response.json()).units).toEqual([
-    { ...units[0], readingEdits: { 0: reading.body } },
+    { ...units[0], title: renamed.body, readingEdits: { 0: reading.body } },
   ]);
+
+  expect(
+    (await handleCampus(adminRequest(renamed, course.sourceSha256, true), config)).status,
+  ).toBe(200);
+  const restored = await handleCampus(sessionRequest(), config);
+  expect((await restored.json()).units[0].title).toBe(units[0].title);
 });

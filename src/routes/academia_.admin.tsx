@@ -1,3 +1,4 @@
+import { sectionTitleIndex, sectionTitleMaxLength } from "@/lib/campus-admin-contracts";
 import { ReadingText } from "@/components/campus/ReadingText";
 import {
   participantFields,
@@ -738,7 +739,8 @@ function ReadingEditor() {
         },
         reset,
       });
-      setNotice(reset ? "Texto original restaurado." : "Texto actualizado en el campus.");
+      const label = block.index === sectionTitleIndex ? "Título de sección" : "Texto";
+      setNotice(reset ? `${label} original restaurado.` : `${label} actualizado en el campus.`);
       setEditing(undefined);
       refresh();
     } catch (reason) {
@@ -754,8 +756,8 @@ function ReadingEditor() {
         Contenido del curso
       </h2>
       <p className="text-sm text-muted-foreground">
-        Edita los títulos y párrafos que ven las participantes en las diapositivas. Los ejercicios
-        se editan en Preguntas.
+        Cambia el título que aparece en la navegación o edita el contenido de las diapositivas. Los
+        ejercicios se editan en Preguntas.
       </p>
       {notice && <p role="status">{notice}</p>}
       {error && (
@@ -789,6 +791,7 @@ function ReadingEditor() {
           <div className="divide-y divide-border rounded-xl border border-border bg-card px-4 sm:px-6">
             {unit.blocks.map((block) => {
               const current = block.edited ?? block.original;
+              const sectionTitle = block.index === sectionTitleIndex;
               const heading = block.kind === "heading";
               return (
                 <div key={block.index} className="space-y-3 py-4">
@@ -801,62 +804,83 @@ function ReadingEditor() {
                       }}
                     >
                       <Label htmlFor="reading-body">
-                        {heading ? "Título" : "Texto de la diapositiva"}
+                        {sectionTitle
+                          ? "Título de sección"
+                          : heading
+                            ? "Título"
+                            : "Texto de la diapositiva"}
                       </Label>
-                      <div
-                        className="flex flex-wrap gap-2"
-                        role="group"
-                        aria-label="Formato de texto"
-                      >
-                        <Button
-                          type="button"
-                          size="sm"
-                          variant="outline"
+                      {sectionTitle ? (
+                        <input
+                          id="reading-body"
+                          className="block w-full rounded-md border border-input bg-background px-3 py-2 text-base"
+                          autoFocus
+                          maxLength={sectionTitleMaxLength}
+                          required
                           disabled={busy}
-                          onClick={() => format("**")}
-                        >
-                          Negrita
-                        </Button>
-                        <Button
-                          type="button"
-                          size="sm"
-                          variant="outline"
-                          disabled={busy}
-                          onClick={() => format("*")}
-                        >
-                          Cursiva
-                        </Button>
-                      </div>
-                      <p id="reading-format-help" className="text-xs text-muted-foreground">
-                        Selecciona texto para aplicarle formato.
-                      </p>
-                      <Textarea
-                        id="reading-body"
-                        ref={textArea}
-                        aria-describedby="reading-format-help"
-                        autoFocus
-                        rows={heading ? 2 : 6}
-                        maxLength={12000}
-                        required
-                        disabled={busy}
-                        value={editing.body}
-                        onChange={(event) =>
-                          setEditing({ ...editing, body: event.currentTarget.value })
-                        }
-                      />
-                      <details className="rounded-md border border-border p-3">
-                        <summary className="cursor-pointer text-sm">Vista previa</summary>
-                        <p className="mt-3 whitespace-pre-wrap [overflow-wrap:anywhere]">
-                          <ReadingText text={editing.body} />
-                        </p>
-                      </details>
+                          value={editing.body}
+                          onChange={(event) =>
+                            setEditing({ ...editing, body: event.currentTarget.value })
+                          }
+                        />
+                      ) : (
+                        <>
+                          <div
+                            className="flex flex-wrap gap-2"
+                            role="group"
+                            aria-label="Formato de texto"
+                          >
+                            <Button
+                              type="button"
+                              size="sm"
+                              variant="outline"
+                              disabled={busy}
+                              onClick={() => format("**")}
+                            >
+                              Negrita
+                            </Button>
+                            <Button
+                              type="button"
+                              size="sm"
+                              variant="outline"
+                              disabled={busy}
+                              onClick={() => format("*")}
+                            >
+                              Cursiva
+                            </Button>
+                          </div>
+                          <p id="reading-format-help" className="text-xs text-muted-foreground">
+                            Selecciona texto para aplicarle formato.
+                          </p>
+                          <Textarea
+                            id="reading-body"
+                            ref={textArea}
+                            aria-describedby="reading-format-help"
+                            autoFocus
+                            rows={heading ? 2 : 6}
+                            maxLength={12000}
+                            required
+                            disabled={busy}
+                            value={editing.body}
+                            onChange={(event) =>
+                              setEditing({ ...editing, body: event.currentTarget.value })
+                            }
+                          />
+                          <details className="rounded-md border border-border p-3">
+                            <summary className="cursor-pointer text-sm">Vista previa</summary>
+                            <p className="mt-3 whitespace-pre-wrap [overflow-wrap:anywhere]">
+                              <ReadingText text={editing.body} />
+                            </p>
+                          </details>
+                        </>
+                      )}
                       {failure && <p role="alert">{failure}</p>}
                       <div className="flex flex-wrap gap-2">
                         <Button
                           type="submit"
                           disabled={busy || !editing.body.trim() || editing.body.trim() === current}
                         >
-                          {busy ? "Guardando…" : "Guardar texto"}
+                          {busy ? "Guardando…" : sectionTitle ? "Guardar título" : "Guardar texto"}
                         </Button>
                         <Button
                           type="button"
@@ -886,7 +910,16 @@ function ReadingEditor() {
                       <p
                         className={`min-w-0 whitespace-pre-wrap [overflow-wrap:anywhere] ${heading ? "font-display text-lg" : "text-sm"}`}
                       >
-                        {block.edited === undefined ? current : <ReadingText text={current} />}
+                        {sectionTitle && (
+                          <span className="mb-1 block text-xs text-muted-foreground">
+                            Título en la navegación
+                          </span>
+                        )}
+                        {sectionTitle || block.edited === undefined ? (
+                          current
+                        ) : (
+                          <ReadingText text={current} />
+                        )}
                       </p>
                       <Button
                         variant="outline"
@@ -897,7 +930,11 @@ function ReadingEditor() {
                           setEditing({ index: block.index, body: current });
                         }}
                       >
-                        Editar {heading ? "título" : "texto"}
+                        {sectionTitle
+                          ? "Editar título de sección"
+                          : heading
+                            ? "Editar título"
+                            : "Editar texto"}
                       </Button>
                     </div>
                   )}

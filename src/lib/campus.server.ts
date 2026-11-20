@@ -5,6 +5,8 @@ import {
   adminMutationSchema,
   questionEditSchema,
   readingEditSchema,
+  sectionTitleIndex,
+  sectionTitleMaxLength,
 } from "./campus-admin-contracts";
 import { z } from "zod";
 import {
@@ -334,20 +336,29 @@ export async function handleCampus(request: Request, env: unknown): Promise<Resp
           .map((unit) => ({
             id: unit.id,
             title: unit.title,
-            blocks: courseSlides(unit).flatMap(({ blocks }) =>
-              blocks.map((index) => ({
-                index,
-                kind: unit.blocks[index].kind,
-                original: unit.blocks[index].text,
-              })),
-            ),
-          }))
-          .filter(({ blocks }) => blocks.length);
+            blocks: [
+              { index: sectionTitleIndex, kind: "heading", original: unit.title },
+              ...courseSlides(unit).flatMap(({ blocks }) =>
+                blocks.map((index) => ({
+                  index,
+                  kind: unit.blocks[index].kind,
+                  original: unit.blocks[index].text,
+                })),
+              ),
+            ],
+          }));
         if (mutation?.data?.action === "reading") {
           const { source, edit, reset } = mutation.data;
           if (source !== course.sourceSha256) return reply(409, { error: "course-changed" });
           const unit = units.find(({ id }) => id === edit.unit_id);
           if (!unit?.blocks.some(({ index }) => index === edit.block_index))
+            return reply(400, { error: "reading" });
+
+          if (
+            !reset &&
+            edit.block_index === sectionTitleIndex &&
+            (edit.body.length > sectionTitleMaxLength || /[\r\n]/.test(edit.body))
+          )
             return reply(400, { error: "reading" });
 
           const result = await rpc("academy_admin_write_reading", {
@@ -371,6 +382,7 @@ export async function handleCampus(request: Request, env: unknown): Promise<Resp
           source: course.sourceSha256,
           units: units.map((unit) => ({
             ...unit,
+            title: byBlock.get(`${unit.id}:${sectionTitleIndex}`) ?? unit.title,
             blocks: unit.blocks.map((block) => ({
               ...block,
               edited: byBlock.get(`${unit.id}:${block.index}`),
@@ -546,16 +558,25 @@ export async function handleCampus(request: Request, env: unknown): Promise<Resp
     const readingEdits = readingResponse.ok
       ? z.array(readingEditSchema).parse(await readingResponse.json())
       : [];
+    const titles = new Map<string, string>();
     const readingByUnit = new Map<string, Record<number, string>>();
     for (const edit of readingEdits) {
       if (!unitIds.has(edit.unit_id)) continue;
+      if (edit.block_index === sectionTitleIndex) {
+        titles.set(edit.unit_id, edit.body);
+        continue;
+      }
       const blocks = readingByUnit.get(edit.unit_id) ?? {};
       blocks[edit.block_index] = edit.body;
       readingByUnit.set(edit.unit_id, blocks);
     }
     return reply(200, {
       ...course,
-      units: units.map((unit) => ({ ...unit, readingEdits: readingByUnit.get(unit.id) })),
+      units: units.map((unit) => ({
+        ...unit,
+        title: titles.get(unit.id) ?? unit.title,
+        readingEdits: readingByUnit.get(unit.id),
+      })),
       unlockedLessons,
       questionEdits: edits.filter((edit) => unitIds.has(edit.unit_id)),
     });

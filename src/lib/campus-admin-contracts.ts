@@ -12,9 +12,13 @@ export const questionEditSchema = z.object({
 });
 export type QuestionEdit = z.infer<typeof questionEditSchema>;
 
+// Reserved integer key for the section title in the existing reading edits table.
+export const sectionTitleIndex = 2147483647;
+export const sectionTitleMaxLength = 240;
+
 export const readingEditSchema = z.object({
   unit_id: z.string().min(1).max(100),
-  block_index: z.number().int().nonnegative(),
+  block_index: z.number().int().nonnegative().max(sectionTitleIndex),
   body: z.string().trim().min(1).max(12000),
 });
 export type ReadingEdit = z.infer<typeof readingEditSchema>;
