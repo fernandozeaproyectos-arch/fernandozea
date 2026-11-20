@@ -497,8 +497,8 @@ function Questions() {
     ...edits.filter(({ field_key }) => field_key.startsWith("custom:")),
   ];
 
-  async function save(reset: boolean) {
-    if (!data || !editing || busy) return;
+  async function save(question: QuestionEdit, reset = false, message = "Pregunta guardada.") {
+    if (!data || busy) return;
     setFailure("");
     setNotice("");
     setBusy(true);
@@ -506,10 +506,10 @@ function Questions() {
       await adminRequest("questions", undefined, {
         action: "question",
         source: data.source,
-        question: editing,
+        question,
         reset,
       });
-      setNotice(reset ? "Cambio eliminado." : "Pregunta guardada.");
+      setNotice(message);
       setEditing(undefined);
       refresh();
     } catch (reason) {
@@ -521,7 +521,7 @@ function Questions() {
 
   function submit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
-    void save(false);
+    if (editing) void save(editing);
   }
 
   return (
@@ -543,6 +543,7 @@ function Questions() {
       </div>
       {notice && <p role="status">{notice}</p>}
       {error && <p role="alert">{error}</p>}
+      {failure && <p role="alert">{failure}</p>}
       {!data && !error && <p role="status">Cargando preguntas…</p>}
       {data && unit && (
         <>
@@ -635,7 +636,6 @@ function Questions() {
                 />{" "}
                 Ocultar a las alumnas
               </label>
-              {failure && <p role="alert">{failure}</p>}
               <div className="flex flex-wrap gap-2">
                 <Button type="submit" disabled={busy || !editing.label.trim()}>
                   {busy ? "Guardando…" : "Guardar pregunta"}
@@ -648,18 +648,17 @@ function Questions() {
                 >
                   Cancelar
                 </Button>
-                {edits.some(({ field_key }) => field_key === editing.field_key) && (
-                  <Button
-                    type="button"
-                    variant="outline"
-                    disabled={busy}
-                    onClick={() => void save(true)}
-                  >
-                    {editing.field_key.startsWith("custom:")
-                      ? "Eliminar pregunta"
-                      : "Restaurar original"}
-                  </Button>
-                )}
+                {!editing.field_key.startsWith("custom:") &&
+                  edits.some(({ field_key }) => field_key === editing.field_key) && (
+                    <Button
+                      type="button"
+                      variant="outline"
+                      disabled={busy}
+                      onClick={() => void save(editing, true, "Pregunta original restaurada.")}
+                    >
+                      Restaurar original
+                    </Button>
+                  )}
               </div>
             </form>
           )}
@@ -668,7 +667,7 @@ function Questions() {
             {questions.map((question) => (
               <li
                 key={question.field_key}
-                className="flex items-start justify-between gap-4 rounded-lg border border-border p-3"
+                className="flex flex-wrap items-start justify-between gap-4 rounded-lg border border-border p-3"
               >
                 <div className="min-w-0 break-words">
                   <p>{question.label}</p>
@@ -677,16 +676,40 @@ function Questions() {
                     {responseLabels[question.response_type]}
                   </p>
                 </div>
-                <Button
-                  variant="outline"
-                  disabled={busy}
-                  onClick={() => {
-                    setFailure("");
-                    setEditing({ ...question });
-                  }}
-                >
-                  Editar
-                </Button>
+                <div className="flex flex-wrap gap-2">
+                  <Button
+                    variant="outline"
+                    disabled={busy}
+                    onClick={() => {
+                      setFailure("");
+                      setEditing({ ...question });
+                    }}
+                  >
+                    Editar
+                  </Button>
+                  <Button
+                    variant="outline"
+                    disabled={busy || !!editing}
+                    onClick={() => {
+                      if (
+                        !question.hidden &&
+                        !window.confirm(
+                          "¿Eliminar esta pregunta de las diapositivas? Podrás restaurarla y las respuestas guardadas se conservarán.",
+                        )
+                      )
+                        return;
+                      void save(
+                        { ...question, hidden: !question.hidden },
+                        false,
+                        question.hidden
+                          ? "Pregunta restaurada."
+                          : "Pregunta eliminada de las diapositivas.",
+                      );
+                    }}
+                  >
+                    {question.hidden ? "Restaurar pregunta" : "Eliminar pregunta"}
+                  </Button>
+                </div>
               </li>
             ))}
           </ul>
