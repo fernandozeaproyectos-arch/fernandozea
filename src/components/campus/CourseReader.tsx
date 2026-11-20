@@ -220,6 +220,55 @@ export function CourseReader({
         );
     }
   }
+  const firstClassOrAnnex = course.units.findIndex(({ kind }) => kind !== "introduction");
+  const classIndex = (
+    <section
+      aria-labelledby="course-index-classes"
+      className="my-3 rounded-lg border border-border p-3 text-sm"
+    >
+      <h2 id="course-index-classes" className="mb-2 font-display text-base">
+        Clases
+      </h2>
+      <p className="font-medium">
+        {course.units.filter(({ sessionNumber }) => sessionNumber !== undefined).length} de 12
+        clases habilitadas
+      </p>
+      <p className="mt-1 text-muted-foreground">{completed.length} prácticas entregadas</p>
+      <div className="mt-2 grid grid-cols-4 gap-1.5">
+        {Array.from({ length: 12 }, (_, index) => {
+          const number = index + 1;
+          const label = String(number).padStart(2, "0");
+          const position = course.units.findIndex((item) => item.sessionNumber === number);
+          return position < 0 ? (
+            <span
+              key={label}
+              aria-label={`Clase ${label} bloqueada`}
+              title={`Clase ${label} bloqueada`}
+              className="flex items-center justify-center gap-1 rounded border border-border py-2 text-muted-foreground"
+            >
+              {label}
+              <LockKeyhole size={12} aria-hidden="true" />
+            </span>
+          ) : (
+            <Button
+              key={label}
+              aria-label={`Ir a clase ${label}${completed.includes(number) ? ", práctica entregada" : ""}`}
+              size="sm"
+              variant="outline"
+              onClick={() => {
+                setShowIndex(false);
+                choose(position);
+              }}
+            >
+              {label}
+              {completed.includes(number) && <span aria-hidden="true"> ✓</span>}
+            </Button>
+          );
+        })}
+      </div>
+    </section>
+  );
+
   return (
     <div data-academy-mobile className="min-h-dvh bg-background text-foreground print:hidden">
       {preview && (
@@ -316,55 +365,14 @@ export function CourseReader({
               <BookOpen aria-hidden="true" />
               Método Fernando Zea
             </p>
-            {course.unlockedLessons && (
-              <div className="mb-4 rounded-lg border border-border p-3 text-sm">
-                <p className="font-medium">
-                  {course.unlockedLessons.length} de 12 clases habilitadas
-                </p>
-                <p className="mt-1 text-muted-foreground">
-                  {completed.length} prácticas entregadas
-                </p>
-                <div className="mt-2 grid grid-cols-4 gap-1.5">
-                  {Array.from({ length: 12 }, (_, index) => {
-                    const number = index + 1;
-                    const position = course.units.findIndex(
-                      (item) => item.sessionNumber === number,
-                    );
-                    return position < 0 ? (
-                      <span
-                        key={number}
-                        title={`Clase ${number} bloqueada`}
-                        className="flex items-center justify-center gap-1 rounded border border-border py-2 text-muted-foreground"
-                      >
-                        {number}
-                        <LockKeyhole size={12} aria-label="Bloqueada" />
-                      </span>
-                    ) : (
-                      <Button
-                        key={number}
-                        aria-label={`Ir a clase ${number}${completed.includes(number) ? ", práctica entregada" : ""}`}
-                        size="sm"
-                        variant="outline"
-                        onClick={() => {
-                          setShowIndex(false);
-                          choose(position);
-                        }}
-                      >
-                        {number}
-                        {completed.includes(number) && <span aria-hidden="true"> ✓</span>}
-                      </Button>
-                    );
-                  })}
-                </div>
-              </div>
-            )}
 
             <ul className="space-y-1">
               {course.units.map((item, index) => (
                 <li key={item.id}>
+                  {index === firstClassOrAnnex && classIndex}
                   {groups[index - 1] !== groups[index] && (
                     <p className="px-2 pb-2 pt-4 text-xs font-medium uppercase text-muted-foreground">
-                      {groups[index]}
+                      {item.kind === "session" ? "Temario disponible" : groups[index]}
                     </p>
                   )}
                   <Button
@@ -382,6 +390,7 @@ export function CourseReader({
                 </li>
               ))}
             </ul>
+            {firstClassOrAnnex < 0 && classIndex}
           </nav>
         )}
         <main className="min-w-0 px-4 py-6 sm:px-8 lg:py-10">
