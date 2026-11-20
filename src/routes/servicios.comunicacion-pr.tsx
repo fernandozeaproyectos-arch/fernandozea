@@ -1,3 +1,4 @@
+import { agencyId, publicSeo, siteUrl, structuredData } from "@/lib/public-seo";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import {
   Megaphone, ShieldAlert, Building2, Network, Compass, Mic, Users, Crown, Landmark, FileText, PackageCheck,
@@ -7,14 +8,12 @@ import { WhatsAppButton } from "@/components/site/WhatsAppButton";
 
 export const Route = createFileRoute("/servicios/comunicacion-pr")({
   head: () => ({
-    meta: [
-      { property: "og:type", content: "website" },
-      { name: "twitter:card", content: "summary_large_image" },
-      { title: "Comunicación y PR — Fernando Zea | Relaciones Públicas y Manejo de Crisis" },
-      { name: "description", content: "Servicios de relaciones públicas, comunicación estratégica, posicionamiento en medios y manejo de crisis en las Américas." },
-      { property: "og:title", content: "Comunicación y Relaciones Públicas — Fernando Zea" },
-      { property: "og:description", content: "PR, manejo de crisis, comunicación corporativa e institucional." },
-    ],
+    ...publicSeo("/servicios/comunicacion-pr", "Relaciones Públicas y Comunicación Corporativa | Fernando Zea", "Servicios de comunicación corporativa, relaciones públicas, preparación de voceros y manejo de crisis para empresas, marcas y líderes."),
+    scripts: [structuredData({
+      "@type": "Service", name: "Relaciones públicas y comunicación corporativa",
+      url: siteUrl + "/servicios/comunicacion-pr",
+      provider: { "@id": agencyId, "@type": "Organization", name: "Agencia Fernando Zea" },
+    })],
   }),
   component: ComunicacionPR,
 });
@@ -43,12 +42,10 @@ function ComunicacionPR() {
             Servicios de Relaciones Públicas, Comunicación Estratégica y Manejo de Crisis
           </h1>
           <p className="mt-6 text-muted-foreground max-w-3xl leading-relaxed">
-            Trabajamos con fundadores, directivos y corporativos en expansión en México, Estados Unidos y
-            Colombia que enfrentan dos problemas concretos: nadie externo habla de ellos, o alguien está
-            hablando mal de ellos. Para el primero colocamos su voz en medios con ángulos que el editor
-            acepta; para el segundo activamos vocería, mensajes verificados y monitoreo desde la primera
-            hora. Además podemos garantizar presencia base en nuestra red editorial propia mientras se
-            construye la cobertura externa.
+            Ayudamos a fundadores, directivos y empresas a definir mensajes, preparar a sus
+            voceros y relacionarse con medios y aliados estratégicos. En una crisis, coordinamos
+            vocería, verificación de mensajes y monitoreo. La cobertura de prensa responde al
+            criterio de cada medio. Las opciones publicitarias se cotizan por separado.
           </p>
           <div className="mt-8 flex flex-wrap gap-4">
             <WhatsAppButton asunto="relaciones públicas" />
@@ -56,7 +53,8 @@ function ComunicacionPR() {
               Ver red editorial propia
             </Link>
           </div>
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-5 mt-12">
+          <h2 className="mt-12 font-display text-2xl">Servicios de comunicación</h2>
+          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-5 mt-5">
             {PR_SERVICES.map((s) => (
               <article key={s.t} className="group bg-card border border-border p-6 rounded-md hover:border-gold/50 hover:-translate-y-1 transition-all">
                 <s.icon className="h-8 w-8 text-foreground mb-4" />

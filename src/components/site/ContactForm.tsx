@@ -1,6 +1,6 @@
 import { useRef, useState } from "react";
 import { CheckCircle2 } from "lucide-react";
-import { trackFormStart, trackFormSubmit } from "@/lib/analytics";
+import { trackEvent, trackFormStart } from "@/lib/analytics";
 
 const SERVICES = [
   "Relaciones Públicas y Posicionamiento en Medios",
@@ -23,7 +23,7 @@ const SERVICES = [
 ];
 
 export function ContactForm() {
-  const [sent, setSent] = useState(false);
+  const [draft, setDraft] = useState("");
   const startedRef = useRef(false);
 
   function onFirstInteraction() {
@@ -42,30 +42,32 @@ export function ContactForm() {
       .map(([k, v]) => `${k}: ${v}`)
       .join("\n");
     const subject = encodeURIComponent(`Consulta de ${data.get("nombre") || "sitio web"}`);
-    trackFormSubmit("contacto", {
+    trackEvent("contact_draft_prepared", {
+      form_name: "contacto",
       servicio: String(data.get("servicio") || ""),
       origen: String(data.get("origen") || ""),
       pais: String(data.get("pais") || ""),
     });
-    window.location.href = `mailto:contacto@fernandozea.com?subject=${subject}&body=${encodeURIComponent(body)}`;
-    setSent(true);
+    setDraft(`mailto:contacto@fernandozea.com?subject=${subject}&body=${encodeURIComponent(body)}`);
   }
 
-  if (sent) {
+  if (draft) {
     return (
       <div className="bg-card border border-border rounded-md p-10 text-center">
         <CheckCircle2 className="h-12 w-12 text-gold mx-auto mb-4" />
-        <h3 className="font-display text-2xl mb-3">Gracias por contactarnos</h3>
+        <h3 className="font-display text-2xl mb-3">Termina de enviar tu consulta</h3>
         <p className="text-muted-foreground">
-          Revisaremos tu consulta y te responderemos en máximo 24 horas hábiles.
-          <br />— Equipo Fernando Zea
+          Abre el correo preparado para enviarlo desde tu aplicación. También puedes escribirnos por WhatsApp.
         </p>
+        <a href={draft} className="mt-5 inline-flex min-h-11 items-center gap-2 px-3 text-gold font-medium underline underline-offset-4">
+          Abrir aplicación de correo
+        </a>
       </div>
     );
   }
 
   const inputCls =
-    "w-full bg-background border border-border rounded-sm px-4 py-3 text-sm text-foreground focus:outline-none focus:border-gold transition";
+    "w-full bg-background border border-border rounded-sm px-4 py-3 text-base md:text-sm text-foreground focus:outline-none focus:border-gold transition";
   const labelCls = "block text-xs uppercase tracking-widest text-muted-foreground mb-2";
 
   return (
@@ -73,42 +75,42 @@ export function ContactForm() {
       <input type="text" name="website" className="hidden" tabIndex={-1} autoComplete="off" />
       <div className="grid sm:grid-cols-2 gap-4">
         <div>
-          <label className={labelCls}>Nombre completo *</label>
-          <input required name="nombre" className={inputCls} />
+          <label htmlFor="contact-nombre" className={labelCls}>Nombre completo *</label>
+          <input required name="nombre" id="contact-nombre" className={inputCls} />
         </div>
         <div>
-          <label className={labelCls}>Empresa u organización *</label>
-          <input required name="empresa" className={inputCls} />
+          <label htmlFor="contact-empresa" className={labelCls}>Empresa u organización *</label>
+          <input required name="empresa" id="contact-empresa" className={inputCls} />
         </div>
       </div>
       <div className="grid sm:grid-cols-2 gap-4">
         <div>
-          <label className={labelCls}>País *</label>
-          <input required name="pais" className={inputCls} />
+          <label htmlFor="contact-pais" className={labelCls}>País *</label>
+          <input required name="pais" id="contact-pais" className={inputCls} />
         </div>
         <div>
-          <label className={labelCls}>Correo electrónico *</label>
-          <input required type="email" name="email" className={inputCls} />
+          <label htmlFor="contact-email" className={labelCls}>Correo electrónico *</label>
+          <input required type="email" name="email" id="contact-email" className={inputCls} />
         </div>
       </div>
       <div>
-        <label className={labelCls}>Teléfono / WhatsApp</label>
-        <input name="telefono" className={inputCls} />
+        <label htmlFor="contact-telefono" className={labelCls}>Teléfono / WhatsApp</label>
+        <input name="telefono" id="contact-telefono" className={inputCls} />
       </div>
       <div>
-        <label className={labelCls}>Tipo de servicio *</label>
-        <select required name="servicio" className={inputCls} defaultValue="">
+        <label htmlFor="contact-servicio" className={labelCls}>Tipo de servicio *</label>
+        <select required name="servicio" id="contact-servicio" className={inputCls} defaultValue="">
           <option value="" disabled>Selecciona un servicio</option>
           {SERVICES.map((s) => <option key={s} value={s}>{s}</option>)}
         </select>
       </div>
       <div>
-        <label className={labelCls}>Cuéntanos tu situación o proyecto *</label>
-        <textarea required name="mensaje" rows={5} className={inputCls} />
+        <label htmlFor="contact-mensaje" className={labelCls}>Cuéntanos tu situación o proyecto *</label>
+        <textarea required name="mensaje" id="contact-mensaje" rows={5} className={inputCls} />
       </div>
       <div>
-        <label className={labelCls}>¿Cómo nos encontraste?</label>
-        <select name="origen" className={inputCls} defaultValue="">
+        <label htmlFor="contact-origen" className={labelCls}>¿Cómo nos encontraste?</label>
+        <select name="origen" id="contact-origen" className={inputCls} defaultValue="">
           <option value="">Selecciona una opción</option>
           <option>Google</option>
           <option>Referido</option>
@@ -120,7 +122,7 @@ export function ContactForm() {
         type="submit"
         className="w-full bg-gradient-gold text-primary-foreground font-medium py-4 rounded-sm shadow-gold hover:opacity-95 transition text-base"
       >
-        Enviar consulta
+        Preparar correo
       </button>
       <p className="text-xs text-muted-foreground text-center">
         Toda la información que compartas con nosotros es estrictamente confidencial.

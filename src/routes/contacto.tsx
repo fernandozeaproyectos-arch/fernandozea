@@ -1,3 +1,4 @@
+import { publicSeo } from "@/lib/public-seo";
 import { createFileRoute } from "@tanstack/react-router";
 import { PageShell, SectionLabel } from "@/components/site/PageShell";
 import { ContactForm } from "@/components/site/ContactForm";
@@ -6,14 +7,7 @@ import { WHATSAPP_DISPLAY } from "@/lib/contact";
 
 export const Route = createFileRoute("/contacto")({
   head: () => ({
-    meta: [
-      { property: "og:type", content: "website" },
-      { name: "twitter:card", content: "summary_large_image" },
-      { title: "Contacto — Fernando Zea | Respuesta en 24 horas" },
-      { name: "description", content: "Contáctanos para relaciones públicas, comunicación, manejo de crisis, marketing digital, desarrollo web e IA." },
-      { property: "og:title", content: "Contacto — Fernando Zea" },
-      { property: "og:description", content: "Respondemos en máximo 24 horas hábiles." },
-    ],
+    ...publicSeo("/contacto", "Contacto | Fernando Zea", "Consulta a Fernando Zea sobre comunicación corporativa, relaciones públicas, proyectos digitales o alianzas por WhatsApp o correo."),
   }),
   component: Contacto,
 });

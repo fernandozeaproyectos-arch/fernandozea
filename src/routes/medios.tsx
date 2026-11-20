@@ -1,3 +1,4 @@
+import { publicSeo } from "@/lib/public-seo";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowRight } from "lucide-react";
 import { PageShell, SectionLabel } from "@/components/site/PageShell";
@@ -23,14 +24,7 @@ const casos = [
 
 export const Route = createFileRoute("/medios")({
   head: () => ({
-    meta: [
-      { property: "og:type", content: "website" },
-      { name: "twitter:card", content: "summary_large_image" },
-      { title: "Presencia en Medios — Fernando Zea" },
-      { name: "description", content: "Presencia en medios de comunicación nacionales e internacionales en México, EUA y América Latina." },
-      { property: "og:title", content: "Presencia en Medios — Fernando Zea" },
-      { property: "og:description", content: "Apariciones como fuente especializada, conductor y analista." },
-    ],
+    ...publicSeo("/medios", "Proyectos de Comunicación y Presencia en Medios | Fernando Zea", "Conoce proyectos de comunicación corporativa, desarrollo de negocios y presencia en medios en la trayectoria de Fernando Zea."),
   }),
   component: Medios,
 });

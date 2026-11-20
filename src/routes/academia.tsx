@@ -15,9 +15,9 @@ import { Button } from "@/components/ui/button";
 import portrait from "@/assets/fz-hero-portrait-bw.jpg.asset.json";
 
 const COURSE_NAME = "Curso de comunicación, oratoria y hablar en público";
-const TITLE = `${COURSE_NAME} | Academia Fernando Zea`;
+const TITLE = "Academia Fernando Zea | Método de Oratoria y Comunicación";
 const DESCRIPTION =
-  "Curso de comunicación y oratoria de Fernando Zea. Aprende a hablar en público, estructurar discursos, improvisar y comunicar con claridad y seguridad.";
+  "Desarrolla tu seguridad, oratoria y comunicación con el Método Fernando Zea. Formación personalizada, ejercicios prácticos y herramientas para seguir aprendiendo.";
 
 const ACADEMY_URL = "https://fernandozea.com/academia";
 const SHARE_IMAGE = "https://fernandozea.com/og-academia.jpg";
@@ -57,7 +57,13 @@ export const Route = createFileRoute("/academia")({
           provider: {
             "@type": "Organization",
             name: "Academia Fernando Zea",
+            "@id": ACADEMY_URL + "#academia",
             url: ACADEMY_URL,
+          },
+          creator: {
+            "@id": "https://fernandozea.com/#fernando-zea",
+            "@type": "Person",
+            name: "Fernando Zea",
           },
           teaches: SKILLS.map(({ title }) => title),
         }),
@@ -396,10 +402,14 @@ function Academia() {
             La comunicación empieza con una idea propia.
           </h2>
           <p className="mt-6 max-w-3xl text-muted-foreground leading-relaxed">
-            La oratoria no consiste únicamente en hablar bien. Consiste en aprender a pensar,
-            escuchar, argumentar y conectar con otras personas. El Método Fernando Zea se fundamenta
-            en la práctica continua, el pensamiento independiente y el desarrollo de una
-            comunicación auténtica.
+            El Método Fernando Zea parte de un diagnóstico para identificar tus fortalezas,
+            reconocer las áreas que quieres trabajar y definir tu sello personal. Con ejercicios de
+            voz, lenguaje corporal e improvisación practicas cómo estructurar ideas, argumentar y
+            responder preguntas con seguridad.
+          </p>
+          <p className="mt-4 max-w-3xl text-muted-foreground leading-relaxed">
+            Para captar la atención, aprenderás a elegir entre cinco recursos: frases, historias,
+            datos o estadísticas, ejemplos o analogías y preguntas.
           </p>
           <div className="mt-12 grid md:grid-cols-3 gap-8 lg:gap-12">
             {METHOD.map((item) => (
@@ -446,9 +456,9 @@ function Academia() {
             Cómo se practica el curso para hablar en público
           </h2>
           <p className="mt-6 max-w-3xl leading-relaxed text-muted-foreground">
-            Los materiales digitales interactivos y los ejercicios prácticos complementan las
-            sesiones. Recibirás retroalimentación para aplicar lo aprendido a situaciones reales de
-            comunicación.
+            En el campus puedes repasar el material interactivo, guardar tus respuestas escritas y
+            entregar prácticas orales en video. La retroalimentación del instructor te ayuda a
+            aplicar lo aprendido a situaciones reales de comunicación.
           </p>
         </div>
       </section>

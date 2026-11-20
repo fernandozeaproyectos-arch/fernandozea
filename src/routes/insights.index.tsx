@@ -1,3 +1,4 @@
+import { publicSeo } from "@/lib/public-seo";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowRight } from "lucide-react";
 import { PageShell, SectionLabel } from "@/components/site/PageShell";
@@ -5,19 +6,7 @@ import { POSTS } from "@/lib/posts";
 
 export const Route = createFileRoute("/insights/")({
   head: () => ({
-    meta: [
-      { title: "Insights — Relaciones Públicas, Crisis y Marketing | Fernando Zea" },
-      {
-        name: "description",
-        content:
-          "Artículos prácticos sobre relaciones públicas en México, manejo de crisis de reputación y marketing digital para empresas y líderes.",
-      },
-      { property: "og:title", content: "Insights — Fernando Zea" },
-      { property: "og:description", content: "Ideas aplicables sobre PR, crisis y marketing digital en las Américas." },
-      { property: "og:type", content: "website" },
-      { name: "twitter:card", content: "summary_large_image" },
-    ],
-    links: [{ rel: "canonical", href: "/insights" }],
+    ...publicSeo("/insights", "Insights — Relaciones Públicas, Crisis y Marketing | Fernando Zea", "Artículos de Fernando Zea sobre relaciones públicas, vocería, reputación, marketing digital y desarrollo de negocios."),
   }),
   component: Insights,
 });

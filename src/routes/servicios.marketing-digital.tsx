@@ -1,3 +1,4 @@
+import { publicSeo } from "@/lib/public-seo";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import {
   Code2, Search, Gauge, Palette, Brain, Workflow, Share2, Megaphone, BarChart3, ShoppingCart, BookOpen, Compass,
@@ -6,14 +7,7 @@ import { PageShell } from "@/components/site/PageShell";
 
 export const Route = createFileRoute("/servicios/marketing-digital")({
   head: () => ({
-    meta: [
-      { property: "og:type", content: "website" },
-      { name: "twitter:card", content: "summary_large_image" },
-      { title: "Marketing Digital, Web e IA — Fernando Zea" },
-      { name: "description", content: "Desarrollo web, SEO, marketing digital avanzado e inteligencia artificial aplicada al marketing y la comunicación." },
-      { property: "og:title", content: "Marketing Digital · Web · IA — Fernando Zea" },
-      { property: "og:description", content: "Servicios digitales avanzados con IA para empresas de las Américas." },
-    ],
+    ...publicSeo("/servicios/marketing-digital", "Marketing Digital, Web e IA — Fernando Zea", "Desarrollo web, SEO, marketing digital avanzado e inteligencia artificial aplicada al marketing y la comunicación."),
   }),
   component: MarketingDigital,
 });

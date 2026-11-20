@@ -1,16 +1,10 @@
+import { publicSeo } from "@/lib/public-seo";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { PageShell, SectionLabel } from "@/components/site/PageShell";
 
 export const Route = createFileRoute("/alianzas")({
   head: () => ({
-    meta: [
-      { property: "og:type", content: "website" },
-      { name: "twitter:card", content: "summary_large_image" },
-      { title: "Alianzas Estratégicas — Fernando Zea" },
-      { name: "description", content: "Alianzas en medios, agencias, tecnología y sector empresarial en las Américas." },
-      { property: "og:title", content: "Alianzas Estratégicas — Fernando Zea" },
-      { property: "og:description", content: "Colaboración B2B para agencias e integradores." },
-    ],
+    ...publicSeo("/alianzas", "Alianzas Estratégicas y Vinculación Empresarial | Fernando Zea", "Explora colaboraciones entre agencias, empresas, medios y equipos de tecnología con Fernando Zea en México y las Américas."),
   }),
   component: Alianzas,
 });

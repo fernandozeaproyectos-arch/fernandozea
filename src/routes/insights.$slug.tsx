@@ -1,3 +1,4 @@
+import { personId, publicSeo, siteUrl } from "@/lib/public-seo";
 import { createFileRoute, Link, notFound } from "@tanstack/react-router";
 import { ArrowLeft } from "lucide-react";
 import { PageShell, SectionLabel } from "@/components/site/PageShell";
@@ -16,15 +17,7 @@ export const Route = createFileRoute("/insights/$slug")({
     }
     const { post } = loaderData;
     return {
-      meta: [
-        { title: `${post.title} | Fernando Zea` },
-        { name: "description", content: post.summary },
-        { property: "og:title", content: post.title },
-        { property: "og:description", content: post.summary },
-        { property: "og:type", content: "article" },
-        { name: "twitter:card", content: "summary_large_image" },
-      ],
-      links: [{ rel: "canonical", href: `/insights/${params.slug}` }],
+      ...publicSeo(`/insights/${params.slug}`, `${post.title} | Fernando Zea`, post.summary, "article"),
       scripts: [
         {
           type: "application/ld+json",
@@ -33,7 +26,8 @@ export const Route = createFileRoute("/insights/$slug")({
             "@type": "Article",
             headline: post.title,
             description: post.summary,
-            author: { "@type": "Person", name: "Fernando Zea" },
+            author: { "@id": personId, "@type": "Person", name: "Fernando Zea" },
+            mainEntityOfPage: siteUrl + "/insights/" + params.slug,
           }),
         },
       ],

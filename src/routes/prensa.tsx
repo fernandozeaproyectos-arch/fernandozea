@@ -1,3 +1,4 @@
+import { publicSeo } from "@/lib/public-seo";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useState } from "react";
 import { ExternalLink } from "lucide-react";
@@ -92,14 +93,7 @@ const CATS: Cat[] = ["Entrevistas y perfiles", "Prensa, radio y video", "Confere
 
 export const Route = createFileRoute("/prensa")({
   head: () => ({
-    meta: [
-      { title: "Prensa y colaboraciones — Fernando Zea" },
-      { name: "description", content: "Entrevistas, notas y participaciones públicas de Fernando Zea." },
-      { property: "og:title", content: "Prensa y colaboraciones — Fernando Zea" },
-      { property: "og:description", content: "Entrevistas, notas y participaciones públicas de Fernando Zea." },
-      { property: "og:type", content: "website" },
-      { name: "twitter:card", content: "summary_large_image" },
-    ],
+    ...publicSeo("/prensa", "Fernando Zea en Medios | Entrevistas y Trayectoria", "Consulta entrevistas, colaboraciones de radio, menciones en prensa y participaciones públicas de Fernando Zea, con enlaces a las fuentes."),
   }),
   component: Prensa,
 });
