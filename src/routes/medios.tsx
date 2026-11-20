@@ -38,17 +38,27 @@ function Medios() {
           <h1 className="font-display text-3xl lg:text-5xl max-w-4xl leading-tight">
             Presencia en Medios de Comunicación Nacionales e Internacionales
           </h1>
-          <p className="mt-6 text-muted-foreground max-w-3xl leading-relaxed">
-            Nuestra trayectoria está respaldada por presencia en los principales medios de México y el
-            continente americano. Cuando los medios necesitan una voz especializada en comunicación
-            corporativa, negocios y relaciones públicas, nos buscan a nosotros.
-          </p>
-          <div className="mt-12 rounded-md border border-border overflow-hidden bg-card">
-            <img src={mediaLogos.url} alt="Medios de comunicación" loading="lazy" className="w-full h-auto" />
+          <div className="mt-8 grid max-w-4xl items-center gap-6 sm:grid-cols-[minmax(0,1fr)_15rem] sm:gap-10">
+            <p className="max-w-3xl text-muted-foreground leading-relaxed">
+              Nuestra trayectoria está respaldada por presencia en los principales medios de México y el
+              continente americano. Cuando los medios necesitan una voz especializada en comunicación
+              corporativa, negocios y relaciones públicas, nos buscan a nosotros.
+            </p>
+            <figure className="mx-auto w-full max-w-52 sm:max-w-60">
+              <img
+                src={mediaLogos.url}
+                alt="Medios de comunicación"
+                width={900}
+                height={1600}
+                loading="lazy"
+                decoding="async"
+                className="h-auto w-full rounded-md border border-border"
+              />
+              <figcaption className="mt-3 text-sm italic text-muted-foreground">
+                Apariciones como fuente especializada, conductor, entrevistado y analista.
+              </figcaption>
+            </figure>
           </div>
-          <p className="mt-8 text-sm text-muted-foreground italic">
-            Apariciones como fuente especializada, conductor, entrevistado y analista.
-          </p>
         </div>
       </section>
 
@@ -57,7 +67,7 @@ function Medios() {
           <div className="flex justify-center">
             <SectionLabel textClassName="text-sm">Casos destacados</SectionLabel>
           </div>
-          <Carousel opts={{ loop: true }} className="mt-8 mx-auto max-w-4xl pb-12 sm:pb-0">
+          <Carousel opts={{ loop: true }} className="mt-8 mx-auto max-w-4xl pb-12 lg:pb-0">
             <CarouselContent>
               {casos.map((caso) => (
                 <CarouselItem key={caso.title}>
@@ -71,8 +81,8 @@ function Medios() {
                 </CarouselItem>
               ))}
             </CarouselContent>
-            <CarouselPrevious className="left-0 top-auto bottom-0 translate-y-0 sm:-left-12 sm:top-1/2 sm:bottom-auto sm:-translate-y-1/2" />
-            <CarouselNext className="right-0 top-auto bottom-0 translate-y-0 sm:-right-12 sm:top-1/2 sm:bottom-auto sm:-translate-y-1/2" />
+            <CarouselPrevious className="left-0 top-auto bottom-0 translate-y-0 lg:-left-12 lg:top-1/2 lg:bottom-auto lg:-translate-y-1/2" />
+            <CarouselNext className="right-0 top-auto bottom-0 translate-y-0 lg:-right-12 lg:top-1/2 lg:bottom-auto lg:-translate-y-1/2" />
           </Carousel>
           <div className="mt-12 flex flex-wrap items-center gap-4">
             <p className="text-foreground">¿Quieres ser el próximo caso de éxito?</p>
