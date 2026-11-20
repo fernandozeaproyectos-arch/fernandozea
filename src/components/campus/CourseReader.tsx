@@ -541,7 +541,7 @@ export function CourseReader({
                     return block.kind === "heading" ? (
                       <h2
                         key={index}
-                        className="font-display text-3xl font-semibold text-sky-200 sm:text-4xl whitespace-pre-wrap [overflow-wrap:anywhere]"
+                        className="font-display text-3xl leading-tight text-sky-200 sm:text-4xl whitespace-pre-wrap [overflow-wrap:anywhere]"
                       >
                         {text}
                       </h2>
@@ -613,7 +613,7 @@ function SlideResponse({
   if (field.options) {
     return (
       <fieldset>
-        <legend className="mb-5 font-display text-2xl leading-snug sm:text-4xl">
+        <legend className="mb-5 font-display text-2xl font-bold leading-tight tracking-[-0.02em] [overflow-wrap:anywhere] sm:text-4xl">
           {field.label}
         </legend>
         {field.context && <p className="mb-4 text-sm text-slate-300">{field.context}</p>}
@@ -639,7 +639,10 @@ function SlideResponse({
   }
   return (
     <div className="space-y-2">
-      <Label htmlFor={id} className="block font-display text-2xl leading-snug sm:text-4xl">
+      <Label
+        htmlFor={id}
+        className="block font-display text-2xl font-bold leading-tight tracking-[-0.02em] [overflow-wrap:anywhere] sm:text-4xl"
+      >
         {field.label}
       </Label>
       {field.context && <p className="text-sm text-slate-300">{field.context}</p>}

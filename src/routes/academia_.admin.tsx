@@ -1283,7 +1283,9 @@ function ReadingEditor() {
                           />
                           <details className="rounded-md border border-border p-3">
                             <summary className="cursor-pointer text-sm">Vista previa</summary>
-                            <p className="mt-3 whitespace-pre-wrap [overflow-wrap:anywhere]">
+                            <p
+                              className={`mt-3 whitespace-pre-wrap [overflow-wrap:anywhere] ${heading ? "font-display text-3xl font-bold leading-tight tracking-[-0.02em] sm:text-4xl" : "font-sans leading-relaxed sm:text-xl"}`}
+                            >
                               <ReadingText text={editing.body} />
                             </p>
                           </details>
