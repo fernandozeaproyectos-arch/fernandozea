@@ -197,6 +197,8 @@ function ProgramInvestment() {
           {MODALITIES.map((mode) => (
             <article
               key={mode.title}
+              data-motion-pointer
+              data-motion-card
               className="min-w-0 rounded-md border border-border bg-card p-5 sm:p-6 lg:p-8"
             >
               <mode.icon aria-hidden="true" className="mb-4 size-6 text-gold" />
@@ -319,6 +321,7 @@ function Academia() {
         />
         <div className="absolute inset-0 -z-10 bg-background/55 lg:bg-background/35" />
         <div data-motion-atmosphere aria-hidden="true" />
+        <div data-motion-grid aria-hidden="true" />
         <div className="container-px relative z-10 mx-auto max-w-7xl py-16 lg:py-24">
           <div data-motion-sequence className="max-w-2xl">
             <SectionLabel>Academia Fernando Zea</SectionLabel>
@@ -339,7 +342,9 @@ function Academia() {
               className="mt-8 flex flex-wrap items-center gap-4"
             >
               <Button asChild>
-                <a href="#inversion">Ver modalidades e inversión</a>
+                <a data-motion-sweep href="#inversion">
+                  Ver modalidades e inversión
+                </a>
               </Button>
               <Button asChild variant="outline">
                 <Link data-motion-border to="/academia/campus">
@@ -421,6 +426,8 @@ function Academia() {
             {APPROACHES.map((item) => (
               <article
                 key={item.title}
+                data-motion-pointer
+                data-motion-card
                 className="bg-background border border-border rounded-md p-6 lg:p-8"
               >
                 <item.icon aria-hidden="true" className="h-6 w-6 text-muted-foreground mb-6" />

@@ -1,3 +1,4 @@
+import { usePageMotion } from "@/hooks/use-page-motion";
 import { ReadingText } from "./ReadingText";
 import { ParticipantProfile } from "./ParticipantProfile";
 import { readParticipantProfile } from "@/lib/academy-profile";
@@ -47,6 +48,8 @@ export function CourseReader({
   studentManual?: boolean;
   onLogout?: () => void;
 }) {
+  const motionRef = usePageMotion();
+  const [direction, setDirection] = useState<"forward" | "backward">("forward");
   const [selected, setSelected] = useState(0);
   const storageKey = `campus-respuestas:${accountId}:${course.sourceSha256}`;
   const version = `${course.sourceSha256.slice(0, 16)}:`;
@@ -198,6 +201,9 @@ export function CourseReader({
 
   function choose(index: number, nextSlide = 0) {
     if (index < 0 || index >= course.units.length) return;
+    setDirection(
+      index < selected || (index === selected && nextSlide < slide) ? "backward" : "forward",
+    );
     setSelected(index);
     setSlide(nextSlide);
     focusStage();
@@ -207,6 +213,7 @@ export function CourseReader({
     if (practiceInProgress) return;
     const next = slide + direction;
     if (next >= 0 && next < slideCount) {
+      setDirection(direction < 0 ? "backward" : "forward");
       setSlide(next);
       focusStage();
     } else {
@@ -396,6 +403,8 @@ export function CourseReader({
         )}
         <main className="min-w-0 px-4 py-6 sm:px-8 lg:py-10">
           <article
+            ref={motionRef}
+            data-campus-stage
             className="mx-auto overflow-clip rounded-2xl border border-slate-700 bg-slate-950 text-slate-100 shadow-xl"
             aria-labelledby="course-unit-title"
             onKeyDown={(event) => {
@@ -436,7 +445,7 @@ export function CourseReader({
                 {` · Diapositiva ${slide + 1} de ${slideCount}`}
               </p>
               <progress
-                className="mt-3 h-1.5 w-full max-w-xs accent-sky-400"
+                className="campus-stage-progress mt-3 h-1.5 w-full max-w-xs overflow-hidden rounded-full accent-sky-400"
                 aria-label="Progreso de la sección"
                 value={slide + 1}
                 max={slideCount}
@@ -511,50 +520,61 @@ export function CourseReader({
                 onSubmitted={completeLesson}
               />
             ) : (
-              <div className="flex min-h-[20rem] flex-col justify-center space-y-5 bg-gradient-to-br from-slate-950 via-slate-950 to-blue-950 px-5 py-8 text-base leading-relaxed sm:px-10 sm:py-12 sm:text-lg">
-                {activeField ? (
-                  <>
-                    <p className="text-sm font-medium text-sky-300">
-                      Actividad {questionNumber} de {questionCount}
-                      {hasAnswer && " · Respondida"}
-                    </p>
-                    <SlideResponse
-                      key={activeField.key}
-                      field={activeField}
-                      answers={answers}
-                      onAnswer={(key, value) =>
-                        answer(
-                          unit.answerSource && key.startsWith(`${unit.answerSource.unitId}:`)
-                            ? unit.answerSource.unitId
-                            : unit.id,
-                          key,
-                          value,
-                        )
-                      }
-                    />
-                  </>
-                ) : (
-                  visibleBlocks.map((index) => {
-                    const block = unit.blocks[index];
-                    const edited = unit.readingEdits?.[index];
-                    const text = edited === undefined ? block.text : <ReadingText text={edited} />;
-                    return block.kind === "heading" ? (
-                      <h2
-                        key={index}
-                        className="font-display text-3xl leading-tight text-sky-200 sm:text-4xl whitespace-pre-wrap [overflow-wrap:anywhere]"
-                      >
-                        {text}
-                      </h2>
-                    ) : (
-                      <p
-                        key={index}
-                        className="whitespace-pre-wrap [overflow-wrap:anywhere] text-slate-100 sm:text-xl"
-                      >
-                        {text}
+              <div
+                data-motion-pointer
+                className="relative isolate flex min-h-[20rem] flex-col justify-center overflow-hidden bg-gradient-to-br from-slate-950 via-slate-950 to-blue-950 px-5 py-8 text-base leading-relaxed sm:px-10 sm:py-12 sm:text-lg"
+              >
+                <div data-campus-light aria-hidden="true" />
+                <div
+                  key={`${unit.id}:${slide}`}
+                  data-campus-slide={direction}
+                  className="relative z-10 space-y-5"
+                >
+                  {activeField ? (
+                    <>
+                      <p className="text-sm font-medium text-sky-300">
+                        Actividad {questionNumber} de {questionCount}
+                        {hasAnswer && " · Respondida"}
                       </p>
-                    );
-                  })
-                )}
+                      <SlideResponse
+                        key={activeField.key}
+                        field={activeField}
+                        answers={answers}
+                        onAnswer={(key, value) =>
+                          answer(
+                            unit.answerSource && key.startsWith(`${unit.answerSource.unitId}:`)
+                              ? unit.answerSource.unitId
+                              : unit.id,
+                            key,
+                            value,
+                          )
+                        }
+                      />
+                    </>
+                  ) : (
+                    visibleBlocks.map((index) => {
+                      const block = unit.blocks[index];
+                      const edited = unit.readingEdits?.[index];
+                      const text =
+                        edited === undefined ? block.text : <ReadingText text={edited} />;
+                      return block.kind === "heading" ? (
+                        <h2
+                          key={index}
+                          className="font-display text-3xl leading-tight text-sky-200 sm:text-4xl whitespace-pre-wrap [overflow-wrap:anywhere]"
+                        >
+                          {text}
+                        </h2>
+                      ) : (
+                        <p
+                          key={index}
+                          className="whitespace-pre-wrap [overflow-wrap:anywhere] text-slate-100 sm:text-xl"
+                        >
+                          {text}
+                        </p>
+                      );
+                    })
+                  )}
+                </div>
               </div>
             )}
             <footer className="border-t border-slate-700 bg-slate-900 px-5 py-4 sm:px-10">
@@ -581,6 +601,7 @@ export function CourseReader({
                   variant="ghost"
                   className="mt-2 text-cyan-200 hover:bg-slate-800 hover:text-white"
                   onClick={() => {
+                    setDirection("forward");
                     setSlide(slides.length);
                     focusStage();
                   }}

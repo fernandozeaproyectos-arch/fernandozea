@@ -452,3 +452,89 @@
     }
   }
 }
+
+/* Site and course share the same gold accent and motion curve. */
+[data-motion-scroll-progress] {
+  display: none;
+}
+
+[data-campus-light] {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: radial-gradient(ellipse at 95% 10%, oklch(0.8 0.10 79 / 0.10), transparent 55%);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  [data-motion-ready] > [data-motion-scroll-progress] {
+    display: block;
+    position: fixed;
+    inset: 0 0 auto;
+    z-index: 70;
+    height: 2px;
+    pointer-events: none;
+    background: linear-gradient(90deg, var(--primary), oklch(0.9 0.07 83));
+    transform: scaleX(var(--page-progress, 0));
+    transform-origin: left;
+  }
+
+  [data-motion-ready] [data-motion-grid] {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    pointer-events: none;
+    background-image:
+      linear-gradient(to right, oklch(0.81 0.09 83 / 0.14) 1px, transparent 1px),
+      linear-gradient(to bottom, oklch(0.81 0.09 83 / 0.14) 1px, transparent 1px);
+    background-size: 3.5rem 3.5rem;
+    mask-image: radial-gradient(ellipse at 78% 42%, black, transparent 65%);
+    animation: fzGridResolve 1.4s var(--motion-ease) both;
+  }
+
+  [data-campus-slide] {
+    --slide-offset: 18px;
+    animation: fzSlideEnter 340ms var(--motion-ease, ease-out) both;
+  }
+
+  [data-campus-slide="backward"] {
+    --slide-offset: -18px;
+  }
+
+  [data-campus-stage] .campus-stage-progress::-webkit-progress-bar {
+    background: #243147;
+  }
+
+  [data-campus-stage] .campus-stage-progress::-webkit-progress-value {
+    background: linear-gradient(90deg, #67c9f2, var(--primary));
+    transition: width 320ms ease;
+  }
+
+  [data-campus-stage] .campus-stage-progress::-moz-progress-bar {
+    background: linear-gradient(90deg, #67c9f2, var(--primary));
+  }
+}
+
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  [data-campus-light]::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle at var(--motion-x, 50%) var(--motion-y, 50%), oklch(0.80 0.11 80 / 0.15), transparent 17rem);
+    opacity: 0;
+    transition: opacity 260ms ease;
+  }
+
+  [data-motion-tracking] > [data-campus-light]::after {
+    opacity: 1;
+  }
+}
+
+@keyframes fzGridResolve {
+  from { opacity: 0; background-position: 0 18px; }
+  to { opacity: 1; background-position: 0 0; }
+}
+
+@keyframes fzSlideEnter {
+  from { opacity: 0.28; transform: translateX(var(--slide-offset)); }
+  to { opacity: 1; transform: translateX(0); }
+}

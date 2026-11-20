@@ -20,6 +20,18 @@ export function usePageMotion() {
     const pointer = window.matchMedia("(hover: hover) and (pointer: fine)");
     let tracked: HTMLElement | null = null;
     let frame = 0;
+    let scrollFrame = 0;
+    const progress = main.querySelector<HTMLElement>("[data-motion-scroll-progress]");
+    const updateProgress = () => {
+      scrollFrame = 0;
+      const distance = document.documentElement.scrollHeight - window.innerHeight;
+      const value = distance > 0 ? Math.min(1, Math.max(0, window.scrollY / distance)) : 0;
+      progress?.style.setProperty("--page-progress", String(value));
+    };
+    const trackScroll = () => {
+      if (progress && !preference.matches && !scrollFrame)
+        scrollFrame = window.requestAnimationFrame(updateProgress);
+    };
     let clientX = 0;
     let clientY = 0;
 
@@ -66,11 +78,16 @@ export function usePageMotion() {
     };
     const reset = () => {
       clearPointer();
+      window.cancelAnimationFrame(scrollFrame);
+      scrollFrame = 0;
+      progress?.style.removeProperty("--page-progress");
       observer?.disconnect();
       counterObserver?.disconnect();
       countFrames.forEach((id) => window.cancelAnimationFrame(id));
       countFrames.clear();
-      counters.forEach((text, element) => { element.textContent = text; });
+      counters.forEach((text, element) => {
+        element.textContent = text;
+      });
       counters.clear();
       mutations?.disconnect();
       elements.forEach((element) => {
@@ -84,28 +101,34 @@ export function usePageMotion() {
     const initialize = () => {
       reset();
       if (preference.matches) return;
-      counterObserver = new IntersectionObserver((entries) => {
-        entries.forEach((entry) => {
-          if (!entry.isIntersecting || !(entry.target instanceof HTMLElement)) return;
-          const element = entry.target;
-          counterObserver?.unobserve(element);
-          const target = Number(element.dataset.motionCount);
-          if (!Number.isFinite(target)) return;
-          const prefix = element.dataset.motionPrefix ?? "";
-          let start: number | undefined;
-          const tick = (time: number) => {
-            start ??= time;
-            const progress = Math.min(1, (time - start) / 1100);
-            element.textContent = `${prefix}${countAtProgress(target, progress)}`;
-            if (progress < 1) schedule();
-          };
-          const schedule = () => {
-            const id = window.requestAnimationFrame((time) => { countFrames.delete(id); tick(time); });
-            countFrames.add(id);
-          };
-          schedule();
-        });
-      }, { threshold: 0.6 });
+      counterObserver = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (!entry.isIntersecting || !(entry.target instanceof HTMLElement)) return;
+            const element = entry.target;
+            counterObserver?.unobserve(element);
+            const target = Number(element.dataset.motionCount);
+            if (!Number.isFinite(target)) return;
+            const prefix = element.dataset.motionPrefix ?? "";
+            let start: number | undefined;
+            const tick = (time: number) => {
+              start ??= time;
+              const progress = Math.min(1, (time - start) / 1100);
+              element.textContent = `${prefix}${countAtProgress(target, progress)}`;
+              if (progress < 1) schedule();
+            };
+            const schedule = () => {
+              const id = window.requestAnimationFrame((time) => {
+                countFrames.delete(id);
+                tick(time);
+              });
+              countFrames.add(id);
+            };
+            schedule();
+          });
+        },
+        { threshold: 0.6 },
+      );
       observer = new IntersectionObserver(
         (entries) => {
           entries.forEach((entry) => {
@@ -158,6 +181,7 @@ export function usePageMotion() {
       };
       register();
       main.dataset.motionReady = "true";
+      if (progress) updateProgress();
       // Filtered lists can introduce new content without changing the route.
       mutations = new MutationObserver(register);
       mutations.observe(main, { childList: true, subtree: true });
@@ -171,6 +195,8 @@ export function usePageMotion() {
       }
     };
     initialize();
+    window.addEventListener("scroll", trackScroll, { passive: true });
+    window.addEventListener("resize", trackScroll);
     preference.addEventListener("change", initialize);
     main.addEventListener("focusin", onFocus);
     main.addEventListener("pointermove", trackPointer, { passive: true });
@@ -178,6 +204,8 @@ export function usePageMotion() {
     pointer.addEventListener("change", clearPointer);
     return () => {
       reset();
+      window.removeEventListener("scroll", trackScroll);
+      window.removeEventListener("resize", trackScroll);
       preference.removeEventListener("change", initialize);
       main.removeEventListener("focusin", onFocus);
       main.removeEventListener("pointermove", trackPointer);

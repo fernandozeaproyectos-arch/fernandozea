@@ -10,7 +10,10 @@ export function PageShell({ children }: { children: ReactNode }) {
     <div className="min-h-screen bg-background text-foreground">
       <Header />
       <FloatingContact />
-      <main ref={motionRef} className="pt-24">{children}</main>
+      <main ref={motionRef} className="pt-24">
+        <div data-motion-scroll-progress aria-hidden="true" />
+        {children}
+      </main>
       <Footer />
     </div>
   );

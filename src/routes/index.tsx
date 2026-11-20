@@ -87,6 +87,7 @@ function Home() {
         </div>
 
         <div data-motion-atmosphere aria-hidden="true" />
+        <div data-motion-grid aria-hidden="true" />
         <div className="container-px mx-auto max-w-7xl pt-16 lg:pt-20 pb-20 lg:pb-28 relative z-20">
           <div className="grid lg:grid-cols-[1.05fr_1fr] gap-10 lg:gap-16 items-center">
             <div data-motion-sequence className="max-w-2xl order-2 lg:order-1 min-w-0">
