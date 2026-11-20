@@ -1,5 +1,6 @@
 import { sectionTitleIndex, sectionTitleMaxLength } from "@/lib/campus-admin-contracts";
-import { ReadingText } from "@/components/campus/ReadingText";
+import { ChevronDown, ChevronUp } from "lucide-react";
+import { ReadingText, resizeReadingSelection } from "@/components/campus/ReadingText";
 import {
   participantFields,
   participantProfileUnit,
@@ -721,6 +722,23 @@ function ReadingEditor() {
     });
   }
 
+  function resizeFont(step: 1 | -1) {
+    const input = textArea.current;
+    if (!editing || !input) return;
+    const result = resizeReadingSelection(
+      editing.body,
+      input.selectionStart,
+      input.selectionEnd,
+      step,
+    );
+    if (!result || result.body.length > input.maxLength) return;
+    setEditing({ ...editing, body: result.body });
+    requestAnimationFrame(() => {
+      input.focus();
+      input.setSelectionRange(result.start, result.end);
+    });
+  }
+
   async function save(reset: boolean) {
     if (!data || !unit || !editing || busy) return;
     const block = unit.blocks.find(({ index }) => index === editing.index);
@@ -880,6 +898,34 @@ function ReadingEditor() {
                               onClick={() => format("*")}
                             >
                               Cursiva
+                            </Button>
+                            <Button
+                              type="button"
+                              size="sm"
+                              variant="outline"
+                              disabled={busy}
+                              aria-label="Aumentar tamaño de fuente"
+                              title="Aumentar tamaño de fuente"
+                              onClick={() => resizeFont(1)}
+                            >
+                              <span aria-hidden="true" className="text-base">
+                                A
+                              </span>
+                              <ChevronUp aria-hidden="true" />
+                            </Button>
+                            <Button
+                              type="button"
+                              size="sm"
+                              variant="outline"
+                              disabled={busy}
+                              aria-label="Disminuir tamaño de fuente"
+                              title="Disminuir tamaño de fuente"
+                              onClick={() => resizeFont(-1)}
+                            >
+                              <span aria-hidden="true" className="text-sm">
+                                A
+                              </span>
+                              <ChevronDown aria-hidden="true" />
                             </Button>
                           </div>
                           <p id="reading-format-help" className="text-xs text-muted-foreground">
