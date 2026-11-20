@@ -477,13 +477,6 @@ function Home() {
               </Link>
             ))}
           </div>
-          <div className="mt-8 border-t border-border pt-6">
-            <h3 className="font-display text-xl">Venta directa y network marketing</h3>
-            <p className="mt-3 max-w-3xl text-muted-foreground leading-relaxed">
-              Acompañamos el posicionamiento de marca y producto, la comunicación con distribuidores
-              y líderes, y los lanzamientos y eventos.
-            </p>
-          </div>
         </div>
       </section>
 
