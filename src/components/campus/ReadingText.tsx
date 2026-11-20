@@ -5,6 +5,14 @@ const fontSizes = {
   "2": "1.3em",
 } as const;
 
+const linkPattern = /\[([^\[\]\n]+)\]\(([^\s()]+)\)/;
+const inlinePattern = /(\[[^\[\]\n]+\]\([^\s()]+\)|\*\*[^*\n]+\*\*|\*[^*\n]+\*)/g;
+
+export function readingLinkUrl(value: string): string | undefined {
+  const url = URL.parse(value.trim());
+  if (url?.protocol === "https:" || url?.protocol === "http:") return url.href;
+}
+
 function sizeSpans(text: string) {
   return text.matchAll(/\[size=(-[12]|[12])\]([\s\S]*?)\[\/size\]/g);
 }
@@ -13,7 +21,7 @@ export function resizeReadingSelection(text: string, start: number, end: number,
   if (!text.slice(start, end).trim()) return;
 
   // Keep emphasis delimiters together when a selection intersects formatted words.
-  for (const match of text.matchAll(/\*\*[^*\n]+\*\*|\*[^*\n]+\*/g)) {
+  for (const match of text.matchAll(inlinePattern)) {
     const matchEnd = match.index + match[0].length;
     if (matchEnd <= start || match.index >= end) continue;
     start = Math.min(start, match.index);
@@ -47,13 +55,29 @@ export function resizeReadingSelection(text: string, start: number, end: number,
   };
 }
 
-function inlineEmphasis(text: string) {
-  return text.split(/(\*\*[^*\n]+\*\*|\*[^*\n]+\*)/g).map((part, index) => {
+function inlineEmphasis(text: string): React.ReactNode[] {
+  return text.split(inlinePattern).map((part, index) => {
     if (index % 2 === 0) return part;
+    if (part.startsWith("[")) {
+      const link = linkPattern.exec(part);
+      const href = link && readingLinkUrl(link[2]);
+      if (!href || !link) return part;
+      return (
+        <a
+          key={index}
+          href={href}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="text-sky-300 underline underline-offset-4 hover:text-sky-100"
+        >
+          {inlineEmphasis(link[1])}
+        </a>
+      );
+    }
     return part.startsWith("**") ? (
-      <strong key={index}>{part.slice(2, -2)}</strong>
+      <strong key={index}>{inlineEmphasis(part.slice(2, -2))}</strong>
     ) : (
-      <em key={index}>{part.slice(1, -1)}</em>
+      <em key={index}>{inlineEmphasis(part.slice(1, -1))}</em>
     );
   });
 }

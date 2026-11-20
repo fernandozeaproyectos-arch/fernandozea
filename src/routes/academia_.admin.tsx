@@ -3,8 +3,12 @@ import {
   sectionTitleIndex,
   sectionTitleMaxLength,
 } from "@/lib/campus-admin-contracts";
-import { ChevronDown, ChevronUp, GripVertical } from "lucide-react";
-import { ReadingText, resizeReadingSelection } from "@/components/campus/ReadingText";
+import { ChevronDown, ChevronUp, GripVertical, Link2 } from "lucide-react";
+import {
+  ReadingText,
+  readingLinkUrl,
+  resizeReadingSelection,
+} from "@/components/campus/ReadingText";
 import {
   participantFields,
   participantProfileUnit,
@@ -1011,6 +1015,39 @@ function ReadingEditor() {
     });
   }
 
+  function insertLink() {
+    const input = textArea.current;
+    if (!editing || !input) return;
+    const { selectionStart: start, selectionEnd: end } = input;
+    const selected = editing.body.slice(start, end);
+    if (/[\[\]\r\n]/.test(selected)) {
+      setFailure("Selecciona texto de una sola línea y sin corchetes para insertar un vínculo.");
+      return;
+    }
+    const address = window.prompt("Dirección del vínculo (https:// o http://)");
+    if (address === null) return;
+    const href = readingLinkUrl(address);
+    if (!href) {
+      setFailure("Ingresa una dirección válida que comience con https:// o http://.");
+      return;
+    }
+    const encode = (char: string) => "%" + char.charCodeAt(0).toString(16).toUpperCase();
+    const url = href.replace(/[()*]/g, encode);
+    const label = selected.trim() ? selected : url.replace(/[\[\]]/g, encode);
+    const body =
+      editing.body.slice(0, start) + "[" + label + "](" + url + ")" + editing.body.slice(end);
+    if (body.length > input.maxLength) {
+      setFailure("El vínculo supera el límite de texto de la diapositiva.");
+      return;
+    }
+    setFailure("");
+    setEditing({ ...editing, body });
+    requestAnimationFrame(() => {
+      input.focus();
+      input.setSelectionRange(start + 1, start + 1 + label.length);
+    });
+  }
+
   async function save(reset: boolean) {
     if (!data || !unit || !editing || busy) return;
     const block = unit.blocks.find(({ index }) => index === editing.index);
@@ -1212,6 +1249,16 @@ function ReadingEditor() {
                                 A
                               </span>
                               <ChevronDown aria-hidden="true" />
+                            </Button>
+                            <Button
+                              type="button"
+                              size="sm"
+                              variant="outline"
+                              disabled={busy}
+                              onClick={insertLink}
+                            >
+                              <Link2 aria-hidden="true" />
+                              Vínculo
                             </Button>
                           </div>
                           <p id="reading-format-help" className="text-xs text-muted-foreground">
