@@ -4,10 +4,16 @@ import { Footer } from "./Footer";
 import { FloatingContact } from "./FloatingContact";
 import { usePageMotion } from "@/hooks/use-page-motion";
 
-export function PageShell({ children }: { children: ReactNode }) {
+export function PageShell({
+  children,
+  palette = "midnight",
+}: {
+  children: ReactNode;
+  palette?: "midnight" | "academy";
+}) {
   const motionRef = usePageMotion();
   return (
-    <div className="min-h-screen bg-background text-foreground">
+    <div data-site-palette={palette} className="min-h-screen bg-background text-foreground">
       <Header />
       <FloatingContact />
       <main ref={motionRef} className="pt-24">

@@ -310,7 +310,7 @@ function InformationButton() {
 
 function Academia() {
   return (
-    <PageShell>
+    <PageShell palette="academy">
       <section
         data-academy-mobile
         data-motion-hero
