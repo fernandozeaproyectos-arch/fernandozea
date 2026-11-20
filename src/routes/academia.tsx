@@ -136,14 +136,36 @@ const METHOD = [
 const MODALITIES = [
   {
     title: "Online en vivo — Zoom",
+    contactName: "Zoom",
     icon: Video,
     minutes: 60,
-    hours: 12,
-    mxn: "$7,500",
-    usd: "US$450",
+    plans: [
+      { mxn: [3000, 3000, 2900], usd: [185, 185, 180] },
+      { mxn: [1300, 1300, 1300], usd: [85, 85, 80] },
+    ],
   },
-  { title: "Presencial", icon: MapPin, minutes: 75, hours: 15, mxn: "$9,900", usd: "US$600" },
+  {
+    title: "Presencial",
+    contactName: "presencial",
+    icon: MapPin,
+    minutes: 75,
+    plans: [
+      { mxn: [4000, 4000, 3900], usd: [250, 250, 250] },
+      { mxn: [1800, 1800, 1800], usd: [120, 115, 115] },
+    ],
+  },
 ];
+
+const FORMATS = [
+  { title: "Personalizado", participants: "1 a 1" },
+  { title: "Semipersonalizado", participants: "4 a 10 participantes" },
+];
+const PAYMENT_CLASSES = [1, 4, 8];
+const numberFormat = new Intl.NumberFormat("en-US");
+
+function paymentAmount(amount: number, currency: "mxn" | "usd") {
+  return `${currency === "usd" ? "US$" : "$"}${numberFormat.format(amount)}`;
+}
 
 function ProgramInvestment() {
   return (
@@ -153,67 +175,93 @@ function ProgramInvestment() {
       className="scroll-mt-28 py-16 lg:py-24"
     >
       <div className="container-px mx-auto max-w-7xl">
-        <SectionLabel>Método Fernando Zea</SectionLabel>
+        <SectionLabel>Método Fernando Zea · Modalidades e inversión</SectionLabel>
         <h2 id="inversion-titulo" className="font-display text-3xl leading-tight lg:text-4xl">
-          Modalidades e inversión
+          Invierte en tu voz. Potencia tus oportunidades.
         </h2>
         <p className="mt-4 max-w-2xl text-muted-foreground">
-          Entrenamiento individual 1 a 1, adaptado a tus objetivos. La inscripción cubre el programa
-          completo.
+          Elige un entrenamiento individual o comparte la experiencia en un grupo reducido. En ambos
+          formatos, desarrollarás tus habilidades de comunicación mediante ejercicios prácticos,
+          acompañamiento y retroalimentación.
         </p>
-        <div className="mt-8 grid gap-5 sm:grid-cols-2">
+        <p className="mt-4 max-w-2xl text-sm text-muted-foreground">
+          Las tarifas cubren el programa completo. En el formato semipersonalizado son por
+          participante y se necesitan al menos cuatro personas para abrir el grupo.
+        </p>
+        <p className="mt-3 max-w-2xl text-sm text-muted-foreground">
+          Puedes pagar el programa completo o en{" "}
+          <strong className="font-medium text-foreground">tres parcialidades sin recargo</strong>,
+          antes de las clases 1, 4 y 8.
+        </p>
+        <div className="mt-8 grid items-start gap-5 md:grid-cols-2">
           {MODALITIES.map((mode) => (
             <article
               key={mode.title}
-              className="flex flex-col items-start rounded-md border border-border bg-card p-6 lg:p-8"
+              className="min-w-0 rounded-md border border-border bg-card p-5 sm:p-6 lg:p-8"
             >
               <mode.icon aria-hidden="true" className="mb-4 size-6 text-gold" />
               <h3 className="font-display text-2xl">{mode.title}</h3>
               <p className="mt-3 text-sm text-muted-foreground">
-                12 sesiones de {mode.minutes} minutos · {mode.hours} horas de formación
+                12 sesiones de {mode.minutes} minutos · Una por semana durante 12 semanas
               </p>
-              <p className="mt-6 font-display text-3xl text-gold">
-                {mode.mxn} <span className="text-lg">MXN</span>
-              </p>
-              <p className="mb-6 mt-1 text-sm text-muted-foreground">
-                {mode.usd} para pago internacional
-              </p>
-              <div className="mt-auto" data-track-location="academia-modalidades">
-                <WhatsAppButton
-                  message={`Hola, me interesa inscribirme al programa completo de oratoria Método Fernando Zea en modalidad ${mode.title}. ¿Me comparten los detalles por favor?`}
-                >
-                  Consultar por WhatsApp
-                </WhatsAppButton>
-              </div>
+              {mode.plans.map((plan, index) => {
+                const format = FORMATS[index];
+                return (
+                  <div key={format.title} className="mt-6 border-t border-border pt-6">
+                    <h4 className="font-display text-xl">{format.title}</h4>
+                    <p className="mt-1 text-sm text-muted-foreground">{format.participants}</p>
+                    <p className="mt-4 font-display text-3xl text-gold">
+                      {paymentAmount(
+                        plan.mxn.reduce((total, amount) => total + amount, 0),
+                        "mxn",
+                      )}{" "}
+                      <span className="text-lg">MXN</span>
+                    </p>
+                    <p className="mt-1 text-sm text-muted-foreground">
+                      {paymentAmount(
+                        plan.usd.reduce((total, amount) => total + amount, 0),
+                        "usd",
+                      )}{" "}
+                      para pago internacional
+                    </p>
+                    <details className="group mt-4 rounded-md border border-border">
+                      <summary className="flex min-h-11 cursor-pointer list-none items-center justify-between gap-2 px-3 py-2 text-sm font-medium [&::-webkit-details-marker]:hidden">
+                        Ver parcialidades
+                        <ChevronDown
+                          aria-hidden="true"
+                          className="size-4 shrink-0 group-open:rotate-180"
+                        />
+                      </summary>
+                      <ol className="space-y-3 border-t border-border p-3 text-sm">
+                        {PAYMENT_CLASSES.map((lesson, payment) => (
+                          <li
+                            key={lesson}
+                            className="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1"
+                          >
+                            <span className="text-muted-foreground">
+                              Antes de la clase {lesson}
+                            </span>
+                            <span className="font-medium tabular-nums">
+                              {paymentAmount(plan.mxn[payment], "mxn")} MXN{" "}
+                              <span aria-hidden="true">·</span>{" "}
+                              {paymentAmount(plan.usd[payment], "usd")}
+                            </span>
+                          </li>
+                        ))}
+                      </ol>
+                    </details>
+                    <div className="mt-4" data-track-location="academia-modalidades">
+                      <WhatsAppButton
+                        message={`Hola, me interesa conocer la disponibilidad del Método Fernando Zea en modalidad ${mode.contactName}, formato ${format.title.toLowerCase()}.`}
+                      >
+                        Consultar por WhatsApp
+                      </WhatsAppButton>
+                    </div>
+                  </div>
+                );
+              })}
             </article>
           ))}
-        </div>
-        <div className="mt-8 rounded-md border border-border p-6 lg:p-8">
-          <h3 className="font-display text-xl">Invierte en tu desarrollo, a tu ritmo.</h3>
-          <p className="mt-3 text-muted-foreground">
-            Puedes realizar tu pago completo o dividirlo en tres parcialidades iguales sin recargo,
-            calculadas según la moneda y modalidad elegidas.
-          </p>
-          <ol className="mt-4 grid gap-3 text-sm sm:grid-cols-3">
-            <li>
-              <strong>Primera parcialidad</strong>
-              <br />
-              Antes de la clase 1
-            </li>
-            <li>
-              <strong>Segunda parcialidad</strong>
-              <br />
-              Antes de la clase 4
-            </li>
-            <li>
-              <strong>Tercera parcialidad</strong>
-              <br />
-              Antes de la clase 8
-            </li>
-          </ol>
-          <p className="mt-4 text-sm text-muted-foreground">
-            Cada pago deberá quedar cubierto antes de iniciar la sesión correspondiente.
-          </p>
         </div>
         <details className="group mt-4 rounded-md border border-border">
           <summary className="flex cursor-pointer list-none items-center justify-between gap-3 p-5 font-medium [&::-webkit-details-marker]:hidden">
@@ -234,7 +282,7 @@ function ProgramInvestment() {
               <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
                 Se aceptan dólares estadounidenses mediante PayPal o ARQ. Los precios en dólares son
                 tarifas independientes de los precios en pesos mexicanos. Las posibles comisiones de
-                procesamiento se informarán antes de confirmar la inscripción.
+                procesamiento se informarán antes de confirmar el pago.
               </p>
             </div>
           </div>
