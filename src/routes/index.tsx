@@ -337,7 +337,7 @@ function Home() {
                     </div>
                     <div
                       data-motion-media
-                      className={`relative aspect-[3.6/1] overflow-hidden ${m.lightPanel ? "bg-slate-100" : ""}`}
+                      className="relative aspect-[3.6/1] overflow-hidden bg-background"
                     >
                       <img
                         src={m.logo}

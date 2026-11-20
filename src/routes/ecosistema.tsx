@@ -27,7 +27,7 @@ function Ecosistema() {
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6 mt-12">
             {OWNED_MEDIA.map((p) => (
               <article key={p.name} className="bg-card border border-border p-7 rounded-md flex flex-col hover:shadow-gold transition">
-                <div className={`mb-4 flex h-14 w-full items-center rounded px-2 ${p.lightPanel ? "bg-slate-100" : ""}`}>
+                <div className="mb-4 flex h-14 w-full items-center rounded px-2 bg-background">
                   <img
                     src={p.logo}
                     alt={`Logotipo de ${p.name}`}

@@ -10,7 +10,6 @@ export const OWNED_MEDIA = [
     url: "https://sinergiaempresarial.mx",
     tag: "Negocios y economía",
     logo: sinergia.url,
-    lightPanel: true,
     desc: "Empresas, liderazgo, emprendimiento e innovación. También desarrolla entrevistas, encuentros y actividades de vinculación empresarial.",
   },
   {
@@ -19,7 +18,6 @@ export const OWNED_MEDIA = [
     url: "https://glamouryestilo.com",
     tag: "Moda y estilo de vida",
     logo: glamour.url,
-    lightPanel: false,
     desc: "Moda, belleza, entretenimiento y tendencias. Cubre certámenes, personalidades y acontecimientos del sector.",
   },
   {
@@ -28,7 +26,6 @@ export const OWNED_MEDIA = [
     url: "https://deldeporte.com",
     tag: "Actualidad deportiva",
     logo: deporte.url,
-    lightPanel: true,
     desc: "Noticias, análisis y protagonistas del deporte, con énfasis en el fútbol y las competiciones internacionales.",
   },
   {
@@ -37,7 +34,6 @@ export const OWNED_MEDIA = [
     url: "https://zonadeautos.com",
     tag: "Industria automotriz",
     logo: autos.url,
-    lightPanel: false,
     desc: "Vehículos, lanzamientos, movilidad y tecnología. Sigue las tendencias y la transformación de la industria automotriz.",
   },
 ] as const;
