@@ -524,7 +524,7 @@ export function CourseReader({
                     ) : (
                       <p
                         key={index}
-                        className="max-w-3xl whitespace-pre-wrap [overflow-wrap:anywhere] text-slate-100 sm:text-xl"
+                        className="whitespace-pre-wrap [overflow-wrap:anywhere] text-slate-100 sm:text-xl"
                       >
                         {text}
                       </p>
