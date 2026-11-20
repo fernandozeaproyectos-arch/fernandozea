@@ -77,12 +77,12 @@ function MediosPropios() {
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6 mt-12">
             {OWNED_MEDIA.map((m) => (
               <article key={m.name} className="bg-card border border-border p-7 rounded-md flex flex-col min-w-0 overflow-hidden hover:shadow-gold transition">
-                <div className="h-16 flex items-center mb-5 rounded px-2 bg-background">
+                <div className="mb-5 flex h-16 items-center">
                   <img
                     src={m.logo}
                     alt={`Logotipo de ${m.name}`}
                     loading="lazy"
-                    className="max-h-14 max-w-full w-auto object-contain"
+                    className="h-full w-full object-contain object-left"
                   />
                 </div>
                 <span className="text-xs uppercase tracking-widest text-foreground">{m.tag}</span>
