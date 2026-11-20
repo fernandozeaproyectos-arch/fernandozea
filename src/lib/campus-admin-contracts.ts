@@ -15,6 +15,8 @@ export type QuestionEdit = z.infer<typeof questionEditSchema>;
 // Reserved integer key for the section title in the existing reading edits table.
 export const sectionTitleIndex = 2147483647;
 export const deletedSectionIndex = 2147483646;
+export const sectionOrderIndex = 2147483645;
+export const sectionOrderUnit = "@section-order";
 export const sectionTitleMaxLength = 240;
 // A separate row lets restoring a hidden block retain its last edited text.
 export const hiddenBlockOffset = 1073741824;
@@ -45,6 +47,11 @@ export const adminMutationSchema = z.discriminatedUnion("action", [
     action: z.literal("access"),
     userId: z.string().uuid(),
     decision: z.enum(["active", "suspended", "revoked"]),
+  }),
+  z.object({
+    action: z.literal("section-order"),
+    source: z.string().min(1).max(128),
+    unitIds: z.array(z.string().min(1).max(100)).min(1).max(100),
   }),
   z.object({
     action: z.literal("reading"),

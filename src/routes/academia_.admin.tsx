@@ -3,7 +3,7 @@ import {
   sectionTitleIndex,
   sectionTitleMaxLength,
 } from "@/lib/campus-admin-contracts";
-import { ChevronDown, ChevronUp } from "lucide-react";
+import { ChevronDown, ChevronUp, GripVertical } from "lucide-react";
 import { ReadingText, resizeReadingSelection } from "@/components/campus/ReadingText";
 import {
   participantFields,
@@ -485,6 +485,128 @@ const responseLabels: Record<ResponseType, string> = {
   scale: "Escala del 1 al 10",
 };
 
+function SectionOrder({
+  units,
+  source,
+  view,
+  refresh,
+  disabled,
+}: {
+  units: { id: string; title: string }[];
+  source: string;
+  view: "questions" | "reading";
+  refresh: () => void;
+  disabled: boolean;
+}) {
+  const [draft, setDraft] = useState(units);
+  const [dragging, setDragging] = useState("");
+  const [busy, setBusy] = useState(false);
+  const [error, setError] = useState("");
+  const changed = draft.some(({ id }, index) => id !== units[index]?.id);
+
+  function move(id: string, position: number) {
+    const from = draft.findIndex((unit) => unit.id === id);
+    if (from < 0 || from === position) return;
+    const reordered = [...draft];
+    const [unit] = reordered.splice(from, 1);
+    reordered.splice(position, 0, unit);
+    setDraft(reordered);
+  }
+
+  async function save() {
+    setBusy(true);
+    setError("");
+    try {
+      await adminRequest(view, undefined, {
+        action: "section-order",
+        source,
+        unitIds: draft.map(({ id }) => id),
+      });
+      refresh();
+    } catch (reason) {
+      setError(reason instanceof Error ? reason.message : "No se pudo guardar el orden.");
+    } finally {
+      setBusy(false);
+    }
+  }
+
+  if (units.length < 2) return null;
+  return (
+    <details className="rounded-lg border border-border p-3">
+      <summary className="cursor-pointer font-medium">Reordenar secciones</summary>
+      <p className="my-3 text-sm text-muted-foreground">
+        Arrastra los títulos o usa las flechas. Guarda el orden para aplicarlo al curso.
+      </p>
+      <ol className="space-y-2">
+        {draft.map((unit, index) => (
+          <li
+            key={unit.id}
+            draggable={!busy && !disabled}
+            onDragStart={(event) => {
+              event.dataTransfer.effectAllowed = "move";
+              event.dataTransfer.setData("text/plain", unit.id);
+              setDragging(unit.id);
+            }}
+            onDragEnd={() => setDragging("")}
+            onDragOver={(event) => {
+              if (dragging && !busy && !disabled) event.preventDefault();
+            }}
+            onDrop={(event) => {
+              if (!dragging || busy || disabled || dragging === unit.id) return;
+              event.preventDefault();
+              const bounds = event.currentTarget.getBoundingClientRect();
+              const from = draft.findIndex(({ id }) => id === dragging);
+              const after = event.clientY > bounds.top + bounds.height / 2;
+              move(dragging, index + Number(after) - Number(from < index));
+              setDragging("");
+            }}
+            className={`flex items-center gap-2 rounded-md border border-border px-2 py-1 ${dragging === unit.id ? "opacity-50" : ""}`}
+          >
+            <GripVertical
+              aria-hidden="true"
+              className="size-4 shrink-0 cursor-grab text-muted-foreground"
+            />
+            <span className="min-w-0 flex-1 break-words text-sm">{unit.title}</span>
+            <Button
+              type="button"
+              variant="ghost"
+              size="icon"
+              disabled={busy || disabled || index === 0}
+              aria-label={`Subir ${unit.title}`}
+              onClick={() => move(unit.id, index - 1)}
+            >
+              <ChevronUp aria-hidden="true" />
+            </Button>
+            <Button
+              type="button"
+              variant="ghost"
+              size="icon"
+              disabled={busy || disabled || index === draft.length - 1}
+              aria-label={`Bajar ${unit.title}`}
+              onClick={() => move(unit.id, index + 1)}
+            >
+              <ChevronDown aria-hidden="true" />
+            </Button>
+          </li>
+        ))}
+      </ol>
+      {error && (
+        <p role="alert" className="mt-3">
+          {error}
+        </p>
+      )}
+      <div className="mt-3 flex flex-wrap gap-2">
+        <Button disabled={!changed || busy || disabled} onClick={() => void save()}>
+          {busy ? "Guardando…" : "Guardar orden"}
+        </Button>
+        <Button variant="outline" disabled={!changed || busy} onClick={() => setDraft(units)}>
+          Descartar cambios
+        </Button>
+      </div>
+    </details>
+  );
+}
+
 function SectionActions({
   unit,
   source,
@@ -695,6 +817,13 @@ function Questions() {
               Añadir pregunta
             </Button>
           </div>
+          <SectionOrder
+            units={data.units}
+            source={data.source}
+            view="questions"
+            refresh={refresh}
+            disabled={busy || !!editing}
+          />
           <SectionActions
             key={unit.id}
             unit={unit}
@@ -982,6 +1111,13 @@ function ReadingEditor() {
               ))}
             </select>
           </div>
+          <SectionOrder
+            units={data.units}
+            source={data.source}
+            view="reading"
+            refresh={refresh}
+            disabled={busy || !!editing}
+          />
           <SectionActions
             key={unit.id}
             unit={unit}

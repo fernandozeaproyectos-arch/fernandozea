@@ -8,6 +8,8 @@ import {
   hiddenBlockOffset,
   sectionTitleIndex,
   deletedSectionIndex,
+  sectionOrderIndex,
+  sectionOrderUnit,
   sectionTitleMaxLength,
 } from "./campus-admin-contracts";
 import { z } from "zod";
@@ -27,6 +29,21 @@ const configSchema = z.object({
     }),
   ACADEMY_SUPABASE_PUBLIC_KEY: z.string().min(1),
 });
+
+function orderedUnits<T extends { id: string }>(units: T[], storedOrder?: string): T[] {
+  if (!storedOrder) return units;
+  let order: unknown;
+  try {
+    order = JSON.parse(storedOrder);
+  } catch {
+    return units;
+  }
+  if (!Array.isArray(order)) return units;
+  const ranks = new Map(order.map((id, index) => [id, index]));
+  return [...units].sort(
+    (a, b) => (ranks.get(a.id) ?? order.length) - (ranks.get(b.id) ?? order.length),
+  );
+}
 
 const courseSchema = z.object({
   title: z.string(),
@@ -340,7 +357,11 @@ export async function handleCampus(request: Request, env: unknown): Promise<Resp
           .clone()
           .json()
           .catch(() => null);
-        if (readingView || !["42P01", "PGRST205"].includes(details?.code))
+        if (
+          readingView ||
+          mutation?.data?.action === "section-order" ||
+          !["42P01", "PGRST205"].includes(details?.code)
+        )
           return adminRpcError(readingResponse);
       }
       const readingEdits = readingResponse.ok
@@ -349,9 +370,34 @@ export async function handleCampus(request: Request, env: unknown): Promise<Resp
       const byBlock = new Map(
         readingEdits.map((edit) => [`${edit.unit_id}:${edit.block_index}`, edit.body]),
       );
-      const activeUnits = course.units.filter(
-        ({ id }) => !byBlock.has(`${id}:${deletedSectionIndex}`),
+      const activeUnits = orderedUnits(
+        course.units.filter(({ id }) => !byBlock.has(`${id}:${deletedSectionIndex}`)),
+        byBlock.get(`${sectionOrderUnit}:${sectionOrderIndex}`),
       );
+      if (mutation?.data?.action === "section-order") {
+        const { source, unitIds } = mutation.data;
+        if (source !== course.sourceSha256) return reply(409, { error: "course-changed" });
+        const visible = activeUnits.filter(({ id }) => !readingView || id !== "anexo-a");
+        const ids = new Set(unitIds);
+        if (
+          ids.size !== unitIds.length ||
+          ids.size !== visible.length ||
+          visible.some(({ id }) => !ids.has(id))
+        )
+          return reply(409, { error: "course-changed" });
+        // Keep sections excluded by this editor in their existing slots.
+        let index = 0;
+        const order = activeUnits.map(({ id }) => (ids.has(id) ? unitIds[index++] : id));
+        const result = await rpc("academy_admin_write_reading", {
+          target_program: programId,
+          target_source: source,
+          target_unit: sectionOrderUnit,
+          target_block: sectionOrderIndex,
+          new_body: JSON.stringify(order),
+          reset_block: false,
+        });
+        return result.ok ? reply(200, { ok: true }) : adminRpcError(result);
+      }
       if (readingView) {
         const units = activeUnits
           .filter(({ id }) => id !== "anexo-a")
@@ -613,14 +659,18 @@ export async function handleCampus(request: Request, env: unknown): Promise<Resp
     }
     return reply(200, {
       ...course,
-      units: units
-        .filter(({ id }) => !deleted.has(id))
-        .map((unit) => ({
-          ...unit,
-          title: titles.get(unit.id) ?? unit.title,
-          readingEdits: readingByUnit.get(unit.id),
-          hiddenReadingBlocks: hiddenByUnit.get(unit.id),
-        })),
+      units: orderedUnits(
+        units.filter(({ id }) => !deleted.has(id)),
+        readingEdits.find(
+          ({ unit_id, block_index }) =>
+            unit_id === sectionOrderUnit && block_index === sectionOrderIndex,
+        )?.body,
+      ).map((unit) => ({
+        ...unit,
+        title: titles.get(unit.id) ?? unit.title,
+        readingEdits: readingByUnit.get(unit.id),
+        hiddenReadingBlocks: hiddenByUnit.get(unit.id),
+      })),
       unlockedLessons,
       questionEdits: edits.filter(
         (edit) => unitIds.has(edit.unit_id) && !deleted.has(edit.unit_id),

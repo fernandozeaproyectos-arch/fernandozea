@@ -4,6 +4,8 @@ import {
   deletedSectionIndex,
   hiddenBlockOffset,
   sectionTitleIndex,
+  sectionOrderIndex,
+  sectionOrderUnit,
 } from "../../src/lib/campus-admin-contracts";
 import { handleCampus } from "../../src/lib/campus.server";
 
@@ -406,6 +408,7 @@ test("reading edits are authorized and returned only for unlocked course units",
   const renamed = { ...reading, block_index: sectionTitleIndex, body: "Nueva introducción" };
   let hidden = false;
   let deleted = false;
+  let order: string | undefined;
   let savedTitle: string | undefined;
   const units = [
     {
@@ -440,6 +443,9 @@ test("reading edits are authorized and returned only for unlocked course units",
       expect(url.searchParams.get("program_id")).toBe(`eq.${program}`);
       return Response.json([
         reading,
+        ...(order
+          ? [{ unit_id: sectionOrderUnit, block_index: sectionOrderIndex, body: order }]
+          : []),
         ...(deleted ? [{ ...reading, block_index: deletedSectionIndex, body: "deleted" }] : []),
         ...(hidden ? [{ ...reading, block_index: hiddenBlockOffset, body: "hidden" }] : []),
         ...(savedTitle ? [{ ...renamed, body: savedTitle }] : []),
@@ -450,7 +456,10 @@ test("reading edits are authorized and returned only for unlocked course units",
     if (url.pathname.endsWith("/academy_admin_write_reading")) {
       writes++;
       const request = JSON.parse(String(init.body));
-      if (request.target_block === sectionTitleIndex) {
+      if (request.target_block === sectionOrderIndex) {
+        expect(request.target_unit).toBe(sectionOrderUnit);
+        order = request.new_body;
+      } else if (request.target_block === sectionTitleIndex) {
         savedTitle = request.reset_block ? undefined : request.new_body;
       } else if (request.target_block === deletedSectionIndex) {
         expect(request.reset_block).toBe(false);
@@ -538,6 +547,31 @@ test("reading edits are authorized and returned only for unlocked course units",
     );
   expect((await handleCampus(adminRequest(renamed), config)).status).toBe(200);
   expect((await (await getCatalog("questions")).json()).units[0].title).toBe(renamed.body);
+
+  const saveOrder = (unitIds: string[], view = "questions") =>
+    handleCampus(
+      new Request(`${origin}/api/campus/admin?view=${view}`, {
+        method: "POST",
+        headers: { origin, "content-type": "application/json", Authorization: `Bearer ${token}` },
+        body: JSON.stringify({ action: "section-order", source: course.sourceSha256, unitIds }),
+      }),
+      config,
+    );
+  expect((await saveOrder(["intro", "intro"])).status).toBe(409);
+  const reversed = ["clase-12", "intro"];
+  expect((await saveOrder(reversed, "reading")).status).toBe(200);
+  for (const view of ["questions", "reading"]) {
+    expect(
+      (await (await getCatalog(view)).json()).units.map(({ id }: { id: string }) => id),
+    ).toEqual(reversed);
+  }
+  const preview = await handleCampus(
+    new Request(`${origin}/api/campus/course?view=student-preview`, {
+      headers: { Authorization: `Bearer ${token}` },
+    }),
+    config,
+  );
+  expect((await preview.json()).units.map(({ id }: { id: string }) => id)).toEqual(reversed);
 
   const deletion = { ...reading, block_index: deletedSectionIndex };
   expect(

@@ -345,37 +345,32 @@ export function CourseReader({
               </div>
             )}
 
-            {(["introduction", "session", "annex"] as const).map((kind) => (
-              <section key={kind} className="mb-6">
-                <h2 className="px-2 pb-2 text-xs font-medium uppercase tracking-normal text-muted-foreground">
-                  {kind === "introduction"
-                    ? "Introducción y fichas"
-                    : kind === "session"
-                      ? "Clases"
-                      : "Anexos"}
-                </h2>
-                <ul className="space-y-1">
-                  {course.units.map(
-                    (item, index) =>
-                      item.kind === kind && (
-                        <li key={item.id}>
-                          <Button
-                            variant={selected === index ? "secondary" : "ghost"}
-                            aria-current={selected === index ? "step" : undefined}
-                            onClick={() => {
-                              setShowIndex(false);
-                              choose(index);
-                            }}
-                            className={`h-auto min-h-10 w-full justify-start whitespace-normal px-3 py-2 text-left text-sm leading-relaxed ${selected === index ? "border border-border bg-accent text-foreground" : "text-muted-foreground"}`}
-                          >
-                            {item.title}
-                          </Button>
-                        </li>
-                      ),
+            <ul className="space-y-1">
+              {course.units.map((item, index) => (
+                <li key={item.id}>
+                  {course.units[index - 1]?.kind !== item.kind && (
+                    <p className="px-2 pb-2 pt-4 text-xs font-medium uppercase text-muted-foreground">
+                      {item.kind === "introduction"
+                        ? "Introducción y fichas"
+                        : item.kind === "session"
+                          ? "Clases"
+                          : "Anexos"}
+                    </p>
                   )}
-                </ul>
-              </section>
-            ))}
+                  <Button
+                    variant={selected === index ? "secondary" : "ghost"}
+                    aria-current={selected === index ? "step" : undefined}
+                    onClick={() => {
+                      setShowIndex(false);
+                      choose(index);
+                    }}
+                    className={`h-auto min-h-10 w-full justify-start whitespace-normal px-3 py-2 text-left text-sm leading-relaxed ${selected === index ? "border border-border bg-accent text-foreground" : "text-muted-foreground"}`}
+                  >
+                    {item.title}
+                  </Button>
+                </li>
+              ))}
+            </ul>
           </nav>
         )}
         <main className="min-w-0 px-4 py-6 sm:px-8 lg:py-10">
