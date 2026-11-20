@@ -12,7 +12,6 @@ import {
 import { PageShell, SectionLabel } from "@/components/site/PageShell";
 import { WhatsAppButton } from "@/components/site/WhatsAppButton";
 import { Button } from "@/components/ui/button";
-import portrait from "@/assets/fz-hero-portrait-bw.jpg.asset.json";
 
 const COURSE_NAME = "Curso de comunicación, oratoria y hablar en público";
 const TITLE = "Academia Fernando Zea | Método de Oratoria y Comunicación";
@@ -318,12 +317,12 @@ function Academia() {
         className="relative isolate overflow-hidden border-b border-border"
       >
         <img
-          src={portrait.url}
+          src="/academia-retrato-fernando-zea.webp"
           alt="Fernando Zea"
-          width={1024}
-          height={1536}
+          width={1122}
+          height={1402}
           fetchPriority="high"
-          className="absolute inset-0 -z-20 h-full w-full object-cover object-top opacity-40 lg:object-contain lg:object-right lg:opacity-70"
+          className="absolute inset-0 -z-20 h-full w-full object-cover object-top opacity-40 lg:object-contain lg:object-right lg:opacity-70 lg:[mask-image:linear-gradient(to_right,transparent_52%,black_70%)]"
         />
         <div className="absolute inset-0 -z-10 bg-background/55 lg:bg-background/35" />
         <div data-motion-atmosphere aria-hidden="true" />
