@@ -142,13 +142,6 @@ export function CourseReader({
   }
 
   const heading = useRef<HTMLHeadingElement>(null);
-  const questionGroups = useMemo(
-    () =>
-      slidesByUnit.map((entries) =>
-        entries.flatMap(({ field }, position) => (field ? [{ position, label: field.label }] : [])),
-      ),
-    [slidesByUnit],
-  );
   const assessmentIndex = course.units.findIndex(({ id }) => id === startingAssessmentUnit);
   const comparisonSlide =
     slidesByUnit[assessmentIndex]?.findIndex(
@@ -172,7 +165,10 @@ export function CourseReader({
   const activeValue = activeField ? answers[activeField.key]?.trim() : undefined;
   const hasAnswer =
     activeValue && (!activeField?.options || activeField.options.includes(activeValue));
-  const questionCount = slides.filter((item) => item.field).length;
+  const questions = slides.flatMap(({ field }, position) =>
+    field ? [{ position, label: field.label }] : [],
+  );
+  const questionCount = questions.length;
   const questionNumber = slides.slice(0, slide + 1).filter((item) => item.field).length;
 
   function focusStage() {
@@ -432,37 +428,30 @@ export function CourseReader({
                 <ArrowLeft aria-hidden="true" />
                 Anterior
               </Button>
-              <select
-                aria-label="Ir a una pregunta"
-                className="col-span-2 row-start-2 w-full min-w-0 rounded-md border border-slate-500 bg-slate-950 px-3 py-2 text-sm text-slate-100 focus-visible:outline-2 focus-visible:outline-sky-300 sm:col-span-1 sm:row-start-1 sm:col-start-2"
-                value={activeField ? `${selected}:${slide}` : ""}
-                disabled={practiceInProgress || !questionGroups.some((group) => group.length)}
-                onChange={(event) => {
-                  const [target, position] = event.currentTarget.value.split(":").map(Number);
-                  if (slidesByUnit[target]?.[position]?.field) choose(target, position);
-                }}
-              >
-                <option value="" disabled>
-                  Ir a una pregunta
-                </option>
-                {questionGroups.map(
-                  (group, unitIndex) =>
-                    group.length > 0 && (
-                      <optgroup
-                        key={course.units[unitIndex].id}
-                        label={course.units[unitIndex].title}
-                      >
-                        {group.map(({ position, label }, number) => (
-                          <option key={position} value={`${unitIndex}:${position}`}>
-                            {number + 1}. {label}
-                          </option>
-                        ))}
-                      </optgroup>
-                    ),
-                )}
-              </select>
+              {questionCount > 0 && (
+                <select
+                  aria-label="Ir a una pregunta"
+                  className="col-span-2 row-start-2 w-full min-w-0 rounded-md border border-slate-500 bg-slate-950 px-3 py-2 text-sm text-slate-100 focus-visible:outline-2 focus-visible:outline-sky-300 sm:col-span-1 sm:row-start-1 sm:col-start-2"
+                  value={activeField ? String(slide) : ""}
+                  disabled={practiceInProgress}
+                  onChange={(event) => {
+                    if (!event.currentTarget.value) return;
+                    const position = Number(event.currentTarget.value);
+                    if (slides[position]?.field) choose(selected, position);
+                  }}
+                >
+                  <option value="" disabled>
+                    Ir a una pregunta
+                  </option>
+                  {questions.map(({ position, label }, number) => (
+                    <option key={position} value={position}>
+                      {number + 1}. {label}
+                    </option>
+                  ))}
+                </select>
+              )}
               <Button
-                className="justify-self-end bg-sky-300 text-slate-950 hover:bg-sky-200"
+                className="col-start-2 row-start-1 justify-self-end bg-sky-300 text-slate-950 hover:bg-sky-200 sm:col-start-3"
                 disabled={
                   practiceInProgress ||
                   (selected === course.units.length - 1 && slide === slideCount - 1)
