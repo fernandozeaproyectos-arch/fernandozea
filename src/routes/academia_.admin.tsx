@@ -750,6 +750,38 @@ function ReadingEditor() {
     }
   }
 
+  async function setBlockHidden(
+    block: NonNullable<typeof unit>["blocks"][number],
+    hidden: boolean,
+  ) {
+    if (!data || !unit || busy || editing) return;
+    if (
+      hidden &&
+      !window.confirm(
+        "¿Eliminar este contenido de las diapositivas? Podrás restaurarlo desde este panel.",
+      )
+    )
+      return;
+    setBusy(true);
+    setFailure("");
+    setNotice("");
+    try {
+      await adminRequest("reading", undefined, {
+        action: "reading",
+        source: data.source,
+        edit: { unit_id: unit.id, block_index: block.index, body: "hidden" },
+        reset: false,
+        hidden,
+      });
+      setNotice(hidden ? "Contenido eliminado de las diapositivas." : "Contenido restaurado.");
+      refresh();
+    } catch (reason) {
+      setFailure(reason instanceof Error ? reason.message : "No se pudo actualizar el contenido.");
+    } finally {
+      setBusy(false);
+    }
+  }
+
   return (
     <section className="space-y-5" aria-labelledby="reading-heading">
       <h2 id="reading-heading" className="font-display text-2xl">
@@ -760,6 +792,7 @@ function ReadingEditor() {
         ejercicios se editan en Preguntas.
       </p>
       {notice && <p role="status">{notice}</p>}
+      {failure && !editing && <p role="alert">{failure}</p>}
       {error && (
         <div className="space-y-2">
           <p role="alert">{error}</p>
@@ -777,7 +810,7 @@ function ReadingEditor() {
             <select
               id="reading-unit"
               value={unit.id}
-              disabled={!!editing}
+              disabled={busy || !!editing}
               onChange={(event) => setSelected(event.currentTarget.value)}
               className="block max-w-full rounded-md border border-input bg-background p-2"
             >
@@ -915,27 +948,58 @@ function ReadingEditor() {
                             Título en la navegación
                           </span>
                         )}
+                        {block.hidden && (
+                          <span className="mb-1 block text-xs text-muted-foreground">
+                            Eliminado de las diapositivas
+                          </span>
+                        )}
                         {sectionTitle || block.edited === undefined ? (
                           current
                         ) : (
                           <ReadingText text={current} />
                         )}
                       </p>
-                      <Button
-                        variant="outline"
-                        size="sm"
-                        disabled={!!editing}
-                        onClick={() => {
-                          setNotice("");
-                          setEditing({ index: block.index, body: current });
-                        }}
-                      >
-                        {sectionTitle
-                          ? "Editar título de sección"
-                          : heading
-                            ? "Editar título"
-                            : "Editar texto"}
-                      </Button>
+                      <div className="flex shrink-0 flex-wrap gap-2">
+                        {block.hidden ? (
+                          <Button
+                            variant="outline"
+                            size="sm"
+                            disabled={busy || !!editing}
+                            onClick={() => void setBlockHidden(block, false)}
+                          >
+                            Restaurar contenido
+                          </Button>
+                        ) : (
+                          <>
+                            <Button
+                              variant="outline"
+                              size="sm"
+                              disabled={busy || !!editing}
+                              onClick={() => {
+                                setNotice("");
+                                setFailure("");
+                                setEditing({ index: block.index, body: current });
+                              }}
+                            >
+                              {sectionTitle
+                                ? "Editar título de sección"
+                                : heading
+                                  ? "Editar título"
+                                  : "Editar texto"}
+                            </Button>
+                            {!sectionTitle && (
+                              <Button
+                                variant="outline"
+                                size="sm"
+                                disabled={busy || !!editing}
+                                onClick={() => void setBlockHidden(block, true)}
+                              >
+                                {heading ? "Eliminar título" : "Eliminar texto"}
+                              </Button>
+                            )}
+                          </>
+                        )}
+                      </div>
                     </div>
                   )}
                 </div>

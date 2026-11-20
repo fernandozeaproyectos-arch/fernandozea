@@ -7,6 +7,7 @@ export type CourseUnit = {
   title: string;
   sourcePages: number[];
   blocks: ReadingBlock[];
+  hiddenReadingBlocks?: number[];
   readingEdits?: Record<number, string>;
   sessionNumber?: number;
 };

@@ -5,6 +5,7 @@ import {
   adminMutationSchema,
   questionEditSchema,
   readingEditSchema,
+  hiddenBlockOffset,
   sectionTitleIndex,
   sectionTitleMaxLength,
 } from "./campus-admin-contracts";
@@ -348,12 +349,14 @@ export async function handleCampus(request: Request, env: unknown): Promise<Resp
             ],
           }));
         if (mutation?.data?.action === "reading") {
-          const { source, edit, reset } = mutation.data;
+          const { source, edit, reset, hidden } = mutation.data;
           if (source !== course.sourceSha256) return reply(409, { error: "course-changed" });
           const unit = units.find(({ id }) => id === edit.unit_id);
           if (!unit?.blocks.some(({ index }) => index === edit.block_index))
             return reply(400, { error: "reading" });
 
+          if (hidden !== undefined && edit.block_index === sectionTitleIndex)
+            return reply(400, { error: "reading" });
           if (
             !reset &&
             edit.block_index === sectionTitleIndex &&
@@ -365,9 +368,10 @@ export async function handleCampus(request: Request, env: unknown): Promise<Resp
             target_program: programId,
             target_source: source,
             target_unit: edit.unit_id,
-            target_block: edit.block_index,
-            new_body: edit.body,
-            reset_block: reset,
+            target_block:
+              hidden === undefined ? edit.block_index : hiddenBlockOffset + edit.block_index,
+            new_body: hidden === undefined ? edit.body : "hidden",
+            reset_block: hidden === undefined ? reset : !hidden,
           });
           return result.ok ? reply(200, { ok: true }) : adminRpcError(result);
         }
@@ -386,6 +390,7 @@ export async function handleCampus(request: Request, env: unknown): Promise<Resp
             blocks: unit.blocks.map((block) => ({
               ...block,
               edited: byBlock.get(`${unit.id}:${block.index}`),
+              hidden: byBlock.has(`${unit.id}:${hiddenBlockOffset + block.index}`),
             })),
           })),
         });
@@ -559,11 +564,18 @@ export async function handleCampus(request: Request, env: unknown): Promise<Resp
       ? z.array(readingEditSchema).parse(await readingResponse.json())
       : [];
     const titles = new Map<string, string>();
+    const hiddenByUnit = new Map<string, number[]>();
     const readingByUnit = new Map<string, Record<number, string>>();
     for (const edit of readingEdits) {
       if (!unitIds.has(edit.unit_id)) continue;
       if (edit.block_index === sectionTitleIndex) {
         titles.set(edit.unit_id, edit.body);
+        continue;
+      }
+      if (edit.block_index >= hiddenBlockOffset) {
+        const hidden = hiddenByUnit.get(edit.unit_id) ?? [];
+        hidden.push(edit.block_index - hiddenBlockOffset);
+        hiddenByUnit.set(edit.unit_id, hidden);
         continue;
       }
       const blocks = readingByUnit.get(edit.unit_id) ?? {};
@@ -576,6 +588,7 @@ export async function handleCampus(request: Request, env: unknown): Promise<Resp
         ...unit,
         title: titles.get(unit.id) ?? unit.title,
         readingEdits: readingByUnit.get(unit.id),
+        hiddenReadingBlocks: hiddenByUnit.get(unit.id),
       })),
       unlockedLessons,
       questionEdits: edits.filter((edit) => unitIds.has(edit.unit_id)),

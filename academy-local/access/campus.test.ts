@@ -1,5 +1,6 @@
 import { afterEach, expect, mock, test } from "bun:test";
-import { sectionTitleIndex } from "../../src/lib/campus-admin-contracts";
+import { courseSlides } from "../../src/components/campus/course-fields";
+import { hiddenBlockOffset, sectionTitleIndex } from "../../src/lib/campus-admin-contracts";
 import { handleCampus } from "../../src/lib/campus.server";
 
 const origin = "https://academy.example.test";
@@ -399,6 +400,7 @@ test("reading edits are authorized and returned only for unlocked course units",
   let admin = false;
   const reading = { unit_id: "intro", block_index: 0, body: "Texto actualizado" };
   const renamed = { ...reading, block_index: sectionTitleIndex, body: "Nueva introducción" };
+  let hidden = false;
   let savedTitle: string | undefined;
   const units = [
     {
@@ -433,6 +435,7 @@ test("reading edits are authorized and returned only for unlocked course units",
       expect(url.searchParams.get("program_id")).toBe(`eq.${program}`);
       return Response.json([
         reading,
+        ...(hidden ? [{ ...reading, block_index: hiddenBlockOffset, body: "hidden" }] : []),
         ...(savedTitle ? [{ ...renamed, body: savedTitle }] : []),
         { ...renamed, unit_id: "clase-12" },
         { ...reading, unit_id: "clase-12", body: "Texto restringido" },
@@ -443,6 +446,8 @@ test("reading edits are authorized and returned only for unlocked course units",
       const request = JSON.parse(String(init.body));
       if (request.target_block === sectionTitleIndex) {
         savedTitle = request.reset_block ? undefined : request.new_body;
+      } else if (request.target_block === hiddenBlockOffset) {
+        hidden = !request.reset_block;
       } else {
         expect(request).toMatchObject({ target_block: 0, new_body: reading.body });
       }
@@ -450,11 +455,16 @@ test("reading edits are authorized and returned only for unlocked course units",
     }
     return Response.json({ ...course, units });
   }) as unknown as typeof fetch;
-  const adminRequest = (edit = reading, source = course.sourceSha256, reset = false) =>
+  const adminRequest = (
+    edit = reading,
+    source = course.sourceSha256,
+    reset = false,
+    hide?: boolean,
+  ) =>
     new Request(`${origin}/api/campus/admin?view=reading`, {
       method: "POST",
       headers: { origin, "content-type": "application/json", Authorization: `Bearer ${token}` },
-      body: JSON.stringify({ action: "reading", source, edit, reset }),
+      body: JSON.stringify({ action: "reading", source, edit, reset, hidden: hide }),
     });
 
   expect((await handleCampus(adminRequest(), config)).status).toBe(403);
@@ -491,6 +501,23 @@ test("reading edits are authorized and returned only for unlocked course units",
   expect(
     (await handleCampus(adminRequest(renamed, course.sourceSha256, true), config)).status,
   ).toBe(200);
+  expect(
+    (await handleCampus(adminRequest(renamed, course.sourceSha256, false, true), config)).status,
+  ).toBe(400);
+  expect(
+    (await handleCampus(adminRequest(reading, course.sourceSha256, false, true), config)).status,
+  ).toBe(200);
+  const afterDelete = await handleCampus(sessionRequest(), config);
+  const [hiddenUnit] = (await afterDelete.json()).units;
+  expect(hiddenUnit.hiddenReadingBlocks).toEqual([0]);
+  expect(courseSlides(hiddenUnit)).toEqual(courseSlides(hiddenUnit).filter((slide) => slide.field));
+  expect(courseSlides(hiddenUnit)[0].field?.key).toBe("intro:1");
+  expect(
+    (await handleCampus(adminRequest(reading, course.sourceSha256, false, false), config)).status,
+  ).toBe(200);
   const restored = await handleCampus(sessionRequest(), config);
-  expect((await restored.json()).units[0].title).toBe(units[0].title);
+  const [restoredUnit] = (await restored.json()).units;
+  expect(restoredUnit.title).toBe(units[0].title);
+  expect(restoredUnit.readingEdits).toEqual({ 0: reading.body });
+  expect(courseSlides(restoredUnit)[0].blocks).toEqual([0]);
 });

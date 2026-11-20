@@ -150,6 +150,7 @@ export function courseSlides(unit: CourseUnit, edits: QuestionEdit[] = []): Cour
     edits.filter((edit) => edit.unit_id === unit.id).map((edit) => [edit.field_key, edit]),
   );
   let reading: number[] = [];
+  const hidden = new Set(unit.hiddenReadingBlocks);
   function flushReading() {
     if (!reading.length) return;
     slides.push({ blocks: reading });
@@ -184,6 +185,7 @@ export function courseSlides(unit: CourseUnit, edits: QuestionEdit[] = []): Cour
     ) {
       continue;
     }
+    if (hidden.has(index)) continue;
     if (reading.length >= 3 || block.kind === "heading") flushReading();
     reading.push(index);
   }
