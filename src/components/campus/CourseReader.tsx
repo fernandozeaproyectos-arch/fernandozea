@@ -1,7 +1,7 @@
 import { ParticipantProfile } from "./ParticipantProfile";
 import { readParticipantProfile } from "@/lib/academy-profile";
 import { Link } from "@tanstack/react-router";
-import { useAnswers } from "./Stage";
+import { useAcademyAnswers } from "@/hooks/use-academy-answers";
 import { ManualReader } from "./ManualReader";
 import { practiceRequest } from "@/lib/campus-practice-client";
 import type { PracticeAttempt } from "@/lib/campus-practice";
@@ -34,22 +34,32 @@ export function CourseReader({
 }) {
   const [selected, setSelected] = useState(0);
   const storageKey = `campus-respuestas:${accountId}:${course.sourceSha256}`;
-  const { answers: savedAnswers, saveAnswer, saving } = useAnswers(accountId, !preview);
-  const [drafts, setAnswers] = useState<Record<string, string>>(() => {
-    if (preview) return {};
-    try {
-      const saved: unknown = JSON.parse(sessionStorage.getItem(storageKey) ?? "{}");
-      if (!saved || typeof saved !== "object" || Array.isArray(saved)) return {};
-      return Object.fromEntries(
-        Object.entries(saved).filter(
-          (entry): entry is [string, string] => typeof entry[1] === "string",
-        ),
-      );
-    } catch {
-      return {};
-    }
-  });
-  const [storageFailed, setStorageFailed] = useState(false);
+  const version = `${course.sourceSha256.slice(0, 16)}:`;
+  const slidesByUnit = useMemo(
+    () => course.units.map((item) => courseSlides(item, course.questionEdits)),
+    [course.units, course.questionEdits],
+  );
+  const legacyKeys = useMemo(() => {
+    const keys = new Map<string, string>();
+    course.units.forEach((unit, index) => {
+      for (const { field } of slidesByUnit[index]) {
+        if (!field) continue;
+        const key = field.key.startsWith(`${unit.id}:`)
+          ? field.key.slice(unit.id.length + 1)
+          : field.key;
+        keys.set(field.key, `${unit.id}:${version}${key}`);
+      }
+    });
+    return keys;
+  }, [course.units, slidesByUnit, version]);
+  const {
+    answers: savedAnswers,
+    saveAnswer,
+    saving,
+    storageFailed,
+    retry,
+  } = useAcademyAnswers(accountId, !preview, storageKey, legacyKeys);
+  const [drafts, setAnswers] = useState<Record<string, string>>({});
   const [showIndex, setShowIndex] = useState(false);
   const [showProfile, setShowProfile] = useState(false);
   const [savedProfileName, setSavedProfileName] = useState<string>();
@@ -78,7 +88,6 @@ export function CourseReader({
   const [slide, setSlide] = useState(0);
   const originalManual =
     course.sourceSha256 === "c683b51a4c9fd9657af67757e836b507606817ecafbb27e52008ed081e1774e2";
-  const version = `${course.sourceSha256.slice(0, 16)}:`;
   const restored = Object.fromEntries(
     Object.entries(savedAnswers).flatMap(([key, value]) => {
       const boundary = key.indexOf(":");
@@ -107,33 +116,15 @@ export function CourseReader({
     participantName;
 
   function answer(unitId: string, key: string, value: string) {
-    const next = { ...drafts, [key]: value };
-    setAnswers(next);
-    if (preview) return;
+    if (preview) {
+      setAnswers((current) => ({ ...current, [key]: value }));
+      return;
+    }
     const field = key.startsWith(`${unitId}:`) ? key.slice(unitId.length + 1) : key;
     saveAnswer(unitId, `${version}${field}`, value);
-    try {
-      sessionStorage.setItem(storageKey, JSON.stringify(next));
-      setStorageFailed(false);
-    } catch {
-      setStorageFailed(true);
-    }
   }
 
-  function endSession() {
-    try {
-      if (!preview) sessionStorage.removeItem(storageKey);
-    } catch {
-      // Storage can be disabled in the browser.
-    } finally {
-      onLogout?.();
-    }
-  }
   const heading = useRef<HTMLHeadingElement>(null);
-  const slidesByUnit = useMemo(
-    () => course.units.map((item) => courseSlides(item, course.questionEdits)),
-    [course.units, course.questionEdits],
-  );
   const questionGroups = useMemo(
     () =>
       slidesByUnit.map((entries) =>
@@ -239,7 +230,7 @@ export function CourseReader({
             <Button
               variant="outline"
               disabled={practiceInProgress || saving === "saving"}
-              onClick={endSession}
+              onClick={onLogout}
             >
               Cerrar sesión
             </Button>
@@ -248,6 +239,18 @@ export function CourseReader({
       </header>
       {showProfile && (
         <ParticipantProfile accountId={accountId} preview={preview} onSaved={setSavedProfileName} />
+      )}
+      {!preview && saving === "error" && (
+        <div className="mx-auto flex max-w-6xl flex-wrap items-center gap-3 px-4 py-3 sm:px-8">
+          <p role="alert" className="text-sm text-amber-200">
+            {storageFailed
+              ? "No se pudo sincronizar. Mantén esta página abierta y vuelve a intentar antes de salir."
+              : "No se pudo sincronizar con tu cuenta. Las respuestas pendientes siguen en este navegador."}
+          </p>
+          <Button variant="outline" size="sm" onClick={retry}>
+            Reintentar guardado
+          </Button>
+        </div>
       )}
       {studentManual && (
         <div className="mx-auto max-w-6xl px-4 py-5 sm:px-8">
@@ -493,7 +496,7 @@ export function CourseReader({
               {activeField && (
                 <p
                   className="mb-4 text-xs text-slate-300"
-                  role={saving === "error" || storageFailed ? "alert" : "status"}
+                  role={saving === "error" ? "alert" : "status"}
                 >
                   {preview
                     ? "Respuesta de prueba · solo en esta vista."
@@ -504,7 +507,7 @@ export function CourseReader({
                         : saving === "error"
                           ? storageFailed
                             ? "No se pudo guardar la respuesta."
-                            : "La respuesta quedó como borrador en esta pestaña."
+                            : "La respuesta sigue pendiente en este navegador."
                           : "Las respuestas se guardan en tu cuenta."}
                 </p>
               )}

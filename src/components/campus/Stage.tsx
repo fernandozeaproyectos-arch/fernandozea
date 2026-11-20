@@ -1,75 +1,11 @@
-import { useCallback, useEffect, useRef, useState, type RefObject } from "react";
+import { useEffect, useRef, useState, type RefObject } from "react";
 import { ArrowLeft, ArrowRight, Check, Maximize2, Minimize2 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Textarea } from "@/components/ui/textarea";
-import { supabase } from "@/integrations/supabase/client";
 import type { CourseUnit } from "./types";
-import { firstName, toItems, toSlides, type SlideItem } from "./worksheet";
+import { toItems, toSlides, type SlideItem } from "./worksheet";
 
 type Answers = Record<string, string>;
-const PREFERRED = "intro-2:b2"; // "¿Cómo te gusta que te llamen?"
-
-// Loads and saves the signed-in participant's own answers; RLS limits rows to that account.
-export function useAnswers(accountId?: string, enabled = true) {
-  const [answers, setAnswers] = useState<Answers>({});
-  const [profileName, setProfileName] = useState("");
-  const [saving, setSaving] = useState<"idle" | "saving" | "saved" | "error">("idle");
-  const [userId, setUserId] = useState<string | null>(accountId ?? null);
-  const timers = useRef<Record<string, ReturnType<typeof setTimeout>>>({});
-
-  useEffect(() => {
-    if (!enabled) return;
-    let active = true;
-    void (async () => {
-      const { data } = await supabase.auth.getUser();
-      const id = data.user?.id;
-      if (!id || !active || (accountId && id !== accountId)) return;
-      setUserId(id);
-      const [{ data: profile }, { data: rows }] = await Promise.all([
-        supabase
-          .from("academy_profiles")
-          .select("full_name, preferred_name")
-          .eq("user_id", id)
-          .maybeSingle(),
-        supabase.from("academy_answers").select("unit_id, field_key, value").eq("user_id", id),
-      ]);
-      if (!active) return;
-      setProfileName(firstName(profile?.preferred_name || profile?.full_name));
-      setAnswers((current) => ({
-        ...Object.fromEntries((rows ?? []).map((r) => [`${r.unit_id}:${r.field_key}`, r.value])),
-        ...current,
-      }));
-    })();
-    return () => {
-      active = false;
-    };
-  }, [accountId, enabled]);
-
-  const saveAnswer = useCallback(
-    (unitId: string, key: string, value: string) => {
-      const id = `${unitId}:${key}`;
-      setAnswers((current) => ({ ...current, [id]: value }));
-      if (!enabled || !userId) return;
-      clearTimeout(timers.current[id]);
-      setSaving("saving");
-      timers.current[id] = setTimeout(async () => {
-        const { error } = await supabase.from("academy_answers").upsert({
-          user_id: userId,
-          unit_id: unitId,
-          field_key: key,
-          value: value.slice(0, 5000),
-          updated_at: new Date().toISOString(),
-        });
-        setSaving(error ? "error" : "saved");
-      }, 700);
-    },
-    [enabled, userId],
-  );
-
-  const name = firstName(answers[PREFERRED]) || profileName;
-  return { name, answers, saveAnswer, saving };
-}
-
 export function Stage({
   unit,
   name,
