@@ -9,6 +9,7 @@ export type CourseUnit = {
   blocks: ReadingBlock[];
   hiddenReadingBlocks?: number[];
   readingEdits?: Record<number, string>;
+  answerSource?: { unitId: string; offset: number };
   sessionNumber?: number;
 };
 export type Course = {

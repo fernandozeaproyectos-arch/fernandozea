@@ -11,6 +11,7 @@ import {
   sectionOrderIndex,
   sectionOrderUnit,
   sectionTitleMaxLength,
+  type QuestionEdit,
 } from "./campus-admin-contracts";
 import { z } from "zod";
 import {
@@ -38,8 +39,15 @@ const independentSections: Record<string, { id: string; title: string }[]> = {
   "intro-6": [{ id: "intro-6-contexto", title: "La comunicación cambia con el contexto" }],
 };
 
-function splitIntroductionSections(units: z.infer<typeof courseSchema>["units"]) {
-  return units.flatMap((unit) => {
+type ProjectedUnit = z.infer<typeof courseSchema>["units"][number] & {
+  sourceUnitId: string;
+  blockOffset: number;
+  continuationStart?: number;
+  answerSource?: { unitId: string; offset: number };
+};
+
+function splitIntroductionSections(units: z.infer<typeof courseSchema>["units"]): ProjectedUnit[] {
+  const sections = units.flatMap((unit) => {
     const original = { ...unit, sourceUnitId: unit.id, blockOffset: 0 };
     const sections = independentSections[unit.id];
     if (!sections || unit.kind !== "introduction") return [original];
@@ -57,15 +65,82 @@ function splitIntroductionSections(units: z.infer<typeof courseSchema>["units"])
       })),
     ];
   });
+  const context = sections.find(({ id }) => id === "intro-6-contexto");
+  const continuation = sections.find(({ id }) => id === "intro-7");
+  if (
+    !context ||
+    !continuation ||
+    !continuation.blocks[6]?.text.startsWith("Antes de comunicar") ||
+    continuation.blocks[7]?.text !== "Mi diagnóstico de comunicación"
+  )
+    return sections;
+
+  const contextEnd = context.blocks.length;
+  const diagnosis = continuation.blocks
+    .slice(7, 13)
+    .map((block, index) =>
+      index === 5
+        ? { ...block, text: "Cuando hablo, quiero que los demás me recuerden como…" }
+        : block,
+    );
+  return sections.flatMap<ProjectedUnit>((unit) => {
+    if (unit === context)
+      return [
+        {
+          ...unit,
+          blocks: [
+            ...unit.blocks,
+            { kind: "paragraph" as const, text: continuation.title },
+            ...continuation.blocks.slice(0, 6),
+          ],
+          continuationStart: contextEnd,
+        },
+      ];
+    if (unit !== continuation) return [unit];
+    return [
+      {
+        ...unit,
+        title: "Actividad: prepara tu discurso",
+        blocks: unit.blocks.slice(6, 7),
+        blockOffset: 6,
+        answerSource: { unitId: unit.id, offset: 6 },
+      },
+      {
+        ...unit,
+        id: "intro-7-diagnostico",
+        title: "Mi diagnóstico de comunicación",
+        blocks: diagnosis,
+        blockOffset: 7,
+        answerSource: { unitId: unit.id, offset: 7 },
+      },
+    ];
+  });
 }
 
 function readingBlockLocation(
-  unit: { id: string; sourceUnitId: string; blockOffset: number },
+  unit: Pick<ProjectedUnit, "id" | "sourceUnitId" | "blockOffset" | "continuationStart">,
   index: number,
 ) {
+  if (
+    unit.continuationStart !== undefined &&
+    index >= unit.continuationStart &&
+    index < hiddenBlockOffset
+  ) {
+    return index === unit.continuationStart
+      ? { id: unit.id, index }
+      : { id: "intro-7", index: index - unit.continuationStart - 1 };
+  }
   return index >= hiddenBlockOffset
     ? { id: unit.id, index }
     : { id: unit.sourceUnitId, index: unit.blockOffset + index };
+}
+
+function projectedQuestionEdits(edits: QuestionEdit[]): QuestionEdit[] {
+  return edits.map((edit) =>
+    edit.unit_id === "intro-7" && /^intro-7:(9|10|11|12)$/.test(edit.field_key)
+      ? { ...edit, unit_id: "intro-7-diagnostico" }
+      : edit,
+  );
 }
 
 function orderedUnits<T extends { id: string }>(units: T[], storedOrder?: string): T[] {
@@ -86,6 +161,9 @@ function orderedUnits<T extends { id: string }>(units: T[], storedOrder?: string
       if (!ranks.has(id)) ranks.set(id, parentRank + (index + 1) / (sections.length + 1));
     });
   }
+  const activityRank = ranks.get("intro-7");
+  if (activityRank !== undefined && !ranks.has("intro-7-diagnostico"))
+    ranks.set("intro-7-diagnostico", activityRank + 0.5);
   return [...units].sort(
     (a, b) => (ranks.get(a.id) ?? order.length) - (ranks.get(b.id) ?? order.length),
   );
@@ -454,6 +532,7 @@ export async function handleCampus(request: Request, env: unknown): Promise<Resp
             title: unit.title,
             blockOffset: unit.blockOffset,
             sourceUnitId: unit.sourceUnitId,
+            continuationStart: unit.continuationStart,
             blocks: [
               { index: sectionTitleIndex, kind: "heading", original: unit.title },
               ...courseSlides(unit).flatMap(({ blocks }) =>
@@ -493,6 +572,7 @@ export async function handleCampus(request: Request, env: unknown): Promise<Resp
               id: edit.unit_id,
               sourceUnitId: unit?.sourceUnitId ?? edit.unit_id,
               blockOffset: unit?.blockOffset ?? 0,
+              continuationStart: unit?.continuationStart,
             },
             edit.block_index,
           );
@@ -557,7 +637,8 @@ export async function handleCampus(request: Request, env: unknown): Promise<Resp
         const result = await rpc("academy_admin_write_question", {
           target_program: programId,
           target_source: source,
-          target_unit: question.unit_id,
+          target_unit:
+            question.unit_id === "intro-7-diagnostico" && !custom ? "intro-7" : question.unit_id,
           target_key: question.field_key,
           question_label: question.label,
           question_type: question.response_type,
@@ -569,7 +650,7 @@ export async function handleCampus(request: Request, env: unknown): Promise<Resp
       return reply(200, {
         source: course.sourceSha256,
         units: catalog,
-        edits: (await readEdits(course.sourceSha256)).filter((edit) =>
+        edits: projectedQuestionEdits(await readEdits(course.sourceSha256)).filter((edit) =>
           catalog.some(({ id }) => id === edit.unit_id),
         ),
       });
@@ -712,11 +793,14 @@ export async function handleCampus(request: Request, env: unknown): Promise<Resp
           ({ unit_id, block_index }) =>
             unit_id === sectionOrderUnit && block_index === sectionOrderIndex,
         )?.body,
-      ).map(({ blockOffset, sourceUnitId, ...unit }) => {
+      ).map(({ blockOffset, sourceUnitId, continuationStart, ...unit }) => {
         const overrides: Record<number, string> = {};
         const hidden: number[] = [];
         for (const index of unit.blocks.keys()) {
-          const location = readingBlockLocation({ id: unit.id, sourceUnitId, blockOffset }, index);
+          const location = readingBlockLocation(
+            { id: unit.id, sourceUnitId, blockOffset, continuationStart },
+            index,
+          );
           const body = byBlock.get(`${location.id}:${location.index}`);
           if (body !== undefined) overrides[index] = body;
           if (byBlock.has(`${location.id}:${hiddenBlockOffset + location.index}`))
@@ -730,7 +814,7 @@ export async function handleCampus(request: Request, env: unknown): Promise<Resp
         };
       }),
       unlockedLessons,
-      questionEdits: edits.filter(
+      questionEdits: projectedQuestionEdits(edits).filter(
         (edit) => unitIds.has(edit.unit_id) && !deleted.has(edit.unit_id),
       ),
     });

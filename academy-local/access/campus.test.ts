@@ -1,3 +1,4 @@
+import manual from "../course/manual.json";
 import { afterEach, expect, mock, test } from "bun:test";
 import { courseSlides } from "../../src/components/campus/course-fields";
 import {
@@ -682,4 +683,52 @@ test("introductory sections are separate in both catalogs and keep existing read
     config,
   );
   expect(update.status).toBe(200);
+});
+
+test("the context, speech activity and diagnosis precede class one and retain answer keys", async () => {
+  globalThis.fetch = mock(async (input: string) => {
+    const path = new URL(input).pathname;
+    if (path.endsWith("/academy_is_admin")) return Response.json(true);
+    if (path.endsWith("/academy_read_question_edits")) return Response.json([]);
+    if (path.endsWith("/academy_reading_edits")) return Response.json([]);
+    return Response.json(manual);
+  }) as unknown as typeof fetch;
+  const response = await handleCampus(
+    new Request(`${origin}/api/campus/course?view=student-preview`, {
+      headers: { Authorization: `Bearer ${token}` },
+    }),
+    config,
+  );
+  expect(response.status).toBe(200);
+  const { units } = await response.json();
+  const first = units.findIndex(({ id }: { id: string }) => id === "intro-6");
+  const [resources, context, activity, diagnosis, firstClass] = units.slice(first, first + 5);
+  expect(resources.blocks.map(({ text }: { text: string }) => text)).not.toContain("Televisión");
+  expect(context.blocks.map(({ text }: { text: string }) => text)).toEqual(
+    expect.arrayContaining([
+      "Televisión",
+      "Atención especial: Cuida expresiones faciales y frases que puedan sacarse de contexto.",
+      "Transmisión en vivo",
+      "Reel grabado",
+    ]),
+  );
+  expect(firstClass.sessionNumber).toBe(1);
+  const fields = (unit: typeof activity) =>
+    courseSlides(unit).flatMap(({ field }) => (field ? [field] : []));
+  expect(fields(activity).map(({ key }) => key)).toEqual([
+    "intro-7:6",
+    "intro-7:6:q2",
+    "intro-7:6:q3",
+    "intro-7:6:q4",
+    "intro-7:6:q5",
+  ]);
+  expect(fields(diagnosis).map(({ key }) => key)).toEqual([
+    "intro-7:9",
+    "intro-7:10",
+    "intro-7:11",
+    "intro-7:12",
+  ]);
+  expect(fields(diagnosis).at(-1)?.label).toBe(
+    "Cuando hablo, quiero que los demás me recuerden como…",
+  );
 });

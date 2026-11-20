@@ -389,7 +389,10 @@ function ApplicantResponses({ applicant }: { applicant: Applicant }) {
   const keys = new Map<string, string>();
   if (catalog) {
     for (const question of [...catalog.units.flatMap((unit) => unit.questions), ...catalog.edits]) {
-      const prefix = `${question.unit_id}:`;
+      const prefix =
+        question.unit_id === "intro-7-diagnostico" && question.field_key.startsWith("intro-7:")
+          ? "intro-7:"
+          : `${question.unit_id}:`;
       const field = question.field_key.startsWith(prefix)
         ? question.field_key.slice(prefix.length)
         : question.field_key;

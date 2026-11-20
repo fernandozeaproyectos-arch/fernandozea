@@ -62,10 +62,14 @@ export function CourseReader({
     course.units.forEach((unit, index) => {
       for (const { field } of slidesByUnit[index]) {
         if (!field) continue;
-        const key = field.key.startsWith(`${unit.id}:`)
-          ? field.key.slice(unit.id.length + 1)
+        const storageUnit =
+          unit.answerSource && field.key.startsWith(`${unit.answerSource.unitId}:`)
+            ? unit.answerSource.unitId
+            : unit.id;
+        const key = field.key.startsWith(`${storageUnit}:`)
+          ? field.key.slice(storageUnit.length + 1)
           : field.key;
-        keys.set(field.key, `${unit.id}:${version}${key}`);
+        keys.set(field.key, `${storageUnit}:${version}${key}`);
       }
     });
     return keys;
@@ -495,7 +499,15 @@ export function CourseReader({
                       key={activeField.key}
                       field={activeField}
                       answers={answers}
-                      onAnswer={(key, value) => answer(unit.id, key, value)}
+                      onAnswer={(key, value) =>
+                        answer(
+                          unit.answerSource && key.startsWith(`${unit.answerSource.unitId}:`)
+                            ? unit.answerSource.unitId
+                            : unit.id,
+                          key,
+                          value,
+                        )
+                      }
                     />
                   </>
                 ) : (

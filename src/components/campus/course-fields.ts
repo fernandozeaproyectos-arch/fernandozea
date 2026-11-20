@@ -19,7 +19,9 @@ export function courseFields(unit: CourseUnit, index: number): CourseField[] | n
   const next = unit.blocks[index + 1]?.text ?? "";
   const scale = /^1\s+2\s+3\s+4\s+5\s+6\s+7\s+8\s+9\s+10$/;
   const yesNo = /^Sí\s+No$/;
-  const key = `${unit.id}:${index}`;
+  const key = unit.answerSource
+    ? `${unit.answerSource.unitId}:${unit.answerSource.offset + index}`
+    : `${unit.id}:${index}`;
 
   if (block.kind === "paragraph" && (scale.test(block.text) || yesNo.test(block.text))) {
     return [];
@@ -60,7 +62,7 @@ export function courseFields(unit: CourseUnit, index: number): CourseField[] | n
   const profile = unit.id === "intro-2" && [1, 2, 3, 4, 11, 14].includes(index);
   const assessment = unit.id === "intro-3" && [1, 4, 7, 8, 12, 14].includes(index);
   const practice = unit.id === "anexo-b" && block.kind === "paragraph" && index < 12;
-  const preparation = (unit.id === "intro-7" || unit.id === "clase-07") && index === 6;
+  const preparation = key === "intro-7:6" || (unit.id === "clase-07" && index === 6);
   const classPractice = unit.kind === "session" && unit.blocks[index - 1]?.text === "Mi práctica";
   const directQuestion = /^¿|^\d+\. ¿/.test(block.text);
   if (
@@ -94,7 +96,9 @@ export function courseFields(unit: CourseUnit, index: number): CourseField[] | n
       label,
       type: "textarea",
       context: preparation
-        ? block.text
+        ? unit.answerSource && unit.id === "intro-7"
+          ? "Prepara un discurso sobre un tema a tu elección. Usa estas preguntas para planearlo."
+          : block.text
         : unit.id === "anexo-d"
           ? previous.split(":")[0]
           : undefined,
