@@ -418,6 +418,9 @@ function ApplicantResponses({ applicant }: { applicant: Applicant }) {
       {!rows && !error && <p role="status">Cargando ficha y respuestas…</p>}
       {rows && (
         <>
+          <p role="status" className="text-sm text-muted-foreground">
+            {rows.filter((row) => row.value.trim()).length} respuestas guardadas en la cuenta.
+          </p>
           <div className="space-y-3">
             <h4 className="font-semibold">Ficha de participante</h4>
             <dl className="grid gap-3 text-sm sm:grid-cols-2">
@@ -434,7 +437,12 @@ function ApplicantResponses({ applicant }: { applicant: Applicant }) {
           <div className="space-y-3">
             <h4 className="font-semibold">Respuestas escritas</h4>
             {written.length === 0 && (
-              <p className="text-sm text-muted-foreground">Todavía no hay respuestas guardadas.</p>
+              <p className="text-sm text-muted-foreground">
+                No hay respuestas de actividades sincronizadas con esta cuenta. Si la alumna ya
+                respondió, debe volver al campus desde la misma pestaña, navegador y dispositivo
+                antes de repetir las actividades; allí pueden quedar respuestas pendientes de
+                sincronizar.
+              </p>
             )}
             {sections.map((id) => (
               <details key={id} className="space-y-3 rounded-lg border border-border p-3">
