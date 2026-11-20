@@ -1,3 +1,4 @@
+import { ReadingText } from "./ReadingText";
 import { ParticipantProfile } from "./ParticipantProfile";
 import { readParticipantProfile } from "@/lib/academy-profile";
 import { Link } from "@tanstack/react-router";
@@ -476,16 +477,21 @@ export function CourseReader({
                 ) : (
                   visibleBlocks.map((index) => {
                     const block = unit.blocks[index];
+                    const edited = unit.readingEdits?.[index];
+                    const text = edited === undefined ? block.text : <ReadingText text={edited} />;
                     return block.kind === "heading" ? (
                       <h2
                         key={index}
-                        className="font-display text-3xl font-semibold text-sky-200 sm:text-4xl"
+                        className="font-display text-3xl font-semibold text-sky-200 sm:text-4xl whitespace-pre-wrap [overflow-wrap:anywhere]"
                       >
-                        {block.text}
+                        {text}
                       </h2>
                     ) : (
-                      <p key={index} className="max-w-3xl break-words text-slate-100 sm:text-xl">
-                        {block.text}
+                      <p
+                        key={index}
+                        className="max-w-3xl whitespace-pre-wrap [overflow-wrap:anywhere] text-slate-100 sm:text-xl"
+                      >
+                        {text}
                       </p>
                     );
                   })

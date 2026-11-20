@@ -97,6 +97,8 @@ test("course is read only after verifying identity and the configured program", 
       return Response.json(enrolled);
     }
     if (path === "/rest/v1/rpc/academy_my_lessons") return Response.json([]);
+    if (path === "/rest/v1/academy_reading_edits")
+      return Response.json({ code: "PGRST205" }, { status: 404 });
     if (path === "/rest/v1/rpc/academy_read_question_edits") {
       expect(headers.get("Authorization")).toBe(`Bearer ${token}`);
       expect(JSON.parse(String(init.body))).toEqual({
@@ -149,6 +151,8 @@ test("account bearer sessions authorize course reads without iframe cookies", as
     }
     if (path === "/rest/v1/rpc/academy_can_access_program") return Response.json(true);
     if (path === "/rest/v1/rpc/academy_my_lessons") return Response.json([]);
+    if (path === "/rest/v1/academy_reading_edits")
+      return Response.json({ code: "PGRST205" }, { status: 404 });
     if (path === "/rest/v1/rpc/academy_read_question_edits") return Response.json([]);
     reads++;
     return Response.json(course);
@@ -279,6 +283,7 @@ test("course response does not include material or question edits for other clas
     if (path.endsWith("/academy_can_access_program")) return Response.json(true);
     if (path.endsWith("/academy_my_lessons")) return Response.json([1]);
     if (path.endsWith("/academy_read_question_edits")) return Response.json(edits);
+    if (path.endsWith("/academy_reading_edits")) return Response.json([]);
     return Response.json(sample);
   }) as unknown as typeof fetch;
   const response = await handleCampus(sessionRequest(), config);
@@ -334,6 +339,7 @@ test("admin student preview loads all classes without requiring an enrollment or
       return Response.json(true);
     }
     if (path.endsWith("/academy_read_question_edits")) return Response.json([]);
+    if (path.endsWith("/academy_reading_edits")) return Response.json([]);
     return Response.json({
       ...course,
       units: [
@@ -363,6 +369,7 @@ test("admin student preview loads all classes without requiring an enrollment or
     "/rest/v1/rpc/academy_is_admin",
     `/storage/v1/object/authenticated/academy-private/${program}.json`,
     "/rest/v1/rpc/academy_read_question_edits",
+    "/rest/v1/academy_reading_edits",
   ]);
 });
 
@@ -385,4 +392,76 @@ test("admin answer review calls the applicant-scoped RPC with the current token"
   expect(response.status).toBe(200);
   expect(response.headers.get("Cache-Control")).toBe("private, no-store");
   expect(await response.json()).toEqual(rows);
+});
+
+test("reading edits are authorized and returned only for unlocked course units", async () => {
+  let admin = false;
+  const reading = { unit_id: "intro", block_index: 0, body: "Texto actualizado" };
+  const units = [
+    {
+      ...course.units[0],
+      blocks: [
+        { kind: "paragraph", text: "Original" },
+        { kind: "prompt", text: "¿Pregunta?" },
+      ],
+    },
+    {
+      id: "clase-12",
+      kind: "session",
+      sessionNumber: 12,
+      title: "Clase 12",
+      sourcePages: [],
+      blocks: [],
+    },
+  ];
+  let writes = 0;
+  globalThis.fetch = mock(async (input: string, init: RequestInit) => {
+    const url = new URL(input);
+    if (url.pathname.endsWith("/academy_is_admin")) return Response.json(admin);
+    if (url.pathname.endsWith("/auth/v1/user")) return Response.json({ id: "student" });
+    if (url.pathname.endsWith("/academy_can_access_program")) return Response.json(true);
+    if (
+      url.pathname.endsWith("/academy_my_lessons") ||
+      url.pathname.endsWith("/academy_read_question_edits")
+    )
+      return Response.json([]);
+    if (url.pathname.endsWith("/academy_reading_edits")) {
+      expect(new Headers(init.headers).get("apikey")).toBe(config.SUPABASE_SERVICE_ROLE_KEY);
+      expect(url.searchParams.get("program_id")).toBe(`eq.${program}`);
+      return Response.json([
+        reading,
+        { ...reading, unit_id: "clase-12", body: "Texto restringido" },
+      ]);
+    }
+    if (url.pathname.endsWith("/academy_admin_write_reading")) {
+      writes++;
+      expect(JSON.parse(String(init.body))).toMatchObject({
+        target_block: 0,
+        new_body: reading.body,
+      });
+      return Response.json(null);
+    }
+    return Response.json({ ...course, units });
+  }) as unknown as typeof fetch;
+  const adminRequest = (edit = reading, source = course.sourceSha256) =>
+    new Request(`${origin}/api/campus/admin?view=reading`, {
+      method: "POST",
+      headers: { origin, "content-type": "application/json", Authorization: `Bearer ${token}` },
+      body: JSON.stringify({ action: "reading", source, edit, reset: false }),
+    });
+
+  expect((await handleCampus(adminRequest(), config)).status).toBe(403);
+  admin = true;
+  expect((await handleCampus(adminRequest(reading, "old"), config)).status).toBe(409);
+  expect((await handleCampus(adminRequest({ ...reading, block_index: 1 }), config)).status).toBe(
+    400,
+  );
+  expect((await handleCampus(adminRequest(), config)).status).toBe(200);
+  expect(writes).toBe(1);
+
+  const response = await handleCampus(sessionRequest(), config);
+  expect(response.status).toBe(200);
+  expect((await response.json()).units).toEqual([
+    { ...units[0], readingEdits: { 0: reading.body } },
+  ]);
 });

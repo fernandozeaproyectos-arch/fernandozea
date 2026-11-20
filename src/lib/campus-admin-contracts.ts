@@ -12,11 +12,37 @@ export const questionEditSchema = z.object({
 });
 export type QuestionEdit = z.infer<typeof questionEditSchema>;
 
+export const readingEditSchema = z.object({
+  unit_id: z.string().min(1).max(100),
+  block_index: z.number().int().nonnegative(),
+  body: z.string().trim().min(1).max(12000),
+});
+export type ReadingEdit = z.infer<typeof readingEditSchema>;
+export type ReadingCatalog = {
+  source: string;
+  units: {
+    id: string;
+    title: string;
+    blocks: {
+      index: number;
+      kind: "heading" | "paragraph" | "prompt";
+      original: string;
+      edited?: string;
+    }[];
+  }[];
+};
+
 export const adminMutationSchema = z.discriminatedUnion("action", [
   z.object({
     action: z.literal("access"),
     userId: z.string().uuid(),
     decision: z.enum(["active", "suspended", "revoked"]),
+  }),
+  z.object({
+    action: z.literal("reading"),
+    source: z.string().min(1).max(128),
+    edit: readingEditSchema,
+    reset: z.boolean(),
   }),
   z.object({
     action: z.literal("question"),

@@ -1,3 +1,4 @@
+import { ReadingText } from "@/components/campus/ReadingText";
 import {
   participantFields,
   participantProfileUnit,
@@ -9,7 +10,7 @@ import fzLogo from "@/assets/fz-logo.png.asset.json";
 import { ManualReader } from "@/components/campus/ManualReader";
 import { ClassAccess, InstructorStudio } from "@/components/campus/InstructorStudio";
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { useEffect, useState, type FormEvent } from "react";
+import { useEffect, useRef, useState, type FormEvent } from "react";
 import { Button } from "@/components/ui/button";
 import { Label } from "@/components/ui/label";
 import { Textarea } from "@/components/ui/textarea";
@@ -18,6 +19,7 @@ import type {
   AdminMutation,
   Applicant,
   QuestionEdit,
+  ReadingCatalog,
   ResponseType,
 } from "@/lib/campus-admin-contracts";
 
@@ -102,7 +104,9 @@ async function adminRequest<T>(
 }
 
 function Admin() {
-  const [view, setView] = useState<"applicants" | "questions" | "evaluation">("applicants");
+  const [view, setView] = useState<"applicants" | "questions" | "reading" | "evaluation">(
+    "applicants",
+  );
   return (
     <main data-academy-mobile className="mx-auto max-w-6xl space-y-8 px-5 py-10 sm:px-8">
       <header className="space-y-3">
@@ -121,7 +125,10 @@ function Admin() {
         <h1 className="font-display text-3xl sm:text-4xl">Administración del campus</h1>
       </header>
       <ManualReader kind="instructor" />
-      <nav aria-label="Administración" className="grid grid-cols-3 gap-2 border-b border-border pb-4 sm:flex sm:flex-wrap sm:gap-3 [&>button]:px-2 sm:[&>button]:px-4">
+      <nav
+        aria-label="Administración"
+        className="grid grid-cols-2 gap-2 border-b border-border pb-4 sm:flex sm:flex-wrap sm:gap-3 [&>button]:px-2 sm:[&>button]:px-4"
+      >
         <Button
           variant={view === "applicants" ? "default" : "outline"}
           aria-pressed={view === "applicants"}
@@ -137,6 +144,13 @@ function Admin() {
           Preguntas
         </Button>
         <Button
+          variant={view === "reading" ? "default" : "outline"}
+          aria-pressed={view === "reading"}
+          onClick={() => setView("reading")}
+        >
+          Editar curso
+        </Button>
+        <Button
           variant={view === "evaluation" ? "default" : "outline"}
           aria-pressed={view === "evaluation"}
           onClick={() => setView("evaluation")}
@@ -148,6 +162,8 @@ function Admin() {
         <Applicants />
       ) : view === "questions" ? (
         <Questions />
+      ) : view === "reading" ? (
+        <ReadingEditor />
       ) : (
         <InstructorStudio />
       )}
@@ -262,7 +278,9 @@ function Applicants() {
         >
           <div className="min-w-0 break-words">
             <h3 className="font-medium">{applicant.full_name}</h3>
-            <p className="text-sm text-muted-foreground [overflow-wrap:anywhere]">{applicant.email}</p>
+            <p className="text-sm text-muted-foreground [overflow-wrap:anywhere]">
+              {applicant.email}
+            </p>
             <p className="mt-1 text-sm">
               {statuses[applicant.status]} ·{" "}
               {applicant.confirmed ? "Correo confirmado" : "Correo sin confirmar"}
@@ -662,6 +680,223 @@ function Questions() {
               </li>
             ))}
           </ul>
+        </>
+      )}
+    </section>
+  );
+}
+
+function ReadingEditor() {
+  const { data, error, refresh } = useAdminData<ReadingCatalog>("reading");
+  const textArea = useRef<HTMLTextAreaElement>(null);
+  const [selected, setSelected] = useState("");
+  const [editing, setEditing] = useState<{ index: number; body: string }>();
+  const [busy, setBusy] = useState(false);
+  const [failure, setFailure] = useState("");
+  const [notice, setNotice] = useState("");
+  const unit = data?.units.find(({ id }) => id === selected) ?? data?.units[0];
+
+  function format(marker: "*" | "**") {
+    const input = textArea.current;
+    if (!editing || !input) return;
+    const { selectionStart: start, selectionEnd: end } = input;
+    const selectedText = editing.body.slice(start, end);
+    if (!selectedText.trim() || /[\n*]/.test(selectedText)) return;
+    const body =
+      editing.body.slice(0, start) + marker + selectedText + marker + editing.body.slice(end);
+    if (body.length > input.maxLength) return;
+    setEditing({ ...editing, body });
+    requestAnimationFrame(() => {
+      input.focus();
+      input.setSelectionRange(start + marker.length, end + marker.length);
+    });
+  }
+
+  async function save(reset: boolean) {
+    if (!data || !unit || !editing || busy) return;
+    const block = unit.blocks.find(({ index }) => index === editing.index);
+    if (!block) return;
+    setBusy(true);
+    setFailure("");
+    setNotice("");
+    try {
+      await adminRequest("reading", undefined, {
+        action: "reading",
+        source: data.source,
+        edit: {
+          unit_id: unit.id,
+          block_index: block.index,
+          body: reset ? (block.edited ?? block.original) : editing.body,
+        },
+        reset,
+      });
+      setNotice(reset ? "Texto original restaurado." : "Texto actualizado en el campus.");
+      setEditing(undefined);
+      refresh();
+    } catch (reason) {
+      setFailure(reason instanceof Error ? reason.message : "No se pudo guardar.");
+    } finally {
+      setBusy(false);
+    }
+  }
+
+  return (
+    <section className="space-y-5" aria-labelledby="reading-heading">
+      <h2 id="reading-heading" className="font-display text-2xl">
+        Contenido del curso
+      </h2>
+      <p className="text-sm text-muted-foreground">
+        Edita los títulos y párrafos que ven las participantes en las diapositivas. Los ejercicios
+        se editan en Preguntas.
+      </p>
+      {notice && <p role="status">{notice}</p>}
+      {error && (
+        <div className="space-y-2">
+          <p role="alert">{error}</p>
+          <Button variant="outline" onClick={refresh}>
+            Reintentar
+          </Button>
+        </div>
+      )}
+      {!data && !error && <p role="status">Cargando contenido…</p>}
+      {data && !unit && <p>El curso todavía no tiene texto editable.</p>}
+      {data && unit && (
+        <>
+          <div className="space-y-2">
+            <Label htmlFor="reading-unit">Sección del curso</Label>
+            <select
+              id="reading-unit"
+              value={unit.id}
+              disabled={!!editing}
+              onChange={(event) => setSelected(event.currentTarget.value)}
+              className="block max-w-full rounded-md border border-input bg-background p-2"
+            >
+              {data.units.map(({ id, title }) => (
+                <option key={id} value={id}>
+                  {title}
+                </option>
+              ))}
+            </select>
+          </div>
+          <div className="divide-y divide-border rounded-xl border border-border bg-card px-4 sm:px-6">
+            {unit.blocks.map((block) => {
+              const current = block.edited ?? block.original;
+              const heading = block.kind === "heading";
+              return (
+                <div key={block.index} className="space-y-3 py-4">
+                  {editing?.index === block.index ? (
+                    <form
+                      className="space-y-3"
+                      onSubmit={(event) => {
+                        event.preventDefault();
+                        void save(false);
+                      }}
+                    >
+                      <Label htmlFor="reading-body">
+                        {heading ? "Título" : "Texto de la diapositiva"}
+                      </Label>
+                      <div
+                        className="flex flex-wrap gap-2"
+                        role="group"
+                        aria-label="Formato de texto"
+                      >
+                        <Button
+                          type="button"
+                          size="sm"
+                          variant="outline"
+                          disabled={busy}
+                          onClick={() => format("**")}
+                        >
+                          Negrita
+                        </Button>
+                        <Button
+                          type="button"
+                          size="sm"
+                          variant="outline"
+                          disabled={busy}
+                          onClick={() => format("*")}
+                        >
+                          Cursiva
+                        </Button>
+                      </div>
+                      <p id="reading-format-help" className="text-xs text-muted-foreground">
+                        Selecciona texto para aplicarle formato.
+                      </p>
+                      <Textarea
+                        id="reading-body"
+                        ref={textArea}
+                        aria-describedby="reading-format-help"
+                        autoFocus
+                        rows={heading ? 2 : 6}
+                        maxLength={12000}
+                        required
+                        disabled={busy}
+                        value={editing.body}
+                        onChange={(event) =>
+                          setEditing({ ...editing, body: event.currentTarget.value })
+                        }
+                      />
+                      <details className="rounded-md border border-border p-3">
+                        <summary className="cursor-pointer text-sm">Vista previa</summary>
+                        <p className="mt-3 whitespace-pre-wrap [overflow-wrap:anywhere]">
+                          <ReadingText text={editing.body} />
+                        </p>
+                      </details>
+                      {failure && <p role="alert">{failure}</p>}
+                      <div className="flex flex-wrap gap-2">
+                        <Button
+                          type="submit"
+                          disabled={busy || !editing.body.trim() || editing.body.trim() === current}
+                        >
+                          {busy ? "Guardando…" : "Guardar texto"}
+                        </Button>
+                        <Button
+                          type="button"
+                          variant="outline"
+                          disabled={busy}
+                          onClick={() => {
+                            setEditing(undefined);
+                            setFailure("");
+                          }}
+                        >
+                          Cancelar
+                        </Button>
+                        {block.edited !== undefined && (
+                          <Button
+                            type="button"
+                            variant="outline"
+                            disabled={busy}
+                            onClick={() => void save(true)}
+                          >
+                            Restaurar original
+                          </Button>
+                        )}
+                      </div>
+                    </form>
+                  ) : (
+                    <div className="flex flex-wrap items-start justify-between gap-3 sm:flex-nowrap">
+                      <p
+                        className={`min-w-0 whitespace-pre-wrap [overflow-wrap:anywhere] ${heading ? "font-display text-lg" : "text-sm"}`}
+                      >
+                        {block.edited === undefined ? current : <ReadingText text={current} />}
+                      </p>
+                      <Button
+                        variant="outline"
+                        size="sm"
+                        disabled={!!editing}
+                        onClick={() => {
+                          setNotice("");
+                          setEditing({ index: block.index, body: current });
+                        }}
+                      >
+                        Editar {heading ? "título" : "texto"}
+                      </Button>
+                    </div>
+                  )}
+                </div>
+              );
+            })}
+          </div>
         </>
       )}
     </section>

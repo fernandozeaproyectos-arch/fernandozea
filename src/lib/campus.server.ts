@@ -1,7 +1,11 @@
 import { practiceAction } from "./campus-practice";
 import { canReadManual } from "./manual-access";
 import { courseSlides } from "../components/campus/course-fields";
-import { adminMutationSchema, questionEditSchema } from "./campus-admin-contracts";
+import {
+  adminMutationSchema,
+  questionEditSchema,
+  readingEditSchema,
+} from "./campus-admin-contracts";
 import { z } from "zod";
 import {
   AccessDenied,
@@ -243,7 +247,11 @@ export async function handleCampus(request: Request, env: unknown): Promise<Resp
       return answers.ok ? reply(200, await answers.json()) : adminRpcError(answers);
     }
 
-    if (admin && method === "GET" && url.searchParams.get("view") !== "questions") {
+    if (
+      admin &&
+      method === "GET" &&
+      !["questions", "reading"].includes(url.searchParams.get("view") ?? "")
+    ) {
       const applicants = await rpc("academy_admin_applicants", { target_program: programId });
       if (!applicants.ok) return adminRpcError(applicants);
       return reply(200, await applicants.json());
@@ -270,6 +278,19 @@ export async function handleCampus(request: Request, env: unknown): Promise<Resp
       });
       if (!response.ok) throw new Error("Questions unavailable");
       return z.array(questionEditSchema).parse(await response.json());
+    };
+
+    const readReadingEdits = (source: string) => {
+      const query = new URLSearchParams({
+        select: "unit_id,block_index,body",
+        program_id: `eq.${programId}`,
+        source_version: `eq.${source}`,
+        order: "unit_id,block_index",
+      });
+      const key = serviceKey.data;
+      return upstream(`/rest/v1/academy_reading_edits?${query}`, key, {
+        headers: key.startsWith("sb_") ? {} : { Authorization: `Bearer ${key}` },
+      });
     };
 
     const deps: ServerDependencies = {
@@ -307,6 +328,56 @@ export async function handleCampus(request: Request, env: unknown): Promise<Resp
       if (!permission.ok) return adminRpcError(permission);
       if ((await permission.json()) !== true) return reply(403, { error: "access" });
       const course = await deps.readCourse(programId);
+      if (url.searchParams.get("view") === "reading" || mutation?.data?.action === "reading") {
+        const units = course.units
+          .filter(({ id }) => id !== "anexo-a")
+          .map((unit) => ({
+            id: unit.id,
+            title: unit.title,
+            blocks: courseSlides(unit).flatMap(({ blocks }) =>
+              blocks.map((index) => ({
+                index,
+                kind: unit.blocks[index].kind,
+                original: unit.blocks[index].text,
+              })),
+            ),
+          }))
+          .filter(({ blocks }) => blocks.length);
+        if (mutation?.data?.action === "reading") {
+          const { source, edit, reset } = mutation.data;
+          if (source !== course.sourceSha256) return reply(409, { error: "course-changed" });
+          const unit = units.find(({ id }) => id === edit.unit_id);
+          if (!unit?.blocks.some(({ index }) => index === edit.block_index))
+            return reply(400, { error: "reading" });
+
+          const result = await rpc("academy_admin_write_reading", {
+            target_program: programId,
+            target_source: source,
+            target_unit: edit.unit_id,
+            target_block: edit.block_index,
+            new_body: edit.body,
+            reset_block: reset,
+          });
+          return result.ok ? reply(200, { ok: true }) : adminRpcError(result);
+        }
+
+        const response = await readReadingEdits(course.sourceSha256);
+        if (!response.ok) return adminRpcError(response);
+        const edits = z.array(readingEditSchema).parse(await response.json());
+        const byBlock = new Map(
+          edits.map((edit) => [`${edit.unit_id}:${edit.block_index}`, edit.body]),
+        );
+        return reply(200, {
+          source: course.sourceSha256,
+          units: units.map((unit) => ({
+            ...unit,
+            blocks: unit.blocks.map((block) => ({
+              ...block,
+              edited: byBlock.get(`${unit.id}:${block.index}`),
+            })),
+          })),
+        });
+      }
       const catalog = course.units.map((unit) => ({
         id: unit.id,
         title: unit.title,
@@ -459,10 +530,32 @@ export async function handleCampus(request: Request, env: unknown): Promise<Resp
         (unit.kind === "annex" && unit.id !== "anexo-a" && unlockedLessons.length === 12),
     );
     const unitIds = new Set(units.map((unit) => unit.id));
-    const edits = await readEdits(course.sourceSha256);
+    const [edits, readingResponse] = await Promise.all([
+      readEdits(course.sourceSha256),
+      readReadingEdits(course.sourceSha256),
+    ]);
+    // A staged migration must not interrupt existing readers.
+    const readingError = readingResponse.ok
+      ? null
+      : await readingResponse
+          .clone()
+          .json()
+          .catch(() => null);
+    if (!readingResponse.ok && !["42P01", "PGRST205"].includes(readingError?.code))
+      return adminRpcError(readingResponse);
+    const readingEdits = readingResponse.ok
+      ? z.array(readingEditSchema).parse(await readingResponse.json())
+      : [];
+    const readingByUnit = new Map<string, Record<number, string>>();
+    for (const edit of readingEdits) {
+      if (!unitIds.has(edit.unit_id)) continue;
+      const blocks = readingByUnit.get(edit.unit_id) ?? {};
+      blocks[edit.block_index] = edit.body;
+      readingByUnit.set(edit.unit_id, blocks);
+    }
     return reply(200, {
       ...course,
-      units,
+      units: units.map((unit) => ({ ...unit, readingEdits: readingByUnit.get(unit.id) })),
       unlockedLessons,
       questionEdits: edits.filter((edit) => unitIds.has(edit.unit_id)),
     });
@@ -474,7 +567,12 @@ export async function handleCampus(request: Request, env: unknown): Promise<Resp
 
 async function adminRpcError(response: Response) {
   const details: { code?: string } | null = await response.json().catch(() => null);
-  if (details?.code === "PGRST202" || details?.code === "42P01" || details?.code === "42883") {
+  if (
+    details?.code === "PGRST205" ||
+    details?.code === "PGRST202" ||
+    details?.code === "42P01" ||
+    details?.code === "42883"
+  ) {
     return reply(503, { error: "campus-migrations" });
   }
   if (response.status === 401) return reply(401, { error: "session" });
