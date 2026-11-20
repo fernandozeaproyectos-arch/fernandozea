@@ -523,39 +523,63 @@ function Home() {
           <div
             data-motion-pointer
             data-motion-card
-            className="rounded-md border border-border bg-card p-6 sm:p-10 lg:p-12"
+            className="grid items-center gap-8 rounded-md border border-border bg-card p-6 sm:p-10 lg:grid-cols-2 lg:gap-12 lg:p-12"
           >
-            <h2 id="inicio-academia" className="font-display text-3xl lg:text-4xl leading-tight">
-              Academia Fernando Zea
-            </h2>
-            <h3 className="mt-3 font-display text-xl leading-tight sm:text-2xl">
-              Curso de comunicación, oratoria y hablar en público
-            </h3>
-            <p className="mt-2 font-display text-lg text-gold">Pensar. Cuestionar. Comunicar.</p>
-            <p className="mt-5 max-w-3xl text-muted-foreground leading-relaxed">
-              Desarrolla tus habilidades de oratoria y comunicación con el Método Fernando Zea.
-              Entrena el pensamiento crítico y la argumentación con materiales didácticos y
-              herramientas para seguir practicando en casa.
-            </p>
-            <dl className="mt-6 grid max-w-2xl gap-4 sm:grid-cols-2">
-              <div className="border-t border-border pt-3">
-                <dt className="font-medium">Personalizada</dt>
-                <dd className="text-sm text-muted-foreground">Sesiones individuales.</dd>
+            <div className="min-w-0">
+              <h2 id="inicio-academia" className="font-display text-3xl lg:text-4xl leading-tight">
+                Academia Fernando Zea
+              </h2>
+              <h3 className="mt-3 font-display text-xl leading-tight sm:text-2xl">
+                Curso de comunicación, oratoria y hablar en público
+              </h3>
+              <p className="mt-2 font-display text-lg text-gold">Pensar. Cuestionar. Comunicar.</p>
+              <p className="mt-5 max-w-3xl text-muted-foreground leading-relaxed">
+                Desarrolla tus habilidades de oratoria y comunicación con el Método Fernando Zea.
+                Entrena el pensamiento crítico y la argumentación con materiales didácticos y
+                herramientas para seguir practicando en casa.
+              </p>
+              <dl className="mt-6 grid max-w-2xl gap-4 sm:grid-cols-2">
+                <div className="border-t border-border pt-3">
+                  <dt className="font-medium">Personalizada</dt>
+                  <dd className="text-sm text-muted-foreground">Sesiones individuales.</dd>
+                </div>
+                <div className="border-t border-border pt-3">
+                  <dt className="font-medium">Semipersonalizada</dt>
+                  <dd className="text-sm text-muted-foreground">Grupos de 4 a 10 participantes.</dd>
+                </div>
+              </dl>
+              <Link
+                to="/academia"
+                data-motion-link
+                data-motion-sweep
+                className="mt-7 inline-flex min-h-11 items-center gap-2 rounded-sm bg-gradient-gold px-5 py-3 font-medium text-primary-foreground"
+              >
+                Conocer la Academia{" "}
+                <ArrowRight data-motion-arrow aria-hidden="true" className="size-4" />
+              </Link>
+            </div>
+            <figure className="min-w-0 w-full max-w-xl justify-self-center">
+              <div className="mx-[4%] rounded-t-[0.9rem] border border-slate-500/60 bg-slate-950 p-[2.5%] pb-[3%] shadow-elevated">
+                <img
+                  src="/academia-vista-curso.webp"
+                  alt="Diapositiva de ejemplo del curso con una pregunta de comunicación y un campo para responder."
+                  width={1270}
+                  height={838}
+                  loading="lazy"
+                  decoding="async"
+                  className="block w-full rounded-sm"
+                />
               </div>
-              <div className="border-t border-border pt-3">
-                <dt className="font-medium">Semipersonalizada</dt>
-                <dd className="text-sm text-muted-foreground">Grupos de 4 a 10 participantes.</dd>
+              <div
+                aria-hidden="true"
+                className="relative h-3 rounded-b-[50%] rounded-t-sm border-t border-slate-400/70 bg-gradient-to-b from-slate-400 via-slate-600 to-slate-900 shadow-lg sm:h-4"
+              >
+                <span className="absolute left-1/2 top-0 h-1.5 w-1/5 -translate-x-1/2 rounded-b-lg bg-slate-800" />
               </div>
-            </dl>
-            <Link
-              to="/academia"
-              data-motion-link
-              data-motion-sweep
-              className="mt-7 inline-flex min-h-11 items-center gap-2 rounded-sm bg-gradient-gold px-5 py-3 font-medium text-primary-foreground"
-            >
-              Conocer la Academia{" "}
-              <ArrowRight data-motion-arrow aria-hidden="true" className="size-4" />
-            </Link>
+              <figcaption className="mt-3 text-center text-xs text-muted-foreground">
+                Vista de ejemplo del campus
+              </figcaption>
+            </figure>
           </div>
         </div>
       </section>
