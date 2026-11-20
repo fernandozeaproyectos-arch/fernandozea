@@ -34,16 +34,26 @@ function Medios() {
     <PageShell>
       <section className="py-16 lg:py-24">
         <div className="container-px mx-auto max-w-7xl">
-          <SectionLabel>Presencia en Medios</SectionLabel>
+          <SectionLabel>Relaciones con medios</SectionLabel>
           <h1 className="font-display text-3xl lg:text-5xl max-w-4xl leading-tight">
-            Presencia en Medios de Comunicación Nacionales e Internacionales
+            Conexiones estratégicas con medios nacionales e internacionales
           </h1>
           <div className="mt-8 grid max-w-4xl items-center gap-6 sm:grid-cols-[minmax(0,1fr)_15rem] sm:gap-10">
-            <p className="max-w-3xl text-muted-foreground leading-relaxed">
-              Nuestra trayectoria está respaldada por presencia en los principales medios de México y el
-              continente americano. Cuando los medios necesitan una voz especializada en comunicación
-              corporativa, negocios y relaciones públicas, nos buscan a nosotros.
-            </p>
+            <div className="space-y-4 leading-relaxed text-muted-foreground">
+              <p>
+                Contamos con una amplia red de relaciones y alianzas con medios de comunicación en México,
+                Estados Unidos y Latinoamérica, que nos permite desarrollar estrategias de posicionamiento,
+                relaciones públicas y visibilidad para empresas, marcas y líderes.
+              </p>
+              <p>
+                A través de nuestra vinculación con plataformas informativas, medios especializados y
+                grupos editoriales, facilitamos oportunidades de difusión, entrevistas, reportajes y
+                presencia mediática, de acuerdo con los objetivos y el perfil de cada cliente.
+              </p>
+              <p>
+                <strong className="text-foreground">Conectamos tu historia con los medios y las audiencias que realmente importan.</strong>
+              </p>
+            </div>
             <figure className="mx-auto w-full max-w-52 sm:max-w-60">
               <img
                 src={mediaLogos.url}
