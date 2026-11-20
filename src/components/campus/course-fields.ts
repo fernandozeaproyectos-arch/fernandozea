@@ -144,7 +144,14 @@ function applyEdit(field: CourseField, edit: QuestionEdit): CourseField {
     : { ...field, label: edit.label, type: "textarea", options, context: undefined };
 }
 
-export function courseSlides(unit: CourseUnit, edits: QuestionEdit[] = []): CourseSlide[] {
+export const startingAssessmentUnit = "intro-3";
+export const finalComparisonStart = 11;
+
+export function courseSlides(
+  unit: CourseUnit,
+  edits: QuestionEdit[] = [],
+  showFinalComparison = true,
+): CourseSlide[] {
   const slides: CourseSlide[] = [];
   const unitEdits = new Map(
     edits.filter((edit) => edit.unit_id === unit.id).map((edit) => [edit.field_key, edit]),
@@ -158,6 +165,13 @@ export function courseSlides(unit: CourseUnit, edits: QuestionEdit[] = []): Cour
   }
 
   for (const [index, block] of unit.blocks.entries()) {
+    if (
+      !showFinalComparison &&
+      unit.id === startingAssessmentUnit &&
+      index >= finalComparisonStart &&
+      index <= 15
+    )
+      continue;
     const fields = courseFields(unit, index);
     if (fields) {
       if (!fields.length) continue;

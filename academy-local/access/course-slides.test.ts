@@ -38,3 +38,16 @@ test("each question and exercise in the official manual has its own activity sli
   const openings = course.units.find(({ id }) => id === "clase-05")!;
   expect(courseFields(openings, 6)).toHaveLength(5);
 });
+
+test("the initial assessment hides the final comparison until course completion", () => {
+  const assessment = course.units.find(({ id }) => id === "intro-3")!;
+  const initial = courseSlides(assessment, [], false);
+  const complete = courseSlides(assessment, [], true);
+  const fieldKeys = (slides: typeof initial) =>
+    slides.flatMap(({ field }) => (field ? [field.key] : []));
+
+  expect(fieldKeys(initial)).toEqual(["intro-3:1", "intro-3:4", "intro-3:7", "intro-3:8"]);
+  expect(initial.flatMap(({ blocks }) => blocks)).not.toContain(11);
+  expect(fieldKeys(complete)).toEqual([...fieldKeys(initial), "intro-3:12", "intro-3:14"]);
+  expect(complete.flatMap(({ blocks }) => blocks)).toContain(11);
+});

@@ -14,7 +14,13 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Textarea } from "@/components/ui/textarea";
-import { courseSlides, preferredNameField, type CourseSlide } from "./course-fields";
+import {
+  courseSlides,
+  finalComparisonStart,
+  startingAssessmentUnit,
+  preferredNameField,
+  type CourseSlide,
+} from "./course-fields";
 import type { Course } from "./types";
 
 // The campus server supplies course data after checking the current enrollment.
@@ -36,9 +42,16 @@ export function CourseReader({
   const [selected, setSelected] = useState(0);
   const storageKey = `campus-respuestas:${accountId}:${course.sourceSha256}`;
   const version = `${course.sourceSha256.slice(0, 16)}:`;
+  const [completed, setCompleted] = useState<number[]>([]);
+  const courseComplete = Array.from({ length: 12 }, (_, index) => index + 1).every((lesson) =>
+    completed.includes(lesson),
+  );
   const slidesByUnit = useMemo(
-    () => course.units.map((item) => courseSlides(item, course.questionEdits)),
-    [course.units, course.questionEdits],
+    () =>
+      course.units.map((item) =>
+        courseSlides(item, course.questionEdits, courseComplete || preview),
+      ),
+    [course.units, course.questionEdits, courseComplete, preview],
   );
   const legacyKeys = useMemo(() => {
     const keys = new Map<string, string>();
@@ -65,7 +78,6 @@ export function CourseReader({
   const [showProfile, setShowProfile] = useState(false);
   const [savedProfileName, setSavedProfileName] = useState<string>();
   const [practiceInProgress, setPracticeInProgress] = useState(false);
-  const [completed, setCompleted] = useState<number[]>([]);
   useEffect(() => {
     if (preview || !course.unlockedLessons?.length) return;
     let active = true;
@@ -133,6 +145,14 @@ export function CourseReader({
       ),
     [slidesByUnit],
   );
+  const assessmentIndex = course.units.findIndex(({ id }) => id === startingAssessmentUnit);
+  const comparisonSlide =
+    slidesByUnit[assessmentIndex]?.findIndex(
+      ({ blocks, field }) =>
+        blocks.includes(finalComparisonStart) ||
+        field?.key === `${startingAssessmentUnit}:12` ||
+        field?.key === `${startingAssessmentUnit}:14`,
+    ) ?? -1;
   const unit = course.units[selected];
 
   if (!unit) return null;
@@ -451,6 +471,19 @@ export function CourseReader({
                 <ArrowRight aria-hidden="true" />
               </Button>
             </nav>
+            {courseComplete &&
+              comparisonSlide >= 0 &&
+              (isPractice || selected === assessmentIndex) && (
+                <div className="border-b border-slate-700 bg-slate-900 px-5 py-3 sm:px-10">
+                  <Button
+                    variant="outline"
+                    disabled={practiceInProgress}
+                    onClick={() => choose(assessmentIndex, comparisonSlide)}
+                  >
+                    Ir a la comparación final
+                  </Button>
+                </div>
+              )}
             {isPractice && unit.sessionNumber ? (
               <PracticeStudio
                 key={unit.sessionNumber}
