@@ -7,16 +7,34 @@ import mediaLogos from "@/assets/media-logos.jpeg.asset.json";
 
 const casos = [
   {
-    title: "Dirección de Comunicación Corporativa · Celion International",
-    description:
-      "Diseño y ejecución de la estrategia integral de comunicación corporativa para Celion International, con operaciones en México, Estados Unidos y Colombia. Transmisión de la visión del fundador, conducción de eventos internacionales, documentación corporativa oficial, comunicación con sector público, campañas con influencers y supervisión de cumplimiento regulatorio bajo estándares FDA, FTC, Cofepris e Invima.",
-    url: "https://celionworld.com",
+    title: "Dirección de Comunicación y Relaciones Estratégicas | Celion World",
+    description: (
+      <>
+        <p>
+          Liderazgo de la estrategia integral de comunicación corporativa y relaciones
+          institucionales de <strong>Celion World</strong>, empresa internacional con presencia
+          en más de 10 países.
+        </p>
+        <p>
+          Desarrollo de estrategias de posicionamiento, comunicación ejecutiva y reputación
+          corporativa; coordinación de campañas, alianzas estratégicas y relaciones públicas;
+          conducción de eventos internacionales y vinculación con líderes empresariales, medios
+          de comunicación y organismos públicos.
+        </p>
+        <p>
+          Supervisión de la comunicación institucional y coordinación de lineamientos de
+          cumplimiento publicitario y regulatorio en distintos mercados internacionales.
+        </p>
+      </>
+    ),
+    url: "https://celionworld.com/",
+    showWebsiteLabel: true,
     label: "celionworld.com",
   },
   {
     title: "Desarrollo de Negocios y Vinculación Estratégica · Juno Plus",
-    description:
-      "Colaboración como aliado estratégico en el desarrollo de negocios para Juno Plus SC, firma de consultoría, formación y auditoría especializada en sistemas integrales de gestión, continuidad del negocio y gobierno familiar/corporativo. Servicios: identificación y acercamiento de empresas con alto potencial de crecimiento, construcción de relaciones de confianza con empresarios y altos directivos, detección de oportunidades de consultoría y vinculación con el equipo especializado de Juno Plus para el desarrollo de proyectos de transformación empresarial.",
+    description: <p>Colaboración como aliado estratégico en el desarrollo de negocios para Juno Plus SC, firma de consultoría, formación y auditoría especializada en sistemas integrales de gestión, continuidad del negocio y gobierno familiar/corporativo. Servicios: identificación y acercamiento de empresas con alto potencial de crecimiento, construcción de relaciones de confianza con empresarios y altos directivos, detección de oportunidades de consultoría y vinculación con el equipo especializado de Juno Plus para el desarrollo de proyectos de transformación empresarial.</p>,
+    showWebsiteLabel: false,
     url: "https://junoplus.co",
     label: "junoplus.co",
   },
@@ -64,9 +82,6 @@ function Medios() {
                 decoding="async"
                 className="h-auto w-full rounded-md border border-border"
               />
-              <figcaption className="mt-3 text-sm italic text-muted-foreground">
-                Apariciones como fuente especializada, conductor, entrevistado y analista.
-              </figcaption>
             </figure>
           </div>
         </div>
@@ -83,7 +98,8 @@ function Medios() {
                 <CarouselItem key={caso.title}>
                   <div className="bg-card border border-border p-8 lg:p-10 rounded-md h-full">
                     <h2 className="font-display text-2xl mb-4">{caso.title}</h2>
-                    <p className="text-muted-foreground leading-relaxed">{caso.description}</p>
+                    <div className="space-y-3 text-muted-foreground leading-relaxed">{caso.description}</div>
+                    {caso.showWebsiteLabel && <strong className="mr-2 text-sm">Sitio web:</strong>}
                     <a href={caso.url} target="_blank" rel="noopener noreferrer" className="mt-4 inline-flex items-center gap-2 text-foreground text-sm hover:underline">
                       {caso.label} <ArrowRight className="h-3 w-3" />
                     </a>
