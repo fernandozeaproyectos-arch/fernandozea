@@ -283,15 +283,15 @@ export function CourseReader({
         </div>
       )}
       <header className="flex flex-wrap items-center justify-between gap-4 border-b border-border px-6 py-6 lg:px-10">
-        <div className="flex items-center gap-4">
+        <div className="flex min-w-0 items-center gap-4">
           <img
             src={fzLogo.url}
             alt="Fernando Zea"
             width={962}
             height={900}
-            className="h-14 w-auto object-contain"
+            className="h-14 w-auto shrink-0 object-contain"
           />
-          <div>
+          <div className="min-w-0 [overflow-wrap:anywhere]">
             <p className="font-display text-xl font-semibold">Academia Fernando Zea</p>
             <p className="mt-1 text-sm text-muted-foreground">
               {displayName ? `Hola, ${displayName}` : "Pensar. Cuestionar. Comunicar."}
@@ -359,7 +359,8 @@ export function CourseReader({
           <nav
             id="course-index"
             aria-label="Índice del curso"
-            className="min-w-0 border-b border-border bg-secondary px-4 py-6 lg:border-r lg:border-b-0"
+            tabIndex={0}
+            className={`course-index-scroll max-h-[58dvh] min-w-0 self-start overflow-y-auto overscroll-contain border-b border-border bg-secondary px-4 py-6 focus-visible:outline-2 focus-visible:outline-inset focus-visible:outline-sky-300 lg:sticky lg:overflow-y-scroll lg:border-r lg:border-b-0 ${preview ? "lg:top-16 lg:max-h-[calc(100dvh-4rem)]" : "lg:top-0 lg:max-h-dvh"}`}
           >
             <p className="mb-5 flex items-center gap-2 px-2 font-display text-lg">
               <BookOpen aria-hidden="true" />
