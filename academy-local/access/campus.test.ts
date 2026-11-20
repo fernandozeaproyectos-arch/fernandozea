@@ -587,7 +587,7 @@ test("reading edits are authorized and returned only for unlocked course units",
   expect((await handleCampus(adminRequest(renamed), config)).status).toBe(400);
 });
 
-test("method sections are separate in both catalogs and keep existing reading edits", async () => {
+test("introductory sections are separate in both catalogs and keep existing reading edits", async () => {
   const training = {
     ...course.units[0],
     id: "intro-5",
@@ -600,15 +600,37 @@ test("method sections are separate in both catalogs and keep existing reading ed
       { kind: "paragraph", text: "Principios" },
     ],
   };
-  const ids = ["intro-5", "intro-5-filosofia", "intro-5-principios", "intro"];
+  const resources = {
+    ...training,
+    id: "intro-6",
+    title: "Cinco recursos para captar la atención",
+    blocks: [
+      { kind: "heading", text: "Frase" },
+      { kind: "heading", text: "La comunicación cambia con el contexto" },
+      { kind: "paragraph", text: "La comunicación en radio" },
+    ],
+  };
+  const ids = [
+    "intro-5",
+    "intro-5-filosofia",
+    "intro-5-principios",
+    "intro-6",
+    "intro-6-contexto",
+    "intro",
+  ];
   globalThis.fetch = mock(async (input: string, init: RequestInit) => {
     const path = new URL(input).pathname;
     if (path.endsWith("/academy_is_admin")) return Response.json(true);
     if (path.endsWith("/academy_read_question_edits")) return Response.json([]);
     if (path.endsWith("/academy_reading_edits"))
       return Response.json([
-        { unit_id: sectionOrderUnit, block_index: sectionOrderIndex, body: '["intro-5","intro"]' },
+        {
+          unit_id: sectionOrderUnit,
+          block_index: sectionOrderIndex,
+          body: '["intro-5","intro-6","intro"]',
+        },
         { unit_id: "intro-5", block_index: 2, body: "Filosofía editada" },
+        { unit_id: "intro-6", block_index: 2, body: "Contexto editado" },
       ]);
     if (path.endsWith("/academy_admin_write_reading")) {
       expect(JSON.parse(String(init.body))).toMatchObject({
@@ -618,7 +640,7 @@ test("method sections are separate in both catalogs and keep existing reading ed
       });
       return Response.json(null);
     }
-    return Response.json({ ...course, units: [...course.units, training] });
+    return Response.json({ ...course, units: [...course.units, training, resources] });
   }) as unknown as typeof fetch;
 
   const headers = { Authorization: `Bearer ${token}` };
@@ -639,6 +661,10 @@ test("method sections are separate in both catalogs and keep existing reading ed
       expect(units[0].blocks).toEqual(training.blocks.slice(0, 1));
       expect(units[1].readingEdits).toEqual({ 1: "Filosofía editada" });
       expect(units[2].blocks).toEqual(training.blocks.slice(3));
+      expect(units[3].blocks).toEqual(resources.blocks.slice(0, 1));
+      expect(units[4].title).toBe("La comunicación cambia con el contexto");
+      expect(units[4].blocks).toEqual(resources.blocks.slice(1));
+      expect(units[4].readingEdits).toEqual({ 1: "Contexto editado" });
     }
   }
 

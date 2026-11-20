@@ -30,43 +30,42 @@ const configSchema = z.object({
   ACADEMY_SUPABASE_PUBLIC_KEY: z.string().min(1),
 });
 
-const trainingSpaceId = "intro-5";
-const methodSections = [
-  { id: "intro-5-filosofia", title: "La filosofía del método" },
-  { id: "intro-5-principios", title: "Seis principios de trabajo" },
-];
+const independentSections: Record<string, { id: string; title: string }[]> = {
+  "intro-5": [
+    { id: "intro-5-filosofia", title: "La filosofía del método" },
+    { id: "intro-5-principios", title: "Seis principios de trabajo" },
+  ],
+  "intro-6": [{ id: "intro-6-contexto", title: "La comunicación cambia con el contexto" }],
+};
 
-function splitMethodSections(units: z.infer<typeof courseSchema>["units"]) {
+function splitIntroductionSections(units: z.infer<typeof courseSchema>["units"]) {
   return units.flatMap((unit) => {
-    const original = { ...unit, blockOffset: 0 };
-    if (unit.id !== trainingSpaceId || unit.kind !== "introduction") return [original];
-    const [philosophy, principles] = methodSections.map(({ title }) =>
+    const original = { ...unit, sourceUnitId: unit.id, blockOffset: 0 };
+    const sections = independentSections[unit.id];
+    if (!sections || unit.kind !== "introduction") return [original];
+    const offsets = sections.map(({ title }) =>
       unit.blocks.findIndex((block) => block.kind === "heading" && block.text.trim() === title),
     );
-    if (philosophy <= 0 || principles <= philosophy) return [original];
+    if (offsets.some((offset, index) => offset <= (offsets[index - 1] ?? 0))) return [original];
     return [
-      { ...original, blocks: unit.blocks.slice(0, philosophy) },
-      {
+      { ...original, blocks: unit.blocks.slice(0, offsets[0]) },
+      ...sections.map((section, index) => ({
         ...original,
-        ...methodSections[0],
-        blocks: unit.blocks.slice(philosophy, principles),
-        blockOffset: philosophy,
-      },
-      {
-        ...original,
-        ...methodSections[1],
-        blocks: unit.blocks.slice(principles),
-        blockOffset: principles,
-      },
+        ...section,
+        blocks: unit.blocks.slice(offsets[index], offsets[index + 1]),
+        blockOffset: offsets[index],
+      })),
     ];
   });
 }
 
-function readingBlockLocation(unit: { id: string; blockOffset: number }, index: number) {
-  if (index >= hiddenBlockOffset) return { id: unit.id, index };
-  return unit.blockOffset
-    ? { id: trainingSpaceId, index: unit.blockOffset + index }
-    : { id: unit.id, index };
+function readingBlockLocation(
+  unit: { id: string; sourceUnitId: string; blockOffset: number },
+  index: number,
+) {
+  return index >= hiddenBlockOffset
+    ? { id: unit.id, index }
+    : { id: unit.sourceUnitId, index: unit.blockOffset + index };
 }
 
 function orderedUnits<T extends { id: string }>(units: T[], storedOrder?: string): T[] {
@@ -80,10 +79,11 @@ function orderedUnits<T extends { id: string }>(units: T[], storedOrder?: string
   if (!Array.isArray(order)) return units;
   const ranks = new Map(order.map((id, index) => [id, index]));
   // A saved order created before this split keeps the new sections beside their parent.
-  const parentRank = ranks.get(trainingSpaceId);
-  if (parentRank !== undefined) {
-    methodSections.forEach(({ id }, index) => {
-      if (!ranks.has(id)) ranks.set(id, parentRank + (index + 1) / (methodSections.length + 1));
+  for (const [parent, sections] of Object.entries(independentSections)) {
+    const parentRank = ranks.get(parent);
+    if (parentRank === undefined) continue;
+    sections.forEach(({ id }, index) => {
+      if (!ranks.has(id)) ranks.set(id, parentRank + (index + 1) / (sections.length + 1));
     });
   }
   return [...units].sort(
@@ -417,7 +417,7 @@ export async function handleCampus(request: Request, env: unknown): Promise<Resp
         readingEdits.map((edit) => [`${edit.unit_id}:${edit.block_index}`, edit.body]),
       );
       const activeUnits = orderedUnits(
-        splitMethodSections(course.units).filter(
+        splitIntroductionSections(course.units).filter(
           ({ id }) => !byBlock.has(`${id}:${deletedSectionIndex}`),
         ),
         byBlock.get(`${sectionOrderUnit}:${sectionOrderIndex}`),
@@ -453,6 +453,7 @@ export async function handleCampus(request: Request, env: unknown): Promise<Resp
             id: unit.id,
             title: unit.title,
             blockOffset: unit.blockOffset,
+            sourceUnitId: unit.sourceUnitId,
             blocks: [
               { index: sectionTitleIndex, kind: "heading", original: unit.title },
               ...courseSlides(unit).flatMap(({ blocks }) =>
@@ -488,7 +489,11 @@ export async function handleCampus(request: Request, env: unknown): Promise<Resp
             return reply(400, { error: "reading" });
 
           const location = readingBlockLocation(
-            { id: edit.unit_id, blockOffset: unit?.blockOffset ?? 0 },
+            {
+              id: edit.unit_id,
+              sourceUnitId: unit?.sourceUnitId ?? edit.unit_id,
+              blockOffset: unit?.blockOffset ?? 0,
+            },
             edit.block_index,
           );
           const result = await rpc("academy_admin_write_reading", {
@@ -666,7 +671,7 @@ export async function handleCampus(request: Request, env: unknown): Promise<Resp
       if (!grants.ok) return adminRpcError(grants);
       unlockedLessons = z.array(z.number().int().min(1).max(12)).parse(await grants.json());
     }
-    const units = splitMethodSections(course.units).filter(
+    const units = splitIntroductionSections(course.units).filter(
       (unit) =>
         unit.kind === "introduction" ||
         (unit.kind === "session" &&
@@ -707,11 +712,11 @@ export async function handleCampus(request: Request, env: unknown): Promise<Resp
           ({ unit_id, block_index }) =>
             unit_id === sectionOrderUnit && block_index === sectionOrderIndex,
         )?.body,
-      ).map(({ blockOffset, ...unit }) => {
+      ).map(({ blockOffset, sourceUnitId, ...unit }) => {
         const overrides: Record<number, string> = {};
         const hidden: number[] = [];
         for (const index of unit.blocks.keys()) {
-          const location = readingBlockLocation({ id: unit.id, blockOffset }, index);
+          const location = readingBlockLocation({ id: unit.id, sourceUnitId, blockOffset }, index);
           const body = byBlock.get(`${location.id}:${location.index}`);
           if (body !== undefined) overrides[index] = body;
           if (byBlock.has(`${location.id}:${hiddenBlockOffset + location.index}`))
