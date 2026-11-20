@@ -528,7 +528,10 @@ function Home() {
             <h2 id="inicio-academia" className="font-display text-3xl lg:text-4xl leading-tight">
               Academia Fernando Zea
             </h2>
-            <p className="mt-3 font-display text-xl text-gold">Pensar. Cuestionar. Comunicar.</p>
+            <h3 className="mt-3 font-display text-xl leading-tight sm:text-2xl">
+              Curso de comunicación, oratoria y hablar en público
+            </h3>
+            <p className="mt-2 font-display text-lg text-gold">Pensar. Cuestionar. Comunicar.</p>
             <p className="mt-5 max-w-3xl text-muted-foreground leading-relaxed">
               Desarrolla tus habilidades de oratoria y comunicación con el Método Fernando Zea.
               Entrena el pensamiento crítico y la argumentación con materiales didácticos y
