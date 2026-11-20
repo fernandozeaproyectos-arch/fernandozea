@@ -1,6 +1,7 @@
 import { publicSeo } from "@/lib/public-seo";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { PageShell, SectionLabel } from "@/components/site/PageShell";
+import { ArrowUpRight } from "lucide-react";
 
 export const Route = createFileRoute("/alianzas")({
   head: () => ({
@@ -18,6 +19,32 @@ function Alianzas() {
           <h1 className="font-display text-3xl lg:text-5xl max-w-4xl leading-tight">
             Alianzas Estratégicas en Medios, Agencias, Tecnología y Sector Empresarial · Américas
           </h1>
+          <article
+            id="founders-lab-house"
+            aria-labelledby="founders-lab-house-title"
+            className="mt-8 grid items-center gap-6 scroll-mt-28 rounded-md border border-border bg-card p-6 lg:grid-cols-[minmax(0,1fr)_16rem] lg:p-8"
+          >
+            <div>
+              <h2 id="founders-lab-house-title" className="font-display text-2xl lg:text-3xl">
+                Founders Lab House
+              </h2>
+              <p className="mt-2 font-medium text-gold">
+                Aliado estratégico en innovación, tecnología y crecimiento empresarial.
+              </p>
+              <p className="mt-4 max-w-3xl leading-relaxed text-muted-foreground">
+                Nuestra alianza integral con Founders Lab House combina capacidades en comunicación
+                estratégica, relaciones públicas y posicionamiento de marcas con experiencia en
+                desarrollo tecnológico, inteligencia artificial y estrategia empresarial,
+                permitiéndonos colaborar en la ejecución de proyectos y soluciones integrales para empresas.
+              </p>
+              <a href="https://founderslabhouse.com/" target="_blank" rel="noopener noreferrer" className="mt-3 inline-flex min-h-11 items-center gap-2 text-sm font-medium text-foreground hover:text-gold">
+                Visitar Founders Lab House <ArrowUpRight aria-hidden="true" className="size-4" />
+              </a>
+            </div>
+            <div className="w-full max-w-64 rounded-md bg-zinc-100 p-4">
+              <img src="/founders-lab-house.png" alt="Logotipo de Founders Lab House" width={1840} height={854} className="h-auto w-full" loading="lazy" decoding="async" />
+            </div>
+          </article>
           <div className="grid lg:grid-cols-2 gap-12 mt-12">
             <div className="space-y-5 text-muted-foreground leading-relaxed">
               <p>La fortaleza de nuestra agencia reside tanto en la experiencia de Fernando Zea como en la red estratégica construida durante más de dos décadas de trabajo en medios, negocios, tecnología y relaciones corporativas.</p>

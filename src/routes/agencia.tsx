@@ -1,6 +1,6 @@
 import { publicSeo } from "@/lib/public-seo";
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { Globe, Radio, ShieldAlert, Sparkles, Code2, Brain, Mail } from "lucide-react";
+import { Globe, Radio, ShieldAlert, Sparkles, Code2, Brain, Mail, ArrowRight } from "lucide-react";
 import { PageShell, SectionLabel } from "@/components/site/PageShell";
 import { Testimonials } from "@/components/site/Testimonials";
 import { WhatsAppButton } from "@/components/site/WhatsAppButton";
@@ -45,6 +45,20 @@ function Agencia() {
               <p>Ayudamos a empresas, marcas y líderes a definir su estrategia de comunicación, fortalecer sus relaciones empresariales e institucionales y preparar su presencia en medios. El marketing digital, el desarrollo web y la inteligencia artificial complementan ese trabajo.</p>
               <p>Operamos en México, Estados Unidos, Colombia y los principales mercados de América Latina. Trabajamos con empresas, marcas y líderes que necesitan construir autoridad, gestionar su narrativa, posicionarse en medios y acelerar su crecimiento digital.</p>
               <p>Contamos con alianzas estratégicas con agencias, medios de comunicación, desarrolladores, diseñadores, líderes de opinión e influencers en todo el continente americano, lo que nos permite ofrecer cobertura e impacto real desde Washington hasta Buenos Aires.</p>
+              <div className="border-t border-border pt-5">
+                <h2 className="font-display text-xl text-foreground">
+                  Capacidades ampliadas mediante alianzas estratégicas
+                </h2>
+                <p className="mt-3">
+                  Complementamos nuestra experiencia en comunicación, relaciones públicas y
+                  posicionamiento empresarial mediante alianzas con organizaciones especializadas,
+                  como Founders Lab House, con quien colaboramos en proyectos de estrategia
+                  empresarial, innovación tecnológica, inteligencia artificial y desarrollo de negocios.
+                </p>
+                <Link to="/alianzas" hash="founders-lab-house" className="mt-2 inline-flex min-h-11 items-center gap-2 text-sm font-medium text-gold hover:underline">
+                  Conocer las alianzas estratégicas <ArrowRight aria-hidden="true" className="size-4" />
+                </Link>
+              </div>
             </div>
             <div className="grid sm:grid-cols-2 gap-4">
               {PILLARS.map((p) => (
