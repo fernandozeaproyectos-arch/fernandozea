@@ -23,6 +23,14 @@ import {
 } from "./course-fields";
 import type { Course } from "./types";
 
+function sectionGroup(unit: Course["units"][number]) {
+  if (unit.kind === "session") return "Clases";
+  if (unit.kind === "annex") return "Anexos";
+  return ["intro-1", "intro-2", "intro-3"].includes(unit.id)
+    ? "Introducción y fichas"
+    : "Preparación para el curso";
+}
+
 // The campus server supplies course data after checking the current enrollment.
 export function CourseReader({
   course,
@@ -160,6 +168,12 @@ export function CourseReader({
     return (
       <p className="p-6 text-muted-foreground">El curso todavía no tiene secciones disponibles.</p>
     );
+  const groups = course.units.map(sectionGroup);
+  const preparation = course.units.filter(
+    (_, index) => groups[index] === "Preparación para el curso",
+  );
+  const preparationNumbers = new Map(preparation.map(({ id }, index) => [id, index + 1]));
+  const preparationNumber = preparationNumbers.get(unit.id);
   const slides = slidesByUnit[selected];
   const isPractice = !!unit.sessionNumber && slide === slides.length;
   const slideCount = slides.length + (unit.sessionNumber ? 1 : 0);
@@ -348,13 +362,9 @@ export function CourseReader({
             <ul className="space-y-1">
               {course.units.map((item, index) => (
                 <li key={item.id}>
-                  {course.units[index - 1]?.kind !== item.kind && (
+                  {groups[index - 1] !== groups[index] && (
                     <p className="px-2 pb-2 pt-4 text-xs font-medium uppercase text-muted-foreground">
-                      {item.kind === "introduction"
-                        ? "Introducción y fichas"
-                        : item.kind === "session"
-                          ? "Clases"
-                          : "Anexos"}
+                      {groups[index]}
                     </p>
                   )}
                   <Button
@@ -366,6 +376,7 @@ export function CourseReader({
                     }}
                     className={`h-auto min-h-10 w-full justify-start whitespace-normal px-3 py-2 text-left text-sm leading-relaxed ${selected === index ? "border border-border bg-accent text-foreground" : "text-muted-foreground"}`}
                   >
+                    {preparationNumbers.has(item.id) && `${preparationNumbers.get(item.id)}. `}
                     {item.title}
                   </Button>
                 </li>
@@ -398,7 +409,7 @@ export function CourseReader({
                   ? `Clase ${String(unit.sessionNumber).padStart(2, "0")} / 12`
                   : unit.kind === "annex"
                     ? "Anexo"
-                    : "Introducción y fichas"}
+                    : groups[selected]}
               </p>
               <h1
                 id="course-unit-title"
@@ -409,7 +420,9 @@ export function CourseReader({
                 {unit.title}
               </h1>
               <p className="mt-2 text-sm text-slate-300">
-                Sección {selected + 1} de {course.units.length}
+                {preparationNumber
+                  ? `Sección ${preparationNumber} de ${preparation.length}`
+                  : `Sección ${selected + 1} de ${course.units.length}`}
                 {` · Diapositiva ${slide + 1} de ${slideCount}`}
               </p>
               <progress
