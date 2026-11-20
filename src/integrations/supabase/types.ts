@@ -349,6 +349,15 @@ export type Database = {
       [_ in never]: never
     }
     Functions: {
+      academy_admin_answers: {
+        Args: { target_program: string; target_user: string }
+        Returns: {
+          field_key: string
+          unit_id: string
+          updated_at: string
+          value: string
+        }[]
+      }
       academy_admin_applicants: {
         Args: { target_program: string }
         Returns: {
