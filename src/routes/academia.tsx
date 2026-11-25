@@ -145,8 +145,8 @@ const MODALITIES = [
     icon: Video,
     minutes: 60,
     plans: [
-      { mxn: [3000, 3000, 2900], usd: [185, 185, 180] },
-      { mxn: [1300, 1300, 1300], usd: [85, 85, 80] },
+      { mxn: [4000, 3950, 3950], usd: [245, 245, 245] },
+      { mxn: [1490, 1450, 1450], usd: [95, 95, 95] },
     ],
   },
   {
@@ -155,8 +155,8 @@ const MODALITIES = [
     icon: MapPin,
     minutes: 75,
     plans: [
-      { mxn: [4000, 4000, 3900], usd: [250, 250, 250] },
-      { mxn: [1800, 1800, 1800], usd: [120, 115, 115] },
+      { mxn: [5800, 5800, 5800], usd: [365, 365, 365] },
+      { mxn: [1990, 2000, 2000], usd: [130, 130, 130] },
     ],
   },
 ];
@@ -182,7 +182,7 @@ function ProgramInvestment() {
       <div className="container-px mx-auto max-w-7xl">
         <SectionLabel>Método Fernando Zea · Modalidades e inversión</SectionLabel>
         <h2 id="inversion-titulo" className="font-display text-3xl leading-tight lg:text-4xl">
-          Invierte en tu voz. Potencia tus oportunidades.
+          Invierte en tu comunicación, transforma tu futuro.
         </h2>
         <p className="mt-4 max-w-2xl text-muted-foreground">
           Elige un entrenamiento individual o comparte la experiencia en un grupo reducido. En ambos
@@ -194,9 +194,8 @@ function ProgramInvestment() {
           participante y se necesitan al menos cuatro personas para abrir el grupo.
         </p>
         <p className="mt-3 max-w-2xl text-sm text-muted-foreground">
-          Puedes pagar el programa completo o en{" "}
-          <strong className="font-medium text-foreground">tres parcialidades sin recargo</strong>,
-          antes de las clases 1, 4 y 8.
+          <strong className="font-medium text-gold">3 pagos mensuales sin recargos.</strong> Puedes
+          pagar el programa completo o cubrir cada parcialidad antes de las clases 1, 4 y 8.
         </p>
         <div className="mt-8 grid items-start gap-5 md:grid-cols-2">
           {MODALITIES.map((mode) => (
@@ -209,54 +208,46 @@ function ProgramInvestment() {
               <mode.icon aria-hidden="true" className="mb-4 size-6 text-gold" />
               <h3 className="font-display text-2xl">{mode.title}</h3>
               <p className="mt-3 text-sm text-muted-foreground">
-                12 sesiones de {mode.minutes} minutos · Una por semana durante 12 semanas
+                12 clases de {mode.minutes} minutos · Formación especializada durante 12 semanas
               </p>
               {mode.plans.map((plan, index) => {
                 const format = FORMATS[index];
+                const monthlyAmount = Math.min(...plan.mxn);
+                const equalPayments = plan.mxn.every((amount) => amount === monthlyAmount);
+                const totalMxn = plan.mxn.reduce((total, amount) => total + amount, 0);
+                const totalUsd = plan.usd.reduce((total, amount) => total + amount, 0);
                 return (
                   <div key={format.title} className="mt-6 border-t border-border pt-6">
                     <h4 className="font-display text-xl">{format.title}</h4>
                     <p className="mt-1 text-sm text-muted-foreground">{format.participants}</p>
-                    <p className="mt-4 font-display text-3xl text-gold">
-                      {paymentAmount(
-                        plan.mxn.reduce((total, amount) => total + amount, 0),
-                        "mxn",
-                      )}{" "}
-                      <span className="text-lg">MXN</span>
+                    <p className="mt-4 font-display leading-tight text-gold">
+                      <span className="block text-sm">
+                        {equalPayments ? "3 mensualidades de" : "Desde"}
+                      </span>
+                      <span className="text-3xl">{paymentAmount(monthlyAmount, "mxn")}</span>{" "}
+                      <span className="text-base">MXN{equalPayments ? "" : " al mes"}</span>
                     </p>
-                    <p className="mt-1 text-sm text-muted-foreground">
-                      {paymentAmount(
-                        plan.usd.reduce((total, amount) => total + amount, 0),
-                        "usd",
-                      )}{" "}
-                      para pago internacional
+                    <ol className="mt-3 space-y-2 rounded-md border border-border bg-background/40 p-3 text-sm">
+                      {PAYMENT_CLASSES.map((lesson, payment) => (
+                        <li
+                          key={lesson}
+                          className="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1"
+                        >
+                          <span className="text-muted-foreground">Antes de la clase {lesson}</span>
+                          <span className="font-medium tabular-nums">
+                            {paymentAmount(plan.mxn[payment], "mxn")} MXN{" "}
+                            <span aria-hidden="true">·</span>{" "}
+                            {paymentAmount(plan.usd[payment], "usd")}
+                          </span>
+                        </li>
+                      ))}
+                    </ol>
+                    <p className="mt-3 text-sm">
+                      <span className="text-muted-foreground">Total del programa</span>{" "}
+                      <strong className="font-medium tabular-nums">
+                        {paymentAmount(totalMxn, "mxn")} MXN · {paymentAmount(totalUsd, "usd")}
+                      </strong>
                     </p>
-                    <details className="group mt-4 rounded-md border border-border">
-                      <summary className="flex min-h-11 cursor-pointer list-none items-center justify-between gap-2 px-3 py-2 text-sm font-medium [&::-webkit-details-marker]:hidden">
-                        Ver parcialidades
-                        <ChevronDown
-                          aria-hidden="true"
-                          className="size-4 shrink-0 group-open:rotate-180"
-                        />
-                      </summary>
-                      <ol className="space-y-3 border-t border-border p-3 text-sm">
-                        {PAYMENT_CLASSES.map((lesson, payment) => (
-                          <li
-                            key={lesson}
-                            className="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1"
-                          >
-                            <span className="text-muted-foreground">
-                              Antes de la clase {lesson}
-                            </span>
-                            <span className="font-medium tabular-nums">
-                              {paymentAmount(plan.mxn[payment], "mxn")} MXN{" "}
-                              <span aria-hidden="true">·</span>{" "}
-                              {paymentAmount(plan.usd[payment], "usd")}
-                            </span>
-                          </li>
-                        ))}
-                      </ol>
-                    </details>
                     <div className="mt-4" data-track-location="academia-modalidades">
                       <WhatsAppButton
                         message={`Hola, me interesa conocer la disponibilidad del Método Fernando Zea en modalidad ${mode.contactName}, formato ${format.title.toLowerCase()}.`}
