@@ -1,3 +1,4 @@
+import { OratoryLab } from "./OratoryLab";
 import { usePageMotion } from "@/hooks/use-page-motion";
 import { ReadingText } from "./ReadingText";
 import { ParticipantProfile } from "./ParticipantProfile";
@@ -94,6 +95,8 @@ export function CourseReader({
   } = useAcademyAnswers(accountId, !preview, storageKey, legacyKeys);
   const [drafts, setAnswers] = useState<Record<string, string>>({});
   const [showIndex, setShowIndex] = useState(false);
+  const [showLab, setShowLab] = useState(false);
+  const [labPending, setLabPending] = useState(false);
   const [showProfile, setShowProfile] = useState(false);
   const [savedProfileName, setSavedProfileName] = useState<string>();
   const [practiceInProgress, setPracticeInProgress] = useState(false);
@@ -308,7 +311,7 @@ export function CourseReader({
         <div className="flex flex-wrap items-center gap-3">
           <Button
             variant="outline"
-            disabled={practiceInProgress}
+            disabled={practiceInProgress || showLab}
             aria-expanded={showProfile}
             onClick={() => setShowProfile(!showProfile)}
           >
@@ -316,7 +319,7 @@ export function CourseReader({
           </Button>
           <Button
             variant="outline"
-            disabled={practiceInProgress}
+            disabled={practiceInProgress || showLab}
             aria-expanded={showIndex}
             aria-controls="course-index"
             onClick={() => setShowIndex(!showIndex)}
@@ -324,11 +327,33 @@ export function CourseReader({
             <List aria-hidden="true" />
             {showIndex ? "Ocultar índice" : "Índice del curso"}
           </Button>
+          {!preview && (
+            <Button
+              variant="outline"
+              disabled={practiceInProgress}
+              aria-pressed={showLab}
+              onClick={() => {
+                if (labPending && !window.confirm("¿Salir del Laboratorio con cambios pendientes?"))
+                  return;
+                setShowLab(!showLab);
+                setShowIndex(false);
+                setShowProfile(false);
+              }}
+            >
+              {showLab ? "Volver al curso" : "Laboratorio de Oratoria"}
+            </Button>
+          )}
           {onLogout && (
             <Button
               variant="outline"
               disabled={practiceInProgress || saving === "saving"}
-              onClick={onLogout}
+              onClick={() => {
+                if (
+                  !labPending ||
+                  window.confirm("¿Cerrar sesión con cambios pendientes en el Laboratorio?")
+                )
+                  onLogout();
+              }}
             >
               Cerrar sesión
             </Button>
@@ -350,16 +375,20 @@ export function CourseReader({
           </Button>
         </div>
       )}
-      {studentManual && (
+      {showLab && <OratoryLab onPending={setLabPending} />}
+      {studentManual && !showLab && (
         <div className="mx-auto max-w-6xl px-4 py-5 sm:px-8">
           <ManualReader kind="participant" />
         </div>
       )}
       <div
+        hidden={showLab}
         className={
-          showIndex
-            ? "mx-auto grid max-w-7xl lg:grid-cols-[17rem_minmax(0,1fr)]"
-            : "mx-auto max-w-6xl"
+          showLab
+            ? "hidden"
+            : showIndex
+              ? "mx-auto grid max-w-7xl lg:grid-cols-[17rem_minmax(0,1fr)]"
+              : "mx-auto max-w-6xl"
         }
       >
         {showIndex && (

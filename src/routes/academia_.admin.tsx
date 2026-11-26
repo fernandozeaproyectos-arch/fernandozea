@@ -1,3 +1,4 @@
+import { OratoryLabAdmin } from "@/components/campus/OratoryLabAdmin";
 import {
   deletedSectionIndex,
   sectionTitleIndex,
@@ -114,7 +115,7 @@ async function adminRequest<T>(
 }
 
 function Admin() {
-  const [view, setView] = useState<"applicants" | "questions" | "reading" | "evaluation">(
+  const [view, setView] = useState<"applicants" | "questions" | "reading" | "evaluation" | "lab">(
     "applicants",
   );
   return (
@@ -167,6 +168,14 @@ function Admin() {
         >
           Evaluación
         </Button>
+        <Button
+          variant={view === "lab" ? "default" : "outline"}
+          aria-pressed={view === "lab"}
+          onClick={() => setView("lab")}
+          className="whitespace-normal"
+        >
+          Laboratorio de Oratoria
+        </Button>
       </nav>
       {view === "applicants" ? (
         <Applicants />
@@ -174,6 +183,8 @@ function Admin() {
         <Questions />
       ) : view === "reading" ? (
         <ReadingEditor />
+      ) : view === "lab" ? (
+        <OratoryLabAdmin />
       ) : (
         <InstructorStudio />
       )}

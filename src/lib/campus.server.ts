@@ -1,3 +1,4 @@
+import { labAction, labThumbnailUrl, youtubeId, youtubeWatch } from "./campus-lab";
 import { practiceAction } from "./campus-practice";
 import { canReadManual } from "./manual-access";
 import { courseSlides } from "../components/campus/course-fields";
@@ -227,9 +228,10 @@ export async function handleCampus(request: Request, env: unknown): Promise<Resp
   const endpoint = url.pathname;
   const admin = endpoint === "/api/campus/admin";
   const practice = endpoint === "/api/campus/practice";
+  const laboratory = endpoint === "/api/campus/lab";
   const method = request.method;
   const allowed =
-    admin || practice
+    admin || practice || laboratory
       ? ["GET", "POST"]
       : endpoint === "/api/campus/course" || endpoint === "/api/campus/manual"
         ? ["GET"]
@@ -252,7 +254,7 @@ export async function handleCampus(request: Request, env: unknown): Promise<Resp
   const authorization = request.headers.get("authorization");
   const bearer = authorization?.startsWith("Bearer ") ? authorization.slice(7) : undefined;
   const session = tokenSchema.safeParse(bearer ?? cookie);
-  if ((method === "GET" || admin || practice) && !session.success)
+  if ((method === "GET" || admin || practice || laboratory) && !session.success)
     return reply(401, { error: "session" });
 
   const bindings = { ...process.env, ...(env as Record<string, unknown>) };
@@ -315,6 +317,64 @@ export async function handleCampus(request: Request, env: unknown): Promise<Resp
         headers: { Authorization: `Bearer ${token}`, "Content-Type": "application/json" },
         body: JSON.stringify(args),
       });
+
+    if (laboratory) {
+      const params = { target_program: programId };
+      if (method === "POST") {
+        const action = labAction.safeParse(await request.json().catch(() => null));
+        if (!action.success) return reply(400, { error: "lab-data" });
+        const result = await rpc("academy_lab_write", { ...params, payload: action.data });
+        if (result.status === 409) return reply(409, { error: "lab-conflict" });
+        return result.ok ? reply(200, await result.json()) : adminRpcError(result);
+      }
+      const view = url.searchParams.get("view");
+      if (view === "metadata") {
+        const id = youtubeId(url.searchParams.get("url") ?? "");
+        if (!id) return reply(400, { error: "lab-url" });
+        const permission = await rpc("academy_is_admin", {});
+        if (!permission.ok) return adminRpcError(permission);
+        if ((await permission.json()) !== true) return reply(403, { error: "access" });
+        const endpoint = new URL("https://www.youtube.com/oembed");
+        endpoint.searchParams.set("url", youtubeWatch(id));
+        endpoint.searchParams.set("format", "json");
+        try {
+          const metadata = await fetch(endpoint, {
+            signal: AbortSignal.timeout(3500),
+            redirect: "error",
+          });
+          if (metadata.ok) {
+            const details = z
+              .object({ title: z.string(), thumbnail_url: z.string() })
+              .safeParse(await metadata.json());
+            if (details.success)
+              return reply(200, {
+                title: details.data.title.trim().slice(0, 160),
+                thumbnail: labThumbnailUrl(details.data.thumbnail_url)
+                  ? details.data.thumbnail_url
+                  : "",
+              });
+          }
+        } catch {
+          // Private, unavailable or restricted videos can be completed manually.
+        }
+        return reply(200, { title: "", thumbnail: "" });
+      }
+      if (view === "students") {
+        const result = await rpc("academy_admin_applicants", params);
+        return result.ok ? reply(200, await result.json()) : adminRpcError(result);
+      }
+      if (view === "review") {
+        const student = z.string().uuid().safeParse(url.searchParams.get("student"));
+        if (!student.success) return reply(400, { error: "lab-student" });
+        const result = await rpc("academy_admin_lab_review", {
+          ...params,
+          target_student: student.data,
+        });
+        return result.ok ? reply(200, await result.json()) : adminRpcError(result);
+      }
+      const result = await rpc("academy_lab_catalog", { ...params, admin_view: view === "admin" });
+      return result.ok ? reply(200, await result.json()) : adminRpcError(result);
+    }
 
     if (practice) {
       if (method === "GET") {
