@@ -318,6 +318,38 @@ export type Database = {
           },
         ]
       }
+      academy_reading_edits: {
+        Row: {
+          block_index: number
+          body: string
+          program_id: string
+          source_version: string
+          unit_id: string
+        }
+        Insert: {
+          block_index: number
+          body: string
+          program_id: string
+          source_version: string
+          unit_id: string
+        }
+        Update: {
+          block_index?: number
+          body?: string
+          program_id?: string
+          source_version?: string
+          unit_id?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "academy_reading_edits_program_id_fkey"
+            columns: ["program_id"]
+            isOneToOne: false
+            referencedRelation: "academy_programs"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
       academy_user_roles: {
         Row: {
           created_at: string
@@ -388,6 +420,17 @@ export type Database = {
           question_type: string
           reset_question: boolean
           target_key: string
+          target_program: string
+          target_source: string
+          target_unit: string
+        }
+        Returns: undefined
+      }
+      academy_admin_write_reading: {
+        Args: {
+          new_body: string
+          reset_block: boolean
+          target_block: number
           target_program: string
           target_source: string
           target_unit: string
