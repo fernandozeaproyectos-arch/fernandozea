@@ -53,8 +53,8 @@ export async function labRequest<T>(query = "", action?: LabAction): Promise<T> 
   }) as Promise<T>;
 }
 
-export async function loadLabCatalog(admin = false) {
-  const data = await labRequest<unknown>(admin ? "?view=admin" : "");
+export async function loadLabCatalog(view: "student" | "admin" | "student-preview" = "student") {
+  const data = await labRequest<unknown>(view === "student" ? "" : "?view=" + view);
   const parsed = labCatalogSchema.safeParse(data);
   if (!parsed.success)
     throw new Error(

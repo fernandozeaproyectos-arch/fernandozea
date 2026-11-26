@@ -327,7 +327,10 @@ export async function handleCampus(request: Request, env: unknown): Promise<Resp
 
     if (laboratory) {
       const params = { target_program: programId };
+      const view = url.searchParams.get("view");
+      const studentPreview = view === "student-preview";
       if (method === "POST") {
+        if (studentPreview) return reply(405, { error: "method" });
         const action = labAction.safeParse(await request.json().catch(() => null));
         if (!action.success) return reply(400, { error: "lab-data" });
         const result = await rpc("academy_lab_write", { ...params, payload: action.data });
@@ -337,7 +340,6 @@ export async function handleCampus(request: Request, env: unknown): Promise<Resp
           return reply(502, { error: "lab-save-contract" });
         return reply(200, body);
       }
-      const view = url.searchParams.get("view");
       if (view === "metadata") {
         const id = youtubeId(url.searchParams.get("url") ?? "");
         if (!id) return reply(400, { error: "lab-url" });
@@ -382,11 +384,23 @@ export async function handleCampus(request: Request, env: unknown): Promise<Resp
         });
         return result.ok ? reply(200, await result.json()) : labRpcError(result);
       }
-      const result = await rpc("academy_lab_catalog", { ...params, admin_view: view === "admin" });
+      const result = await rpc("academy_lab_catalog", {
+        ...params,
+        admin_view: view === "admin" || studentPreview,
+      });
       if (!result.ok) return labRpcError(result);
       const catalog = labCatalogSchema.safeParse(await result.json().catch(() => null));
       return catalog.success
-        ? reply(200, catalog.data)
+        ? reply(
+            200,
+            studentPreview
+              ? {
+                  ...catalog.data,
+                  videos: catalog.data.videos.filter((video) => video.published),
+                  activity: [],
+                }
+              : catalog.data,
+          )
         : reply(502, { error: "lab-catalog-contract" });
     }
 

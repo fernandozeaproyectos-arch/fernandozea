@@ -11,7 +11,7 @@ import type { PracticeAttempt } from "@/lib/campus-practice";
 import fzLogo from "@/assets/fz-logo.png.asset.json";
 import { PracticeStudio } from "./PracticeStudio";
 import { useEffect, useMemo, useRef, useState } from "react";
-import { ArrowLeft, ArrowRight, BookOpen, List, LockKeyhole, AudioLines } from "lucide-react";
+import { ArrowLeft, ArrowRight, BookOpen, List, LockKeyhole, AudioLines, Film } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
@@ -327,22 +327,22 @@ export function CourseReader({
             <List aria-hidden="true" />
             {showIndex ? "Ocultar índice" : "Índice del curso"}
           </Button>
-          {!preview && (
-            <Button
-              variant="outline"
-              disabled={practiceInProgress}
-              aria-pressed={showLab}
-              onClick={() => {
-                if (labPending && !window.confirm("¿Salir del Laboratorio con cambios pendientes?"))
-                  return;
-                setShowLab(!showLab);
-                setShowIndex(false);
-                setShowProfile(false);
-              }}
-            >
-              {showLab ? "Volver al curso" : "Laboratorio de Oratoria"}
-            </Button>
-          )}
+          <Button
+            variant={showLab ? "outline" : "default"}
+            className="order-first w-full sm:order-none sm:w-auto"
+            disabled={practiceInProgress}
+            aria-pressed={showLab}
+            onClick={() => {
+              if (labPending && !window.confirm("¿Salir del Laboratorio con cambios pendientes?"))
+                return;
+              setShowLab(!showLab);
+              setShowIndex(false);
+              setShowProfile(false);
+            }}
+          >
+            {showLab ? <ArrowLeft aria-hidden="true" /> : <Film aria-hidden="true" />}
+            {showLab ? "Volver al curso" : "Laboratorio de Oratoria"}
+          </Button>
           {onLogout && (
             <Button
               variant="outline"
@@ -375,7 +375,7 @@ export function CourseReader({
           </Button>
         </div>
       )}
-      {showLab && <OratoryLab onPending={setLabPending} />}
+      {showLab && <OratoryLab onPending={setLabPending} preview={preview} />}
       {studentManual && !showLab && (
         <div className="mx-auto max-w-6xl px-4 py-5 sm:px-8">
           <ManualReader kind="participant" />

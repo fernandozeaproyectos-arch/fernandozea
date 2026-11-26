@@ -678,7 +678,7 @@ export function OratoryLabAdmin() {
 
   useEffect(() => {
     let active = true;
-    loadLabCatalog(true)
+    loadLabCatalog("admin")
       .then((result) => {
         if (!active) return;
         setCatalog(result);
@@ -709,7 +709,7 @@ export function OratoryLabAdmin() {
         setTypeFilter("");
         setStatusFilter("");
         try {
-          const updated = await loadLabCatalog(true);
+          const updated = await loadLabCatalog("admin");
           const saved = updated.videos.find((video) =>
             action.video.id
               ? video.id === action.video.id

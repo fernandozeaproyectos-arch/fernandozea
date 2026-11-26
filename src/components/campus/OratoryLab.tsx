@@ -39,7 +39,13 @@ function VideoThumbnail({ video }: { video: LabVideo }) {
 const normalizeSearch = (value: string) =>
   value.normalize("NFD").replace(/\p{M}/gu, "").toLocaleLowerCase("es");
 
-export function OratoryLab({ onPending }: { onPending: (pending: boolean) => void }) {
+export function OratoryLab({
+  onPending,
+  preview = false,
+}: {
+  onPending: (pending: boolean) => void;
+  preview?: boolean;
+}) {
   const [catalog, setCatalog] = useState<LabCatalog>();
   const [error, setError] = useState("");
   const [revision, setRevision] = useState(0);
@@ -55,7 +61,7 @@ export function OratoryLab({ onPending }: { onPending: (pending: boolean) => voi
 
   useEffect(() => {
     let active = true;
-    loadLabCatalog()
+    loadLabCatalog(preview ? "student-preview" : "student")
       .then((data) => {
         if (active) setCatalog(data);
       })
@@ -65,7 +71,7 @@ export function OratoryLab({ onPending }: { onPending: (pending: boolean) => voi
     return () => {
       active = false;
     };
-  }, [revision]);
+  }, [preview, revision]);
 
   const activity = new Map(catalog?.activity.map((row) => [row.video_id, row]));
   const categories = new Map(catalog?.categories.map(({ id, name }) => [id, name]));
@@ -113,11 +119,23 @@ export function OratoryLab({ onPending }: { onPending: (pending: boolean) => voi
     setFeedback("");
     setNotice("");
     try {
-      const result = await labRequest<LabActivity>("", {
-        action: "activity",
-        video_id: selected,
-        ...values,
-      });
+      const result = preview
+        ? {
+            video_id: selected,
+            viewed_at:
+              values.viewed === undefined
+                ? (state?.viewed_at ?? null)
+                : values.viewed
+                  ? (state?.viewed_at ?? new Date().toISOString())
+                  : null,
+            favorite: values.favorite ?? state?.favorite ?? false,
+            reflection: values.reflection?.trim() ?? state?.reflection ?? "",
+          }
+        : await labRequest<LabActivity>("", {
+            action: "activity",
+            video_id: selected,
+            ...values,
+          });
       setCatalog(
         (current) =>
           current && {
@@ -130,7 +148,7 @@ export function OratoryLab({ onPending }: { onPending: (pending: boolean) => voi
       );
       if (values.reflection !== undefined) {
         setReflection(result.reflection);
-        setNotice("Reflexión guardada.");
+        setNotice(preview ? "Reflexión simulada." : "Reflexión guardada.");
       }
     } catch (reason) {
       setFeedback((reason as Error).message);
@@ -150,6 +168,12 @@ export function OratoryLab({ onPending }: { onPending: (pending: boolean) => voi
           comunican.
         </p>
       </header>
+      {preview && (
+        <p className="rounded-md border border-gold/30 px-4 py-3 text-sm text-muted-foreground">
+          Vista de estudiante. Los favoritos, videos vistos y reflexiones se simulan hasta que
+          salgas del Laboratorio.
+        </p>
+      )}
       {error && (
         <div className="space-y-2">
           <p role="alert">{error}</p>
@@ -260,7 +284,9 @@ export function OratoryLab({ onPending }: { onPending: (pending: boolean) => voi
               onChange={(event) => setReflection(event.currentTarget.value)}
             />
             <p className="text-sm text-muted-foreground">
-              Tu instructor puede consultar lo que guardes.
+              {preview
+                ? "Esta reflexión solo se guarda en la simulación."
+                : "Tu instructor puede consultar lo que guardes."}
             </p>
             <Button
               type="submit"

@@ -783,3 +783,48 @@ test("lab catalog rejects incompatible RPC output and preserves an actual empty 
   expect(response.status).toBe(200);
   expect(await response.json()).toEqual(empty);
 });
+
+test("lab student preview uses admin authorization and returns only published content without activity", async () => {
+  const video = {
+    id: program,
+    youtube_id: "MM5X4gCnaiQ",
+    title: "Video",
+    thumbnail: "",
+    category_ids: [program],
+    classification: "mixed",
+    description: "",
+    observation: "",
+    question: "",
+    start_seconds: null,
+    end_seconds: null,
+    sort_order: 0,
+    featured: false,
+    published: true,
+  };
+  const catalog = {
+    categories: [{ id: program, name: "Oratoria", sort_order: 1 }],
+    videos: [video, { ...video, youtube_id: "abcdefghijk", published: false }],
+    activity: [{ video_id: program, viewed_at: null, favorite: true, reflection: "Privada" }],
+  };
+  const request = (method = "GET") =>
+    new Request(`${origin}/api/campus/lab?view=student-preview`, {
+      method,
+      headers: { origin, Authorization: `Bearer ${token}` },
+    });
+  const denied = mock(async () => Response.json({ code: "42501" }, { status: 403 }));
+  globalThis.fetch = denied as unknown as typeof fetch;
+  expect((await handleCampus(request(), config)).status).toBe(403);
+
+  const rpc = mock(async (url: string, init: RequestInit) => {
+    expect(url).toEndWith("/rest/v1/rpc/academy_lab_catalog");
+    expect(JSON.parse(String(init.body))).toEqual({ target_program: program, admin_view: true });
+    expect(new Headers(init.headers).get("authorization")).toBe(`Bearer ${token}`);
+    return Response.json(catalog);
+  });
+  globalThis.fetch = rpc as unknown as typeof fetch;
+  const response = await handleCampus(request(), config);
+  expect(response.status).toBe(200);
+  expect(await response.json()).toEqual({ ...catalog, videos: [video], activity: [] });
+  expect((await handleCampus(request("POST"), config)).status).toBe(405);
+  expect(rpc).toHaveBeenCalledTimes(1);
+});
