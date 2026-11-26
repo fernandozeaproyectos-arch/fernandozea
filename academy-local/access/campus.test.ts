@@ -732,3 +732,38 @@ test("the context, speech activity and diagnosis precede class one and retain an
     "Cuando hablo, quiero que los demás me recuerden como…",
   );
 });
+
+test("lab reports specific database conflicts and never treats an unrelated read error as invalid form data", async () => {
+  const headers = { origin, Authorization: `Bearer ${token}` };
+  const request = (action?: object) =>
+    new Request(`${origin}/api/campus/lab${action ? "" : "?view=admin"}`, {
+      headers,
+      ...(action ? { method: "POST", body: JSON.stringify(action) } : {}),
+    });
+  const upstream = (status: number, code: string, message: string) => {
+    globalThis.fetch = mock(async () =>
+      Response.json({ code, message }, { status }),
+    ) as unknown as typeof fetch;
+  };
+
+  upstream(400, "22P02", "invalid database input");
+  const read = await handleCampus(request(), config);
+  expect(read.status).toBe(502);
+  expect(await read.json()).toEqual({ error: "lab-upstream" });
+
+  upstream(409, "23505", 'duplicate key violates unique constraint "academy_lab_category_name"');
+  const duplicate = await handleCampus(
+    request({ action: "category", name: "Oratoria", sort_order: 0 }),
+    config,
+  );
+  expect(duplicate.status).toBe(409);
+  expect(await duplicate.json()).toEqual({ error: "lab-duplicate-category" });
+
+  upstream(400, "22023", "Unknown category");
+  const missing = await handleCampus(
+    request({ action: "category", id: program, name: "Oratoria", sort_order: 0 }),
+    config,
+  );
+  expect(missing.status).toBe(400);
+  expect(await missing.json()).toEqual({ error: "lab-category-missing" });
+});

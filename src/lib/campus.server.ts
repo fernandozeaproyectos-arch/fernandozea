@@ -324,15 +324,14 @@ export async function handleCampus(request: Request, env: unknown): Promise<Resp
         const action = labAction.safeParse(await request.json().catch(() => null));
         if (!action.success) return reply(400, { error: "lab-data" });
         const result = await rpc("academy_lab_write", { ...params, payload: action.data });
-        if (result.status === 409) return reply(409, { error: "lab-conflict" });
-        return result.ok ? reply(200, await result.json()) : adminRpcError(result);
+        return result.ok ? reply(200, await result.json()) : labRpcError(result);
       }
       const view = url.searchParams.get("view");
       if (view === "metadata") {
         const id = youtubeId(url.searchParams.get("url") ?? "");
         if (!id) return reply(400, { error: "lab-url" });
         const permission = await rpc("academy_is_admin", {});
-        if (!permission.ok) return adminRpcError(permission);
+        if (!permission.ok) return labRpcError(permission);
         if ((await permission.json()) !== true) return reply(403, { error: "access" });
         const endpoint = new URL("https://www.youtube.com/oembed");
         endpoint.searchParams.set("url", youtubeWatch(id));
@@ -361,7 +360,7 @@ export async function handleCampus(request: Request, env: unknown): Promise<Resp
       }
       if (view === "students") {
         const result = await rpc("academy_admin_applicants", params);
-        return result.ok ? reply(200, await result.json()) : adminRpcError(result);
+        return result.ok ? reply(200, await result.json()) : labRpcError(result);
       }
       if (view === "review") {
         const student = z.string().uuid().safeParse(url.searchParams.get("student"));
@@ -370,10 +369,10 @@ export async function handleCampus(request: Request, env: unknown): Promise<Resp
           ...params,
           target_student: student.data,
         });
-        return result.ok ? reply(200, await result.json()) : adminRpcError(result);
+        return result.ok ? reply(200, await result.json()) : labRpcError(result);
       }
       const result = await rpc("academy_lab_catalog", { ...params, admin_view: view === "admin" });
-      return result.ok ? reply(200, await result.json()) : adminRpcError(result);
+      return result.ok ? reply(200, await result.json()) : labRpcError(result);
     }
 
     if (practice) {
@@ -882,6 +881,37 @@ export async function handleCampus(request: Request, env: unknown): Promise<Resp
     if (error instanceof AccessDenied) return reply(403, { error: "access" });
     return reply(503, { error: "unavailable" });
   }
+}
+
+async function labRpcError(response: Response) {
+  const detail: { code?: string; message?: string } | null = await response
+    .clone()
+    .json()
+    .catch(() => null);
+  if (detail?.code === "23505") {
+    if (detail.message?.includes("academy_lab_category_name"))
+      return reply(409, { error: "lab-duplicate-category" });
+    if (detail.message?.includes("academy_lab_videos_program_id_youtube_id_key"))
+      return reply(409, { error: "lab-duplicate-video" });
+  }
+  if (detail?.code === "22023") {
+    const reasons = {
+      "Unknown category": "lab-category-missing",
+      "Unknown video": "lab-video-missing",
+      "Unavailable video": "lab-video-unavailable",
+      "Invalid program": "lab-program",
+    };
+    const error = reasons[detail.message as keyof typeof reasons];
+    if (typeof error === "string") return reply(400, { error });
+  }
+  if (detail?.code === "42501") return reply(403, { error: "access" });
+  if (response.status === 400 || response.status === 409) {
+    const fallback = await adminRpcError(response);
+    return fallback.status === 400 || response.status === 409
+      ? reply(502, { error: "lab-upstream" })
+      : fallback;
+  }
+  return adminRpcError(response);
 }
 
 async function adminRpcError(response: Response) {

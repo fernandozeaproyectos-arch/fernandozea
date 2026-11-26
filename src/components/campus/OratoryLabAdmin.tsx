@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState, type FormEvent, type ReactNode } from "react";
+import { Film, Plus, Upload } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
@@ -6,6 +7,7 @@ import { Textarea } from "@/components/ui/textarea";
 import { labRequest } from "@/lib/campus-lab-client";
 import {
   labAction,
+  labThumbnailUrl,
   labTypes,
   youtubeId,
   youtubeThumbnail,
@@ -20,7 +22,7 @@ import {
 import type { Applicant } from "@/lib/campus-admin-contracts";
 
 const selectClass = "block w-full rounded-md border border-input bg-background p-2 text-sm";
-const panel = "space-y-4 rounded-xl border border-border bg-card p-4 sm:p-6";
+const panel = "space-y-4 rounded-xl border border-border bg-background/55 p-5 sm:p-7";
 
 function Field({ name, label, children }: { name: string; label: string; children: ReactNode }) {
   return (
@@ -48,236 +50,421 @@ function parseTime(value: string) {
   return Number(match[1]) * 60 + Number(match[2]);
 }
 
+const steps = ["Video", "Clasificación", "Contenido complementario"];
+const adminTypes = { ...labTypes, bad: "Errores que debemos evitar" };
+
+function Thumbnail({ id, src }: { id: string; src?: string }) {
+  const [failed, setFailed] = useState("");
+  const image = src || (id && youtubeThumbnail(id));
+  return (
+    <div className="relative grid aspect-video place-items-center overflow-hidden rounded-md bg-black/35">
+      {image && failed !== image ? (
+        <img
+          src={image}
+          onError={() => setFailed(image)}
+          loading="lazy"
+          referrerPolicy="no-referrer"
+          alt=""
+          className="absolute size-full object-cover"
+        />
+      ) : (
+        <Film aria-hidden="true" className="size-7 text-muted-foreground" />
+      )}
+    </div>
+  );
+}
+
 function VideoEditor({
   video,
   categories,
-  busy,
+  videos,
   save,
+  busy,
+  close,
+  serverError,
 }: {
   video?: LabVideo;
   categories: LabCategory[];
-  busy: boolean;
+  videos: LabVideo[];
   save: (action: LabAction, message: string) => Promise<boolean>;
+  busy: boolean;
+  close: () => void;
+  serverError: string;
 }) {
-  const [url, setUrl] = useState(video ? youtubeWatch(video.youtube_id) : "");
-  const [title, setTitle] = useState(video?.title ?? "");
-  const [thumbnail, setThumbnail] = useState(video?.thumbnail ?? "");
-  const [loading, setLoading] = useState(false);
+  const [step, setStep] = useState(0);
+  const [draft, setDraft] = useState({
+    url: video ? youtubeWatch(video.youtube_id) : "",
+    title: video?.title ?? "",
+    thumbnail: video?.thumbnail ?? "",
+    category_ids: video?.category_ids ?? [],
+    classification: video?.classification ?? "mixed",
+    description: video?.description ?? "",
+    observation: video?.observation ?? "",
+    question: video?.question ?? "",
+    start: asTime(video?.start_seconds),
+    end: asTime(video?.end_seconds),
+    order: String(video?.sort_order ?? 0),
+    featured: video?.featured ?? false,
+  });
   const [info, setInfo] = useState("");
-  const lookup = useRef("");
-  const enteredUrl = useRef(url);
+  const [error, setError] = useState("");
+  const [advanced, setAdvanced] = useState(false);
+  const id = youtubeId(draft.url);
+  const [retry, setRetry] = useState(0);
+  const editorHeading = useRef<HTMLHeadingElement>(null);
 
-  async function readMetadata(force = false) {
-    const id = youtubeId(url);
-    if (!id || loading || (!force && lookup.current === id)) return;
-    lookup.current = id;
-    setLoading(true);
-    setInfo("");
-    try {
-      const data = await metadata(url);
-      if (enteredUrl.current !== url) return;
-      if (data.title) setTitle((current) => current || data.title);
-      if (data.thumbnail) setThumbnail((current) => current || data.thumbnail);
-      setInfo(
-        data.title && data.thumbnail
-          ? "Datos consultados en YouTube. Puedes editarlos."
-          : "Puedes completar el título y la miniatura manualmente.",
-      );
-    } catch {
-      if (enteredUrl.current === url)
-        setInfo("No se pudieron consultar los datos. Puedes completarlos manualmente.");
-    } finally {
-      setLoading(false);
-    }
+  useEffect(() => {
+    if (!id || (id === video?.youtube_id && !retry)) return;
+    let active = true;
+    const timer = window.setTimeout(async () => {
+      setInfo("Consultando YouTube…");
+      try {
+        const result = await metadata(youtubeWatch(id));
+        if (!active) return;
+        setDraft((current) => ({
+          ...current,
+          title: current.title || result.title,
+          thumbnail: current.thumbnail || result.thumbnail,
+        }));
+        setInfo(
+          result.title ? "Título consultado en YouTube." : "Puedes escribir el título manualmente.",
+        );
+      } catch (reason) {
+        if (active) setInfo(`${(reason as Error).message} Puedes completar los datos manualmente.`);
+      }
+    }, 350);
+    return () => {
+      active = false;
+      window.clearTimeout(timer);
+    };
+  }, [id, retry, video?.youtube_id]);
+
+  function update<K extends keyof typeof draft>(key: K, value: (typeof draft)[K]) {
+    setDraft((current) => ({ ...current, [key]: value }));
+    setError("");
   }
 
-  function submit(event: FormEvent<HTMLFormElement>) {
-    event.preventDefault();
-    const form = event.currentTarget;
-    const data = new FormData(form);
-    const text = (name: string) => String(data.get(name) ?? "");
-    const action = labAction.safeParse({
+  function goTo(next: number) {
+    setStep(next);
+    requestAnimationFrame(() => editorHeading.current?.focus());
+  }
+
+  function validateVideo() {
+    if (!id) return "Pega un enlace válido de YouTube, incluidos enlaces cortos o Shorts.";
+    if (!draft.title.trim()) return "Escribe el título antes de continuar.";
+    if (videos.some((item) => item.youtube_id === id && item.id !== video?.id))
+      return "Este video ya está en la biblioteca. Abre su ficha para editarlo.";
+    return "";
+  }
+
+  function next() {
+    const message = step === 0 ? validateVideo() : "";
+    setError(message);
+    if (!message) goTo(step + 1);
+  }
+
+  async function submit(published: boolean) {
+    const videoError = validateVideo();
+    if (videoError) {
+      setError(videoError);
+      goTo(0);
+      return;
+    }
+    if (published && !draft.category_ids.length) {
+      setError("Selecciona al menos una categoría para publicar el video.");
+      goTo(1);
+      return;
+    }
+    const start = parseTime(draft.start);
+    const end = parseTime(draft.end);
+    const thumbnail = draft.thumbnail.trim();
+    const order = Number(draft.order);
+    const problem =
+      thumbnail && !labThumbnailUrl(thumbnail)
+        ? "La miniatura debe tener una URL HTTPS válida."
+        : [start, end].some((time) => time !== null && (!Number.isFinite(time) || time > 86400))
+          ? "Escribe los tiempos en formato mm:ss, con un máximo de 1440:00."
+          : end !== null && end <= (start ?? 0)
+            ? "El fin debe ser posterior al inicio."
+            : !draft.order.trim() || !Number.isInteger(order) || order < 0 || order > 1000000
+              ? "El orden debe ser un entero entre 0 y 1 000 000."
+              : "";
+    if (problem) {
+      setAdvanced(true);
+      setError(problem);
+      return;
+    }
+    const payload = labAction.safeParse({
       action: "video",
       video: {
         id: video?.id,
-        youtube_id: youtubeId(url),
-        title,
-        thumbnail: thumbnail.trim(),
-        category_ids: data.getAll("categories"),
-        classification: text("classification"),
-        description: text("description"),
-        observation: text("observation"),
-        question: text("question"),
-        start_seconds: parseTime(text("start")),
-        end_seconds: parseTime(text("end")),
-        sort_order: Number(text("order")),
-        featured: data.has("featured"),
-        published: text("status") === "published",
+        youtube_id: id,
+        title: draft.title,
+        thumbnail,
+        category_ids: draft.category_ids,
+        classification: draft.classification,
+        description: draft.description,
+        observation: draft.observation,
+        question: draft.question,
+        start_seconds: start,
+        end_seconds: end,
+        sort_order: order,
+        featured: draft.featured,
+        published,
       },
     });
-    if (!action.success) {
-      setInfo(
-        "Revisa la URL, el título y los tiempos en formato mm:ss. Para publicar, elige al menos una categoría.",
-      );
+    if (!payload.success) {
+      setError("Revisa la longitud de los textos y selecciona hasta 50 categorías.");
       return;
     }
-    void save(action.data, video ? "Video actualizado." : "Video registrado.").then((saved) => {
-      if (!saved || video) return;
-      form.reset();
-      enteredUrl.current = "";
-      lookup.current = "";
-      setUrl("");
-      setTitle("");
-      setThumbnail("");
-      setInfo("");
-    });
+    if (
+      video?.published &&
+      !published &&
+      !window.confirm("¿Retirar este video de la biblioteca de las alumnas?")
+    )
+      return;
+    if (await save(payload.data, published ? "Video publicado." : "Borrador guardado.")) close();
   }
 
+  const choice =
+    "flex min-h-11 cursor-pointer items-center gap-3 rounded-md border border-border px-3 py-2 text-sm has-[:checked]:border-gold/70 has-[:checked]:bg-gold/10";
   return (
-    <form className={panel} onSubmit={submit}>
-      <h3 className="font-display text-xl">{video ? "Editar video" : "Agregar video"}</h3>
-      <fieldset className="space-y-4" disabled={busy}>
-        <Field name="lab-admin-url" label="URL de YouTube">
-          <Input
-            id="lab-admin-url"
-            type="url"
-            required
-            value={url}
-            onChange={(event) => {
-              enteredUrl.current = event.currentTarget.value;
-              setUrl(enteredUrl.current);
-            }}
-            onBlur={() => {
-              if (!video || youtubeId(url) !== video.youtube_id) void readMetadata();
-            }}
-          />
-        </Field>
-        <Button
-          type="button"
-          variant="outline"
-          disabled={loading || !youtubeId(url)}
-          onClick={() => void readMetadata(true)}
-        >
-          {loading ? "Consultando YouTube…" : "Consultar datos de YouTube"}
+    <section aria-labelledby="lab-video-editor-title" className={panel}>
+      <div className="flex flex-wrap items-center justify-between gap-3">
+        <h3 id="lab-video-editor-title" className="font-display text-2xl">
+          {video ? "Editar video" : "Agregar video"}
+        </h3>
+        <Button variant="ghost" disabled={busy} onClick={close}>
+          Volver a la biblioteca
         </Button>
-        <Field name="lab-admin-title" label="Título">
-          <Input
-            id="lab-admin-title"
-            required
-            maxLength={160}
-            value={title}
-            onChange={(event) => setTitle(event.currentTarget.value)}
-          />
-        </Field>
-        <Field name="lab-admin-thumb" label="URL de miniatura (opcional)">
-          <Input
-            id="lab-admin-thumb"
-            type="url"
-            maxLength={2048}
-            placeholder="Miniatura de YouTube por defecto"
-            value={thumbnail}
-            onChange={(event) => setThumbnail(event.currentTarget.value)}
-          />
-        </Field>
-        <fieldset className="grid gap-1 sm:grid-cols-2">
-          <legend className="mb-2 text-sm font-medium">Categorías</legend>
-          {categories.map(({ id, name }) => (
-            <label className="flex min-h-11 items-center gap-2 break-words text-sm" key={id}>
-              <input
-                type="checkbox"
-                name="categories"
-                value={id}
-                defaultChecked={video?.category_ids.includes(id)}
-              />
-              {name}
-            </label>
-          ))}
-          {!categories.length && (
-            <p className="text-sm text-muted-foreground">Crea una categoría para poder publicar.</p>
-          )}
-        </fieldset>
-        <div className="grid gap-3 sm:grid-cols-2">
-          <Field name="lab-admin-class" label="Clasificación">
-            <select
-              id="lab-admin-class"
-              name="classification"
-              className={selectClass}
-              defaultValue={video?.classification ?? "mixed"}
+      </div>
+      <ol className="grid grid-cols-3 gap-2 border-b border-border pb-4">
+        {steps.map((label, index) => (
+          <li
+            key={label}
+            aria-current={index === step ? "step" : undefined}
+            className={index === step ? "text-gold" : "text-muted-foreground"}
+          >
+            <button
+              type="button"
+              disabled={index >= step || busy}
+              onClick={() => {
+                setError("");
+                goTo(index);
+              }}
+              className="text-left text-xs sm:text-sm"
             >
-              {Object.entries(labTypes).map(([key, label]) => (
-                <option key={key} value={key}>
-                  {label}
-                </option>
-              ))}
-            </select>
-          </Field>
-          <Field name="lab-admin-status" label="Estado">
-            <select
-              id="lab-admin-status"
-              name="status"
-              className={selectClass}
-              defaultValue={video?.published ? "published" : "draft"}
-            >
-              <option value="draft">Borrador</option>
-              <option value="published">Publicado</option>
-            </select>
-          </Field>
-        </div>
-        {(
-          [
-            ["description", "Descripción breve", 3000],
-            ["observation", "Qué debe observar la alumna", 3000],
-            ["question", "Pregunta de reflexión (opcional)", 1000],
-          ] as const
-        ).map(([name, label, maxLength]) => (
-          <Field key={name} name={"lab-admin-" + name} label={label}>
-            <Textarea
-              id={"lab-admin-" + name}
-              name={name}
-              maxLength={maxLength}
-              defaultValue={video?.[name]}
-            />
-          </Field>
+              {index + 1}. {label}
+            </button>
+          </li>
         ))}
-        <div className="grid gap-3 sm:grid-cols-3">
-          <Field name="lab-admin-start" label="Inicio (mm:ss)">
-            <Input
-              id="lab-admin-start"
-              name="start"
-              placeholder="0:30"
-              defaultValue={asTime(video?.start_seconds)}
-            />
-          </Field>
-          <Field name="lab-admin-end" label="Fin (mm:ss)">
-            <Input
-              id="lab-admin-end"
-              name="end"
-              placeholder="2:15"
-              defaultValue={asTime(video?.end_seconds)}
-            />
-          </Field>
-          <Field name="lab-admin-order" label="Orden de aparición">
-            <Input
-              id="lab-admin-order"
-              name="order"
-              type="number"
-              min={0}
-              max={1000000}
-              required
-              defaultValue={video?.sort_order ?? 0}
-            />
-          </Field>
-        </div>
-        <label className="flex min-h-11 items-center gap-2 text-sm">
-          <input type="checkbox" name="featured" defaultChecked={video?.featured} />
-          Video destacado
-        </label>
-        {info && <p role="status">{info}</p>}
-        <Button type="submit" disabled={loading}>
-          Guardar video
-        </Button>
-      </fieldset>
-    </form>
+      </ol>
+      <form
+        onSubmit={(event) => {
+          event.preventDefault();
+          if (step < 2) next();
+        }}
+      >
+        <fieldset disabled={busy} className="space-y-5">
+          <h4 ref={editorHeading} tabIndex={-1} className="font-display text-lg">
+            {steps[step]}
+          </h4>
+          {step === 0 && (
+            <div className="grid gap-5 md:grid-cols-2">
+              <div className="space-y-4">
+                <Field name="lab-admin-url" label="Enlace de YouTube">
+                  <Input
+                    id="lab-admin-url"
+                    type="text"
+                    inputMode="url"
+                    placeholder="https://www.youtube.com/watch?v=…"
+                    value={draft.url}
+                    onChange={(event) => {
+                      setInfo("");
+                      update("url", event.currentTarget.value);
+                    }}
+                  />
+                </Field>
+                <Field name="lab-admin-title" label="Título">
+                  <Input
+                    id="lab-admin-title"
+                    maxLength={160}
+                    value={draft.title}
+                    onChange={(event) => update("title", event.currentTarget.value)}
+                  />
+                </Field>
+                {info && (
+                  <p role="status" className="text-sm text-muted-foreground">
+                    {info}
+                  </p>
+                )}
+                {id && (
+                  <Button variant="ghost" type="button" onClick={() => setRetry(retry + 1)}>
+                    Consultar datos de YouTube
+                  </Button>
+                )}
+              </div>
+              <div className="space-y-2">
+                <Thumbnail id={id ?? ""} src={draft.thumbnail} />
+                {id && (
+                  <a
+                    href={youtubeWatch(id)}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="text-sm text-gold underline"
+                  >
+                    Ver en YouTube
+                  </a>
+                )}
+              </div>
+            </div>
+          )}
+          {step === 1 && (
+            <>
+              <fieldset className="grid gap-2 sm:grid-cols-2">
+                <legend className="mb-2 text-sm font-medium">Categorías</legend>
+                {categories.map(({ id: value, name }) => (
+                  <label className={choice} key={value}>
+                    <input
+                      className="accent-current"
+                      type="checkbox"
+                      checked={draft.category_ids.includes(value)}
+                      onChange={(event) =>
+                        update(
+                          "category_ids",
+                          event.currentTarget.checked
+                            ? [...draft.category_ids, value]
+                            : draft.category_ids.filter((item) => item !== value),
+                        )
+                      }
+                    />
+                    <span className="break-words">{name}</span>
+                  </label>
+                ))}
+                {!categories.length && (
+                  <p className="text-sm text-muted-foreground">
+                    Crea una categoría desde la biblioteca antes de publicar.
+                  </p>
+                )}
+              </fieldset>
+              <fieldset className="grid gap-2 sm:grid-cols-3">
+                <legend className="mb-2 text-sm font-medium">Clasificación</legend>
+                {(Object.entries(adminTypes) as [LabVideo["classification"], string][]).map(
+                  ([value, label]) => (
+                    <label className={choice} key={value}>
+                      <input
+                        type="radio"
+                        name="lab-admin-class"
+                        checked={draft.classification === value}
+                        onChange={() => update("classification", value)}
+                      />
+                      {label}
+                    </label>
+                  ),
+                )}
+              </fieldset>
+            </>
+          )}
+          {step === 2 && (
+            <>
+              {(
+                [
+                  ["description", "Descripción breve", 3000],
+                  ["observation", "Qué debe observar la alumna", 3000],
+                  ["question", "Pregunta de reflexión (opcional)", 1000],
+                ] as const
+              ).map(([key, label, limit]) => (
+                <Field name={`lab-admin-${key}`} label={label} key={key}>
+                  <Textarea
+                    id={`lab-admin-${key}`}
+                    maxLength={limit}
+                    value={draft[key]}
+                    onChange={(event) => update(key, event.currentTarget.value)}
+                  />
+                </Field>
+              ))}
+              <details
+                className="rounded-md border border-border px-4 py-3"
+                open={advanced}
+                onToggle={(event) => setAdvanced(event.currentTarget.open)}
+              >
+                <summary className="cursor-pointer text-sm font-medium">
+                  Configuración avanzada
+                </summary>
+                <div className="space-y-4 pt-4">
+                  <Field name="lab-admin-thumb" label="URL personalizada de miniatura">
+                    <Input
+                      id="lab-admin-thumb"
+                      inputMode="url"
+                      maxLength={2048}
+                      value={draft.thumbnail}
+                      onChange={(event) => update("thumbnail", event.currentTarget.value)}
+                    />
+                  </Field>
+                  <div className="grid gap-3 sm:grid-cols-3">
+                    {(
+                      [
+                        ["start", "Inicio (mm:ss)"],
+                        ["end", "Fin (mm:ss)"],
+                        ["order", "Orden de aparición"],
+                      ] as const
+                    ).map(([key, label]) => (
+                      <Field key={key} name={`lab-admin-${key}`} label={label}>
+                        <Input
+                          id={`lab-admin-${key}`}
+                          value={draft[key]}
+                          inputMode={key === "order" ? "numeric" : "text"}
+                          onChange={(event) => update(key, event.currentTarget.value)}
+                        />
+                      </Field>
+                    ))}
+                  </div>
+                  <label className="flex min-h-11 items-center gap-2 text-sm">
+                    <input
+                      type="checkbox"
+                      checked={draft.featured}
+                      onChange={(event) => update("featured", event.currentTarget.checked)}
+                    />{" "}
+                    Video destacado
+                  </label>
+                </div>
+              </details>
+            </>
+          )}
+          {(error || serverError) && (
+            <p role="alert" className="text-sm text-amber-200">
+              {error || serverError}
+            </p>
+          )}
+          <div className="flex flex-wrap gap-2 border-t border-border pt-4">
+            {step > 0 && (
+              <Button
+                type="button"
+                variant="ghost"
+                onClick={() => {
+                  setError("");
+                  goTo(step - 1);
+                }}
+              >
+                Atrás
+              </Button>
+            )}
+            {step < 2 ? (
+              <Button type="submit">Continuar</Button>
+            ) : (
+              <>
+                <Button type="button" variant="outline" onClick={() => void submit(false)}>
+                  Guardar como borrador
+                </Button>
+                <Button type="button" onClick={() => void submit(true)}>
+                  {video?.published ? "Guardar publicado" : "Publicar video"}
+                </Button>
+              </>
+            )}
+          </div>
+        </fieldset>
+      </form>
+    </section>
   );
 }
 
@@ -472,7 +659,12 @@ function Review() {
 export function OratoryLabAdmin() {
   const [catalog, setCatalog] = useState<LabCatalog>();
   const [tab, setTab] = useState<"videos" | "categories" | "review">("videos");
-  const [editing, setEditing] = useState("");
+  const [editing, setEditing] = useState<string | null>(null);
+  const [showImport, setShowImport] = useState(false);
+  const [search, setSearch] = useState("");
+  const [categoryFilter, setCategoryFilter] = useState("");
+  const [typeFilter, setTypeFilter] = useState("");
+  const [statusFilter, setStatusFilter] = useState("");
   const [bulk, setBulk] = useState("");
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
@@ -544,6 +736,7 @@ export function OratoryLabAdmin() {
       const { created } = await labRequest<{ created: number }>("", { action: "bulk", videos });
       setNotice(created + " borradores creados. Los videos ya registrados se conservaron.");
       setBulk("");
+      setShowImport(false);
       setRevision((current) => current + 1);
     } catch (reason) {
       setError((reason as Error).message);
@@ -552,6 +745,46 @@ export function OratoryLabAdmin() {
     }
   }
 
+  function openEditor(id: string) {
+    setError("");
+    setNotice("");
+    setEditing(id);
+  }
+
+  async function changeVisibility(video: LabVideo) {
+    if (!video.published && !video.category_ids.length) {
+      openEditor(video.id);
+      setError("Selecciona al menos una categoría en la ficha del video antes de publicarlo.");
+      return;
+    }
+    const published = !video.published;
+    if (
+      !window.confirm(
+        published
+          ? `¿Publicar «${video.title}» en la biblioteca de las alumnas?`
+          : `¿Retirar «${video.title}»? Pasará a borrador.`,
+      )
+    )
+      return;
+    await save(
+      { action: "video", video: { ...video, published } },
+      published ? "Video publicado." : "Video retirado. Se guardó como borrador.",
+    );
+  }
+
+  const categoryNames = new Map(catalog?.categories.map(({ id, name }) => [id, name]));
+  const normalize = (value: string) =>
+    value.normalize("NFD").replace(/\p{M}/gu, "").toLocaleLowerCase("es");
+  const query = normalize(search.trim());
+  const filtered =
+    catalog?.videos.filter(
+      (video) =>
+        (!query || normalize(video.title).includes(query)) &&
+        (!categoryFilter || video.category_ids.includes(categoryFilter)) &&
+        (!typeFilter || video.classification === typeFilter) &&
+        (!statusFilter || video.published === (statusFilter === "published")),
+    ) ?? [];
+  const publishedCount = catalog?.videos.filter((video) => video.published).length ?? 0;
   const selected = catalog?.videos.find(({ id }) => id === editing);
   return (
     <section aria-labelledby="lab-admin-heading" className="space-y-5">
@@ -559,7 +792,11 @@ export function OratoryLabAdmin() {
         Laboratorio de Oratoria
       </h2>
       {notice && <p role="status">{notice}</p>}
-      {error && <p role="alert">{error}</p>}
+      {error && editing === null && (
+        <p role="alert" className="text-sm text-amber-200">
+          {error}
+        </p>
+      )}
       {!catalog &&
         (error ? (
           <Button
@@ -590,6 +827,7 @@ export function OratoryLabAdmin() {
                 aria-pressed={tab === value}
                 onClick={() => {
                   setTab(value);
+                  setEditing(null);
                   setError("");
                   setNotice("");
                 }}
@@ -598,51 +836,181 @@ export function OratoryLabAdmin() {
               </Button>
             ))}
           </nav>
-          {tab === "videos" && (
-            <>
-              <form onSubmit={importVideos} className={panel}>
-                <Field name="lab-admin-bulk" label="Importar enlaces como borradores">
-                  <Textarea
-                    id="lab-admin-bulk"
-                    placeholder="Un enlace de YouTube por línea"
-                    value={bulk}
-                    disabled={busy}
-                    onChange={(event) => setBulk(event.currentTarget.value)}
-                  />
-                </Field>
-                <Button variant="outline" type="submit" disabled={busy || !bulk.trim()}>
-                  Crear borradores
-                </Button>
-              </form>
-              <Field name="lab-admin-video" label="Video de la biblioteca">
-                <select
-                  className={selectClass}
-                  id="lab-admin-video"
-                  value={editing}
-                  disabled={busy}
-                  onChange={(event) => {
-                    setEditing(event.currentTarget.value);
-                    setError("");
-                    setNotice("");
-                  }}
-                >
-                  <option value="">Agregar un video</option>
-                  {catalog.videos.map((video) => (
-                    <option key={video.id} value={video.id}>
-                      {video.published ? "Publicado" : "Borrador"} · {video.title}
-                    </option>
-                  ))}
-                </select>
-              </Field>
+          {tab === "videos" &&
+            (editing !== null ? (
               <VideoEditor
-                key={selected?.id ?? "new"}
+                key={editing}
                 video={selected}
                 categories={catalog.categories}
+                videos={catalog.videos}
                 busy={busy}
                 save={save}
+                serverError={error}
+                close={() => {
+                  setEditing(null);
+                  setError("");
+                }}
               />
-            </>
-          )}
+            ) : (
+              <div className="space-y-6">
+                <div className="flex flex-wrap items-end justify-between gap-4">
+                  <div>
+                    <h3 className="font-display text-2xl">Biblioteca audiovisual</h3>
+                    <p className="mt-2 text-sm text-muted-foreground">
+                      {publishedCount} publicados · {catalog.videos.length - publishedCount}{" "}
+                      borradores · {catalog.categories.length} categorías
+                    </p>
+                  </div>
+                  <div className="flex flex-wrap gap-2">
+                    <Button
+                      variant="ghost"
+                      disabled={busy}
+                      aria-expanded={showImport}
+                      onClick={() => setShowImport(!showImport)}
+                    >
+                      <Upload aria-hidden="true" /> Importar enlaces
+                    </Button>
+                    <Button disabled={busy} onClick={() => openEditor("")}>
+                      <Plus aria-hidden="true" /> Agregar video
+                    </Button>
+                  </div>
+                </div>
+                {showImport && (
+                  <form onSubmit={importVideos} className={panel}>
+                    <Field name="lab-admin-bulk" label="Importar enlaces como borradores">
+                      <Textarea
+                        id="lab-admin-bulk"
+                        placeholder="Un enlace de YouTube por línea"
+                        value={bulk}
+                        disabled={busy}
+                        onChange={(event) => setBulk(event.currentTarget.value)}
+                      />
+                    </Field>
+                    <Button variant="outline" type="submit" disabled={busy || !bulk.trim()}>
+                      Crear borradores
+                    </Button>
+                  </form>
+                )}
+                {catalog.videos.length > 0 && (
+                  <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+                    <Field name="lab-admin-search" label="Buscar videos">
+                      <Input
+                        id="lab-admin-search"
+                        type="search"
+                        placeholder="Título del video"
+                        value={search}
+                        onChange={(event) => setSearch(event.currentTarget.value)}
+                      />
+                    </Field>
+                    <Field name="lab-admin-category-filter" label="Categoría">
+                      <select
+                        id="lab-admin-category-filter"
+                        className={selectClass}
+                        value={categoryFilter}
+                        onChange={(event) => setCategoryFilter(event.currentTarget.value)}
+                      >
+                        <option value="">Todas las categorías</option>
+                        {catalog.categories.map(({ id, name }) => (
+                          <option key={id} value={id}>
+                            {name}
+                          </option>
+                        ))}
+                      </select>
+                    </Field>
+                    <Field name="lab-admin-class-filter" label="Clasificación">
+                      <select
+                        id="lab-admin-class-filter"
+                        className={selectClass}
+                        value={typeFilter}
+                        onChange={(event) => setTypeFilter(event.currentTarget.value)}
+                      >
+                        <option value="">Todas las clasificaciones</option>
+                        {Object.entries(adminTypes).map(([key, label]) => (
+                          <option key={key} value={key}>
+                            {label}
+                          </option>
+                        ))}
+                      </select>
+                    </Field>
+                    <Field name="lab-admin-status-filter" label="Estado">
+                      <select
+                        id="lab-admin-status-filter"
+                        className={selectClass}
+                        value={statusFilter}
+                        onChange={(event) => setStatusFilter(event.currentTarget.value)}
+                      >
+                        <option value="">Todos los estados</option>
+                        <option value="published">Publicados</option>
+                        <option value="draft">Borradores</option>
+                      </select>
+                    </Field>
+                  </div>
+                )}
+                {!filtered.length && (
+                  <div className="rounded-xl border border-border bg-background/55 p-7 text-center">
+                    <Film aria-hidden="true" className="mx-auto mb-3 size-6 text-gold" />
+                    <h4 className="font-display text-lg">
+                      {catalog.videos.length ? "No hay coincidencias" : "Tu biblioteca está vacía"}
+                    </h4>
+                    <p className="mt-1 text-sm text-muted-foreground">
+                      {catalog.videos.length
+                        ? "Prueba con otra búsqueda o cambia los filtros."
+                        : "Agrega tu primer video de YouTube para preparar un recurso para tus alumnas."}
+                    </p>
+                  </div>
+                )}
+                <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+                  {filtered.map((video) => (
+                    <li
+                      className="flex min-w-0 flex-col gap-4 rounded-xl border border-border bg-background/55 p-4"
+                      key={video.id}
+                    >
+                      <Thumbnail id={video.youtube_id} src={video.thumbnail} />
+                      <div className="flex-1 space-y-2">
+                        <p
+                          className={
+                            video.published
+                              ? "text-xs font-medium text-gold"
+                              : "text-xs font-medium text-muted-foreground"
+                          }
+                        >
+                          {video.published ? "Publicado" : "Borrador"}
+                          {video.featured && " · Destacado"}
+                        </p>
+                        <h4 className="break-words font-display text-lg">{video.title}</h4>
+                        <p className="text-sm text-muted-foreground">
+                          {adminTypes[video.classification]}
+                        </p>
+                        <p className="break-words text-xs text-muted-foreground">
+                          {video.category_ids
+                            .map((id) => categoryNames.get(id))
+                            .filter(Boolean)
+                            .join(" · ") || "Sin categoría"}
+                        </p>
+                      </div>
+                      <div className="flex flex-wrap gap-2">
+                        <Button
+                          size="sm"
+                          variant="outline"
+                          disabled={busy}
+                          onClick={() => openEditor(video.id)}
+                        >
+                          Editar
+                        </Button>
+                        <Button
+                          size="sm"
+                          variant="ghost"
+                          disabled={busy}
+                          onClick={() => void changeVisibility(video)}
+                        >
+                          {video.published ? "Retirar" : "Publicar"}
+                        </Button>
+                      </div>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ))}
           {tab === "categories" && (
             <CategoryEditor categories={catalog.categories} busy={busy} save={save} />
           )}

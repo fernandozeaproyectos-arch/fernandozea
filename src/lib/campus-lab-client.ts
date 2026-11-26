@@ -16,15 +16,31 @@ export async function labRequest<T>(query = "", action?: LabAction): Promise<T> 
   });
   if (response.status === 401) throw new Error("Tu sesión caducó. Vuelve a iniciar sesión.");
   if (response.status === 403) throw new Error("Tu cuenta no tiene acceso a esta acción.");
-  if (response.status === 400 || response.status === 409)
-    throw new Error(
-      "Revisa los datos. Puede haber un nombre duplicado o una categoría que dejó de existir.",
-    );
   if (!response.ok) {
     const details = await response.json().catch(() => null);
-    if (details?.error === "campus-migrations")
-      throw new Error("Falta aplicar la migración del Laboratorio en Supabase.");
-    throw new Error("El Laboratorio no está disponible en este momento.");
+    const messages: Record<string, string> = {
+      "lab-data": "La solicitud contiene datos inválidos. Revisa los campos y vuelve a guardar.",
+      "lab-url": "Pega un enlace válido de YouTube.",
+      "lab-student": "Selecciona una alumna válida para consultar su actividad.",
+      "lab-duplicate-video": "Este video ya está en la biblioteca. Busca su ficha para editarlo.",
+      "lab-duplicate-category": "Ya existe una categoría con ese nombre. Elige otro nombre.",
+      "lab-category-missing": "La categoría ya no existe. Actualiza la biblioteca y elige otra.",
+      "lab-video-missing": "El video ya no existe. Actualiza la biblioteca.",
+      "lab-video-unavailable": "El video ya no está publicado. Vuelve a la biblioteca.",
+      "lab-program":
+        "El programa configurado para el Laboratorio no existe. Revisa la configuración del campus.",
+      "lab-upstream":
+        "La base de datos rechazó la solicitud del Laboratorio. Actualiza la biblioteca y vuelve a intentar.",
+      "campus-migrations": "Falta aplicar la migración del Laboratorio en Supabase.",
+      "campus-program-config":
+        "Falta configurar el programa del campus. Revisa ACADEMY_PROGRAM_ID.",
+      "campus-auth-config": "Falta configurar la conexión del campus con Supabase.",
+    };
+    const message =
+      details?.error && Object.hasOwn(messages, details.error) ? messages[details.error] : "";
+    throw new Error(
+      message || "El Laboratorio no está disponible en este momento. Intenta nuevamente.",
+    );
   }
   return response.json() as Promise<T>;
 }
