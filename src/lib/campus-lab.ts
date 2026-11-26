@@ -114,6 +114,36 @@ const video = z
       (!item.published || item.category_ids.length > 0),
   );
 
+export const labCatalogSchema: z.ZodType<LabCatalog> = z.object({
+  categories: z.array(z.object({ id: uuid, name: z.string(), sort_order: z.number().int() })),
+  videos: z.array(
+    z.object({
+      id: uuid,
+      youtube_id: id,
+      title: z.string(),
+      thumbnail: z.string(),
+      category_ids: z.array(uuid),
+      classification: z.enum(["good", "bad", "mixed"]),
+      description: z.string(),
+      observation: z.string(),
+      question: z.string(),
+      start_seconds: seconds,
+      end_seconds: seconds,
+      sort_order: z.number().int(),
+      featured: z.boolean(),
+      published: z.boolean(),
+    }),
+  ),
+  activity: z.array(
+    z.object({
+      video_id: uuid,
+      viewed_at: z.string().nullable(),
+      favorite: z.boolean(),
+      reflection: z.string(),
+    }),
+  ),
+});
+
 export const labAction = z.discriminatedUnion("action", [
   z.object({
     action: z.literal("category"),

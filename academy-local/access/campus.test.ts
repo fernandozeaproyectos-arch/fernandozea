@@ -767,3 +767,19 @@ test("lab reports specific database conflicts and never treats an unrelated read
   expect(missing.status).toBe(400);
   expect(await missing.json()).toEqual({ error: "lab-category-missing" });
 });
+
+test("lab catalog rejects incompatible RPC output and preserves an actual empty catalog", async () => {
+  const request = () =>
+    new Request(`${origin}/api/campus/lab?view=admin`, {
+      headers: { Authorization: `Bearer ${token}` },
+    });
+  globalThis.fetch = mock(async () => Response.json([{ result: {} }])) as unknown as typeof fetch;
+  const incompatible = await handleCampus(request(), config);
+  expect(incompatible.status).toBe(502);
+  expect(await incompatible.json()).toEqual({ error: "lab-catalog-contract" });
+  const empty = { categories: [], videos: [], activity: [] };
+  globalThis.fetch = mock(async () => Response.json(empty)) as unknown as typeof fetch;
+  const response = await handleCampus(request(), config);
+  expect(response.status).toBe(200);
+  expect(await response.json()).toEqual(empty);
+});

@@ -4,7 +4,7 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Textarea } from "@/components/ui/textarea";
-import { labRequest } from "@/lib/campus-lab-client";
+import { labRequest, loadLabCatalog } from "@/lib/campus-lab-client";
 import {
   labTypes,
   youtubeEmbed,
@@ -55,7 +55,7 @@ export function OratoryLab({ onPending }: { onPending: (pending: boolean) => voi
 
   useEffect(() => {
     let active = true;
-    labRequest<LabCatalog>()
+    loadLabCatalog()
       .then((data) => {
         if (active) setCatalog(data);
       })
@@ -198,14 +198,18 @@ export function OratoryLab({ onPending }: { onPending: (pending: boolean) => voi
             allow="encrypted-media; picture-in-picture; fullscreen"
             allowFullScreen
           />
-          <a
-            className="inline-flex min-h-11 items-center gap-2 text-sm text-gold hover:underline"
-            href={youtubeWatch(video.youtube_id)}
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Ver directamente en YouTube <ExternalLink aria-hidden="true" className="size-4" />
-          </a>
+          <Button asChild variant="outline">
+            <a
+              href={
+                youtubeWatch(video.youtube_id) +
+                (video.start_seconds ? "&t=" + video.start_seconds : "")
+              }
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Ver en YouTube <ExternalLink aria-hidden="true" className="size-4" />
+            </a>
+          </Button>
           <div className="flex flex-wrap gap-2">
             <Button
               variant="outline"

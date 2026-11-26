@@ -1,5 +1,5 @@
 import { supabase } from "@/integrations/supabase/client";
-import type { LabAction } from "./campus-lab";
+import { labCatalogSchema, type LabAction } from "./campus-lab";
 
 export async function labRequest<T>(query = "", action?: LabAction): Promise<T> {
   const { data } = await supabase.auth.getSession();
@@ -19,6 +19,10 @@ export async function labRequest<T>(query = "", action?: LabAction): Promise<T> 
   if (!response.ok) {
     const details = await response.json().catch(() => null);
     const messages: Record<string, string> = {
+      "lab-catalog-contract":
+        "La función academy_lab_catalog devolvió un formato inesperado. Revisa la versión instalada en Lovable Cloud.",
+      "lab-save-contract":
+        "La base de datos no confirmó el guardado. Actualiza la biblioteca antes de volver a guardar.",
       "lab-data": "La solicitud contiene datos inválidos. Revisa los campos y vuelve a guardar.",
       "lab-url": "Pega un enlace válido de YouTube.",
       "lab-student": "Selecciona una alumna válida para consultar su actividad.",
@@ -42,5 +46,19 @@ export async function labRequest<T>(query = "", action?: LabAction): Promise<T> 
       message || "El Laboratorio no está disponible en este momento. Intenta nuevamente.",
     );
   }
-  return response.json() as Promise<T>;
+  return response.json().catch(() => {
+    throw new Error(
+      "El servidor no devolvió JSON del Laboratorio. Revisa que Preview ejecute la versión correcta.",
+    );
+  }) as Promise<T>;
+}
+
+export async function loadLabCatalog(admin = false) {
+  const data = await labRequest<unknown>(admin ? "?view=admin" : "");
+  const parsed = labCatalogSchema.safeParse(data);
+  if (!parsed.success)
+    throw new Error(
+      "El catálogo recibido no tiene el formato del Laboratorio. Revisa la versión activa en Preview.",
+    );
+  return parsed.data;
 }

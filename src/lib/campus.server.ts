@@ -1,4 +1,11 @@
-import { labAction, labThumbnailUrl, youtubeId, youtubeWatch } from "./campus-lab";
+import {
+  labAction,
+  labCatalogSchema,
+  youtubeThumbnail,
+  labThumbnailUrl,
+  youtubeId,
+  youtubeWatch,
+} from "./campus-lab";
 import { practiceAction } from "./campus-practice";
 import { canReadManual } from "./manual-access";
 import { courseSlides } from "../components/campus/course-fields";
@@ -324,7 +331,11 @@ export async function handleCampus(request: Request, env: unknown): Promise<Resp
         const action = labAction.safeParse(await request.json().catch(() => null));
         if (!action.success) return reply(400, { error: "lab-data" });
         const result = await rpc("academy_lab_write", { ...params, payload: action.data });
-        return result.ok ? reply(200, await result.json()) : labRpcError(result);
+        if (!result.ok) return labRpcError(result);
+        const body = await result.json().catch(() => null);
+        if (action.data.action === "video" && body?.ok !== true)
+          return reply(502, { error: "lab-save-contract" });
+        return reply(200, body);
       }
       const view = url.searchParams.get("view");
       if (view === "metadata") {
@@ -356,7 +367,7 @@ export async function handleCampus(request: Request, env: unknown): Promise<Resp
         } catch {
           // Private, unavailable or restricted videos can be completed manually.
         }
-        return reply(200, { title: "", thumbnail: "" });
+        return reply(200, { title: "", thumbnail: youtubeThumbnail(id) });
       }
       if (view === "students") {
         const result = await rpc("academy_admin_applicants", params);
@@ -372,7 +383,11 @@ export async function handleCampus(request: Request, env: unknown): Promise<Resp
         return result.ok ? reply(200, await result.json()) : labRpcError(result);
       }
       const result = await rpc("academy_lab_catalog", { ...params, admin_view: view === "admin" });
-      return result.ok ? reply(200, await result.json()) : labRpcError(result);
+      if (!result.ok) return labRpcError(result);
+      const catalog = labCatalogSchema.safeParse(await result.json().catch(() => null));
+      return catalog.success
+        ? reply(200, catalog.data)
+        : reply(502, { error: "lab-catalog-contract" });
     }
 
     if (practice) {

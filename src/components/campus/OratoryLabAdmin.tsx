@@ -4,7 +4,7 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Textarea } from "@/components/ui/textarea";
-import { labRequest } from "@/lib/campus-lab-client";
+import { labRequest, loadLabCatalog } from "@/lib/campus-lab-client";
 import {
   labAction,
   labThumbnailUrl,
@@ -114,7 +114,8 @@ function VideoEditor({
   const editorHeading = useRef<HTMLHeadingElement>(null);
 
   useEffect(() => {
-    if (!id || (id === video?.youtube_id && !retry)) return;
+    if (!id || (id === video?.youtube_id && !retry && video.title !== "Video de YouTube " + id))
+      return;
     let active = true;
     const timer = window.setTimeout(async () => {
       setInfo("Consultando YouTube…");
@@ -123,7 +124,10 @@ function VideoEditor({
         if (!active) return;
         setDraft((current) => ({
           ...current,
-          title: current.title || result.title,
+          title:
+            (!current.title || current.title === "Video de YouTube " + id) && result.title
+              ? result.title
+              : current.title,
           thumbnail: current.thumbnail || result.thumbnail,
         }));
         setInfo(
@@ -137,7 +141,7 @@ function VideoEditor({
       active = false;
       window.clearTimeout(timer);
     };
-  }, [id, retry, video?.youtube_id]);
+  }, [id, retry, video?.youtube_id, video?.title]);
 
   function update<K extends keyof typeof draft>(key: K, value: (typeof draft)[K]) {
     setDraft((current) => ({ ...current, [key]: value }));
@@ -670,15 +674,18 @@ export function OratoryLabAdmin() {
   const [error, setError] = useState("");
   const [notice, setNotice] = useState("");
   const [revision, setRevision] = useState(0);
+  const [catalogError, setCatalogError] = useState("");
 
   useEffect(() => {
     let active = true;
-    labRequest<LabCatalog>("?view=admin")
+    loadLabCatalog(true)
       .then((result) => {
-        if (active) setCatalog(result);
+        if (!active) return;
+        setCatalog(result);
+        setCatalogError("");
       })
       .catch((reason: Error) => {
-        if (active) setError(reason.message);
+        if (active) setCatalogError(reason.message);
       });
     return () => {
       active = false;
@@ -690,9 +697,39 @@ export function OratoryLabAdmin() {
     setError("");
     setNotice("");
     try {
-      await labRequest("", action);
+      const result = await labRequest<{ ok: boolean }>("", action);
+      if (result?.ok !== true)
+        throw new Error(
+          "El servidor no confirmó el guardado. Actualiza la biblioteca antes de volver a guardar.",
+        );
       setNotice(message);
-      setRevision((current) => current + 1);
+      if (action.action === "video") {
+        setSearch("");
+        setCategoryFilter("");
+        setTypeFilter("");
+        setStatusFilter("");
+        try {
+          const updated = await loadLabCatalog(true);
+          const saved = updated.videos.find((video) =>
+            action.video.id
+              ? video.id === action.video.id
+              : video.youtube_id === action.video.youtube_id,
+          );
+          setCatalog(updated);
+          setCatalogError(
+            saved
+              ? ""
+              : "El guardado fue confirmado, pero academy_lab_catalog no devolvió el video. Revisa el programa y la función del catálogo en Lovable Cloud.",
+          );
+        } catch (reason) {
+          setCatalogError(
+            "Se guardó el video, pero no se pudo actualizar la biblioteca. " +
+              (reason as Error).message,
+          );
+        }
+      } else {
+        setRevision((current) => current + 1);
+      }
       return true;
     } catch (reason) {
       setError((reason as Error).message);
@@ -797,19 +834,20 @@ export function OratoryLabAdmin() {
           {error}
         </p>
       )}
-      {!catalog &&
-        (error ? (
+      {catalogError && (
+        <div className="space-y-2" role="alert">
+          <p className="text-sm text-amber-200">{catalogError}</p>
           <Button
-            onClick={() => {
-              setError("");
-              setRevision(revision + 1);
-            }}
+            size="sm"
+            variant="outline"
+            disabled={busy}
+            onClick={() => setRevision((current) => current + 1)}
           >
-            Reintentar
+            Reintentar catálogo
           </Button>
-        ) : (
-          <p role="status">Cargando biblioteca…</p>
-        ))}
+        </div>
+      )}
+      {!catalog && !catalogError && <p role="status">Cargando biblioteca…</p>}
       {catalog && (
         <>
           <nav aria-label="Administrar laboratorio" className="flex flex-wrap gap-2">
@@ -946,7 +984,7 @@ export function OratoryLabAdmin() {
                     </Field>
                   </div>
                 )}
-                {!filtered.length && (
+                {!catalogError && !filtered.length && (
                   <div className="rounded-xl border border-border bg-background/55 p-7 text-center">
                     <Film aria-hidden="true" className="mx-auto mb-3 size-6 text-gold" />
                     <h4 className="font-display text-lg">
