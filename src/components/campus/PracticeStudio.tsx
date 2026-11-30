@@ -291,9 +291,20 @@ export function PracticeStudio({
           () => reject(new Error("No se pudo leer la duración del video.")),
           12000,
         );
-        player.onloadedmetadata = () => {
+        function finishIfReadable() {
+          if (!Number.isFinite(player.duration) || player.duration <= 0) return false;
           window.clearTimeout(timer);
           resolve();
+          return true;
+        }
+        player.onloadedmetadata = () => {
+          if (finishIfReadable()) return;
+          // Some MediaRecorder WebM files only expose their duration after seeking to the end.
+          if (contentType === "video/webm") {
+            player.ondurationchange = finishIfReadable;
+            player.onseeked = finishIfReadable;
+            player.currentTime = Number.MAX_SAFE_INTEGER;
+          }
         };
         player.onerror = () => {
           window.clearTimeout(timer);
@@ -317,6 +328,8 @@ export function PracticeStudio({
         setMessage(error instanceof Error ? error.message : "No se pudo preparar el video.");
     } finally {
       player.onloadedmetadata = null;
+      player.ondurationchange = null;
+      player.onseeked = null;
       player.onerror = null;
       player.removeAttribute("src");
       player.load();
