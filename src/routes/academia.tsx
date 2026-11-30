@@ -151,6 +151,7 @@ const MODALITIES = [
     contactName: "Zoom",
     icon: Video,
     minutes: 60,
+    continuousMxn: { personalized: 3990, group: 1490 },
     plans: [
       { mxn: [4000, 3950, 3950], usd: [245, 245, 245] },
       { mxn: [1490, 1450, 1450], usd: [95, 95, 95] },
@@ -161,6 +162,7 @@ const MODALITIES = [
     contactName: "presencial",
     icon: MapPin,
     minutes: 75,
+    continuousMxn: { personalized: 5790, group: 1990 },
     plans: [
       { mxn: [5800, 5800, 5800], usd: [365, 365, 365] },
       { mxn: [1990, 2000, 2000], usd: [130, 130, 130] },
@@ -169,9 +171,11 @@ const MODALITIES = [
 ];
 
 const FORMATS = [
-  { title: "Personalizado", participants: "1 a 1" },
-  { title: "Semipersonalizado", participants: "4 a 10 participantes" },
-];
+  { id: "personalized", title: "Personalizado", participants: "1 a 1" },
+  { id: "group", title: "Semipersonalizado", participants: "4 a 10 participantes" },
+] as const;
+const CONTINUOUS_FORMATS = [...FORMATS].reverse();
+const ZOOM_GROUP_MXN = MODALITIES[0].continuousMxn.group;
 const PAYMENT_CLASSES = [1, 4, 8];
 const numberFormat = new Intl.NumberFormat("en-US");
 
@@ -189,7 +193,7 @@ function ProgramInvestment() {
       <div className="container-px mx-auto max-w-7xl">
         <SectionLabel>Método Fernando Zea · Modalidades e inversión</SectionLabel>
         <h2 id="inversion-titulo" className="font-display text-3xl leading-tight lg:text-4xl">
-          Invierte en tu comunicación, transforma tu futuro.
+          Curso especializado para certámenes
         </h2>
         <p className="mt-4 max-w-2xl text-muted-foreground">
           Elige un entrenamiento individual o comparte la experiencia en un grupo reducido. En ambos
@@ -219,8 +223,6 @@ function ProgramInvestment() {
               </p>
               {mode.plans.map((plan, index) => {
                 const format = FORMATS[index];
-                const monthlyAmount = Math.min(...plan.mxn);
-                const equalPayments = plan.mxn.every((amount) => amount === monthlyAmount);
                 const totalMxn = plan.mxn.reduce((total, amount) => total + amount, 0);
                 const totalUsd = plan.usd.reduce((total, amount) => total + amount, 0);
                 return (
@@ -228,11 +230,12 @@ function ProgramInvestment() {
                     <h4 className="font-display text-xl">{format.title}</h4>
                     <p className="mt-1 text-sm text-muted-foreground">{format.participants}</p>
                     <p className="mt-4 font-display leading-tight text-gold">
-                      <span className="block text-sm">
-                        {equalPayments ? "3 mensualidades de" : "Desde"}
-                      </span>
-                      <span className="text-3xl">{paymentAmount(monthlyAmount, "mxn")}</span>{" "}
-                      <span className="text-base">MXN{equalPayments ? "" : " al mes"}</span>
+                      <span className="text-3xl">{paymentAmount(totalMxn, "mxn")}</span>{" "}
+                      <span className="text-base">MXN por las 12 clases</span>
+                    </p>
+                    <p className="mt-2 text-sm text-muted-foreground">
+                      Total en dólares · {paymentAmount(totalUsd, "usd")}. Primer pago de{" "}
+                      {paymentAmount(plan.mxn[0], "mxn")} MXN.
                     </p>
                     <ol className="mt-3 space-y-2 rounded-md border border-border bg-background/40 p-3 text-sm">
                       {PAYMENT_CLASSES.map((lesson, payment) => (
@@ -249,15 +252,9 @@ function ProgramInvestment() {
                         </li>
                       ))}
                     </ol>
-                    <p className="mt-3 text-sm">
-                      <span className="text-muted-foreground">Total del programa</span>{" "}
-                      <strong className="font-medium tabular-nums">
-                        {paymentAmount(totalMxn, "mxn")} MXN · {paymentAmount(totalUsd, "usd")}
-                      </strong>
-                    </p>
                     <div className="mt-4" data-track-location="academia-modalidades">
                       <WhatsAppButton
-                        message={`Hola, me interesa conocer la disponibilidad del Método Fernando Zea en modalidad ${mode.contactName}, formato ${format.title.toLowerCase()}.`}
+                        message={`Hola, me interesa inscribirme al curso especializado para certámenes en modalidad ${mode.contactName}, formato ${format.title.toLowerCase()}.`}
                       >
                         Consultar por WhatsApp
                       </WhatsAppButton>
@@ -294,14 +291,6 @@ function ProgramInvestment() {
         </details>
       </div>
     </section>
-  );
-}
-
-function ContinuousEnrollment() {
-  return (
-    <WhatsAppButton message="Hola, quiero inscribirme al Entrenamiento Continuo de Oratoria. ¿Cómo puedo comenzar?">
-      Solicitar inscripción por WhatsApp
-    </WhatsAppButton>
   );
 }
 
@@ -348,13 +337,20 @@ function Academia() {
               Desarrolla una comunicación auténtica, segura y convincente a través de un
               entrenamiento personalizado que transforma tu manera de expresarte.
             </p>
+            <div className="mt-6 border-l-2 border-gold pl-4">
+              <p className="font-display text-xl text-gold">
+                {paymentAmount(ZOOM_GROUP_MXN, "mxn")} MXN al mes por persona
+              </p>
+              <p className="mt-1 text-sm text-foreground">
+                Entrenamiento semipersonalizado · Cuatro clases en vivo por Zoom de 60 minutos
+              </p>
+            </div>
             <div
               data-track-location="academia-portada"
               className="mt-8 flex flex-wrap items-center gap-4"
             >
-              <ContinuousEnrollment />
-              <Button asChild variant="outline">
-                <a href="#entrenamiento-continuo">Conocer el entrenamiento mensual</a>
+              <Button asChild>
+                <a href="#entrenamiento-continuo">Ver modalidades del entrenamiento</a>
               </Button>
               <Button asChild variant="ghost">
                 <a href="#inversion">Ver inversión del curso de certámenes</a>
@@ -368,9 +364,6 @@ function Academia() {
               <div className="mt-2 flex flex-wrap gap-4">
                 <Link to="/academia/campus" search={{}} className="underline">
                   Curso de certámenes
-                </Link>
-                <Link to="/academia/campus" search={{ program: "continuo" }} className="underline">
-                  Entrenamiento continuo
                 </Link>
               </div>
             </details>
@@ -404,10 +397,9 @@ function Academia() {
               de experiencia.
             </p>
             <p className="mt-4 max-w-2xl leading-relaxed text-muted-foreground">
-              Cada mensualidad incluye cuatro clases, una por semana, con práctica guiada,
-              retroalimentación y actividades en el campus. Elige Zoom en vivo (60 minutos por
-              clase) o presencial (75 minutos por clase). Puedes iniciar tu inscripción cuando te
-              decidas.
+              Cada mensualidad cubre cuatro clases en vivo, una por semana, con práctica guiada y
+              retroalimentación. La tarifa es por persona y tú decides si renuevas al terminar el
+              ciclo.
             </p>
             <div
               className="mt-6 grid gap-4 sm:grid-cols-2"
@@ -419,38 +411,38 @@ function Academia() {
                   <p className="mt-1 text-sm text-muted-foreground">
                     {mode.minutes} minutos por clase
                   </p>
-                  <div className="mt-3 space-y-2">
-                    {FORMATS.map((format) => (
-                      <WhatsAppButton
-                        key={format.title}
-                        variant="outline"
-                        className="w-full gap-2 px-3 py-2 text-sm"
-                        message={`Hola, quiero inscribirme al Entrenamiento Continuo de Oratoria en modalidad ${mode.contactName}, formato ${format.title.toLowerCase()}. ¿Cómo puedo comenzar?`}
-                      >
-                        <span>
-                          {format.title}{" "}
-                          <span className="block text-xs font-normal text-muted-foreground">
-                            {format.participants}
-                          </span>
-                        </span>
-                      </WhatsAppButton>
+                  <div className="mt-4 space-y-4">
+                    {CONTINUOUS_FORMATS.map((format) => (
+                      <div key={format.id} className="border-t border-border pt-3">
+                        <h4 className="font-medium">{format.title}</h4>
+                        <p className="mt-1 text-xs text-muted-foreground">{format.participants}</p>
+                        <p className="mt-2 font-display text-xl text-gold">
+                          {paymentAmount(mode.continuousMxn[format.id], "mxn")}{" "}
+                          <span className="text-sm">MXN al mes</span>
+                        </p>
+                        <div className="mt-3" data-track-location="academia-continuo">
+                          <WhatsAppButton
+                            variant="outline"
+                            className="w-full gap-2 px-3 py-2 text-sm"
+                            message={`Hola, quiero solicitar mi inscripción al Entrenamiento Continuo de Oratoria en modalidad ${mode.contactName}, formato ${format.title.toLowerCase()}. ¿Podemos confirmar mi primera clase?`}
+                          >
+                            Solicitar por WhatsApp
+                            <span className="sr-only">
+                              {" "}
+                              · {mode.title}, {format.title}
+                            </span>
+                          </WhatsAppButton>
+                        </div>
+                      </div>
                     ))}
                   </div>
                 </div>
               ))}
             </div>
-            <div
-              className="mt-6 flex flex-wrap items-center gap-4"
-              data-track-location="academia-continuo"
-            >
-              <Link
-                to="/academia/campus"
-                search={{ program: "continuo" }}
-                className="text-sm underline underline-offset-4"
-              >
-                Ingresar al entrenamiento
-              </Link>
-            </div>
+            <p className="mt-5 text-sm leading-relaxed text-muted-foreground">
+              Solicita tu inscripción cualquier día. Por WhatsApp acordamos tu primera clase
+              individual o confirmamos tu lugar en un grupo activo.
+            </p>
           </div>
           <div className="rounded-lg border border-border bg-background p-6 sm:p-8">
             <h3 className="font-display text-xl">Así entrenas cada mes</h3>
