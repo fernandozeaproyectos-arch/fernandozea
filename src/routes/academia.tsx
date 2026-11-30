@@ -138,6 +138,12 @@ const METHOD = [
   },
 ];
 
+const TESTIMONIALS = [
+  { media: "testimonio-2", title: "Seguridad y autenticidad al comunicar" },
+  { media: "testimonio-3", title: "Más confianza frente al público" },
+  { media: "testimonio-1", title: "Mejorar la forma de expresarse" },
+];
+
 const MODALITIES = [
   {
     title: "Online en vivo — Zoom",
@@ -408,6 +414,46 @@ function Academia() {
                 <p className="mt-4 text-muted-foreground leading-relaxed">{item.description}</p>
               </div>
             ))}
+          </div>
+        </div>
+      </section>
+
+      <section
+        id="testimonios"
+        aria-labelledby="testimonios-titulo"
+        className="scroll-mt-28 border-t border-border py-16 lg:py-24"
+      >
+        <div className="container-px mx-auto max-w-7xl">
+          <h2 id="testimonios-titulo" className="font-display text-3xl leading-tight lg:text-4xl">
+            Lo que cuentan las participantes
+          </h2>
+          <p className="mt-4 max-w-2xl leading-relaxed text-muted-foreground">
+            Escucha cómo vivieron las clases y qué les ayudó a expresarse con más seguridad.
+          </p>
+          <div className="mt-8 grid max-w-5xl gap-6 sm:grid-cols-2 lg:grid-cols-3">
+            {TESTIMONIALS.map(({ media, title }) => {
+              const asset = `/academia/testimonios/${media}`;
+              return (
+                <figure
+                  key={media}
+                  className="mx-auto w-full max-w-xs overflow-hidden rounded-md border border-border bg-background"
+                >
+                  <video
+                    aria-label={title}
+                    className="aspect-[9/16] w-full bg-black object-contain"
+                    controls
+                    playsInline
+                    preload="none"
+                    poster={`${asset}.webp`}
+                  >
+                    <source src={`${asset}.mp4`} type="video/mp4" />
+                    <track kind="captions" src={`${asset}.vtt`} srcLang="es" label="Español" />
+                    <a href={`${asset}.mp4`}>Abrir el video</a>
+                  </video>
+                  <figcaption className="p-4 font-display text-lg leading-snug">{title}</figcaption>
+                </figure>
+              );
+            })}
           </div>
         </div>
       </section>
