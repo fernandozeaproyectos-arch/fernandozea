@@ -879,3 +879,48 @@ test("guided practice resolves the take label on the server and uses the verifie
   expect(await response.json()).toEqual(take);
   expect(upstream).toHaveBeenCalledTimes(2);
 });
+
+test("continuous campus requires its own enrollment and serves only open sessions", async () => {
+  const continuous = "11d3be16-0637-4935-b7ff-780357ade2d8";
+  const student = "903d14a8-2fff-44a4-aac4-50ddca5da86d";
+  const settings = { ...config, ACADEMY_CONTINUOUS_PROGRAM_ID: continuous };
+  const make = () =>
+    new Request(`${origin}/api/campus/course?program=continuo`, {
+      headers: { Authorization: `Bearer ${token}` },
+    });
+  let allowed = false;
+  let enrollmentRead = false;
+  globalThis.fetch = mock(async (input: string, init: RequestInit) => {
+    const url = new URL(input);
+    expect(new Headers(init.headers).get("Authorization")).toBe(`Bearer ${token}`);
+    if (url.pathname.endsWith("/auth/v1/user")) return Response.json({ id: student });
+    if (url.pathname.endsWith("/academy_can_access_program")) {
+      expect(JSON.parse(String(init.body))).toEqual({ target_program: continuous });
+      return Response.json(allowed);
+    }
+    expect(url.pathname).toBe("/rest/v1/academy_enrollments");
+    expect(url.searchParams.get("program_id")).toBe(`eq.${continuous}`);
+    expect(url.searchParams.get("student_id")).toBe(`eq.${student}`);
+    enrollmentRead = true;
+    return Response.json([
+      { starts_at: new Date(Date.now() - 60_000).toISOString(), ends_at: null },
+    ]);
+  }) as unknown as typeof fetch;
+  expect((await handleCampus(make(), config)).status).toBe(503);
+  expect(
+    (await handleCampus(make(), { ...settings, ACADEMY_CONTINUOUS_PROGRAM_ID: program })).status,
+  ).toBe(503);
+  expect((await handleCampus(make(), settings)).status).toBe(403);
+  expect(enrollmentRead).toBe(false);
+  allowed = true;
+  const response = await handleCampus(make(), settings);
+  expect(response.status).toBe(200);
+  expect(response.headers.get("Cache-Control")).toBe("private, no-store");
+  const course = await response.json();
+  expect(course.activeSession).toBe("continuo-r1-c1-s1");
+  expect(course.cycles).toHaveLength(6);
+  expect(
+    course.cycles[0].sessions[0].slides.find((s: { id: string }) => s.id === "practica").variants,
+  ).toHaveLength(3);
+  expect(course.cycles[0].sessions[1].slides).toBeUndefined();
+});

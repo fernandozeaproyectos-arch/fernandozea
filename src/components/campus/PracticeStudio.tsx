@@ -41,6 +41,7 @@ export function PracticeStudio({
   draftScope,
   activity,
   accountId,
+  localPractice = false,
 }: {
   lesson: number;
   preview?: boolean;
@@ -49,6 +50,7 @@ export function PracticeStudio({
   guided?: GuidedRecording;
   draftScope?: string;
   accountId?: string;
+  localPractice?: boolean;
   activity?: { id: string; title: string };
 }) {
   const [category, setCategory] = useState<DrawnQuestion["category"]>("certamen");
@@ -115,7 +117,7 @@ export function PracticeStudio({
     if (preview && !guided) return;
     mounted.current = true;
     setMobileCamera(usesNativeVideoCamera(navigator.userAgent, navigator.maxTouchPoints));
-    if (!guided || !preview)
+    if (!localPractice && (!guided || !preview))
       void practiceRequest<PracticeAttempt[]>(undefined, lesson)
         .then((attempts) => {
           if (!mounted.current) return;
@@ -135,7 +137,7 @@ export function PracticeStudio({
       }
       media.current?.getTracks().forEach((track) => track.stop());
     };
-  }, [lesson, preview, guided]);
+  }, [lesson, preview, guided, localPractice]);
 
   useEffect(() => {
     const urls = retainedUrls.current;
@@ -153,9 +155,13 @@ export function PracticeStudio({
         const saved = await guidedRecording(`${draftScope}:${index}`);
         const reference = guided.referenceFrom;
         if (saved || !accountId || !reference || index !== guided.referenceTake) return saved;
-        return guidedRecording(
-          `${accountId}:${reference.unit}:${reference.activity}:${reference.take}`,
-        );
+        for (const activity of [reference.activity, ...(reference.alternatives ?? [])]) {
+          const previous = await guidedRecording(
+            `${accountId}:${reference.unit}:${activity}:${reference.take}`,
+          );
+          if (previous) return previous;
+        }
+        return undefined;
       }),
     )
       .then((saved) => {
@@ -339,7 +345,10 @@ export function PracticeStudio({
 
   async function saveLocalVideo(blob: Blob, downloadOnly = false) {
     const version = guided ? `-${guided.takes[take].replaceAll(" ", "-")}` : "";
-    const name = `Academia-Fernando-Zea-clase-${lesson}${version}.${recordingExtension(blob.type)}`;
+    const session = localPractice
+      ? `continuo-semana-${lesson}-${activity?.id ?? "practica"}`
+      : `clase-${lesson}`;
+    const name = `Academia-Fernando-Zea-${session}${version}.${recordingExtension(blob.type)}`;
     const file = new File([blob], name, { type: blob.type });
     const files = [file];
     setMessage("");
@@ -654,7 +663,7 @@ export function PracticeStudio({
               />
               {clip && (
                 <>
-                  {!preview && !delivered && guided.referenceTake !== take && (
+                  {!localPractice && !preview && !delivered && guided.referenceTake !== take && (
                     <Button disabled={busy || !!clipLimitMessage} onClick={() => void submit()}>
                       <Upload /> Entregar esta toma
                     </Button>

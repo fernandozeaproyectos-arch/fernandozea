@@ -107,6 +107,7 @@ export function GuidedActivity({
   onAnswer,
   onDraftChange,
   onSubmitted,
+  localPractice = false,
   openReference,
   availableReferences,
 }: {
@@ -118,8 +119,9 @@ export function GuidedActivity({
   accountId: string;
   onAnswer: (key: string, value: string) => void;
   onDraftChange: (locked: boolean) => void;
-  onSubmitted: (lesson: number) => void;
-  openReference: (reference: GuidedReference) => void;
+  onSubmitted?: (lesson: number) => void;
+  localPractice?: boolean;
+  openReference?: (reference: GuidedReference) => void;
   availableReferences: Set<string>;
 }) {
   const [revealed, setRevealed] = useState(!activity.preparation);
@@ -144,7 +146,7 @@ export function GuidedActivity({
             const key = reference.unit + (reference.slide ?? "");
             const buttonClass =
               "h-auto min-h-10 max-w-full justify-start whitespace-normal text-left";
-            if (inIndex)
+            if (inIndex && openReference)
               return (
                 <Button
                   key={key}
@@ -179,7 +181,11 @@ export function GuidedActivity({
           })}
         </div>
       )}
-      {!revealed && <Button onClick={() => setRevealed(true)}>Revelar pregunta</Button>}
+      {!revealed && (
+        <Button onClick={() => setRevealed(true)}>
+          {activity.question ? "Revelar pregunta" : "Preparar mi intervención"}
+        </Button>
+      )}
       {revealed && activity.question && (
         <blockquote className="whitespace-pre-line border-l-2 border-sky-300 pl-4 font-display text-xl leading-relaxed text-sky-100 sm:text-2xl">
           {activity.question}
@@ -218,6 +224,7 @@ export function GuidedActivity({
           preview={preview}
           guided={activity.recording}
           activity={activity}
+          localPractice={localPractice}
           accountId={preview ? undefined : accountId}
           draftScope={preview ? undefined : `${accountId}:${unitId}:${activity.id}`}
           onDraftChange={reportDraft}

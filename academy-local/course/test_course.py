@@ -33,7 +33,7 @@ class CourseContract(unittest.TestCase):
                     if file == PROJECT / "src/lib/campus.server.ts":
                         text = text.replace(
                             'from "../../academy-local/access/access.server";', ""
-                        ).replace('from "../../academy-local/course/guided-sessions";', "")
+                        ).replace('from "../../academy-local/course/guided-sessions";', "").replace('from "../../academy-local/course/continuous";', "")
                     self.assertNotIn("academy-local", text, str(file))
                     self.assertNotIn("La palabra revela lo que la mente ha cultivado", text, str(file))
         self.assertFalse(any((PROJECT / "public").rglob("*Manual_Participante*")))

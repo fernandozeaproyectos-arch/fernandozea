@@ -41,3 +41,24 @@ npm run build
 ```
 
 Las pruebas locales de acceso simulan las respuestas de Supabase.
+
+### Entrenamiento Continuo de Oratoria
+
+La oferta pública recibe solicitudes por el WhatsApp habitual de la Academia. El
+campus lee la inscripción existente con el token del participante y sirve la
+primera rotación desde `academy-local/course/continuous.ts`.
+
+- Define `ACADEMY_CONTINUOUS_PROGRAM_ID` con el UUID de un programa habilitado
+  distinto del curso especializado y crea inscripciones activas para ese UUID
+  mediante la operación administrativa autorizada de Supabase. Una renovación
+  extiende `ends_at` sin restablecer `starts_at`, para conservar la semana y
+  el historial de la misma inscripción.
+- El calendario abre una sesión cada siete días desde `starts_at`. Si la
+  Academia usa un calendario común, configura `ACADEMY_CONTINUOUS_START_AT`
+  con una fecha ISO 8601 con zona horaria. Mantén la fecha base estable para
+  que las renovaciones conserven el historial asociado a cada sesión.
+- La cuenta guarda las respuestas y la posición. Los videos del Entrenamiento
+  Continuo se guardan en el navegador o se descargan. Habilitar entregas y
+  revisión remota requiere un flujo de videos separado por programa y ciclo.
+- El cobro mensual requiere definir precio, moneda, modalidad y proveedor, y
+  asociar cobros y renovaciones con el programa. Hoy la solicitud es por WhatsApp.

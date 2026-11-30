@@ -1,3 +1,4 @@
+import { continuousCourse } from "../../academy-local/course/continuous";
 import { guidedSessions } from "../../academy-local/course/guided-sessions";
 import {
   labAction,
@@ -316,6 +317,58 @@ export async function handleCampus(request: Request, env: unknown): Promise<Resp
     }
 
     if (!session.success) return reply(401, { error: "session" });
+    if (endpoint === "/api/campus/course" && url.searchParams.get("program") === "continuo") {
+      const program = z.string().trim().uuid().safeParse(bindings.ACADEMY_CONTINUOUS_PROGRAM_ID);
+      if (
+        !program.success ||
+        program.data.toLowerCase() === String(bindings.ACADEMY_PROGRAM_ID).trim().toLowerCase()
+      )
+        return reply(503, { error: "continuous-program-config" });
+      const headers = { Authorization: `Bearer ${session.data}` };
+      const identity = await upstream("/auth/v1/user", publicKey, { headers });
+      if (!identity.ok) return adminRpcError(identity);
+      const user = z.object({ id: z.string().uuid() }).parse(await identity.json());
+      const access = await upstream("/rest/v1/rpc/academy_can_access_program", publicKey, {
+        method: "POST",
+        headers: { ...headers, "Content-Type": "application/json" },
+        body: JSON.stringify({ target_program: program.data }),
+      });
+      if (!access.ok) return adminRpcError(access);
+      if ((await access.json()) !== true) return reply(403, { error: "access" });
+      const query = new URLSearchParams({
+        select: "starts_at,ends_at",
+        program_id: `eq.${program.data}`,
+        student_id: `eq.${user.id}`,
+        status: "eq.active",
+        limit: "1",
+      });
+      const enrolled = await upstream(`/rest/v1/academy_enrollments?${query}`, publicKey, {
+        headers,
+      });
+      if (!enrolled.ok) return adminRpcError(enrolled);
+      const [enrollment] = z
+        .array(
+          z.object({
+            starts_at: z.string(),
+            ends_at: z.string().nullable(),
+          }),
+        )
+        .parse(await enrolled.json());
+      const now = Date.now();
+      if (
+        !enrollment ||
+        Date.parse(enrollment.starts_at) > now ||
+        (enrollment.ends_at && Date.parse(enrollment.ends_at) <= now)
+      )
+        return reply(403, { error: "access" });
+      const schedule = bindings.ACADEMY_CONTINUOUS_START_AT;
+      const origin =
+        schedule === undefined || schedule === "" ? enrollment.starts_at : String(schedule);
+      const start = Date.parse(origin);
+      if (!Number.isFinite(start) || start < Date.UTC(2000, 0, 1))
+        return reply(503, { error: "continuous-calendar-config" });
+      return reply(200, continuousCourse(program.data, origin, now));
+    }
     const program = z.string().trim().uuid().safeParse(bindings.ACADEMY_PROGRAM_ID);
     if (!program.success) return reply(503, { error: "campus-program-config" });
     const programId = program.data;

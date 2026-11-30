@@ -34,7 +34,7 @@ export type GuidedRecording = {
   goal: [number, number];
   silentReview?: boolean;
   referenceTake?: number;
-  referenceFrom?: { unit: string; activity: string; take: number };
+  referenceFrom?: { unit: string; activity: string; take: number; alternatives?: string[] };
 };
 export type GuidedSlide = {
   id: string;

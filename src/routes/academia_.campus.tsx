@@ -1,3 +1,5 @@
+import { ContinuousReader } from "@/components/campus/ContinuousReader";
+import { continuousTitle, type ContinuousCourse } from "@/lib/continuous-program";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useServerFn } from "@tanstack/react-start";
 import { getOwnAccount } from "@/lib/account.functions";
@@ -10,8 +12,12 @@ import { Button } from "@/components/ui/button";
 import { supabase } from "@/integrations/supabase/client";
 
 export const Route = createFileRoute("/academia_/campus")({
-  validateSearch: (search): { preview?: boolean } =>
-    search.preview === true ? { preview: true } : {},
+  validateSearch: (search): { preview?: boolean; program?: "continuo" } =>
+    search.program === "continuo"
+      ? { program: "continuo" }
+      : search.preview === true
+        ? { preview: true }
+        : {},
   head: () => ({
     meta: [
       { title: "Campus | Academia Fernando Zea" },
@@ -54,14 +60,21 @@ type CampusState =
         | "unavailable"
         | "logout-failed";
     }
-  | { status: "ready"; course: Course; accountId: string };
+  | { status: "ready"; course: Course; accountId: string }
+  | { status: "continuous"; course: ContinuousCourse; accountId: string };
 
 function Campus() {
-  const { preview } = Route.useSearch();
-  return <CampusMode key={preview ? "preview" : "student"} preview={preview === true} />;
+  const { preview, program } = Route.useSearch();
+  return (
+    <CampusMode
+      key={program ?? (preview ? "preview" : "student")}
+      preview={preview === true}
+      continuous={program === "continuo"}
+    />
+  );
 }
 
-function CampusMode({ preview }: { preview: boolean }) {
+function CampusMode({ preview, continuous }: { preview: boolean; continuous: boolean }) {
   const [state, setState] = useState<CampusState>({ status: "loading" });
   const [attempt, setAttempt] = useState(0);
   const [participantName, setParticipantName] = useState("");
@@ -85,7 +98,11 @@ function CampusMode({ preview }: { preview: boolean }) {
           return;
         }
         const response = await fetch(
-          preview ? "/api/campus/course?view=student-preview" : "/api/campus/course",
+          continuous
+            ? "/api/campus/course?program=continuo"
+            : preview
+              ? "/api/campus/course?view=student-preview"
+              : "/api/campus/course",
           {
             cache: "no-store",
             headers: { Authorization: `Bearer ${data.session.access_token}` },
@@ -93,6 +110,12 @@ function CampusMode({ preview }: { preview: boolean }) {
           },
         );
         if (response.ok) {
+          if (continuous) {
+            const course: ContinuousCourse = await response.json();
+            if (!controller.signal.aborted)
+              setState({ status: "continuous", course, accountId: data.session.user.id });
+            return;
+          }
           const course: Course = await response.json();
           if (controller.signal.aborted) return;
           setParticipantName("");
@@ -128,7 +151,7 @@ function CampusMode({ preview }: { preview: boolean }) {
     }
     void loadCourse();
     return () => controller.abort();
-  }, [attempt, preview, readAccount]);
+  }, [attempt, continuous, preview, readAccount]);
 
   useEffect(() => {
     function restore(event: PageTransitionEvent) {
@@ -158,15 +181,26 @@ function CampusMode({ preview }: { preview: boolean }) {
     return (
       <AccessForm
         signIn={signIn}
+        title={continuous ? continuousTitle : undefined}
         onAccepted={reloadCourse}
         footer={
           <>
-            <Link to="/reset-password" search={{ solicitar: true }} className="inline-flex items-center underline">
+            <Link
+              to="/reset-password"
+              search={{ solicitar: true }}
+              className="inline-flex items-center underline"
+            >
               No recuerdo mi contraseña
             </Link>
-            <Link to="/academia/registro" className="underline">
-              Crear cuenta y solicitar acceso
-            </Link>
+            {continuous ? (
+              <a href="/academia#entrenamiento-continuo" className="underline">
+                Solicitar inscripción al entrenamiento
+              </a>
+            ) : (
+              <Link to="/academia/registro" className="underline">
+                Crear cuenta y solicitar acceso
+              </Link>
+            )}
             <Link to="/academia/admin" className="text-sm underline">
               Administración del campus
             </Link>
@@ -175,6 +209,15 @@ function CampusMode({ preview }: { preview: boolean }) {
       />
     );
   }
+
+  if (state.status === "continuous")
+    return (
+      <ContinuousReader
+        course={state.course}
+        accountId={state.accountId}
+        onLogout={() => void logout()}
+      />
+    );
 
   if (state.status === "ready") {
     return (
@@ -194,9 +237,11 @@ function CampusMode({ preview }: { preview: boolean }) {
     loading: "Comprobando tu acceso…",
     "session-lost":
       "No se pudo mantener tu sesión. Vuelve a iniciar sesión; si el problema continúa, consulta a la academia.",
-    denied: preview
-      ? "La vista de estudiante para revisión requiere una cuenta con el rol de administrador."
-      : "Tu cuenta aún no tiene una inscripción vigente. Si acabas de registrarte, confirma tu correo y espera a que la academia apruebe tu solicitud.",
+    denied: continuous
+      ? "Tu cuenta aún no tiene una inscripción vigente al Entrenamiento Continuo de Oratoria."
+      : preview
+        ? "La vista de estudiante para revisión requiere una cuenta con el rol de administrador."
+        : "Tu cuenta aún no tiene una inscripción vigente. Si acabas de registrarte, confirma tu correo y espera a que la academia apruebe tu solicitud.",
     unavailable:
       "No se pudo cargar el curso. El servicio o la configuración del campus no están disponibles en este momento.",
     "logout-failed": "No se pudo cerrar la sesión. Intenta de nuevo.",
@@ -214,7 +259,9 @@ function CampusMode({ preview }: { preview: boolean }) {
         )}
         {state.status === "session-lost" && (
           <Button asChild variant="outline">
-            <Link to="/reset-password" search={{ solicitar: true }}>No recuerdo mi contraseña</Link>
+            <Link to="/reset-password" search={{ solicitar: true }}>
+              No recuerdo mi contraseña
+            </Link>
           </Button>
         )}
         {state.status === "unavailable" && <Button onClick={reloadCourse}>Reintentar</Button>}

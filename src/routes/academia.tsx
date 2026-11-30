@@ -1,3 +1,4 @@
+import { continuousTitle } from "@/lib/continuous-program";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import {
   ArrowDown,
@@ -296,6 +297,14 @@ function ProgramInvestment() {
   );
 }
 
+function ContinuousEnrollment() {
+  return (
+    <WhatsAppButton message="Hola, quiero inscribirme al Entrenamiento Continuo de Oratoria. ¿Cómo puedo comenzar?">
+      Solicitar inscripción por WhatsApp
+    </WhatsAppButton>
+  );
+}
+
 function InformationButton() {
   return (
     <WhatsAppButton message="Hola, quiero información sobre el curso de comunicación, oratoria y hablar en público de Academia Fernando Zea.">
@@ -343,20 +352,28 @@ function Academia() {
               data-track-location="academia-portada"
               className="mt-8 flex flex-wrap items-center gap-4"
             >
-              <Button asChild>
-                <a data-motion-sweep href="#inversion">
-                  Ver modalidades e inversión
-                </a>
-              </Button>
+              <ContinuousEnrollment />
               <Button asChild variant="outline">
-                <Link data-motion-border to="/academia/campus">
-                  Ingresar al campus
-                </Link>
+                <a href="#entrenamiento-continuo">Conocer el entrenamiento mensual</a>
               </Button>
               <Button asChild variant="ghost">
-                <Link to="/academia/registro">Solicitar acceso</Link>
+                <a href="#inversion">Ver inversión del curso de certámenes</a>
               </Button>
             </div>
+            <p className="mt-4 text-sm text-foreground">
+              Inscripciones abiertas. Puedes solicitar tu ingreso cuando estés listo.
+            </p>
+            <details className="mt-5 text-sm">
+              <summary className="cursor-pointer">Ya tengo acceso al campus</summary>
+              <div className="mt-2 flex flex-wrap gap-4">
+                <Link to="/academia/campus" search={{}} className="underline">
+                  Curso de certámenes
+                </Link>
+                <Link to="/academia/campus" search={{ program: "continuo" }} className="underline">
+                  Entrenamiento continuo
+                </Link>
+              </div>
+            </details>
             <Button
               asChild
               variant="ghost"
@@ -372,13 +389,59 @@ function Academia() {
       </section>
 
       <section
+        id="entrenamiento-continuo"
+        aria-labelledby="continuo-titulo"
+        className="surface-navy scroll-mt-28 border-b border-border py-16 lg:py-20"
+      >
+        <div className="container-px mx-auto grid max-w-7xl gap-8 lg:grid-cols-[3fr_2fr] lg:items-center">
+          <div>
+            <h2 id="continuo-titulo" className="font-display text-3xl leading-tight lg:text-4xl">
+              {continuousTitle}
+            </h2>
+            <p className="mt-4 max-w-2xl leading-relaxed text-muted-foreground">
+              Entrena para hablar en reuniones, entrevistas, clases, presentaciones o frente a
+              cámara. El programa es para público general y puedes incorporarte con cualquier nivel
+              de experiencia.
+            </p>
+            <p className="mt-4 max-w-2xl leading-relaxed text-muted-foreground">
+              Cada mensualidad incluye cuatro clases de 75 minutos, una por semana, con práctica
+              guiada, retroalimentación y actividades en el campus. Cada ciclo es independiente.
+              Puedes iniciar tu inscripción cuando te decidas.
+            </p>
+            <div
+              className="mt-6 flex flex-wrap items-center gap-4"
+              data-track-location="academia-continuo"
+            >
+              <ContinuousEnrollment />
+              <Link
+                to="/academia/campus"
+                search={{ program: "continuo" }}
+                className="text-sm underline underline-offset-4"
+              >
+                Ingresar al entrenamiento
+              </Link>
+            </div>
+          </div>
+          <div className="rounded-lg border border-border bg-background p-6 sm:p-8">
+            <h3 className="font-display text-xl">Así entrenas cada mes</h3>
+            <ol className="mt-4 list-decimal space-y-3 pl-5 text-sm leading-relaxed text-muted-foreground">
+              <li>Eliges una situación real y grabas tu punto de partida.</li>
+              <li>Practicas una técnica y repites con un ajuste concreto.</li>
+              <li>Adaptas el mensaje a otro público, medio o duración.</li>
+              <li>Comparas tu última práctica con la primera y defines tu siguiente reto.</li>
+            </ol>
+          </div>
+        </div>
+      </section>
+
+      <section
         id="programa"
         aria-labelledby="programa-titulo"
         className="py-16 lg:py-24 scroll-mt-28"
       >
         <div className="container-px mx-auto max-w-7xl">
           <h2 id="programa-titulo" className="font-display text-3xl lg:text-4xl leading-tight">
-            Qué aprenderás en el curso de oratoria
+            Qué aprenderás en el curso especializado para certámenes
           </h2>
           <div className="mt-10 grid gap-8 sm:grid-cols-2">
             {SKILLS.map((skill) => (
@@ -388,6 +451,9 @@ function Academia() {
               </div>
             ))}
           </div>
+          <Button asChild variant="outline" className="mt-8">
+            <Link to="/academia/registro">Solicitar acceso al curso de certámenes</Link>
+          </Button>
         </div>
       </section>
 
