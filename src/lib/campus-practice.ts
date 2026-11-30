@@ -10,6 +10,12 @@ export const practiceAction = z.discriminatedUnion("action", [
     difficulty: z.number().int().min(1).max(3),
   }),
   z.object({
+    action: z.literal("guided"),
+    lesson: lesson.min(2),
+    activity: z.string().regex(/^[a-z0-9-]{1,40}$/),
+    take: z.number().int().min(0).max(3),
+  }),
+  z.object({
     action: z.literal("submit"),
     attempt: z.string().uuid(),
     seconds: z.number().int().min(1).max(180),
@@ -32,6 +38,7 @@ export type DrawnQuestion = {
   prompt: string;
   category: "certamen" | "criterio";
   difficulty: number;
+  submitted_at?: string | null;
 };
 export type PracticeAttempt = DrawnQuestion & {
   lesson: number;

@@ -374,6 +374,14 @@ test("admin student preview loads all classes without requiring an enrollment or
   const preview = await response.json();
   expect(preview.unlockedLessons).toHaveLength(12);
   expect(preview.units.map(({ id }: { id: string }) => id)).toContain("clase-12");
+  expect(
+    preview.units
+      .find(({ id }: { id: string }) => id === "clase-12")
+      .guidedSlides.some(({ id }: { id: string }) => id === "discurso-final"),
+  ).toBe(true);
+  expect(
+    preview.units.find(({ id }: { id: string }) => id === "clase-01")?.guidedSlides,
+  ).toBeUndefined();
   expect(paths).toEqual([
     "/rest/v1/rpc/academy_is_admin",
     `/storage/v1/object/authenticated/academy-private/${program}.json`,
@@ -827,4 +835,47 @@ test("lab student preview uses admin authorization and returns only published co
   expect(await response.json()).toEqual({ ...catalog, videos: [video], activity: [] });
   expect((await handleCampus(request("POST"), config)).status).toBe(405);
   expect(rpc).toHaveBeenCalledTimes(1);
+});
+
+test("guided practice resolves the take label on the server and uses the verified participant", async () => {
+  const student = "903d14a8-2fff-44a4-aac4-50ddca5da86d";
+  const take = { id: "guided-attempt", prompt: "Compara una historia y un dato · Dato" };
+  const upstream = mock(async (input: string, init: RequestInit) => {
+    const path = new URL(input).pathname;
+    const headers = new Headers(init.headers);
+    if (path === "/auth/v1/user") {
+      expect(headers.get("authorization")).toBe(`Bearer ${token}`);
+      return Response.json({ id: student });
+    }
+    expect(path).toBe("/rest/v1/rpc/academy_practice_guided");
+    expect(headers.get("apikey")).toBe(config.SUPABASE_SERVICE_ROLE_KEY);
+    expect(JSON.parse(String(init.body))).toEqual({
+      target_program: program,
+      target_user: student,
+      target_lesson: 6,
+      activity_key: "dos-versiones:1",
+      activity_prompt: take.prompt,
+    });
+    return Response.json([take]);
+  });
+  globalThis.fetch = upstream as unknown as typeof fetch;
+  const request = (lesson: number, activity: string, index: number) =>
+    new Request(`${origin}/api/campus/practice`, {
+      method: "POST",
+      headers: { origin, Authorization: `Bearer ${token}`, "Content-Type": "application/json" },
+      body: JSON.stringify({
+        action: "guided",
+        lesson,
+        activity,
+        take: index,
+        target_user: "unverified",
+        prompt: "supplied",
+      }),
+    });
+  expect((await handleCampus(request(4, "escucha", 1), config)).status).toBe(400);
+  expect(upstream).not.toHaveBeenCalled();
+  const response = await handleCampus(request(6, "dos-versiones", 1), config);
+  expect(response.status).toBe(200);
+  expect(await response.json()).toEqual(take);
+  expect(upstream).toHaveBeenCalledTimes(2);
 });

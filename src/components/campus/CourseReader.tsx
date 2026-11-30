@@ -1,3 +1,5 @@
+import { GuidedActivity } from "./GuidedActivity";
+import type { GuidedReference } from "./types";
 import { OratoryLab } from "./OratoryLab";
 import { usePageMotion } from "@/hooks/use-page-motion";
 import { ReadingText } from "./ReadingText";
@@ -121,6 +123,7 @@ export function CourseReader({
     setCompleted((current) => (current.includes(lesson) ? current : [...current, lesson]));
   }
   const [slide, setSlide] = useState(0);
+  const [references, setReferences] = useState<{ unit: number; slide: number }[]>([]);
   const originalManual =
     course.sourceSha256 === "c683b51a4c9fd9657af67757e836b507606817ecafbb27e52008ed081e1774e2";
   const restored = Object.fromEntries(
@@ -181,19 +184,59 @@ export function CourseReader({
   const preparationNumbers = new Map(preparation.map(({ id }, index) => [id, index + 1]));
   const preparationNumber = preparationNumbers.get(unit.id);
   const slides = slidesByUnit[selected];
-  const isPractice = !!unit.sessionNumber && slide === slides.length;
-  const slideCount = slides.length + (unit.sessionNumber ? 1 : 0);
-  const currentSlide = slides[slide] ?? { blocks: [] };
-  const visibleBlocks = currentSlide.blocks;
-  const activeField = currentSlide.field;
+  const guided = unit.guidedSlides ?? [];
+  const guidedCount = guided.length;
+  const practiceSlide = guidedCount || slides.length;
+  const isPractice = !!unit.sessionNumber && slide === practiceSlide;
+  const isArchive = guidedCount > 0 && slide > practiceSlide;
+  const archiveStart = practiceSlide + 1;
+  const activity = guided[slide];
+  const slideCount = guidedCount ? guidedCount + 1 : slides.length + (unit.sessionNumber ? 1 : 0);
+  const readingPosition = isArchive ? slide - archiveStart : slide;
+  const currentSlide = slides[readingPosition] ?? { blocks: [] };
+  const visibleBlocks = activity || isPractice ? [] : currentSlide.blocks;
+  const activeField = activity || isPractice ? undefined : currentSlide.field;
   const activeValue = activeField ? answers[activeField.key]?.trim() : undefined;
   const hasAnswer =
     activeValue && (!activeField?.options || activeField.options.includes(activeValue));
-  const questions = slides.flatMap(({ field }, position) =>
-    field ? [{ position, label: field.label }] : [],
-  );
+  const questions =
+    activity || (guidedCount && !isArchive)
+      ? []
+      : slides.flatMap(({ field }, position) =>
+          field
+            ? [{ position: position + (isArchive ? archiveStart : 0), label: field.label }]
+            : [],
+        );
   const questionCount = questions.length;
-  const questionNumber = slides.slice(0, slide + 1).filter((item) => item.field).length;
+  const questionNumber = slides.slice(0, readingPosition + 1).filter((item) => item.field).length;
+  const availableReferences = new Set(course.units.map(({ id }) => id));
+  const lastUnit = answers["guided-progress:last-unit"];
+  const resumeIndex = course.units.findIndex(
+    (item) => item.id === lastUnit && item.guidedSlides?.length,
+  );
+
+  function remember(index: number, position: number) {
+    const target = course.units[index];
+    if (!target?.guidedSlides?.length) return;
+    const slug =
+      target.guidedSlides[position]?.id ??
+      (position === target.guidedSlides.length ? "$practice" : undefined);
+    if (!slug) return;
+    answer(target.id, `${target.id}:guided:position`, slug);
+    answer("guided-progress", "guided-progress:last-unit", target.id);
+  }
+
+  function restorePosition(index: number) {
+    const target = course.units[index];
+    if (!target?.guidedSlides?.length) return 0;
+    const slug = answers[`${target.id}:guided:position`];
+    return slug === "$practice"
+      ? target.guidedSlides.length
+      : Math.max(
+          0,
+          target.guidedSlides.findIndex(({ id }) => slug === id),
+        );
+  }
 
   function focusStage() {
     requestAnimationFrame(() => {
@@ -202,33 +245,65 @@ export function CourseReader({
     });
   }
 
-  function choose(index: number, nextSlide = 0) {
-    if (index < 0 || index >= course.units.length) return;
+  function choose(index: number, nextSlide = restorePosition(index), isReference = false) {
+    if (practiceInProgress || index < 0 || index >= course.units.length) return;
     setDirection(
       index < selected || (index === selected && nextSlide < slide) ? "backward" : "forward",
     );
     setSelected(index);
     setSlide(nextSlide);
+    if (!isReference && !references.length) remember(index, nextSlide);
     focusStage();
+  }
+
+  function openReference(reference: GuidedReference) {
+    if (practiceInProgress) return;
+    const index = course.units.findIndex(({ id }) => id === reference.unit);
+    if (index < 0) return;
+    const target = course.units[index];
+    const position = reference.slide
+      ? Math.max(0, target.guidedSlides?.findIndex(({ id }) => id === reference.slide) ?? 0)
+      : 0;
+    setReferences((stack) => [...stack, { unit: selected, slide }]);
+    choose(index, position, true);
+  }
+
+  function returnFromReference() {
+    const previous = references.at(-1);
+    if (!previous || practiceInProgress) return;
+    setReferences((stack) => stack.slice(0, -1));
+    choose(previous.unit, previous.slide, true);
+  }
+
+  function selectFromIndex(index: number) {
+    if (practiceInProgress) return;
+    setReferences([]);
+    setShowIndex(false);
+    choose(index);
+    if (references.length) remember(index, restorePosition(index));
   }
 
   function move(direction: -1 | 1) {
     if (practiceInProgress) return;
     const next = slide + direction;
-    if (next >= 0 && next < slideCount) {
-      setDirection(direction < 0 ? "backward" : "forward");
-      setSlide(next);
-      focusStage();
-    } else {
-      const target = course.units[selected + direction];
-      if (target)
-        choose(
-          selected + direction,
-          direction === -1
-            ? slidesByUnit[selected + direction].length - (target.sessionNumber ? 0 : 1)
-            : 0,
-        );
+    if (isArchive) {
+      if (direction < 0 || next < archiveStart + slides.length) choose(selected, next);
+      return;
     }
+    if (next >= 0 && next < slideCount) {
+      choose(selected, next);
+      return;
+    }
+    const index = selected + direction;
+    const target = course.units[index];
+    if (target)
+      choose(
+        index,
+        direction === -1
+          ? target.guidedSlides?.length ||
+              slidesByUnit[index].length - (target.sessionNumber ? 0 : 1)
+          : restorePosition(index),
+      );
   }
   const firstClassOrAnnex = course.units.findIndex(({ kind }) => kind !== "introduction");
   const classIndex = (
@@ -262,13 +337,11 @@ export function CourseReader({
           ) : (
             <Button
               key={label}
+              disabled={practiceInProgress}
               aria-label={`Ir a clase ${label}${completed.includes(number) ? ", práctica entregada" : ""}`}
               size="sm"
               variant="outline"
-              onClick={() => {
-                setShowIndex(false);
-                choose(position);
-              }}
+              onClick={() => selectFromIndex(position)}
             >
               {label}
               {completed.includes(number) && <span aria-hidden="true"> ✓</span>}
@@ -415,10 +488,8 @@ export function CourseReader({
                   <Button
                     variant={selected === index ? "secondary" : "ghost"}
                     aria-current={selected === index ? "step" : undefined}
-                    onClick={() => {
-                      setShowIndex(false);
-                      choose(index);
-                    }}
+                    disabled={practiceInProgress}
+                    onClick={() => selectFromIndex(index)}
                     className={`h-auto min-h-10 w-full justify-start whitespace-normal px-3 py-2 text-left text-sm leading-relaxed ${selected === index ? "border border-border bg-accent text-foreground" : "text-muted-foreground"}`}
                   >
                     {preparationNumbers.has(item.id) && `${preparationNumbers.get(item.id)}. `}
@@ -431,6 +502,11 @@ export function CourseReader({
           </nav>
         )}
         <main className="min-w-0 px-4 py-6 sm:px-8 lg:py-10">
+          {resumeIndex >= 0 && !unit.sessionNumber && !references.length && (
+            <Button variant="outline" className="mb-4" onClick={() => selectFromIndex(resumeIndex)}>
+              Retomar clase {String(course.units[resumeIndex].sessionNumber).padStart(2, "0")}
+            </Button>
+          )}
           <article
             ref={motionRef}
             data-campus-stage
@@ -466,18 +542,21 @@ export function CourseReader({
                 className="scroll-mt-5 break-words font-display text-xl leading-tight tracking-normal outline-none sm:text-2xl"
               >
                 {unit.title}
+                {activity && <span className="sr-only">{`. ${activity.title}`}</span>}
               </h1>
-              <p className="mt-2 text-sm text-slate-300">
+              <p className="mt-2 text-sm text-slate-300" aria-live="polite">
                 {preparationNumber
                   ? `Sección ${preparationNumber} de ${preparation.length}`
                   : `Sección ${selected + 1} de ${course.units.length}`}
-                {` · Diapositiva ${slide + 1} de ${slideCount}`}
+                {isArchive
+                  ? ` · Material anterior · Diapositiva ${readingPosition + 1} de ${slides.length}`
+                  : ` · Diapositiva ${slide + 1} de ${slideCount}`}
               </p>
               <progress
                 className="campus-stage-progress mt-3 h-1.5 w-full max-w-xs overflow-hidden rounded-full accent-sky-400"
                 aria-label="Progreso de la sección"
-                value={slide + 1}
-                max={slideCount}
+                value={isArchive ? readingPosition + 1 : slide + 1}
+                max={isArchive ? slides.length : slideCount}
               />
             </div>
             <nav
@@ -502,7 +581,8 @@ export function CourseReader({
                   onChange={(event) => {
                     if (!event.currentTarget.value) return;
                     const position = Number(event.currentTarget.value);
-                    if (slides[position]?.field) choose(selected, position);
+                    if (questions.some((question) => question.position === position))
+                      choose(selected, position);
                   }}
                 >
                   <option value="" disabled>
@@ -519,7 +599,9 @@ export function CourseReader({
                 className="col-start-2 row-start-1 justify-self-end bg-sky-300 text-slate-950 hover:bg-sky-200 sm:col-start-3"
                 disabled={
                   practiceInProgress ||
-                  (selected === course.units.length - 1 && slide === slideCount - 1)
+                  (isArchive
+                    ? readingPosition === slides.length - 1
+                    : selected === course.units.length - 1 && slide === slideCount - 1)
                 }
                 onClick={() => move(1)}
               >
@@ -527,6 +609,17 @@ export function CourseReader({
                 <ArrowRight aria-hidden="true" />
               </Button>
             </nav>
+            {references.length > 0 && (
+              <div className="border-b border-slate-700 px-5 py-3 sm:px-10">
+                <Button
+                  variant="outline"
+                  onClick={returnFromReference}
+                  disabled={practiceInProgress}
+                >
+                  <ArrowLeft aria-hidden="true" /> Volver a la actividad
+                </Button>
+              </div>
+            )}
             {courseComplete &&
               comparisonSlide >= 0 &&
               (isPractice || selected === assessmentIndex) && (
@@ -559,7 +652,26 @@ export function CourseReader({
                   data-campus-slide={direction}
                   className="relative z-10 space-y-5"
                 >
-                  {activeField ? (
+                  {activity && unit.sessionNumber ? (
+                    <>
+                      <h2 className="font-display text-3xl leading-tight text-sky-200 sm:text-4xl">
+                        {activity.title}
+                      </h2>
+                      <GuidedActivity
+                        unitId={unit.id}
+                        lesson={unit.sessionNumber}
+                        activity={activity}
+                        answers={answers}
+                        accountId={accountId}
+                        preview={preview}
+                        onAnswer={(key, value) => answer(unit.id, key, value)}
+                        onDraftChange={setPracticeInProgress}
+                        onSubmitted={completeLesson}
+                        openReference={openReference}
+                        availableReferences={availableReferences}
+                      />
+                    </>
+                  ) : activeField ? (
                     <>
                       <p className="text-sm font-medium text-sky-300">
                         Actividad {questionNumber} de {questionCount}
@@ -607,7 +719,7 @@ export function CourseReader({
               </div>
             )}
             <footer className="border-t border-slate-700 bg-slate-900 px-5 py-4 sm:px-10">
-              {activeField && (
+              {(activeField || activity?.fields?.length) && (
                 <p
                   className="mb-4 text-xs text-slate-300"
                   role={saving === "error" ? "alert" : "status"}
@@ -625,17 +737,28 @@ export function CourseReader({
                           : "Las respuestas se guardan en tu cuenta."}
                 </p>
               )}
-              {unit.sessionNumber && !isPractice && (
+              {unit.sessionNumber && !isPractice && !isArchive && (
                 <Button
                   variant="ghost"
                   className="mt-2 text-cyan-200 hover:bg-slate-800 hover:text-white"
-                  onClick={() => {
-                    setDirection("forward");
-                    setSlide(slides.length);
-                    focusStage();
-                  }}
+                  disabled={practiceInProgress}
+                  onClick={() => choose(selected, practiceSlide)}
                 >
                   <AudioLines /> Ir a la práctica oral
+                </Button>
+              )}
+              {guidedCount > 0 && slides.length > 0 && (
+                <Button
+                  variant="ghost"
+                  className="mt-2"
+                  disabled={practiceInProgress}
+                  onClick={() =>
+                    choose(selected, isArchive ? restorePosition(selected) : archiveStart)
+                  }
+                >
+                  {isArchive
+                    ? "Volver al recorrido guiado"
+                    : "Consultar material y respuestas anteriores"}
                 </Button>
               )}
               <p className="mt-4 text-xs text-slate-400">

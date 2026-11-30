@@ -21,6 +21,11 @@ export async function practiceRequest<T>(
   });
   if (response.status === 401) throw new Error("Vuelve a iniciar sesión.");
   if (response.status === 403) throw new Error("Tu cuenta no tiene permiso para esta acción.");
+  if (action?.action === "guided" && response.status === 503) {
+    throw new Error(
+      "La entrega guiada no está disponible por ahora. Guarda tu toma o usa la práctica oral de la clase.",
+    );
+  }
   if (response.status === 400)
     throw new Error("No se pudo completar la acción. Verifica los datos e intenta otra vez.");
   if (!response.ok) throw new Error("El servicio no está disponible. Intenta de nuevo.");

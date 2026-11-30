@@ -11,6 +11,7 @@ export type CourseUnit = {
   readingEdits?: Record<number, string>;
   answerSource?: { unitId: string; offset: number };
   sessionNumber?: number;
+  guidedSlides?: GuidedSlide[];
 };
 export type Course = {
   title: string;
@@ -19,4 +20,31 @@ export type Course = {
   units: CourseUnit[];
   unlockedLessons?: number[];
   questionEdits?: QuestionEdit[];
+};
+
+export type GuidedReference = { unit: string; label: string; slide?: string };
+export type GuidedField = {
+  id: string;
+  label: string;
+  type?: "date" | "url" | "rating";
+  reuse?: string;
+};
+export type GuidedRecording = {
+  takes: string[];
+  goal: [number, number];
+  silentReview?: boolean;
+  referenceTake?: number;
+  referenceFrom?: { unit: string; activity: string; take: number };
+};
+export type GuidedSlide = {
+  id: string;
+  title: string;
+  text: string;
+  fields?: GuidedField[];
+  references?: GuidedReference[];
+  referenceExcerpts?: Record<string, string>;
+  question?: string;
+  preparation?: number;
+  goal?: [number, number];
+  recording?: GuidedRecording;
 };

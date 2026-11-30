@@ -1,3 +1,4 @@
+import { guidedSessions } from "../../academy-local/course/guided-sessions";
 import {
   labAction,
   labCatalogSchema,
@@ -433,6 +434,39 @@ export async function handleCampus(request: Request, env: unknown): Promise<Resp
             target_lesson: payload.lesson,
             category_choice: payload.category,
             difficulty_choice: payload.difficulty,
+          });
+          return result.ok ? reply(200, (await result.json())[0] ?? null) : adminRpcError(result);
+        }
+        case "guided": {
+          const activity = guidedSessions([], payload.lesson)?.find(
+            ({ id }) => id === payload.activity,
+          );
+          const take = activity?.recording?.takes[payload.take];
+          if (!activity || !take || activity.recording?.referenceTake === payload.take)
+            return reply(400, { error: "activity" });
+          const identity = await upstream("/auth/v1/user", publicKey, {
+            headers: { Authorization: `Bearer ${session.data}` },
+          });
+          if (!identity.ok) return adminRpcError(identity);
+          const student = z.object({ id: z.string().uuid() }).parse(await identity.json()).id;
+          const key = z
+            .string()
+            .min(1)
+            .safeParse(bindings.SUPABASE_SERVICE_ROLE_KEY ?? bindings.ACADEMY_SUPABASE_SERVICE_KEY);
+          if (!key.success) return reply(503, { error: "campus-guided-delivery" });
+          const result = await upstream("/rest/v1/rpc/academy_practice_guided", key.data, {
+            method: "POST",
+            headers: {
+              ...(key.data.startsWith("sb_") ? {} : { Authorization: `Bearer ${key.data}` }),
+              "Content-Type": "application/json",
+            },
+            body: JSON.stringify({
+              ...params,
+              target_user: student,
+              target_lesson: payload.lesson,
+              activity_key: `${activity.id}:${payload.take}`,
+              activity_prompt: `${activity.title} · ${take}`,
+            }),
           });
           return result.ok ? reply(200, (await result.json())[0] ?? null) : adminRpcError(result);
         }
@@ -896,6 +930,7 @@ export async function handleCampus(request: Request, env: unknown): Promise<Resp
         }
         return {
           ...unit,
+          guidedSlides: guidedSessions(course.units, unit.sessionNumber),
           title: byBlock.get(`${unit.id}:${sectionTitleIndex}`) ?? unit.title,
           readingEdits: Object.keys(overrides).length ? overrides : undefined,
           hiddenReadingBlocks: hidden.length ? hidden : undefined,

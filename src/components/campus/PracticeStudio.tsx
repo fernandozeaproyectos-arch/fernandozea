@@ -1,3 +1,4 @@
+import { guidedRecording } from "@/lib/campus-guided-recordings";
 import { useEffect, useRef, useState } from "react";
 import {
   ArrowRight,
@@ -10,8 +11,10 @@ import {
   Timer,
   Upload,
 } from "lucide-react";
+import type { GuidedRecording } from "./types";
 import { Button } from "@/components/ui/button";
 import {
+  clock,
   maxRecordingBytes,
   maxRecordingSeconds,
   nativeRecordingType,
@@ -27,27 +30,55 @@ const levels = ["Inicial", "Intermedia", "Avanzada"];
 const limit = maxRecordingSeconds;
 const mimeCandidates = ["video/webm;codecs=vp8,opus", "video/webm", "video/mp4"];
 
-function clock(seconds: number) {
-  return `${String(Math.floor(seconds / 60)).padStart(2, "0")}:${String(seconds % 60).padStart(2, "0")}`;
-}
+type Clip = { blob: Blob; seconds: number; url: string };
 
 export function PracticeStudio({
   lesson,
   preview = false,
   onDraftChange,
   onSubmitted,
+  guided,
+  draftScope,
+  activity,
+  accountId,
 }: {
   lesson: number;
   preview?: boolean;
   onDraftChange: (locked: boolean) => void;
-  onSubmitted: (lesson: number) => void;
+  onSubmitted?: (lesson: number) => void;
+  guided?: GuidedRecording;
+  draftScope?: string;
+  accountId?: string;
+  activity?: { id: string; title: string };
 }) {
   const [category, setCategory] = useState<DrawnQuestion["category"]>("certamen");
   const [difficulty, setDifficulty] = useState(1);
   const [question, setQuestion] = useState<DrawnQuestion>();
   const [history, setHistory] = useState<PracticeAttempt[]>([]);
-  const [clip, setClip] = useState<{ blob: Blob; seconds: number; url: string }>();
+  const [take, setTake] = useState(0);
+  const [clips, setClips] = useState<Record<number, Clip>>({});
+  const [copies, setCopies] = useState<Record<number, boolean>>({});
+  const [exported, setExported] = useState<Record<number, boolean>>({});
+  const retainedUrls = useRef(new Set<string>());
+  const clip = clips[take];
+
+  function setClip(next?: Clip) {
+    if (clip) {
+      URL.revokeObjectURL(clip.url);
+      retainedUrls.current.delete(clip.url);
+    }
+    if (next) retainedUrls.current.add(next.url);
+    setClips((previous) => {
+      const updated = { ...previous };
+      if (next) updated[take] = next;
+      else delete updated[take];
+      return updated;
+    });
+    setCopies((previous) => ({ ...previous, [take]: false }));
+    setExported((previous) => ({ ...previous, [take]: false }));
+  }
   const [mobileCamera, setMobileCamera] = useState(false);
+  const [loadingDrafts, setLoadingDrafts] = useState(!!draftScope);
   const [lastDelivered, setLastDelivered] = useState<Blob>();
   const [recording, setRecording] = useState(false);
   const [busy, setBusy] = useState(false);
@@ -56,12 +87,16 @@ export function PracticeStudio({
   const [seconds, setSeconds] = useState(0);
   const videoPreview = useRef<HTMLVideoElement>(null);
   const captureInput = useRef<HTMLInputElement>(null);
+  const uploadInput = useRef<HTMLInputElement>(null);
   const media = useRef<MediaStream>(null);
   const recorder = useRef<MediaRecorder>(null);
   const mounted = useRef(false);
   const started = useRef(0);
 
-  const hasDraft = recording || !!clip || busy;
+  const hasDraft =
+    recording ||
+    Object.keys(clips).some((key) => !copies[Number(key)] && !exported[Number(key)]) ||
+    busy;
   useEffect(() => {
     onDraftChange(hasDraft);
     if (!hasDraft) return;
@@ -77,19 +112,20 @@ export function PracticeStudio({
   }, [hasDraft, onDraftChange]);
 
   useEffect(() => {
-    if (preview) return;
+    if (preview && !guided) return;
     mounted.current = true;
     setMobileCamera(usesNativeVideoCamera(navigator.userAgent, navigator.maxTouchPoints));
-    void practiceRequest<PracticeAttempt[]>(undefined, lesson)
-      .then((attempts) => {
-        if (!mounted.current) return;
-        setHistory(attempts);
-        setReady(true);
-      })
-      .catch(() => {
-        if (mounted.current)
-          setMessage("No se pudo cargar tu historial. Recarga para volver a intentarlo.");
-      });
+    if (!guided || !preview)
+      void practiceRequest<PracticeAttempt[]>(undefined, lesson)
+        .then((attempts) => {
+          if (!mounted.current) return;
+          setHistory(attempts);
+          setReady(true);
+        })
+        .catch(() => {
+          if (mounted.current)
+            setMessage("No se pudo cargar tu historial. Recarga para volver a intentarlo.");
+        });
     return () => {
       mounted.current = false;
       const current = recorder.current;
@@ -99,14 +135,86 @@ export function PracticeStudio({
       }
       media.current?.getTracks().forEach((track) => track.stop());
     };
-  }, [lesson, preview]);
+  }, [lesson, preview, guided]);
 
-  useEffect(
-    () => () => {
-      if (clip) URL.revokeObjectURL(clip.url);
-    },
-    [clip],
-  );
+  useEffect(() => {
+    const urls = retainedUrls.current;
+    return () => {
+      urls.forEach((url) => URL.revokeObjectURL(url));
+      urls.clear();
+    };
+  }, []);
+
+  useEffect(() => {
+    if (!draftScope || !guided) return;
+    let active = true;
+    void Promise.all(
+      guided.takes.map(async (_, index) => {
+        const saved = await guidedRecording(`${draftScope}:${index}`);
+        const reference = guided.referenceFrom;
+        if (saved || !accountId || !reference || index !== guided.referenceTake) return saved;
+        return guidedRecording(
+          `${accountId}:${reference.unit}:${reference.activity}:${reference.take}`,
+        );
+      }),
+    )
+      .then((saved) => {
+        if (!active) return;
+        const restored: Record<number, Clip> = {};
+        const savedCopies: Record<number, boolean> = {};
+        saved.forEach((take, index) => {
+          if (!take) return;
+          const url = URL.createObjectURL(take.blob);
+          retainedUrls.current.add(url);
+          restored[index] = { ...take, url };
+          savedCopies[index] = true;
+        });
+        setClips(restored);
+        setCopies(savedCopies);
+      })
+      .catch(() => {
+        if (active)
+          setMessage(
+            "No se pudieron leer las tomas guardadas en este navegador. Puedes descargar una copia de tu próxima grabación.",
+          );
+      })
+      .finally(() => {
+        if (active) setLoadingDrafts(false);
+      });
+    return () => {
+      active = false;
+    };
+  }, [accountId, draftScope, guided]);
+
+  async function keepGuidedTake() {
+    if (!draftScope || !clip) return;
+    setBusy(true);
+    setMessage("");
+    try {
+      await guidedRecording(`${draftScope}:${take}`, { blob: clip.blob, seconds: clip.seconds });
+      setCopies((previous) => ({ ...previous, [take]: true }));
+    } catch {
+      setMessage(
+        "No se pudo guardar en este navegador. Descarga una copia para conservar tu toma.",
+      );
+    } finally {
+      setBusy(false);
+    }
+  }
+
+  async function removeGuidedTake() {
+    if (!guided || !window.confirm(`¿Quitar «${guided.takes[take]}» de esta actividad?`)) return;
+    setBusy(true);
+    try {
+      if (draftScope) await guidedRecording(`${draftScope}:${take}`, null);
+      setClip(undefined);
+      setMessage("");
+    } catch {
+      setMessage("No se pudo quitar la copia guardada en este navegador.");
+    } finally {
+      setBusy(false);
+    }
+  }
 
   useEffect(() => {
     if (!recording) return;
@@ -164,7 +272,7 @@ export function PracticeStudio({
   }
 
   async function acceptNativeVideo(file: File) {
-    if (preview) return;
+    if (preview && !guided) return;
     setMessage("");
     const contentType = nativeRecordingType(file.type, file.name);
     if (!contentType || !file.size) {
@@ -217,13 +325,15 @@ export function PracticeStudio({
   }
 
   async function saveLocalVideo(blob: Blob, downloadOnly = false) {
-    const name = `Academia-Fernando-Zea-clase-${lesson}.${recordingExtension(blob.type)}`;
-    const file = blob instanceof File ? blob : new File([blob], name, { type: blob.type });
+    const version = guided ? `-${guided.takes[take].replaceAll(" ", "-")}` : "";
+    const name = `Academia-Fernando-Zea-clase-${lesson}${version}.${recordingExtension(blob.type)}`;
+    const file = new File([blob], name, { type: blob.type });
     const files = [file];
     setMessage("");
     try {
       if (!downloadOnly && navigator.canShare?.({ files }) && navigator.share) {
         await navigator.share({ files });
+        if (guided) setExported((previous) => ({ ...previous, [take]: true }));
         return;
       }
     } catch (error) {
@@ -235,13 +345,14 @@ export function PracticeStudio({
     link.download = name;
     link.click();
     window.setTimeout(() => URL.revokeObjectURL(objectUrl), 1000);
+    if (guided) setExported((previous) => ({ ...previous, [take]: true }));
     setMessage(
       "Si tu teléfono guarda el archivo en Descargas, ábrelo desde Archivos para añadirlo a Fotos o Galería.",
     );
   }
 
   async function start() {
-    if (preview) return;
+    if (preview && !guided) return;
     const mimeType =
       typeof MediaRecorder !== "undefined"
         ? mimeCandidates.find((mime) => MediaRecorder.isTypeSupported(mime))
@@ -297,6 +408,7 @@ export function PracticeStudio({
           Math.min(limit, Math.round((performance.now() - started.current) / 1000)),
         );
         stream.getTracks().forEach((track) => track.stop());
+        if (!mounted.current) return;
         setRecording(false);
         setSeconds(elapsed);
         const blob = new Blob(chunks, { type: mimeType.split(";")[0] });
@@ -316,48 +428,65 @@ export function PracticeStudio({
   }
 
   async function submit() {
-    if (preview || !question || !clip || clip.seconds > limit || clip.blob.size > maxRecordingBytes)
-      return;
+    if (preview || !clip || clip.seconds > limit || clip.blob.size > maxRecordingBytes) return;
     setBusy(true);
     setMessage("");
     try {
-      const { error } = await supabase.storage
-        .from("academy-recordings")
-        .upload(question.id, clip.blob, {
-          contentType: clip.blob.type,
-          upsert: false,
-        });
-      try {
-        await practiceRequest({ action: "submit", attempt: question.id, seconds: clip.seconds });
-      } catch (failure) {
-        if (error) {
-          if ("statusCode" in error && String(error.statusCode) === "413") {
-            throw new Error(
-              "El servidor rechazó el tamaño del video. Guarda la copia y vuelve a grabar en menor resolución o desde el campus.",
-            );
+      const attempt =
+        guided && activity
+          ? await practiceRequest<DrawnQuestion | null>({
+              action: "guided",
+              lesson,
+              activity: activity.id,
+              take,
+            })
+          : question;
+      if (!attempt) throw new Error("No se pudo iniciar la entrega. Intenta de nuevo.");
+      if (!attempt.submitted_at) {
+        const { error } = await supabase.storage
+          .from("academy-recordings")
+          .upload(attempt.id, clip.blob, { contentType: clip.blob.type, upsert: false });
+        try {
+          await practiceRequest({ action: "submit", attempt: attempt.id, seconds: clip.seconds });
+        } catch (failure) {
+          if (error) {
+            if ("statusCode" in error && String(error.statusCode) === "413") {
+              throw new Error(
+                "El servidor rechazó el tamaño del video. Guarda una copia y vuelve a grabar en menor resolución.",
+              );
+            }
+            throw new Error("No se pudo subir el video. Tu grabación sigue lista para reintentar.");
           }
-          throw new Error("No se pudo subir el video. Tu grabación sigue lista para reintentar.");
+          throw failure;
         }
-        throw failure;
       }
       setHistory((previous) => [
         {
-          ...question,
+          ...attempt,
           lesson,
-          submitted_at: new Date().toISOString(),
-          duration_seconds: clip.seconds,
+          submitted_at: attempt.submitted_at ?? new Date().toISOString(),
+          duration_seconds: attempt.submitted_at ? null : clip.seconds,
           scores: null,
           feedback: null,
           full_name: "",
           student_id: "",
         },
-        ...previous.filter(({ id }) => id !== question.id),
+        ...previous.filter(({ id }) => id !== attempt.id),
       ]);
-      setLastDelivered(clip.blob);
-      setClip(undefined);
-      setQuestion(undefined);
-      setMessage("Grabación entregada. Tu instructor podrá revisarla desde su panel.");
-      onSubmitted(lesson);
+      onSubmitted?.(lesson);
+      if (guided) {
+        // A completed cloud delivery also makes it safe to leave this screen.
+        setExported((previous) => ({ ...previous, [take]: true }));
+      } else {
+        setLastDelivered(clip.blob);
+        setClip(undefined);
+        setQuestion(undefined);
+      }
+      setMessage(
+        attempt.submitted_at
+          ? "Ya habías entregado esta actividad. Conserva el nuevo video como toma de práctica."
+          : "Grabación entregada. Tu instructor podrá revisarla desde su panel.",
+      );
     } catch (error) {
       setMessage(error instanceof Error ? error.message : "No se pudo entregar el video.");
     } finally {
@@ -372,6 +501,189 @@ export function PracticeStudio({
       : clip.blob.size > maxRecordingBytes
         ? "El video supera 150 MB. Puedes guardar una copia y volver a grabar en menor resolución o desde el campus."
         : "");
+
+  if (guided) {
+    const [minimum, maximum] = guided.goal;
+    const delivered =
+      !!activity &&
+      history.some(
+        ({ prompt, submitted_at }) =>
+          submitted_at && prompt === `${activity.title} · ${guided.takes[take]}`,
+      );
+    const elapsed = recording ? seconds : (clip?.seconds ?? 0);
+    return (
+      <section
+        aria-label="Tomas de práctica"
+        className="space-y-4 rounded-xl border border-slate-600 bg-slate-950/70 p-4 sm:p-6"
+      >
+        <p className="text-sm text-slate-300">
+          {draftScope
+            ? "Guarda tu toma en este navegador para revisarla al volver. También puedes descargar una copia."
+            : "En esta vista, descarga una copia si quieres conservar la toma."}
+        </p>
+        {guided.takes.length > 1 && (
+          <fieldset className="flex flex-wrap gap-2" disabled={recording || busy || loadingDrafts}>
+            <legend className="mb-2 text-sm text-slate-300">
+              Elige la toma que quieres revisar
+            </legend>
+            {guided.takes.map((label, index) => (
+              <Button
+                key={label}
+                type="button"
+                variant={take === index ? "default" : "outline"}
+                aria-pressed={take === index}
+                onClick={() => {
+                  setTake(index);
+                  setMessage("");
+                }}
+              >
+                {label}
+                {clips[index] ? " ✓" : ""}
+              </Button>
+            ))}
+          </fieldset>
+        )}
+        <h3 className="font-display text-xl text-sky-100">{guided.takes[take]}</h3>
+        {delivered && (
+          <p className="text-sm font-medium text-cyan-200" role="status">
+            Entrega registrada para esta versión.
+          </p>
+        )}
+        <div className="flex flex-wrap items-center gap-3 text-sm">
+          <time aria-label="Tiempo de la toma" className="font-mono text-xl tabular-nums">
+            {clock(elapsed)}
+          </time>
+          <span>Meta: {minimum === maximum ? minimum : `${minimum} a ${maximum}`} s</span>
+          {recording && (
+            <span role="status" className="font-semibold text-rose-300">
+              ● Grabando
+            </span>
+          )}
+          {elapsed >= minimum && <span className="text-cyan-200">Meta alcanzada</span>}
+        </div>
+        <video
+          ref={videoPreview}
+          hidden={!recording}
+          muted
+          playsInline
+          autoPlay
+          className="aspect-video w-full max-w-xl rounded-lg bg-black object-contain"
+        />
+        {clip && !recording && (
+          <>
+            <video
+              key={clip.url}
+              controls
+              muted={guided.silentReview}
+              playsInline
+              src={clip.url}
+              className="aspect-video w-full max-w-xl rounded-lg bg-black"
+            />
+            {guided.silentReview && (
+              <p className="text-sm text-slate-300">
+                El video se abre sin sonido para que observes tu expresión corporal.
+              </p>
+            )}
+            <p className="text-sm text-sky-200" role="status">
+              {copies[take]
+                ? "Toma guardada en este navegador."
+                : exported[take]
+                  ? "Copia exportada a tu dispositivo."
+                  : "Toma lista para revisar · pendiente de guardar."}
+            </p>
+          </>
+        )}
+        <div className="flex flex-wrap gap-2">
+          {recording ? (
+            <Button onClick={() => recorder.current?.stop()}>
+              <CircleStop /> Detener
+            </Button>
+          ) : (
+            <>
+              {guided.referenceTake !== take && (
+                <Button
+                  disabled={busy || loadingDrafts}
+                  onClick={() => {
+                    if (
+                      !clip ||
+                      window.confirm(
+                        `¿Reemplazar «${guided.takes[take]}» si la nueva toma se graba correctamente?`,
+                      )
+                    )
+                      void start();
+                  }}
+                >
+                  <Camera /> {busy ? "Preparando…" : clip ? "Repetir esta toma" : "Grabar"}
+                </Button>
+              )}
+              <Button
+                variant="outline"
+                disabled={busy || loadingDrafts}
+                onClick={() => captureInput.current?.click()}
+              >
+                <Upload /> Cargar video
+              </Button>
+              <input
+                ref={captureInput}
+                type="file"
+                accept="video/*,.mov,.webm,.mp4"
+                hidden
+                onChange={(event) => {
+                  const file = event.currentTarget.files?.[0];
+                  event.currentTarget.value = "";
+                  if (
+                    file &&
+                    (!clip ||
+                      window.confirm(`¿Reemplazar «${guided.takes[take]}» con este archivo?`))
+                  )
+                    void acceptNativeVideo(file);
+                }}
+              />
+              {clip && (
+                <>
+                  {!preview && !delivered && guided.referenceTake !== take && (
+                    <Button disabled={busy || !!clipLimitMessage} onClick={() => void submit()}>
+                      <Upload /> Entregar esta toma
+                    </Button>
+                  )}
+                  {draftScope && !copies[take] && (
+                    <Button
+                      variant="outline"
+                      disabled={busy || !!clipLimitMessage}
+                      onClick={() => void keepGuidedTake()}
+                    >
+                      Guardar en este navegador
+                    </Button>
+                  )}
+                  <Button
+                    variant="outline"
+                    disabled={busy}
+                    onClick={() => void saveLocalVideo(clip.blob, true)}
+                  >
+                    <Download /> Descargar copia
+                  </Button>
+                  <Button variant="ghost" disabled={busy} onClick={() => void removeGuidedTake()}>
+                    Quitar toma
+                  </Button>
+                </>
+              )}
+            </>
+          )}
+        </div>
+        {guided.referenceTake === take && !clip && !loadingDrafts && (
+          <p className="text-sm text-slate-300">
+            Carga tu grabación anterior si la guardaste como archivo.
+          </p>
+        )}
+        {clipLimitMessage && <p className="text-sm text-amber-200">{clipLimitMessage}</p>}
+        {message && (
+          <p role="status" className="text-sm text-sky-200">
+            {message}
+          </p>
+        )}
+      </section>
+    );
+  }
 
   return (
     <section
@@ -395,6 +707,19 @@ export function PracticeStudio({
           hidden
           onChange={(event) => {
             const file = event.currentTarget.files?.[0];
+            if (file) void acceptNativeVideo(file);
+          }}
+        />
+      )}
+      {lesson > 1 && !preview && (
+        <input
+          ref={uploadInput}
+          type="file"
+          accept="video/*,.mov,.webm,.mp4"
+          hidden
+          onChange={(event) => {
+            const file = event.currentTarget.files?.[0];
+            event.currentTarget.value = "";
             if (file) void acceptNativeVideo(file);
           }}
         />
@@ -554,6 +879,15 @@ export function PracticeStudio({
                 >
                   <Camera /> Empezar a grabar
                 </Button>
+                {lesson > 1 && !preview && (
+                  <Button
+                    variant="outline"
+                    disabled={busy}
+                    onClick={() => uploadInput.current?.click()}
+                  >
+                    <Upload /> Cargar respuesta grabada
+                  </Button>
+                )}
                 {mobileCamera && !preview && (
                   <Button
                     variant="outline"
