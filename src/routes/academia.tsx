@@ -404,15 +404,45 @@ function Academia() {
               de experiencia.
             </p>
             <p className="mt-4 max-w-2xl leading-relaxed text-muted-foreground">
-              Cada mensualidad incluye cuatro clases de 75 minutos, una por semana, con práctica
-              guiada, retroalimentación y actividades en el campus. Cada ciclo es independiente.
-              Puedes iniciar tu inscripción cuando te decidas.
+              Cada mensualidad incluye cuatro clases, una por semana, con práctica guiada,
+              retroalimentación y actividades en el campus. Elige Zoom en vivo (60 minutos por
+              clase) o presencial (75 minutos por clase). Puedes iniciar tu inscripción cuando te
+              decidas.
             </p>
+            <div
+              className="mt-6 grid gap-4 sm:grid-cols-2"
+              aria-label="Modalidades del entrenamiento"
+            >
+              {MODALITIES.map((mode) => (
+                <div key={mode.title} className="rounded-md border border-border bg-background p-4">
+                  <h3 className="font-display text-lg">{mode.title}</h3>
+                  <p className="mt-1 text-sm text-muted-foreground">
+                    {mode.minutes} minutos por clase
+                  </p>
+                  <div className="mt-3 space-y-2">
+                    {FORMATS.map((format) => (
+                      <WhatsAppButton
+                        key={format.title}
+                        variant="outline"
+                        className="w-full gap-2 px-3 py-2 text-sm"
+                        message={`Hola, quiero inscribirme al Entrenamiento Continuo de Oratoria en modalidad ${mode.contactName}, formato ${format.title.toLowerCase()}. ¿Cómo puedo comenzar?`}
+                      >
+                        <span>
+                          {format.title}{" "}
+                          <span className="block text-xs font-normal text-muted-foreground">
+                            {format.participants}
+                          </span>
+                        </span>
+                      </WhatsAppButton>
+                    ))}
+                  </div>
+                </div>
+              ))}
+            </div>
             <div
               className="mt-6 flex flex-wrap items-center gap-4"
               data-track-location="academia-continuo"
             >
-              <ContinuousEnrollment />
               <Link
                 to="/academia/campus"
                 search={{ program: "continuo" }}

@@ -155,15 +155,19 @@ export function ContinuousReader({
             <article className="overflow-hidden rounded-xl border border-slate-700 bg-slate-950 text-slate-100">
               <header className="border-b border-slate-700 bg-slate-900 px-5 py-5 sm:px-9">
                 <p className="text-sm text-sky-200">
-                  {cycle.title} · Semana {session.week} · 75 minutos
+                  {cycle.title} · Semana {session.week}
                 </p>
                 <h2 className="mt-2 font-display text-2xl">{session.title}</h2>
                 <p className="mt-1 text-sm text-slate-300">{cycle.result}</p>
                 <details className="mt-2 text-sm text-slate-300">
                   <summary className="cursor-pointer">Distribución de la sesión</summary>
                   <p className="mt-1">
-                    Activación 10 min · Demostración 10 min · Preparación 15 min · Práctica 30 min ·
-                    Bitácora 10 min.
+                    <strong>Zoom en vivo · 60 min.</strong> Activación 8 min · Demostración 8 min ·
+                    Preparación 12 min · Práctica 25 min · Bitácora 7 min.
+                  </p>
+                  <p className="mt-1">
+                    <strong>Presencial · 75 min.</strong> Activación 10 min · Demostración 10 min ·
+                    Preparación 15 min · Práctica 30 min · Bitácora 10 min.
                   </p>
                 </details>
                 <p role="status" className="mt-2 text-sm">

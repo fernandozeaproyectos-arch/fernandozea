@@ -60,5 +60,5 @@ primera rotación desde `academy-local/course/continuous.ts`.
 - La cuenta guarda las respuestas y la posición. Los videos del Entrenamiento
   Continuo se guardan en el navegador o se descargan. Habilitar entregas y
   revisión remota requiere un flujo de videos separado por programa y ciclo.
-- El cobro mensual requiere definir precio, moneda, modalidad y proveedor, y
+- El cobro mensual requiere definir precio, moneda y proveedor, y
   asociar cobros y renovaciones con el programa. Hoy la solicitud es por WhatsApp.
