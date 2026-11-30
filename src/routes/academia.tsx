@@ -175,7 +175,10 @@ const FORMATS = [
   { id: "group", title: "Semipersonalizado", participants: "4 a 10 participantes" },
 ] as const;
 const CONTINUOUS_FORMATS = [...FORMATS].reverse();
-const ZOOM_GROUP_MXN = MODALITIES[0].continuousMxn.group;
+const ZOOM_GROUP_COURSE_MXN = MODALITIES[0].plans[1].mxn.reduce(
+  (total, payment) => total + payment,
+  0,
+);
 const PAYMENT_CLASSES = [1, 4, 8];
 const numberFormat = new Intl.NumberFormat("en-US");
 
@@ -339,10 +342,10 @@ function Academia() {
             </p>
             <div className="mt-6 border-l-2 border-gold pl-4">
               <p className="font-display text-xl text-gold">
-                {paymentAmount(ZOOM_GROUP_MXN, "mxn")} MXN al mes por persona
+                {paymentAmount(ZOOM_GROUP_COURSE_MXN, "mxn")} MXN por el curso completo
               </p>
               <p className="mt-1 text-sm text-foreground">
-                Entrenamiento semipersonalizado · Cuatro clases en vivo por Zoom de 60 minutos
+                Curso de certámenes en formato semipersonalizado · 12 clases en vivo por Zoom
               </p>
             </div>
             <div
@@ -350,10 +353,10 @@ function Academia() {
               className="mt-8 flex flex-wrap items-center gap-4"
             >
               <Button asChild>
-                <a href="#entrenamiento-continuo">Ver modalidades del entrenamiento</a>
+                <a href="#inversion">Ver inversión del curso completo</a>
               </Button>
               <Button asChild variant="ghost">
-                <a href="#inversion">Ver inversión del curso de certámenes</a>
+                <a href="#entrenamiento-continuo">Conocer el Entrenamiento Continuo</a>
               </Button>
             </div>
             <p className="mt-4 text-sm text-foreground">
@@ -377,81 +380,6 @@ function Academia() {
                 <ArrowDown className="h-4 w-4" />
               </a>
             </Button>
-          </div>
-        </div>
-      </section>
-
-      <section
-        id="entrenamiento-continuo"
-        aria-labelledby="continuo-titulo"
-        className="surface-navy scroll-mt-28 border-b border-border py-16 lg:py-20"
-      >
-        <div className="container-px mx-auto grid max-w-7xl gap-8 lg:grid-cols-[3fr_2fr] lg:items-center">
-          <div>
-            <h2 id="continuo-titulo" className="font-display text-3xl leading-tight lg:text-4xl">
-              {continuousTitle}
-            </h2>
-            <p className="mt-4 max-w-2xl leading-relaxed text-muted-foreground">
-              Entrena para hablar en reuniones, entrevistas, clases, presentaciones o frente a
-              cámara. El programa es para público general y puedes incorporarte con cualquier nivel
-              de experiencia.
-            </p>
-            <p className="mt-4 max-w-2xl leading-relaxed text-muted-foreground">
-              Cada mensualidad cubre cuatro clases en vivo, una por semana, con práctica guiada y
-              retroalimentación. La tarifa es por persona y tú decides si renuevas al terminar el
-              ciclo.
-            </p>
-            <div
-              className="mt-6 grid gap-4 sm:grid-cols-2"
-              aria-label="Modalidades del entrenamiento"
-            >
-              {MODALITIES.map((mode) => (
-                <div key={mode.title} className="rounded-md border border-border bg-background p-4">
-                  <h3 className="font-display text-lg">{mode.title}</h3>
-                  <p className="mt-1 text-sm text-muted-foreground">
-                    {mode.minutes} minutos por clase
-                  </p>
-                  <div className="mt-4 space-y-4">
-                    {CONTINUOUS_FORMATS.map((format) => (
-                      <div key={format.id} className="border-t border-border pt-3">
-                        <h4 className="font-medium">{format.title}</h4>
-                        <p className="mt-1 text-xs text-muted-foreground">{format.participants}</p>
-                        <p className="mt-2 font-display text-xl text-gold">
-                          {paymentAmount(mode.continuousMxn[format.id], "mxn")}{" "}
-                          <span className="text-sm">MXN al mes</span>
-                        </p>
-                        <div className="mt-3" data-track-location="academia-continuo">
-                          <WhatsAppButton
-                            variant="outline"
-                            className="w-full gap-2 px-3 py-2 text-sm"
-                            message={`Hola, quiero solicitar mi inscripción al Entrenamiento Continuo de Oratoria en modalidad ${mode.contactName}, formato ${format.title.toLowerCase()}. ¿Podemos confirmar mi primera clase?`}
-                          >
-                            Solicitar por WhatsApp
-                            <span className="sr-only">
-                              {" "}
-                              · {mode.title}, {format.title}
-                            </span>
-                          </WhatsAppButton>
-                        </div>
-                      </div>
-                    ))}
-                  </div>
-                </div>
-              ))}
-            </div>
-            <p className="mt-5 text-sm leading-relaxed text-muted-foreground">
-              Solicita tu inscripción cualquier día. Por WhatsApp acordamos tu primera clase
-              individual o confirmamos tu lugar en un grupo activo.
-            </p>
-          </div>
-          <div className="rounded-lg border border-border bg-background p-6 sm:p-8">
-            <h3 className="font-display text-xl">Así entrenas cada mes</h3>
-            <ol className="mt-4 list-decimal space-y-3 pl-5 text-sm leading-relaxed text-muted-foreground">
-              <li>Eliges una situación real y grabas tu punto de partida.</li>
-              <li>Practicas una técnica y repites con un ajuste concreto.</li>
-              <li>Adaptas el mensaje a otro público, medio o duración.</li>
-              <li>Comparas tu última práctica con la primera y defines tu siguiente reto.</li>
-            </ol>
           </div>
         </div>
       </section>
@@ -589,6 +517,81 @@ function Academia() {
       <div className="border-t border-border">
         <ProgramInvestment />
       </div>
+
+      <section
+        id="entrenamiento-continuo"
+        aria-labelledby="continuo-titulo"
+        className="surface-navy scroll-mt-28 border-b border-border py-16 lg:py-20"
+      >
+        <div className="container-px mx-auto grid max-w-7xl gap-8 lg:grid-cols-[3fr_2fr] lg:items-center">
+          <div>
+            <h2 id="continuo-titulo" className="font-display text-3xl leading-tight lg:text-4xl">
+              {continuousTitle}
+            </h2>
+            <p className="mt-4 max-w-2xl leading-relaxed text-muted-foreground">
+              Entrena para hablar en reuniones, entrevistas, clases, presentaciones o frente a
+              cámara. El programa es para público general y puedes incorporarte con cualquier nivel
+              de experiencia.
+            </p>
+            <p className="mt-4 max-w-2xl leading-relaxed text-muted-foreground">
+              Cada mensualidad cubre cuatro clases en vivo, una por semana, con práctica guiada y
+              retroalimentación. La tarifa es por persona y tú decides si renuevas al terminar el
+              ciclo.
+            </p>
+            <div
+              className="mt-6 grid gap-4 sm:grid-cols-2"
+              aria-label="Modalidades del entrenamiento"
+            >
+              {MODALITIES.map((mode) => (
+                <div key={mode.title} className="rounded-md border border-border bg-background p-4">
+                  <h3 className="font-display text-lg">{mode.title}</h3>
+                  <p className="mt-1 text-sm text-muted-foreground">
+                    {mode.minutes} minutos por clase
+                  </p>
+                  <div className="mt-4 space-y-4">
+                    {CONTINUOUS_FORMATS.map((format) => (
+                      <div key={format.id} className="border-t border-border pt-3">
+                        <h4 className="font-medium">{format.title}</h4>
+                        <p className="mt-1 text-xs text-muted-foreground">{format.participants}</p>
+                        <p className="mt-2 font-display text-xl text-gold">
+                          {paymentAmount(mode.continuousMxn[format.id], "mxn")}{" "}
+                          <span className="text-sm">MXN al mes</span>
+                        </p>
+                        <div className="mt-3" data-track-location="academia-continuo">
+                          <WhatsAppButton
+                            variant="outline"
+                            className="w-full gap-2 px-3 py-2 text-sm"
+                            message={`Hola, quiero solicitar mi inscripción al Entrenamiento Continuo de Oratoria en modalidad ${mode.contactName}, formato ${format.title.toLowerCase()}. ¿Podemos confirmar mi primera clase?`}
+                          >
+                            Solicitar por WhatsApp
+                            <span className="sr-only">
+                              {" "}
+                              · {mode.title}, {format.title}
+                            </span>
+                          </WhatsAppButton>
+                        </div>
+                      </div>
+                    ))}
+                  </div>
+                </div>
+              ))}
+            </div>
+            <p className="mt-5 text-sm leading-relaxed text-muted-foreground">
+              Solicita tu inscripción cualquier día. Por WhatsApp acordamos tu primera clase
+              individual o confirmamos tu lugar en un grupo activo.
+            </p>
+          </div>
+          <div className="rounded-lg border border-border bg-background p-6 sm:p-8">
+            <h3 className="font-display text-xl">Así entrenas cada mes</h3>
+            <ol className="mt-4 list-decimal space-y-3 pl-5 text-sm leading-relaxed text-muted-foreground">
+              <li>Eliges una situación real y grabas tu punto de partida.</li>
+              <li>Practicas una técnica y repites con un ajuste concreto.</li>
+              <li>Adaptas el mensaje a otro público, medio o duración.</li>
+              <li>Comparas tu última práctica con la primera y defines tu siguiente reto.</li>
+            </ol>
+          </div>
+        </div>
+      </section>
 
       <section
         data-academy-mobile
