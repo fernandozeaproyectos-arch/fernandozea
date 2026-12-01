@@ -59,15 +59,9 @@ const HIGHLIGHTS = [
   },
   {
     icon: Newspaper,
-    t: "Relaciones públicas",
-    d: "Prepara voceros y fortalece tus relaciones con medios y públicos clave.",
+    t: "Relaciones públicas, estratégicas y vinculación empresarial",
+    d: "Prepara voceros, fortalece tu relación con los medios y construye alianzas con empresas e instituciones.",
     to: "/servicios/comunicacion-pr",
-  },
-  {
-    icon: Globe,
-    t: "Relaciones estratégicas y vinculación empresarial",
-    d: "Desarrolla vínculos con empresas, instituciones y aliados.",
-    to: "/alianzas",
   },
   {
     icon: Radio,
