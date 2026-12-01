@@ -1,15 +1,6 @@
 import { continuousTitle } from "@/lib/continuous-program";
 import { createFileRoute, Link } from "@tanstack/react-router";
-import {
-  ArrowDown,
-  MessageSquare,
-  BriefcaseBusiness,
-  Mic2,
-  UserRound,
-  MapPin,
-  Video,
-  ChevronDown,
-} from "lucide-react";
+import { ArrowDown, MapPin, Video, ChevronDown } from "lucide-react";
 import { PageShell, SectionLabel } from "@/components/site/PageShell";
 import { WhatsAppButton } from "@/components/site/WhatsAppButton";
 import { Button } from "@/components/ui/button";
@@ -76,27 +67,23 @@ export const Route = createFileRoute("/academia")({
 const APPROACHES = [
   {
     id: "certamen-de-belleza",
-    icon: Mic2,
     title: "Certámenes de belleza",
     description: "Entrevistas con jurados, improvisación, preguntas finales y presencia escénica.",
   },
   {
     id: "negocios-y-liderazgo",
-    icon: BriefcaseBusiness,
     title: "Negocios y liderazgo",
     description:
       "Para empresarios, ejecutivos y emprendedores: presentaciones, negociación, networking y comunicación profesional.",
   },
   {
     id: "comunicacion-publica",
-    icon: MessageSquare,
     title: "Comunicación pública",
     description:
       "Para políticos y servidores públicos: discursos, entrevistas, debates, argumentación basada en evidencia y rendición de cuentas.",
   },
   {
     id: "desarrollo-personal",
-    icon: UserRound,
     title: "Desarrollo personal",
     description:
       "Confianza, expresión de ideas, conversaciones, entrevistas laborales y comunicación cotidiana.",
@@ -518,19 +505,26 @@ function Academia() {
             Una base compartida para desarrollar tu comunicación, con un enfoque acorde a tus
             objetivos y al contexto en el que te expresas.
           </p>
-          <div className="mt-10 grid sm:grid-cols-2 gap-5">
+          <div className="mt-10 grid items-start gap-5 sm:grid-cols-2">
             {APPROACHES.map((item) => (
-              <article
+              <details
                 key={item.id}
                 id={item.id}
                 data-motion-pointer
                 data-motion-card
-                className="scroll-mt-28 bg-background border border-border rounded-md p-6 lg:p-8"
+                className="group scroll-mt-28 rounded-md border border-border bg-background open:border-gold/50"
               >
-                <item.icon aria-hidden="true" className="h-6 w-6 text-muted-foreground mb-6" />
-                <h3 className="font-display text-xl lg:text-2xl leading-tight">{item.title}</h3>
-                <p className="mt-4 text-muted-foreground leading-relaxed">{item.description}</p>
-              </article>
+                <summary className="flex min-h-16 cursor-pointer list-none items-center justify-between gap-4 rounded-md px-6 py-5 font-display text-xl leading-tight hover:text-gold focus-visible:outline-2 focus-visible:outline-gold focus-visible:outline-offset-2 lg:px-8 lg:text-2xl [&::-webkit-details-marker]:hidden">
+                  <h3>{item.title}</h3>
+                  <ChevronDown
+                    aria-hidden="true"
+                    className="size-5 shrink-0 text-gold motion-safe:transition-transform group-open:rotate-180"
+                  />
+                </summary>
+                <p className="mx-6 border-t border-border pb-6 pt-4 leading-relaxed text-muted-foreground lg:mx-8">
+                  {item.description}
+                </p>
+              </details>
             ))}
           </div>
         </div>
