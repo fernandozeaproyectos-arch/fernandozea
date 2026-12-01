@@ -1,3 +1,14 @@
+import { academyCourses, academyCourseSchema } from "@/lib/academy-courses";
+import {
+  ACADEMY_MODALITIES,
+  FORMATS,
+  CONTINUOUS_FORMATS,
+  ZOOM_GROUP_COURSE_MXN,
+  ZOOM_GROUP_COURSE_PAYMENTS_MXN,
+  PAYMENT_CLASSES,
+  paymentAmount,
+} from "@/lib/academy-pricing";
+import { structuredData } from "@/lib/public-seo";
 import { continuousTitle } from "@/lib/continuous-program";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { MapPin, Video, ChevronDown } from "lucide-react";
@@ -41,31 +52,16 @@ export const Route = createFileRoute("/academia")({
     ],
     links: [{ rel: "canonical", href: ACADEMY_URL }],
     scripts: [
-      {
-        type: "application/ld+json",
-        children: JSON.stringify({
-          "@context": "https://schema.org",
-          "@type": "Course",
-          "@id": `${ACADEMY_URL}#curso`,
-          name: COURSE_NAME,
-          description: DESCRIPTION,
-          url: ACADEMY_URL,
-          image: SHARE_IMAGE,
-          inLanguage: "es",
-          provider: {
-            "@type": "Organization",
-            name: "Academia de Oratoria Fernando Zea",
-            "@id": ACADEMY_URL + "#academia",
-            url: ACADEMY_URL,
-          },
-          creator: {
-            "@id": "https://fernandozea.com/#fernando-zea",
-            "@type": "Person",
-            name: "Fernando Zea",
-          },
-          teaches: SKILLS.map(({ title }) => title),
-        }),
-      },
+      structuredData({
+        "@type": "ItemList",
+        "@id": `${ACADEMY_URL}#cursos`,
+        name: "Cursos de la Academia de Oratoria Fernando Zea",
+        itemListElement: academyCourses.map((course, index) => ({
+          "@type": "ListItem",
+          position: index + 1,
+          item: academyCourseSchema(course),
+        })),
+      }),
     ],
   }),
   component: Academia,
@@ -145,45 +141,10 @@ const TESTIMONIALS = [
   { media: "testimonio-1", title: "Mejorar la forma de expresarse" },
 ];
 
-const MODALITIES = [
-  {
-    title: "Online en vivo — Zoom",
-    icon: Video,
-    minutes: 60,
-    continuousMxn: { personalized: 3990, group: 1490 },
-    plans: [
-      { mxn: [4000, 3950, 3950], usd: [245, 245, 245] },
-      { mxn: [1490, 1450, 1450], usd: [95, 95, 95] },
-    ],
-  },
-  {
-    title: "Presencial",
-    icon: MapPin,
-    minutes: 75,
-    continuousMxn: { personalized: 5790, group: 1990 },
-    plans: [
-      { mxn: [5800, 5800, 5800], usd: [365, 365, 365] },
-      { mxn: [1990, 2000, 2000], usd: [130, 130, 130] },
-    ],
-  },
-];
-
-const FORMATS = [
-  { id: "personalized", title: "Personalizado", participants: "1 a 1" },
-  { id: "group", title: "Semipersonalizado", participants: "4 a 10 participantes" },
-] as const;
-const CONTINUOUS_FORMATS = [...FORMATS].reverse();
-const ZOOM_GROUP_COURSE_PAYMENTS_MXN = MODALITIES[0].plans[1].mxn;
-const ZOOM_GROUP_COURSE_MXN = ZOOM_GROUP_COURSE_PAYMENTS_MXN.reduce(
-  (total, payment) => total + payment,
-  0,
-);
-const PAYMENT_CLASSES = [1, 4, 8];
-const numberFormat = new Intl.NumberFormat("en-US");
-
-function paymentAmount(amount: number, currency: "mxn" | "usd") {
-  return `${currency === "usd" ? "US$" : "$"}${numberFormat.format(amount)}`;
-}
+const MODALITIES = ACADEMY_MODALITIES.map((mode) => ({
+  ...mode,
+  icon: mode.type === "online" ? Video : MapPin,
+}));
 
 function ProgramInvestment() {
   return (
@@ -575,6 +536,13 @@ function Academia() {
                 >
                   {item.description}
                 </p>
+                <Link
+                  to="/academia/$curso"
+                  params={{ curso: item.id }}
+                  className="mx-6 mb-6 inline-flex min-h-11 items-center text-sm text-gold underline underline-offset-4 lg:mx-8"
+                >
+                  Ver temario de {item.title}
+                </Link>
               </details>
             ))}
           </div>
@@ -662,6 +630,13 @@ function Academia() {
                 Solicitar inscripción por WhatsApp
               </WhatsAppButton>
             </div>
+            <Link
+              to="/academia/$curso"
+              params={{ curso: "entrenamiento-continuo" }}
+              className="mt-2 inline-flex min-h-11 items-center text-sm text-gold underline underline-offset-4"
+            >
+              Ver temario del Entrenamiento Continuo
+            </Link>
           </div>
           <div
             data-motion-card

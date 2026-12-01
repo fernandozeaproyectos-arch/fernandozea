@@ -20,6 +20,7 @@ import { Route as MediosRouteImport } from './routes/medios'
 import { Route as MediosPropiosRouteImport } from './routes/medios-propios'
 import { Route as PrensaRouteImport } from './routes/prensa'
 import { Route as ResetPasswordRouteImport } from './routes/reset-password'
+import { Route as AcademiaCursoRouteImport } from './routes/academia_.$curso'
 import { Route as AcademiaAdminRouteImport } from './routes/academia_.admin'
 import { Route as AcademiaCampusRouteImport } from './routes/academia_.campus'
 import { Route as AcademiaRegistroRouteImport } from './routes/academia_.registro'
@@ -83,6 +84,11 @@ const ResetPasswordRoute = ResetPasswordRouteImport.update({
   path: '/reset-password',
   getParentRoute: () => rootRouteImport,
 } as any)
+const AcademiaCursoRoute = AcademiaCursoRouteImport.update({
+  id: '/academia_/$curso',
+  path: '/academia/$curso',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const AcademiaAdminRoute = AcademiaAdminRouteImport.update({
   id: '/academia_/admin',
   path: '/academia/admin',
@@ -132,6 +138,7 @@ export interface FileRoutesByFullPath {
   '/medios-propios': typeof MediosPropiosRoute
   '/prensa': typeof PrensaRoute
   '/reset-password': typeof ResetPasswordRoute
+  '/academia/$curso': typeof AcademiaCursoRoute
   '/academia/admin': typeof AcademiaAdminRoute
   '/academia/campus': typeof AcademiaCampusRoute
   '/academia/registro': typeof AcademiaRegistroRoute
@@ -152,6 +159,7 @@ export interface FileRoutesByTo {
   '/medios-propios': typeof MediosPropiosRoute
   '/prensa': typeof PrensaRoute
   '/reset-password': typeof ResetPasswordRoute
+  '/academia/$curso': typeof AcademiaCursoRoute
   '/academia/admin': typeof AcademiaAdminRoute
   '/academia/campus': typeof AcademiaCampusRoute
   '/academia/registro': typeof AcademiaRegistroRoute
@@ -173,6 +181,7 @@ export interface FileRoutesById {
   '/medios-propios': typeof MediosPropiosRoute
   '/prensa': typeof PrensaRoute
   '/reset-password': typeof ResetPasswordRoute
+  '/academia_/$curso': typeof AcademiaCursoRoute
   '/academia_/admin': typeof AcademiaAdminRoute
   '/academia_/campus': typeof AcademiaCampusRoute
   '/academia_/registro': typeof AcademiaRegistroRoute
@@ -195,6 +204,7 @@ export interface FileRouteTypes {
     | '/medios-propios'
     | '/prensa'
     | '/reset-password'
+    | '/academia/$curso'
     | '/academia/admin'
     | '/academia/campus'
     | '/academia/registro'
@@ -215,6 +225,7 @@ export interface FileRouteTypes {
     | '/medios-propios'
     | '/prensa'
     | '/reset-password'
+    | '/academia/$curso'
     | '/academia/admin'
     | '/academia/campus'
     | '/academia/registro'
@@ -235,6 +246,7 @@ export interface FileRouteTypes {
     | '/medios-propios'
     | '/prensa'
     | '/reset-password'
+    | '/academia_/$curso'
     | '/academia_/admin'
     | '/academia_/campus'
     | '/academia_/registro'
@@ -256,6 +268,7 @@ export interface RootRouteChildren {
   MediosPropiosRoute: typeof MediosPropiosRoute
   PrensaRoute: typeof PrensaRoute
   ResetPasswordRoute: typeof ResetPasswordRoute
+  AcademiaCursoRoute: typeof AcademiaCursoRoute
   AcademiaAdminRoute: typeof AcademiaAdminRoute
   AcademiaCampusRoute: typeof AcademiaCampusRoute
   AcademiaRegistroRoute: typeof AcademiaRegistroRoute
@@ -344,6 +357,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ResetPasswordRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/academia_/$curso': {
+      id: '/academia_/$curso'
+      path: '/academia/$curso'
+      fullPath: '/academia/$curso'
+      preLoaderRoute: typeof AcademiaCursoRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/academia_/admin': {
       id: '/academia_/admin'
       path: '/academia/admin'
@@ -408,6 +428,7 @@ const rootRouteChildren: RootRouteChildren = {
   MediosPropiosRoute: MediosPropiosRoute,
   PrensaRoute: PrensaRoute,
   ResetPasswordRoute: ResetPasswordRoute,
+  AcademiaCursoRoute: AcademiaCursoRoute,
   AcademiaAdminRoute: AcademiaAdminRoute,
   AcademiaCampusRoute: AcademiaCampusRoute,
   AcademiaRegistroRoute: AcademiaRegistroRoute,

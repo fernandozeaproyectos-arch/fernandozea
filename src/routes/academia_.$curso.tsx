@@ -1,0 +1,252 @@
+import { createFileRoute, Link, notFound } from "@tanstack/react-router";
+import { ArrowRight, MapPin, Video } from "lucide-react";
+import { PageShell, SectionLabel } from "@/components/site/PageShell";
+import { WhatsAppButton } from "@/components/site/WhatsAppButton";
+import { Button } from "@/components/ui/button";
+import {
+  academyCoursePath,
+  academyCourses,
+  academyCourseSchema,
+  academyImage,
+  academyName,
+  getAcademyCourse,
+} from "@/lib/academy-courses";
+import {
+  ACADEMY_MODALITIES,
+  FORMATS,
+  paymentAmount,
+  ZOOM_GROUP_COURSE_MXN,
+} from "@/lib/academy-pricing";
+import { publicSeo, siteUrl, structuredData } from "@/lib/public-seo";
+
+export const Route = createFileRoute("/academia_/$curso")({
+  loader: ({ params }) => {
+    const course = getAcademyCourse(params.curso);
+    if (!course) throw notFound();
+    return course;
+  },
+  head: ({ loaderData: course }) => {
+    if (!course) return { meta: [{ name: "robots", content: "noindex" }] };
+    const path = academyCoursePath(course.slug);
+    const seo = publicSeo(path, `${course.title} | Fernando Zea`, course.description);
+    return {
+      ...seo,
+      meta: [
+        ...seo.meta,
+        { property: "og:image", content: academyImage },
+        { property: "og:image:alt", content: academyName },
+        { name: "twitter:card", content: "summary_large_image" },
+        { name: "twitter:image", content: academyImage },
+      ],
+      scripts: [
+        structuredData(academyCourseSchema(course)),
+        structuredData({
+          "@type": "BreadcrumbList",
+          itemListElement: [
+            { "@type": "ListItem", position: 1, name: "Inicio", item: siteUrl + "/" },
+            {
+              "@type": "ListItem",
+              position: 2,
+              name: "Academia de Oratoria",
+              item: siteUrl + "/academia",
+            },
+            { "@type": "ListItem", position: 3, name: course.label, item: siteUrl + path },
+          ],
+        }),
+      ],
+    };
+  },
+  component: AcademyCoursePage,
+});
+
+function AcademyCoursePage() {
+  const course = Route.useLoaderData();
+  const continuous = "continuous" in course && course.continuous;
+  const price = continuous ? ACADEMY_MODALITIES[0].continuousMxn.group : ZOOM_GROUP_COURSE_MXN;
+
+  return (
+    <PageShell palette="academy">
+      <section
+        data-motion-hero
+        data-motion-pointer
+        className="relative isolate overflow-hidden border-b border-border"
+      >
+        <div data-motion-atmosphere aria-hidden="true" />
+        <div data-motion-grid aria-hidden="true" />
+        <div className="container-px relative z-10 mx-auto max-w-7xl py-14 lg:py-20">
+          <nav
+            aria-label="Ruta de navegación"
+            className="mb-8 flex flex-wrap items-center gap-x-2 gap-y-1 text-sm text-muted-foreground"
+          >
+            <Link to="/" className="hover:text-gold">
+              Inicio
+            </Link>
+            <span aria-hidden="true">/</span>
+            <Link to="/academia" className="hover:text-gold">
+              Academia de Oratoria
+            </Link>
+            <span aria-hidden="true">/</span>
+            <span aria-current="page" className="text-foreground">
+              {course.label}
+            </span>
+          </nav>
+          <div data-motion-sequence className="max-w-3xl">
+            <SectionLabel>{academyName}</SectionLabel>
+            <h1 className="font-display text-4xl leading-tight sm:text-5xl lg:text-6xl">
+              {course.title}
+            </h1>
+            <p className="mt-5 max-w-2xl text-lg leading-relaxed text-muted-foreground">
+              {course.description}
+            </p>
+            <p className="mt-5 border-l-2 border-gold pl-4 text-sm text-foreground">
+              <strong className="block text-lg font-medium text-gold">
+                {paymentAmount(price, "mxn")} MXN {continuous ? "al mes" : "por el curso completo"}
+              </strong>
+              Por persona en Zoom semipersonalizado ·{" "}
+              {continuous ? "4 clases por mensualidad" : "12 clases"}
+            </p>
+            <Button asChild className="mt-7 min-h-11">
+              <a data-motion-border data-motion-sweep href="#modalidades">
+                Ver modalidades y precios
+              </a>
+            </Button>
+          </div>
+        </div>
+      </section>
+
+      <section aria-labelledby="practica-titulo" className="py-14 lg:py-20">
+        <div className="container-px mx-auto max-w-7xl">
+          <h2 id="practica-titulo" className="font-display text-3xl lg:text-4xl">
+            Qué vas a practicar
+          </h2>
+          <p className="mt-4 max-w-3xl leading-relaxed text-muted-foreground">{course.audience}</p>
+          <div className="mt-8 grid gap-4 sm:grid-cols-2">
+            {course.topics.map(({ title, detail }) => (
+              <article
+                key={title}
+                data-motion-pointer
+                data-motion-card
+                className="rounded-md border border-border bg-card p-5 sm:p-6"
+              >
+                <h3 className="font-display text-xl leading-snug">{title}</h3>
+                <p className="mt-2 leading-relaxed text-muted-foreground">{detail}</p>
+              </article>
+            ))}
+          </div>
+          <p className="mt-7 max-w-3xl border-l-2 border-gold pl-4 leading-relaxed text-foreground">
+            {course.goal}
+          </p>
+        </div>
+      </section>
+
+      <section
+        id="modalidades"
+        aria-labelledby="modalidades-titulo"
+        className="surface-navy scroll-mt-28 border-y border-border py-14 lg:py-20"
+      >
+        <div className="container-px mx-auto max-w-7xl">
+          <h2 id="modalidades-titulo" className="font-display text-3xl lg:text-4xl">
+            Modalidades y precios
+          </h2>
+          <p className="mt-4 max-w-3xl leading-relaxed text-muted-foreground">
+            {continuous
+              ? "Cuatro clases en vivo por mensualidad, una por semana. Puedes solicitar tu inscripción cualquier día y decidir si renuevas al cerrar el ciclo."
+              : "Doce clases en vivo en el curso elegido. Puedes pagar el programa completo o en tres parcialidades sin recargos, antes de las clases 1, 4 y 8."}
+          </p>
+          <div className="mt-8 grid gap-4 md:grid-cols-2">
+            {ACADEMY_MODALITIES.map((mode) => {
+              const Icon = mode.type === "online" ? Video : MapPin;
+              return (
+                <article
+                  key={mode.type}
+                  data-motion-pointer
+                  data-motion-card
+                  className="rounded-md border border-border bg-card p-5 sm:p-6"
+                >
+                  <Icon aria-hidden="true" className="mb-3 size-5 text-gold" />
+                  <h3 className="font-display text-xl">{mode.title}</h3>
+                  <p className="mt-1 text-sm text-muted-foreground">
+                    {mode.minutes} minutos por clase
+                  </p>
+                  <dl className="mt-4 space-y-3">
+                    {FORMATS.map((format, index) => {
+                      const amount = continuous
+                        ? mode.continuousMxn[format.id]
+                        : mode.plans[index].mxn.reduce((total, payment) => total + payment, 0);
+                      return (
+                        <div
+                          key={format.id}
+                          className="flex flex-wrap items-center justify-between gap-x-4 gap-y-1 border-t border-border pt-3"
+                        >
+                          <dt>
+                            {format.title}
+                            <span className="block text-sm text-muted-foreground">
+                              {format.participants}
+                            </span>
+                          </dt>
+                          <dd className="font-medium text-gold">
+                            {paymentAmount(amount, "mxn")} MXN
+                          </dd>
+                        </div>
+                      );
+                    })}
+                  </dl>
+                </article>
+              );
+            })}
+          </div>
+          <p className="mt-5 text-sm text-muted-foreground">
+            Tarifas por persona {continuous ? "por mensualidad" : "por las 12 clases"}.
+            {continuous
+              ? " La Academia confirma tu primera clase individual o tu lugar en un grupo activo por WhatsApp."
+              : " Consulta el desglose en pesos y dólares y las condiciones de facturación en la página de la Academia."}
+          </p>
+          <div
+            className="mt-6 flex flex-wrap items-center gap-3"
+            data-track-location="academia-pagina-curso"
+          >
+            <WhatsAppButton
+              motion
+              message={`Hola, me interesa ${course.title}.\n\nModalidad (Zoom o presencial): \nFormato (personalizado o semipersonalizado): `}
+            >
+              Solicitar inscripción por WhatsApp
+            </WhatsAppButton>
+            {!continuous && (
+              <Button asChild variant="ghost" className="min-h-11">
+                <Link to="/academia" hash="inversion">
+                  Ver parcialidades y facturación
+                </Link>
+              </Button>
+            )}
+          </div>
+        </div>
+      </section>
+
+      <section aria-labelledby="otros-cursos-titulo" className="py-14 lg:py-20">
+        <div className="container-px mx-auto max-w-7xl">
+          <h2 id="otros-cursos-titulo" className="font-display text-3xl">
+            Explora otros cursos
+          </h2>
+          <ul className="mt-5 grid gap-x-6 gap-y-2 sm:grid-cols-2">
+            {academyCourses
+              .filter(({ slug }) => slug !== course.slug)
+              .map(({ slug, label }) => (
+                <li key={slug}>
+                  <Link
+                    data-motion-link
+                    data-motion-lift
+                    to="/academia/$curso"
+                    params={{ curso: slug }}
+                    className="inline-flex min-h-11 items-center gap-2 text-gold hover:underline"
+                  >
+                    {label}
+                    <ArrowRight data-motion-arrow aria-hidden="true" className="size-4 shrink-0" />
+                  </Link>
+                </li>
+              ))}
+          </ul>
+        </div>
+      </section>
+    </PageShell>
+  );
+}

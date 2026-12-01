@@ -1,3 +1,4 @@
+import { academyCourses } from "@/lib/academy-courses";
 import { Mail } from "lucide-react";
 import { Link } from "@tanstack/react-router";
 import { WhatsAppIcon } from "./WhatsAppIcon";
@@ -9,14 +10,6 @@ const EXPLORE = [
   { to: "/", label: "Inicio" },
   { to: "/servicios/comunicacion-pr", label: "Servicios" },
   { to: "/agencia", label: "Trayectoria" },
-] as const;
-
-const ACADEMY = [
-  { hash: "certamen-de-belleza", label: "Certamen de Belleza" },
-  { hash: "negocios-y-liderazgo", label: "Negocios y Liderazgo" },
-  { hash: "comunicacion-publica", label: "Comunicación Pública" },
-  { hash: "desarrollo-personal", label: "Desarrollo Personal" },
-  { hash: "entrenamiento-continuo", label: "Entrenamiento Continuo de Oratoria" },
 ] as const;
 
 const footerLink = "inline-flex min-h-11 items-center py-1 hover:text-gold lg:min-h-0";
@@ -83,9 +76,9 @@ export function Footer() {
               </Link>
             </h2>
             <ul className="mt-1 text-sm text-muted-foreground">
-              {ACADEMY.map(({ hash, label }) => (
-                <li key={hash}>
-                  <Link to="/academia" hash={hash} className={footerLink}>
+              {academyCourses.map(({ slug, label }) => (
+                <li key={slug}>
+                  <Link to="/academia/$curso" params={{ curso: slug }} className={footerLink}>
                     {label}
                   </Link>
                 </li>
