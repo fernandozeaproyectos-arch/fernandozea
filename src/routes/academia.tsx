@@ -1,6 +1,6 @@
 import { continuousTitle } from "@/lib/continuous-program";
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { ArrowDown, MapPin, Video, ChevronDown } from "lucide-react";
+import { MapPin, Video, ChevronDown } from "lucide-react";
 import { PageShell, SectionLabel } from "@/components/site/PageShell";
 import { WhatsAppButton } from "@/components/site/WhatsAppButton";
 import { Button } from "@/components/ui/button";
@@ -385,16 +385,6 @@ function Academia() {
                 </Link>
               </div>
             </details>
-            <Button
-              asChild
-              variant="ghost"
-              className="mt-8 h-auto px-0 text-muted-foreground hover:bg-transparent hover:text-foreground"
-            >
-              <a data-motion-link href="#programa">
-                Qué aprenderás en el curso
-                <ArrowDown data-motion-arrow className="h-4 w-4" />
-              </a>
-            </Button>
           </div>
         </div>
       </section>
