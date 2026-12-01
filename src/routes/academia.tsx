@@ -141,7 +141,6 @@ const TESTIMONIALS = [
 const MODALITIES = [
   {
     title: "Online en vivo — Zoom",
-    contactName: "Zoom",
     icon: Video,
     minutes: 60,
     continuousMxn: { personalized: 3990, group: 1490 },
@@ -152,7 +151,6 @@ const MODALITIES = [
   },
   {
     title: "Presencial",
-    contactName: "presencial",
     icon: MapPin,
     minutes: 75,
     continuousMxn: { personalized: 5790, group: 1990 },
@@ -597,20 +595,6 @@ function Academia() {
                           {paymentAmount(mode.continuousMxn[format.id], "mxn")}{" "}
                           <span className="text-sm">MXN al mes</span>
                         </p>
-                        <div className="mt-3" data-track-location="academia-continuo">
-                          <WhatsAppButton
-                            motion
-                            variant="outline"
-                            className="w-full gap-2 px-3 py-2 text-sm"
-                            message={`Hola, quiero solicitar mi inscripción al Entrenamiento Continuo de Oratoria en modalidad ${mode.contactName}, formato ${format.title.toLowerCase()}. ¿Podemos confirmar mi primera clase?`}
-                          >
-                            Solicitar por WhatsApp
-                            <span className="sr-only">
-                              {" "}
-                              · {mode.title}, {format.title}
-                            </span>
-                          </WhatsAppButton>
-                        </div>
                       </div>
                     ))}
                   </div>
@@ -621,6 +605,16 @@ function Academia() {
               Solicita tu inscripción cualquier día. Por WhatsApp acordamos tu primera clase
               individual o confirmamos tu lugar en un grupo activo.
             </p>
+            <div className="mt-4" data-track-location="academia-continuo">
+              <WhatsAppButton
+                motion
+                message={
+                  "Hola, quiero solicitar mi inscripción al Entrenamiento Continuo de Oratoria. ¿Podemos confirmar mi primera clase?\n\nModalidad (Zoom o presencial): \nFormato (personalizado o semipersonalizado): "
+                }
+              >
+                Solicitar inscripción por WhatsApp
+              </WhatsAppButton>
+            </div>
           </div>
           <div
             data-motion-card
