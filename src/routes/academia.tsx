@@ -248,19 +248,21 @@ function ProgramInvestment() {
                         </li>
                       ))}
                     </ol>
-                    <div className="mt-4" data-track-location="academia-modalidades">
-                      <WhatsAppButton
-                        motion
-                        message={`Hola, me interesa un paquete de 12 clases de la Academia en modalidad ${mode.contactName}, formato ${format.title.toLowerCase()}. Quiero indicar qué curso me interesa.`}
-                      >
-                        Consultar por WhatsApp
-                      </WhatsAppButton>
-                    </div>
                   </div>
                 );
               })}
             </article>
           ))}
+        </div>
+        <div className="mt-6" data-track-location="academia-modalidades">
+          <WhatsAppButton
+            motion
+            message={
+              "Hola, me interesa un paquete de 12 clases de la Academia.\n\nCurso de interés: \nModalidad (Zoom o presencial): \nFormato (personalizado o semipersonalizado): "
+            }
+          >
+            Consultar por WhatsApp
+          </WhatsAppButton>
         </div>
         <details className="group mt-4 rounded-md border border-border">
           <summary className="flex cursor-pointer list-none items-center justify-between gap-3 p-5 font-medium [&::-webkit-details-marker]:hidden">
