@@ -199,7 +199,7 @@ function ProgramInvestment() {
           participante y se necesitan al menos cuatro personas para abrir el grupo.
         </p>
         <p className="mt-3 max-w-2xl text-sm text-muted-foreground">
-          <strong className="font-medium text-gold">3 pagos mensuales sin recargos.</strong> Puedes
+          <strong className="font-medium text-gold">3 parcialidades sin recargos.</strong> Puedes
           pagar el programa completo o cubrir cada parcialidad antes de las clases 1, 4 y 8.
         </p>
         <div className="mt-8 grid items-start gap-5 md:grid-cols-2">
@@ -237,7 +237,12 @@ function ProgramInvestment() {
                           key={lesson}
                           className="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1"
                         >
-                          <span className="text-muted-foreground">Antes de la clase {lesson}</span>
+                          <span className="text-muted-foreground">
+                            <span className="font-medium text-foreground">
+                              Parcialidad {payment + 1}
+                            </span>
+                            <span className="block text-xs">Antes de la clase {lesson}</span>
+                          </span>
                           <span className="font-medium tabular-nums">
                             {paymentAmount(plan.mxn[payment], "mxn")} MXN{" "}
                             <span aria-hidden="true">·</span>{" "}
@@ -350,12 +355,15 @@ function Academia() {
                 El paquete cubre un curso a tu elección entre {COURSE_OPTIONS}.
               </p>
               <p className="mt-3 text-sm text-foreground">
-                <strong className="font-medium text-gold">3 pagos mensuales sin recargos</strong>
+                <strong className="font-medium text-gold">3 parcialidades sin recargos</strong>
                 <span className="mt-1 block tabular-nums">
                   {ZOOM_GROUP_COURSE_PAYMENTS_MXN.map((amount) =>
                     paymentAmount(amount, "mxn"),
                   ).join(" · ")}{" "}
                   MXN
+                </span>
+                <span className="mt-1 block text-muted-foreground">
+                  Antes de las clases 1, 4 y 8, respectivamente.
                 </span>
               </p>
             </div>
@@ -396,26 +404,37 @@ function Academia() {
       >
         <div className="container-px mx-auto max-w-7xl">
           <h2 id="programa-titulo" className="font-display text-3xl lg:text-4xl leading-tight">
-            Qué aprenderás en el curso especializado para certámenes
+            Qué aprenderás en Certámenes de Belleza
           </h2>
-          <div className="mt-10 grid gap-8 sm:grid-cols-2">
+          <p className="mt-4 max-w-2xl leading-relaxed text-muted-foreground">
+            Este temario corresponde al curso de Certámenes de Belleza, uno de los cuatro cursos que
+            puedes elegir con un paquete de 12 clases.
+          </p>
+          <div className="mt-8 grid gap-4 sm:grid-cols-2 sm:gap-5">
             {SKILLS.map((skill) => (
               <div
                 key={skill.title}
                 data-motion-card
                 data-motion-pointer
-                className="border-t border-border pt-5"
+                className="rounded-md border border-border bg-card p-5 sm:p-6"
               >
-                <h3 className="font-display text-xl">{skill.title}</h3>
+                <h3 className="font-display text-xl leading-tight">{skill.title}</h3>
                 <p className="mt-3 text-muted-foreground leading-relaxed">{skill.description}</p>
               </div>
             ))}
           </div>
-          <Button asChild variant="outline" className="mt-8">
-            <Link data-motion-border to="/academia/registro">
-              Solicitar acceso al curso de certámenes
-            </Link>
-          </Button>
+          <div className="mt-7 flex flex-wrap items-center gap-3">
+            <Button asChild variant="outline" className="min-h-11 h-auto whitespace-normal py-2">
+              <Link data-motion-border to="/academia/registro">
+                Solicitar acceso al curso de certámenes
+              </Link>
+            </Button>
+            <Button asChild variant="ghost" className="min-h-11">
+              <a data-motion-border href="#enfoques-de-formacion">
+                Explorar los cuatro cursos
+              </a>
+            </Button>
+          </div>
         </div>
       </section>
 
@@ -489,10 +508,14 @@ function Academia() {
         </div>
       </section>
 
-      <section className="surface-navy py-16 lg:py-24 border-y border-border">
+      <section
+        id="enfoques-de-formacion"
+        aria-labelledby="enfoques-titulo"
+        className="surface-navy scroll-mt-28 py-16 lg:py-24 border-y border-border"
+      >
         <div className="container-px mx-auto max-w-7xl">
           <SectionLabel>Enfoques de formación</SectionLabel>
-          <h2 className="font-display text-3xl lg:text-4xl leading-tight">
+          <h2 id="enfoques-titulo" className="font-display text-3xl lg:text-4xl leading-tight">
             ¿Para quién es el curso de comunicación y oratoria?
           </h2>
           <p className="mt-5 max-w-2xl text-muted-foreground leading-relaxed">
