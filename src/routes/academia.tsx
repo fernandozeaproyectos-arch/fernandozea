@@ -3,6 +3,13 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { MapPin, Video, ChevronDown } from "lucide-react";
 import { PageShell, SectionLabel } from "@/components/site/PageShell";
 import { WhatsAppButton } from "@/components/site/WhatsAppButton";
+import {
+  Carousel,
+  CarouselContent,
+  CarouselItem,
+  CarouselNext,
+  CarouselPrevious,
+} from "@/components/ui/carousel";
 import { Button } from "@/components/ui/button";
 
 const COURSE_NAME = "Curso de comunicación, oratoria y hablar en público";
@@ -187,7 +194,11 @@ function ProgramInvestment() {
     >
       <div className="container-px mx-auto max-w-7xl">
         <SectionLabel>Método Fernando Zea · Modalidades e inversión</SectionLabel>
-        <h2 id="inversion-titulo" className="font-display text-3xl leading-tight lg:text-4xl">
+        <h2
+          id="inversion-titulo"
+          data-academy-heading
+          className="font-display text-3xl leading-tight lg:text-4xl"
+        >
           Paquetes de 12 clases
         </h2>
         <p className="mt-4 max-w-2xl text-muted-foreground">
@@ -313,11 +324,13 @@ function Academia() {
       <section
         data-academy-mobile
         data-motion-hero
+        data-academy-scene
         data-motion-pointer
         className="relative isolate overflow-hidden border-b border-border"
       >
         <div data-motion-photo data-motion-depth className="absolute inset-0 -z-20">
           <img
+            data-academy-portrait
             src="/academia-retrato-fernando-zea.webp"
             alt="Fernando Zea"
             width={1122}
@@ -329,6 +342,7 @@ function Academia() {
         <div className="absolute inset-0 -z-10 bg-background/55 lg:bg-background/35" />
         <div data-motion-atmosphere aria-hidden="true" />
         <div data-motion-grid aria-hidden="true" />
+        <div data-academy-light-pass aria-hidden="true" />
         <div className="container-px relative z-10 mx-auto max-w-7xl py-16 lg:py-24">
           <div data-motion-sequence className="max-w-2xl">
             <SectionLabel>Academia Fernando Zea</SectionLabel>
@@ -403,7 +417,11 @@ function Academia() {
         className="py-16 lg:py-24 scroll-mt-28"
       >
         <div className="container-px mx-auto max-w-7xl">
-          <h2 id="programa-titulo" className="font-display text-3xl lg:text-4xl leading-tight">
+          <h2
+            id="programa-titulo"
+            data-academy-heading
+            className="font-display text-3xl lg:text-4xl leading-tight"
+          >
             Qué aprenderás en Certámenes de Belleza
           </h2>
           <p className="mt-4 max-w-2xl leading-relaxed text-muted-foreground">
@@ -441,7 +459,10 @@ function Academia() {
       <section id="metodo" className="py-16 lg:py-24 scroll-mt-28">
         <div className="container-px mx-auto max-w-7xl">
           <SectionLabel>El método</SectionLabel>
-          <h2 className="font-display text-3xl lg:text-4xl max-w-3xl leading-tight">
+          <h2
+            data-academy-heading
+            className="font-display text-3xl lg:text-4xl max-w-3xl leading-tight"
+          >
             La comunicación empieza con una idea propia.
           </h2>
           <p className="mt-6 max-w-3xl text-muted-foreground leading-relaxed">
@@ -472,39 +493,66 @@ function Academia() {
         className="scroll-mt-28 border-t border-border py-16 lg:py-24"
       >
         <div className="container-px mx-auto max-w-7xl">
-          <h2 id="testimonios-titulo" className="font-display text-3xl leading-tight lg:text-4xl">
+          <h2
+            id="testimonios-titulo"
+            data-academy-heading
+            className="font-display text-3xl leading-tight lg:text-4xl"
+          >
             Lo que cuentan las participantes
           </h2>
           <p className="mt-4 max-w-2xl leading-relaxed text-muted-foreground">
             Escucha cómo vivieron las clases y qué les ayudó a expresarse con más seguridad.
           </p>
-          <div className="mt-8 grid max-w-5xl gap-6 sm:grid-cols-2 lg:grid-cols-3">
-            {TESTIMONIALS.map(({ media, title }) => {
-              const asset = `/academia/testimonios/${media}`;
-              return (
-                <figure
-                  key={media}
-                  data-motion-card
-                  data-motion-pointer
-                  className="mx-auto w-full max-w-xs overflow-hidden rounded-md border border-border bg-background"
-                >
-                  <video
-                    aria-label={title}
-                    className="aspect-[9/16] w-full bg-black object-contain"
-                    controls
-                    playsInline
-                    preload="none"
-                    poster={`${asset}.webp`}
+          <Carousel
+            aria-label="Testimonios de participantes"
+            aria-roledescription="carrusel"
+            opts={{
+              align: "start",
+              breakpoints: { "(prefers-reduced-motion: reduce)": { duration: 0 } },
+            }}
+            className="mt-8 max-w-5xl"
+          >
+            <CarouselContent className="-ml-5">
+              {TESTIMONIALS.map(({ media, title }) => {
+                const asset = `/academia/testimonios/${media}`;
+                return (
+                  <CarouselItem
+                    key={media}
+                    aria-roledescription="testimonio"
+                    className="basis-[88%] pl-5 sm:basis-1/2 lg:basis-1/3"
                   >
-                    <source src={`${asset}.mp4`} type="video/mp4" />
-                    <track kind="captions" src={`${asset}.vtt`} srcLang="es" label="Español" />
-                    <a href={`${asset}.mp4`}>Abrir el video</a>
-                  </video>
-                  <figcaption className="p-4 font-display text-lg leading-snug">{title}</figcaption>
-                </figure>
-              );
-            })}
-          </div>
+                    <figure className="w-full max-w-xs overflow-hidden rounded-md border border-border bg-background">
+                      <video
+                        aria-label={title}
+                        className="aspect-[9/16] w-full bg-black object-contain"
+                        controls
+                        playsInline
+                        preload="none"
+                        poster={`${asset}.webp`}
+                      >
+                        <source src={`${asset}.mp4`} type="video/mp4" />
+                        <track kind="captions" src={`${asset}.vtt`} srcLang="es" label="Español" />
+                        <a href={`${asset}.mp4`}>Abrir el video</a>
+                      </video>
+                      <figcaption className="p-4 font-display text-lg leading-snug">
+                        {title}
+                      </figcaption>
+                    </figure>
+                  </CarouselItem>
+                );
+              })}
+            </CarouselContent>
+            <div className="mt-4 flex gap-2 lg:hidden">
+              <CarouselPrevious
+                aria-label="Testimonio anterior"
+                className="static size-11 translate-y-0"
+              />
+              <CarouselNext
+                aria-label="Testimonio siguiente"
+                className="static size-11 translate-y-0"
+              />
+            </div>
+          </Carousel>
         </div>
       </section>
 
@@ -515,7 +563,11 @@ function Academia() {
       >
         <div className="container-px mx-auto max-w-7xl">
           <SectionLabel>Enfoques de formación</SectionLabel>
-          <h2 id="enfoques-titulo" className="font-display text-3xl lg:text-4xl leading-tight">
+          <h2
+            id="enfoques-titulo"
+            data-academy-heading
+            className="font-display text-3xl lg:text-4xl leading-tight"
+          >
             ¿Para quién es el curso de comunicación y oratoria?
           </h2>
           <p className="mt-5 max-w-2xl text-muted-foreground leading-relaxed">
@@ -538,7 +590,10 @@ function Academia() {
                     className="size-5 shrink-0 text-gold motion-safe:transition-transform group-open:rotate-180"
                   />
                 </summary>
-                <p className="mx-6 border-t border-border pb-6 pt-4 leading-relaxed text-muted-foreground lg:mx-8">
+                <p
+                  data-academy-disclosure
+                  className="mx-6 border-t border-border pb-6 pt-4 leading-relaxed text-muted-foreground lg:mx-8"
+                >
                   {item.description}
                 </p>
               </details>
@@ -571,7 +626,11 @@ function Academia() {
       >
         <div className="container-px mx-auto grid max-w-7xl gap-8 lg:grid-cols-[3fr_2fr] lg:items-center">
           <div>
-            <h2 id="continuo-titulo" className="font-display text-3xl leading-tight lg:text-4xl">
+            <h2
+              id="continuo-titulo"
+              data-academy-heading
+              className="font-display text-3xl leading-tight lg:text-4xl"
+            >
               {continuousTitle}
             </h2>
             <p className="mt-4 max-w-2xl leading-relaxed text-muted-foreground">

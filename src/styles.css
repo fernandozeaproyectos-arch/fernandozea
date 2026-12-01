@@ -547,3 +547,50 @@
   from { opacity: 0.28; transform: translateX(var(--slide-offset)); }
   to { opacity: 1; transform: translateX(0); }
 }
+
+/* The Academy layers the portrait, light and section reveals over its existing palette. */
+@keyframes academyPortraitSettle {
+  from { scale: 1.09; translate: 1.5% 0; }
+  to { scale: 1; translate: 0 0; }
+}
+
+@keyframes academyLightCrossing {
+  0% { opacity: 0; transform: translateX(-72%) skewX(-19deg); }
+  32% { opacity: 0.62; }
+  82% { opacity: 0.42; }
+  100% { opacity: 0; transform: translateX(92%) skewX(-19deg); }
+}
+
+@keyframes academyHeadingReveal {
+  from { clip-path: inset(0 100% 0 0); }
+  to { clip-path: inset(0); }
+}
+
+@keyframes academyDescriptionIn {
+  from { opacity: 0; transform: translateY(-6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  [data-motion-ready] [data-academy-portrait] {
+    transform-origin: 78% 25%;
+    animation: academyPortraitSettle 4.8s var(--motion-ease) both;
+  }
+
+  [data-motion-ready] [data-academy-scene] [data-academy-light-pass] {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    pointer-events: none;
+    background: linear-gradient(108deg, transparent 40%, oklch(0.84 0.11 87 / 0.2) 51%, transparent 63%);
+    animation: academyLightCrossing 3.6s var(--motion-ease) 250ms both;
+  }
+
+  [data-motion-ready] [data-academy-heading][data-motion-state="visible"] {
+    animation: academyHeadingReveal 720ms var(--motion-ease) var(--motion-delay, 0ms) both;
+  }
+
+  [data-motion-ready] details[open] > [data-academy-disclosure] {
+    animation: academyDescriptionIn 260ms var(--motion-ease) both;
+  }
+}
