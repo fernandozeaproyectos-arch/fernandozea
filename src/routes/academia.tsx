@@ -258,6 +258,7 @@ function ProgramInvestment() {
                     </ol>
                     <div className="mt-4" data-track-location="academia-modalidades">
                       <WhatsAppButton
+                        motion
                         message={`Hola, me interesa inscribirme al curso especializado para certámenes en modalidad ${mode.contactName}, formato ${format.title.toLowerCase()}.`}
                       >
                         Consultar por WhatsApp
@@ -300,7 +301,10 @@ function ProgramInvestment() {
 
 function InformationButton() {
   return (
-    <WhatsAppButton message="Hola, quiero información sobre el curso de comunicación, oratoria y hablar en público de Academia Fernando Zea.">
+    <WhatsAppButton
+      motion
+      message="Hola, quiero información sobre el curso de comunicación, oratoria y hablar en público de Academia Fernando Zea."
+    >
       Solicitar información
     </WhatsAppButton>
   );
@@ -315,14 +319,16 @@ function Academia() {
         data-motion-pointer
         className="relative isolate overflow-hidden border-b border-border"
       >
-        <img
-          src="/academia-retrato-fernando-zea.webp"
-          alt="Fernando Zea"
-          width={1122}
-          height={1402}
-          fetchPriority="high"
-          className="absolute inset-0 -z-20 h-full w-full object-cover object-top opacity-40 lg:object-contain lg:object-right lg:opacity-70 lg:[mask-image:linear-gradient(to_right,transparent_52%,black_70%)]"
-        />
+        <div data-motion-photo data-motion-depth className="absolute inset-0 -z-20">
+          <img
+            src="/academia-retrato-fernando-zea.webp"
+            alt="Fernando Zea"
+            width={1122}
+            height={1402}
+            fetchPriority="high"
+            className="h-full w-full object-cover object-top opacity-40 lg:object-contain lg:object-right lg:opacity-70 lg:[mask-image:linear-gradient(to_right,transparent_52%,black_70%)]"
+          />
+        </div>
         <div className="absolute inset-0 -z-10 bg-background/55 lg:bg-background/35" />
         <div data-motion-atmosphere aria-hidden="true" />
         <div data-motion-grid aria-hidden="true" />
@@ -363,10 +369,14 @@ function Academia() {
               className="mt-8 flex flex-wrap items-center gap-4"
             >
               <Button asChild>
-                <a href="#inversion">Ver inversión del curso completo</a>
+                <a data-motion-sweep data-motion-border href="#inversion">
+                  Ver inversión del curso completo
+                </a>
               </Button>
               <Button asChild variant="ghost">
-                <a href="#entrenamiento-continuo">Conocer el Entrenamiento Continuo</a>
+                <a data-motion-border href="#entrenamiento-continuo">
+                  Conocer el Entrenamiento Continuo
+                </a>
               </Button>
             </div>
             <p className="mt-4 text-sm text-foreground">
@@ -385,9 +395,9 @@ function Academia() {
               variant="ghost"
               className="mt-8 h-auto px-0 text-muted-foreground hover:bg-transparent hover:text-foreground"
             >
-              <a href="#programa">
+              <a data-motion-link href="#programa">
                 Qué aprenderás en el curso
-                <ArrowDown className="h-4 w-4" />
+                <ArrowDown data-motion-arrow className="h-4 w-4" />
               </a>
             </Button>
           </div>
@@ -405,14 +415,21 @@ function Academia() {
           </h2>
           <div className="mt-10 grid gap-8 sm:grid-cols-2">
             {SKILLS.map((skill) => (
-              <div key={skill.title} className="border-t border-border pt-5">
+              <div
+                key={skill.title}
+                data-motion-card
+                data-motion-pointer
+                className="border-t border-border pt-5"
+              >
                 <h3 className="font-display text-xl">{skill.title}</h3>
                 <p className="mt-3 text-muted-foreground leading-relaxed">{skill.description}</p>
               </div>
             ))}
           </div>
           <Button asChild variant="outline" className="mt-8">
-            <Link to="/academia/registro">Solicitar acceso al curso de certámenes</Link>
+            <Link data-motion-border to="/academia/registro">
+              Solicitar acceso al curso de certámenes
+            </Link>
           </Button>
         </div>
       </section>
@@ -429,13 +446,14 @@ function Academia() {
             voz, lenguaje corporal e improvisación practicas cómo estructurar ideas, argumentar y
             responder preguntas con seguridad.
           </p>
-          <p className="mt-4 max-w-3xl text-muted-foreground leading-relaxed">
-            Para captar la atención, aprenderás a elegir entre cinco recursos: frases, historias,
-            datos o estadísticas, ejemplos o analogías y preguntas.
-          </p>
           <div className="mt-12 grid md:grid-cols-3 gap-8 lg:gap-12">
             {METHOD.map((item) => (
-              <div key={item.title} className="border-t border-border pt-6">
+              <div
+                key={item.title}
+                data-motion-card
+                data-motion-pointer
+                className="border-t border-border pt-6"
+              >
                 <h3 className="font-display text-2xl">{item.title}</h3>
                 <p className="mt-4 text-muted-foreground leading-relaxed">{item.description}</p>
               </div>
@@ -462,6 +480,8 @@ function Academia() {
               return (
                 <figure
                   key={media}
+                  data-motion-card
+                  data-motion-pointer
                   className="mx-auto w-full max-w-xs overflow-hidden rounded-md border border-border bg-background"
                 >
                   <video
@@ -553,7 +573,12 @@ function Academia() {
               aria-label="Modalidades del entrenamiento"
             >
               {MODALITIES.map((mode) => (
-                <div key={mode.title} className="rounded-md border border-border bg-background p-4">
+                <div
+                  key={mode.title}
+                  data-motion-card
+                  data-motion-pointer
+                  className="rounded-md border border-border bg-background p-4"
+                >
                   <h3 className="font-display text-lg">{mode.title}</h3>
                   <p className="mt-1 text-sm text-muted-foreground">
                     {mode.minutes} minutos por clase
@@ -569,6 +594,7 @@ function Academia() {
                         </p>
                         <div className="mt-3" data-track-location="academia-continuo">
                           <WhatsAppButton
+                            motion
                             variant="outline"
                             className="w-full gap-2 px-3 py-2 text-sm"
                             message={`Hola, quiero solicitar mi inscripción al Entrenamiento Continuo de Oratoria en modalidad ${mode.contactName}, formato ${format.title.toLowerCase()}. ¿Podemos confirmar mi primera clase?`}
@@ -591,7 +617,11 @@ function Academia() {
               individual o confirmamos tu lugar en un grupo activo.
             </p>
           </div>
-          <div className="rounded-lg border border-border bg-background p-6 sm:p-8">
+          <div
+            data-motion-card
+            data-motion-pointer
+            className="rounded-lg border border-border bg-background p-6 sm:p-8"
+          >
             <h3 className="font-display text-xl">Así entrenas cada mes</h3>
             <ol className="mt-4 list-decimal space-y-3 pl-5 text-sm leading-relaxed text-muted-foreground">
               <li>Eliges una situación real y grabas tu punto de partida.</li>

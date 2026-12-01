@@ -8,12 +8,14 @@ export function WhatsAppButton({
   message,
   variant = "solid",
   className = "",
+  motion = false,
 }: {
   children?: React.ReactNode;
   asunto?: string;
   message?: string;
   variant?: "solid" | "outline";
   className?: string;
+  motion?: boolean;
 }) {
   const href = message ? whatsappUrlRaw(message) : whatsappUrl(asunto);
   const base =
@@ -24,10 +26,16 @@ export function WhatsAppButton({
       : "bg-background text-foreground hover:bg-secondary";
   return (
     <Button asChild variant="outline" className={`${base} ${styles} ${className}`}>
-    <a href={href} target="_blank" rel="noopener noreferrer">
-      <WhatsAppIcon className="h-5 w-5" />
-      {children}
-    </a>
+      <a
+        href={href}
+        target="_blank"
+        rel="noopener noreferrer"
+        data-motion-border={motion ? true : undefined}
+        data-motion-sweep={motion ? true : undefined}
+      >
+        <WhatsAppIcon className="h-5 w-5" />
+        {children}
+      </a>
     </Button>
   );
 }
