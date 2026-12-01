@@ -337,7 +337,7 @@ function Academia() {
             </p>
             <p className="mt-6 max-w-xl text-base sm:text-lg text-foreground leading-relaxed">
               Desarrolla una comunicación auténtica, segura y convincente a través de un
-              entrenamiento personalizado que transforma tu manera de expresarte.
+              entrenamiento que transforma tu manera de expresarte.
             </p>
             <div className="mt-9 border-l-2 border-gold py-2 pl-4 sm:mt-10 sm:pl-5">
               <p className="font-display text-xl text-gold">
