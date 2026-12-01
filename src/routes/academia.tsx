@@ -90,6 +90,8 @@ const APPROACHES = [
   },
 ];
 
+const COURSE_OPTIONS = new Intl.ListFormat("es-MX").format(APPROACHES.map(({ title }) => title));
+
 const SKILLS = [
   {
     title: "Estructura del discurso",
@@ -188,12 +190,11 @@ function ProgramInvestment() {
       <div className="container-px mx-auto max-w-7xl">
         <SectionLabel>Método Fernando Zea · Modalidades e inversión</SectionLabel>
         <h2 id="inversion-titulo" className="font-display text-3xl leading-tight lg:text-4xl">
-          Curso especializado para certámenes
+          Paquetes de 12 clases
         </h2>
         <p className="mt-4 max-w-2xl text-muted-foreground">
-          Elige un entrenamiento individual o comparte la experiencia en un grupo reducido. En ambos
-          formatos, desarrollarás tus habilidades de comunicación mediante ejercicios prácticos,
-          acompañamiento y retroalimentación.
+          Estos paquetes aplican a cualquiera de los cuatro cursos. Elige un curso y después
+          selecciona la modalidad y el formato que prefieras.
         </p>
         <p className="mt-4 max-w-2xl text-sm text-muted-foreground">
           Las tarifas cubren el programa completo. En el formato semipersonalizado son por
@@ -250,7 +251,7 @@ function ProgramInvestment() {
                     <div className="mt-4" data-track-location="academia-modalidades">
                       <WhatsAppButton
                         motion
-                        message={`Hola, me interesa inscribirme al curso especializado para certámenes en modalidad ${mode.contactName}, formato ${format.title.toLowerCase()}.`}
+                        message={`Hola, me interesa un paquete de 12 clases de la Academia en modalidad ${mode.contactName}, formato ${format.title.toLowerCase()}. Quiero indicar qué curso me interesa.`}
                       >
                         Consultar por WhatsApp
                       </WhatsAppButton>
@@ -343,7 +344,10 @@ function Academia() {
                 {paymentAmount(ZOOM_GROUP_COURSE_MXN, "mxn")} MXN por el curso completo
               </p>
               <p className="mt-1 text-sm text-foreground">
-                Curso de certámenes en formato semipersonalizado · 12 clases en vivo por Zoom
+                12 clases en vivo por Zoom · Formato semipersonalizado · Precio por persona
+              </p>
+              <p className="mt-2 text-sm text-foreground">
+                El paquete cubre un curso a tu elección entre {COURSE_OPTIONS}.
               </p>
               <p className="mt-3 text-sm text-foreground">
                 <strong className="font-medium text-gold">3 pagos mensuales sin recargos</strong>
