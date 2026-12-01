@@ -8,10 +8,15 @@ import fzLogo from "@/assets/fz-logo.png.asset.json";
 const EXPLORE = [
   { to: "/", label: "Inicio" },
   { to: "/servicios/comunicacion-pr", label: "Servicios" },
-  { to: "/medios-propios", label: "Medios Propios" },
-  { to: "/academia", label: "Academia Fernando Zea" },
   { to: "/agencia", label: "Trayectoria" },
-  { to: "/contacto", label: "Contacto" },
+] as const;
+
+const ACADEMY = [
+  { hash: "certamen-de-belleza", label: "Certamen de Belleza" },
+  { hash: "negocios-y-liderazgo", label: "Negocios y Liderazgo" },
+  { hash: "comunicacion-publica", label: "Comunicación Pública" },
+  { hash: "desarrollo-personal", label: "Desarrollo Personal" },
+  { hash: "entrenamiento-continuo", label: "Entrenamiento Continuo de Oratoria" },
 ] as const;
 
 const footerLink = "inline-flex min-h-11 items-center py-1 hover:text-gold lg:min-h-0";
@@ -20,7 +25,7 @@ export function Footer() {
   return (
     <footer data-track-location="footer" className="mt-12 border-t border-border bg-card/40">
       <div className="container-px mx-auto max-w-7xl py-10">
-        <div className="grid gap-7 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="mb-8 flex flex-wrap items-center gap-x-5 gap-y-3">
           <div>
             <Link to="/" aria-label="Inicio de Fernando Zea" className="inline-flex">
               <img
@@ -29,13 +34,15 @@ export function Footer() {
                 width={962}
                 height={900}
                 loading="lazy"
-                className="mb-3 h-12 w-auto object-contain"
+                className="h-12 w-auto object-contain"
               />
             </Link>
-            <p className="max-w-xs text-sm leading-relaxed text-muted-foreground">
-              Comunicación estratégica, relaciones de valor y medios propios.
-            </p>
           </div>
+          <p className="max-w-xs text-sm leading-relaxed text-muted-foreground">
+            Comunicación estratégica, relaciones de valor y medios propios.
+          </p>
+        </div>
+        <div className="grid gap-x-7 gap-y-8 sm:grid-cols-2 lg:grid-cols-4">
           <nav aria-labelledby="footer-explore">
             <h2 id="footer-explore" className="font-display text-base">
               Explorar
@@ -55,6 +62,11 @@ export function Footer() {
               Medios Propios
             </h2>
             <ul className="mt-1 text-sm text-muted-foreground">
+              <li>
+                <Link to="/medios-propios" className={footerLink}>
+                  Todos los medios
+                </Link>
+              </li>
               {OWNED_MEDIA.map(({ url, name }) => (
                 <li key={url}>
                   <a href={url} target="_blank" rel="noopener noreferrer" className={footerLink}>
@@ -64,9 +76,32 @@ export function Footer() {
               ))}
             </ul>
           </nav>
-          <div>
-            <h2 className="font-display text-base">Contacto</h2>
+          <nav aria-labelledby="footer-academy">
+            <h2 id="footer-academy" className="font-display text-base">
+              <Link to="/academia" className="hover:text-gold">
+                Academia
+              </Link>
+            </h2>
             <ul className="mt-1 text-sm text-muted-foreground">
+              {ACADEMY.map(({ hash, label }) => (
+                <li key={hash}>
+                  <Link to="/academia" hash={hash} className={footerLink}>
+                    {label}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </nav>
+          <nav aria-labelledby="footer-contact">
+            <h2 id="footer-contact" className="font-display text-base">
+              Contacto
+            </h2>
+            <ul className="mt-1 text-sm text-muted-foreground">
+              <li>
+                <Link to="/contacto" className={footerLink}>
+                  Página de contacto
+                </Link>
+              </li>
               <li>
                 <a
                   href={`mailto:${CONTACT_EMAIL}`}
@@ -88,7 +123,7 @@ export function Footer() {
                 </a>
               </li>
             </ul>
-          </div>
+          </nav>
         </div>
         <div className="gold-divider my-6" />
         <p className="text-xs text-muted-foreground">

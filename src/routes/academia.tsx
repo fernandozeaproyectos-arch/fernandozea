@@ -75,23 +75,27 @@ export const Route = createFileRoute("/academia")({
 
 const APPROACHES = [
   {
+    id: "certamen-de-belleza",
     icon: Mic2,
     title: "Certámenes de belleza",
     description: "Entrevistas con jurados, improvisación, preguntas finales y presencia escénica.",
   },
   {
+    id: "negocios-y-liderazgo",
     icon: BriefcaseBusiness,
     title: "Negocios y liderazgo",
     description:
       "Para empresarios, ejecutivos y emprendedores: presentaciones, negociación, networking y comunicación profesional.",
   },
   {
+    id: "comunicacion-publica",
     icon: MessageSquare,
     title: "Comunicación pública",
     description:
       "Para políticos y servidores públicos: discursos, entrevistas, debates, argumentación basada en evidencia y rendición de cuentas.",
   },
   {
+    id: "desarrollo-personal",
     icon: UserRound,
     title: "Desarrollo personal",
     description:
@@ -517,10 +521,11 @@ function Academia() {
           <div className="mt-10 grid sm:grid-cols-2 gap-5">
             {APPROACHES.map((item) => (
               <article
-                key={item.title}
+                key={item.id}
+                id={item.id}
                 data-motion-pointer
                 data-motion-card
-                className="bg-background border border-border rounded-md p-6 lg:p-8"
+                className="scroll-mt-28 bg-background border border-border rounded-md p-6 lg:p-8"
               >
                 <item.icon aria-hidden="true" className="h-6 w-6 text-muted-foreground mb-6" />
                 <h3 className="font-display text-xl lg:text-2xl leading-tight">{item.title}</h3>
