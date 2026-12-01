@@ -66,7 +66,7 @@ const NAV: NavItem[] = [
       { to: "/insights", label: "Insights" },
     ],
   },
-  { to: "/academia", label: "Academia" },
+  { to: "/academia", label: "Academia de Oratoria" },
 ];
 
 export function Header() {

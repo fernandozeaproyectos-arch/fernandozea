@@ -3,11 +3,11 @@ type AuthRegistrationError = { code?: string; status?: number };
 export function registrationErrorMessage({ code, status }: AuthRegistrationError): string {
   switch (code) {
     case "signup_disabled":
-      return "La academia todavía no ha habilitado el registro de cuentas. Contacta con la academia para que active las solicitudes.";
+      return "La Academia de Oratoria todavía no ha habilitado el registro de cuentas. Contacta con la Academia de Oratoria para que active las solicitudes.";
     case "email_provider_disabled":
-      return "El registro con correo está desactivado. Contacta con la academia para que habilite esta opción.";
+      return "El registro con correo está desactivado. Contacta con la Academia de Oratoria para que habilite esta opción.";
     case "email_address_not_authorized":
-      return "El servicio de confirmación de la academia todavía restringe los correos que pueden recibir mensajes. Contacta con la academia.";
+      return "El servicio de confirmación de la Academia de Oratoria todavía restringe los correos que pueden recibir mensajes. Contacta con la Academia de Oratoria.";
     case "over_email_send_rate_limit":
       return "El servicio de confirmación alcanzó su límite de correos. Espera unos minutos antes de volver a intentar.";
     case "over_request_rate_limit":
@@ -23,18 +23,18 @@ export function registrationErrorMessage({ code, status }: AuthRegistrationError
     case "unexpected_failure":
     case "hook_timeout":
     case "hook_timeout_after_retry":
-      return "El servicio de la academia falló al procesar el registro. Si vuelve a ocurrir, contacta con la academia e indica el código REG-SERVICIO.";
+      return "El servicio de la Academia de Oratoria falló al procesar el registro. Si vuelve a ocurrir, contacta con la Academia de Oratoria e indica el código REG-SERVICIO.";
     case "captcha_failed":
-      return "No se pudo verificar la solicitud. Recarga la página y vuelve a intentar. Si continúa, contacta con la academia.";
+      return "No se pudo verificar la solicitud. Recarga la página y vuelve a intentar. Si continúa, contacta con la Academia de Oratoria.";
   }
 
   if (status === 429)
     return "Se alcanzó el límite de solicitudes. Espera unos minutos antes de volver a intentar.";
   if (status === 401 || status === 403)
-    return "El servicio de registro rechazó la conexión del sitio. Contacta con la academia e indica el código REG-CONEXIÓN.";
+    return "El servicio de registro rechazó la conexión del sitio. Contacta con la Academia de Oratoria e indica el código REG-CONEXIÓN.";
   if (status === 0 || status === undefined)
     return "No se pudo conectar con el servicio de registro. Comprueba tu conexión y vuelve a intentar.";
   const reference =
     Number.isInteger(status) && status >= 400 && status <= 599 ? `REG-${status}` : "REG-SERVICIO";
-  return `El servicio de registro no pudo procesar la solicitud. Si continúa, contacta con la academia e indica el código ${reference}.`;
+  return `El servicio de registro no pudo procesar la solicitud. Si continúa, contacta con la Academia de Oratoria e indica el código ${reference}.`;
 }

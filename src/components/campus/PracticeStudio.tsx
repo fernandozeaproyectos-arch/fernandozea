@@ -348,7 +348,7 @@ export function PracticeStudio({
     const session = localPractice
       ? `continuo-semana-${lesson}-${activity?.id ?? "practica"}`
       : `clase-${lesson}`;
-    const name = `Academia-Fernando-Zea-${session}${version}.${recordingExtension(blob.type)}`;
+    const name = `Academia-de-Oratoria-Fernando-Zea-${session}${version}.${recordingExtension(blob.type)}`;
     const file = new File([blob], name, { type: blob.type });
     const files = [file];
     setMessage("");

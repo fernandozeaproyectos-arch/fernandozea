@@ -383,7 +383,7 @@ export function CourseReader({
             className="h-14 w-auto shrink-0 object-contain"
           />
           <div className="min-w-0 [overflow-wrap:anywhere]">
-            <p className="font-display text-xl font-semibold">Academia Fernando Zea</p>
+            <p className="font-display text-xl font-semibold">Academia de Oratoria Fernando Zea</p>
             <p className="mt-1 text-sm text-muted-foreground">
               {displayName ? `Hola, ${displayName}` : "Pensar. Cuestionar. Comunicar."}
             </p>

@@ -92,7 +92,7 @@ export function ContinuousReader({
     >
       <header data-campus-masthead className="border-b border-border">
         <div className="mx-auto max-w-7xl px-5 py-6 sm:px-8">
-          <p className="text-sm text-muted-foreground">Academia Fernando Zea</p>
+          <p className="text-sm text-muted-foreground">Academia de Oratoria Fernando Zea</p>
           <h1 className="mt-1 font-display text-2xl sm:text-3xl">{continuousTitle}</h1>
           <div className="mt-4 flex flex-wrap gap-2">
             {!locked && (

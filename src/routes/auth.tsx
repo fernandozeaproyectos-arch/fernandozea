@@ -14,10 +14,10 @@ import type { SignIn } from '@/components/campus/contracts';
 
 export const Route = createFileRoute('/auth')({
   head: () => ({ meta: [
-    { title: 'Acceso individual | Academia Fernando Zea' },
-    { name: 'description', content: 'Acceso por invitación y recuperación de cuenta de Academia Fernando Zea.' },
-    { property: 'og:title', content: 'Acceso individual | Academia Fernando Zea' },
-    { property: 'og:description', content: 'Acceso seguro para participantes invitados a Academia Fernando Zea.' },
+    { title: 'Acceso individual | Academia de Oratoria Fernando Zea' },
+    { name: 'description', content: 'Acceso por invitación y recuperación de cuenta de Academia de Oratoria Fernando Zea.' },
+    { property: 'og:title', content: 'Acceso individual | Academia de Oratoria Fernando Zea' },
+    { property: 'og:description', content: 'Acceso seguro para participantes invitados a Academia de Oratoria Fernando Zea.' },
     { property: 'og:type', content: 'website' },
     { name: 'twitter:card', content: 'summary' },
     { name: 'robots', content: 'noindex, nofollow' },
@@ -150,7 +150,7 @@ export function AccountAccess({ recovery = false, requestRecovery = false }: { r
   return <main data-academy-mobile className="flex min-h-dvh items-center justify-center bg-background px-6 py-12 text-foreground">
     <div className="w-full max-w-md space-y-6">
       <LockKeyhole aria-hidden="true" className="size-8 text-primary" />
-      <p className="text-sm text-muted-foreground">Academia Fernando Zea</p>
+      <p className="text-sm text-muted-foreground">Academia de Oratoria Fernando Zea</p>
       <h1 data-campus-title className="font-display text-3xl font-semibold">{activation ? 'Crear contraseña' : forgot ? 'Recuperar contraseña' : 'Mi cuenta'}</h1>
       {activation ? identity && identity.id === passwordUserId ? <form method="post" onSubmit={savePassword} className="space-y-5">
         <div className="space-y-2"><Label htmlFor="new-password">Nueva contraseña</Label><Input id="new-password" name="password" type="password" autoComplete="new-password" minLength={8} required disabled={busy} /></div>
@@ -169,10 +169,10 @@ export function AccountAccess({ recovery = false, requestRecovery = false }: { r
         {!account.isPending && (
           <p className="text-sm text-muted-foreground">
             {account.data?.isAdmin === true
-              ? 'Rol de la Academia: Administrador'
+              ? 'Rol de la Academia de Oratoria: Administrador'
               : account.data?.isAdmin === false
-                ? 'Esta cuenta no tiene el rol de administrador de la Academia.'
-                : 'No se pudo verificar tu rol en la Academia.'}
+                ? 'Esta cuenta no tiene el rol de administrador de la Academia de Oratoria.'
+                : 'No se pudo verificar tu rol en la Academia de Oratoria.'}
           </p>
         )}
         {account.data?.isAdmin === true && (

@@ -41,7 +41,7 @@ export function AccessForm({
       setMessage(
         result.status === "unavailable"
           ? "No se pudo completar el ingreso. El servicio no responde o está temporalmente indisponible. Intenta de nuevo."
-          : "No se pudo autorizar el acceso. Verifica tus datos o consulta a la academia.",
+          : "No se pudo autorizar el acceso. Verifica tus datos o consulta a la Academia de Oratoria.",
       );
   }
   return (
@@ -51,10 +51,10 @@ export function AccessForm({
     >
       <div className="w-full max-w-md">
         <LockKeyhole aria-hidden="true" className="mb-6 size-8 text-primary" />
-        <p className="mb-3 text-sm text-muted-foreground">Academia Fernando Zea</p>
+        <p className="mb-3 text-sm text-muted-foreground">Academia de Oratoria Fernando Zea</p>
         <h1 data-campus-title className="font-display text-3xl leading-tight">{title}</h1>
         <p className="mt-4 text-sm leading-relaxed text-muted-foreground">
-          Ingresa con el correo de tu cuenta. El curso se habilita cuando la academia aprueba tu
+          Ingresa con el correo de tu cuenta. El curso se habilita cuando la Academia de Oratoria aprueba tu
           inscripción.
         </p>
         <form

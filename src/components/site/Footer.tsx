@@ -79,7 +79,7 @@ export function Footer() {
           <nav aria-labelledby="footer-academy">
             <h2 id="footer-academy" className="font-display text-base">
               <Link to="/academia" className="hover:text-gold">
-                Academia
+                Academia de Oratoria
               </Link>
             </h2>
             <ul className="mt-1 text-sm text-muted-foreground">

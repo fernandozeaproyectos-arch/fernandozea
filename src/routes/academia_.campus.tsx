@@ -20,16 +20,16 @@ export const Route = createFileRoute("/academia_/campus")({
         : {},
   head: () => ({
     meta: [
-      { title: "Campus | Academia Fernando Zea" },
+      { title: "Campus | Academia de Oratoria Fernando Zea" },
       {
         name: "description",
         content:
-          "Campus privado de oratoria para participantes autorizados de Academia Fernando Zea.",
+          "Campus privado de oratoria para participantes autorizados de Academia de Oratoria Fernando Zea.",
       },
-      { property: "og:title", content: "Campus | Academia Fernando Zea" },
+      { property: "og:title", content: "Campus | Academia de Oratoria Fernando Zea" },
       {
         property: "og:description",
-        content: "Acceso privado a las clases de oratoria de Academia Fernando Zea.",
+        content: "Acceso privado a las clases de oratoria de Academia de Oratoria Fernando Zea.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },
@@ -236,12 +236,12 @@ function CampusMode({ preview, continuous }: { preview: boolean; continuous: boo
   const messages = {
     loading: "Comprobando tu acceso…",
     "session-lost":
-      "No se pudo mantener tu sesión. Vuelve a iniciar sesión; si el problema continúa, consulta a la academia.",
+      "No se pudo mantener tu sesión. Vuelve a iniciar sesión; si el problema continúa, consulta a la Academia de Oratoria.",
     denied: continuous
       ? "Tu cuenta aún no tiene una inscripción vigente al Entrenamiento Continuo de Oratoria."
       : preview
         ? "La vista de estudiante para revisión requiere una cuenta con el rol de administrador."
-        : "Tu cuenta aún no tiene una inscripción vigente. Si acabas de registrarte, confirma tu correo y espera a que la academia apruebe tu solicitud.",
+        : "Tu cuenta aún no tiene una inscripción vigente. Si acabas de registrarte, confirma tu correo y espera a que la Academia de Oratoria apruebe tu solicitud.",
     unavailable:
       "No se pudo cargar el curso. El servicio o la configuración del campus no están disponibles en este momento.",
     "logout-failed": "No se pudo cerrar la sesión. Intenta de nuevo.",
@@ -282,7 +282,7 @@ function CampusMode({ preview, continuous }: { preview: boolean; continuous: boo
           <Button onClick={() => void logout()}>Cerrar sesión</Button>
         )}
         <Button asChild variant="outline">
-          <Link to="/academia">Volver a la academia</Link>
+          <Link to="/academia">Volver a la Academia de Oratoria</Link>
         </Button>
       </div>
     </main>

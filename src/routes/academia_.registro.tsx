@@ -10,7 +10,7 @@ import { validNewPassword } from "@/lib/account-rules";
 export const Route = createFileRoute("/academia_/registro")({
   head: () => ({
     meta: [
-      { title: "Solicitar acceso | Academia Fernando Zea" },
+      { title: "Solicitar acceso | Academia de Oratoria Fernando Zea" },
       { name: "robots", content: "noindex, nofollow" },
     ],
   }),
@@ -69,12 +69,12 @@ function Register() {
       {submitted ? (
         <p role="status">
           Si el correo admite un nuevo registro, recibirás un enlace para confirmarlo. Podrás abrir
-          el curso cuando la academia apruebe tu inscripción.
+          el curso cuando la Academia de Oratoria apruebe tu inscripción.
         </p>
       ) : (
         <>
           <p className="text-muted-foreground">
-            Crea tu cuenta con tu correo y confirma la dirección. La academia revisará tu solicitud
+            Crea tu cuenta con tu correo y confirma la dirección. La Academia de Oratoria revisará tu solicitud
             antes de habilitar el curso.
           </p>
           <form method="post" className="space-y-4" onSubmit={(event) => void submit(event)}>

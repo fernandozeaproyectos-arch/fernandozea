@@ -13,7 +13,7 @@ import {
 import { Button } from "@/components/ui/button";
 
 const COURSE_NAME = "Curso de comunicación, oratoria y hablar en público";
-const TITLE = "Academia Fernando Zea | Método de Oratoria y Comunicación";
+const TITLE = "Academia de Oratoria Fernando Zea | Método de Oratoria y Comunicación";
 const DESCRIPTION =
   "Desarrolla tu seguridad, oratoria y comunicación con el Método Fernando Zea. Formación personalizada, ejercicios prácticos y herramientas para seguir aprendiendo.";
 
@@ -33,7 +33,7 @@ export const Route = createFileRoute("/academia")({
       { property: "og:image:type", content: "image/jpeg" },
       { property: "og:image:width", content: "1600" },
       { property: "og:image:height", content: "854" },
-      { property: "og:image:alt", content: "Academia Fernando Zea" },
+      { property: "og:image:alt", content: "Academia de Oratoria Fernando Zea" },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:title", content: TITLE },
       { name: "twitter:description", content: DESCRIPTION },
@@ -54,7 +54,7 @@ export const Route = createFileRoute("/academia")({
           inLanguage: "es",
           provider: {
             "@type": "Organization",
-            name: "Academia Fernando Zea",
+            name: "Academia de Oratoria Fernando Zea",
             "@id": ACADEMY_URL + "#academia",
             url: ACADEMY_URL,
           },
@@ -268,7 +268,7 @@ function ProgramInvestment() {
           <WhatsAppButton
             motion
             message={
-              "Hola, me interesa un paquete de 12 clases de la Academia.\n\nCurso de interés: \nModalidad (Zoom o presencial): \nFormato (personalizado o semipersonalizado): "
+              "Hola, me interesa un paquete de 12 clases de la Academia de Oratoria.\n\nCurso de interés: \nModalidad (Zoom o presencial): \nFormato (personalizado o semipersonalizado): "
             }
           >
             Consultar por WhatsApp
@@ -307,7 +307,7 @@ function InformationButton() {
   return (
     <WhatsAppButton
       motion
-      message="Hola, quiero información sobre el curso de comunicación, oratoria y hablar en público de Academia Fernando Zea."
+      message="Hola, quiero información sobre el curso de comunicación, oratoria y hablar en público de Academia de Oratoria Fernando Zea."
     >
       Solicitar información
     </WhatsAppButton>
@@ -339,7 +339,7 @@ function Academia() {
         <div data-motion-grid aria-hidden="true" />
         <div className="container-px relative z-10 mx-auto max-w-7xl py-16 lg:py-24">
           <div data-motion-sequence className="max-w-2xl">
-            <SectionLabel>Academia Fernando Zea</SectionLabel>
+            <SectionLabel>Academia de Oratoria Fernando Zea</SectionLabel>
             <h1 className="font-display text-4xl sm:text-5xl lg:text-6xl leading-tight">
               {COURSE_NAME}
             </h1>
@@ -690,7 +690,7 @@ function Academia() {
               Dale voz a tus ideas.
             </h2>
             <p className="mt-4 text-muted-foreground leading-relaxed">
-              Conoce el Método Fernando Zea y los enfoques de formación de la academia.
+              Conoce el Método Fernando Zea y los enfoques de formación de la Academia de Oratoria.
             </p>
           </div>
           <div className="shrink-0">

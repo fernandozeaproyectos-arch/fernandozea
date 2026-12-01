@@ -19,6 +19,7 @@ const SERVICES = [
   "Publicidad Digital (SEM / Meta Ads)",
   "Consultoría en Transformación Digital",
   "Colaboración entre Agencias (B2B)",
+  "Academia de Oratoria",
   "Otro / No estoy seguro aún",
 ];
 

@@ -431,7 +431,7 @@ function Home() {
                   Fórmula, con experiencia en conducción, entrevistas y comunicación empresarial.
                 </li>
                 <li>
-                  <strong>Fundador de Academia Fernando Zea</strong>, donde desarrolla su propio
+                  <strong>Fundador de Academia de Oratoria Fernando Zea</strong>, donde desarrolla su propio
                   método de formación en oratoria, comunicación y expresión en público.
                 </li>
               </ul>
@@ -535,7 +535,7 @@ function Home() {
           >
             <div className="min-w-0">
               <h2 id="inicio-academia" className="font-display text-3xl lg:text-4xl leading-tight">
-                Academia Fernando Zea
+                Academia de Oratoria Fernando Zea
               </h2>
               <h3 className="mt-3 font-display text-xl leading-tight sm:text-2xl">
                 Curso de comunicación, oratoria y hablar en público
@@ -562,7 +562,7 @@ function Home() {
                 data-motion-sweep
                 className="mt-7 inline-flex min-h-11 items-center gap-2 rounded-sm bg-gradient-gold px-5 py-3 font-medium text-primary-foreground"
               >
-                Conocer la Academia{" "}
+                Conocer la Academia de Oratoria{" "}
                 <ArrowRight data-motion-arrow aria-hidden="true" className="size-4" />
               </Link>
             </div>

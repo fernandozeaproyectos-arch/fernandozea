@@ -66,6 +66,7 @@ function Contacto() {
                     <li>· Diseño digital y branding</li>
                     <li>· Conducción y producción de eventos</li>
                     <li>· Colaboración entre agencias (B2B)</li>
+                    <li>· Academia de Oratoria</li>
                   </ul>
                 </div>
               </div>
