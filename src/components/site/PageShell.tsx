@@ -16,8 +16,9 @@ export function PageShell({
     <div data-site-palette={palette} className="min-h-screen bg-background text-foreground">
       <Header />
       <FloatingContact />
-      <main ref={motionRef} className="pt-24">
+      <main ref={motionRef} data-site-motion className="relative pt-24">
         <div data-motion-scroll-progress aria-hidden="true" />
+        <div data-motion-light-scene aria-hidden="true" />
         {children}
       </main>
       <Footer />

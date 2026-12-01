@@ -51,7 +51,7 @@ export function CourseReader({
   studentManual?: boolean;
   onLogout?: () => void;
 }) {
-  const motionRef = usePageMotion();
+  const motionRef = usePageMotion<HTMLDivElement>();
   const [direction, setDirection] = useState<"forward" | "backward">("forward");
   const [selected, setSelected] = useState(0);
   const storageKey = `campus-respuestas:${accountId}:${course.sourceSha256}`;
@@ -353,7 +353,12 @@ export function CourseReader({
   );
 
   return (
-    <div data-academy-mobile className="min-h-dvh bg-background text-foreground print:hidden">
+    <div
+      ref={motionRef}
+      data-academy-mobile
+      data-campus-motion
+      className="min-h-dvh bg-background text-foreground print:hidden"
+    >
       {preview && (
         <div className="sticky top-0 z-30 flex flex-wrap items-center justify-between gap-3 border-b border-border bg-card px-6 py-3">
           <p className="text-sm">
@@ -365,7 +370,10 @@ export function CourseReader({
           </Button>
         </div>
       )}
-      <header className="flex flex-wrap items-center justify-between gap-4 border-b border-border px-6 py-6 lg:px-10">
+      <header
+        data-campus-masthead
+        className="flex flex-wrap items-center justify-between gap-4 border-b border-border px-6 py-6 lg:px-10"
+      >
         <div className="flex min-w-0 items-center gap-4">
           <img
             src={fzLogo.url}
@@ -508,8 +516,8 @@ export function CourseReader({
             </Button>
           )}
           <article
-            ref={motionRef}
             data-campus-stage
+            data-campus-panel
             className="mx-auto overflow-clip rounded-2xl border border-slate-700 bg-slate-950 text-slate-100 shadow-xl"
             aria-labelledby="course-unit-title"
             onKeyDown={(event) => {

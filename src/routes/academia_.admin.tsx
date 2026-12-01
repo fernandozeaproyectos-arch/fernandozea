@@ -120,7 +120,7 @@ function Admin() {
   );
   return (
     <main data-academy-mobile className="mx-auto max-w-6xl space-y-8 px-5 py-10 sm:px-8">
-      <header className="space-y-3">
+      <header data-campus-motion data-campus-masthead className="space-y-3">
         <img
           src={fzLogo.url}
           alt="Fernando Zea"
@@ -133,7 +133,7 @@ function Admin() {
             Ver como estudiante
           </Link>
         </Button>
-        <h1 className="font-display text-3xl sm:text-4xl">Administración del campus</h1>
+        <h1 data-campus-title className="font-display text-3xl sm:text-4xl">Administración del campus</h1>
       </header>
       <ManualReader kind="instructor" />
       <nav

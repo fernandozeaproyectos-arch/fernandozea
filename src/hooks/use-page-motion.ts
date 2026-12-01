@@ -3,8 +3,8 @@ import { useLocation } from "@tanstack/react-router";
 import { countAtProgress } from "@/lib/site-metrics";
 
 /** Progressive enhancement: server-rendered content is always visible. */
-export function usePageMotion() {
-  const ref = useRef<HTMLElement>(null);
+export function usePageMotion<T extends HTMLElement = HTMLElement>() {
+  const ref = useRef<T>(null);
   const { pathname } = useLocation();
 
   useEffect(() => {
@@ -152,7 +152,7 @@ export function usePageMotion() {
           element.style.removeProperty("--motion-delay");
           elements.delete(element);
         }
-        main.querySelectorAll<HTMLElement>("section > .container-px").forEach((container) => {
+        main.querySelectorAll<HTMLElement>("section > .container-px, section.container-px").forEach((container) => {
           if (container.closest("[data-motion-hero]")) return;
           let stagger = 0;
           const add = (element: HTMLElement, gridItem = false) => {

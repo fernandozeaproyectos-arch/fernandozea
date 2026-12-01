@@ -548,25 +548,25 @@
   to { opacity: 1; transform: translateX(0); }
 }
 
-/* The Academy layers the portrait, light and section reveals over its existing palette. */
+/* Shared editorial motion uses each page’s palette. */
 @keyframes academyPortraitSettle {
   from { scale: 1.09; translate: 1.5% 0; }
   to { scale: 1; translate: 0 0; }
 }
 
-@keyframes academyLightCrossing {
+@keyframes siteLightCrossing {
   0% { opacity: 0; transform: translateX(-72%) skewX(-19deg); }
   32% { opacity: 0.62; }
   82% { opacity: 0.42; }
   100% { opacity: 0; transform: translateX(92%) skewX(-19deg); }
 }
 
-@keyframes academyHeadingReveal {
+@keyframes siteHeadingReveal {
   from { clip-path: inset(0 100% 0 0); }
   to { clip-path: inset(0); }
 }
 
-@keyframes academyDescriptionIn {
+@keyframes sitePanelEnter {
   from { opacity: 0; transform: translateY(-6px); }
   to { opacity: 1; transform: translateY(0); }
 }
@@ -577,20 +577,79 @@
     animation: academyPortraitSettle 4.8s var(--motion-ease) both;
   }
 
-  [data-motion-ready] [data-academy-scene] [data-academy-light-pass] {
+  [data-site-motion][data-motion-ready] > [data-motion-light-scene] {
+    position: absolute;
+    inset: 6rem 0 auto;
+    height: min(80svh, 38rem);
+    z-index: 10;
+    overflow: clip;
+    pointer-events: none;
+    mask-image: linear-gradient(black 30%, transparent);
+  }
+
+  [data-site-motion][data-motion-ready] > [data-motion-light-scene]::before {
+    content: "";
     position: absolute;
     inset: 0;
-    z-index: 1;
+    background: linear-gradient(108deg, transparent 40%, oklch(0.84 0.11 87 / 0.18) 51%, transparent 63%);
+    animation: siteLightCrossing 3.6s var(--motion-ease) 250ms both;
+  }
+
+  [data-site-motion][data-motion-ready] h1,
+  [data-site-motion][data-motion-ready] h2[data-motion-state="visible"] {
+    animation: siteHeadingReveal 720ms var(--motion-ease) var(--motion-delay, 0ms) both;
+  }
+
+  [data-site-motion][data-motion-ready] [data-motion-sequence] > h1 {
+    animation: fadeInUp 700ms var(--motion-ease) 65ms both,
+      siteHeadingReveal 760ms var(--motion-ease) 65ms both;
+  }
+
+  [data-motion-ready] details[open] > [data-motion-disclosure],
+  [data-campus-panel],
+  [data-campus-title] {
+    animation: sitePanelEnter 350ms var(--motion-ease, ease-out) backwards;
+  }
+
+  [data-campus-masthead] {
+    position: relative;
+    isolation: isolate;
+  }
+
+  [data-campus-masthead]::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
     pointer-events: none;
-    background: linear-gradient(108deg, transparent 40%, oklch(0.84 0.11 87 / 0.2) 51%, transparent 63%);
-    animation: academyLightCrossing 3.6s var(--motion-ease) 250ms both;
+    background: linear-gradient(105deg, transparent 24%, oklch(0.81 0.1 82 / 0.16) 50%, transparent 76%);
+    background-size: 250% 100%;
+    animation: goldTypePass 2s var(--motion-ease, ease-out) both;
   }
 
-  [data-motion-ready] [data-academy-heading][data-motion-state="visible"] {
-    animation: academyHeadingReveal 720ms var(--motion-ease) var(--motion-delay, 0ms) both;
+  [data-campus-motion][data-motion-ready] [data-campus-slide] {
+    animation-duration: 420ms;
+  }
+}
+
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  [data-site-motion][data-motion-ready] [data-motion-item="grid"]:not([data-motion-card]) {
+    transition:
+      opacity 600ms var(--reveal-ease),
+      translate 280ms var(--motion-ease),
+      scale 600ms var(--reveal-ease),
+      border-color 260ms var(--motion-ease);
   }
 
-  [data-motion-ready] details[open] > [data-academy-disclosure] {
-    animation: academyDescriptionIn 260ms var(--motion-ease) both;
+  [data-site-motion][data-motion-ready] [data-motion-item="grid"]:not([data-motion-card])[data-motion-state="visible"]:is(:hover, :focus-within) {
+    translate: 0 -4px;
+  }
+
+  [data-site-palette]:has(> [data-site-motion][data-motion-ready]) > footer nav a {
+    transition: translate 240ms ease-out, color 240ms ease-out;
+  }
+
+  [data-site-palette]:has(> [data-site-motion][data-motion-ready]) > footer nav a:is(:hover, :focus-visible) {
+    translate: 3px 0;
   }
 }

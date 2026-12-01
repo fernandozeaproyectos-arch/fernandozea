@@ -65,7 +65,7 @@ function Register() {
 
   return (
     <main data-academy-mobile className="mx-auto max-w-lg space-y-6 px-6 py-12 sm:py-20">
-      <h1 className="font-display text-3xl sm:text-4xl">Solicitar acceso al campus</h1>
+      <h1 data-campus-title className="font-display text-3xl sm:text-4xl">Solicitar acceso al campus</h1>
       {submitted ? (
         <p role="status">
           Si el correo admite un nuevo registro, recibirás un enlace para confirmarlo. Podrás abrir

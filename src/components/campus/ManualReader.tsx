@@ -63,7 +63,7 @@ export function ManualReader({ kind }: { kind: "instructor" | "participant" }) {
             : "Manual de la participante"}
       </Button>
       {open && (
-        <div className="mt-4 min-w-0 space-y-4" onContextMenu={(event) => event.preventDefault()}>
+        <div data-campus-panel className="mt-4 min-w-0 space-y-4" onContextMenu={(event) => event.preventDefault()}>
           <div className="grid grid-cols-[auto_1fr_auto] items-center gap-2">
             <Button
               variant="outline"

@@ -52,7 +52,7 @@ export function AccessForm({
       <div className="w-full max-w-md">
         <LockKeyhole aria-hidden="true" className="mb-6 size-8 text-primary" />
         <p className="mb-3 text-sm text-muted-foreground">Academia Fernando Zea</p>
-        <h1 className="font-display text-3xl leading-tight">{title}</h1>
+        <h1 data-campus-title className="font-display text-3xl leading-tight">{title}</h1>
         <p className="mt-4 text-sm leading-relaxed text-muted-foreground">
           Ingresa con el correo de tu cuenta. El curso se habilita cuando la academia aprueba tu
           inscripción.

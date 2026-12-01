@@ -194,11 +194,7 @@ function ProgramInvestment() {
     >
       <div className="container-px mx-auto max-w-7xl">
         <SectionLabel>Método Fernando Zea · Modalidades e inversión</SectionLabel>
-        <h2
-          id="inversion-titulo"
-          data-academy-heading
-          className="font-display text-3xl leading-tight lg:text-4xl"
-        >
+        <h2 id="inversion-titulo" className="font-display text-3xl leading-tight lg:text-4xl">
           Paquetes de 12 clases
         </h2>
         <p className="mt-4 max-w-2xl text-muted-foreground">
@@ -324,7 +320,6 @@ function Academia() {
       <section
         data-academy-mobile
         data-motion-hero
-        data-academy-scene
         data-motion-pointer
         className="relative isolate overflow-hidden border-b border-border"
       >
@@ -342,7 +337,6 @@ function Academia() {
         <div className="absolute inset-0 -z-10 bg-background/55 lg:bg-background/35" />
         <div data-motion-atmosphere aria-hidden="true" />
         <div data-motion-grid aria-hidden="true" />
-        <div data-academy-light-pass aria-hidden="true" />
         <div className="container-px relative z-10 mx-auto max-w-7xl py-16 lg:py-24">
           <div data-motion-sequence className="max-w-2xl">
             <SectionLabel>Academia Fernando Zea</SectionLabel>
@@ -417,11 +411,7 @@ function Academia() {
         className="py-16 lg:py-24 scroll-mt-28"
       >
         <div className="container-px mx-auto max-w-7xl">
-          <h2
-            id="programa-titulo"
-            data-academy-heading
-            className="font-display text-3xl lg:text-4xl leading-tight"
-          >
+          <h2 id="programa-titulo" className="font-display text-3xl lg:text-4xl leading-tight">
             Qué aprenderás en Certámenes de Belleza
           </h2>
           <p className="mt-4 max-w-2xl leading-relaxed text-muted-foreground">
@@ -459,10 +449,7 @@ function Academia() {
       <section id="metodo" className="py-16 lg:py-24 scroll-mt-28">
         <div className="container-px mx-auto max-w-7xl">
           <SectionLabel>El método</SectionLabel>
-          <h2
-            data-academy-heading
-            className="font-display text-3xl lg:text-4xl max-w-3xl leading-tight"
-          >
+          <h2 className="font-display text-3xl lg:text-4xl max-w-3xl leading-tight">
             La comunicación empieza con una idea propia.
           </h2>
           <p className="mt-6 max-w-3xl text-muted-foreground leading-relaxed">
@@ -493,11 +480,7 @@ function Academia() {
         className="scroll-mt-28 border-t border-border py-16 lg:py-24"
       >
         <div className="container-px mx-auto max-w-7xl">
-          <h2
-            id="testimonios-titulo"
-            data-academy-heading
-            className="font-display text-3xl leading-tight lg:text-4xl"
-          >
+          <h2 id="testimonios-titulo" className="font-display text-3xl leading-tight lg:text-4xl">
             Lo que cuentan las participantes
           </h2>
           <p className="mt-4 max-w-2xl leading-relaxed text-muted-foreground">
@@ -563,11 +546,7 @@ function Academia() {
       >
         <div className="container-px mx-auto max-w-7xl">
           <SectionLabel>Enfoques de formación</SectionLabel>
-          <h2
-            id="enfoques-titulo"
-            data-academy-heading
-            className="font-display text-3xl lg:text-4xl leading-tight"
-          >
+          <h2 id="enfoques-titulo" className="font-display text-3xl lg:text-4xl leading-tight">
             ¿Para quién es el curso de comunicación y oratoria?
           </h2>
           <p className="mt-5 max-w-2xl text-muted-foreground leading-relaxed">
@@ -591,7 +570,7 @@ function Academia() {
                   />
                 </summary>
                 <p
-                  data-academy-disclosure
+                  data-motion-disclosure
                   className="mx-6 border-t border-border pb-6 pt-4 leading-relaxed text-muted-foreground lg:mx-8"
                 >
                   {item.description}
@@ -626,11 +605,7 @@ function Academia() {
       >
         <div className="container-px mx-auto grid max-w-7xl gap-8 lg:grid-cols-[3fr_2fr] lg:items-center">
           <div>
-            <h2
-              id="continuo-titulo"
-              data-academy-heading
-              className="font-display text-3xl leading-tight lg:text-4xl"
-            >
+            <h2 id="continuo-titulo" className="font-display text-3xl leading-tight lg:text-4xl">
               {continuousTitle}
             </h2>
             <p className="mt-4 max-w-2xl leading-relaxed text-muted-foreground">

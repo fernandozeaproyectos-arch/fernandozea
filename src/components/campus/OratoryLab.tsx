@@ -159,7 +159,7 @@ export function OratoryLab({
 
   return (
     <section className="mx-auto max-w-6xl space-y-6 px-4 py-8 sm:px-8" aria-labelledby="lab-title">
-      <header>
+      <header data-campus-panel>
         <h1 id="lab-title" className="font-display text-3xl sm:text-4xl">
           Laboratorio de Oratoria
         </h1>

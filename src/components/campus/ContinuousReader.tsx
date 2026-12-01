@@ -2,6 +2,7 @@ import { useRef, useState } from "react";
 import { Link } from "@tanstack/react-router";
 import { Button } from "@/components/ui/button";
 import { useAcademyAnswers } from "@/hooks/use-academy-answers";
+import { usePageMotion } from "@/hooks/use-page-motion";
 import {
   continuousTitle,
   continuousUnit,
@@ -22,6 +23,8 @@ export function ContinuousReader({
   accountId: string;
   onLogout: () => void;
 }) {
+  const motionRef = usePageMotion();
+  const [direction, setDirection] = useState<"forward" | "backward">("forward");
   const scope = `cont-${course.program}`;
   const { answers, saveAnswer, saving, retry, storageFailed } = useAcademyAnswers(
     accountId,
@@ -64,6 +67,7 @@ export function ContinuousReader({
 
   function openSession(id: string) {
     if (locked) return;
+    setDirection("forward");
     setSelection({ session: id });
     saveAnswer(scope, "sesion", id);
     setIndex(false);
@@ -73,14 +77,20 @@ export function ContinuousReader({
   function move(delta: number) {
     const next = slides[position + delta];
     if (!next || !session || locked) return;
+    setDirection(delta < 0 ? "backward" : "forward");
     setSelection({ session: session.id, slide: next.id });
     saveAnswer(unit, "position", next.id);
     focus();
   }
 
   return (
-    <main data-academy-mobile className="min-h-dvh bg-background text-foreground">
-      <header className="border-b border-border">
+    <main
+      ref={motionRef}
+      data-academy-mobile
+      data-campus-motion
+      className="min-h-dvh bg-background text-foreground"
+    >
+      <header data-campus-masthead className="border-b border-border">
         <div className="mx-auto max-w-7xl px-5 py-6 sm:px-8">
           <p className="text-sm text-muted-foreground">Academia Fernando Zea</p>
           <h1 className="mt-1 font-display text-2xl sm:text-3xl">{continuousTitle}</h1>
@@ -152,7 +162,11 @@ export function ContinuousReader({
         </nav>
         <div className="min-w-0 px-4 py-8 sm:px-8">
           {activity && slide && session && cycle ? (
-            <article className="overflow-hidden rounded-xl border border-slate-700 bg-slate-950 text-slate-100">
+            <article
+              data-campus-panel
+              data-campus-stage
+              className="overflow-hidden rounded-xl border border-slate-700 bg-slate-950 text-slate-100"
+            >
               <header className="border-b border-slate-700 bg-slate-900 px-5 py-5 sm:px-9">
                 <p className="text-sm text-sky-200">
                   {cycle.title} · Semana {session.week}
@@ -174,7 +188,7 @@ export function ContinuousReader({
                   Diapositiva {position + 1} de {slides.length}
                 </p>
                 <progress
-                  className="w-full max-w-xs accent-sky-300"
+                  className="campus-stage-progress w-full max-w-xs accent-sky-300"
                   value={position + 1}
                   max={slides.length}
                   aria-label="Progreso de la clase"
@@ -192,7 +206,11 @@ export function ContinuousReader({
                   Siguiente
                 </Button>
               </div>
-              <div key={slide.id} className="space-y-5 px-5 py-7 sm:px-9">
+              <div
+                key={`${unit}:${slide.id}`}
+                data-campus-slide={direction}
+                className="space-y-5 px-5 py-7 sm:px-9"
+              >
                 <h3 ref={heading} tabIndex={-1} className="font-display text-3xl text-sky-200">
                   {slide.title}
                 </h3>

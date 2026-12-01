@@ -151,7 +151,7 @@ export function AccountAccess({ recovery = false, requestRecovery = false }: { r
     <div className="w-full max-w-md space-y-6">
       <LockKeyhole aria-hidden="true" className="size-8 text-primary" />
       <p className="text-sm text-muted-foreground">Academia Fernando Zea</p>
-      <h1 className="font-display text-3xl font-semibold">{activation ? 'Crear contraseña' : forgot ? 'Recuperar contraseña' : 'Mi cuenta'}</h1>
+      <h1 data-campus-title className="font-display text-3xl font-semibold">{activation ? 'Crear contraseña' : forgot ? 'Recuperar contraseña' : 'Mi cuenta'}</h1>
       {activation ? identity && identity.id === passwordUserId ? <form method="post" onSubmit={savePassword} className="space-y-5">
         <div className="space-y-2"><Label htmlFor="new-password">Nueva contraseña</Label><Input id="new-password" name="password" type="password" autoComplete="new-password" minLength={8} required disabled={busy} /></div>
         <div className="space-y-2"><Label htmlFor="confirm-password">Confirmar contraseña</Label><Input id="confirm-password" name="confirmation" type="password" autoComplete="new-password" minLength={8} required disabled={busy} /></div>
