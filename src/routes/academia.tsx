@@ -175,7 +175,8 @@ const FORMATS = [
   { id: "group", title: "Semipersonalizado", participants: "4 a 10 participantes" },
 ] as const;
 const CONTINUOUS_FORMATS = [...FORMATS].reverse();
-const ZOOM_GROUP_COURSE_MXN = MODALITIES[0].plans[1].mxn.reduce(
+const ZOOM_GROUP_COURSE_PAYMENTS_MXN = MODALITIES[0].plans[1].mxn;
+const ZOOM_GROUP_COURSE_MXN = ZOOM_GROUP_COURSE_PAYMENTS_MXN.reduce(
   (total, payment) => total + payment,
   0,
 );
@@ -340,12 +341,21 @@ function Academia() {
               Desarrolla una comunicación auténtica, segura y convincente a través de un
               entrenamiento personalizado que transforma tu manera de expresarte.
             </p>
-            <div className="mt-6 border-l-2 border-gold pl-4">
+            <div className="mt-9 border-l-2 border-gold py-2 pl-4 sm:mt-10 sm:pl-5">
               <p className="font-display text-xl text-gold">
                 {paymentAmount(ZOOM_GROUP_COURSE_MXN, "mxn")} MXN por el curso completo
               </p>
               <p className="mt-1 text-sm text-foreground">
                 Curso de certámenes en formato semipersonalizado · 12 clases en vivo por Zoom
+              </p>
+              <p className="mt-3 text-sm text-foreground">
+                <strong className="font-medium text-gold">3 pagos mensuales sin recargos</strong>
+                <span className="mt-1 block tabular-nums">
+                  {ZOOM_GROUP_COURSE_PAYMENTS_MXN.map((amount) =>
+                    paymentAmount(amount, "mxn"),
+                  ).join(" · ")}{" "}
+                  MXN
+                </span>
               </p>
             </div>
             <div
