@@ -11,7 +11,7 @@ import {
 import { structuredData } from "@/lib/public-seo";
 import { continuousTitle } from "@/lib/continuous-program";
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { MapPin, Video, ChevronDown } from "lucide-react";
+import { MapPin, Video, ChevronDown, LogIn } from "lucide-react";
 import { PageShell, SectionLabel } from "@/components/site/PageShell";
 import { WhatsAppButton } from "@/components/site/WhatsAppButton";
 import {
@@ -304,6 +304,14 @@ function Academia() {
             <h1 className="font-display text-4xl sm:text-5xl lg:text-6xl leading-tight">
               {COURSE_NAME}
             </h1>
+            <div className="mt-4" data-track-location="academia-portada">
+              <Button asChild size="lg" className="min-h-11 w-full px-4 sm:w-auto">
+                <Link to="/academia/campus" search={{}}>
+                  <LogIn aria-hidden="true" />
+                  Ya tengo acceso al Campus
+                </Link>
+              </Button>
+            </div>
             <p className="mt-6 font-display text-xl sm:text-2xl text-gold">
               <span data-motion-emphasis data-motion-gold-type>
                 Tu voz tiene el poder de abrir oportunidades. Aprende a utilizarla.
@@ -354,14 +362,6 @@ function Academia() {
             <p className="mt-4 text-sm text-foreground">
               Inscripciones abiertas. Puedes solicitar tu ingreso cuando estés listo.
             </p>
-            <details className="mt-5 text-sm">
-              <summary className="cursor-pointer">Ya tengo acceso al campus</summary>
-              <div className="mt-2 flex flex-wrap gap-4">
-                <Link to="/academia/campus" search={{}} className="underline">
-                  Curso de certámenes
-                </Link>
-              </div>
-            </details>
           </div>
         </div>
       </section>
