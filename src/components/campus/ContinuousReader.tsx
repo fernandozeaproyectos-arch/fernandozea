@@ -243,6 +243,7 @@ export function ContinuousReader({
                   answers={answers}
                   onDraftChange={setLocked}
                   availableReferences={noIndexedReferences}
+                  onSave={retry}
                   onAnswer={(key, value) => saveAnswer(unit, key.slice(unit.length + 1), value)}
                 />
               </div>

@@ -268,7 +268,16 @@ export function OratoryLab({
               void update({ reflection });
             }}
           >
-            <Label htmlFor="lab-reflection">Mi reflexión</Label>
+            <div className="flex items-center justify-between gap-3">
+              <Label htmlFor="lab-reflection">Mi reflexión</Label>
+              <Button
+                type="submit"
+                className="min-h-11 shrink-0"
+                disabled={busy || reflection.trim() === (state?.reflection ?? "")}
+              >
+                Guardar
+              </Button>
+            </div>
             {video.question && (
               <p id="lab-reflection-question" className="whitespace-pre-wrap break-words">
                 {video.question}
@@ -288,12 +297,6 @@ export function OratoryLab({
                 ? "Esta reflexión solo se guarda en la simulación."
                 : "Tu instructor puede consultar lo que guardes."}
             </p>
-            <Button
-              type="submit"
-              disabled={busy || reflection.trim() === (state?.reflection ?? "")}
-            >
-              Guardar reflexión
-            </Button>
             {feedback && <p role="alert">{feedback}</p>}
             {notice && <p role="status">{notice}</p>}
           </form>

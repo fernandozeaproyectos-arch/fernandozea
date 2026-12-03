@@ -105,6 +105,7 @@ export function GuidedActivity({
   preview,
   accountId,
   onAnswer,
+  onSave,
   onDraftChange,
   onSubmitted,
   localPractice = false,
@@ -118,6 +119,7 @@ export function GuidedActivity({
   preview: boolean;
   accountId: string;
   onAnswer: (key: string, value: string) => void;
+  onSave?: () => void;
   onDraftChange: (locked: boolean) => void;
   onSubmitted?: (lesson: number) => void;
   localPractice?: boolean;
@@ -266,9 +268,16 @@ export function GuidedActivity({
               );
             return (
               <div key={field.id} className="space-y-2">
-                <Label htmlFor={id} className="text-sm font-semibold sm:text-base">
-                  {field.label}
-                </Label>
+                <div className="flex items-center justify-between gap-3">
+                  <Label htmlFor={id} className="text-sm font-semibold sm:text-base">
+                    {field.label}
+                  </Label>
+                  {onSave && (
+                    <Button type="button" className="min-h-11 shrink-0" onClick={onSave}>
+                      Guardar
+                    </Button>
+                  )}
+                </div>
                 {field.type ? (
                   <Input
                     id={id}

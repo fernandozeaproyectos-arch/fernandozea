@@ -72,7 +72,7 @@ export function useAcademyAnswers(
     setAnswers(Object.fromEntries([...queue].map(([key, draft]) => [key, draft.value])));
 
     async function flush() {
-      if (!active || running) return;
+      if (!active || running || (loaded && !queue.size)) return;
       running = true;
       setSaving("saving");
       try {

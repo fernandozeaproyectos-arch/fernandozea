@@ -673,6 +673,7 @@ export function CourseReader({
                         accountId={accountId}
                         preview={preview}
                         onAnswer={(key, value) => answer(unit.id, key, value)}
+                        onSave={preview ? undefined : retry}
                         onDraftChange={setPracticeInProgress}
                         onSubmitted={completeLesson}
                         openReference={openReference}
@@ -689,6 +690,7 @@ export function CourseReader({
                         key={activeField.key}
                         field={activeField}
                         answers={answers}
+                        onSave={preview ? undefined : retry}
                         onAnswer={(key, value) =>
                           answer(
                             unit.answerSource && key.startsWith(`${unit.answerSource.unitId}:`)
@@ -784,13 +786,16 @@ function SlideResponse({
   field,
   answers,
   onAnswer,
+  onSave,
 }: {
   field: NonNullable<CourseSlide["field"]>;
   answers: Record<string, string>;
   onAnswer: (key: string, value: string) => void;
+  onSave?: () => void;
 }) {
   const id = `answer-${field.key}`;
   const value = answers[field.key] ?? "";
+  const disabled = !!field.disabledWhen && answers[field.disabledWhen] !== "Sí";
   if (field.options) {
     return (
       <fieldset>
@@ -827,18 +832,21 @@ function SlideResponse({
         {field.label}
       </Label>
       {field.context && <p className="text-sm text-slate-300">{field.context}</p>}
+      {onSave && (
+        <div className="flex justify-end">
+          <Button type="button" className="min-h-11" disabled={disabled} onClick={onSave}>
+            Guardar
+          </Button>
+        </div>
+      )}
       {field.type === "textarea" ? (
         <Textarea
           id={id}
           rows={4}
           className="bg-slate-900 text-base text-white"
-          placeholder={
-            field.disabledWhen && answers[field.disabledWhen] !== "Sí"
-              ? "Disponible si respondiste «Sí»"
-              : "Escribe tu respuesta"
-          }
+          placeholder={disabled ? "Disponible si respondiste «Sí»" : "Escribe tu respuesta"}
           maxLength={4000}
-          disabled={!!field.disabledWhen && answers[field.disabledWhen] !== "Sí"}
+          disabled={disabled}
           value={value}
           onChange={(event) => onAnswer(field.key, event.currentTarget.value)}
         />
