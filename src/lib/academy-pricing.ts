@@ -3,20 +3,20 @@ export const ACADEMY_MODALITIES = [
     title: "Online en vivo — Zoom",
     type: "online",
     minutes: 60,
-    continuousMxn: { personalized: 4788, group: 1788 },
+    continuousMxn: { personalized: 4990, group: 1860 },
     plans: [
-      { mxn: [4800, 4740, 4740], usd: [294, 294, 294] },
-      { mxn: [1788, 1740, 1740], usd: [114, 114, 114] },
+      { mxn: [5000, 4950, 4950], usd: [306.25, 306.25, 306.25] },
+      { mxn: [1870, 1810, 1810], usd: [118.75, 118.75, 118.75] },
     ],
   },
   {
     title: "Presencial",
     type: "inPerson",
     minutes: 75,
-    continuousMxn: { personalized: 6948, group: 2388 },
+    continuousMxn: { personalized: 7240, group: 2490 },
     plans: [
-      { mxn: [6960, 6960, 6960], usd: [438, 438, 438] },
-      { mxn: [2388, 2400, 2400], usd: [156, 156, 156] },
+      { mxn: [7250, 7250, 7250], usd: [456.25, 456.25, 456.25] },
+      { mxn: [2490, 2500, 2500], usd: [162.5, 162.5, 162.5] },
     ],
   },
 ];
