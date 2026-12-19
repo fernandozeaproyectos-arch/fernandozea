@@ -82,7 +82,6 @@ export const Route = createFileRoute("/academia")({
             description: `${ACADEMY_PHILOSOPHY} ${ACADEMY_MOTTO}`,
             slogan: ACADEMY_MOTTO,
             founder: { "@id": personId, "@type": "Person", name: INSTRUCTOR.name },
-            foundingDate: "2018",
             address: GUADALAJARA.address,
             areaServed: ["MX", "Latinoamérica"],
             knowsAbout: [
@@ -271,7 +270,7 @@ function Academia() {
             aria-label="Experiencia de Fernando Zea"
             className="mt-5 flex max-w-3xl flex-wrap gap-x-4 gap-y-2 border-t border-border pt-5 text-xs uppercase tracking-[0.14em] text-muted-foreground"
           >
-            <li className="text-gold">Desde 2018</li>
+            <li className="text-gold">Coach de oratoria desde 2018</li>
             {[...INSTRUCTOR.pageants.slice(0, 3), ...INSTRUCTOR.media].map((item) => (
               <li key={item}>{item}</li>
             ))}

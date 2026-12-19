@@ -1,4 +1,5 @@
 /** Textos de la página de la Academia que también usan los datos estructurados y llms.txt. */
+import { TRAJECTORY } from "./site-metrics";
 import { AUTODIDACTA_MXN, ZOOM_GROUP_COURSE_MXN, paymentAmount } from "./academy-pricing";
 
 export const ACADEMY_PHILOSOPHY =
@@ -12,7 +13,7 @@ export const INSTRUCTOR = {
   name: "Fernando Zea",
   role: "Fundador de la Academia de Oratoria Fernando Zea",
   summary:
-    "Desde 2018 prepara a reinas de belleza, emprendedores, empresarios y funcionarios públicos para comunicar con seguridad, claridad y autenticidad.",
+    "Coach de oratoria desde 2018. Prepara a reinas de belleza, emprendedores, empresarios y funcionarios públicos para comunicar con seguridad, claridad y autenticidad.",
   highlights: [
     {
       title: "Certámenes de belleza",
@@ -22,11 +23,12 @@ export const INSTRUCTOR = {
     {
       title: "Radio, televisión y medios",
       detail:
-        "Experiencia al micrófono en Grupo Radio Fórmula y MVS Radio, colaboraciones en televisión y programas digitales, y participación en diversos medios periodísticos con temas de comunicación.",
+        `Más de ${TRAJECTORY.liveBroadcasts} emisiones de radio en vivo en Grupo Radio Fórmula, donde condujo Capitaliza tu Talento, y experiencia en MVS Radio. Colaboraciones en TV Azteca, Telediario de Multimedios, Canal 13 y programas digitales, y participación con temas de comunicación en Mural de Grupo Reforma, Mundo Ejecutivo, Univisión, Newsweek y Yahoo.`,
     },
     {
       title: "Conferencista y maestro de ceremonias",
-      detail: "Conferencias y conducción de eventos ante audiencias profesionales.",
+      detail:
+        "Conferencias y conducción de eventos como Talent Land, Blockchain Land, el Premio Adolf Horn y AEM.",
     },
     {
       title: "Sector público",
