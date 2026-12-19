@@ -23,6 +23,18 @@ type AcademyCourse = {
 
 export const HABLA_CON_IMPACTO = "habla-con-impacto";
 
+/** Las clases presenciales se imparten solo en Guadalajara. */
+export const GUADALAJARA = {
+  "@type": "Place",
+  name: "Guadalajara, Jalisco, México",
+  address: {
+    "@type": "PostalAddress",
+    addressLocality: "Guadalajara",
+    addressRegion: "Jalisco",
+    addressCountry: "MX",
+  },
+};
+
 // Every slug that was ever published stays here, so indexed URLs keep working.
 export const academyCourses = [
   {
@@ -31,7 +43,7 @@ export const academyCourses = [
     label: "Habla con Impacto",
     title: "Habla con Impacto: curso de oratoria y comunicación",
     description:
-      "Curso de oratoria y hablar en público del Método Fernando Zea para cualquier persona: confianza, mensaje, historias, estructura, voz, lenguaje corporal, persuasión, improvisación y comunicación en cámara y medios. 12 clases: autodidacta con tres clases en vivo o mentoría en vivo por Zoom o presencial.",
+      "Curso de oratoria y hablar en público del Método Fernando Zea para cualquier persona: confianza, mensaje, historias, estructura, voz, lenguaje corporal, persuasión, improvisación y comunicación en cámara y medios. 12 clases: autodidacta con tres clases en vivo o mentoría en vivo por Zoom o presencial en Guadalajara.",
     audience:
       "Cualquier persona que quiera perder el miedo a hablar en público y comunicarse con seguridad en su trabajo, sus estudios, su negocio o su vida cotidiana.",
     goal: "Graba un diagnóstico al inicio, entrena una habilidad por clase y presenta un discurso final que puedas comparar con tu punto de partida.",
@@ -64,7 +76,7 @@ export const academyCourses = [
     label: "Curso Especializado en Certámenes de Belleza",
     title: "Curso Especializado en Certámenes de Belleza",
     description:
-      "Prepara tus entrevistas con el jurado, la pregunta final y tu presencia en el escenario. Curso de 12 clases: autodidacta con tres clases en vivo o mentoría en vivo por Zoom o presencial.",
+      "Prepara tus entrevistas con el jurado, la pregunta final y tu presencia en el escenario. Curso de 12 clases: autodidacta con tres clases en vivo o mentoría en vivo por Zoom o presencial en Guadalajara.",
     audience:
       "Aspirantes y participantes en certámenes que quieran comunicar sus ideas con claridad ante un jurado, medios o público.",
     goal: "Ensaya una presentación personal y prepara respuestas que expliquen tu postura con una razón y un ejemplo, incluso si el jurado cambia la pregunta.",
@@ -98,7 +110,7 @@ export const academyCourses = [
     label: "Negocios y Liderazgo",
     title: "Oratoria para Negocios y Liderazgo · Habla con Impacto",
     description:
-      "Entrena presentaciones ejecutivas, negociación y comunicación con equipos en 12 clases, autodidacta con tres clases en vivo o en mentoría en vivo por Zoom o presencial.",
+      "Entrena presentaciones ejecutivas, negociación y comunicación con equipos en 12 clases, autodidacta con tres clases en vivo o en mentoría en vivo por Zoom o presencial en Guadalajara.",
     audience:
       "Empresarios, directivos, emprendedores y profesionales que presentan propuestas, lideran reuniones o negocian decisiones.",
     goal: "Llega a una reunión con una propuesta breve, un argumento que la sostenga y una petición clara para cerrar.",
@@ -132,7 +144,7 @@ export const academyCourses = [
     label: "Comunicación Pública",
     title: "Oratoria para Comunicación Pública · Habla con Impacto",
     description:
-      "Practica discursos, entrevistas, debate y vocería con argumentos verificables en 12 clases, autodidacta con tres clases en vivo o en mentoría en vivo por Zoom o presencial.",
+      "Practica discursos, entrevistas, debate y vocería con argumentos verificables en 12 clases, autodidacta con tres clases en vivo o en mentoría en vivo por Zoom o presencial en Guadalajara.",
     audience:
       "Personas del servicio público, voceros y líderes sociales que necesitan explicar decisiones y responder preguntas en espacios públicos.",
     goal: "Prepara una intervención con una postura clara, evidencia que puedas atribuir y una respuesta para la objeción más probable.",
@@ -198,7 +210,7 @@ export const academyCourses = [
     label: "Entrenamiento Continuo de Oratoria",
     title: continuousTitle,
     description:
-      "Para egresados de Habla con Impacto o del Curso Especializado en Certámenes de Belleza: cuatro clases en vivo por mensualidad para seguir practicando en situaciones reales. Zoom o presencial, individual o en grupo.",
+      "Para egresados de Habla con Impacto o del Curso Especializado en Certámenes de Belleza: cuatro clases en vivo por mensualidad para seguir practicando en situaciones reales. Zoom o presencial en Guadalajara, individual o en grupo.",
     audience:
       "Personas que ya terminaron un curso de la academia y quieren mantener una práctica semanal para reuniones, entrevistas, presentaciones o cámara.",
     goal: "Trabaja una situación real durante el ciclo y compárala con tu punto de partida. Puedes elegir un reto nuevo al renovar.",
@@ -292,6 +304,7 @@ function courseOffers(url: string) {
       courseMode: mode.id === "presencial" ? "Onsite" : mode.id === "autodidacta" ? "Blended" : "Online",
       // Horas en vivo: 12 clases en mentoría, 3 en autodidacta.
       courseWorkload: `PT${((mode.id === "autodidacta" ? 3 : 12) * mode.minutes) / 60}H`,
+      ...(mode.id === "presencial" ? { location: GUADALAJARA } : {}),
       instructor: { "@id": personId },
     })),
   };
@@ -314,6 +327,7 @@ function continuousOffers(url: string) {
       "@type": "CourseInstance",
       name: mode.title,
       courseMode: mode.type === "online" ? "Online" : "Onsite",
+      ...(mode.type === "online" ? {} : { location: GUADALAJARA }),
       courseWorkload: "P1M",
     })),
   };

@@ -20,8 +20,9 @@ export const INSTRUCTOR = {
         "Preparación de candidatas y candidatos rumbo a Miss Universe, Mexicana Universal, Miss Earth, Miss Jalisco, Teen Universe y Mr. Model.",
     },
     {
-      title: "Radio y medios",
-      detail: "Experiencia al micrófono en Grupo Radio Fórmula y MVS Radio.",
+      title: "Radio, televisión y medios",
+      detail:
+        "Experiencia al micrófono en Grupo Radio Fórmula y MVS Radio, colaboraciones en televisión y programas digitales, y participación en diversos medios periodísticos con temas de comunicación.",
     },
     {
       title: "Conferencista y maestro de ceremonias",
@@ -125,7 +126,13 @@ export const ACADEMY_FAQ = [
   },
   {
     question: "¿Cuánto dura cada clase?",
-    answer: "Las clases por Zoom duran 60 minutos y las presenciales 75 minutos.",
+    answer:
+      "Las clases por Zoom duran 60 minutos y las presenciales, que se imparten en Guadalajara, Jalisco, México, duran 75 minutos.",
+  },
+  {
+    question: "¿Dónde se imparten las clases presenciales?",
+    answer:
+      "La modalidad presencial se imparte únicamente en Guadalajara, Jalisco, México. Desde cualquier otra ciudad o país puedes tomar el curso por Zoom, en modalidad autodidacta o en mentoría en vivo.",
   },
   {
     question: "¿Cómo se paga el curso?",
@@ -141,6 +148,11 @@ export const ACADEMY_FAQ = [
     question: "¿Qué es el Laboratorio de Oratoria?",
     answer:
       "Es una videoteca dentro del campus con ejercicios y ejemplos de oratoria. Todas las personas inscritas en cualquier curso de la academia pueden verlo, marcar favoritos y guardar reflexiones.",
+  },
+  {
+    question: "¿Tienen precios para empresas o grupos?",
+    answer:
+      "Sí. Para empresas, instituciones y grupos grandes diseñamos programas con precios especiales, fechas y contenidos adaptados a sus objetivos de comunicación. Escríbenos para preparar una propuesta.",
   },
   {
     question: "¿Emiten factura?",

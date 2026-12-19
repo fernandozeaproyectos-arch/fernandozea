@@ -285,13 +285,19 @@ function AcademyCoursePage() {
               ? " La Academia confirma tu primera clase individual o tu lugar en un grupo activo por WhatsApp."
               : " Consulta cada pago en pesos y dólares y las condiciones de facturación en la página de la Academia."}
           </p>
+          {!continuous && (
+            <p className="mt-2 text-sm text-muted-foreground">
+              Las clases presenciales se imparten solo en Guadalajara, Jalisco, México. Para
+              empresas, instituciones y grupos grandes diseñamos programas con precios especiales.
+            </p>
+          )}
           <div
             className="mt-6 flex flex-wrap items-center gap-3"
             data-track-location="academia-pagina-curso"
           >
             <WhatsAppButton
               motion
-              message={`Hola, me interesa ${course.parent ? `${course.parent.label} (enfoque ${course.label})` : course.title}.\n\nModalidad (${continuous ? "Zoom o presencial" : "autodidacta, Zoom o presencial"}): \nFormato (personalizado o semipersonalizado): `}
+              message={`Hola, me interesa ${course.parent ? `${course.parent.label} (enfoque ${course.label})` : course.title}.\n\nModalidad (${continuous ? "Zoom o presencial en Guadalajara" : "autodidacta, Zoom o presencial en Guadalajara"}): \nFormato (personalizado o semipersonalizado): `}
             >
               Solicitar inscripción por WhatsApp
             </WhatsAppButton>

@@ -5,6 +5,7 @@ import {
   academyImage,
   academyName,
   academyOffers,
+  GUADALAJARA,
 } from "@/lib/academy-courses";
 import {
   AUTODIDACTA_MXN,
@@ -82,6 +83,7 @@ export const Route = createFileRoute("/academia")({
             slogan: ACADEMY_MOTTO,
             founder: { "@id": personId, "@type": "Person", name: INSTRUCTOR.name },
             foundingDate: "2018",
+            address: GUADALAJARA.address,
             areaServed: ["MX", "Latinoamérica"],
             knowsAbout: [
               "Oratoria",
@@ -157,7 +159,7 @@ const METHOD = [
 
 const COMPARISON: { label: string; self: string; live: string }[] = [
   { label: "Clases en vivo", self: "Clases 1, 6 y 12", live: "Las 12 clases" },
-  { label: "Duración en vivo", self: "60 min por Zoom", live: "60 min Zoom · 75 min presencial" },
+  { label: "Duración en vivo", self: "60 min por Zoom", live: "60 min Zoom · 75 min presencial en Guadalajara" },
   {
     label: "Retroalimentación",
     self: "Evaluación de tu discurso en las clases 6 y 12",
@@ -368,7 +370,7 @@ function Academia() {
                       </Link>
                     </Button>
                     <WhatsAppButton
-                      message={`Hola, me interesa ${course.label}.\n\nModalidad (autodidacta, Zoom o presencial): \nFormato (personalizado o semipersonalizado): `}
+                      message={`Hola, me interesa ${course.label}.\n\nModalidad (autodidacta, Zoom o presencial en Guadalajara): \nFormato (personalizado o semipersonalizado): `}
                     >
                       Solicitar inscripción
                     </WhatsAppButton>
@@ -644,8 +646,8 @@ function Academia() {
           <p className="mt-4 max-w-3xl leading-relaxed text-muted-foreground">
             El mismo precio aplica a cualquiera de los cursos. Por Zoom pagas en 2 partes, antes de
             las clases 1 y 6, y cada bloque de clases se habilita al cubrir su pago. En presencial
-            puedes pagar en 3 parcialidades sin recargos. El formato semipersonalizado es por
-            persona y abre con un mínimo de cuatro participantes.
+            (solo en Guadalajara, Jalisco, México) puedes pagar en 3 parcialidades sin recargos. El
+            formato semipersonalizado es por persona y abre con un mínimo de cuatro participantes.
           </p>
           <div className="mt-8">
             <CoursePlans detailed />
@@ -654,10 +656,30 @@ function Academia() {
             <WhatsAppButton
               motion
               message={
-                "Hola, me interesa un curso de la Academia de Oratoria.\n\nCurso (Habla con Impacto o Certámenes de Belleza): \nModalidad (autodidacta, Zoom o presencial): \nFormato (personalizado o semipersonalizado): "
+                "Hola, me interesa un curso de la Academia de Oratoria.\n\nCurso (Habla con Impacto o Certámenes de Belleza): \nModalidad (autodidacta, Zoom o presencial en Guadalajara): \nFormato (personalizado o semipersonalizado): "
               }
             >
               Solicitar inscripción por WhatsApp
+            </WhatsAppButton>
+          </div>
+          <div
+            className="mt-6 flex flex-col gap-4 rounded-md border border-gold/40 bg-background p-5 sm:flex-row sm:items-center sm:justify-between sm:p-6"
+            data-track-location="academia-empresas"
+          >
+            <div className="max-w-2xl">
+              <h3 className="font-display text-xl">Empresas, instituciones y grupos</h3>
+              <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
+                Diseñamos programas de oratoria y comunicación para equipos de trabajo, áreas
+                directivas, instituciones y grupos grandes, con precios especiales, fechas y
+                contenidos adaptados a sus objetivos.
+              </p>
+            </div>
+            <WhatsAppButton
+              message={
+                "Hola, quiero una propuesta de la Academia de Oratoria para una empresa o grupo.\n\nOrganización: \nNúmero aproximado de participantes: \nObjetivo de comunicación: "
+              }
+            >
+              Solicitar propuesta
             </WhatsAppButton>
           </div>
           <details className="group mt-4 rounded-md border border-border bg-background">
@@ -770,7 +792,7 @@ function Academia() {
               <WhatsAppButton
                 motion
                 message={
-                  "Hola, ya terminé un curso de la academia y quiero solicitar mi inscripción al Entrenamiento Continuo de Oratoria. ¿Podemos confirmar mi primera clase?\n\nCurso que terminé: \nModalidad (Zoom o presencial): \nFormato (personalizado o semipersonalizado): "
+                  "Hola, ya terminé un curso de la academia y quiero solicitar mi inscripción al Entrenamiento Continuo de Oratoria. ¿Podemos confirmar mi primera clase?\n\nCurso que terminé: \nModalidad (Zoom o presencial en Guadalajara): \nFormato (personalizado o semipersonalizado): "
                 }
               >
                 Solicitar inscripción

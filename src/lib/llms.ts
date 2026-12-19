@@ -66,7 +66,7 @@ export function llmsTxt() {
 
 > ${ACADEMY_PHILOSOPHY} ${ACADEMY_MOTTO}
 
-La ${academyName} enseña oratoria, hablar en público y comunicación efectiva con el Método Fernando Zea, que entrena la comunicación junto con el pensamiento crítico: primero se piensa qué decir, se cuestiona y después se comunica con claridad, seguridad y autenticidad. Clases en español, por Zoom desde cualquier país o presenciales.
+La ${academyName} enseña oratoria, hablar en público y comunicación efectiva con el Método Fernando Zea, que entrena la comunicación junto con el pensamiento crítico: primero se piensa qué decir, se cuestiona y después se comunica con claridad, seguridad y autenticidad. Clases en español, por Zoom desde cualquier país o presenciales solo en Guadalajara, Jalisco, México. Para empresas, instituciones y grupos grandes hay programas con precios especiales.
 
 ## El método: ${ACADEMY_MOTTO}
 - Pensar: desarrollar ideas propias, escuchar y dar estructura a lo que quieres expresar.

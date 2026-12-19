@@ -5,6 +5,7 @@
  * Reglas de pago:
  *  - Zoom (autodidacta y mentoría): 2 pagos, antes de la clase 1 y antes de la clase 6.
  *  - Presencial: 3 pagos, antes de las clases 1, 4 y 8.
+ *  - Presencial solo en Guadalajara, Jalisco, México.
  *  - Autodidacta: 20 % menos que el Zoom semipersonalizado, redondeado a $4,390 MXN.
  */
 
@@ -74,8 +75,9 @@ export const COURSE_MODALITIES: CourseModality[] = [
   },
   {
     id: "presencial",
-    title: "Mentoría en vivo — Presencial",
-    summary: "Las 12 clases en vivo y en persona, con práctica guiada y retroalimentación.",
+    title: "Mentoría en vivo — Presencial (Guadalajara)",
+    summary:
+      "Las 12 clases en vivo y en persona en Guadalajara, Jalisco, México, con práctica guiada y retroalimentación.",
     minutes: 75,
     liveClasses: "12 clases en vivo",
     plans: [
@@ -107,7 +109,7 @@ export const ZOOM_GROUP_COURSE_MXN = planTotal(ZOOM_GROUP_PLAN, "mxn");
 /** Entrenamiento Continuo (mensualidad, 4 clases). */
 export const CONTINUOUS_MODALITIES = [
   { title: "Online en vivo — Zoom", type: "online", minutes: 60, mxn: { personalized: 4990, group: 1860 } },
-  { title: "Presencial", type: "inPerson", minutes: 75, mxn: { personalized: 7240, group: 2490 } },
+  { title: "Presencial · Guadalajara", type: "inPerson", minutes: 75, mxn: { personalized: 7240, group: 2490 } },
 ] as const;
 
 export const FORMATS = [
