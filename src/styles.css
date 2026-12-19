@@ -653,3 +653,12 @@
     translate: 3px 0;
   }
 }
+
+/* Subtítulos uniformes en los testimonios de la Academia. */
+[data-testimonial-video]::cue {
+  background: rgb(0 0 0 / 0.72);
+  color: #fff;
+  font-family: inherit;
+  font-size: 0.95rem;
+  line-height: 1.35;
+}

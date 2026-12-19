@@ -580,7 +580,10 @@ function Academia() {
                   <figure className="w-full max-w-xs overflow-hidden rounded-md border border-border bg-background">
                     <video
                       aria-label={item.title}
-                      className="aspect-[9/16] w-full bg-black object-contain"
+                      data-testimonial-video
+                      width={576}
+                      height={1024}
+                      className="aspect-[9/16] w-full bg-black object-cover"
                       controls
                       playsInline
                       preload="none"
@@ -593,7 +596,7 @@ function Academia() {
                           src={item.captions}
                           srcLang="es"
                           label="Español"
-                          default
+                          default={!item.burnedCaptions}
                         />
                       )}
                       <a href={item.video}>Abrir el video</a>
