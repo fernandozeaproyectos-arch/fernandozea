@@ -29,7 +29,7 @@ import { personId, siteUrl, structuredData } from "@/lib/public-seo";
 import { continuousTitle } from "@/lib/continuous-program";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowRight, Check, ChevronDown, LogIn } from "lucide-react";
-import type { ReactNode } from "react";
+import { useEffect, useState, type ReactNode } from "react";
 import { PageShell, SectionLabel } from "@/components/site/PageShell";
 import { WhatsAppButton } from "@/components/site/WhatsAppButton";
 import { CoursePlans } from "@/components/academy/CoursePlans";
@@ -39,6 +39,7 @@ import {
   CarouselItem,
   CarouselNext,
   CarouselPrevious,
+  type CarouselApi,
 } from "@/components/ui/carousel";
 import { Button } from "@/components/ui/button";
 
@@ -189,6 +190,23 @@ function Heading({ id, children }: { id: string; children: ReactNode }) {
 }
 
 function Academia() {
+  const [testimonialApi, setTestimonialApi] = useState<CarouselApi>();
+  const [testimonialRange, setTestimonialRange] = useState("1");
+  useEffect(() => {
+    if (!testimonialApi) return;
+    const update = () => {
+      const shown = testimonialApi.slidesInView();
+      if (!shown.length) return;
+      const first = Math.min(...shown) + 1;
+      const last = Math.max(...shown) + 1;
+      setTestimonialRange(first === last ? `${first}` : `${first}–${last}`);
+    };
+    update();
+    testimonialApi.on("select", update).on("slidesInView", update).on("reInit", update);
+    return () => {
+      testimonialApi.off("select", update).off("slidesInView", update).off("reInit", update);
+    };
+  }, [testimonialApi]);
   return (
     <PageShell palette="academy">
       {/* 1. Portada */}
@@ -562,20 +580,22 @@ function Academia() {
             video incluye subtítulos y su transcripción.
           </p>
           <Carousel
+            setApi={setTestimonialApi}
             aria-label="Testimonios de alumnos"
             aria-roledescription="carrusel"
             opts={{
               align: "start",
+              inViewThreshold: 0.75,
               breakpoints: { "(prefers-reduced-motion: reduce)": { duration: 0 } },
             }}
-            className="mt-8 max-w-5xl"
+            className="mt-8"
           >
             <CarouselContent className="-ml-5">
               {academyTestimonials.map((item) => (
                 <CarouselItem
                   key={item.id}
                   aria-roledescription="testimonio"
-                  className="basis-[85%] pl-5 sm:basis-1/2 lg:basis-1/3"
+                  className="basis-[85%] pl-5 sm:basis-1/2 lg:basis-1/3 xl:basis-1/4"
                 >
                   <figure className="w-full max-w-xs overflow-hidden rounded-md border border-border bg-background">
                     <video
@@ -622,15 +642,20 @@ function Academia() {
                 </CarouselItem>
               ))}
             </CarouselContent>
-            <div className="mt-4 flex gap-2 lg:hidden">
-              <CarouselPrevious
-                aria-label="Testimonio anterior"
-                className="static size-11 translate-y-0"
-              />
-              <CarouselNext
-                aria-label="Testimonio siguiente"
-                className="static size-11 translate-y-0"
-              />
+            <div className="mt-5 flex items-center gap-4">
+              <div className="flex gap-2">
+                <CarouselPrevious
+                  aria-label="Testimonio anterior"
+                  className="static size-11 translate-y-0"
+                />
+                <CarouselNext
+                  aria-label="Testimonio siguiente"
+                  className="static size-11 translate-y-0"
+                />
+              </div>
+              <p aria-live="polite" className="text-sm text-muted-foreground">
+                {testimonialRange} de {academyTestimonials.length} testimonios
+              </p>
             </div>
           </Carousel>
         </div>
