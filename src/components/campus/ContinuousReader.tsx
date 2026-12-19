@@ -9,7 +9,9 @@ import {
   practiceLevels,
   type ContinuousCourse,
 } from "@/lib/continuous-program";
+import { Film, ArrowLeft } from "lucide-react";
 import { GuidedActivity } from "./GuidedActivity";
+import { OratoryLab } from "./OratoryLab";
 
 const legacyKeys = new Map<string, string>();
 const noIndexedReferences = new Set<string>();
@@ -35,6 +37,9 @@ export function ContinuousReader({
   const [selection, setSelection] = useState<{ session: string; slide?: string }>();
   const [locked, setLocked] = useState(false);
   const [index, setIndex] = useState(false);
+  // The Oratory Lab is shared by every course: same catalog, opened from any reader.
+  const [showLab, setShowLab] = useState(false);
+  const [labPending, setLabPending] = useState(false);
   const heading = useRef<HTMLHeadingElement>(null);
   const allSessions = course.cycles.flatMap(({ sessions }) => sessions);
   const active = allSessions.find(({ id }) => id === course.activeSession);
@@ -102,7 +107,31 @@ export function ContinuousReader({
                 </Link>
               </Button>
             )}
-            <Button variant="outline" disabled={locked || saving === "saving"} onClick={onLogout}>
+            <Button
+              variant={showLab ? "outline" : "default"}
+              disabled={locked}
+              aria-pressed={showLab}
+              onClick={() => {
+                if (labPending && !window.confirm("¿Salir del Laboratorio con cambios pendientes?"))
+                  return;
+                setShowLab(!showLab);
+                setIndex(false);
+              }}
+            >
+              {showLab ? <ArrowLeft aria-hidden="true" /> : <Film aria-hidden="true" />}
+              {showLab ? "Volver al entrenamiento" : "Laboratorio de Oratoria"}
+            </Button>
+            <Button
+              variant="outline"
+              disabled={locked || saving === "saving"}
+              onClick={() => {
+                if (
+                  !labPending ||
+                  window.confirm("¿Cerrar sesión con cambios pendientes en el Laboratorio?")
+                )
+                  onLogout();
+              }}
+            >
               Cerrar sesión
             </Button>
             <Button
@@ -110,6 +139,7 @@ export function ContinuousReader({
               disabled={locked}
               aria-controls="continuo-temario"
               aria-expanded={index}
+              hidden={showLab}
               className="lg:hidden"
               onClick={() => setIndex(!index)}
             >
@@ -118,7 +148,8 @@ export function ContinuousReader({
           </div>
         </div>
       </header>
-      <div className="mx-auto grid max-w-7xl lg:grid-cols-[16rem_minmax(0,1fr)]">
+      {showLab && <OratoryLab onPending={setLabPending} />}
+      <div hidden={showLab} className="mx-auto grid max-w-7xl lg:grid-cols-[16rem_minmax(0,1fr)]">
         <nav
           id="continuo-temario"
           aria-label="Temario de entrenamiento continuo"
