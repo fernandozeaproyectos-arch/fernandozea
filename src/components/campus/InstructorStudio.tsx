@@ -11,6 +11,20 @@ import {
 import { rubric, type PracticeAttempt } from "@/lib/campus-practice";
 import { supabase } from "@/integrations/supabase/client";
 
+const lessonsThrough = (last: number) => Array.from({ length: last }, (_, index) => index + 1);
+
+/**
+ * Atajos según el pago cubierto. Por Zoom (autodidacta y mentoría) hay 2 pagos: el primero abre
+ * las clases 1 a 5 y el segundo, antes de la clase 6, abre el curso completo. En presencial hay
+ * 3 pagos, antes de las clases 1, 4 y 8.
+ */
+const PAYMENT_PRESETS = [
+  { label: "Zoom · 1.er pago (clases 1–5)", through: 5, hint: "Autodidacta o mentoría por Zoom" },
+  { label: "Presencial · 1.er pago (1–3)", through: 3, hint: "Presencial en Guadalajara" },
+  { label: "Presencial · 2.º pago (1–7)", through: 7, hint: "Presencial en Guadalajara" },
+  { label: "Curso completo (1–12)", through: 12, hint: "Último pago cubierto o pago total" },
+];
+
 export function ClassAccess({ student }: { student: string }) {
   const [grants, setGrants] = useState<number[]>();
   const [busy, setBusy] = useState(false);
@@ -49,6 +63,10 @@ export function ClassAccess({ student }: { student: string }) {
         <>
           <fieldset disabled={busy}>
             <legend className="mb-2 text-sm font-medium">Clases habilitadas</legend>
+            <p className="mb-2 text-xs text-muted-foreground">
+              Habilita las clases conforme se cubre cada pago. Los anexos se abren con el curso
+              completo; la introducción siempre está disponible.
+            </p>
             <div className="flex flex-wrap gap-2">
               {Array.from({ length: 12 }, (_, index) => index + 1).map((number) => (
                 <label
@@ -72,14 +90,18 @@ export function ClassAccess({ student }: { student: string }) {
             </div>
           </fieldset>
           <div className="flex flex-wrap gap-2">
-            <Button
-              size="sm"
-              variant="outline"
-              disabled={busy}
-              onClick={() => setGrants(Array.from({ length: 12 }, (_, index) => index + 1))}
-            >
-              Seleccionar curso completo
-            </Button>
+            {PAYMENT_PRESETS.map((preset) => (
+              <Button
+                key={preset.label}
+                size="sm"
+                variant="outline"
+                disabled={busy}
+                title={preset.hint}
+                onClick={() => setGrants(lessonsThrough(preset.through))}
+              >
+                {preset.label}
+              </Button>
+            ))}
             <Button size="sm" disabled={busy} onClick={() => void save()}>
               Guardar acceso
             </Button>
