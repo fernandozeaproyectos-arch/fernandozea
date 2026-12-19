@@ -4,12 +4,14 @@ import { PageShell, SectionLabel } from "@/components/site/PageShell";
 import { WhatsAppButton } from "@/components/site/WhatsAppButton";
 import { Button } from "@/components/ui/button";
 import {
+  academyApproaches,
   academyCoursePath,
-  academyCourses,
   academyCourseSchema,
   academyImage,
   academyName,
+  academyOffers,
   getAcademyCourse,
+  HABLA_CON_IMPACTO,
 } from "@/lib/academy-courses";
 import {
   ACADEMY_MODALITIES,
@@ -23,7 +25,7 @@ export const Route = createFileRoute("/academia_/$curso")({
   loader: ({ params }) => {
     const course = getAcademyCourse(params.curso);
     if (!course) throw notFound();
-    return course;
+    return { ...course, parent: course.course ? getAcademyCourse(course.course) : undefined };
   },
   head: ({ loaderData: course }) => {
     if (!course) return { meta: [{ name: "robots", content: "noindex" }] };
@@ -39,7 +41,20 @@ export const Route = createFileRoute("/academia_/$curso")({
         { name: "twitter:image", content: academyImage },
       ],
       scripts: [
-        structuredData(academyCourseSchema(course)),
+        // Approach pages describe the course they lead to instead of declaring a separate course.
+        structuredData(
+          course.parent
+            ? {
+                "@type": "WebPage",
+                "@id": `${siteUrl}${path}#pagina`,
+                url: siteUrl + path,
+                name: course.title,
+                description: course.description,
+                inLanguage: "es",
+                mainEntity: academyCourseSchema(course.parent),
+              }
+            : academyCourseSchema(course),
+        ),
         structuredData({
           "@type": "BreadcrumbList",
           itemListElement: [
@@ -50,7 +65,22 @@ export const Route = createFileRoute("/academia_/$curso")({
               name: "Academia de Oratoria",
               item: siteUrl + "/academia",
             },
-            { "@type": "ListItem", position: 3, name: course.label, item: siteUrl + path },
+            ...(course.parent
+              ? [
+                  {
+                    "@type": "ListItem",
+                    position: 3,
+                    name: course.parent.label,
+                    item: siteUrl + academyCoursePath(course.parent.slug),
+                  },
+                ]
+              : []),
+            {
+              "@type": "ListItem",
+              position: course.parent ? 4 : 3,
+              name: course.label,
+              item: siteUrl + path,
+            },
           ],
         }),
       ],
@@ -86,6 +116,18 @@ function AcademyCoursePage() {
               Academia de Oratoria
             </Link>
             <span aria-hidden="true">/</span>
+            {course.parent && (
+              <>
+                <Link
+                  to="/academia/$curso"
+                  params={{ curso: course.parent.slug }}
+                  className="hover:text-gold"
+                >
+                  {course.parent.label}
+                </Link>
+                <span aria-hidden="true">/</span>
+              </>
+            )}
             <span aria-current="page" className="text-foreground">
               {course.label}
             </span>
@@ -105,6 +147,20 @@ function AcademyCoursePage() {
               Por persona en Zoom semipersonalizado ·{" "}
               {continuous ? "4 clases por mensualidad" : "12 clases"}
             </p>
+            {course.parent && (
+              <p className="mt-5 max-w-2xl rounded-md border border-gold/40 p-4 text-sm leading-relaxed">
+                Este enfoque forma parte de{" "}
+                <Link
+                  to="/academia/$curso"
+                  params={{ curso: course.parent.slug }}
+                  className="font-medium text-gold underline underline-offset-4"
+                >
+                  {course.parent.label}
+                </Link>
+                , el curso de oratoria y comunicación de la academia. Las clases y el método son los
+                mismos; la práctica se adapta a tus objetivos.
+              </p>
+            )}
             <Button asChild className="mt-7 min-h-11">
               <a data-motion-border data-motion-sweep href="#modalidades">
                 Ver modalidades y precios
@@ -136,6 +192,28 @@ function AcademyCoursePage() {
           <p className="mt-7 max-w-3xl border-l-2 border-gold pl-4 leading-relaxed text-foreground">
             {course.goal}
           </p>
+          {course.slug === HABLA_CON_IMPACTO && (
+            <div className="mt-10">
+              <h2 className="font-display text-2xl">Enfoques del curso</h2>
+              <p className="mt-2 max-w-3xl leading-relaxed text-muted-foreground">
+                Un mismo curso, con la práctica adaptada a lo que necesitas comunicar.
+              </p>
+              <ul className="mt-4 grid gap-x-6 gap-y-2 sm:grid-cols-3">
+                {academyApproaches.map(({ slug, label }) => (
+                  <li key={slug}>
+                    <Link
+                      to="/academia/$curso"
+                      params={{ curso: slug }}
+                      className="inline-flex min-h-11 items-center gap-2 text-gold hover:underline"
+                    >
+                      {label}
+                      <ArrowRight aria-hidden="true" className="size-4 shrink-0" />
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          )}
         </div>
       </section>
 
@@ -207,7 +285,7 @@ function AcademyCoursePage() {
           >
             <WhatsAppButton
               motion
-              message={`Hola, me interesa ${course.title}.\n\nModalidad (Zoom o presencial): \nFormato (personalizado o semipersonalizado): `}
+              message={`Hola, me interesa ${course.parent ? `${course.parent.label} (enfoque ${course.label})` : course.title}.\n\nModalidad (Zoom o presencial): \nFormato (personalizado o semipersonalizado): `}
             >
               Solicitar inscripción por WhatsApp
             </WhatsAppButton>
@@ -228,7 +306,7 @@ function AcademyCoursePage() {
             Explora otros cursos
           </h2>
           <ul className="mt-5 grid gap-x-6 gap-y-2 sm:grid-cols-2">
-            {academyCourses
+            {academyOffers
               .filter(({ slug }) => slug !== course.slug)
               .map(({ slug, label }) => (
                 <li key={slug}>

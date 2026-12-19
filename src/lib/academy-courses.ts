@@ -14,13 +14,54 @@ type AcademyCourse = {
   goal: string;
   topics: { title: string; detail: string }[];
   continuous?: boolean;
+  /** course: a real course. approach: a commercial entry page that leads to a course. program: a separate offer. */
+  kind: "course" | "approach" | "program";
+  /** For approach pages: the course they belong to. */
+  course?: string;
 };
 
+export const HABLA_CON_IMPACTO = "habla-con-impacto";
+
+// Every slug that was ever published stays here, so indexed URLs keep working.
 export const academyCourses = [
   {
+    slug: HABLA_CON_IMPACTO,
+    kind: "course",
+    label: "Habla con Impacto",
+    title: "Habla con Impacto: curso de oratoria y comunicación",
+    description:
+      "Curso de oratoria y hablar en público del Método Fernando Zea para cualquier persona: confianza, mensaje, historias, estructura, voz, lenguaje corporal, persuasión, improvisación y comunicación en cámara y medios. 12 clases en vivo por Zoom o presencial.",
+    audience:
+      "Cualquier persona que quiera perder el miedo a hablar en público y comunicarse con seguridad en su trabajo, sus estudios, su negocio o su vida cotidiana.",
+    goal: "Graba un diagnóstico al inicio, entrena una habilidad por clase y presenta un discurso final que puedas comparar con tu punto de partida.",
+    topics: [
+      {
+        title: "Confianza y manejo de nervios",
+        detail:
+          "Convierte la activación en energía con respiración, una primera frase preparada y exposición gradual.",
+      },
+      {
+        title: "Mensaje, historias y estructura",
+        detail:
+          "Formula una idea central, sostenla con evidencia verificable y ordénala con apertura, desarrollo y cierre.",
+      },
+      {
+        title: "Voz, cuerpo y pausas",
+        detail:
+          "Ajusta ritmo, volumen, mirada y gestos, y cambia las muletillas por pausas con intención.",
+      },
+      {
+        title: "Persuasión, improvisación y medios",
+        detail:
+          "Responde preguntas difíciles, habla sin preparación y comunica en cámara, videollamadas y entrevistas.",
+      },
+    ],
+  },
+  {
     slug: "certamen-de-belleza",
-    label: "Certamen de Belleza",
-    title: "Oratoria para Certámenes de Belleza",
+    kind: "course",
+    label: "Curso Especializado en Certámenes de Belleza",
+    title: "Curso Especializado en Certámenes de Belleza",
     description:
       "Prepara tus entrevistas con el jurado, la pregunta final y tu presencia en el escenario. Curso de 12 clases en vivo por Zoom o presencial.",
     audience:
@@ -51,8 +92,10 @@ export const academyCourses = [
   },
   {
     slug: "negocios-y-liderazgo",
+    kind: "approach",
+    course: HABLA_CON_IMPACTO,
     label: "Negocios y Liderazgo",
-    title: "Oratoria para Negocios y Liderazgo",
+    title: "Oratoria para Negocios y Liderazgo · Habla con Impacto",
     description:
       "Entrena presentaciones ejecutivas, negociación y comunicación con equipos en 12 clases en vivo por Zoom o presencial.",
     audience:
@@ -83,8 +126,10 @@ export const academyCourses = [
   },
   {
     slug: "comunicacion-publica",
+    kind: "approach",
+    course: HABLA_CON_IMPACTO,
     label: "Comunicación Pública",
-    title: "Oratoria para Comunicación Pública",
+    title: "Oratoria para Comunicación Pública · Habla con Impacto",
     description:
       "Practica discursos, entrevistas, debate y vocería con argumentos verificables en 12 clases en vivo por Zoom o presencial.",
     audience:
@@ -115,8 +160,10 @@ export const academyCourses = [
   },
   {
     slug: "desarrollo-personal",
+    kind: "approach",
+    course: HABLA_CON_IMPACTO,
     label: "Desarrollo Personal",
-    title: "Oratoria para Desarrollo Personal",
+    title: "Oratoria para Desarrollo Personal · Habla con Impacto",
     description:
       "Gana práctica para expresar tus ideas en conversaciones, entrevistas laborales y presentaciones cotidianas. Doce clases en vivo.",
     audience:
@@ -146,6 +193,7 @@ export const academyCourses = [
   },
   {
     slug: "entrenamiento-continuo",
+    kind: "program",
     label: "Entrenamiento Continuo de Oratoria",
     title: continuousTitle,
     description:
@@ -177,6 +225,10 @@ export const academyCourses = [
     ],
   },
 ] satisfies AcademyCourse[];
+
+/** Offers shown as such: the real courses and separate programs (not approach pages). */
+export const academyOffers = academyCourses.filter(({ kind }) => kind !== "approach");
+export const academyApproaches = academyCourses.filter(({ kind }) => kind === "approach");
 
 export function getAcademyCourse(slug: string) {
   return academyCourses.find((course) => course.slug === slug);

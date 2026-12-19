@@ -1,4 +1,4 @@
-import { academyCourses } from "@/lib/academy-courses";
+import { academyOffers } from "@/lib/academy-courses";
 import { Mail } from "lucide-react";
 import { Link } from "@tanstack/react-router";
 import { WhatsAppIcon } from "./WhatsAppIcon";
@@ -76,7 +76,7 @@ export function Footer() {
               </Link>
             </h2>
             <ul className="mt-1 text-sm text-muted-foreground">
-              {academyCourses.map(({ slug, label }) => (
+              {academyOffers.map(({ slug, label }) => (
                 <li key={slug}>
                   <Link to="/academia/$curso" params={{ curso: slug }} className={footerLink}>
                     {label}

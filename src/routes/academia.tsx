@@ -1,4 +1,4 @@
-import { academyCourses, academyCourseSchema } from "@/lib/academy-courses";
+import { academyCourseSchema, academyOffers } from "@/lib/academy-courses";
 import {
   ACADEMY_MODALITIES,
   FORMATS,
@@ -56,7 +56,7 @@ export const Route = createFileRoute("/academia")({
         "@type": "ItemList",
         "@id": `${ACADEMY_URL}#cursos`,
         name: "Cursos de la Academia de Oratoria Fernando Zea",
-        itemListElement: academyCourses.map((course, index) => ({
+        itemListElement: academyOffers.map((course, index) => ({
           "@type": "ListItem",
           position: index + 1,
           item: academyCourseSchema(course),
