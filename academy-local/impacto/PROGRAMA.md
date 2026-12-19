@@ -44,7 +44,11 @@ Al terminar, la persona podrá:
 
 ---
 
-## 3. Formato de cada lección (heredado del método de certámenes, ampliado)
+## 3. Estilo y formato de cada lección
+
+**Estilo:** trato de *tú*. Ejemplos genéricos, de impacto y con un mensaje verdadero (sin anécdotas personales inventadas ni datos sin fuente).
+
+### Formato (heredado del método de certámenes, ampliado)
 
 Cada lección se presenta como pantallas tipo presentación (como el campus actual):
 
@@ -160,7 +164,7 @@ con retroalimentación (salas pequeñas y frente al grupo) · 10 min de cierre y
 - Analiza **duración, palabras por minuto, muletillas, pausas, claridad del mensaje central,
   apertura/desarrollo/cierre**, y entrega **3 fortalezas y 2 mejoras concretas**.
 - El audio se procesa y **no se almacena**; solo se guarda el reporte en la cuenta de la persona.
-- Límite mensual de análisis por persona (A menor, B mayor) para controlar el costo.
+- Límite mensual de análisis por persona: **A: por confirmar (7 u 8) · B: 20**.
 - Proveedor: Lovable AI (modelos Gemini con comprensión de audio).
 - La IA no sustituye al mentor: en B, Fernando revisa los retos integradores.
 
