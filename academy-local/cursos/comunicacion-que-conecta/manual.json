@@ -1,0 +1,3702 @@
+{
+ "title": "Comunicación que Conecta",
+ "slug": "comunicacion-que-conecta",
+ "units": [
+  {
+   "id": "clase-01",
+   "kind": "session",
+   "title": "CLASE 01 · Mi mapa de comunicación",
+   "sessionNumber": 1,
+   "liveForAll": true,
+   "blocks": [
+    {
+     "kind": "heading",
+     "text": "Reflexión para pensar y subrayar"
+    },
+    {
+     "kind": "paragraph",
+     "text": "“No puedes mejorar la conversación que no te atreves a mirar.”"
+    },
+    {
+     "kind": "heading",
+     "text": "Lo que vas a lograr"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Explicar con tus palabras cómo se aplica el método Pensar. Cuestionar. Comunicar. a tus conversaciones de todos los días."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Calificar tus 8 competencias de comunicación en tu mapa personal y elegir las dos que vas a entrenar primero."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Grabar un diagnóstico de 2 minutos y escribir tres metas en términos que cualquier persona pueda observar."
+    },
+    {
+     "kind": "heading",
+     "text": "La idea clave"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Este curso no trata de hablar frente a un auditorio, sino de lo que pasa entre dos personas: cuando pides algo en el trabajo, cuando tu familia no entiende lo que quisiste decir o cuando callas para evitar un conflicto. Ahí se construyen o se rompen la confianza y la reputación."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El método de la academia tiene tres etapas y las vas a usar en cada clase:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Pensar. Antes de una conversación importante te preguntas qué necesitas tú, qué necesita la otra persona y qué resultado sería bueno para ambos."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Cuestionar. Revisas la historia que te estás contando. ¿Lo que crees que la otra persona piensa es un hecho o una suposición? ¿Tu juicio sobre ti mismo es justo o exagerado? Cuestionar te protege de reaccionar en automático."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Comunicar. Dices lo que quieres decir con claridad, respeto y firmeza, y compruebas que se entendió."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Para entrenar necesitas un punto de partida honesto. Por eso hoy dibujas tu mapa de comunicación: ocho competencias que vas a calificar del 1 al 10 y que volverás a calificar en la clase 12 para comparar."
+    },
+    {
+     "kind": "paragraph",
+     "text": "1. Claridad: la otra persona entiende lo que pides o explicas a la primera."
+    },
+    {
+     "kind": "paragraph",
+     "text": "2. Escucha: comprendes antes de responder y la otra persona se siente entendida."
+    },
+    {
+     "kind": "paragraph",
+     "text": "3. Asertividad: dices lo que piensas y necesitas sin atacar ni someterte."
+    },
+    {
+     "kind": "paragraph",
+     "text": "4. Empatía: reconoces lo que siente y necesita la otra persona, aunque no estés de acuerdo."
+    },
+    {
+     "kind": "paragraph",
+     "text": "5. Manejo emocional: identificas tus emociones y decides qué hacer con ellas antes de hablar."
+    },
+    {
+     "kind": "paragraph",
+     "text": "6. Lenguaje no verbal: tu voz, tu rostro y tu cuerpo dicen lo mismo que tus palabras."
+    },
+    {
+     "kind": "paragraph",
+     "text": "7. Conversaciones difíciles: abordas los temas incómodos en lugar de postergarlos o explotar."
+    },
+    {
+     "kind": "paragraph",
+     "text": "8. Presencia y reputación: la forma en que te perciben coincide con la persona que eres y quieres ser."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Un 4 no te define; solo te dice dónde empezar."
+    },
+    {
+     "kind": "heading",
+     "text": "Lo que dice la evidencia"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Nuestra autopercepción es un mal termómetro. Kruger y Dunning (1999) mostraron que las personas con menor desempeño en una habilidad tienden a sobreestimarlo, precisamente porque les faltan los criterios para notar sus errores. Por eso tu mapa no se queda en una impresión: lo contrastas con tu grabación y, en la sesión en vivo, con la mirada de otras personas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La mejora tampoco llega solo por repetir. Ericsson, Krampe y Tesch-Römer (1993) describieron la práctica deliberada: ejercicios diseñados para un aspecto concreto, con retroalimentación inmediata y repetición enfocada. Hablar mucho no te hace mejor comunicador; practicar con intención, sí."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Sobre las metas, la investigación de Locke y Latham (2002) concluye que las metas específicas y desafiantes producen mejor desempeño que la instrucción genérica de “hacer lo mejor posible”. “Quiero comunicarme mejor” no se puede medir. “En las juntas semanales voy a resumir lo que entendí antes de dar mi opinión” sí."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Mito desmentido: quizá te dijeron que eres “visual”, “auditivo” o “kinestésico” y que debes aprender solo de esa forma. Pashler y sus colegas (2008) revisaron la evidencia y no encontraron respaldo para adaptar la enseñanza a esos supuestos estilos. En este curso vas a leer, ver, escuchar, hablar y grabarte, porque las habilidades de comunicación se aprenden haciéndolas."
+    },
+    {
+     "kind": "heading",
+     "text": "Ejemplo"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Piensa en una persona que se describe como “muy clara” al hablar. En su diagnóstico grabado cuenta que quiere comunicarse mejor con su equipo, porque “no hacen lo que les pide”. Al ver la grabación nota algo que no esperaba: en dos minutos nunca dijo qué les pide exactamente, usó tres veces “ya sabes” y habló del equipo como si el problema fuera solo de ellos."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La grabación le mostró la distancia entre cómo se ve y cómo se escucha. Su meta cambió de “que mi equipo me haga caso” a “cuando asigne una tarea, diré qué, quién y para cuándo, y pediré que me la repitan”. Esa es la diferencia entre un deseo y una meta entrenable."
+    },
+    {
+     "kind": "heading",
+     "text": "Entrenamiento"
+    },
+    {
+     "kind": "paragraph",
+     "text": "1. Mapa de comunicación (10 min). Califica del 1 al 10 cada una de las 8 competencias. Junto a cada número escribe una situación real que justifique la calificación. Si no encuentras ejemplo, tu número probablemente es una impresión."
+    },
+    {
+     "kind": "paragraph",
+     "text": "2. Elige tus dos focos (3 min). Marca la competencia más baja y la que más impacto tendría en tu vida si mejorara. A veces coinciden; si no, entrénalas ambas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "3. Prepara tu diagnóstico (5 min). Anota cuatro ideas, no un guion: quién eres; una relación concreta en la que quieres comunicarte mejor (trabajo, familia, pareja, clientes) y por qué; una fortaleza que ya tienes al comunicarte; una mejora que quieres lograr."
+    },
+    {
+     "kind": "paragraph",
+     "text": "4. Graba tu diagnóstico (2 min con cronómetro). De frente a la cámara, a la altura de tus ojos, con luz de frente. No repitas la toma: la primera es la que más dice de tu punto de partida."
+    },
+    {
+     "kind": "paragraph",
+     "text": "5. Observa con tres miradas (10 min). Mira la grabación tres veces: una sin sonido (¿qué dice tu cuerpo?), una solo escuchando (¿tu voz es congruente con lo que dices?) y una completa (¿se entiende qué quieres lograr?). Anota lo que observas, no lo que sientes sobre ti."
+    },
+    {
+     "kind": "paragraph",
+     "text": "6. Analízala con el Coach Interactivo. Sube tu grabación para recibir un análisis de ritmo, pausas, muletillas y claridad."
+    },
+    {
+     "kind": "paragraph",
+     "text": "7. Escribe tres metas observables (5 min). Usa la fórmula: en tal situación, voy a hacer tal conducta, y lo sabré porque… Guarda tu mapa y tu video: los volverás a ver en la clase 12."
+    },
+    {
+     "kind": "heading",
+     "text": "Mi práctica"
+    },
+    {
+     "kind": "prompt",
+     "text": "¿Cuál es la relación en la que hoy más te importa comunicarte mejor y qué pasa en ella que quieres cambiar?"
+    },
+    {
+     "kind": "prompt",
+     "text": "En tu mapa, ¿qué competencia calificaste más alta y qué situación real lo demuestra?"
+    },
+    {
+     "kind": "prompt",
+     "text": "Al ver tu grabación sin sonido, ¿qué notaste en tu cuerpo que no habías notado antes?"
+    },
+    {
+     "kind": "prompt",
+     "text": "Escribe tus tres metas con la fórmula: en tal situación, voy a hacer tal conducta, y lo sabré porque…"
+    },
+    {
+     "kind": "heading",
+     "text": "Comprueba lo aprendido"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Una persona se califica con 9 en escucha, pero no recuerda ninguna conversación en la que alguien le haya dicho que se sintió comprendido. ¿Qué le conviene hacer?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) Mantener el 9, porque nadie conoce su forma de escuchar mejor que ella."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) Buscar evidencia concreta, contrastar con su grabación y ajustar la calificación si hace falta."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) Bajar todas sus calificaciones para no parecer presumida."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: b) La autopercepción falla con frecuencia (Kruger y Dunning, 1999). El mapa sirve si cada número se apoya en situaciones reales, no en impresiones ni en falsa modestia."
+    },
+    {
+     "kind": "paragraph",
+     "text": "¿Cuál de estas metas está escrita en términos observables?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) “Quiero ser más empático con mi familia.”"
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) “Voy a comunicarme mejor en general.”"
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) “En las comidas de los domingos voy a preguntar ‘¿cómo te fue?’ y escuchar sin mirar el celular hasta que la otra persona termine.”"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: c) Dice cuándo, qué conducta y cómo se comprueba. Las metas específicas orientan mejor el desempeño que las generales (Locke y Latham, 2002)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Antes de pedir un aumento, alguien piensa: “Mi jefe seguro va a decir que no, nunca valora mi trabajo”. ¿Qué etapa del método le ayuda más en ese momento?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) Cuestionar: revisar si esa idea es un hecho o una suposición."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) Comunicar: decirlo rápido para quitárselo de encima."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) Ninguna: es mejor no pedir nada si ya sabe la respuesta."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: a) “Seguro dirá que no” es una predicción, no un hecho. Cuestionar la historia permite preparar la conversación en lugar de evitarla."
+    },
+    {
+     "kind": "heading",
+     "text": "Mi fortaleza de hoy y mi siguiente mejora"
+    },
+    {
+     "kind": "prompt",
+     "text": "Mi fortaleza de hoy fue…"
+    },
+    {
+     "kind": "prompt",
+     "text": "Mi siguiente mejora será…"
+    },
+    {
+     "kind": "heading",
+     "text": "Para la sesión en vivo"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Esta sesión es en vivo para las dos modalidades: si estudias en autodidacta, te unes al grupo junto con quienes llevan la mentoría. La guía Fernando Zea o un instructor del método, por Zoom (60 min) o de forma presencial en Guadalajara (75 min)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Qué preparar: tu mapa de comunicación calificado, tu video de diagnóstico y tus tres metas escritas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Cómo se trabaja: en el inicio, el instructor presenta el método Pensar. Cuestionar. Comunicar., la rúbrica de conversación del curso y cómo usar el campus y el Coach Interactivo. Después, cada persona presenta en un minuto parte de su diagnóstico: la relación que quiere mejorar y su meta principal. El instructor y el grupo devuelven una observación concreta y una pregunta que ayude a afinar la meta. En la versión presencial se suma un breve ejercicio en parejas. Al cierre te llevas tu meta ajustada y la tarea de la clase 2."
+    }
+   ],
+   "quiz": [
+    {
+     "question": "Una persona se califica con 9 en escucha, pero no recuerda ninguna conversación en la que alguien le haya dicho que se sintió comprendido. ¿Qué le conviene hacer?",
+     "options": [
+      "Mantener el 9, porque nadie conoce su forma de escuchar mejor que ella.",
+      "Buscar evidencia concreta, contrastar con su grabación y ajustar la calificación si hace falta.",
+      "Bajar todas sus calificaciones para no parecer presumida."
+     ],
+     "answer": "b",
+     "explanation": "La autopercepción falla con frecuencia (Kruger y Dunning, 1999). El mapa sirve si cada número se apoya en situaciones reales, no en impresiones ni en falsa modestia."
+    },
+    {
+     "question": "¿Cuál de estas metas está escrita en términos observables?",
+     "options": [
+      "“Quiero ser más empático con mi familia.”",
+      "“Voy a comunicarme mejor en general.”",
+      "“En las comidas de los domingos voy a preguntar ‘¿cómo te fue?’ y escuchar sin mirar el celular hasta que la otra persona termine.”"
+     ],
+     "answer": "c",
+     "explanation": "Dice cuándo, qué conducta y cómo se comprueba. Las metas específicas orientan mejor el desempeño que las generales (Locke y Latham, 2002)."
+    },
+    {
+     "question": "Antes de pedir un aumento, alguien piensa: “Mi jefe seguro va a decir que no, nunca valora mi trabajo”. ¿Qué etapa del método le ayuda más en ese momento?",
+     "options": [
+      "Cuestionar: revisar si esa idea es un hecho o una suposición.",
+      "Comunicar: decirlo rápido para quitárselo de encima.",
+      "Ninguna: es mejor no pedir nada si ya sabe la respuesta."
+     ],
+     "answer": "a",
+     "explanation": "“Seguro dirá que no” es una predicción, no un hecho. Cuestionar la historia permite preparar la conversación en lugar de evitarla."
+    }
+   ]
+  },
+  {
+   "id": "clase-02",
+   "kind": "session",
+   "title": "CLASE 02 · Cómo nos comunicamos hoy",
+   "sessionNumber": 2,
+   "liveForAll": false,
+   "blocks": [
+    {
+     "kind": "heading",
+     "text": "Reflexión para pensar y subrayar"
+    },
+    {
+     "kind": "paragraph",
+     "text": "“Que lo hayas enviado no significa que lo hayan recibido.”"
+    },
+    {
+     "kind": "heading",
+     "text": "Lo que vas a lograr"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Identificar en una conversación real quién emite, qué mensaje, por qué canal, qué ruido interfiere y qué efecto produjo."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Elegir el canal adecuado para cada tipo de mensaje y justificar cuándo conviene llamar, escribir o hablar en persona."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Auditar una semana de tus conversaciones y detectar un hábito que te cuesta claridad o relaciones."
+    },
+    {
+     "kind": "heading",
+     "text": "La idea clave"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Solemos pensar que comunicar es decir algo. En realidad, comunicar es lograr que algo llegue y produzca un efecto. Entre lo que quieres decir y lo que la otra persona entiende hay un camino lleno de obstáculos, y conocerlo te ayuda a prevenir malentendidos."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Tres modelos clásicos explican ese camino de forma sencilla:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "El canal y el ruido. Claude Shannon y Warren Weaver (1949) describieron la comunicación como un mensaje que sale de una fuente, viaja por un canal y llega a un receptor. En el camino aparece el ruido: todo lo que distorsiona el mensaje. Ellos pensaban en señales telefónicas, pero la idea se aplica a las personas. Hay ruido físico (una llamada con mala señal), ruido psicológico (alguien preocupado que no te está escuchando) y ruido semántico (una palabra que para ti significa una cosa y para otra persona, otra)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Las cinco preguntas. Harold Lasswell (1948) propuso analizar cualquier acto de comunicación con una secuencia: ¿quién dice qué, a quién, por qué canal y con qué efecto? Es una lista de verificación muy útil antes de enviar un mensaje importante. La última pregunta es la que solemos olvidar: ¿qué quiero que pase después?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "El campo de experiencia. Wilbur Schramm (1954) agregó algo decisivo: cada persona interpreta desde su propio campo de experiencia, es decir, su historia, su cultura, su vocabulario y sus emociones. Solo nos entendemos en la zona donde esos campos se tocan. Cuando hablas con alguien de otra generación, otra profesión u otra región, esa zona es más pequeña y necesitas explicar más."
+    },
+    {
+     "kind": "paragraph",
+     "text": "A los tres modelos les falta una pieza que hoy es central: la retroalimentación. La comunicación no va en una sola dirección; la respuesta del otro, verbal o no, te dice si el mensaje llegó. Una persona que comunica bien busca esa respuesta en lugar de suponerla."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Hoy, además, competimos por la atención. Notificaciones, mensajes y correos interrumpen cada conversación. Por eso elegir el canal ya no es un detalle técnico: es una decisión de respeto y de eficacia."
+    },
+    {
+     "kind": "heading",
+     "text": "Lo que dice la evidencia"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Gloria Mark, Daniela Gudith y Ulrich Klocke (2008) estudiaron qué pasa cuando una tarea se interrumpe. Las personas interrumpidas terminaban su trabajo en un tiempo similar, pero lo compensaban trabajando más rápido, y reportaban más estrés, frustración, presión de tiempo y esfuerzo. La interrupción no siempre se nota en el resultado; se paga en desgaste. Llevado a la comunicación: si respondes mensajes mientras alguien te habla, quizá no pierdas el hilo por completo, pero sí calidad y paciencia."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Sobre los canales, Justin Kruger, Nicholas Epley y sus colegas (2005) mostraron que sobreestimamos nuestra capacidad de transmitir el tono por correo electrónico: quienes escribían mensajes con sarcasmo o con seriedad creían que el lector distinguiría el tono con mucha más frecuencia de la que realmente lo hacía. La causa es el egocentrismo: quien escribe “escucha” en su cabeza el tono con el que lo pensó y olvida que el lector solo tiene el texto, que interpreta a su manera."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Richard Daft y Robert Lengel (1986) propusieron que los canales difieren en riqueza: la conversación cara a cara transmite palabras, voz, gestos y retroalimentación inmediata; un mensaje escrito transmite mucho menos. Los mensajes ambiguos o emocionalmente cargados necesitan canales más ricos."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Mito desmentido: circula el dato de que nuestra capacidad de atención ya es menor que la de un pez dorado, de apenas unos segundos. No existe un estudio verificable que lo respalde. La atención depende de la tarea, el interés y el entorno. El reto no es que “ya no podamos” concentrarnos, sino que vivimos rodeados de interrupciones que sí podemos administrar."
+    },
+    {
+     "kind": "heading",
+     "text": "Ejemplo"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Una persona manda por chat a su compañero: “Necesito hablar contigo sobre el reporte”. Lo envía un viernes a las seis de la tarde y se desconecta. El compañero pasa el fin de semana imaginando que hizo algo mal. El lunes descubre que solo se trataba de agregar una gráfica."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Analízalo con Lasswell: quién (un colega), qué (un mensaje ambiguo), a quién (alguien que interpreta desde su preocupación), canal (texto, sin tono ni contexto), efecto (ansiedad innecesaria). Una sola línea más lo resolvía: “Nada grave: el lunes te pido agregar una gráfica al reporte. ¿Tienes diez minutos a las once?”."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Una guía práctica para elegir canal:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Escribe cuando el mensaje es informativo, tiene datos que deben quedar registrados o la otra persona necesita tiempo para pensar."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Llama o habla en persona cuando hay emociones, desacuerdo, una mala noticia o el tema ya generó dos o tres mensajes de ida y vuelta sin resolverse."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Combina cuando conviene: habla primero y luego confirma por escrito los acuerdos."
+    },
+    {
+     "kind": "heading",
+     "text": "Entrenamiento"
+    },
+    {
+     "kind": "paragraph",
+     "text": "1. Auditoría de una semana (10 min diarios durante 7 días). Cada noche anota tres conversaciones relevantes del día. Para cada una registra: con quién, por qué canal, qué querías lograr, qué ruido apareció y qué efecto tuvo. Usa las cinco preguntas de Lasswell."
+    },
+    {
+     "kind": "paragraph",
+     "text": "2. Detecta patrones (10 min al final de la semana). Responde: ¿qué canal usas para evitar conversaciones incómodas? ¿En qué conversaciones estuviste con el celular en la mano? ¿Qué malentendido pudo prevenirse con otro canal?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "3. Reescribe un mensaje (5 min). Elige un mensaje que hayas enviado y que generó confusión. Reescríbelo con contexto, petición y tono explícitos."
+    },
+    {
+     "kind": "paragraph",
+     "text": "4. Graba un mensaje de voz de 1 minuto (cronómetro). Transmite el mismo contenido hablado, como si lo dejaras en un audio. Escúchalo: ¿el tono ayuda o confunde? Si quieres un análisis de claridad y ritmo, súbelo al Coach Interactivo."
+    },
+    {
+     "kind": "paragraph",
+     "text": "5. Diseña una regla personal (3 min). Por ejemplo: “Si un tema lleva tres mensajes sin resolverse, propongo una llamada”. Escríbela y aplícala durante la semana siguiente."
+    },
+    {
+     "kind": "heading",
+     "text": "Mi práctica"
+    },
+    {
+     "kind": "prompt",
+     "text": "En tu auditoría, ¿qué tipo de ruido apareció con más frecuencia: físico, psicológico o semántico? Da un ejemplo."
+    },
+    {
+     "kind": "prompt",
+     "text": "¿Con qué persona tu campo de experiencia es más distinto y qué necesitas explicar más cuando hablas con ella?"
+    },
+    {
+     "kind": "prompt",
+     "text": "¿Qué conversación has estado manejando por escrito que en realidad debería ser en persona o por llamada?"
+    },
+    {
+     "kind": "prompt",
+     "text": "¿Cuál será tu regla personal para elegir canal y cómo sabrás si la cumpliste?"
+    },
+    {
+     "kind": "heading",
+     "text": "Comprueba lo aprendido"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Tienes que decirle a un cliente que su pedido llegará con una semana de retraso y sabes que está molesto por un problema anterior. ¿Qué canal conviene más?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) Un correo breve, para que quede registro y no haya discusión."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) Una llamada para explicar y escuchar, seguida de un correo que confirme lo acordado."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) Un mensaje de chat con un emoji para suavizar la noticia."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: b) Es un mensaje con carga emocional; necesita un canal rico, con voz y respuesta inmediata (Daft y Lengel, 1986). El correo posterior aporta el registro."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Escribes en el grupo de trabajo “Excelente idea, como siempre” y una colega se ofende porque lo leyó como sarcasmo. ¿Qué explica mejor lo ocurrido?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) Que la colega es demasiado sensible."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) Que el texto no transmite el tono y tendemos a sobreestimar cuánto se entiende (Kruger, Epley y colegas, 2005)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) Que los mensajes de grupo siempre generan conflicto."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: b) Quien escribe oye su tono en la cabeza; quien lee solo tiene el texto y lo interpreta a su manera. Si el tono importa, hay que hacerlo explícito o cambiar de canal."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Un médico explica un tratamiento con términos técnicos a un paciente que asiente pero no entiende. Según Schramm, ¿qué falló?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) El canal, porque debió enviarlo por escrito."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) La zona compartida entre sus campos de experiencia era pequeña y no la amplió con palabras comunes ni comprobó comprensión."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) Nada: el paciente debió preguntar."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: b) Cada persona interpreta desde su experiencia. Quien comunica es responsable de buscar la zona común y confirmar que el mensaje llegó."
+    },
+    {
+     "kind": "heading",
+     "text": "Mi fortaleza de hoy y mi siguiente mejora"
+    },
+    {
+     "kind": "prompt",
+     "text": "Mi fortaleza de hoy fue…"
+    },
+    {
+     "kind": "prompt",
+     "text": "Mi siguiente mejora será…"
+    },
+    {
+     "kind": "heading",
+     "text": "Para la sesión en vivo"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Esta es una sesión de mentoría (Zoom 60 min o presencial en Guadalajara 75 min) con aula invertida: llegas con la clase estudiada y tu auditoría iniciada. En tríos se rotan tres roles: quien habla presenta un malentendido real de su auditoría y el mensaje reescrito; quien responde reacciona como lo haría la otra persona; quien observa usa la rúbrica de conversación y señala el ruido y el canal. Después se repite la conversación en el canal mejor elegido. El instructor cierra con correcciones y la tarea de la clase 3."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Si estudias en autodidacta: haz la misma práctica por tu cuenta. Elige un malentendido de tu auditoría, graba el mensaje original leído en voz alta y luego tu versión mejorada, y autoevalúate con la rúbrica de conversación: claridad de la petición, tono, respeto y siguiente paso."
+    }
+   ],
+   "quiz": [
+    {
+     "question": "Tienes que decirle a un cliente que su pedido llegará con una semana de retraso y sabes que está molesto por un problema anterior. ¿Qué canal conviene más?",
+     "options": [
+      "Un correo breve, para que quede registro y no haya discusión.",
+      "Una llamada para explicar y escuchar, seguida de un correo que confirme lo acordado.",
+      "Un mensaje de chat con un emoji para suavizar la noticia."
+     ],
+     "answer": "b",
+     "explanation": "Es un mensaje con carga emocional; necesita un canal rico, con voz y respuesta inmediata (Daft y Lengel, 1986). El correo posterior aporta el registro."
+    },
+    {
+     "question": "Escribes en el grupo de trabajo “Excelente idea, como siempre” y una colega se ofende porque lo leyó como sarcasmo. ¿Qué explica mejor lo ocurrido?",
+     "options": [
+      "Que la colega es demasiado sensible.",
+      "Que el texto no transmite el tono y tendemos a sobreestimar cuánto se entiende (Kruger, Epley y colegas, 2005).",
+      "Que los mensajes de grupo siempre generan conflicto."
+     ],
+     "answer": "b",
+     "explanation": "Quien escribe oye su tono en la cabeza; quien lee solo tiene el texto y lo interpreta a su manera. Si el tono importa, hay que hacerlo explícito o cambiar de canal."
+    },
+    {
+     "question": "Un médico explica un tratamiento con términos técnicos a un paciente que asiente pero no entiende. Según Schramm, ¿qué falló?",
+     "options": [
+      "El canal, porque debió enviarlo por escrito.",
+      "La zona compartida entre sus campos de experiencia era pequeña y no la amplió con palabras comunes ni comprobó comprensión.",
+      "Nada: el paciente debió preguntar."
+     ],
+     "answer": "b",
+     "explanation": "Cada persona interpreta desde su experiencia. Quien comunica es responsable de buscar la zona común y confirmar que el mensaje llegó."
+    }
+   ]
+  },
+  {
+   "id": "clase-03",
+   "kind": "session",
+   "title": "CLASE 03 · Claridad: por qué no nos entendemos",
+   "sessionNumber": 3,
+   "liveForAll": false,
+   "blocks": [
+    {
+     "kind": "heading",
+     "text": "Reflexión para pensar y subrayar"
+    },
+    {
+     "kind": "paragraph",
+     "text": "“Lo que es obvio para ti es una suposición para todos los demás.”"
+    },
+    {
+     "kind": "heading",
+     "text": "Lo que vas a lograr"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Detectar ambigüedades, abstracciones y suposiciones en tus propios mensajes y reescribirlos con precisión."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Recorrer la escalera de inferencias en una situación real para separar lo que observaste de lo que concluiste."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Formular peticiones claras con quién, qué y para cuándo, y comprobar la comprensión pidiendo un resumen."
+    },
+    {
+     "kind": "heading",
+     "text": "La idea clave"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Casi nadie se levanta con la intención de ser confuso. Los malentendidos nacen de tres hábitos normales del cerebro."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Ambigüedad. Una frase admite varias lecturas. “Revísalo cuando puedas” puede significar hoy, esta semana o nunca. “Hazlo más profesional” puede significar mejor diseño, menos texto o datos más sólidos."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Abstracción. Hablamos en conceptos generales cuando la otra persona necesita ejemplos concretos. “Necesito más compromiso” no le dice a nadie qué hacer diferente. “Necesito que avises antes de las diez si vas a llegar tarde” sí."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Suposición. Damos por hecho que el otro sabe lo que sabemos, quiere lo que queremos o interpreta como interpretamos."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Detrás de muchas suposiciones hay una escalera de inferencias, un modelo que Chris Argyris (1990) usó para explicar cómo pasamos de un hecho a una conclusión sin darnos cuenta. Los peldaños son:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "1. Datos observables: lo que una cámara registraría."
+    },
+    {
+     "kind": "paragraph",
+     "text": "2. Datos que selecciono: me fijo en unos y no en otros."
+    },
+    {
+     "kind": "paragraph",
+     "text": "3. Significados que agrego: interpreto lo que vi."
+    },
+    {
+     "kind": "paragraph",
+     "text": "4. Suposiciones: completo lo que no sé."
+    },
+    {
+     "kind": "paragraph",
+     "text": "5. Conclusiones: decido qué está pasando."
+    },
+    {
+     "kind": "paragraph",
+     "text": "6. Creencias: generalizo sobre la persona o la situación."
+    },
+    {
+     "kind": "paragraph",
+     "text": "7. Acciones: actúo como si mi conclusión fuera un hecho."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Subimos la escalera en segundos. El problema no es subirla, sino olvidar que lo hicimos. Las creencias del peldaño 6 además influyen en qué datos seleccionamos la próxima vez, y así el ciclo se refuerza."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La salida es bajar la escalera en voz alta: compartir el dato, decir la interpretación como interpretación y preguntar. “Vi que no respondiste mi correo en tres días (dato). Me quedé pensando que quizá no estabas de acuerdo (interpretación). ¿Es así o pasó otra cosa? (pregunta)”."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Una petición clara tiene tres piezas: quién se encarga, qué se entrega exactamente y para cuándo. Y se cierra con una comprobación: pedirle a la otra persona que resuma lo que entendió. No “¿quedó claro?”, porque casi todos responden que sí, sino “para asegurarme de que me expliqué bien, ¿me cuentas cómo lo vas a hacer?”."
+    },
+    {
+     "kind": "heading",
+     "text": "Lo que dice la evidencia"
+    },
+    {
+     "kind": "paragraph",
+     "text": "En 1990, Elizabeth Newton realizó en Stanford un experimento sencillo. Una persona tamborileaba con los dedos el ritmo de una canción conocida y otra intentaba adivinar cuál era. Quienes tamborileaban predijeron que los oyentes acertarían en cerca de la mitad de los casos. En realidad, los oyentes adivinaron solo 3 de 120 canciones. Quien tamborilea escucha la melodía en su cabeza; quien escucha solo oye golpes."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Ese fenómeno tiene nombre: la maldición del conocimiento. Colin Camerer, George Loewenstein y Martin Weber (1989) mostraron que, una vez que sabemos algo, nos cuesta imaginar cómo lo ve alguien que no lo sabe, incluso cuando tenemos un incentivo para hacerlo. Por eso los expertos suelen explicar peor lo básico: dan por sabidos los pasos que para ellos ya son automáticos."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La escalera de inferencias de Argyris (1990) se difundió después en la práctica de las organizaciones, en especial a partir de Senge y sus colegas (1994), como herramienta para revisar el razonamiento propio antes de actuar. Los siete peldaños que usamos aquí siguen esa versión difundida."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Mito desmentido: “Si lo dije, ya es responsabilidad del otro entenderlo”. La evidencia de Newton y de Camerer y sus colegas apunta a lo contrario: quien sabe es quien peor calcula cuánto se entendió. Comprobar no es desconfiar del otro; es corregir un sesgo propio."
+    },
+    {
+     "kind": "heading",
+     "text": "Ejemplo"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Una madre le dice a su hijo adolescente: “Quiero que seas más responsable con tus cosas”. Él asiente. Dos días después, la mochila sigue en la sala y la discusión estalla. Para ella, “responsable” significaba guardar la mochila; para él, había cumplido porque entregó la tarea."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Versión clara: “Necesito que la mochila y los tenis estén en tu cuarto antes de la cena, todos los días. ¿Me repites qué vamos a hacer a partir de hoy?”. Quién, qué, para cuándo y comprobación. Menos palabras abstractas, menos discusión."
+    },
+    {
+     "kind": "paragraph",
+     "text": "En el trabajo pasa lo mismo. “Mándame lo del cliente” genera tres preguntas. “Mándame hoy antes de las cinco la propuesta actualizada para el cliente de Monterrey, en PDF” no genera ninguna."
+    },
+    {
+     "kind": "heading",
+     "text": "Entrenamiento"
+    },
+    {
+     "kind": "paragraph",
+     "text": "1. Caza de mensajes vagos (10 min). Revisa tus últimos mensajes de trabajo y personales. Copia cinco que contengan palabras como “pronto”, “cuando puedas”, “mejor”, “más”, “eso”, “lo de”. Subraya la palabra que genera ambigüedad."
+    },
+    {
+     "kind": "paragraph",
+     "text": "2. Reescritura (10 min). Reescribe los cinco mensajes con quién, qué y para cuándo. Agrega un ejemplo concreto cuando haya un concepto abstracto. Cuenta las palabras: a veces la versión clara es más corta."
+    },
+    {
+     "kind": "paragraph",
+     "text": "3. Escalera de inferencias (10 min). Elige una situación real reciente que te haya molestado. Escribe cada peldaño: ¿qué vio exactamente una cámara? ¿Qué datos elegiste? ¿Qué significado agregaste? ¿Qué supusiste? ¿Qué concluiste? ¿Qué hiciste? Marca el primer peldaño donde dejaste de describir y empezaste a interpretar."
+    },
+    {
+     "kind": "paragraph",
+     "text": "4. Baja la escalera en voz alta (2 min con cronómetro, grabado). Graba cómo le dirías esa situación a la persona usando dato, interpretación y pregunta. Analízalo con el Coach Interactivo y revisa si tu tono suena a pregunta genuina o a acusación disfrazada."
+    },
+    {
+     "kind": "paragraph",
+     "text": "5. Prueba de comprobación (durante la semana). En tres conversaciones reales, después de pedir algo, pide a la otra persona que resuma lo que entendió. Anota cuántas veces el resumen coincidió con lo que tenías en mente."
+    },
+    {
+     "kind": "heading",
+     "text": "Mi práctica"
+    },
+    {
+     "kind": "prompt",
+     "text": "¿Qué palabra vaga usas con más frecuencia y qué podrías decir en su lugar?"
+    },
+    {
+     "kind": "prompt",
+     "text": "En tu escalera de inferencias, ¿en qué peldaño dejaste los hechos y empezaste a contarte una historia?"
+    },
+    {
+     "kind": "prompt",
+     "text": "¿En qué tema eres experto y por eso podrías estar explicando peor de lo que crees?"
+    },
+    {
+     "kind": "prompt",
+     "text": "Cuando pediste a alguien que resumiera lo que entendió, ¿qué diferencia encontraste con lo que tú querías decir?"
+    },
+    {
+     "kind": "heading",
+     "text": "Comprueba lo aprendido"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Un compañero llega tarde a dos juntas seguidas y piensas: “No le importa este proyecto”. ¿Qué conviene hacer antes de hablar con él?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) Decirle directamente que notas su falta de compromiso."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) Bajar la escalera: separar el dato (llegó tarde dos veces) de la conclusión y preguntarle qué pasó."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) Ignorarlo para no generar conflicto."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: b) “No le importa” es una conclusión de lo alto de la escalera (Argyris, 1990). Compartir el dato y preguntar abre la conversación sin acusar."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Terminas de explicar un procedimiento a una persona nueva en el equipo. ¿Cuál es la mejor forma de comprobar que te entendió?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) Preguntar “¿quedó claro?”."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) Pedirle que te explique con sus palabras cómo lo va a hacer."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) Enviarle después el manual completo."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: b) Casi todos responden “sí” a “¿quedó claro?”. La maldición del conocimiento hace que quien explica sobreestime lo que se entendió (Camerer, Loewenstein y Weber, 1989); el resumen lo revela."
+    },
+    {
+     "kind": "paragraph",
+     "text": "¿Cuál de estas peticiones es más clara?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) “A ver si alguien puede ver lo del proveedor pronto.”"
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) “Necesitamos más proactividad con los proveedores.”"
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) “¿Puedes llamar tú hoy antes de las tres al proveedor de papel para confirmar la entrega del jueves?”"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: c) Se dirige a una persona concreta y dice qué y para cuándo. Las otras dos dejan a cada persona interpretar quién actúa, qué hacer y en qué plazo."
+    },
+    {
+     "kind": "heading",
+     "text": "Mi fortaleza de hoy y mi siguiente mejora"
+    },
+    {
+     "kind": "prompt",
+     "text": "Mi fortaleza de hoy fue…"
+    },
+    {
+     "kind": "prompt",
+     "text": "Mi siguiente mejora será…"
+    },
+    {
+     "kind": "heading",
+     "text": "Para la sesión en vivo"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Esta es una sesión de mentoría (Zoom 60 min o presencial en Guadalajara 75 min) con aula invertida: la teoría ya la estudiaste y la sesión es para practicar. En tríos con roles rotativos, quien habla lee uno de sus mensajes vagos y luego su versión reescrita; quien responde intenta cumplir la petición y dice qué dudas le quedan; quien observa usa la rúbrica de conversación, en especial la claridad de la petición y el acuerdo final. En una segunda ronda, cada persona baja en voz alta su escalera de inferencias ante quien responde. El instructor corrige en plenaria y deja la tarea de la clase 4."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Si estudias en autodidacta: haz el mismo ejercicio por tu cuenta. Graba tu mensaje vago y tu versión clara, y luego tu escalera de inferencias dicha en voz alta. Autoevalúate con la rúbrica de conversación y pide a una persona de confianza que te resuma lo que entendió de tu petición."
+    }
+   ],
+   "quiz": [
+    {
+     "question": "Un compañero llega tarde a dos juntas seguidas y piensas: “No le importa este proyecto”. ¿Qué conviene hacer antes de hablar con él?",
+     "options": [
+      "Decirle directamente que notas su falta de compromiso.",
+      "Bajar la escalera: separar el dato (llegó tarde dos veces) de la conclusión y preguntarle qué pasó.",
+      "Ignorarlo para no generar conflicto."
+     ],
+     "answer": "b",
+     "explanation": "“No le importa” es una conclusión de lo alto de la escalera (Argyris, 1990). Compartir el dato y preguntar abre la conversación sin acusar."
+    },
+    {
+     "question": "Terminas de explicar un procedimiento a una persona nueva en el equipo. ¿Cuál es la mejor forma de comprobar que te entendió?",
+     "options": [
+      "Preguntar “¿quedó claro?”.",
+      "Pedirle que te explique con sus palabras cómo lo va a hacer.",
+      "Enviarle después el manual completo."
+     ],
+     "answer": "b",
+     "explanation": "Casi todos responden “sí” a “¿quedó claro?”. La maldición del conocimiento hace que quien explica sobreestime lo que se entendió (Camerer, Loewenstein y Weber, 1989); el resumen lo revela."
+    },
+    {
+     "question": "¿Cuál de estas peticiones es más clara?",
+     "options": [
+      "“A ver si alguien puede ver lo del proveedor pronto.”",
+      "“Necesitamos más proactividad con los proveedores.”",
+      "“¿Puedes llamar tú hoy antes de las tres al proveedor de papel para confirmar la entrega del jueves?”"
+     ],
+     "answer": "c",
+     "explanation": "Se dirige a una persona concreta y dice qué y para cuándo. Las otras dos dejan a cada persona interpretar quién actúa, qué hacer y en qué plazo."
+    }
+   ]
+  },
+  {
+   "id": "clase-04",
+   "kind": "session",
+   "title": "CLASE 04 · Lo que dice tu cuerpo, sin mitos",
+   "sessionNumber": 4,
+   "liveForAll": false,
+   "blocks": [
+    {
+     "kind": "heading",
+     "text": "Reflexión para pensar y subrayar"
+    },
+    {
+     "kind": "paragraph",
+     "text": "“Tu cuerpo no miente ni adivina: acompaña. Haz que acompañe lo que de verdad quieres decir.”"
+    },
+    {
+     "kind": "heading",
+     "text": "Lo que vas a lograr"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Explicar qué demostró y qué no demostró Mehrabian, y corregir el mito del 7-38-55 cuando lo escuches."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Ajustar tu distancia, tu mirada y tu postura al contexto y a la cultura de la otra persona."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Decir una misma frase con cuatro intenciones distintas usando solo la voz y el rostro, y verificar que se reconozcan."
+    },
+    {
+     "kind": "heading",
+     "text": "La idea clave"
+    },
+    {
+     "kind": "paragraph",
+     "text": "En una conversación no solo hablan tus palabras. Hablan tu tono, tu ritmo, tu mirada, tu postura, tus manos y la distancia a la que te colocas. La clave de esta clase es la congruencia: que lo que dices y cómo lo dices vayan en la misma dirección. Cuando no coinciden, la otra persona se confunde y suele creerle más a la forma que al contenido."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Piensa en “está bien” dicho con los brazos cruzados, la mirada en el celular y un tono seco. Las palabras dicen “acepto”; todo lo demás dice “no estoy de acuerdo, pero no lo voy a discutir”. La persona que escucha no sabe a qué responder, y la conversación se enrarece."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Tres principios para usar el lenguaje no verbal con criterio:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "El contexto manda. Ningún gesto tiene un significado fijo. Unos brazos cruzados pueden ser frío, comodidad o defensa. Lee conjuntos de señales y cambios respecto a cómo suele comportarse esa persona, no gestos aislados."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La distancia también comunica. Edward T. Hall (1966) llamó proxémica al estudio de cómo usamos el espacio. Describió cuatro zonas aproximadas, observadas en personas de Estados Unidos: íntima (hasta unos 45 cm), personal (de 45 cm a 1.2 m), social (de 1.2 a 3.6 m) y pública (más allá). Hall insistió en que esas distancias cambian según la cultura. En México y otros países de América Latina solemos conversar más cerca que en el norte de Europa, por ejemplo. Lo importante no es la cifra exacta, sino observar si la otra persona retrocede, se inclina o se gira, y ajustarte."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El tono cambia el significado. “¿Ya terminaste?” puede ser curiosidad, prisa, reproche o sorpresa. Las palabras son las mismas; la intención la pone la voz: el volumen, la velocidad, la palabra que enfatizas y la curva de la entonación al final."
+    },
+    {
+     "kind": "heading",
+     "text": "Lo que dice la evidencia"
+    },
+    {
+     "kind": "paragraph",
+     "text": "El mito del 7-38-55. Seguramente has oído que el 7 % de la comunicación son las palabras, el 38 % el tono y el 55 % el lenguaje corporal. Viene de dos experimentos de Albert Mehrabian en 1967, resumidos en su libro Silent Messages (1971). En ellos, las personas escuchaban palabras sueltas dichas con un tono de agrado, neutral o de desagrado; en uno de los experimentos, ese tono se combinaba con fotografías de rostros. Con frecuencia las señales se contradecían entre sí. El propio Mehrabian aclaró que esas proporciones solo aplican cuando alguien comunica sentimientos o actitudes y las señales son incongruentes. No sirven para una explicación, una clase o una negociación. Si fuera cierto en general, entenderías una película en otro idioma con solo ver a los actores. La conclusión correcta es más útil: cuando tus palabras y tu forma se contradicen al expresar lo que sientes, la gente tiende a creerle a la forma."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Las expresiones faciales. Paul Ekman y Wallace Friesen (1971) encontraron que personas de una comunidad aislada de Papúa Nueva Guinea reconocían expresiones de emociones básicas de forma parecida a personas de otras culturas, lo que apoyó la idea de expresiones universales. Lisa Feldman Barrett y sus colegas (2019) revisaron después más de mil estudios y concluyeron que las personas no siempre muestran la misma cara para la misma emoción: a veces se sonríe con tristeza o se frunce el ceño al concentrarse. El debate sigue abierto. La lección práctica: no hagas diagnósticos por un gesto; pregunta."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El mito de “detectar mentiras”. Charles Bond y Bella DePaulo (2006) analizaron más de doscientos estudios y encontraron que las personas distinguen mentira de verdad con un acierto de alrededor del 54 %, apenas por encima del azar. Desviar la mirada o tocarse la nariz no prueba que alguien mienta."
+    },
+    {
+     "kind": "heading",
+     "text": "Ejemplo"
+    },
+    {
+     "kind": "paragraph",
+     "text": "En una entrevista de trabajo, una persona dice “me encanta trabajar en equipo” con voz plana, sin mirar a quien entrevista y jugando con la pluma. No está mintiendo; está nerviosa. Pero quien entrevista percibe desinterés. La palabra decía una cosa y todo lo demás, otra. Cuando la persona vuelve a decirlo pensando en un proyecto concreto que disfrutó, la voz se anima sola, la mirada sube y las manos acompañan. No aprendió un gesto: conectó con lo que estaba diciendo."
+    },
+    {
+     "kind": "heading",
+     "text": "Entrenamiento"
+    },
+    {
+     "kind": "paragraph",
+     "text": "1. Tu grabación en silencio (5 min). Vuelve a ver tu diagnóstico de la clase 1 sin sonido. Anota: ¿hacia dónde miras? ¿Qué hacen tus manos? ¿Tu rostro acompaña los momentos importantes? ¿Hay algún gesto que se repite sin función?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "2. Una frase, cuatro intenciones (10 min, grabado). Elige la frase “Necesito hablar contigo”. Dila cuatro veces: con calma, con preocupación, con entusiasmo y con enojo contenido. Cambia solo tu voz y tu rostro. Graba las cuatro versiones en desorden."
+    },
+    {
+     "kind": "paragraph",
+     "text": "3. Prueba de reconocimiento (5 min). Muestra tus cuatro versiones a una persona de confianza y pídele que identifique cada intención. Si confunde dos, regrésate a practicar esas. Analiza las versiones con el Coach Interactivo para revisar volumen, ritmo y pausas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "4. Congruencia en una conversación real (2 min con cronómetro). Graba cómo le contarías a alguien una noticia que te alegra de verdad y luego una que te preocupa. Revisa si tu voz y tu cuerpo cambian con el contenido o se quedan iguales."
+    },
+    {
+     "kind": "paragraph",
+     "text": "5. Observación de distancia (durante la semana). En tres conversaciones, observa a qué distancia te colocas y cómo reacciona la otra persona. Anota si retrocede, se acerca o se gira."
+    },
+    {
+     "kind": "heading",
+     "text": "Mi práctica"
+    },
+    {
+     "kind": "prompt",
+     "text": "Al ver tu grabación sin sonido, ¿qué gesto o postura contradice lo que querías transmitir?"
+    },
+    {
+     "kind": "prompt",
+     "text": "¿En cuál de las cuatro intenciones te costó más ser reconocible y por qué crees que pasó?"
+    },
+    {
+     "kind": "prompt",
+     "text": "¿Con qué persona o en qué contexto has notado que la distancia que tú consideras normal le incomoda al otro?"
+    },
+    {
+     "kind": "prompt",
+     "text": "¿Qué vas a responder la próxima vez que alguien cite el 7-38-55 como una regla general?"
+    },
+    {
+     "kind": "heading",
+     "text": "Comprueba lo aprendido"
+    },
+    {
+     "kind": "paragraph",
+     "text": "En una capacitación, el instructor afirma que “solo el 7 % de lo que dices importa; lo demás es cuerpo y tono”. ¿Qué es lo más correcto?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) Es correcto para cualquier tipo de comunicación."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) Es una generalización indebida: Mehrabian lo midió solo para sentimientos y actitudes con señales contradictorias."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) Es falso porque el cuerpo no comunica nada."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: b) El propio Mehrabian limitó sus porcentajes a mensajes de agrado o desagrado con señales incongruentes. Las palabras importan; la congruencia también."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Durante una conversación, tu compañero cruza los brazos. ¿Qué conviene hacer?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) Concluir que está a la defensiva y cambiar de tema."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) Observar otras señales y el contexto, y si te queda duda, preguntar cómo ve lo que propones."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) Cruzar también los brazos para crear sintonía."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: b) Un gesto aislado no tiene significado fijo; incluso las expresiones del rostro son una guía poco fiable de lo que alguien siente (Barrett y colegas, 2019). Preguntar es más preciso que interpretar."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Conversas con un colega de otro país y notas que cada vez que te acercas él da un paso atrás. ¿Qué indica mejor la proxémica?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) Que le caes mal y debes terminar la conversación."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) Que su distancia cómoda es mayor, probablemente por cultura o costumbre, y conviene respetarla."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) Que debes acercarte más para demostrar confianza."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: b) Hall (1966) mostró que las distancias de conversación varían entre culturas. Ajustarte a la del otro comunica respeto."
+    },
+    {
+     "kind": "heading",
+     "text": "Mi fortaleza de hoy y mi siguiente mejora"
+    },
+    {
+     "kind": "prompt",
+     "text": "Mi fortaleza de hoy fue…"
+    },
+    {
+     "kind": "prompt",
+     "text": "Mi siguiente mejora será…"
+    },
+    {
+     "kind": "heading",
+     "text": "Para la sesión en vivo"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Esta es una sesión de mentoría (Zoom 60 min o presencial en Guadalajara 75 min) con aula invertida. En tríos, quien habla dice la frase con una intención secreta; quien responde adivina la intención y contesta en consecuencia; quien observa anota con la rúbrica de conversación si el tono y el cuerpo fueron congruentes. En la modalidad presencial se agrega el ejercicio de distancia en parejas: una persona se acerca lentamente mientras conversan y la otra dice “alto” cuando se siente cómoda; luego comparan distancias y lo comentan. En Zoom, el ejercicio equivalente se hace con la distancia a la cámara y el encuadre. El instructor cierra con correcciones individuales y la tarea de la clase 5."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Si estudias en autodidacta: graba tus cuatro intenciones, pide a una persona de confianza que las identifique y autoevalúate con la rúbrica de conversación en el criterio de tono y cuerpo congruentes."
+    }
+   ],
+   "quiz": [
+    {
+     "question": "En una capacitación, el instructor afirma que “solo el 7 % de lo que dices importa; lo demás es cuerpo y tono”. ¿Qué es lo más correcto?",
+     "options": [
+      "Es correcto para cualquier tipo de comunicación.",
+      "Es una generalización indebida: Mehrabian lo midió solo para sentimientos y actitudes con señales contradictorias.",
+      "Es falso porque el cuerpo no comunica nada."
+     ],
+     "answer": "b",
+     "explanation": "El propio Mehrabian limitó sus porcentajes a mensajes de agrado o desagrado con señales incongruentes. Las palabras importan; la congruencia también."
+    },
+    {
+     "question": "Durante una conversación, tu compañero cruza los brazos. ¿Qué conviene hacer?",
+     "options": [
+      "Concluir que está a la defensiva y cambiar de tema.",
+      "Observar otras señales y el contexto, y si te queda duda, preguntar cómo ve lo que propones.",
+      "Cruzar también los brazos para crear sintonía."
+     ],
+     "answer": "b",
+     "explanation": "Un gesto aislado no tiene significado fijo; incluso las expresiones del rostro son una guía poco fiable de lo que alguien siente (Barrett y colegas, 2019). Preguntar es más preciso que interpretar."
+    },
+    {
+     "question": "Conversas con un colega de otro país y notas que cada vez que te acercas él da un paso atrás. ¿Qué indica mejor la proxémica?",
+     "options": [
+      "Que le caes mal y debes terminar la conversación.",
+      "Que su distancia cómoda es mayor, probablemente por cultura o costumbre, y conviene respetarla.",
+      "Que debes acercarte más para demostrar confianza."
+     ],
+     "answer": "b",
+     "explanation": "Hall (1966) mostró que las distancias de conversación varían entre culturas. Ajustarte a la del otro comunica respeto."
+    }
+   ]
+  },
+  {
+   "id": "clase-05",
+   "kind": "session",
+   "title": "CLASE 05 · Escuchar para comprender",
+   "sessionNumber": 5,
+   "liveForAll": false,
+   "blocks": [
+    {
+     "kind": "heading",
+     "text": "Reflexión para pensar y subrayar"
+    },
+    {
+     "kind": "paragraph",
+     "text": "“Escuchar no es esperar tu turno: es dejar que el otro termine de existir en la conversación.”"
+    },
+    {
+     "kind": "heading",
+     "text": "Lo que vas a lograr"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Parafrasear lo que dice otra persona antes de responder, de forma que ella confirme que la entendiste."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Hacer preguntas abiertas que amplíen la conversación en lugar de dirigirla."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Validar la emoción de alguien sin necesidad de darle la razón, e identificar la necesidad detrás de sus palabras."
+    },
+    {
+     "kind": "heading",
+     "text": "La idea clave"
+    },
+    {
+     "kind": "paragraph",
+     "text": "La mayoría de las personas escucha para responder. Mientras el otro habla, preparamos el argumento, el consejo o la anécdota propia. Escuchar para comprender es otra cosa: tu primer objetivo es entender lo que la otra persona quiere decir, y solo después, decidir qué responder."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Carl Rogers y Richard Farson (1957) llamaron a esto escucha activa. Activa porque no es pasiva ni silenciosa: implica esfuerzo para captar el contenido y el sentimiento, y devolverlos para comprobar que los entendiste. Esta clase convierte esa idea en cinco hábitos."
+    },
+    {
+     "kind": "paragraph",
+     "text": "1. No interrumpir. Deja que la persona termine. Si te surge una idea, anótala o suéltala. Un buen indicador: cuando creas que ya terminó, espera dos segundos más. Muchas veces lo más importante llega después de esa pausa."
+    },
+    {
+     "kind": "paragraph",
+     "text": "2. Parafrasear. Devuelve con tus palabras lo que entendiste: “Entonces, lo que te molesta no es el cambio de horario, sino que te enteraste por otra persona, ¿es así?”. La paráfrasis no repite como eco; resume y pide confirmación. Si te corrigen, ganaste: ahora sí entendiste."
+    },
+    {
+     "kind": "paragraph",
+     "text": "3. Preguntar abierto. Las preguntas cerradas se responden con sí o no y suelen llevar tu hipótesis escondida: “¿Estás enojado por lo de ayer?”. Las abiertas invitan a contar: “¿Qué fue lo que más te afectó?”, “¿Cómo lo ves tú?”, “¿Qué necesitarías para que esto funcionara?”."
+    },
+    {
+     "kind": "paragraph",
+     "text": "4. Validar. Validar es reconocer que la emoción del otro tiene sentido desde su punto de vista: “Entiendo que te frustre; llevabas semanas preparando esa propuesta”. Validar no es estar de acuerdo. Puedes validar la frustración de alguien y aun así sostener tu decisión. Lo que no funciona es corregir la emoción: “No es para tanto”."
+    },
+    {
+     "kind": "paragraph",
+     "text": "5. Escuchar la necesidad. Detrás de muchas quejas hay una necesidad no dicha. “Nunca me tomas en cuenta” puede significar “necesito participar en las decisiones que me afectan”. En la clase 7 profundizarás en la necesidad; hoy basta con preguntarte: ¿qué le importa a esta persona?"
+    },
+    {
+     "kind": "heading",
+     "text": "Lo que dice la evidencia"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Rogers y Farson (1957) propusieron que escuchar con atención y comprensión, sin juzgar, ayuda a que la otra persona se sienta menos a la defensiva y piense con más claridad sobre su propio problema."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Harry Weger y sus colegas (2014) compararon en conversaciones de prueba tres tipos de respuesta: escucha activa con paráfrasis, solo consejo y reconocimientos breves (“ajá”, “entiendo”). Las personas que recibieron escucha activa reportaron sentirse más comprendidas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Karen Huang y sus colegas (2017) analizaron conversaciones por chat y citas rápidas, y encontraron que quienes hacían más preguntas, en especial preguntas de seguimiento sobre lo que el otro acababa de decir, resultaban más agradables para sus interlocutores. Preguntar no te resta; te hace ver interesado."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Sobre la sintonía: Tanya Chartrand y John Bargh (1999) observaron que las personas tienden a imitar sin darse cuenta la postura y los gestos de con quien conversan, y que ser imitado de forma sutil, sin notarlo, se asocia con más agrado. Lo importante es la palabra sutil: en esos estudios nadie se daba cuenta de la imitación. La sintonía es una consecuencia de prestar atención genuina, no una técnica para manipular."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Mito desmentido: circulan cursos que enseñan a “copiar los gestos del otro para que confíe en ti”. Copiar de forma deliberada y mecánica puede notarse, se percibe como manipulación, distrae tu atención de lo que la persona dice y convierte la conversación en una maniobra. Si escuchas de verdad, la sintonía llega sola. Si no escuchas, ningún gesto la sustituye."
+    },
+    {
+     "kind": "heading",
+     "text": "Ejemplo"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Una persona llega a casa y dice: “Tuve un día horrible, mi jefe me volvió a cambiar todo”. Respuesta habitual: “Ya te he dicho que deberías buscar otro trabajo”. Es un consejo, no escucha, y suele cerrar la conversación."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta con escucha activa: “Otra vez cambió todo… ¿qué fue lo que pasó hoy?”. Después de escuchar: “Entonces lo que más te pesa es que trabajaste en eso toda la semana y nadie te avisó, ¿es así?”. Quizá al final la persona sí quiera un consejo. Pero ahora lo pedirá, y lo podrá recibir."
+    },
+    {
+     "kind": "heading",
+     "text": "Entrenamiento"
+    },
+    {
+     "kind": "paragraph",
+     "text": "1. Mapa de tus hábitos (5 min). Recuerda tus últimas tres conversaciones importantes. ¿Interrumpiste? ¿Diste consejos que no te pidieron? ¿Cambiaste el tema hacia tu experiencia? Anota tu hábito más frecuente."
+    },
+    {
+     "kind": "paragraph",
+     "text": "2. Ejercicio de escucha de 3 minutos (con cronómetro, en pareja). Pide a alguien de confianza que te hable 3 minutos de algo que le preocupa o entusiasma. Tú solo puedes hacer preguntas abiertas y parafrasear. Antes de cualquier opinión, parafrasea y espera a que te diga “sí, eso es”. Luego cambien de rol."
+    },
+    {
+     "kind": "paragraph",
+     "text": "3. Retroalimentación inmediata (3 min). Pregúntale a tu pareja de práctica: ¿en qué momento sentiste que te escuché mejor? ¿Hubo algún momento en que sentiste que yo quería llegar a otro lado?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "4. Conversación grabada (5 a 10 min, con permiso). Graba solo el audio de una conversación real con alguien que acepte. Después escúchala y cuenta: interrupciones, paráfrasis, preguntas abiertas y cerradas, y cuánto tiempo hablaste tú frente al otro. Puedes subir un fragmento al Coach Interactivo para revisar ritmo, pausas y tiempo de habla."
+    },
+    {
+     "kind": "paragraph",
+     "text": "5. Una validación al día (durante la semana). Practica una frase de validación diaria en situaciones reales, especialmente cuando no estés de acuerdo. Anota cómo cambió la respuesta de la otra persona."
+    },
+    {
+     "kind": "heading",
+     "text": "Mi práctica"
+    },
+    {
+     "kind": "prompt",
+     "text": "¿Cuál es tu hábito más frecuente cuando no estás escuchando de verdad: interrumpir, aconsejar, juzgar o hablar de ti?"
+    },
+    {
+     "kind": "prompt",
+     "text": "En el ejercicio de 3 minutos, ¿qué paráfrasis tuya fue corregida y qué aprendiste de esa corrección?"
+    },
+    {
+     "kind": "prompt",
+     "text": "Piensa en una queja reciente que escuchaste: ¿qué necesidad podía haber detrás de esas palabras?"
+    },
+    {
+     "kind": "prompt",
+     "text": "¿Con qué persona te cuesta más validar sin sentir que le estás dando la razón, y qué frase podrías usar?"
+    },
+    {
+     "kind": "heading",
+     "text": "Comprueba lo aprendido"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Un colaborador te dice: “Siento que mis ideas nunca se toman en cuenta en las juntas”. ¿Cuál respuesta muestra escucha activa?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) “No es cierto, la semana pasada aprobamos una de tus propuestas.”"
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) “Suena a que te has sentido ignorado. ¿En qué junta lo notaste más?”"
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) “A mí también me pasa, no te preocupes.”"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: b) Valida la emoción y abre con una pregunta. La primera corrige al otro, y la tercera desvía la conversación hacia ti (Rogers y Farson, 1957)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Tu pareja está molesta porque cancelaste un plan, y tú consideras que tenías un motivo válido. ¿Qué significa validar en ese caso?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) Darle la razón y pedir disculpas aunque no estés de acuerdo."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) Reconocer que su molestia tiene sentido desde su punto de vista, sin renunciar a explicar tu motivo después."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) Explicar tu motivo primero para que entienda que no hay razón para molestarse."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: b) Validar reconoce la emoción, no cambia los hechos ni exige ceder. Primero escuchas; después explicas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "En un curso te recomiendan imitar discretamente la postura y los gestos del cliente para ganarte su confianza. ¿Qué es lo más acertado?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) Hacerlo siempre, porque está demostrado que funciona."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) La imitación que se asocia con agrado es sutil y suele surgir de la atención genuina; copiar a propósito distrae y puede notarse."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) Hacer lo contrario a lo que hace el cliente para mostrar personalidad."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: b) Chartrand y Bargh (1999) estudiaron una imitación tan sutil que nadie la notaba. La sintonía es efecto de escuchar, no una técnica para manipular."
+    },
+    {
+     "kind": "heading",
+     "text": "Mi fortaleza de hoy y mi siguiente mejora"
+    },
+    {
+     "kind": "prompt",
+     "text": "Mi fortaleza de hoy fue…"
+    },
+    {
+     "kind": "prompt",
+     "text": "Mi siguiente mejora será…"
+    },
+    {
+     "kind": "heading",
+     "text": "Para la sesión en vivo"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Esta es una sesión de mentoría (Zoom 60 min o presencial en Guadalajara 75 min) con aula invertida. En tríos con roles rotativos, quien habla cuenta durante 3 minutos una situación real que le preocupa; quien responde solo puede parafrasear, preguntar abierto y validar; quien observa usa la rúbrica de conversación, sobre todo el criterio de escucha y paráfrasis, y cuenta interrupciones y preguntas. Al final, quien habló dice en qué momento se sintió más comprendido. El instructor da retroalimentación y deja la tarea de la clase 6: preparar el reto integrador."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Si estudias en autodidacta: haz el ejercicio de 3 minutos con una persona de confianza, graba el audio con su permiso y autoevalúate con la rúbrica de conversación. Usa el conteo de interrupciones, paráfrasis y preguntas como tu evidencia."
+    }
+   ],
+   "quiz": [
+    {
+     "question": "Un colaborador te dice: “Siento que mis ideas nunca se toman en cuenta en las juntas”. ¿Cuál respuesta muestra escucha activa?",
+     "options": [
+      "“No es cierto, la semana pasada aprobamos una de tus propuestas.”",
+      "“Suena a que te has sentido ignorado. ¿En qué junta lo notaste más?”",
+      "“A mí también me pasa, no te preocupes.”"
+     ],
+     "answer": "b",
+     "explanation": "Valida la emoción y abre con una pregunta. La primera corrige al otro, y la tercera desvía la conversación hacia ti (Rogers y Farson, 1957)."
+    },
+    {
+     "question": "Tu pareja está molesta porque cancelaste un plan, y tú consideras que tenías un motivo válido. ¿Qué significa validar en ese caso?",
+     "options": [
+      "Darle la razón y pedir disculpas aunque no estés de acuerdo.",
+      "Reconocer que su molestia tiene sentido desde su punto de vista, sin renunciar a explicar tu motivo después.",
+      "Explicar tu motivo primero para que entienda que no hay razón para molestarse."
+     ],
+     "answer": "b",
+     "explanation": "Validar reconoce la emoción, no cambia los hechos ni exige ceder. Primero escuchas; después explicas."
+    },
+    {
+     "question": "En un curso te recomiendan imitar discretamente la postura y los gestos del cliente para ganarte su confianza. ¿Qué es lo más acertado?",
+     "options": [
+      "Hacerlo siempre, porque está demostrado que funciona.",
+      "La imitación que se asocia con agrado es sutil y suele surgir de la atención genuina; copiar a propósito distrae y puede notarse.",
+      "Hacer lo contrario a lo que hace el cliente para mostrar personalidad."
+     ],
+     "answer": "b",
+     "explanation": "Chartrand y Bargh (1999) estudiaron una imitación tan sutil que nadie la notaba. La sintonía es efecto de escuchar, no una técnica para manipular."
+    }
+   ]
+  },
+  {
+   "id": "clase-06",
+   "kind": "session",
+   "title": "CLASE 06 · Asertividad: firme y respetuoso",
+   "sessionNumber": 6,
+   "liveForAll": true,
+   "blocks": [
+    {
+     "kind": "heading",
+     "text": "Reflexión para pensar y subrayar"
+    },
+    {
+     "kind": "paragraph",
+     "text": "“Ser asertivo es cuidar la relación sin abandonarte a ti.”"
+    },
+    {
+     "kind": "heading",
+     "text": "Lo que vas a lograr"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Reconocer los estilos pasivo, agresivo, pasivo-agresivo y asertivo en conversaciones reales, empezando por las tuyas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Pedir, decir que no y expresar un desacuerdo con frases firmes y respetuosas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Grabar y evaluar con la rúbrica del curso tu reto integrador: la conversación que has estado postergando."
+    },
+    {
+     "kind": "heading",
+     "text": "La idea clave"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Robert Alberti y Michael Emmons (1970) definieron la asertividad como defender tus derechos y expresar lo que piensas y sientes de forma honesta y directa, sin violar los derechos de los demás. Es la frontera entre abandonarte para no molestar e imponerte sin importar el otro."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Hay cuatro estilos. No son tipos de personas, sino formas de responder que todos usamos según la situación."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Pasivo. Callas, cedes o dices que sí cuando quieres decir que no. Evitas el conflicto hoy y acumulas resentimiento. Frase típica: “No, está bien, no importa”."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Agresivo. Defiendes tu punto a costa del otro: subes la voz, interrumpes, descalificas o amenazas. Frase típica: “Siempre haces lo mismo, eres un desastre”."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Pasivo-agresivo. No lo dices de frente, pero se nota: sarcasmo, silencios, retrasos “accidentales”, indirectas en el grupo de mensajes. Frase típica: “No, no estoy molesto… haz lo que quieras”."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Asertivo. Dices lo que piensas y necesitas con claridad, reconoces la postura del otro y propones un camino. Frase típica: “Entiendo que es urgente para ti. Esta semana no puedo tomarlo sin retrasar el informe. ¿Lo vemos el lunes o le pedimos apoyo a otra persona?”."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Tres situaciones concentran el entrenamiento:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Pedir. Directo y sin disculparte de más: “Necesito que revises mi propuesta antes del jueves. ¿Puedes?”. Una petición acepta un no; si no, es exigencia."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Decir que no. Reconoce, di el no con claridad, da una razón breve si quieres y, si es posible, ofrece una alternativa: “Gracias por pensar en mí. Esta vez no voy a poder. Si te sirve, te paso el contacto de alguien que lo hace muy bien”."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Expresar desacuerdo. Separa a la persona de la idea y habla en primera persona: “Veo un riesgo en ese plan: si lo lanzamos sin prueba, podemos perder al cliente. Propongo una prueba de dos semanas”."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Dos técnicas clásicas descritas por Manuel J. Smith (1975) ayudan cuando el otro insiste o critica:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Disco rayado: repites tu postura con calma, con las mismas palabras o casi, sin entrar en nuevas justificaciones. “Entiendo. Aun así, esta semana no puedo.”"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Banco de niebla: reconoces la parte de verdad que puede tener una crítica sin aceptar todo ni contraatacar. “Puede ser que haya llegado tarde varias veces. Hablemos de cómo resolverlo.”"
+    },
+    {
+     "kind": "heading",
+     "text": "Lo que dice la evidencia"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Alberti y Emmons (1970) plantearon la asertividad como una habilidad que se aprende con práctica gradual, no como un rasgo con el que se nace; su libro se ha actualizado durante décadas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Daniel Ames y Francis Flynn (2007) estudiaron cómo evaluaban los compañeros a sus líderes y encontraron una relación en forma de U invertida: tanto la asertividad muy baja como la muy alta se asociaban con peores evaluaciones. El punto eficaz está en medio: firme en el contenido, respetuoso en la forma."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Mito desmentido: “Ser asertivo es decir todo lo que piensas, sin filtro”. Eso se parece más a la agresividad. La asertividad incluye elegir el momento, el canal y las palabras, y considerar las necesidades del otro."
+    },
+    {
+     "kind": "heading",
+     "text": "Ejemplo"
+    },
+    {
+     "kind": "paragraph",
+     "text": "A una persona le piden, por tercera vez en el mes, cubrir el turno de un compañero. Su respuesta habitual es “sí, claro” y luego se queja con todos. Es pasividad seguida de pasivo-agresividad."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Su versión asertiva: “Te entiendo. Ya cubrí dos turnos este mes y este fin de semana no puedo. Si quieres, revisamos quién más podría apoyarte”. Si la otra persona insiste, aplica el disco rayado: “Lo entiendo, y este fin de semana no puedo”. No grita, no se justifica de más, no cede."
+    },
+    {
+     "kind": "heading",
+     "text": "Entrenamiento"
+    },
+    {
+     "kind": "paragraph",
+     "text": "1. Autoevaluación de tendencias (5 min). Califica cada afirmación del 1 (casi nunca) al 5 (casi siempre). Es una herramienta de reflexión, no un test clínico ni un diagnóstico."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• 1. Digo que sí aunque quiera decir que no."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• 2. Me cuesta pedir ayuda porque no quiero molestar."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• 3. Me quedo en silencio en una reunión aunque no esté de acuerdo."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• 4. Subo la voz o interrumpo cuando siento que no me escuchan."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• 5. Cuando alguien se equivoca, se lo digo de forma que se sienta mal."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• 6. En una discusión me importa más ganar que entender."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• 7. Cuando algo me molesta, lo dejo ver con silencios, sarcasmo o indirectas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• 8. Acepto hacer algo y luego lo hago tarde o a medias a propósito."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• 9. Puedo decir que no sin sentir que debo justificarme demasiado."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• 10. Expreso mi desacuerdo y al mismo tiempo reconozco el punto del otro."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Saca el promedio de cada grupo: 1 a 3 (pasivo), 4 a 6 (agresivo), 7 y 8 (pasivo-agresivo), 9 y 10 (asertivo). El promedio más alto entre los tres primeros grupos es tu tendencia a vigilar; el del último grupo es tu base asertiva."
+    },
+    {
+     "kind": "paragraph",
+     "text": "2. Tres frases propias (10 min). Escribe una petición, un no y un desacuerdo para situaciones reales de tu vida, con la estructura de esta clase."
+    },
+    {
+     "kind": "paragraph",
+     "text": "3. Reto integrador: la conversación que has postergado (2 a 3 min, grabado). Elige una conversación real que llevas tiempo evitando. Prepárala con lo visto: qué necesitas y qué efecto buscas, una petición clara, voz y cuerpo congruentes, paráfrasis y validación, y firmeza respetuosa. Grábala como simulación con una persona que haga el papel del otro o, si practicas a solas, interpretando ambos papeles y cambiando de silla en cada turno."
+    },
+    {
+     "kind": "paragraph",
+     "text": "4. Evalúa con la rúbrica (10 min). Califica del 1 al 5 cada criterio: claridad de la petición, escucha y paráfrasis, tono y cuerpo congruentes, manejo de la emoción, respeto por la otra persona, y acuerdo o siguiente paso. El máximo es 30."
+    },
+    {
+     "kind": "paragraph",
+     "text": "5. Analízala con el Coach Interactivo. Sube tu grabación y compara su análisis con tu autoevaluación. Elige un criterio para mejorar."
+    },
+    {
+     "kind": "heading",
+     "text": "Mi práctica"
+    },
+    {
+     "kind": "prompt",
+     "text": "En tu autoevaluación, ¿qué tendencia apareció más alta y en qué relaciones se nota más?"
+    },
+    {
+     "kind": "prompt",
+     "text": "¿Qué te ha costado no tener la conversación que elegiste para tu reto?"
+    },
+    {
+     "kind": "prompt",
+     "text": "¿A qué petición, no o desacuerdo te vas a comprometer en la vida real esta semana?"
+    },
+    {
+     "kind": "prompt",
+     "text": "En la rúbrica de tu reto, ¿qué criterio salió más bajo y qué harás diferente en la siguiente versión?"
+    },
+    {
+     "kind": "heading",
+     "text": "Comprueba lo aprendido"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Un colega te pide por cuarta vez que hagas su parte del reporte. Ya le dijiste que no y vuelve a insistir con nuevos argumentos. ¿Qué respuesta es asertiva?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) “Está bien, lo hago, pero es la última vez.”"
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) “Entiendo que estás presionado. Aun así, no voy a poder hacerlo.”"
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) “¿Otra vez? Deberías organizarte mejor.”"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: b) Aplica el disco rayado (Smith, 1975): reconoce al otro y repite el no sin nuevas justificaciones. La primera respuesta es pasiva y la tercera, agresiva."
+    },
+    {
+     "kind": "paragraph",
+     "text": "En una junta, alguien dice que tu propuesta “no tiene ni pies ni cabeza”. ¿Cuál es la respuesta más asertiva?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) Quedarte callado y luego comentar con otros que esa persona nunca aporta nada."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) “Puede que no la haya explicado bien. ¿Qué parte te parece más débil? Me interesa revisarla.”"
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) “Pues la tuya tampoco es brillante.”"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: b) Es un banco de niebla: reconoce la parte posible de la crítica y abre la conversación sin atacar. La primera es pasivo-agresiva y la tercera, agresiva."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Una persona dice: “Yo soy muy asertiva: le digo a cada quien sus verdades en la cara, me duela a quien me duela”. ¿Qué es lo más preciso?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) Tiene razón: la asertividad es decir todo sin filtro."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) Describe un estilo más cercano a la agresividad: la asertividad incluye respetar los derechos y necesidades del otro."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) Es asertiva solo si lo dice con una sonrisa."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: b) Alberti y Emmons (1970) definen la asertividad como expresarte sin violar los derechos de los demás. Y el exceso de asertividad también se evalúa mal (Ames y Flynn, 2007)."
+    },
+    {
+     "kind": "heading",
+     "text": "Mi fortaleza de hoy y mi siguiente mejora"
+    },
+    {
+     "kind": "prompt",
+     "text": "Mi fortaleza de hoy fue…"
+    },
+    {
+     "kind": "prompt",
+     "text": "Mi siguiente mejora será…"
+    },
+    {
+     "kind": "heading",
+     "text": "Para la sesión en vivo"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Esta sesión es en vivo para las dos modalidades: si estudias en autodidacta, te unes al grupo junto con quienes llevan la mentoría. La guía Fernando Zea o un instructor del método, por Zoom (60 min) o de forma presencial en Guadalajara (75 min)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Qué preparar: tu reto grabado y tu autoevaluación con la rúbrica."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Cómo se trabaja: en tríos, cada persona presenta su reto en vivo o reproduce un fragmento. Quien habla sostiene la conversación postergada; quien responde interpreta a la otra persona con resistencias realistas; quien observa califica con la rúbrica de conversación. El instructor da a cada persona una fortaleza concreta y una mejora prioritaria. En la versión presencial se repite la conversación con la corrección. Al cierre recibes la evaluación de tu reto, que cuenta para el certificado, y la tarea de la clase 7."
+    }
+   ],
+   "quiz": [
+    {
+     "question": "Un colega te pide por cuarta vez que hagas su parte del reporte. Ya le dijiste que no y vuelve a insistir con nuevos argumentos. ¿Qué respuesta es asertiva?",
+     "options": [
+      "“Está bien, lo hago, pero es la última vez.”",
+      "“Entiendo que estás presionado. Aun así, no voy a poder hacerlo.”",
+      "“¿Otra vez? Deberías organizarte mejor.”"
+     ],
+     "answer": "b",
+     "explanation": "Aplica el disco rayado (Smith, 1975): reconoce al otro y repite el no sin nuevas justificaciones. La primera respuesta es pasiva y la tercera, agresiva."
+    },
+    {
+     "question": "En una junta, alguien dice que tu propuesta “no tiene ni pies ni cabeza”. ¿Cuál es la respuesta más asertiva?",
+     "options": [
+      "Quedarte callado y luego comentar con otros que esa persona nunca aporta nada.",
+      "“Puede que no la haya explicado bien. ¿Qué parte te parece más débil? Me interesa revisarla.”",
+      "“Pues la tuya tampoco es brillante.”"
+     ],
+     "answer": "b",
+     "explanation": "Es un banco de niebla: reconoce la parte posible de la crítica y abre la conversación sin atacar. La primera es pasivo-agresiva y la tercera, agresiva."
+    },
+    {
+     "question": "Una persona dice: “Yo soy muy asertiva: le digo a cada quien sus verdades en la cara, me duela a quien me duela”. ¿Qué es lo más preciso?",
+     "options": [
+      "Tiene razón: la asertividad es decir todo sin filtro.",
+      "Describe un estilo más cercano a la agresividad: la asertividad incluye respetar los derechos y necesidades del otro.",
+      "Es asertiva solo si lo dice con una sonrisa."
+     ],
+     "answer": "b",
+     "explanation": "Alberti y Emmons (1970) definen la asertividad como expresarte sin violar los derechos de los demás. Y el exceso de asertividad también se evalúa mal (Ames y Flynn, 2007)."
+    }
+   ]
+  },
+  {
+   "id": "clase-07",
+   "kind": "session",
+   "title": "CLASE 07 · Hablar sin herir",
+   "sessionNumber": 7,
+   "liveForAll": false,
+   "blocks": [
+    {
+     "kind": "heading",
+     "text": "Reflexión para pensar y subrayar"
+    },
+    {
+     "kind": "paragraph",
+     "text": "“El reproche describe a la otra persona; la petición le dice cómo ayudarte.”"
+    },
+    {
+     "kind": "heading",
+     "text": "Lo que vas a lograr"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Separar una observación de una evaluación en cualquier frase que vayas a decir."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Convertir un reproche en un mensaje de cuatro partes: hecho, emoción, necesidad y petición."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Recibir una crítica escuchando la necesidad que hay detrás, sin contraatacar."
+    },
+    {
+     "kind": "heading",
+     "text": "La idea clave"
+    },
+    {
+     "kind": "paragraph",
+     "text": "En la clase 6 practicaste la firmeza: pedir y decir que no sin pasividad ni agresión. Ahora vas a afinar cómo se dice lo difícil para que la otra persona pueda escucharlo. Casi todos los conflictos cotidianos empiezan igual: algo nos molesta y lo expresamos como un juicio sobre la otra persona (“eres un desconsiderado”, “nunca me tomas en cuenta”). El juicio provoca defensa, la defensa provoca otro juicio y la conversación se convierte en un juicio sin juez."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La alternativa que trabajaremos tiene cuatro pasos. Los vamos a llamar hecho, emoción, necesidad y petición:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "1. Hecho (observación). Lo que una cámara habría grabado: concreto, sin adjetivos ni generalizaciones. “Ayer llegaste a las 9:40 y la junta era a las 9:00” es un hecho. “Siempre llegas tarde” es una evaluación."
+    },
+    {
+     "kind": "paragraph",
+     "text": "2. Emoción. Lo que sientes, nombrado con precisión: preocupado, frustrado, cansado, triste, inquieto. Cuidado con los falsos sentimientos: “me siento ignorado”, “me siento manipulado” o “siento que no te importa” no describen lo que ocurre dentro de ti, sino lo que crees que la otra persona te hizo. Son interpretaciones disfrazadas de emoción. Detrás de “me siento ignorado” puede haber tristeza, soledad o enojo; nombra eso."
+    },
+    {
+     "kind": "paragraph",
+     "text": "3. Necesidad. Lo que es valioso para ti y está en juego: respeto por tu tiempo, cooperación, descanso, confianza, claridad. Distingue la necesidad de la estrategia. “Necesito que me llames todos los días” es una estrategia; la necesidad puede ser cercanía o tranquilidad, y quizá haya otras formas de atenderla."
+    },
+    {
+     "kind": "paragraph",
+     "text": "4. Petición. Una acción concreta, positiva (lo que sí quieres) y realizable ahora: “¿Podrías avisarme por mensaje si vas a llegar más de diez minutos tarde?”. La diferencia entre petición y exigencia no está en las palabras, sino en lo que pasa si la otra persona dice que no. Si respondes con castigo o culpa, era una exigencia."
+    },
+    {
+     "kind": "paragraph",
+     "text": "No es un guion rígido: es una manera de pensar qué ocurrió, cuestionar el juicio que traes y comunicar lo que necesitas para que la otra persona pueda colaborar."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El mismo modelo sirve al revés. Cuando alguien te critica con dureza, puedes escuchar los cuatro pasos que la otra persona no supo decir: ¿qué hecho le molestó?, ¿qué siente?, ¿qué necesita?, ¿qué me está pidiendo? Responder a la necesidad, y no al tono, suele bajar la tensión en segundos."
+    },
+    {
+     "kind": "heading",
+     "text": "Lo que dice la evidencia"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Rosenberg (2015), Nonviolent Communication: A Language of Life (3.ª ed.), propone los cuatro"
+    },
+    {
+     "kind": "paragraph",
+     "text": "componentes que adaptamos aquí: observación, sentimiento, necesidad y petición, así como la distinción entre petición y exigencia y entre sentimientos y palabras que expresan interpretación. Es un modelo práctico con amplia difusión en mediación, educación y salud; la investigación controlada sobre sus efectos todavía es limitada, por eso lo enseñamos como herramienta y no como fórmula garantizada."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• La distinción entre hecho e inferencia conecta con la escalera de inferencias (Argyris, 1990)"
+    },
+    {
+     "kind": "paragraph",
+     "text": "que viste en la clase 3: un reproche suele ser una conclusión en lo alto de la escalera."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Mito desmentido: “Ser honesto es decir todo lo que pienso, tal como lo pienso”. La honestidad no exige"
+    },
+    {
+     "kind": "paragraph",
+     "text": "juicios ni etiquetas. Puedes ser completamente sincero sobre lo que observas, sientes y necesitas sin calificar a la otra persona. Lo que hiere no es la verdad, sino la evaluación presentada como verdad."
+    },
+    {
+     "kind": "heading",
+     "text": "Ejemplo"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Situación reconocible: en casa, una persona siempre termina lavando los trastes sola."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Reproche: “Nunca ayudas en nada. Eres un cómodo”."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Mensaje de cuatro pasos: “Esta semana lavé los trastes las cinco noches (hecho). Me siento cansada y algo frustrada (emoción), porque para mí es importante que las tareas de la casa sean compartidas (necesidad). ¿Podemos acordar hoy qué noches te tocan a ti? (petición)”."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El segundo mensaje no es tímido: es más fuerte porque un hecho es mucho más difícil de discutir que un juicio. El mensaje verdadero: cuando quitas el juicio, le quitas a la otra persona el motivo para defenderse."
+    },
+    {
+     "kind": "heading",
+     "text": "Entrenamiento"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Cronómetro a la mano. Total aproximado: 35 minutos."
+    },
+    {
+     "kind": "paragraph",
+     "text": "1. Detector de evaluaciones (5 min). Escribe cinco frases que hayas dicho o pensado esta semana sobre alguien. Subraya cada palabra que sea juicio: “siempre”, “nunca”, “flojo”, “grosero”, “exagerado”. Reescribe cada frase como lo que habría grabado una cámara."
+    },
+    {
+     "kind": "paragraph",
+     "text": "2. Seis reproches transformados (12 min, 2 min cada uno). Convierte estos reproches en mensajes de hecho, emoción, necesidad y petición:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• En el trabajo: “Otra vez me mandas todo a última hora”."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• En pareja: “Estás pegado al celular, no te importo”."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Con un hijo adolescente: “Eres un irresponsable, tu cuarto es un desastre”."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Con un amigo: “Solo me buscas cuando necesitas algo”."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Con un cliente: “Ustedes nunca pagan a tiempo”."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Con un compañero de equipo: “Te luces con mi trabajo en las juntas”."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Revisa cada uno: ¿el hecho es observable?, ¿la emoción es tuya y no una acusación?, ¿la necesidad es universal y no una estrategia?, ¿la petición es concreta y admite un no?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "3. Tu situación real (8 min). Elige una molestia actual que no hayas expresado. Escribe tu mensaje de cuatro pasos y léelo en voz alta tres veces, hasta que suene natural y no a fórmula."
+    },
+    {
+     "kind": "paragraph",
+     "text": "4. Grabación (5 min). Grábate diciendo el mensaje como si la persona estuviera frente a ti (máximo 60 segundos). Observa: ¿tu tono acompaña o contradice las palabras? Sube la grabación al Coach Interactivo para revisar ritmo, muletillas y congruencia del tono."
+    },
+    {
+     "kind": "paragraph",
+     "text": "5. Recibir una crítica (5 min). Imagina que te dicen: “Contigo no se puede hablar”. Escribe una respuesta que adivine el hecho, la emoción y la necesidad de la otra persona: “¿Te refieres a lo de ayer en la junta? ¿Te sentiste frustrado porque necesitabas que te dejara terminar?”."
+    },
+    {
+     "kind": "heading",
+     "text": "Mi práctica"
+    },
+    {
+     "kind": "prompt",
+     "text": "¿Qué reproche repites con más frecuencia y qué necesidad tuya está detrás de él?"
+    },
+    {
+     "kind": "prompt",
+     "text": "Escribe tu mensaje completo de hecho, emoción, necesidad y petición para la situación real que elegiste."
+    },
+    {
+     "kind": "prompt",
+     "text": "¿Qué falso sentimiento usas a menudo (“me siento ignorado”, “me siento atacado”) y qué emoción real hay detrás?"
+    },
+    {
+     "kind": "heading",
+     "text": "Comprueba lo aprendido"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Quieres hablar con un colega que interrumpe en las juntas. ¿Qué frase es una observación?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) “Eres muy irrespetuoso cuando hablo”."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) “En la junta de hoy me interrumpiste tres veces antes de terminar mi propuesta”."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) “Siempre quieres ser el centro de atención”."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: b) Describe lo que una cámara habría registrado, sin adjetivos ni generalizaciones; las otras dos son evaluaciones que invitan a defenderse."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Una amiga dice: “Me siento abandonada por ti”. ¿Cómo lo interpretas con lo visto en clase?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) Es una interpretación sobre lo que tú hiciste; detrás puede haber tristeza o soledad y una necesidad de cercanía."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) Es la emoción exacta que siente y no hay nada más que explorar."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) Es una petición clara que debes cumplir de inmediato."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: a) “Abandonada” describe lo que cree que le hicieron; escuchar la emoción y la necesidad de fondo te permite responder sin defenderte."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Le pides a tu pareja que te acompañe esta noche a una cena de trabajo. Te responde que no podrá y tú le dejas de hablar el resto del día. ¿Qué ocurrió?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) Fue una petición bien hecha, porque era concreta."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) Fue una exigencia: el “no” recibió un castigo."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) Fue un hecho mal descrito."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: b) La diferencia entre petición y exigencia se ve en la reacción ante el “no”. Una petición admite negociar otra estrategia para la misma necesidad."
+    },
+    {
+     "kind": "heading",
+     "text": "Mi fortaleza de hoy y mi siguiente mejora"
+    },
+    {
+     "kind": "prompt",
+     "text": "Mi fortaleza de hoy fue…"
+    },
+    {
+     "kind": "prompt",
+     "text": "Mi siguiente mejora será…"
+    },
+    {
+     "kind": "heading",
+     "text": "Para la sesión en vivo"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Mentoría (Zoom 60 min o presencial en Guadalajara 75 min). Llega con tus seis reproches transformados y tu mensaje real escrito. Aula invertida: no repasamos teoría, practicamos."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Inicio (5 min) y dudas sobre falsos sentimientos y la diferencia entre necesidad y estrategia"
+    },
+    {
+     "kind": "paragraph",
+     "text": "(10 min)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Práctica en tríos (35 min en Zoom, 50 en presencial). Roles que rotan: quien habla dice su"
+    },
+    {
+     "kind": "paragraph",
+     "text": "mensaje de cuatro pasos; quien responde reacciona como lo haría la persona real, incluso con una crítica dura; quien observa usa la rúbrica (claridad de la petición, tono y cuerpo congruentes, respeto por la otra persona) y anota una frase exacta que funcionó y una que sonó a juicio. En una segunda ronda, quien habla practica recibir la crítica traduciéndola a hecho, emoción y necesidad."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Cierre y tarea (10 min): cada persona se compromete a decir su mensaje real esta semana."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Autodidacta. Haz el mismo ejercicio con una persona de confianza que interprete a tu interlocutor, o grábate respondiendo a una crítica leída en voz alta. Autoevalúate con la rúbrica del curso y guarda tu calificación para ver tu avance hacia el proyecto final."
+    }
+   ],
+   "quiz": [
+    {
+     "question": "Quieres hablar con un colega que interrumpe en las juntas. ¿Qué frase es una observación?",
+     "options": [
+      "“Eres muy irrespetuoso cuando hablo”.",
+      "“En la junta de hoy me interrumpiste tres veces antes de terminar mi propuesta”.",
+      "“Siempre quieres ser el centro de atención”."
+     ],
+     "answer": "b",
+     "explanation": "Describe lo que una cámara habría registrado, sin adjetivos ni generalizaciones; las otras dos son evaluaciones que invitan a defenderse."
+    },
+    {
+     "question": "Una amiga dice: “Me siento abandonada por ti”. ¿Cómo lo interpretas con lo visto en clase?",
+     "options": [
+      "Es una interpretación sobre lo que tú hiciste; detrás puede haber tristeza o soledad y una necesidad de cercanía.",
+      "Es la emoción exacta que siente y no hay nada más que explorar.",
+      "Es una petición clara que debes cumplir de inmediato."
+     ],
+     "answer": "a",
+     "explanation": "“Abandonada” describe lo que cree que le hicieron; escuchar la emoción y la necesidad de fondo te permite responder sin defenderte."
+    },
+    {
+     "question": "Le pides a tu pareja que te acompañe esta noche a una cena de trabajo. Te responde que no podrá y tú le dejas de hablar el resto del día. ¿Qué ocurrió?",
+     "options": [
+      "Fue una petición bien hecha, porque era concreta.",
+      "Fue una exigencia: el “no” recibió un castigo.",
+      "Fue un hecho mal descrito."
+     ],
+     "answer": "b",
+     "explanation": "La diferencia entre petición y exigencia se ve en la reacción ante el “no”. Una petición admite negociar otra estrategia para la misma necesidad."
+    }
+   ]
+  },
+  {
+   "id": "clase-08",
+   "kind": "session",
+   "title": "CLASE 08 · Emociones en la conversación",
+   "sessionNumber": 8,
+   "liveForAll": false,
+   "blocks": [
+    {
+     "kind": "heading",
+     "text": "Reflexión para pensar y subrayar"
+    },
+    {
+     "kind": "paragraph",
+     "text": "“La emoción no es el problema; el problema es hablar antes de saber qué emoción traes.”"
+    },
+    {
+     "kind": "heading",
+     "text": "Lo que vas a lograr"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Nombrar con precisión la emoción que sientes antes, durante y después de una conversación tensa."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Aplicar una pausa de regulación (respiración y reinterpretación) antes de responder."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Detectar una creencia que te limita y reescribirla con evidencia."
+    },
+    {
+     "kind": "heading",
+     "text": "La idea clave"
+    },
+    {
+     "kind": "paragraph",
+     "text": "En la clase 7 aprendiste a decir lo que sientes sin acusar. Pero a veces la emoción llega antes que las palabras: se acelera el corazón y respondes algo de lo que luego te arrepientes. Esta clase es sobre ese instante."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Las emociones no se apagan con fuerza de voluntad, pero sí se pueden regular: influir en cuándo aparecen, cuánto duran y cómo se expresan. Para la vida diaria basta un modelo sencillo con cuatro momentos en los que puedes intervenir:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "1. Antes de la situación: elegir el momento y el lugar de una conversación delicada (no en el pasillo, no a medianoche, no por mensaje si es algo serio)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "2. Dónde pones la atención: enfocarte en el objetivo de la conversación y no en el gesto que te molestó."
+    },
+    {
+     "kind": "paragraph",
+     "text": "3. Cómo interpretas lo que pasa: la historia que te cuentas sobre la situación. Es el punto de mayor poder."
+    },
+    {
+     "kind": "paragraph",
+     "text": "4. Cómo respondes: la pausa, la respiración y las palabras que eliges, aunque la emoción ya esté presente."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Tres herramientas prácticas acompañan este modelo:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Ponerle nombre. Decirte “estoy enojado y también avergonzado” no es un detalle: nombrar la"
+    },
+    {
+     "kind": "paragraph",
+     "text": "emoción ayuda a tomar distancia de ella. Cuanto más preciso el vocabulario, mejor: no es lo mismo frustración que decepción."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Reinterpretar la activación. El corazón acelerado antes de una conversación importante no"
+    },
+    {
+     "kind": "paragraph",
+     "text": "significa necesariamente miedo; también puede ser energía disponible. Decirte “estoy entusiasmado” suele funcionar mejor que intentar convencerte de que estás tranquilo."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• La pausa. Entre lo que te dicen y lo que respondes cabe una respiración. Una exhalación larga"
+    },
+    {
+     "kind": "paragraph",
+     "text": "y una frase puente (“déjame pensarlo un segundo”) evitan muchas respuestas automáticas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Por último, muchas reacciones intensas no las provoca lo que ocurre, sino lo que creemos sobre lo que ocurre. Es el esquema A-B-C: un acontecimiento (tu jefe no responde tu correo), una creencia (“seguro está molesto conmigo”, “no valgo para este puesto”) y una consecuencia (ansiedad, evitarlo, escribir un correo defensivo). Si cambias la creencia, cambia la consecuencia. Ese es el corazón de cuestionar en nuestro método: revisar la historia antes de actuar."
+    },
+    {
+     "kind": "heading",
+     "text": "Lo que dice la evidencia"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Gross (1998) propuso el modelo de proceso de la regulación emocional, con estrategias que"
+    },
+    {
+     "kind": "paragraph",
+     "text": "actúan en distintos momentos: selección y modificación de la situación, despliegue de la atención, cambio cognitivo y modulación de la respuesta. Nuestros cuatro momentos son una versión simplificada. Trabajos posteriores del mismo grupo (Gross y John, 2003) asocian la reinterpretación con mejores resultados sociales y de bienestar que la supresión habitual de la expresión emocional."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Lieberman et al. (2007), en Psychological Science, encontraron que etiquetar con palabras la"
+    },
+    {
+     "kind": "paragraph",
+     "text": "emoción de rostros con expresiones emocionales se asociaba con menor actividad de la amígdala que otras formas de procesarlas. Es la base de “nombrarlo para domarlo”."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Brooks (2014), en Journal of Experimental Psychology: General, mostró que las personas que se"
+    },
+    {
+     "kind": "paragraph",
+     "text": "decían “estoy entusiasmado” antes de cantar, hablar en público o resolver problemas de matemáticas se desempeñaban mejor que quienes se decían “estoy tranquilo” o “estoy nervioso”."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Ellis (1962), con el modelo A-B-C, y Beck (1976), con la terapia cognitiva, sentaron las bases del trabajo con"
+    },
+    {
+     "kind": "paragraph",
+     "text": "creencias que hoy usa la psicología clínica. Aquí lo aplicamos a la comunicación cotidiana, no como terapia."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Balban et al. (2023), en Cell Reports Medicine, compararon en un estudio aleatorizado y"
+    },
+    {
+     "kind": "paragraph",
+     "text": "breve (un mes, cinco minutos al día) varios ejercicios de respiración con la meditación de atención plena. El suspiro cíclico, con exhalaciones prolongadas, mostró una mejora del estado de ánimo algo mayor. Es un resultado prometedor pero preliminar; lo usamos como herramienta útil, no como cura."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Mito desmentido: “Hay que sacar el enojo: gritar o golpear un cojín ayuda a desahogarse”. **Bushman"
+    },
+    {
+     "kind": "paragraph",
+     "text": "(2002)** encontró que desahogarse golpeando un saco mientras se pensaba en la persona que provocó el enojo aumentó el enojo y la agresividad posterior, en lugar de reducirlos. Descargar no es regular."
+    },
+    {
+     "kind": "heading",
+     "text": "Ejemplo"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Situación reconocible: en una reunión familiar, alguien comenta frente a todos que “tú siempre llegas tarde a todo”."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Sin regulación: respondes de inmediato con otra acusación y la comida termina en silencio incómodo."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Con regulación: notas el calor en la cara y te nombras la emoción (“vergüenza y enojo”). Haces una exhalación larga. Te preguntas qué estás creyendo (“todos piensan que soy irresponsable”) y si es cierto. Respondes: “Hoy sí llegué tarde, lo reconozco. Prefiero que lo platiquemos después, a solas”."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El mensaje verdadero: regularte no es reprimirte; es elegir cuándo y cómo expresas lo que sientes."
+    },
+    {
+     "kind": "heading",
+     "text": "Entrenamiento"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Total aproximado: 35 minutos."
+    },
+    {
+     "kind": "paragraph",
+     "text": "1. Vocabulario emocional (5 min). Escribe diez emociones distintas que hayas sentido este mes. Para cada una, anota una situación concreta. Si solo encuentras “bien”, “mal” y “estresado”, amplía con matices: inquieto, decepcionado, aliviado, resentido, orgulloso."
+    },
+    {
+     "kind": "paragraph",
+     "text": "2. Respiración de regulación (5 min). Practica el suspiro cíclico: inhala por la nariz, añade una segunda inhalación corta para llenar los pulmones y exhala lento por la boca, más largo que la inhalación. Repite durante cinco minutos con cronómetro. Si te mareas, detente y respira normal."
+    },
+    {
+     "kind": "paragraph",
+     "text": "3. Bitácora emocional de una conversación tensa (10 min). Recuerda una conversación reciente que se complicó. Completa: ¿qué ocurrió (hecho)?, ¿qué sentí en el cuerpo?, ¿qué emoción era?, ¿qué me dije en ese momento?, ¿qué respondí?, ¿en cuál de los cuatro momentos pude intervenir?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "4. Reescribir una creencia (10 min). Elige una creencia que te frene al hablar (“si pongo un límite me van a dejar de querer”). Busca evidencia a favor y en contra. Escribe una creencia alternativa realista, no un eslogan positivo: “Algunas personas pueden molestarse al principio; las relaciones sanas aguantan un límite dicho con respeto”."
+    },
+    {
+     "kind": "paragraph",
+     "text": "5. Grabación (5 min). Grábate respondiendo a una provocación que alguien te lee en voz alta (o que tú grabas antes): primero pausa y exhalación, después la frase puente y tu respuesta. Sube el video al Coach Interactivo y observa si tu ritmo y tu tono reflejan calma o prisa."
+    },
+    {
+     "kind": "heading",
+     "text": "Mi práctica"
+    },
+    {
+     "kind": "prompt",
+     "text": "¿Qué emoción aparece con más frecuencia en tus conversaciones difíciles y cómo la notas en el cuerpo?"
+    },
+    {
+     "kind": "prompt",
+     "text": "¿Cuál es la creencia que más te limita al comunicarte y cómo la reescribiste?"
+    },
+    {
+     "kind": "prompt",
+     "text": "¿En cuál de los cuatro momentos de regulación te conviene intervenir más a menudo y por qué?"
+    },
+    {
+     "kind": "heading",
+     "text": "Comprueba lo aprendido"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Antes de pedir un aumento sientes el corazón acelerado. ¿Qué te conviene decirte según la evidencia?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) “Estoy entusiasmado, tengo energía para esta conversación”."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) “Cálmate, no pasa nada”, repetido hasta que se te quite."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) Nada: es mejor ignorar lo que sientes."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: a) En los estudios de Brooks (2014), reinterpretar la activación como entusiasmo mejoró el desempeño más que decirse “estoy tranquilo”."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Tu compañero no te saluda en la mañana y pasas el día convencido de que está molesto contigo. ¿Dónde está la clave para cambiar cómo te sientes?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) En el acontecimiento: exigirle que te salude."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) En la creencia: revisar si hay evidencia de que está molesto o si hay otras explicaciones."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) En la consecuencia: aguantar la ansiedad hasta que pase."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: b) En el esquema A-B-C, la creencia es la que produce la emoción; cuestionarla con evidencia cambia la consecuencia."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Después de una discusión, alguien te recomienda golpear un cojín para “sacar el enojo”. ¿Qué responde la evidencia?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) Es la mejor forma de liberar tensión."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) Desahogarse así puede aumentar el enojo; es mejor nombrar la emoción, respirar y reinterpretar."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) Funciona solo si se hace con mucha fuerza."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: b) Bushman (2002) encontró más enojo y agresividad tras desahogarse golpeando; regular no es descargar."
+    },
+    {
+     "kind": "heading",
+     "text": "Mi fortaleza de hoy y mi siguiente mejora"
+    },
+    {
+     "kind": "prompt",
+     "text": "Mi fortaleza de hoy fue…"
+    },
+    {
+     "kind": "prompt",
+     "text": "Mi siguiente mejora será…"
+    },
+    {
+     "kind": "heading",
+     "text": "Para la sesión en vivo"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Mentoría (Zoom 60 min o presencial en Guadalajara 75 min). Trae tu bitácora emocional y tu creencia reescrita. Aula invertida: la sesión es para practicar bajo presión controlada."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Inicio (5 min) y dudas sobre el esquema A-B-C y la respiración (10 min)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Práctica en tríos (35 min en Zoom, 50 en presencial). Quien habla plantea un tema delicado"
+    },
+    {
+     "kind": "paragraph",
+     "text": "real; quien responde introduce una provocación moderada y pactada; quien observa usa la rúbrica, con atención especial al manejo de la emoción y a tono y cuerpo congruentes, y cronometra cuántos segundos de pausa hubo antes de responder. Rotan los roles y, al final, cada persona comparte qué creencia apareció en el momento."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Cierre y tarea (10 min): aplicar la pausa y la frase puente en una conversación real."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Autodidacta. Pide a alguien de confianza que te lea tres provocaciones distintas y grábate respondiendo con pausa, nombre de la emoción y frase puente. Autoevalúate con la rúbrica y anota en tu bitácora lo que aprendiste."
+    }
+   ],
+   "quiz": [
+    {
+     "question": "Antes de pedir un aumento sientes el corazón acelerado. ¿Qué te conviene decirte según la evidencia?",
+     "options": [
+      "“Estoy entusiasmado, tengo energía para esta conversación”.",
+      "“Cálmate, no pasa nada”, repetido hasta que se te quite.",
+      "Nada: es mejor ignorar lo que sientes."
+     ],
+     "answer": "a",
+     "explanation": "En los estudios de Brooks (2014), reinterpretar la activación como entusiasmo mejoró el desempeño más que decirse “estoy tranquilo”."
+    },
+    {
+     "question": "Tu compañero no te saluda en la mañana y pasas el día convencido de que está molesto contigo. ¿Dónde está la clave para cambiar cómo te sientes?",
+     "options": [
+      "En el acontecimiento: exigirle que te salude.",
+      "En la creencia: revisar si hay evidencia de que está molesto o si hay otras explicaciones.",
+      "En la consecuencia: aguantar la ansiedad hasta que pase."
+     ],
+     "answer": "b",
+     "explanation": "En el esquema A-B-C, la creencia es la que produce la emoción; cuestionarla con evidencia cambia la consecuencia."
+    },
+    {
+     "question": "Después de una discusión, alguien te recomienda golpear un cojín para “sacar el enojo”. ¿Qué responde la evidencia?",
+     "options": [
+      "Es la mejor forma de liberar tensión.",
+      "Desahogarse así puede aumentar el enojo; es mejor nombrar la emoción, respirar y reinterpretar.",
+      "Funciona solo si se hace con mucha fuerza."
+     ],
+     "answer": "b",
+     "explanation": "Bushman (2002) encontró más enojo y agresividad tras desahogarse golpeando; regular no es descargar."
+    }
+   ]
+  },
+  {
+   "id": "clase-09",
+   "kind": "session",
+   "title": "CLASE 09 · Conversaciones difíciles y retroalimentación",
+   "sessionNumber": 9,
+   "liveForAll": false,
+   "blocks": [
+    {
+     "kind": "heading",
+     "text": "Reflexión para pensar y subrayar"
+    },
+    {
+     "kind": "paragraph",
+     "text": "“Una conversación difícil no se gana: se entiende, se cuida y se cierra con un acuerdo.”"
+    },
+    {
+     "kind": "heading",
+     "text": "Lo que vas a lograr"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Preparar una conversación difícil distinguiendo lo que pasó, lo que se siente y lo que está en"
+    },
+    {
+     "kind": "paragraph",
+     "text": "juego para cada identidad."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Dar retroalimentación con la estructura situación, conducta e impacto, y cerrar con un acuerdo."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Pedir y recibir retroalimentación sin defenderte de inmediato."
+    },
+    {
+     "kind": "heading",
+     "text": "La idea clave"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Ya tienes las piezas: claridad (clase 3), escucha (clase 5), firmeza (clase 6), lenguaje sin juicio (clase 7) y regulación emocional (clase 8). Esta clase las integra en la situación que la mayoría evita: la conversación que llevas semanas posponiendo."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Toda conversación difícil contiene, en realidad, tres conversaciones al mismo tiempo:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "1. Qué pasó. Cada persona tiene su versión de los hechos, de quién tiene la culpa y de qué intención había. El error común es discutir quién tiene la razón. Más útil: preguntar qué información tiene la otra persona que tú no tienes, y separar intención de impacto: que te haya afectado no prueba que lo hiciera a propósito."
+    },
+    {
+     "kind": "paragraph",
+     "text": "2. Lo que sentimos. Las emociones están presentes aunque nadie las nombre. Si no se dicen, se filtran en el tono, en los silencios y en los correos."
+    },
+    {
+     "kind": "paragraph",
+     "text": "3. Quién soy. Lo que la conversación amenaza de tu imagen de ti: “¿soy buen líder?”, “¿soy buena madre?”, “¿soy competente?”. Cuando la identidad se siente atacada, la reacción es desproporcionada. Reconocerlo te devuelve el control."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Con ese mapa, una conversación difícil tiene cuatro tiempos:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Preparar. Escribe qué quieres lograr (no “que me dé la razón”, sino un resultado concreto),"
+    },
+    {
+     "kind": "paragraph",
+     "text": "tu versión de las tres conversaciones y la posible versión de la otra persona."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Abrir sin atacar. Empieza describiendo la diferencia entre ambas visiones como lo haría un"
+    },
+    {
+     "kind": "paragraph",
+     "text": "observador neutral, e invita: “Tú y yo vemos distinto cómo se repartieron las tareas del proyecto. Me gustaría entender tu punto de vista y contarte el mío”."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Sostener con curiosidad. Pregunta más de lo que afirmas, parafrasea antes de responder y"
+    },
+    {
+     "kind": "paragraph",
+     "text": "vuelve al objetivo cuando la conversación se desvíe."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Cerrar con un acuerdo. Quién hace qué y para cuándo, y cuándo volverán a revisar. Una"
+    },
+    {
+     "kind": "paragraph",
+     "text": "conversación sin siguiente paso se tiene que repetir."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La retroalimentación es una conversación difícil pequeña y frecuente. Usaremos una estructura de tres partes: situación (cuándo y dónde), conducta (lo observable que hizo la persona) e impacto (el efecto que tuvo). Después, una pregunta y una petición. Y la habilidad más subestimada: pedir retroalimentación de forma concreta (“¿qué es una cosa que podría hacer distinto en las juntas?”) y recibirla separando lo que se dice de quién lo dice y de cómo te hace sentir."
+    },
+    {
+     "kind": "heading",
+     "text": "Lo que dice la evidencia"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Stone, Patton y Heen (1999), en Difficult Conversations, describen las tres conversaciones"
+    },
+    {
+     "kind": "paragraph",
+     "text": "(qué pasó, sentimientos e identidad) y proponen pasar de buscar culpables a comprender la contribución de cada parte."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• El Center for Creative Leadership difunde el modelo situación-conducta-impacto (SBI, por sus"
+    },
+    {
+     "kind": "paragraph",
+     "text": "siglas en inglés) para dar retroalimentación concreta y basada en hechos (Weitzel, 2000)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Stone y Heen (2014), en Thanks for the Feedback, explican por qué la retroalimentación nos"
+    },
+    {
+     "kind": "paragraph",
+     "text": "dispara: porque creemos que es falsa, por la relación con quien la da o porque amenaza nuestra identidad. Reconocer cuál de las tres se activó ayuda a escuchar mejor."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Mito desmentido: “Cualquier retroalimentación ayuda”. Kluger y DeNisi (1996), en un metaanálisis"
+    },
+    {
+     "kind": "paragraph",
+     "text": "amplio, encontraron que la retroalimentación mejora el desempeño en promedio, pero en más de un tercio de los casos lo empeoró, en especial cuando desviaba la atención de la tarea hacia la persona. Por eso hablamos de conductas, no de personalidad."
+    },
+    {
+     "kind": "heading",
+     "text": "Ejemplo"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Situación reconocible: una persona de tu equipo entrega reportes con errores y el cliente ya lo notó."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Retroalimentación vaga: “Tienes que ser más cuidadoso, ¿eh?”."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Retroalimentación útil: “En el reporte del martes para el cliente (situación), tres cifras de ventas no coincidían con el sistema (conducta). El cliente pidió revisar todo el documento y perdimos un día (impacto). ¿Qué pasó desde tu lado? … ¿Te parece si a partir del próximo reporte lo revisamos juntos quince minutos antes de enviarlo?”."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La segunda versión no es más blanda: es más exigente, porque es imposible no entender qué cambiar. El mensaje verdadero: ser claro es una forma de respeto; ser vago es dejar a la otra persona adivinando."
+    },
+    {
+     "kind": "heading",
+     "text": "Entrenamiento"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Total aproximado: 40 minutos."
+    },
+    {
+     "kind": "paragraph",
+     "text": "1. Elige tu conversación real (3 min). Una que hayas pospuesto, con alguien de tu trabajo, familia o pareja. Debe ser real y de intensidad moderada: no empieces por la más dolorosa."
+    },
+    {
+     "kind": "paragraph",
+     "text": "2. Mapa de las tres conversaciones (10 min). Escribe en dos columnas, tu visión y la que imaginas de la otra persona: qué pasó, qué siente cada quien, qué identidad está en juego para cada uno. Marca qué información te falta."
+    },
+    {
+     "kind": "paragraph",
+     "text": "3. Guion de apertura (5 min). Redacta tu primera frase describiendo la diferencia de visiones e invitando a conversar. Léela en voz alta hasta que suene natural."
+    },
+    {
+     "kind": "paragraph",
+     "text": "4. Ensayo grabado (10 min). Pide a alguien de confianza que interprete a la otra persona, o graba las dos voces tú mismo. Practica los cuatro tiempos en cinco minutos como máximo. Sube la grabación al Coach Interactivo y revisa: ¿preguntaste más de lo que afirmaste?, ¿cerraste con un acuerdo concreto?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "5. Retroalimentación situación, conducta e impacto (7 min). Escribe dos: una de reconocimiento (algo que alguien hizo bien) y una de mejora. La de reconocimiento también lleva conducta e impacto; “buen trabajo” no enseña nada."
+    },
+    {
+     "kind": "paragraph",
+     "text": "6. Pide retroalimentación (5 min). Envía hoy a una persona una pregunta concreta: “¿Qué es una cosa que hago en las juntas que te gustaría que hiciera distinto?”. Cuando responda, solo agradece y pregunta un ejemplo."
+    },
+    {
+     "kind": "heading",
+     "text": "Mi práctica"
+    },
+    {
+     "kind": "prompt",
+     "text": "¿Qué identidad tuya se siente amenazada en la conversación que has estado posponiendo?"
+    },
+    {
+     "kind": "prompt",
+     "text": "¿Qué información podría tener la otra persona que tú no tienes?"
+    },
+    {
+     "kind": "prompt",
+     "text": "Escribe tu retroalimentación de mejora completa con situación, conducta, impacto y petición."
+    },
+    {
+     "kind": "prompt",
+     "text": "Cuando recibes una crítica, ¿qué te dispara más: que te parezca falsa, quién la dice o lo que dice de ti?"
+    },
+    {
+     "kind": "heading",
+     "text": "Comprueba lo aprendido"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Vas a hablar con tu socio porque sientes que trabajas más que él. ¿Cuál es la mejor apertura?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) “Tenemos que hablar de por qué nunca haces tu parte”."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) “Creo que vemos distinto cómo se reparte el trabajo. Quiero entender tu visión y contarte la mía”."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) “No es nada grave, pero… bueno, olvídalo”."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: b) Describe la diferencia como un observador neutral e invita a conversar; la primera acusa y la tercera evita el tema."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Un colaborador dice algo que te molesta en una junta. ¿Qué retroalimentación sigue la estructura de la clase?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) “Eres muy negativo y desmotivas al equipo”."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) “Siempre tienes una mala actitud”."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) “En la junta de hoy, cuando dijiste ‘eso no va a funcionar’ sin dar razones, el equipo dejó de proponer ideas. ¿Qué te preocupaba de la propuesta?”."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: c) Incluye situación, conducta observable, impacto y una pregunta; las otras califican la personalidad y, según Kluger y DeNisi (1996), eso puede empeorar el desempeño."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Te dan una crítica y tu primera reacción es pensar “eso no es cierto”. ¿Qué te conviene hacer?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) Explicar de inmediato por qué está equivocado."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) Pedir un ejemplo concreto y buscar qué parte podría ser útil, aunque no estés de acuerdo con todo."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) Aceptarla toda sin preguntar para evitar conflicto."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: b) Stone y Heen (2014) sugieren entender antes de evaluar: pedir ejemplos convierte una etiqueta en información útil."
+    },
+    {
+     "kind": "heading",
+     "text": "Mi fortaleza de hoy y mi siguiente mejora"
+    },
+    {
+     "kind": "prompt",
+     "text": "Mi fortaleza de hoy fue…"
+    },
+    {
+     "kind": "prompt",
+     "text": "Mi siguiente mejora será…"
+    },
+    {
+     "kind": "heading",
+     "text": "Para la sesión en vivo"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Mentoría (Zoom 60 min o presencial en Guadalajara 75 min). Trae tu mapa de las tres conversaciones, tu frase de apertura y tus dos retroalimentaciones escritas. Esta sesión es un ensayo general del proyecto final."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Inicio (5 min) y dudas sobre intención e impacto (10 min)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Práctica en tríos (35 min en Zoom, 50 en presencial). Quien habla conduce su conversación"
+    },
+    {
+     "kind": "paragraph",
+     "text": "real en cinco minutos; quien responde interpreta a la otra persona con las reacciones que quien habla le describió; quien observa califica con la rúbrica completa (claridad de la petición, escucha y paráfrasis, tono y cuerpo, manejo de la emoción, respeto, acuerdo o siguiente paso) y da una retroalimentación de situación, conducta e impacto. Rotan los roles."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Cierre y tarea (10 min): fecha concreta para tener la conversación real."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Autodidacta. Ensaya tu conversación grabada con una persona de confianza o en voz alta frente a la cámara. Autoevalúate con la rúbrica completa y escribe una retroalimentación de situación, conducta e impacto para ti mismo sobre tu ensayo."
+    }
+   ],
+   "quiz": [
+    {
+     "question": "Vas a hablar con tu socio porque sientes que trabajas más que él. ¿Cuál es la mejor apertura?",
+     "options": [
+      "“Tenemos que hablar de por qué nunca haces tu parte”.",
+      "“Creo que vemos distinto cómo se reparte el trabajo. Quiero entender tu visión y contarte la mía”.",
+      "“No es nada grave, pero… bueno, olvídalo”."
+     ],
+     "answer": "b",
+     "explanation": "Describe la diferencia como un observador neutral e invita a conversar; la primera acusa y la tercera evita el tema."
+    },
+    {
+     "question": "Un colaborador dice algo que te molesta en una junta. ¿Qué retroalimentación sigue la estructura de la clase?",
+     "options": [
+      "“Eres muy negativo y desmotivas al equipo”.",
+      "“Siempre tienes una mala actitud”.",
+      "“En la junta de hoy, cuando dijiste ‘eso no va a funcionar’ sin dar razones, el equipo dejó de proponer ideas. ¿Qué te preocupaba de la propuesta?”."
+     ],
+     "answer": "c",
+     "explanation": "Incluye situación, conducta observable, impacto y una pregunta; las otras califican la personalidad y, según Kluger y DeNisi (1996), eso puede empeorar el desempeño."
+    },
+    {
+     "question": "Te dan una crítica y tu primera reacción es pensar “eso no es cierto”. ¿Qué te conviene hacer?",
+     "options": [
+      "Explicar de inmediato por qué está equivocado.",
+      "Pedir un ejemplo concreto y buscar qué parte podría ser útil, aunque no estés de acuerdo con todo.",
+      "Aceptarla toda sin preguntar para evitar conflicto."
+     ],
+     "answer": "b",
+     "explanation": "Stone y Heen (2014) sugieren entender antes de evaluar: pedir ejemplos convierte una etiqueta en información útil."
+    }
+   ]
+  },
+  {
+   "id": "clase-10",
+   "kind": "session",
+   "title": "CLASE 10 · Confianza auténtica",
+   "sessionNumber": 10,
+   "liveForAll": false,
+   "blocks": [
+    {
+     "kind": "heading",
+     "text": "Reflexión para pensar y subrayar"
+    },
+    {
+     "kind": "paragraph",
+     "text": "“La confianza no se finge antes de hablar; se construye cada vez que hablas aunque dudes.”"
+    },
+    {
+     "kind": "heading",
+     "text": "Lo que vas a lograr"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Diseñar una escalera de conversaciones graduadas para ganar confianza con práctica real."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Reescribir tu diálogo interno crítico con un lenguaje firme y compasivo."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Distinguir una vulnerabilidad que acerca de una exposición que no corresponde al contexto."
+    },
+    {
+     "kind": "heading",
+     "text": "La idea clave"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Muchas personas creen que primero necesitan sentirse seguras para después hablar. Funciona al revés: la seguridad es consecuencia de haber hablado, varias veces, en situaciones cada vez más exigentes. Por eso esta clase no trata de motivarte, sino de darte un método."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Autoestima como práctica. La autoestima no es una sensación que se tiene o no se tiene; se alimenta con conductas: vivir con atención a lo que haces, aceptarte, hacerte responsable, afirmar lo que piensas, actuar con propósito y mantener coherencia entre lo que dices y haces. Cada vez que cumples un compromiso contigo, la confianza crece un poco."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Zonas de aprendizaje. Imagina tres círculos. En el centro, la zona de comodidad: lo que ya dominas, donde no hay riesgo ni aprendizaje. En medio, la zona de aprendizaje: retos que te incomodan pero puedes manejar; ahí ocurre el crecimiento. Afuera, la zona de pánico: retos tan grandes que bloquean y dejan un mal recuerdo. El arte está en elegir retos en la zona media y ampliarla poco a poco, no en saltar al vacío."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Autocompasión, no autocomplacencia. Después de una conversación que salió mal, muchas personas se hablan con una dureza que jamás usarían con un amigo. Tratarte con amabilidad no significa bajar el estándar, sino poder mirar el error sin hundirte, reconocer que equivocarse es parte de la experiencia humana y volver a intentarlo."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La trampa del perfeccionismo. “No hablo hasta tener la respuesta perfecta” es una forma elegante de evitar. El perfeccionismo te deja fuera de la conversación justo cuando más se necesita tu voz. La meta del curso es la mejora visible, no la perfección."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Vulnerabilidad con criterio. Mostrarte tal como eres (decir “no lo sé”, “me equivoqué”, “esto me importa”) suele generar cercanía. Pero vulnerabilidad no es contarlo todo a todos: es compartir lo pertinente, con quien corresponde y con un propósito. En una entrevista, decir “me equivoqué en un proyecto y esto aprendí” es valiente; narrar tu vida personal, no."
+    },
+    {
+     "kind": "heading",
+     "text": "Lo que dice la evidencia"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Bandura (1977) identificó las experiencias de dominio (lograr algo uno mismo) como la"
+    },
+    {
+     "kind": "paragraph",
+     "text": "fuente más fuerte de autoeficacia, por encima de la persuasión verbal. Por eso la confianza se entrena con retos graduados."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Branden (1994), en The Six Pillars of Self-Esteem, describe la autoestima como resultado de"
+    },
+    {
+     "kind": "paragraph",
+     "text": "prácticas cotidianas; adaptamos sus ideas de manera general."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Senninger (2000) popularizó el modelo de las zonas de comodidad, aprendizaje y pánico en la"
+    },
+    {
+     "kind": "paragraph",
+     "text": "educación experiencial. Es un modelo didáctico útil, no un hallazgo experimental."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Neff (2003), en Self and Identity, definió la autocompasión con tres componentes: amabilidad"
+    },
+    {
+     "kind": "paragraph",
+     "text": "con uno mismo, humanidad compartida y atención plena. En estudios posteriores, como los de Breines y Chen (2012), tratarse con autocompasión tras un error aumentó la motivación para corregirlo y volver a intentar."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Brown (2012), en Daring Greatly, describe la vulnerabilidad como incertidumbre, riesgo y"
+    },
+    {
+     "kind": "paragraph",
+     "text": "exposición emocional, y la relaciona con la conexión. Es un trabajo de divulgación basado en investigación cualitativa; lo usamos como reflexión, no como regla universal."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Mito desmentido: “Dos minutos en postura de poder elevan la testosterona y bajan el cortisol”. **Ranehill"
+    },
+    {
+     "kind": "paragraph",
+     "text": "et al. (2015)*, en *Psychological Science, con una muestra mayor que el estudio original, no encontraron esos efectos hormonales ni en la toma de riesgos; solo un pequeño aumento en la sensación de poder reportada. Una postura abierta puede hacerte sentir algo más cómodo, pero no reemplaza la práctica. La confianza duradera viene de la exposición gradual y repetida."
+    },
+    {
+     "kind": "heading",
+     "text": "Ejemplo"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Situación reconocible: alguien quiere dejar de quedarse callado en las juntas de trabajo."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Lo que suele intentar: “La próxima junta voy a presentar la propuesta completa frente a la dirección”. Es un salto a la zona de pánico; si sale mal, la conclusión será “yo no sirvo para esto”."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Escalera graduada:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Escalón 1: hacer una pregunta en una junta pequeña."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Escalón 2: apoyar en voz alta la idea de un compañero y añadir un dato."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Escalón 3: proponer una idea breve, de un minuto."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Escalón 4: presentar una propuesta de cinco minutos al equipo."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Escalón 5: presentar ante la dirección."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Cada escalón se repite hasta que baja la incomodidad, y solo entonces se sube. El mensaje verdadero: no esperes a sentirte listo; da el paso del tamaño correcto."
+    },
+    {
+     "kind": "heading",
+     "text": "Entrenamiento"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Total aproximado: 35 minutos."
+    },
+    {
+     "kind": "paragraph",
+     "text": "1. Tu escalera (10 min). Elige una meta de comunicación que hoy te da miedo (decir que no a un familiar, opinar en público, pedir un aumento). Diseña cinco escalones, del más fácil al más difícil. Califica de 0 a 10 la incomodidad que esperas en cada uno."
+    },
+    {
+     "kind": "paragraph",
+     "text": "2. Primer escalón con fecha (2 min). Escribe cuándo y dónde darás el primer paso esta semana."
+    },
+    {
+     "kind": "paragraph",
+     "text": "3. Diálogo interno (10 min). Recuerda una conversación que salió mal. Escribe, sin filtro, lo que te dijiste después. Luego reescríbelo como se lo dirías a un buen amigo: reconoce el error, recuerda que le pasa a cualquiera y define una mejora concreta. Ejemplo: de “siempre lo arruino” a “me trabé al dar el dato; la próxima vez lo llevo anotado”."
+    },
+    {
+     "kind": "paragraph",
+     "text": "4. Una vulnerabilidad pertinente (5 min). Escribe un “no lo sé”, “me equivoqué” o “esto me importa” que podrías decir esta semana en un contexto adecuado. Revisa: ¿es pertinente?, ¿es para esta persona?, ¿tiene propósito?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "5. Grabación (8 min). Graba dos minutos contando un error que cometiste al comunicarte y lo que aprendiste, con tono sereno y sin justificarte. Sube el video al Coach Interactivo para revisar si tu voz y tu ritmo transmiten seguridad o disculpa."
+    },
+    {
+     "kind": "heading",
+     "text": "Mi práctica"
+    },
+    {
+     "kind": "prompt",
+     "text": "¿Cuáles son los cinco escalones de tu escalera y en qué fecha darás el primero?"
+    },
+    {
+     "kind": "prompt",
+     "text": "¿Qué frase dura te repites después de equivocarte y cómo la reescribiste con autocompasión?"
+    },
+    {
+     "kind": "prompt",
+     "text": "¿En qué situación el perfeccionismo te ha dejado fuera de una conversación importante?"
+    },
+    {
+     "kind": "prompt",
+     "text": "¿Qué vulnerabilidad pertinente podrías mostrar esta semana y con quién?"
+    },
+    {
+     "kind": "heading",
+     "text": "Comprueba lo aprendido"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Te da pánico hablar en público y decides empezar por dar la conferencia principal del congreso de tu empresa. ¿Qué opinas?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) Es lo mejor: cuanto mayor el reto, más rápido se pierde el miedo."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) Es un salto a la zona de pánico; conviene una escalera de retos graduados en la zona de aprendizaje."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) Es mejor no hablar en público hasta que el miedo desaparezca solo."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: b) Las experiencias de dominio graduadas construyen autoeficacia (Bandura, 1977); el salto al pánico suele reforzar el miedo."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Antes de una entrevista, alguien te recomienda dos minutos de postura de poder para elevar tu testosterona. ¿Qué es cierto?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) Los efectos hormonales no se replicaron; lo que construye confianza es la preparación y la práctica."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) Es la técnica con más evidencia para ganar seguridad."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) Solo funciona si la postura se mantiene diez minutos."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: a) Ranehill et al. (2015) no replicaron los cambios hormonales; la postura puede ayudarte a sentirte cómodo, pero no sustituye el entrenamiento."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Tras una presentación con errores te dices: “Eres un desastre, nunca vas a aprender”. ¿Qué respuesta refleja autocompasión?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) “Estuvo perfecto, no hay nada que mejorar”."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) “Me trabé en la segunda parte; a cualquiera le pasa. La próxima vez ensayo esa sección en voz alta”."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) “Mejor ya no presento”."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: b) Combina amabilidad, humanidad compartida y una mejora concreta (Neff, 2003); la opción a es autocomplacencia y la c es evitación."
+    },
+    {
+     "kind": "heading",
+     "text": "Mi fortaleza de hoy y mi siguiente mejora"
+    },
+    {
+     "kind": "prompt",
+     "text": "Mi fortaleza de hoy fue…"
+    },
+    {
+     "kind": "prompt",
+     "text": "Mi siguiente mejora será…"
+    },
+    {
+     "kind": "heading",
+     "text": "Para la sesión en vivo"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Mentoría (Zoom 60 min o presencial en Guadalajara 75 min). Trae tu escalera escrita y tu diálogo interno reescrito. La sesión es un espacio seguro para subir un escalón acompañado."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Inicio (5 min) y dudas sobre zonas de aprendizaje y autocompasión (10 min)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Práctica en tríos (35 min en Zoom, 50 en presencial). Quien habla elige un escalón de su"
+    },
+    {
+     "kind": "paragraph",
+     "text": "escalera que pueda simularse (opinar, pedir, decir que no, contar un error) y lo practica; quien responde interpreta a la otra persona con dificultad moderada; quien observa usa la rúbrica (tono y cuerpo congruentes, manejo de la emoción, claridad de la petición) y nombra primero una fortaleza concreta y después una mejora. Rotan los roles; quien quiera puede repetir un escalón más alto."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Cierre y tarea (10 min): subir un escalón real antes de la próxima sesión."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Autodidacta. Practica tu primer escalón con una persona de confianza o grábate simulándolo. Autoevalúate con la rúbrica, anota tu nivel de incomodidad antes y después y decide si repites el escalón o subes al siguiente."
+    }
+   ],
+   "quiz": [
+    {
+     "question": "Te da pánico hablar en público y decides empezar por dar la conferencia principal del congreso de tu empresa. ¿Qué opinas?",
+     "options": [
+      "Es lo mejor: cuanto mayor el reto, más rápido se pierde el miedo.",
+      "Es un salto a la zona de pánico; conviene una escalera de retos graduados en la zona de aprendizaje.",
+      "Es mejor no hablar en público hasta que el miedo desaparezca solo."
+     ],
+     "answer": "b",
+     "explanation": "Las experiencias de dominio graduadas construyen autoeficacia (Bandura, 1977); el salto al pánico suele reforzar el miedo."
+    },
+    {
+     "question": "Antes de una entrevista, alguien te recomienda dos minutos de postura de poder para elevar tu testosterona. ¿Qué es cierto?",
+     "options": [
+      "Los efectos hormonales no se replicaron; lo que construye confianza es la preparación y la práctica.",
+      "Es la técnica con más evidencia para ganar seguridad.",
+      "Solo funciona si la postura se mantiene diez minutos."
+     ],
+     "answer": "a",
+     "explanation": "Ranehill et al. (2015) no replicaron los cambios hormonales; la postura puede ayudarte a sentirte cómodo, pero no sustituye el entrenamiento."
+    },
+    {
+     "question": "Tras una presentación con errores te dices: “Eres un desastre, nunca vas a aprender”. ¿Qué respuesta refleja autocompasión?",
+     "options": [
+      "“Estuvo perfecto, no hay nada que mejorar”.",
+      "“Me trabé en la segunda parte; a cualquiera le pasa. La próxima vez ensayo esa sección en voz alta”.",
+      "“Mejor ya no presento”."
+     ],
+     "answer": "b",
+     "explanation": "Combina amabilidad, humanidad compartida y una mejora concreta (Neff, 2003); la opción a es autocomplacencia y la c es evitación."
+    }
+   ]
+  },
+  {
+   "id": "clase-11",
+   "kind": "session",
+   "title": "CLASE 11 · Marca personal y reputación",
+   "sessionNumber": 11,
+   "liveForAll": false,
+   "blocks": [
+    {
+     "kind": "heading",
+     "text": "Reflexión para pensar y subrayar"
+    },
+    {
+     "kind": "paragraph",
+     "text": "“Tu marca no es lo que dices de ti; es lo que otros repiten de ti cuando no estás.”"
+    },
+    {
+     "kind": "heading",
+     "text": "Lo que vas a lograr"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Comparar la imagen que quieres proyectar con la que otras personas perciben de ti."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Elaborar un FODA personal y una auditoría de tu presencia digital con acciones concretas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Presentarte en 30 segundos y en 2 minutos con calidez y competencia."
+    },
+    {
+     "kind": "heading",
+     "text": "La idea clave"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Cada conversación que has practicado en este curso deja una huella. La suma de esas huellas es tu reputación: lo que la gente espera de ti antes de que abras la boca. La marca personal no es un logotipo ni una cantidad de seguidores; es la coherencia entre lo que dices, lo que haces y lo que muestras. Cuando las tres coinciden, la gente confía. Cuando una contradice a las otras (prometes puntualidad y llegas tarde, hablas de respeto e interrumpes, tu perfil dice “líder colaborativo” y tus mensajes son cortantes), la gente cree a la conducta, no al discurso."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Trabajaremos en cuatro frentes:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "1. Claridad de lo que quieres proyectar. Tres palabras que te gustaría que otros usaran para describirte. No adjetivos genéricos (“profesional”, “responsable”), sino rasgos que te distingan y que puedas demostrar con conductas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "2. FODA personal. Tus fortalezas y debilidades (internas) y las oportunidades y amenazas (externas) de tu entorno. El valor del FODA está en cruzarlo: ¿qué fortaleza te permite aprovechar qué oportunidad?, ¿qué debilidad te expone a qué amenaza?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "3. Presencia digital. Hoy, antes de conocerte, muchas personas te buscan en internet. Revisa qué encuentran: fotografía, descripción, publicaciones, comentarios antiguos. No se trata de fingir una vida perfecta, sino de que lo que aparece sea coherente con lo que ofreces."
+    },
+    {
+     "kind": "paragraph",
+     "text": "4. Relaciones con interés genuino. Construir una red de contactos no es repartir tarjetas; es interesarte de verdad por las personas, recordar lo que te contaron, aportar algo sin pedir nada a cambio y dar seguimiento. Aquí se aplica todo lo que aprendiste de escucha (clase 5)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Y una herramienta concreta: presentarte. Una versión de 30 segundos (quién eres, qué haces y para quién, y una pregunta o puente para continuar la conversación) y una versión de 2 minutos (lo anterior más un ejemplo concreto de tu trabajo, lo que te mueve y lo que buscas)."
+    },
+    {
+     "kind": "heading",
+     "text": "Lo que dice la evidencia"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Fiske, Cuddy y Glick (2007), en Trends in Cognitive Sciences, mostraron que juzgamos a los"
+    },
+    {
+     "kind": "paragraph",
+     "text": "demás en dos dimensiones universales: calidez (¿tiene buenas intenciones hacia mí?) y competencia (¿es capaz de cumplirlas?). La calidez se evalúa primero y pesa mucho en cómo reaccionamos."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Willis y Todorov (2006), en Psychological Science, encontraron que formamos juicios"
+    },
+    {
+     "kind": "paragraph",
+     "text": "sobre rasgos como la confiabilidad a partir de una exposición de una décima de segundo a un rostro. Las primeras impresiones son rápidas; por eso conviene que tu presencia sea coherente desde el primer contacto. Pero una impresión rápida no es una sentencia: la conducta repetida la confirma o la corrige."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Mito desmentido: “Para causar buena impresión, lo único que importa es demostrar lo competente que eres”."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La investigación de calidez y competencia indica que una persona percibida como muy competente pero fría tiende a despertar respeto mezclado con envidia y desconfianza. En una presentación profesional, mostrar interés por la otra persona no es un adorno: es la mitad del mensaje."
+    },
+    {
+     "kind": "heading",
+     "text": "Ejemplo"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Situación reconocible: en un evento profesional, alguien te pregunta “¿y tú a qué te dedicas?”."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Presentación débil: “Pues… trabajo en una empresa de logística, en el área administrativa, ya llevo varios años ahí”."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Presentación de 30 segundos: “Ayudo a empresas de logística a que sus envíos lleguen a tiempo: coordino al equipo que planea las rutas y resuelve los imprevistos. Lo que más disfruto es encontrar dónde se pierde el tiempo. ¿Y tú, en qué estás trabajando ahora?”."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La segunda versión dice qué haces para quién y con qué resultado, muestra algo de ti y devuelve la conversación. El mensaje verdadero: una buena presentación no te vende; abre una conversación."
+    },
+    {
+     "kind": "heading",
+     "text": "Entrenamiento"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Total aproximado: 40 minutos, más la consulta a tres personas durante la semana."
+    },
+    {
+     "kind": "paragraph",
+     "text": "1. Tus tres palabras (5 min). Escribe las tres palabras con las que te gustaría que te describieran. Para cada una, anota una conducta observable que la demuestre."
+    },
+    {
+     "kind": "paragraph",
+     "text": "2. Tres personas, tres palabras (durante la semana). Pide a tres personas de contextos distintos (trabajo, familia, amistad) que te describan con tres palabras. Pídelo por escrito y aclara que buscas honestidad. Agradece sin discutir."
+    },
+    {
+     "kind": "paragraph",
+     "text": "3. Comparación (5 min). Coloca lado a lado tus palabras y las recibidas. ¿Qué coincide?, ¿qué te sorprende?, ¿qué conducta tuya explica la diferencia?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "4. FODA personal (10 min). Completa los cuatro cuadrantes con al menos tres elementos cada uno. Después escribe dos cruces: una fortaleza que aproveche una oportunidad y una acción que proteja una debilidad frente a una amenaza."
+    },
+    {
+     "kind": "paragraph",
+     "text": "5. Auditoría digital (10 min). Busca tu nombre en un buscador y revisa tus perfiles. Califica de 1 a 5: fotografía actual y profesional, descripción clara, publicaciones coherentes con tus tres palabras. Define tres cambios concretos."
+    },
+    {
+     "kind": "paragraph",
+     "text": "6. Tus presentaciones (10 min). Escribe tu versión de 30 segundos y la de 2 minutos. Grábalas con cronómetro y súbelas al Coach Interactivo: revisa duración, muletillas y si tu tono transmite calidez además de competencia."
+    },
+    {
+     "kind": "heading",
+     "text": "Mi práctica"
+    },
+    {
+     "kind": "prompt",
+     "text": "¿Cuáles son las tres palabras que quieres que te describan y qué conducta demuestra cada una?"
+    },
+    {
+     "kind": "prompt",
+     "text": "¿Qué diferencia encontraste entre tus palabras y las que te dieron las tres personas, y qué la explica?"
+    },
+    {
+     "kind": "prompt",
+     "text": "¿Qué fortaleza de tu FODA te permite aprovechar mejor una oportunidad actual?"
+    },
+    {
+     "kind": "prompt",
+     "text": "Escribe tu presentación de 30 segundos."
+    },
+    {
+     "kind": "heading",
+     "text": "Comprueba lo aprendido"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Tu perfil profesional dice que eres “empático y colaborativo”, pero en los grupos de trabajo respondes con mensajes secos y tardíos. ¿Qué pasa con tu reputación?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) Pesa más lo que dice el perfil, porque es lo primero que ven."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) Las personas creen más a la conducta que al discurso; la incoherencia resta confianza."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) No importa, la reputación digital y la real son independientes."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: b) La marca personal es la coherencia entre lo que dices, haces y muestras; cuando chocan, la conducta gana."
+    },
+    {
+     "kind": "paragraph",
+     "text": "En una reunión de negocios te presentas enumerando tus logros durante tres minutos sin preguntar nada. ¿Qué conviene ajustar?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) Nada: demostrar competencia es lo único que cuenta."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) Agregar más logros para impresionar más."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) Acortar, mostrar para quién trabajas y qué te mueve, y devolver la conversación con una pregunta."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: c) La calidez se evalúa primero (Fiske, Cuddy y Glick, 2007); una buena presentación combina competencia con interés genuino por la otra persona."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Quieres ampliar tu red de contactos en tu sector. ¿Qué estrategia es más coherente con el curso?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) Repartir el mayor número posible de tarjetas en cada evento."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) Escuchar con interés, recordar lo que te contaron y dar seguimiento aportando algo útil."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) Escribir a todos pidiendo trabajo o clientes de inmediato."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: b) Las relaciones se construyen con interés genuino, escucha y reciprocidad, no con volumen ni peticiones prematuras."
+    },
+    {
+     "kind": "heading",
+     "text": "Mi fortaleza de hoy y mi siguiente mejora"
+    },
+    {
+     "kind": "prompt",
+     "text": "Mi fortaleza de hoy fue…"
+    },
+    {
+     "kind": "prompt",
+     "text": "Mi siguiente mejora será…"
+    },
+    {
+     "kind": "heading",
+     "text": "Para la sesión en vivo"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Mentoría (Zoom 60 min o presencial en Guadalajara 75 min). Trae tu FODA, tus tres palabras comparadas con las que recibiste y tus dos presentaciones escritas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Inicio (5 min) y dudas sobre coherencia, calidez y competencia (10 min)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Práctica en tríos (35 min en Zoom, 50 en presencial). Simulamos un evento profesional. **Quien"
+    },
+    {
+     "kind": "paragraph",
+     "text": "habla se presenta en 30 segundos y, si le piden más, en 2 minutos; quien responde actúa como un contacto real que hace preguntas de seguimiento; quien observa** usa la rúbrica (claridad, escucha y paráfrasis, tono y cuerpo congruentes, siguiente paso) y anota las tres palabras con las que describiría a quien habló. Al final se comparan con las palabras deseadas. Rotan los roles."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Cierre y tarea (10 min): aplicar los tres cambios de la auditoría digital."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Autodidacta. Practica tus presentaciones con una persona de confianza y pídele sus tres palabras al terminar. Autoevalúate con la rúbrica y ajusta tu versión de 30 segundos hasta que suene natural."
+    }
+   ],
+   "quiz": [
+    {
+     "question": "Tu perfil profesional dice que eres “empático y colaborativo”, pero en los grupos de trabajo respondes con mensajes secos y tardíos. ¿Qué pasa con tu reputación?",
+     "options": [
+      "Pesa más lo que dice el perfil, porque es lo primero que ven.",
+      "Las personas creen más a la conducta que al discurso; la incoherencia resta confianza.",
+      "No importa, la reputación digital y la real son independientes."
+     ],
+     "answer": "b",
+     "explanation": "La marca personal es la coherencia entre lo que dices, haces y muestras; cuando chocan, la conducta gana."
+    },
+    {
+     "question": "En una reunión de negocios te presentas enumerando tus logros durante tres minutos sin preguntar nada. ¿Qué conviene ajustar?",
+     "options": [
+      "Nada: demostrar competencia es lo único que cuenta.",
+      "Agregar más logros para impresionar más.",
+      "Acortar, mostrar para quién trabajas y qué te mueve, y devolver la conversación con una pregunta."
+     ],
+     "answer": "c",
+     "explanation": "La calidez se evalúa primero (Fiske, Cuddy y Glick, 2007); una buena presentación combina competencia con interés genuino por la otra persona."
+    },
+    {
+     "question": "Quieres ampliar tu red de contactos en tu sector. ¿Qué estrategia es más coherente con el curso?",
+     "options": [
+      "Repartir el mayor número posible de tarjetas en cada evento.",
+      "Escuchar con interés, recordar lo que te contaron y dar seguimiento aportando algo útil.",
+      "Escribir a todos pidiendo trabajo o clientes de inmediato."
+     ],
+     "answer": "b",
+     "explanation": "Las relaciones se construyen con interés genuino, escucha y reciprocidad, no con volumen ni peticiones prematuras."
+    }
+   ]
+  },
+  {
+   "id": "clase-12",
+   "kind": "session",
+   "title": "CLASE 12 · Proyecto final: la conversación que transforma",
+   "sessionNumber": 12,
+   "liveForAll": true,
+   "blocks": [
+    {
+     "kind": "heading",
+     "text": "Reflexión para pensar y subrayar"
+    },
+    {
+     "kind": "paragraph",
+     "text": "“Te graduarás el día que la conversación que antes evitabas se vuelva la que sabes cuidar.”"
+    },
+    {
+     "kind": "heading",
+     "text": "Lo que vas a lograr"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Conducir una conversación difícil simulada aplicando las herramientas del curso y evaluarla con la"
+    },
+    {
+     "kind": "paragraph",
+     "text": "rúbrica."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Comparar tu mapa de 8 competencias y tu diagnóstico de la clase 1 con tu desempeño actual."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Diseñar un plan semanal de práctica para sostener tus avances en la vida diaria."
+    },
+    {
+     "kind": "heading",
+     "text": "La idea clave"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Hace once clases grabaste dos minutos y calificaste tus ocho competencias: claridad, escucha, asertividad, empatía, manejo emocional, lenguaje no verbal, conversaciones difíciles y presencia y reputación. Hoy cierras el ciclo con evidencia, igual que lo empezaste."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El proyecto final tiene dos partes:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "A. La conversación que transforma (simulación grabada, 6 a 8 minutos). Eliges una conversación difícil real o verosímil: poner un límite, dar una retroalimentación delicada, reclamar sin romper la relación, reparar después de un conflicto. La conduces frente a una pareja de práctica (o con el instructor en la mentoría) que interpreta a la otra persona. Debes mostrar:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "1. Preparación: objetivo concreto y mapa de las tres conversaciones (clase 9)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "2. Apertura sin ataque: la diferencia de visiones descrita como un observador neutral."
+    },
+    {
+     "kind": "paragraph",
+     "text": "3. Escucha: al menos dos paráfrasis y preguntas abiertas (clase 5)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "4. Lenguaje sin juicio: un mensaje de hecho, emoción, necesidad y petición (clase 7)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "5. Regulación: una pausa visible cuando la otra persona se tensa (clase 8)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "6. Firmeza: sostener tu petición o tu límite sin pasividad ni agresión (clase 6)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "7. Cierre: acuerdo concreto, con responsables y fecha."
+    },
+    {
+     "kind": "paragraph",
+     "text": "B. Mensaje de 3 minutos: “Lo que hoy comunico distinto”. Frente a la cámara, cuentas qué descubriste de ti en el curso, qué haces hoy de manera diferente (con un ejemplo concreto y real de tu vida, sin nombres de otras personas) y qué sigue. Estructura sugerida: punto de partida, cambio observable, aprendizaje, compromiso."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Después de grabar ambas partes, vuelves a calificar tu mapa de 8 competencias, sin mirar las calificaciones anteriores, y luego comparas. También vuelves a ver tu video de diagnóstico. No buscas una transformación espectacular, sino diferencias observables: una petición más clara, menos muletillas, una pausa donde antes había reacción."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Por último, la comunicación no se termina con un certificado. Se sostiene con hábitos pequeños y semanales, igual que la condición física. Tu plan de práctica de por vida es tan importante como tu proyecto."
+    },
+    {
+     "kind": "heading",
+     "text": "Lo que dice la evidencia"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Ericsson, Krampe y Tesch-Römer (1993) mostraron que la mejora sostenida depende de la práctica"
+    },
+    {
+     "kind": "paragraph",
+     "text": "deliberada: objetivos concretos, retroalimentación y repetición enfocada. El proyecto final y tu plan siguen esa lógica."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Kruger y Dunning (1999), que viste en la clase 1, explican por qué comparamos tu autopercepción"
+    },
+    {
+     "kind": "paragraph",
+     "text": "con la grabación y con la rúbrica aplicada por otras personas: sin referencias externas, nos calificamos mal."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Mito desmentido: “Un hábito se forma en 21 días”. Lally et al. (2010), en el *European Journal of"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Social Psychology*, siguieron a personas que adoptaban una conducta nueva: el tiempo hasta que se volvía automática tuvo una mediana de 66 días, con enormes diferencias entre personas (de 18 a 254 días). Además, saltarse un día aislado no arruinó el proceso. Conclusión práctica: planea meses, no semanas, y no abandones por un tropiezo."
+    },
+    {
+     "kind": "heading",
+     "text": "Ejemplo"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Situación reconocible: una persona que al empezar el curso “explotaba” cuando su pareja revisaba el celular en la comida elige esa conversación para su proyecto."
+    },
+    {
+     "kind": "paragraph",
+     "text": "En la simulación abre así: “Quiero hablar de algo que me importa y que hasta ahora he manejado mal”. Describe el hecho (“en las últimas tres comidas revisaste el celular varias veces”), nombra su emoción (“me siento sola y luego me enojo”), su necesidad (“para mí la comida es nuestro rato de conversación”) y pide (“¿podemos dejar los celulares en otro cuarto durante la cena entre semana?”). Cuando la otra persona se defiende, hace una pausa, parafrasea y pregunta. Cierran con un acuerdo de prueba por dos semanas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "En su mapa, el manejo emocional pasa de 4 a 7. No es perfecto: todavía interrumpe una vez. El mensaje verdadero: el progreso real se mide en conductas pequeñas que antes no existían."
+    },
+    {
+     "kind": "heading",
+     "text": "Entrenamiento"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Total aproximado: 60 minutos, en uno o dos días."
+    },
+    {
+     "kind": "paragraph",
+     "text": "1. Elige y prepara (15 min). Define la conversación, tu objetivo concreto y el mapa de las tres conversaciones. Escribe tu frase de apertura y tu mensaje de hecho, emoción, necesidad y petición. Dale a tu pareja de práctica una ficha breve: quién es, qué piensa y cómo suele reaccionar."
+    },
+    {
+     "kind": "paragraph",
+     "text": "2. Graba la simulación (10 min). Una sola toma de 6 a 8 minutos, de cuerpo medio y con buen audio. Si te equivocas, sigue: también se evalúa cómo te recuperas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "3. Autoevaluación con la rúbrica (10 min). Califica de 1 a 5: claridad de la petición, escucha y paráfrasis, tono y cuerpo congruentes, manejo de la emoción, respeto por la otra persona, acuerdo o siguiente paso. Anota el minuto exacto de un acierto y de una mejora."
+    },
+    {
+     "kind": "paragraph",
+     "text": "4. Graba tu mensaje de 3 minutos (8 min). Con cronómetro. Sube ambas grabaciones al Coach Interactivo para revisar ritmo, pausas, muletillas y claridad, y compara su análisis con el de tu diagnóstico."
+    },
+    {
+     "kind": "paragraph",
+     "text": "5. Mapa final y comparación (7 min). Califica de nuevo las 8 competencias. Después pon lado a lado el mapa de la clase 1 y el de hoy, y mira tu diagnóstico. Escribe tres diferencias observables."
+    },
+    {
+     "kind": "paragraph",
+     "text": "6. Plan de práctica de por vida (10 min). Elige tres hábitos semanales pequeños y concretos, con día y situación. Ejemplos: parafrasear antes de opinar en la junta de los lunes; una retroalimentación de reconocimiento con situación, conducta e impacto cada viernes; cinco minutos de respiración antes de una conversación tensa; revisar cada domingo qué conversación pospuse y ponerle fecha."
+    },
+    {
+     "kind": "heading",
+     "text": "Mi práctica"
+    },
+    {
+     "kind": "prompt",
+     "text": "¿Qué tres diferencias observables encontraste entre tu diagnóstico de la clase 1 y tu proyecto final?"
+    },
+    {
+     "kind": "prompt",
+     "text": "¿Qué competencia de tu mapa creció más y cuál sigue siendo tu siguiente reto?"
+    },
+    {
+     "kind": "prompt",
+     "text": "¿Cuáles son tus tres hábitos semanales, con día y situación concreta?"
+    },
+    {
+     "kind": "prompt",
+     "text": "¿Qué conversación real tendrás en los próximos 30 días aplicando lo que practicaste hoy?"
+    },
+    {
+     "kind": "heading",
+     "text": "Comprueba lo aprendido"
+    },
+    {
+     "kind": "paragraph",
+     "text": "En tu simulación final, la otra persona sube el tono y te acusa de exagerar. ¿Qué respuesta integra mejor el curso?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) Hacer una pausa, parafrasear su molestia y volver a tu petición con calma."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) Subir también el tono para no parecer débil."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) Dar por terminada la conversación y cambiar de tema."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: a) Combina regulación (pausa), escucha (paráfrasis) y firmeza (sostener la petición) sin atacar ni huir."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Al comparar tu mapa final con el inicial, tus calificaciones subieron en todas las competencias, pero en el video sigues sin cerrar con un acuerdo. ¿Qué conviene hacer?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) Confiar en el mapa, porque refleja cómo te sientes."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) Contrastar el mapa con la grabación y la rúbrica, y poner el cierre con acuerdo como meta de tu plan."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) Repetir el video hasta que salga perfecto."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: b) La autopercepción necesita referencias externas (Kruger y Dunning, 1999); la grabación muestra la conducta y define la siguiente mejora."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Llevas tres semanas practicando un hábito nuevo, fallas dos días y piensas que ya no sirvió. ¿Qué dice la evidencia?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) Si no se formó en 21 días, ya no se formará."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) Hay que empezar de cero con un hábito diferente."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) Formar un hábito suele tomar más tiempo y un tropiezo aislado no lo arruina; conviene retomarlo."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: c) Lally et al. (2010) encontraron una mediana de 66 días y que fallar una vez no afectó de forma importante el proceso."
+    },
+    {
+     "kind": "heading",
+     "text": "Mi fortaleza de hoy y mi siguiente mejora"
+    },
+    {
+     "kind": "prompt",
+     "text": "Mi fortaleza de hoy fue…"
+    },
+    {
+     "kind": "prompt",
+     "text": "Mi siguiente mejora será…"
+    },
+    {
+     "kind": "heading",
+     "text": "Para la sesión en vivo"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Esta sesión es en vivo para las dos modalidades: autodidacta y mentoría se reúnen en el mismo grupo. La guía Fernando Zea o un instructor del método, por Zoom (60 min) o de forma presencial en Guadalajara (75 min)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Qué preparar: tu simulación grabada y autoevaluada, tu mensaje de 3 minutos, tu mapa inicial y final y tu plan de hábitos."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Cómo se trabaja: cada persona presenta en vivo su mensaje “Lo que hoy comunico distinto” y un fragmento de su simulación (o la repite en vivo con el instructor, que interpreta a la otra persona). El instructor evalúa con la rúbrica del curso y el grupo aporta una observación concreta de situación, conducta e impacto. En la versión presencial hay más tiempo para que cada persona repita en vivo el momento más difícil de su conversación. Al cierre, cada persona comparte su primer hábito semanal y recibe la confirmación de su evaluación para el certificado."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Después del curso: si quieres seguir practicando con un grupo, puedes continuar de forma opcional en el Entrenamiento Continuo, cuyas clases se practican en el formato del Club de Oratoria: sesiones periódicas con retos mensuales, roles rotativos y retroalimentación con rúbrica. Es la manera más sencilla de convertir tu plan de hábitos en práctica constante."
+    }
+   ],
+   "quiz": [
+    {
+     "question": "En tu simulación final, la otra persona sube el tono y te acusa de exagerar. ¿Qué respuesta integra mejor el curso?",
+     "options": [
+      "Hacer una pausa, parafrasear su molestia y volver a tu petición con calma.",
+      "Subir también el tono para no parecer débil.",
+      "Dar por terminada la conversación y cambiar de tema."
+     ],
+     "answer": "a",
+     "explanation": "Combina regulación (pausa), escucha (paráfrasis) y firmeza (sostener la petición) sin atacar ni huir."
+    },
+    {
+     "question": "Al comparar tu mapa final con el inicial, tus calificaciones subieron en todas las competencias, pero en el video sigues sin cerrar con un acuerdo. ¿Qué conviene hacer?",
+     "options": [
+      "Confiar en el mapa, porque refleja cómo te sientes.",
+      "Contrastar el mapa con la grabación y la rúbrica, y poner el cierre con acuerdo como meta de tu plan.",
+      "Repetir el video hasta que salga perfecto."
+     ],
+     "answer": "b",
+     "explanation": "La autopercepción necesita referencias externas (Kruger y Dunning, 1999); la grabación muestra la conducta y define la siguiente mejora."
+    },
+    {
+     "question": "Llevas tres semanas practicando un hábito nuevo, fallas dos días y piensas que ya no sirvió. ¿Qué dice la evidencia?",
+     "options": [
+      "Si no se formó en 21 días, ya no se formará.",
+      "Hay que empezar de cero con un hábito diferente.",
+      "Formar un hábito suele tomar más tiempo y un tropiezo aislado no lo arruina; conviene retomarlo."
+     ],
+     "answer": "c",
+     "explanation": "Lally et al. (2010) encontraron una mediana de 66 días y que fallar una vez no afectó de forma importante el proceso."
+    }
+   ]
+  }
+ ]
+}

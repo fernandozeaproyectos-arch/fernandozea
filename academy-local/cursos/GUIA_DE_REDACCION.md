@@ -55,7 +55,7 @@ R: b · Explicación breve de por qué.
 ## Para la sesión en vivo
 ```
 
-- Entre 900 y 1,500 palabras por clase.
+- Entre 900 y 1,600 palabras por clase.
 - **Entrenamiento:** pasos numerados, tiempo de cada ejercicio (cronómetro), qué grabar y qué
   observar. Cuando aplique, indica cuándo usar el **Coach Interactivo** (análisis de la grabación).
 - **Quiz:** 3 preguntas de comprensión aplicada (situaciones, no memoria), con explicación.

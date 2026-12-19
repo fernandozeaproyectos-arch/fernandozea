@@ -97,17 +97,85 @@ Certificado con folio verificable (cuando esté disponible la verificación púb
 
 ## 8. Fuentes base (verificables)
 
-- Rosenberg, M. (2015). *Nonviolent Communication: A Language of Life* (3.ª ed.).
+Todas las fuentes citadas en las clases, en orden alfabético.
+
+- Alberti, R. y Emmons, M. (1970/2017). *Your Perfect Right* (asertividad).
+- Ames, D. R. y Flynn, F. J. (2007). What breaks a leader: The curvilinear relation between
+  assertiveness and leadership. *Journal of Personality and Social Psychology*.
+- Argyris, C. (1990). *Overcoming Organizational Defenses* (escalera de inferencias).
+- Balban, M. Y. et al. (2023). Brief structured respiration practices enhance mood and reduce
+  physiological arousal. *Cell Reports Medicine*.
+- Bandura, A. (1977). Self-efficacy: Toward a unifying theory of behavioral change. *Psychological
+  Review*.
+- Barrett, L. F. et al. (2019). Emotional expressions reconsidered: Challenges to inferring emotion
+  from human facial movements. *Psychological Science in the Public Interest*.
+- Beck, A. T. (1976). *Cognitive Therapy and the Emotional Disorders*.
+- Bond, C. F. y DePaulo, B. M. (2006). Accuracy of deception judgments. *Personality and Social
+  Psychology Review*.
+- Branden, N. (1994). *The Six Pillars of Self-Esteem*.
+- Breines, J. G. y Chen, S. (2012). Self-compassion increases self-improvement motivation.
+  *Personality and Social Psychology Bulletin*.
+- Brooks, A. W. (2014). Get excited: Reappraising pre-performance anxiety as excitement. *Journal of
+  Experimental Psychology: General*.
+- Brown, B. (2012). *Daring Greatly*.
+- Bushman, B. J. (2002). Does venting anger feed or extinguish the flame? *Personality and Social
+  Psychology Bulletin*.
+- Camerer, C., Loewenstein, G. y Weber, M. (1989). The curse of knowledge in economic settings.
+  *Journal of Political Economy*.
+- Chartrand, T. L. y Bargh, J. A. (1999). The chameleon effect: The perception–behavior link and
+  social interaction. *Journal of Personality and Social Psychology*.
+- Daft, R. L. y Lengel, R. H. (1986). Organizational information requirements, media richness and
+  structural design. *Management Science*.
+- Ekman, P. y Friesen, W. V. (1971). Constants across cultures in the face and emotion. *Journal of
+  Personality and Social Psychology*.
+- Ellis, A. (1962). *Reason and Emotion in Psychotherapy* (modelo A-B-C).
+- Ericsson, K. A., Krampe, R. T. y Tesch-Römer, C. (1993). The role of deliberate practice in the
+  acquisition of expert performance. *Psychological Review*.
+- Fiske, S. T., Cuddy, A. J. C. y Glick, P. (2007). Universal dimensions of social cognition: Warmth
+  and competence. *Trends in Cognitive Sciences*.
+- Gross, J. J. (1998). The emerging field of emotion regulation. *Review of General Psychology*.
+- Gross, J. J. y John, O. P. (2003). Individual differences in two emotion regulation processes.
+  *Journal of Personality and Social Psychology*.
+- Hall, E. T. (1966). *The Hidden Dimension* (proxémica).
+- Huang, K. et al. (2017). It doesn't hurt to ask: Question-asking increases liking. *Journal of
+  Personality and Social Psychology*.
+- Kluger, A. N. y DeNisi, A. (1996). The effects of feedback interventions on performance.
+  *Psychological Bulletin*.
+- Kruger, J. y Dunning, D. (1999). Unskilled and unaware of it. *Journal of Personality and Social
+  Psychology*.
+- Kruger, J., Epley, N. et al. (2005). Egocentrism over e-mail: Can we communicate as well as we
+  think? *Journal of Personality and Social Psychology*.
+- Lally, P. et al. (2010). How are habits formed: Modelling habit formation in the real world.
+  *European Journal of Social Psychology*.
+- Lasswell, H. D. (1948). The structure and function of communication in society. En L. Bryson
+  (ed.), *The Communication of Ideas*.
+- Lieberman, M. D. et al. (2007). Putting feelings into words. *Psychological Science*.
+- Locke, E. A. y Latham, G. P. (2002). Building a practically useful theory of goal setting and task
+  motivation. *American Psychologist*.
+- Mark, G., Gudith, D. y Klocke, U. (2008). The cost of interrupted work: More speed and stress.
+  *Proceedings of CHI 2008*.
 - Mehrabian, A. (1971). *Silent Messages* — y la aclaración del propio autor sobre el alcance limitado
   de sus porcentajes.
-- Hall, E. T. (1966). *The Hidden Dimension* (proxémica).
-- Rogers, C. y Farson, R. (1957). *Active Listening*.
-- Argyris, C. (1990). *Overcoming Organizational Defenses* (escalera de inferencias).
-- Alberti, R. y Emmons, M. (1970/2017). *Your Perfect Right* (asertividad).
-- Gross, J. J. (1998). The emerging field of emotion regulation. *Review of General Psychology*.
-- Lieberman, M. D. et al. (2007). Putting feelings into words. *Psychological Science*.
-- Brooks, A. W. (2014). Get excited: Reappraising pre-performance anxiety as excitement. *JEP: General*.
-- Stone, D., Patton, B. y Heen, S. (1999). *Difficult Conversations*.
-- Neff, K. (2003). Self-compassion. *Self and Identity*.
+- Neff, K. (2003). Self-compassion: An alternative conceptualization of a healthy attitude toward
+  oneself. *Self and Identity*.
+- Newton, E. (1990). *The rocky road from actions to intentions* (tesis doctoral, Stanford
+  University).
 - Pashler, H. et al. (2008). Learning styles: concepts and evidence. *Psychological Science in the
   Public Interest* (por qué no usamos VAK).
+- Ranehill, E. et al. (2015). Assessing the robustness of power posing. *Psychological Science*.
+- Rogers, C. y Farson, R. (1957). *Active Listening*.
+- Rosenberg, M. (2015). *Nonviolent Communication: A Language of Life* (3.ª ed.).
+- Schramm, W. (1954). How communication works. En *The Process and Effects of Mass Communication*.
+- Senge, P. et al. (1994). *The Fifth Discipline Fieldbook* (difusión de la escalera de inferencias).
+- Senninger, T. (2000). *Abenteuer leiten – in Abenteuern lernen* (zonas de comodidad, aprendizaje y
+  pánico).
+- Shannon, C. E. y Weaver, W. (1949). *The Mathematical Theory of Communication*.
+- Smith, M. J. (1975). *When I Say No, I Feel Guilty* (disco rayado y banco de niebla).
+- Stone, D. y Heen, S. (2014). *Thanks for the Feedback*.
+- Stone, D., Patton, B. y Heen, S. (1999). *Difficult Conversations*.
+- Weger, H. et al. (2014). The relative effectiveness of active listening in initial interactions.
+  *International Journal of Listening*.
+- Weitzel, S. R. (2000). *Feedback That Works* (Center for Creative Leadership; modelo
+  situación-conducta-impacto).
+- Willis, J. y Todorov, A. (2006). First impressions: Making up your mind after a 100-ms exposure to
+  a face. *Psychological Science*.

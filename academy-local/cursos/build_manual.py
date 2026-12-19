@@ -44,6 +44,13 @@ LIVE_SECTION = "Para la sesión en vivo"
 LIVE_FOR_ALL = {1, 6, 12}
 
 
+def plain(text: str) -> str:
+    """Quita el énfasis de Markdown: el campus muestra texto plano."""
+    text = re.sub(r"\*\*(.+?)\*\*", r"\1", text)
+    text = re.sub(r"(?<![\w*])\*(?!\s)(.+?)(?<!\s)\*(?![\w*])", r"\1", text)
+    return text.strip()
+
+
 def parse_class(path: Path) -> dict:
     lines = path.read_text(encoding="utf-8").splitlines()
     title_line = next(line for line in lines if line.startswith("# "))
@@ -59,7 +66,7 @@ def parse_class(path: Path) -> dict:
 
     def flush() -> None:
         if paragraph:
-            blocks.append({"kind": "paragraph", "text": " ".join(paragraph).strip()})
+            blocks.append({"kind": "paragraph", "text": plain(" ".join(paragraph))})
             paragraph.clear()
 
     for raw in lines[lines.index(title_line) + 1 :]:
@@ -72,9 +79,15 @@ def parse_class(path: Path) -> dict:
             heading = line[3:].strip()
             sections.append(heading)
             blocks.append({"kind": "heading", "text": heading})
+        elif line.startswith("### "):
+            flush()
+            blocks.append({"kind": "heading", "text": plain(line[4:])})
+        elif re.match(r"\d+\. ", line):
+            flush()
+            paragraph.append(line)
         elif line.startswith("? "):
             flush()
-            blocks.append({"kind": "prompt", "text": line[2:].strip()})
+            blocks.append({"kind": "prompt", "text": plain(line[2:])})
         elif line.startswith("P: "):
             flush()
             current = {"question": line[3:].strip(), "options": [], "answer": "", "explanation": ""}
@@ -93,7 +106,7 @@ def parse_class(path: Path) -> dict:
             current = None
         elif line.startswith("- "):
             flush()
-            blocks.append({"kind": "paragraph", "text": "• " + line[2:].strip()})
+            blocks.append({"kind": "paragraph", "text": "• " + plain(line[2:])})
         else:
             paragraph.append(line)
     flush()
