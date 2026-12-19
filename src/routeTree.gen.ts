@@ -21,6 +21,8 @@ import { Route as MediosPropiosRouteImport } from './routes/medios-propios'
 import { Route as PrensaRouteImport } from './routes/prensa'
 import { Route as ResetPasswordRouteImport } from './routes/reset-password'
 import { Route as AcademiaCampusRouteImport } from './routes/academia_.campus'
+import { Route as AcademiaCertamenDeBellezaRouteImport } from './routes/academia_.certamen-de-belleza'
+import { Route as AcademiaHablaConImpactoRouteImport } from './routes/academia_.habla-con-impacto'
 import { Route as InsightsIndexRouteImport } from './routes/insights.index'
 import { Route as InsightsSlugRouteImport } from './routes/insights.$slug'
 import { Route as ServiciosComunicacionPrRouteImport } from './routes/servicios.comunicacion-pr'
@@ -86,6 +88,17 @@ const AcademiaCampusRoute = AcademiaCampusRouteImport.update({
   path: '/academia/campus',
   getParentRoute: () => rootRouteImport,
 } as any)
+const AcademiaCertamenDeBellezaRoute =
+  AcademiaCertamenDeBellezaRouteImport.update({
+    id: '/academia_/certamen-de-belleza',
+    path: '/academia/certamen-de-belleza',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const AcademiaHablaConImpactoRoute = AcademiaHablaConImpactoRouteImport.update({
+  id: '/academia_/habla-con-impacto',
+  path: '/academia/habla-con-impacto',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const InsightsIndexRoute = InsightsIndexRouteImport.update({
   id: '/insights/',
   path: '/insights/',
@@ -121,6 +134,8 @@ export interface FileRoutesByFullPath {
   '/prensa': typeof PrensaRoute
   '/reset-password': typeof ResetPasswordRoute
   '/academia/campus': typeof AcademiaCampusRoute
+  '/academia/certamen-de-belleza': typeof AcademiaCertamenDeBellezaRoute
+  '/academia/habla-con-impacto': typeof AcademiaHablaConImpactoRoute
   '/insights/$slug': typeof InsightsSlugRoute
   '/servicios/comunicacion-pr': typeof ServiciosComunicacionPrRoute
   '/servicios/marketing-digital': typeof ServiciosMarketingDigitalRoute
@@ -139,6 +154,8 @@ export interface FileRoutesByTo {
   '/prensa': typeof PrensaRoute
   '/reset-password': typeof ResetPasswordRoute
   '/academia/campus': typeof AcademiaCampusRoute
+  '/academia/certamen-de-belleza': typeof AcademiaCertamenDeBellezaRoute
+  '/academia/habla-con-impacto': typeof AcademiaHablaConImpactoRoute
   '/insights/$slug': typeof InsightsSlugRoute
   '/servicios/comunicacion-pr': typeof ServiciosComunicacionPrRoute
   '/servicios/marketing-digital': typeof ServiciosMarketingDigitalRoute
@@ -158,6 +175,8 @@ export interface FileRoutesById {
   '/prensa': typeof PrensaRoute
   '/reset-password': typeof ResetPasswordRoute
   '/academia_/campus': typeof AcademiaCampusRoute
+  '/academia_/certamen-de-belleza': typeof AcademiaCertamenDeBellezaRoute
+  '/academia_/habla-con-impacto': typeof AcademiaHablaConImpactoRoute
   '/insights/$slug': typeof InsightsSlugRoute
   '/servicios/comunicacion-pr': typeof ServiciosComunicacionPrRoute
   '/servicios/marketing-digital': typeof ServiciosMarketingDigitalRoute
@@ -178,6 +197,8 @@ export interface FileRouteTypes {
     | '/prensa'
     | '/reset-password'
     | '/academia/campus'
+    | '/academia/certamen-de-belleza'
+    | '/academia/habla-con-impacto'
     | '/insights/$slug'
     | '/servicios/comunicacion-pr'
     | '/servicios/marketing-digital'
@@ -196,6 +217,8 @@ export interface FileRouteTypes {
     | '/prensa'
     | '/reset-password'
     | '/academia/campus'
+    | '/academia/certamen-de-belleza'
+    | '/academia/habla-con-impacto'
     | '/insights/$slug'
     | '/servicios/comunicacion-pr'
     | '/servicios/marketing-digital'
@@ -214,6 +237,8 @@ export interface FileRouteTypes {
     | '/prensa'
     | '/reset-password'
     | '/academia_/campus'
+    | '/academia_/certamen-de-belleza'
+    | '/academia_/habla-con-impacto'
     | '/insights/$slug'
     | '/servicios/comunicacion-pr'
     | '/servicios/marketing-digital'
@@ -233,6 +258,8 @@ export interface RootRouteChildren {
   PrensaRoute: typeof PrensaRoute
   ResetPasswordRoute: typeof ResetPasswordRoute
   AcademiaCampusRoute: typeof AcademiaCampusRoute
+  AcademiaCertamenDeBellezaRoute: typeof AcademiaCertamenDeBellezaRoute
+  AcademiaHablaConImpactoRoute: typeof AcademiaHablaConImpactoRoute
   InsightsSlugRoute: typeof InsightsSlugRoute
   ServiciosComunicacionPrRoute: typeof ServiciosComunicacionPrRoute
   ServiciosMarketingDigitalRoute: typeof ServiciosMarketingDigitalRoute
@@ -325,6 +352,20 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AcademiaCampusRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/academia_/certamen-de-belleza': {
+      id: '/academia_/certamen-de-belleza'
+      path: '/academia/certamen-de-belleza'
+      fullPath: '/academia/certamen-de-belleza'
+      preLoaderRoute: typeof AcademiaCertamenDeBellezaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/academia_/habla-con-impacto': {
+      id: '/academia_/habla-con-impacto'
+      path: '/academia/habla-con-impacto'
+      fullPath: '/academia/habla-con-impacto'
+      preLoaderRoute: typeof AcademiaHablaConImpactoRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/insights/': {
       id: '/insights/'
       path: '/insights'
@@ -369,6 +410,8 @@ const rootRouteChildren: RootRouteChildren = {
   PrensaRoute: PrensaRoute,
   ResetPasswordRoute: ResetPasswordRoute,
   AcademiaCampusRoute: AcademiaCampusRoute,
+  AcademiaCertamenDeBellezaRoute: AcademiaCertamenDeBellezaRoute,
+  AcademiaHablaConImpactoRoute: AcademiaHablaConImpactoRoute,
   InsightsSlugRoute: InsightsSlugRoute,
   ServiciosComunicacionPrRoute: ServiciosComunicacionPrRoute,
   ServiciosMarketingDigitalRoute: ServiciosMarketingDigitalRoute,

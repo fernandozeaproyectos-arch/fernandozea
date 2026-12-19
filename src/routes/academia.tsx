@@ -4,8 +4,9 @@ import { PageShell, SectionLabel } from "@/components/site/PageShell";
 import { WhatsAppButton } from "@/components/site/WhatsAppButton";
 import { Button } from "@/components/ui/button";
 import portrait from "@/assets/fz-hero-portrait-bw.jpg.asset.json";
+import { COURSES, METHOD_MOTTO, METHOD_PROMISE, ORGANIZATION_LD, SITE_URL } from "@/lib/academy-catalog";
 
-const DESCRIPTION = "Academia Fernando Zea: formación práctica en oratoria, pensamiento crítico y comunicación efectiva. Método Pensar. Cuestionar. Comunicar. y modelo híbrido.";
+const DESCRIPTION = `Academia Fernando Zea: cursos de oratoria, hablar en público y comunicación efectiva. ${METHOD_PROMISE} ${METHOD_MOTTO}`;
 
 export const Route = createFileRoute("/academia")({
   head: () => ({
@@ -15,7 +16,27 @@ export const Route = createFileRoute("/academia")({
       { property: "og:title", content: "Academia Fernando Zea | Pensar. Cuestionar. Comunicar." },
       { property: "og:description", content: DESCRIPTION },
       { property: "og:type", content: "website" },
+      { property: "og:url", content: `${SITE_URL}/academia` },
+      { property: "og:image", content: `${SITE_URL}/og-home.png` },
       { name: "twitter:card", content: "summary_large_image" },
+    ],
+    links: [{ rel: "canonical", href: `${SITE_URL}/academia` }],
+    scripts: [
+      {
+        type: "application/ld+json",
+        children: JSON.stringify({
+          "@context": "https://schema.org",
+          ...ORGANIZATION_LD,
+          hasOfferCatalog: {
+            "@type": "OfferCatalog",
+            name: "Cursos de oratoria y comunicación",
+            itemListElement: COURSES.map((course) => ({
+              "@type": "Offer",
+              itemOffered: { "@type": "Course", name: course.name, url: `${SITE_URL}${course.path}`, description: course.tagline },
+            })),
+          },
+        }),
+      },
     ],
   }),
   component: Academia,
@@ -61,11 +82,29 @@ function Academia() {
             <SectionLabel>Formación en comunicación</SectionLabel>
             <h1 className="font-display text-4xl sm:text-5xl lg:text-6xl leading-tight">Academia<br />Fernando Zea</h1>
             <p className="mt-6 font-display text-xl sm:text-2xl text-gold">Pensar. Cuestionar. Comunicar.</p>
-            <p className="mt-6 max-w-xl text-base sm:text-lg text-foreground leading-relaxed">Formación práctica en oratoria, pensamiento crítico, comunicación efectiva y seguridad para expresarte ante diferentes audiencias.</p>
+            <p className="mt-6 max-w-xl text-base sm:text-lg text-foreground leading-relaxed">{METHOD_PROMISE}</p>
+            <p className="mt-3 max-w-xl text-sm text-muted-foreground leading-relaxed">Cursos de oratoria, hablar en público, pensamiento crítico y comunicación efectiva.</p>
             <div data-track-location="academia-portada" className="mt-8 flex flex-wrap items-center gap-4"><InformationButton /><Button asChild variant="outline"><Link to="/academia/campus">Ingresar al campus</Link></Button></div>
             <Button asChild variant="ghost" className="mt-8 h-auto px-0 text-muted-foreground hover:bg-transparent hover:text-foreground">
-              <a href="#metodo">El Método Fernando Zea<ArrowDown className="h-4 w-4" /></a>
+              <a href="#cursos">Ver cursos<ArrowDown className="h-4 w-4" /></a>
             </Button>
+          </div>
+        </div>
+      </section>
+
+      <section id="cursos" className="surface-navy py-16 lg:py-24 border-b border-border scroll-mt-28">
+        <div className="container-px mx-auto max-w-7xl">
+          <SectionLabel>Cursos</SectionLabel>
+          <h2 className="font-display text-3xl lg:text-4xl leading-tight">Elige tu curso</h2>
+          <div className="mt-10 grid gap-6 lg:grid-cols-2">
+            {COURSES.map((course) => (
+              <article key={course.slug} className="flex flex-col rounded-md border border-border bg-background p-6 lg:p-8">
+                <p className="text-xs uppercase tracking-[0.2em] text-gold">{course.duration}{course.modalities ? ` · ${course.modalities.map((m) => m.name).join(" o ")}` : ""}</p>
+                <h3 className="mt-3 font-display text-2xl lg:text-3xl leading-tight">{course.shortName}</h3>
+                <p className="mt-4 flex-1 text-muted-foreground leading-relaxed">{course.tagline}</p>
+                <Button asChild className="mt-8 self-start"><Link to={course.path}>Conocer el curso</Link></Button>
+              </article>
+            ))}
           </div>
         </div>
       </section>

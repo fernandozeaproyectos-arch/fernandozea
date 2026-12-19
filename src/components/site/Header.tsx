@@ -41,7 +41,15 @@ const NAV: NavItem[] = [
   { to: "/medios-propios", label: "Medios Propios" },
   { to: "/prensa", label: "Prensa" },
   { to: "/insights", label: "Insights" },
-  { to: "/academia", label: "Academia" },
+  {
+    to: "/academia", label: "Academia",
+    children: [
+      { to: "/academia", label: "La academia" },
+      { to: "/academia/habla-con-impacto", label: "Curso Habla con Impacto" },
+      { to: "/academia/certamen-de-belleza", label: "Curso Certamen de Belleza" },
+      { to: "/academia/campus", label: "Campus" },
+    ],
+  },
 ];
 
 export function Header() {

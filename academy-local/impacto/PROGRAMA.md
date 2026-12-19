@@ -1,199 +1,163 @@
+# Academia Fernando Zea · Arquitectura de cursos
+
+**Filosofía del método:** Desarrolla una comunicación auténtica, segura y convincente a través de un
+entrenamiento que transforma tu manera de expresarte. **PENSAR. CUESTIONAR. COMUNICAR.**
+
+## Catálogo
+
+| Curso | Modalidades | Clases |
+|---|---|---|
+| **Curso Especializado en Certamen de Belleza** | Actual | 12 clases |
+| **Habla con Impacto** | **Autodidacta** · **Mentoría en vivo** | 12 clases |
+
+Se agregarán más cursos con la misma arquitectura.
+
+## Tronco común (todas las inscripciones, cualquier curso)
+
+Toda persona inscrita en **cualquier** curso tiene acceso a:
+
+1. **Introducción y fichas** (perfil, punto de partida, registro de muletillas, cómo usar el material,
+   recursos para captar la atención, etc.).
+2. **Anexos** (preguntas para practicar, juegos de agilidad mental, bitácora, fuentes y estadísticas).
+3. **Laboratorio de Oratoria** (videos).
+
+Hoy ese material vive dentro del curso de certámenes; se separará como bloque propio y se irá
+optimizando para que sirva a cualquier curso sin perder lo específico de cada uno.
+
+---
+
 # Habla con Impacto
 ### Oratoria y comunicación estratégica · Método Fernando Zea · Edición 2027
 
-> Documento de diseño curricular (borrador para aprobación). Todo el contenido es
-> original. El curso de referencia se usó solo para contrastar la cobertura de
+> Todo el contenido es original. El curso de referencia se usó solo para contrastar la cobertura de
 > temas; no se reproducen sus textos, ejemplos, ejercicios ni nombres de técnicas.
 
----
+## 1. Dos modalidades, una sola base
 
-## 1. Dos productos, una sola base
-
-| | **A · Autodidacta** | **B · Mentoría en vivo** |
+| | **Autodidacta** | **Mentoría en vivo** |
 |---|---|---|
 | Para quién | Quien quiere aprender a su ritmo con un precio accesible | Quien quiere acompañamiento, corrección personal y grupo |
-| Formato | Campus 100 % en línea, sin fechas | Campus + **12 sesiones en vivo de 60 min por Zoom** con Fernando (1 por semana) |
-| Lecciones | 21 lecciones + bienvenida, completas | Las mismas 21 lecciones (estudio previo, modelo de aula invertida) |
+| Clases | 12 clases en el campus, a tu ritmo | Las mismas 12 clases en el campus **+ 12 sesiones en vivo de 60 min por Zoom** |
+| **Clases en vivo con Fernando** | **3 sesiones en vivo: clase 1, clase 6 y clase 12** | **Las 12** |
 | Interactivos | Quizzes, cronómetro, contador de muletillas, grabación, progreso | Lo mismo |
-| Coach IA | Sí (límite mensual de análisis) | Sí (límite mayor) |
-| Retroalimentación humana | No | Sí: en vivo y sobre las grabaciones de los retos |
-| Contenido exclusivo | — | Guía de cada sesión, tareas previas, ensayo general y simulación final en vivo |
-| Certificado | “Programa autodidacta” | “Programa con mentoría en vivo” |
+| Coach IA | **8 análisis al mes** | **20 análisis al mes** |
+| Retroalimentación personal | En las 3 sesiones en vivo | En cada sesión y sobre las grabaciones de los retos |
+| Tronco común | ✔ | ✔ |
+| Certificado | “Modalidad autodidacta” | “Modalidad mentoría en vivo” |
 
-**Regla de construcción:** cada lección y cada bloque lleva una marca `tiers: ["A","B"]`.
-Lo común se escribe una sola vez; cualquier mejora se refleja en ambos cursos.
-Lo exclusivo de B lleva `tiers: ["B"]`.
+**Diferenciador del autodidacta:** a diferencia de los cursos que solo son grabados, aquí el maestro
+se conecta en vivo tres veces: para **explicar la metodología** (clase 1), para **dar
+retroalimentación a mitad del camino** (clase 6) y para **el cierre y el proyecto final** (clase 12).
 
----
+**Regla de construcción:** cada bloque lleva la marca `tiers: ["autodidacta","mentoria"]`.
+Lo común se escribe una vez; cualquier mejora se refleja en ambas modalidades.
 
-## 2. Perfil de egreso (competencias)
+## 2. Perfil de egreso
 
-Al terminar, la persona podrá:
+Al terminar, podrás:
 
-1. **Gestionar los nervios** con técnicas fisiológicas y mentales comprobadas.
-2. **Analizar a su audiencia** y adaptar mensaje, tono y lenguaje.
-3. **Formular un mensaje central** en una frase y sostenerlo con evidencia verificable.
-4. **Estructurar** discursos con apertura, desarrollo y cierre memorables.
-5. **Contar historias** que conecten emoción y argumento.
-6. **Usar cuerpo, mirada y voz** de forma congruente con el mensaje.
-7. **Sustituir muletillas por pausas** con intención.
-8. **Persuadir con integridad** usando credibilidad, emoción y lógica.
-9. **Improvisar** y responder preguntas difíciles bajo presión.
-10. **Comunicar en cámara, videollamadas, redes y entrevistas en medios.**
-11. **Diseñar su propio plan de entrenamiento** para seguir mejorando de por vida.
+1. Gestionar los nervios con técnicas fisiológicas y mentales comprobadas.
+2. Analizar a tu audiencia y adaptar mensaje, tono y lenguaje.
+3. Formular un mensaje central en una frase y sostenerlo con evidencia verificable.
+4. Estructurar discursos con apertura, desarrollo y cierre memorables.
+5. Contar historias que conecten emoción y argumento.
+6. Usar cuerpo, mirada y voz de forma congruente con tu mensaje.
+7. Sustituir muletillas por pausas con intención.
+8. Persuadir con integridad: credibilidad, emoción y lógica.
+9. Improvisar y responder preguntas difíciles bajo presión.
+10. Comunicar en cámara, videollamadas, redes y entrevistas en medios.
+11. Diseñar tu propio plan de entrenamiento para seguir mejorando de por vida.
 
----
+## 3. Estilo y formato de cada clase
 
-## 3. Estilo y formato de cada lección
+**Estilo:** trato de *tú*. Ejemplos genéricos, de impacto y con un mensaje verdadero (sin anécdotas
+inventadas ni datos sin fuente).
 
-**Estilo:** trato de *tú*. Ejemplos genéricos, de impacto y con un mensaje verdadero (sin anécdotas personales inventadas ni datos sin fuente).
+Cada tema se presenta en pantallas tipo presentación:
 
-### Formato (heredado del método de certámenes, ampliado)
-
-Cada lección se presenta como pantallas tipo presentación (como el campus actual):
-
-1. **Reflexión para pensar y subrayar** – una frase propia del método.
-2. **Lo que vas a lograr** – 2 o 3 objetivos medibles.
-3. **La idea clave** – explicación breve y clara.
+1. **Reflexión para pensar y subrayar.**
+2. **Lo que vas a lograr** – objetivos medibles.
+3. **La idea clave.**
 4. **Lo que dice la evidencia** – investigación y mitos desmentidos, con fuentes.
-5. **Ejemplo** – caso de la vida diaria, del trabajo o de los medios.
-6. **Entrenamiento** – ejercicio guiado con **cronómetro** y/o **grabación**.
-7. **Coach IA** – (cuando aplica) analiza la grabación del ejercicio.
+5. **Ejemplo.**
+6. **Entrenamiento** – ejercicio guiado con cronómetro y/o grabación.
+7. **Coach IA** – cuando aplica.
 8. **Mi práctica** – preguntas de reflexión que se guardan.
-9. **Comprueba lo aprendido** – quiz de 3 a 5 preguntas con respuesta explicada.
+9. **Comprueba lo aprendido** – quiz con respuesta explicada.
 10. **Mi fortaleza de hoy / mi siguiente mejora.**
-11. *(Solo B)* **Para la sesión en vivo** – lo que hay que traer preparado.
+11. **Para la sesión en vivo** – en las clases que tienen sesión en vivo para la modalidad.
 
-Duración estimada por lección: 25–40 min de estudio y práctica.
+## 4. Plan de estudios: 12 clases
 
----
+| Clase | Temas | Interactivos | En vivo |
+|---|---|---|---|
+| **01 · Punto de partida** | Bienvenida y método · Por qué hablar bien cambia tu vida · Diagnóstico inicial (grabación base de 60 s) · Mis metas | Ficha, autoevaluación, grabación, Coach IA (línea base) | **Ambas modalidades** |
+| **02 · Nervios y audiencia** | Nervios: de enemigo a combustible · Tu audiencia primero | Respiración guiada, ficha de audiencia, quiz | Mentoría |
+| **03 · Mensaje y pensamiento crítico** | Una idea, un propósito · Pensar antes de hablar: fuentes, hechos, opiniones y sesgos | Reto 30 s, verificación de fuentes, Coach IA | Mentoría |
+| **04 · Emoción, razón e historias** | Credibilidad, emoción y lógica · Historias que conectan | Clasificar argumentos, reto 90 s, Coach IA | Mentoría |
+| **05 · Aperturas y estructura** | Los primeros 30 segundos: cinco recursos · Estructuras que ordenan | Cinco aperturas con cronómetro, constructor de estructura | Mentoría |
+| **06 · Cierres y Reto integrador 1** | Cierres que mueven · **Reto 1: “Preséntate con impacto” (60 s)** | Grabación, autoevaluación, Coach IA | **Ambas modalidades** |
+| **07 · Mirada, cuerpo y espacio** | Mirada y conexión · Postura, gestos y desplazamiento | Grabación de video con rúbrica | Mentoría |
+| **08 · Voz, pausas y muletillas** | Tu voz · El silencio como herramienta · **Reto 2: “Lo que me importa” (2 min)** | Contador de muletillas, Coach IA (palabras por minuto) | Mentoría |
+| **09 · Credibilidad y persuasión** | Credibilidad · Persuasión paso a paso (secuencia de Monroe) | Constructor de discurso persuasivo | Mentoría |
+| **10 · Guion, ensayo e improvisación** | Del guion al ensayo y uso ético de la IA · Improvisar bajo presión · **Reto 3: “Convénceme” (3 min)** | Plantilla de guion, temas al azar, cronómetro | Mentoría |
+| **11 · Preguntas difíciles, cámara y medios** | Preguntas difíciles y entrevistas · Cámara, videollamadas, redes y medios | Banco de preguntas al azar, grabación vertical 45 s | Mentoría |
+| **12 · Proyecto final y plan de por vida** | Discurso de 5 min comparado con la línea base · Plan personal de entrenamiento | Grabación final, Coach IA, comparación | **Ambas modalidades** |
 
-## 4. Plan de estudios
+Además, el **tronco común**: introducción y fichas, anexos y Laboratorio de Oratoria.
 
-### Módulo 0 · Punto de partida
-| # | Lección | Interactivos |
-|---|---|---|
-| 0.1 | **Bienvenida y método**: la oratoria es como el gimnasio, seis principios, cómo usar el campus | Ficha personal |
-| 0.2 | **Diagnóstico inicial**: grabación base de 60 s, autoevaluación de 10 dimensiones, registro inicial de muletillas | Grabación · Coach IA (línea base) · Escalas |
-| 0.3 | **Mis metas**: para qué quiero hablar mejor, situaciones reales, compromiso de práctica | Preguntas guardadas |
+## 5. Sesiones en vivo (60 min)
 
-### Módulo 1 · Fundamentos de la confianza
-| # | Lección | Interactivos |
-|---|---|---|
-| 1 | **Por qué hablar bien cambia tu vida**: comunicación como habilidad entrenable, qué hace un buen orador hoy | Quiz |
-| 2 | **Nervios: de enemigo a combustible**: respuesta de estrés, reinterpretar la activación, respiración, exposición gradual | Respiración guiada con cronómetro · Quiz |
-| 3 | **Tu audiencia primero**: quién escucha, qué sabe, qué le importa, qué quiero que haga | Ficha de audiencia · Quiz |
-| 4 | **Una idea, un propósito**: el mensaje central en una frase de 15 palabras | Reto 30 s · Grabación · Coach IA |
+Modelo de **aula invertida**: la clase se estudia antes en el campus; la sesión se dedica a practicar
+y recibir corrección.
 
-### Módulo 2 · Qué decir: contenido que se recuerda
-| # | Lección | Interactivos |
-|---|---|---|
-| 5 | **Pensar antes de hablar**: fuentes, datos, hechos vs. opiniones, sesgos, “nadie puede tener buena oratoria si no sabe qué decir” | Ejercicio de verificación de fuentes · Quiz |
-| 6 | **Emoción y razón**: credibilidad, emoción y lógica (retórica clásica aplicada) | Clasificar argumentos · Quiz |
-| 7 | **Historias que conectan**: situación, conflicto, giro y aprendizaje; detalles sensoriales | Reto 90 s · Grabación · Coach IA |
-| 8 | **Los primeros 30 segundos**: cinco recursos para abrir (frase, historia, dato, analogía, pregunta) | Reto: una apertura con cada recurso · Cronómetro |
-| 9 | **Estructuras que ordenan**: regla de tres, problema–solución, pasado–presente–futuro, PREP | Constructor de estructura · Quiz |
-| 10 | **Cierres que mueven**: volver al inicio, llamado a la acción, pregunta final | Reto 30 s · Grabación |
+5 min de inicio · 10 min de dudas e ideas clave · 35 min de práctica con retroalimentación · 10 min
+de cierre y tarea.
 
-**Reto integrador 1 – “Preséntate con impacto” (60 s)**
-
-### Módulo 3 · Cómo decirlo: cuerpo y voz
-| # | Lección | Interactivos |
-|---|---|---|
-| 11 | **Mirada y conexión**: contacto visual en sala, en cámara y en grupos grandes | Ejercicio guiado · Quiz |
-| 12 | **Cuerpo, gestos y espacio**: postura, manos, desplazamiento según el tamaño del lugar | Grabación de video con rúbrica |
-| 13 | **Tu voz**: volumen, ritmo, entonación, articulación y énfasis | Ejercicio de lectura con cambio de emoción · Coach IA (palabras por minuto) |
-| 14 | **Pausas y muletillas**: el silencio como herramienta | **Contador de muletillas** · Reto “cero muletillas” · Coach IA |
-
-**Reto integrador 2 – “Lo que me importa” (2 min)**
-
-### Módulo 4 · Influir con integridad
-| # | Lección | Interactivos |
-|---|---|---|
-| 15 | **Credibilidad**: confianza en ti, en tu experiencia y en tu mensaje | Autoevaluación · Quiz |
-| 16 | **Persuasión paso a paso**: atención, necesidad, solución, visualización y acción (secuencia de Monroe, 1935) | Constructor de discurso persuasivo |
-| 17 | **Del guion al ensayo**: guion, tarjetas, ensayos con tiempo, uso ético de la IA para preparar | Plantilla de guion · Cronómetro de ensayo |
-
-**Reto integrador 3 – “Convénceme” (3 min)**
-
-### Módulo 5 · Escenarios reales 2027
-| # | Lección | Interactivos |
-|---|---|---|
-| 18 | **Improvisar y pensar bajo presión**: fórmulas para hablar sin preparación | Generador de temas al azar · Cronómetro · Coach IA |
-| 19 | **Preguntas difíciles y entrevistas**: escuchar, pausar, responder, puentear | Banco de preguntas al azar · Grabación |
-| 20 | **Cámara, videollamadas, redes y medios**: encuadre, luz, micrófono, video corto, entrevista en medios | Lista de verificación · Grabación vertical 45 s |
-| 21 | **Proyecto final y plan de por vida**: discurso de 5 min + plan de entrenamiento personal | Grabación final · Coach IA · Comparación con la línea base |
-
-### Anexos
-- A. Banco de 60 preguntas para practicar (30, 60 y 90 s).
-- B. Juegos de agilidad mental.
-- C. Bitácora de entrenamiento (rutina de 15 minutos).
-- D. Mis fuentes y datos.
-- E. Glosario.
-
----
-
-## 5. Curso B: 12 sesiones en vivo de 60 minutos
-
-Modelo de **aula invertida**: antes de cada sesión se estudian las lecciones en el campus; la sesión
-en vivo se dedica a practicar y recibir corrección.
-
-Estructura de cada sesión: 5 min de inicio · 10 min de dudas e ideas clave · 35 min de práctica
-con retroalimentación (salas pequeñas y frente al grupo) · 10 min de cierre y tarea.
-
-| Sesión | Lecciones previas | Práctica en vivo |
-|---|---|---|
-| 1 | 0.1–0.3, 1 | Presentación y diagnóstico en vivo |
-| 2 | 2–3 | Exposición gradual y análisis de audiencia |
-| 3 | 4–5 | Mensaje central y verificación de datos |
-| 4 | 6–7 | Historias en 90 s |
-| 5 | 8–9 | **Reto integrador 1** con retroalimentación |
-| 6 | 10–11 | Cierres y mirada |
-| 7 | 12–13 | Cuerpo y voz en escena |
-| 8 | 14 | **Reto integrador 2**, ronda sin muletillas |
-| 9 | 15–16 | Discurso persuasivo |
-| 10 | 17–18 | **Reto integrador 3**, improvisación |
-| 11 | 19–20 | Simulación de entrevista y de cámara |
-| 12 | 21 | **Proyecto final en vivo** y plan de continuidad |
-
----
+| Modalidad | Sesiones |
+|---|---|
+| Autodidacta | Clase 1 (metodología), clase 6 (retroalimentación del Reto 1), clase 12 (proyecto final) |
+| Mentoría en vivo | Las 12 clases |
 
 ## 6. Coach IA
 
 - Se activa solo con permiso expreso de la persona en cada análisis.
-- Analiza **duración, palabras por minuto, muletillas, pausas, claridad del mensaje central,
-  apertura/desarrollo/cierre**, y entrega **3 fortalezas y 2 mejoras concretas**.
-- El audio se procesa y **no se almacena**; solo se guarda el reporte en la cuenta de la persona.
-- Límite mensual de análisis por persona: **A: por confirmar (7 u 8) · B: 20**.
-- Proveedor: Lovable AI (modelos Gemini con comprensión de audio).
-- La IA no sustituye al mentor: en B, Fernando revisa los retos integradores.
-
----
+- Analiza duración, palabras por minuto, muletillas, pausas, claridad del mensaje central y
+  apertura/desarrollo/cierre; entrega 3 fortalezas y 2 mejoras concretas.
+- El audio se procesa y no se almacena; solo se guarda el reporte en la cuenta de la persona.
+- Límite mensual: **autodidacta 8 · mentoría 20**.
+- Proveedor: Lovable AI.
 
 ## 7. Evaluación y certificado
 
-| Requisito | A | B |
+| Requisito | Autodidacta | Mentoría |
 |---|---|---|
-| Completar las 21 lecciones | ✔ | ✔ |
+| Completar las 12 clases | ✔ | ✔ |
 | Quizzes con promedio ≥ 80 % (reintentos ilimitados) | ✔ | ✔ |
 | 3 retos integradores grabados con autoevaluación | ✔ | ✔ |
 | Proyecto final grabado + reporte del coach | ✔ | ✔ |
-| Asistencia ≥ 10 de 12 sesiones | — | ✔ |
-| Proyecto final presentado en vivo | — | ✔ |
+| Asistencia | 2 de 3 sesiones en vivo | 10 de 12 sesiones |
 
-Certificado PDF con **folio único** verificable en `fernandozea.com/verificar/<folio>`.
+Certificado PDF con folio único verificable en `fernandozea.com/verificar/<folio>`.
 
----
+## 8. Visibilidad en buscadores y asistentes de IA
 
-## 8. Plan de construcción
+- Página pública por curso con contenido completo, preguntas frecuentes y datos estructurados
+  (`Course`, `CourseInstance`, `EducationalOrganization`, `FAQPage`).
+- `sitemap.xml`, `robots.txt` que permite a los buscadores y a los rastreadores de IA y excluye las
+  áreas privadas, y `llms.txt` con la descripción de la academia, el método y los cursos.
+- Vocabulario consistente: oratoria, comunicación, hablar en público, comunicación efectiva,
+  pensamiento crítico, Método Fernando Zea, “Pensar. Cuestionar. Comunicar.”
+
+## 9. Plan de construcción
 
 | Fase | Entrega |
 |---|---|
-| 1 | Este diseño curricular (aprobación) |
-| 2 | Formato de contenido con marcas A/B y redacción de todas las lecciones |
-| 3 | Componentes interactivos: quiz, cronómetro, contador de muletillas, grabación, progreso |
-| 4 | Campus multiprograma: inscripción A, B o certámenes por separado; progreso en base de datos |
-| 5 | Coach IA con Lovable AI y límites por programa |
-| 6 | Certificados con folio y página pública de verificación |
-| 7 | Página pública de venta con las dos opciones y comparativa |
+| 1 | Diseño curricular ✔ |
+| 2 | SEO y visibilidad en IA: páginas públicas de cada curso, datos estructurados, sitemap, robots, llms.txt |
+| 3 | Formato de contenido con marcas de modalidad y redacción de las 12 clases |
+| 4 | Nuevo formato premium del campus para todos los cursos: panel del alumno, progreso, quiz, cronómetro, contador de muletillas, grabación |
+| 5 | Campus multiprograma: tronco común + cursos por inscripción |
+| 6 | Coach IA con límites por modalidad |
+| 7 | Certificados con folio y verificación pública |
 | 8 | Verificación completa en escritorio y móvil antes de publicar |

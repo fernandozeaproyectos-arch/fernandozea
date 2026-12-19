@@ -1,6 +1,7 @@
 import "./lib/error-capture";
 
 import { handleCampus } from "./lib/campus.server";
+import { llmsTxt, sitemapXml } from "./lib/discovery.server";
 
 import { consumeLastCapturedError } from "./lib/error-capture";
 import { renderErrorPage } from "./lib/error-page";
@@ -45,6 +46,15 @@ export default {
       const { pathname } = new URL(request.url);
       if (["/api/campus/login", "/api/campus/course", "/api/campus/logout", "/api/campus/manual"].includes(pathname)) {
         return await handleCampus(request, env);
+      }
+      if (pathname === "/sitemap.xml" || pathname === "/llms.txt") {
+        const xml = pathname === "/sitemap.xml";
+        return new Response(xml ? sitemapXml() : llmsTxt(), {
+          headers: {
+            "content-type": xml ? "application/xml; charset=utf-8" : "text/plain; charset=utf-8",
+            "cache-control": "public, max-age=3600",
+          },
+        });
       }
       const handler = await getServerEntry();
       const response = await handler.fetch(request, env, ctx);
