@@ -7,14 +7,16 @@ entrenamiento que transforma tu manera de expresarte. **PENSAR. CUESTIONAR. COMU
 
 | Curso | Modalidades | Clases |
 |---|---|---|
-| **Curso Especializado en Certamen de Belleza** | **Autodidacta** · **Mentoría en vivo** (Zoom o presencial) | 12 clases de 75 min |
-| **Habla con Impacto** | **Autodidacta** · **Mentoría en vivo** (Zoom o presencial) | 12 clases de 60 min |
+| **Curso Especializado en Certamen de Belleza** | **Autodidacta** · **Mentoría en vivo** (Zoom o presencial) | 12 clases |
+| **Habla con Impacto** | **Autodidacta** · **Mentoría en vivo** (Zoom o presencial) | 12 clases |
 
 ### Reglas comunes de modalidad (todos los cursos)
 
 - **Autodidacta:** a su ritmo en el campus. En las clases **1, 6 y 12** se une a la sesión en vivo
   del grupo, guiada por Fernando Zea o un instructor del método, **para presentar su discurso y ser
   evaluado/a y guiado/a**. Precio: **20 % menos que la modalidad grupal** (la más económica).
+- **Duración de sesiones (todos los cursos):** Zoom 60 min · presencial 75 min.
+- **Coach Interactivo (todos los cursos):** autodidacta 8 · mentoría 20 análisis al mes.
 - **Mentoría en vivo:** las 12 clases en vivo, por Zoom o **presenciales** (la presencial sigue el
   mismo formato que la mentoría en vivo).
 - **Laboratorio de Oratoria:** videos en YouTube, parte del tronco común.

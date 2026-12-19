@@ -58,7 +58,9 @@ const COMMON_TRUNK =
 const INSTRUCTOR = "Fernando Zea o un instructor del método";
 
 // Both courses share the same two modalities; only session length and AI allowance vary.
-function modalities({ sessionLength, aiAutodidacta, aiMentoria }: { sessionLength: string; aiAutodidacta?: number; aiMentoria?: number }): Modality[] {
+const SESSION_LENGTHS = "por Zoom (60 minutos) o presenciales (75 minutos)";
+
+function modalities({ aiAutodidacta, aiMentoria }: { aiAutodidacta: number; aiMentoria: number }): Modality[] {
   return [
     {
       id: "autodidacta",
@@ -70,7 +72,7 @@ function modalities({ sessionLength, aiAutodidacta, aiMentoria }: { sessionLengt
         "12 clases interactivas en el campus, disponibles a tu ritmo.",
         "3 clases en vivo (1, 6 y 12) para presentar tu discurso y recibir evaluación: no es un curso solo grabado.",
         "Quizzes, cronómetro de práctica, contador de muletillas y grabación en el navegador.",
-        ...(aiAutodidacta ? [`Coach Interactivo del Método Fernando Zea: ${aiAutodidacta} análisis de tu práctica al mes.`] : []),
+        `Coach Interactivo del Método Fernando Zea: ${aiAutodidacta} análisis de tu práctica al mes.`,
         COMMON_TRUNK,
         "Certificado con folio verificable.",
         "Precio preferente: 20 % menos que la modalidad grupal en vivo.",
@@ -80,13 +82,13 @@ function modalities({ sessionLength, aiAutodidacta, aiMentoria }: { sessionLengt
       id: "mentoria",
       name: "Mentoría en vivo",
       summary: `Las 12 clases en vivo con ${INSTRUCTOR}, por Zoom o presenciales, con práctica en grupo y retroalimentación personal.`,
-      liveSessions: `12 sesiones en vivo de ${sessionLength}, por Zoom o presenciales.`,
+      liveSessions: `12 sesiones en vivo, ${SESSION_LENGTHS}.`,
       courseMode: "Blended",
       includes: [
-        `12 sesiones en vivo de ${sessionLength} con ${INSTRUCTOR}, por Zoom o presenciales.`,
+        `12 sesiones en vivo con ${INSTRUCTOR}, ${SESSION_LENGTHS}.`,
         "Retroalimentación personal en cada sesión y sobre tus retos grabados.",
         "Las 12 clases interactivas del campus para estudiar y practicar.",
-        ...(aiMentoria ? [`Coach Interactivo del Método Fernando Zea: ${aiMentoria} análisis de tu práctica al mes.`] : []),
+        `Coach Interactivo del Método Fernando Zea: ${aiMentoria} análisis de tu práctica al mes.`,
         COMMON_TRUNK,
         "Certificado con folio verificable.",
       ],
@@ -101,7 +103,7 @@ export const HABLA_CON_IMPACTO: CatalogCourse = {
   shortName: "Habla con Impacto",
   tagline: "Oratoria y comunicación estratégica para cualquier persona que quiera expresarse con seguridad.",
   description:
-    "Curso de oratoria y hablar en público del Método Fernando Zea. En 12 clases entrenas confianza, mensaje, historias, estructura, voz, lenguaje corporal, persuasión, improvisación y comunicación en cámara y medios. Disponible en modalidad autodidacta, con tres clases en vivo para presentar tu discurso y ser evaluado, y en modalidad de mentoría en vivo, con las 12 clases por Zoom o presenciales.",
+    "Curso de oratoria y hablar en público del Método Fernando Zea. En 12 clases entrenas confianza, mensaje, historias, estructura, voz, lenguaje corporal, persuasión, improvisación y comunicación en cámara y medios. Disponible en modalidad autodidacta, con tres clases en vivo para presentar tu discurso y ser evaluado, y en modalidad de mentoría en vivo, con las 12 clases por Zoom (60 minutos) o presenciales (75 minutos).",
   audience: "Cualquier persona que quiera perder el miedo a hablar en público y comunicarse mejor en su vida personal y profesional.",
   level: "Desde cero; útil también para quien ya habla en público y quiere profesionalizarse.",
   duration: "12 clases",
@@ -131,12 +133,12 @@ export const HABLA_CON_IMPACTO: CatalogCourse = {
     { number: 11, title: "Preguntas difíciles, cámara y medios", topics: "Entrevistas, videollamadas, redes y medios de comunicación.", live: "mentoria" },
     { number: 12, title: "Proyecto final y plan de por vida", topics: "Discurso final comparado con tu diagnóstico y plan de entrenamiento.", live: "all" },
   ],
-  modalities: modalities({ sessionLength: "60 minutos", aiAutodidacta: 8, aiMentoria: 20 }),
+  modalities: modalities({ aiAutodidacta: 8, aiMentoria: 20 }),
   faqs: [
     {
       question: "¿Qué diferencia hay entre la modalidad autodidacta y la mentoría en vivo?",
       answer:
-        "Ambas incluyen las mismas 12 clases interactivas. En la autodidacta avanzas a tu ritmo y en las clases 1, 6 y 12 te unes a la sesión en vivo del grupo para presentar tu discurso y recibir evaluación. En la mentoría en vivo, las 12 clases son en vivo, por Zoom o presenciales, con práctica y retroalimentación personal. La autodidacta tiene un precio 20 % menor que la modalidad grupal.",
+        "Ambas incluyen las mismas 12 clases interactivas. En la autodidacta avanzas a tu ritmo y en las clases 1, 6 y 12 te unes a la sesión en vivo del grupo para presentar tu discurso y recibir evaluación. En la mentoría en vivo, las 12 clases son en vivo, por Zoom (60 minutos) o presenciales (75 minutos), con práctica y retroalimentación personal. La autodidacta tiene un precio 20 % menor que la modalidad grupal.",
     },
     {
       question: "¿El curso autodidacta es solo grabado?",
@@ -171,11 +173,11 @@ export const CERTAMEN_DE_BELLEZA: CatalogCourse = {
   shortName: "Certamen de Belleza",
   tagline: "Oratoria especializada para entrevistas con jurado, pregunta final y presencia escénica.",
   description:
-    "Curso de oratoria especializado para participantes de certámenes de belleza, con el Método Fernando Zea. En 12 clases de 75 minutos entrenas seguridad, voz, muletillas, mensajes claros, agilidad mental, lenguaje corporal, presencia escénica y medios, entrevistas con jurado y pregunta final. Disponible en modalidad autodidacta, con tres clases en vivo para presentar tu discurso y ser evaluada, y en mentoría en vivo, por Zoom o presencial.",
+    "Curso de oratoria especializado para participantes de certámenes de belleza, con el Método Fernando Zea. En 12 clases entrenas seguridad, voz, muletillas, mensajes claros, agilidad mental, lenguaje corporal, presencia escénica y medios, entrevistas con jurado y pregunta final. Disponible en modalidad autodidacta, con tres clases en vivo para presentar tu discurso y ser evaluada, y en mentoría en vivo, por Zoom (60 minutos) o presencial (75 minutos).",
   audience: "Participantes de certámenes de belleza y quienes se preparan para entrevistas con jurado.",
   level: "Desde cero hasta participantes con experiencia en certámenes.",
-  duration: "12 clases de 75 minutos",
-  modalities: modalities({ sessionLength: "75 minutos" }),
+  duration: "12 clases",
+  modalities: modalities({ aiAutodidacta: 8, aiMentoria: 20 }),
   outcomes: [
     "Proyectar seguridad y una primera impresión auténtica.",
     "Controlar voz, respiración, articulación y ritmo.",
@@ -205,12 +207,12 @@ export const CERTAMEN_DE_BELLEZA: CatalogCourse = {
     },
     {
       question: "¿Qué incluye el curso?",
-      answer: `12 clases de 75 minutos, cuaderno de trabajo interactivo en el campus con tus respuestas guardadas y ${COMMON_TRUNK.charAt(0).toLowerCase()}${COMMON_TRUNK.slice(1)}`,
+      answer: `12 clases, cuaderno de trabajo interactivo en el campus con tus respuestas guardadas y ${COMMON_TRUNK.charAt(0).toLowerCase()}${COMMON_TRUNK.slice(1)}`,
     },
     {
       question: "¿En qué modalidades se imparte el curso para certámenes de belleza?",
       answer:
-        "En dos: autodidacta, a tu ritmo en el campus y con las clases 1, 6 y 12 en vivo junto al grupo para presentar tu discurso y recibir evaluación; y mentoría en vivo, con las 12 clases por Zoom o presenciales. La autodidacta tiene un precio 20 % menor que la modalidad grupal.",
+        "En dos: autodidacta, a tu ritmo en el campus y con las clases 1, 6 y 12 en vivo junto al grupo para presentar tu discurso y recibir evaluación; y mentoría en vivo, con las 12 clases por Zoom (60 minutos) o presenciales (75 minutos). La autodidacta tiene un precio 20 % menor que la modalidad grupal.",
     },
     {
       question: "¿Cómo se prepara la pregunta final de un certamen?",
