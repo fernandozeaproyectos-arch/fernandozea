@@ -49,7 +49,7 @@ optimizando para que sirva a cualquier curso sin perder lo específico de cada u
 | Clases | 12 clases en el campus, a tu ritmo | Las mismas 12 clases en el campus **+ 12 sesiones en vivo de 60 min por Zoom** |
 | **Clases en vivo con Fernando** | **3 sesiones en vivo: clase 1, clase 6 y clase 12** | **Las 12** |
 | Interactivos | Quizzes, cronómetro, contador de muletillas, grabación, progreso | Lo mismo |
-| Coach IA | **8 análisis al mes** | **20 análisis al mes** |
+| Coach Interactivo | **8 análisis al mes** | **20 análisis al mes** |
 | Retroalimentación personal | En las 3 sesiones en vivo | En cada sesión y sobre las grabaciones de los retos |
 | Tronco común | ✔ | ✔ |
 | Certificado | “Modalidad autodidacta” | “Modalidad mentoría en vivo” |
@@ -90,7 +90,7 @@ Cada tema se presenta en pantallas tipo presentación:
 4. **Lo que dice la evidencia** – investigación y mitos desmentidos, con fuentes.
 5. **Ejemplo.**
 6. **Entrenamiento** – ejercicio guiado con cronómetro y/o grabación.
-7. **Coach IA** – cuando aplica.
+7. **Coach Interactivo** – cuando aplica.
 8. **Mi práctica** – preguntas de reflexión que se guardan.
 9. **Comprueba lo aprendido** – quiz con respuesta explicada.
 10. **Mi fortaleza de hoy / mi siguiente mejora.**
@@ -100,18 +100,18 @@ Cada tema se presenta en pantallas tipo presentación:
 
 | Clase | Temas | Interactivos | En vivo |
 |---|---|---|---|
-| **01 · Punto de partida** | Bienvenida y método · Por qué hablar bien cambia tu vida · Diagnóstico inicial (grabación base de 60 s) · Mis metas | Ficha, autoevaluación, grabación, Coach IA (línea base) | **Ambas modalidades** |
+| **01 · Punto de partida** | Bienvenida y método · Por qué hablar bien cambia tu vida · Diagnóstico inicial (grabación base de 60 s) · Mis metas | Ficha, autoevaluación, grabación, Coach Interactivo (línea base) | **Ambas modalidades** |
 | **02 · Nervios y audiencia** | Nervios: de enemigo a combustible · Tu audiencia primero | Respiración guiada, ficha de audiencia, quiz | Mentoría |
-| **03 · Mensaje y pensamiento crítico** | Una idea, un propósito · Pensar antes de hablar: fuentes, hechos, opiniones y sesgos | Reto 30 s, verificación de fuentes, Coach IA | Mentoría |
-| **04 · Emoción, razón e historias** | Credibilidad, emoción y lógica · Historias que conectan | Clasificar argumentos, reto 90 s, Coach IA | Mentoría |
+| **03 · Mensaje y pensamiento crítico** | Una idea, un propósito · Pensar antes de hablar: fuentes, hechos, opiniones y sesgos | Reto 30 s, verificación de fuentes, Coach Interactivo | Mentoría |
+| **04 · Emoción, razón e historias** | Credibilidad, emoción y lógica · Historias que conectan | Clasificar argumentos, reto 90 s, Coach Interactivo | Mentoría |
 | **05 · Aperturas y estructura** | Los primeros 30 segundos: cinco recursos · Estructuras que ordenan | Cinco aperturas con cronómetro, constructor de estructura | Mentoría |
-| **06 · Cierres y Reto integrador 1** | Cierres que mueven · **Reto 1: “Preséntate con impacto” (60 s)** | Grabación, autoevaluación, Coach IA | **Ambas modalidades** |
+| **06 · Cierres y Reto integrador 1** | Cierres que mueven · **Reto 1: “Preséntate con impacto” (60 s)** | Grabación, autoevaluación, Coach Interactivo | **Ambas modalidades** |
 | **07 · Mirada, cuerpo y espacio** | Mirada y conexión · Postura, gestos y desplazamiento | Grabación de video con rúbrica | Mentoría |
-| **08 · Voz, pausas y muletillas** | Tu voz · El silencio como herramienta · **Reto 2: “Lo que me importa” (2 min)** | Contador de muletillas, Coach IA (palabras por minuto) | Mentoría |
+| **08 · Voz, pausas y muletillas** | Tu voz · El silencio como herramienta · **Reto 2: “Lo que me importa” (2 min)** | Contador de muletillas, Coach Interactivo (palabras por minuto) | Mentoría |
 | **09 · Credibilidad y persuasión** | Credibilidad · Persuasión paso a paso (secuencia de Monroe) | Constructor de discurso persuasivo | Mentoría |
 | **10 · Guion, ensayo e improvisación** | Del guion al ensayo y uso ético de la IA · Improvisar bajo presión · **Reto 3: “Convénceme” (3 min)** | Plantilla de guion, temas al azar, cronómetro | Mentoría |
 | **11 · Preguntas difíciles, cámara y medios** | Preguntas difíciles y entrevistas · Cámara, videollamadas, redes y medios | Banco de preguntas al azar, grabación vertical 45 s | Mentoría |
-| **12 · Proyecto final y plan de por vida** | Discurso de 5 min comparado con la línea base · Plan personal de entrenamiento | Grabación final, Coach IA, comparación | **Ambas modalidades** |
+| **12 · Proyecto final y plan de por vida** | Discurso de 5 min comparado con la línea base · Plan personal de entrenamiento | Grabación final, Coach Interactivo, comparación | **Ambas modalidades** |
 
 Además, el **tronco común**: introducción y fichas, anexos y Laboratorio de Oratoria.
 
@@ -128,7 +128,11 @@ de cierre y tarea.
 | Autodidacta | Clase 1 (metodología), clase 6 (retroalimentación del Reto 1), clase 12 (proyecto final) |
 | Mentoría en vivo | Las 12 clases |
 
-## 6. Coach IA
+## 6. Coach Interactivo
+
+> Nombre público: **Coach Interactivo del Método Fernando Zea**. Nunca se anuncia como “Coach IA”:
+> es una herramienta de práctica dentro del método estructurado. El uso de IA se informa con
+> transparencia en la pregunta frecuente y en el aviso de permiso antes de cada análisis.
 
 - Se activa solo con permiso expreso de la persona en cada análisis.
 - Analiza duración, palabras por minuto, muletillas, pausas, claridad del mensaje central y
@@ -144,7 +148,7 @@ de cierre y tarea.
 | Completar las 12 clases | ✔ | ✔ |
 | Quizzes con promedio ≥ 80 % (reintentos ilimitados) | ✔ | ✔ |
 | 3 retos integradores grabados con autoevaluación | ✔ | ✔ |
-| Proyecto final grabado + reporte del coach | ✔ | ✔ |
+| Proyecto final grabado + reporte del Coach Interactivo | ✔ | ✔ |
 | Asistencia | 2 de 3 sesiones en vivo | 10 de 12 sesiones |
 
 Certificado PDF con folio único verificable en `fernandozea.com/verificar/<folio>`.
@@ -167,6 +171,6 @@ Certificado PDF con folio único verificable en `fernandozea.com/verificar/<foli
 | 3 | Formato de contenido con marcas de modalidad y redacción de las 12 clases |
 | 4 | Nuevo formato premium del campus para todos los cursos: panel del alumno, progreso, quiz, cronómetro, contador de muletillas, grabación |
 | 5 | Campus multiprograma: tronco común + cursos por inscripción |
-| 6 | Coach IA con límites por modalidad |
+| 6 | Coach Interactivo con límites por modalidad |
 | 7 | Certificados con folio y verificación pública |
 | 8 | Verificación completa en escritorio y móvil antes de publicar |

@@ -70,7 +70,7 @@ function modalities({ sessionLength, aiAutodidacta, aiMentoria }: { sessionLengt
         "12 clases interactivas en el campus, disponibles a tu ritmo.",
         "3 clases en vivo (1, 6 y 12) para presentar tu discurso y recibir evaluación: no es un curso solo grabado.",
         "Quizzes, cronómetro de práctica, contador de muletillas y grabación en el navegador.",
-        ...(aiAutodidacta ? [`Coach con inteligencia artificial: ${aiAutodidacta} análisis de tu práctica al mes.`] : []),
+        ...(aiAutodidacta ? [`Coach Interactivo del Método Fernando Zea: ${aiAutodidacta} análisis de tu práctica al mes.`] : []),
         COMMON_TRUNK,
         "Certificado con folio verificable.",
         "Precio preferente: 20 % menos que la modalidad grupal en vivo.",
@@ -86,7 +86,7 @@ function modalities({ sessionLength, aiAutodidacta, aiMentoria }: { sessionLengt
         `12 sesiones en vivo de ${sessionLength} con ${INSTRUCTOR}, por Zoom o presenciales.`,
         "Retroalimentación personal en cada sesión y sobre tus retos grabados.",
         "Las 12 clases interactivas del campus para estudiar y practicar.",
-        ...(aiMentoria ? [`Coach con inteligencia artificial: ${aiMentoria} análisis de tu práctica al mes.`] : []),
+        ...(aiMentoria ? [`Coach Interactivo del Método Fernando Zea: ${aiMentoria} análisis de tu práctica al mes.`] : []),
         COMMON_TRUNK,
         "Certificado con folio verificable.",
       ],
@@ -153,9 +153,9 @@ export const HABLA_CON_IMPACTO: CatalogCourse = {
         "Entrenas técnicas de respiración, reinterpretación de los nervios y exposición gradual, y practicas con grabaciones y retos cronometrados hasta que hablar en público se vuelve una habilidad entrenada.",
     },
     {
-      question: "¿Qué hace el coach con inteligencia artificial?",
+      question: "¿Qué es el Coach Interactivo?",
       answer:
-        "Analiza las grabaciones de tus ejercicios, solo con tu permiso: duración, palabras por minuto, muletillas, pausas, claridad del mensaje y estructura. Te da fortalezas y mejoras concretas. El audio no se almacena.",
+        "Es una herramienta de práctica del Método Fernando Zea que acompaña los ejercicios de cada clase. Con tu permiso, analiza la grabación de tu ejercicio con tecnología de inteligencia artificial: duración, palabras por minuto, muletillas, pausas, claridad del mensaje y estructura, y te da fortalezas y mejoras concretas según los criterios del método. El audio no se almacena. No sustituye al maestro: complementa las clases y la evaluación en vivo.",
     },
     {
       question: "¿Recibo certificado?",
