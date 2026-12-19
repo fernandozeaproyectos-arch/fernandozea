@@ -197,9 +197,9 @@ export const academyCourses = [
     label: "Entrenamiento Continuo de Oratoria",
     title: continuousTitle,
     description:
-      "Cuatro clases en vivo por mensualidad para practicar oratoria en situaciones reales. Zoom o presencial, individual o en grupo.",
+      "Para egresados de Habla con Impacto o del Curso Especializado en Certámenes de Belleza: cuatro clases en vivo por mensualidad para seguir practicando en situaciones reales. Zoom o presencial, individual o en grupo.",
     audience:
-      "Personas de cualquier nivel que quieren mantener una práctica semanal para reuniones, entrevistas, presentaciones o cámara.",
+      "Personas que ya terminaron un curso de la academia y quieren mantener una práctica semanal para reuniones, entrevistas, presentaciones o cámara.",
     goal: "Trabaja una situación real durante el ciclo y compárala con tu punto de partida. Puedes elegir un reto nuevo al renovar.",
     continuous: true,
     topics: [

@@ -355,7 +355,7 @@ function Academia() {
               </Button>
               <Button asChild variant="ghost">
                 <a data-motion-border href="#entrenamiento-continuo">
-                  Conocer el Entrenamiento Continuo
+                  Entrenamiento Continuo para egresados
                 </a>
               </Button>
             </div>
@@ -570,9 +570,9 @@ function Academia() {
               {continuousTitle}
             </h2>
             <p className="mt-4 max-w-2xl leading-relaxed text-muted-foreground">
-              Entrena para hablar en reuniones, entrevistas, clases, presentaciones o frente a
-              cámara. El programa es para público general y puedes incorporarte con cualquier nivel
-              de experiencia.
+              Para quienes ya terminaron Habla con Impacto o el Curso Especializado en Certámenes
+              de Belleza y quieren seguir practicando. Mantén el método activo en reuniones,
+              entrevistas, clases, presentaciones o frente a cámara.
             </p>
             <p className="mt-4 max-w-2xl leading-relaxed text-muted-foreground">
               Cada mensualidad cubre cuatro clases en vivo, una por semana, con práctica guiada y
@@ -617,7 +617,7 @@ function Academia() {
               <WhatsAppButton
                 motion
                 message={
-                  "Hola, quiero solicitar mi inscripción al Entrenamiento Continuo de Oratoria. ¿Podemos confirmar mi primera clase?\n\nModalidad (Zoom o presencial): \nFormato (personalizado o semipersonalizado): "
+                  "Hola, ya terminé un curso de la academia y quiero solicitar mi inscripción al Entrenamiento Continuo de Oratoria. ¿Podemos confirmar mi primera clase?\n\nCurso que terminé: \nModalidad (Zoom o presencial): \nFormato (personalizado o semipersonalizado): "
                 }
               >
                 Solicitar inscripción por WhatsApp
