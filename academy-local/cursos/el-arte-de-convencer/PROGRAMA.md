@@ -1,4 +1,4 @@
-# Palabras que Mueven
+# El Arte de Convencer
 ### Persuasión ética, argumentación y storytelling · Método Fernando Zea · Edición 2027
 
 > **Estado:** base de trabajo para revisión. Contenido original de la academia. Un archivo de
@@ -14,13 +14,13 @@ un currículo de 12 clases que va de los fundamentos a la aplicación, con una c
 no tiene ningún otro curso del mercado: **persuadir con integridad y, al mismo tiempo, aprender a
 detectar cuándo intentan manipularte.** Es la parte “Cuestionar” del método llevada al centro.
 
-| | Habla con Impacto | Palabras que Mueven |
+| | Habla con Impacto | El Arte de Convencer |
 |---|---|---|
 | Pregunta central | ¿Cómo hablo en público con seguridad? | ¿Cómo convenzo sin manipular, y cómo me defiendo de quien manipula? |
 | Ejes | Nervios, mensaje, estructura, voz, cuerpo, medios | Audiencia, argumentación, pensamiento crítico, historias, psicología de la influencia, retórica |
 | Proyecto final | Discurso de 5 minutos | El mismo tema en tres registros: inspirar, enseñar y proponer |
 
-Recomendación de ruta: Habla con Impacto primero; Palabras que Mueven como segundo curso. También
+Recomendación de ruta: Habla con Impacto primero; El Arte de Convencer como segundo curso. También
 puede tomarse solo: la clase 1 nivela lo esencial de presencia y estructura.
 
 ## 2. Para quién es

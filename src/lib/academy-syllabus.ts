@@ -168,7 +168,7 @@ export const academySyllabus: Record<string, SyllabusClass[]> = {
       detail: "Simula una conversación difícil, compárala con tu diagnóstico y diseña tu práctica de por vida.",
     },
   ],
-  "palabras-que-mueven": [
+  "el-arte-de-convencer": [
     {
       title: "Punto de partida: el arte de persuadir",
       detail: "Distingue persuadir de manipular, conoce credibilidad, emoción y lógica, y graba tu diagnóstico.",

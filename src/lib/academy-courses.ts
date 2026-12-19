@@ -23,7 +23,7 @@ type AcademyCourse = {
 
 export const HABLA_CON_IMPACTO = "habla-con-impacto";
 export const COMUNICACION_QUE_CONECTA = "comunicacion-que-conecta";
-export const PALABRAS_QUE_MUEVEN = "palabras-que-mueven";
+export const EL_ARTE_DE_CONVENCER = "el-arte-de-convencer";
 
 /** Las clases presenciales se imparten solo en Guadalajara. */
 export const GUADALAJARA = {
@@ -139,10 +139,10 @@ export const academyCourses = [
     ],
   },
   {
-    slug: PALABRAS_QUE_MUEVEN,
+    slug: EL_ARTE_DE_CONVENCER,
     kind: "course",
-    label: "Palabras que Mueven",
-    title: "Palabras que Mueven: curso de persuasión, argumentación y storytelling",
+    label: "El Arte de Convencer",
+    title: "El Arte de Convencer: curso de persuasión, argumentación y storytelling",
     description:
       "Curso de persuasión ética, argumentación, pensamiento crítico y storytelling del Método Fernando Zea: convence con evidencia e historias y aprende a detectar falacias y manipulación. 12 clases: autodidacta con tres clases en vivo o mentoría en vivo por Zoom o presencial en Guadalajara.",
     audience:
