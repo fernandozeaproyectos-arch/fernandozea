@@ -91,6 +91,13 @@ export const Route = createFileRoute("/academia")({
               "Comunicación efectiva",
               "Comunicación estratégica",
               "Pensamiento crítico",
+              "Comunicación asertiva",
+              "Comunicación no violenta",
+              "Escucha activa",
+              "Inteligencia emocional",
+              "Persuasión",
+              "Argumentación",
+              "Storytelling",
               "Preparación para certámenes de belleza",
               "Entrevistas en medios",
             ],
@@ -683,7 +690,7 @@ function Academia() {
             <WhatsAppButton
               motion
               message={
-                "Hola, me interesa un curso de la Academia de Oratoria.\n\nCurso (Habla con Impacto o Certámenes de Belleza): \nModalidad (autodidacta, Zoom o presencial en Guadalajara): \nFormato (personalizado o semipersonalizado): "
+                "Hola, me interesa un curso de la Academia de Oratoria.\n\nCurso (Habla con Impacto, Comunicación que Conecta, Palabras que Mueven o Certámenes de Belleza): \nModalidad (autodidacta, Zoom o presencial en Guadalajara): \nFormato (personalizado o semipersonalizado): "
               }
             >
               Solicitar inscripción por WhatsApp
@@ -771,9 +778,11 @@ function Academia() {
               {continuousTitle}
             </h2>
             <p className="mt-4 max-w-2xl leading-relaxed text-muted-foreground">
-              Para quienes ya terminaron Habla con Impacto o el Curso Especializado en Certámenes
-              de Belleza y quieren seguir practicando. Cada mensualidad cubre cuatro clases en vivo,
-              una por semana, con práctica guiada y retroalimentación; tú decides si renuevas.
+              Para quienes ya terminaron cualquier curso de la academia y quieren seguir
+              practicando en el Club de Oratoria. Cada mensualidad cubre cuatro clases en vivo, una
+              por semana: sesión temática, dos sesiones de práctica con improvisación y discursos
+              preparados, y una sesión de evaluación. Al cierre de cada semestre, el Torneo de
+              Oratoria del Club. Tú decides si renuevas.
             </p>
             <div
               className="mt-6 grid gap-4 sm:grid-cols-2"

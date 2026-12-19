@@ -21,6 +21,7 @@ import {
   ZOOM_GROUP_COURSE_MXN,
 } from "@/lib/academy-pricing";
 import { CoursePlans } from "@/components/academy/CoursePlans";
+import { getSyllabus, isLiveForAll } from "@/lib/academy-syllabus";
 import { publicSeo, siteUrl, structuredData } from "@/lib/public-seo";
 
 export const Route = createFileRoute("/academia_/$curso")({
@@ -93,6 +94,8 @@ export const Route = createFileRoute("/academia_/$curso")({
 
 function AcademyCoursePage() {
   const course = Route.useLoaderData();
+  // Las páginas de enfoque muestran el plan de estudios del curso al que pertenecen.
+  const syllabus = getSyllabus(course.parent?.slug ?? course.slug);
   const continuous = "continuous" in course && course.continuous;
   const price = continuous ? CONTINUOUS_MODALITIES[0].mxn.group : AUTODIDACTA_MXN;
 
@@ -221,6 +224,53 @@ function AcademyCoursePage() {
           )}
         </div>
       </section>
+
+      {syllabus && (
+        <section
+          id="plan-de-estudios"
+          aria-labelledby="plan-titulo"
+          className="scroll-mt-28 border-t border-border py-14 lg:py-20"
+        >
+          <div className="container-px mx-auto max-w-7xl">
+            <h2 id="plan-titulo" className="font-display text-3xl lg:text-4xl">
+              Plan de estudios: {syllabus.length} clases
+            </h2>
+            <p className="mt-4 max-w-3xl leading-relaxed text-muted-foreground">
+              Cada clase combina teoría breve, un entrenamiento práctico y una reflexión que guardas
+              en tu campus. Las clases 1, 6 y 12 son en vivo en las dos modalidades: diagnóstico,
+              evaluación de tu avance y discurso final.
+            </p>
+            <ol className="mt-8 grid gap-3 md:grid-cols-2">
+              {syllabus.map(({ title, detail }, index) => (
+                <li
+                  key={title}
+                  className="flex gap-4 rounded-md border border-border bg-card p-4 sm:p-5"
+                >
+                  <span
+                    aria-hidden="true"
+                    className="font-display text-2xl leading-none text-gold tabular-nums"
+                  >
+                    {String(index + 1).padStart(2, "0")}
+                  </span>
+                  <div className="min-w-0">
+                    <h3 className="font-display text-lg leading-snug">
+                      <span className="sr-only">Clase {index + 1}: </span>
+                      {title}
+                    </h3>
+                    <p className="mt-1 text-sm leading-relaxed text-muted-foreground">{detail}</p>
+                    {isLiveForAll(index + 1) && (
+                      <p className="mt-2 inline-flex items-center gap-1.5 rounded-full border border-gold/50 px-2.5 py-0.5 text-xs text-gold">
+                        <Video aria-hidden="true" className="size-3.5" />
+                        En vivo en ambas modalidades
+                      </p>
+                    )}
+                  </div>
+                </li>
+              ))}
+            </ol>
+          </div>
+        </section>
+      )}
 
       <section
         id="modalidades"

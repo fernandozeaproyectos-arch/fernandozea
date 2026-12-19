@@ -1,0 +1,138 @@
+"""Convierte las clases en Markdown de un curso al formato del campus (manual.json).
+
+Uso:
+    python3 academy-local/cursos/build_manual.py academy-local/cursos/<slug>
+
+Formato de cada clase (clases/clase-NN.md):
+
+    # Clase 01 · Título de la clase
+    ## Reflexión para pensar y subrayar
+    “Frase original.”
+    ## Lo que vas a lograr
+    - Objetivo medible.
+    ## ...secciones...
+    ## Mi práctica
+    ? Pregunta que la persona responde y guarda en su campus.
+    ## Comprueba lo aprendido
+    P: Pregunta del quiz
+    a) Opción
+    b) Opción
+    c) Opción
+    R: b · Explicación de la respuesta.
+
+Bloques del campus: heading, paragraph, prompt (los mismos que el curso actual).
+El quiz también se guarda estructurado en `quiz` para el formato interactivo.
+"""
+
+import json
+import re
+import sys
+from pathlib import Path
+
+REQUIRED_SECTIONS = [
+    "Reflexión para pensar y subrayar",
+    "Lo que vas a lograr",
+    "La idea clave",
+    "Lo que dice la evidencia",
+    "Ejemplo",
+    "Entrenamiento",
+    "Mi práctica",
+    "Comprueba lo aprendido",
+    "Mi fortaleza de hoy y mi siguiente mejora",
+]
+LIVE_SECTION = "Para la sesión en vivo"
+LIVE_FOR_ALL = {1, 6, 12}
+
+
+def parse_class(path: Path) -> dict:
+    lines = path.read_text(encoding="utf-8").splitlines()
+    title_line = next(line for line in lines if line.startswith("# "))
+    match = re.match(r"# Clase (\d{2}) · (.+)$", title_line)
+    if not match:
+        raise ValueError(f"{path}: el título debe ser '# Clase NN · Título'")
+    number = int(match.group(1))
+    blocks: list[dict] = []
+    quiz: list[dict] = []
+    sections: list[str] = []
+    current: dict | None = None
+    paragraph: list[str] = []
+
+    def flush() -> None:
+        if paragraph:
+            blocks.append({"kind": "paragraph", "text": " ".join(paragraph).strip()})
+            paragraph.clear()
+
+    for raw in lines[lines.index(title_line) + 1 :]:
+        line = raw.strip()
+        if not line:
+            flush()
+            continue
+        if line.startswith("## "):
+            flush()
+            heading = line[3:].strip()
+            sections.append(heading)
+            blocks.append({"kind": "heading", "text": heading})
+        elif line.startswith("? "):
+            flush()
+            blocks.append({"kind": "prompt", "text": line[2:].strip()})
+        elif line.startswith("P: "):
+            flush()
+            current = {"question": line[3:].strip(), "options": [], "answer": "", "explanation": ""}
+            quiz.append(current)
+            blocks.append({"kind": "paragraph", "text": line[3:].strip()})
+        elif re.match(r"[a-d]\) ", line) and current is not None:
+            flush()
+            current["options"].append(line[3:].strip())
+            blocks.append({"kind": "paragraph", "text": line})
+        elif line.startswith("R: ") and current is not None:
+            flush()
+            answer, _, explanation = line[3:].partition(" · ")
+            current["answer"] = answer.strip()
+            current["explanation"] = explanation.strip()
+            blocks.append({"kind": "paragraph", "text": f"Respuesta: {answer.strip()}) {explanation.strip()}"})
+            current = None
+        elif line.startswith("- "):
+            flush()
+            blocks.append({"kind": "paragraph", "text": "• " + line[2:].strip()})
+        else:
+            paragraph.append(line)
+    flush()
+
+    missing = [s for s in REQUIRED_SECTIONS if s not in sections]
+    if missing:
+        raise ValueError(f"{path}: faltan secciones {missing}")
+    if LIVE_SECTION not in sections:
+        raise ValueError(f"{path}: falta '{LIVE_SECTION}'")
+    if not quiz or any(len(q["options"]) < 3 or not q["answer"] or not q["explanation"] for q in quiz):
+        raise ValueError(f"{path}: cada pregunta del quiz necesita 3 opciones, respuesta y explicación")
+    for q in quiz:
+        letters = "abcd"[: len(q["options"])]
+        if q["answer"] not in letters:
+            raise ValueError(f"{path}: respuesta inválida {q['answer']!r}")
+    return {
+        "id": f"clase-{number:02d}",
+        "kind": "session",
+        "title": f"CLASE {number:02d} · {match.group(2).strip()}",
+        "sessionNumber": number,
+        "liveForAll": number in LIVE_FOR_ALL,
+        "blocks": blocks,
+        "quiz": quiz,
+    }
+
+
+def build(course_dir: Path) -> dict:
+    meta = json.loads((course_dir / "curso.json").read_text(encoding="utf-8"))
+    files = sorted((course_dir / "clases").glob("clase-*.md"))
+    units = [parse_class(path) for path in files]
+    numbers = [unit["sessionNumber"] for unit in units]
+    if numbers != list(range(1, len(units) + 1)):
+        raise ValueError(f"{course_dir}: las clases deben ir de 1 a {len(units)} sin huecos")
+    return {"title": meta["title"], "slug": meta["slug"], "units": units}
+
+
+if __name__ == "__main__":
+    course = Path(sys.argv[1])
+    data = build(course)
+    out = course / "manual.json"
+    out.write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    print(f"{out}: {len(data['units'])} clases")

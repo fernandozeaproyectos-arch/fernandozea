@@ -7,7 +7,7 @@ export const ACADEMY_PHILOSOPHY =
 export const ACADEMY_MOTTO = "Pensar. Cuestionar. Comunicar.";
 
 /** Descripción para buscadores: cursos, modalidad autodidacta y filosofía. */
-export const ACADEMY_DESCRIPTION = `Cursos de oratoria y hablar en público del Método Fernando Zea: Habla con Impacto y Curso Especializado en Certámenes de Belleza. Autodidacta con clases en vivo desde ${paymentAmount(AUTODIDACTA_MXN, "mxn")} MXN o mentoría en vivo. ${ACADEMY_MOTTO}`;
+export const ACADEMY_DESCRIPTION = `Cursos de oratoria y hablar en público del Método Fernando Zea: Habla con Impacto, Comunicación que Conecta, Palabras que Mueven y Curso Especializado en Certámenes de Belleza. Autodidacta con clases en vivo desde ${paymentAmount(AUTODIDACTA_MXN, "mxn")} MXN o mentoría en vivo. ${ACADEMY_MOTTO}`;
 
 export const INSTRUCTOR = {
   name: "Fernando Zea",
@@ -113,6 +113,11 @@ export const INCLUDED: { title: string; detail: string; soon?: boolean }[] = [
 
 export const ACADEMY_FAQ = [
   {
+    question: "¿Qué curso me conviene?",
+    answer:
+      "Si quieres perder el miedo y hablar en público con seguridad, empieza por Habla con Impacto. Si lo que más te cuesta es expresarte con las personas (decir que no, escuchar, dar retroalimentación o manejar conflictos), elige Comunicación que Conecta. Si necesitas convencer con evidencia e historias, vender ideas o debatir, elige Palabras que Mueven. Si participas en certámenes, el Curso Especializado en Certámenes de Belleza. Todos tienen 12 clases, las mismas modalidades y el mismo tronco común.",
+  },
+  {
     question: "¿Necesito experiencia previa para tomar un curso?",
     answer:
       "No. Los cursos parten de un diagnóstico de tu punto de partida y avanzan paso a paso, tanto si nunca has hablado en público como si ya lo haces y quieres perfeccionarte.",
@@ -164,6 +169,6 @@ export const ACADEMY_FAQ = [
   {
     question: "¿Qué hago al terminar un curso?",
     answer:
-      "Puedes seguir practicando en el Entrenamiento Continuo de Oratoria: cuatro clases en vivo por mensualidad para egresados de los cursos de la academia.",
+      "Puedes seguir practicando en el Club de Oratoria del Entrenamiento Continuo: cuatro clases en vivo por mensualidad con improvisación, discursos preparados, evaluación y un torneo semestral. También puedes tomar otro curso de la academia: Habla con Impacto, Comunicación que Conecta y Palabras que Mueven se complementan.",
   },
 ];

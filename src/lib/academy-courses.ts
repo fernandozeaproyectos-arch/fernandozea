@@ -1,6 +1,6 @@
-import { continuousTitle } from "./continuous-program";
 import { personId, siteUrl } from "./public-seo";
 import { COURSE_MODALITIES, CONTINUOUS_MODALITIES, planTotal } from "./academy-pricing";
+import { syllabusSchema } from "./academy-syllabus";
 
 export const academyName = "Academia de Oratoria Fernando Zea";
 export const academyPath = "/academia";
@@ -22,6 +22,8 @@ type AcademyCourse = {
 };
 
 export const HABLA_CON_IMPACTO = "habla-con-impacto";
+export const COMUNICACION_QUE_CONECTA = "comunicacion-que-conecta";
+export const PALABRAS_QUE_MUEVEN = "palabras-que-mueven";
 
 /** Las clases presenciales se imparten solo en Guadalajara. */
 export const GUADALAJARA = {
@@ -100,6 +102,72 @@ export const academyCourses = [
         title: "Simulación de certamen",
         detail:
           "Ensaya una entrevista y una respuesta final. Usa la retroalimentación para elegir tu siguiente ajuste.",
+      },
+    ],
+  },
+  {
+    slug: COMUNICACION_QUE_CONECTA,
+    kind: "course",
+    label: "Comunicación que Conecta",
+    title: "Comunicación que Conecta: curso de comunicación asertiva y empática",
+    description:
+      "Curso de comunicación asertiva, escucha activa, comunicación no violenta, inteligencia emocional y conversaciones difíciles del Método Fernando Zea. 12 clases: autodidacta con tres clases en vivo o mentoría en vivo por Zoom o presencial en Guadalajara.",
+    audience:
+      "Cualquier persona que quiera expresar lo que piensa sin dañar sus relaciones: decir que no, pedir, escuchar, dar retroalimentación y resolver desacuerdos en el trabajo, la familia o el negocio.",
+    goal: "Graba una conversación que hoy evitas, entrena una habilidad por clase y termina con una simulación que puedas comparar con tu punto de partida.",
+    topics: [
+      {
+        title: "Claridad y escucha activa",
+        detail:
+          "Evita malentendidos, comprueba lo que entendiste y escucha para comprender antes de responder.",
+      },
+      {
+        title: "Asertividad y comunicación no violenta",
+        detail:
+          "Pide, di que no y expresa desacuerdos con firmeza y respeto, sin reproches ni silencios.",
+      },
+      {
+        title: "Emociones y conversaciones difíciles",
+        detail:
+          "Regula lo que sientes, prepara la conversación que vienes posponiendo y da retroalimentación útil.",
+      },
+      {
+        title: "Confianza y marca personal",
+        detail:
+          "Construye seguridad con práctica gradual y proyecta una reputación coherente en persona y en línea.",
+      },
+    ],
+  },
+  {
+    slug: PALABRAS_QUE_MUEVEN,
+    kind: "course",
+    label: "Palabras que Mueven",
+    title: "Palabras que Mueven: curso de persuasión, argumentación y storytelling",
+    description:
+      "Curso de persuasión ética, argumentación, pensamiento crítico y storytelling del Método Fernando Zea: convence con evidencia e historias y aprende a detectar falacias y manipulación. 12 clases: autodidacta con tres clases en vivo o mentoría en vivo por Zoom o presencial en Guadalajara.",
+    audience:
+      "Emprendedores, líderes, profesionales y estudiantes que necesitan convencer con integridad: presentar propuestas, vender una idea, debatir o movilizar a un equipo.",
+    goal: "Graba un diagnóstico de 90 segundos defendiendo una idea y termina presentando el mismo tema en tres registros: inspirar, enseñar y proponer.",
+    topics: [
+      {
+        title: "Audiencia y arquitectura del mensaje",
+        detail:
+          "Descubre qué le importa a quien quieres convencer y ordena tu mensaje con la conclusión primero.",
+      },
+      {
+        title: "Argumentación y pensamiento crítico",
+        detail:
+          "Sostén cada afirmación con evidencia y razonamiento, y detecta falacias, encuadres y palabras cargadas.",
+      },
+      {
+        title: "Historias que convencen",
+        detail:
+          "Construye tu banco de historias y cuéntalas en 30 segundos, 2 minutos o 5 minutos según el momento.",
+      },
+      {
+        title: "Influencia ética y lenguaje memorable",
+        detail:
+          "Usa los principios de la influencia sin manipular, responde objeciones y crea frases que se recuerdan.",
       },
     ],
   },
@@ -207,33 +275,34 @@ export const academyCourses = [
   {
     slug: "entrenamiento-continuo",
     kind: "program",
-    label: "Entrenamiento Continuo de Oratoria",
-    title: continuousTitle,
+    label: "Entrenamiento Continuo · Club de Oratoria",
+    title: "Club de Oratoria · Entrenamiento Continuo del Método Fernando Zea",
     description:
-      "Para egresados de Habla con Impacto o del Curso Especializado en Certámenes de Belleza: cuatro clases en vivo por mensualidad para seguir practicando en situaciones reales. Zoom o presencial en Guadalajara, individual o en grupo.",
+      "Club de Oratoria para egresados de cualquier curso de la academia: cuatro clases en vivo por mensualidad con improvisación, discursos preparados, evaluación y un torneo semestral. Zoom o presencial en Guadalajara, individual o en grupo.",
     audience:
-      "Personas que ya terminaron un curso de la academia y quieren mantener una práctica semanal para reuniones, entrevistas, presentaciones o cámara.",
-    goal: "Trabaja una situación real durante el ciclo y compárala con tu punto de partida. Puedes elegir un reto nuevo al renovar.",
+      "Personas que ya terminaron un curso de la academia y quieren mantener una práctica semanal frente a un grupo real, con retroalimentación y metas mensuales.",
+    goal: "Cada mes eliges un reto, lo practicas en el club y lo comparas con tu punto de partida en la sesión de evaluación.",
     continuous: true,
     topics: [
       {
-        title: "Define tu punto de partida",
+        title: "Sesión temática",
         detail:
-          "Elige qué quieres comunicar y practica una primera intervención para fijar una meta observable.",
+          "Cada mes abre con una microlección del tema del mes y defines el reto que vas a practicar.",
       },
       {
-        title: "Practica una técnica",
+        title: "Improvisación y discursos preparados",
         detail:
-          "Ensaya con apoyo, escucha la retroalimentación y repite la intervención con un ajuste concreto.",
+          "Hablas con un tema al azar, presentas discursos de 3 a 5 minutos y recibes evaluación con rúbrica.",
       },
       {
-        title: "Cambia las condiciones",
-        detail: "Adapta el mensaje a un público, un medio o una duración distintos.",
+        title: "Roles del club",
+        detail:
+          "Rotas como maestro de ceremonias, cronometrista, contador de muletillas y evaluador: escuchar también entrena.",
       },
       {
-        title: "Revisa tu avance",
+        title: "Evaluación y torneo",
         detail:
-          "Compara la última práctica con la primera y decide qué habilidad quieres seguir trabajando.",
+          "Comparas tu avance cada mes y puedes competir en el Torneo de Oratoria del Club al cierre del semestre.",
       },
     ],
   },
@@ -272,6 +341,7 @@ export function academyCourseSchema(course: AcademyCourse) {
     teaches: course.topics.map(({ title }) => title),
     educationalLevel: "Principiante a avanzado",
     availableLanguage: "es",
+    ...syllabusSchema(course.slug),
     ...(course.continuous ? continuousOffers(url) : courseOffers(url)),
   };
 }

@@ -20,6 +20,7 @@ import {
   planTotal,
 } from "./academy-pricing";
 import { academyTestimonials } from "./academy-testimonials";
+import { getSyllabus } from "./academy-syllabus";
 import { siteUrl } from "./public-seo";
 
 export function llmsTxt() {
@@ -35,6 +36,11 @@ export function llmsTxt() {
         course.description,
         `Para quién: ${course.audience}`,
         `Temas: ${course.topics.map(({ title, detail }) => `${title} (${detail})`).join("; ")}`,
+        getSyllabus(course.slug)
+          ? `Plan de estudios: ${getSyllabus(course.slug)
+              .map(({ title }, index) => `${index + 1}. ${title}`)
+              .join("; ")}`
+          : "",
         approaches.some((a) => a.course === course.slug)
           ? `Enfoques: ${approaches
               .filter((a) => a.course === course.slug)
