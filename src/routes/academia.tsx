@@ -536,13 +536,6 @@ function Academia() {
                 >
                   {item.description}
                 </p>
-                <Link
-                  to="/academia/$curso"
-                  params={{ curso: item.id }}
-                  className="mx-6 mb-6 inline-flex min-h-11 items-center text-sm text-gold underline underline-offset-4 lg:mx-8"
-                >
-                  Ver temario de {item.title}
-                </Link>
               </details>
             ))}
           </div>
