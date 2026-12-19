@@ -1,5 +1,10 @@
 import { personId, siteUrl } from "./public-seo";
-import { COURSE_MODALITIES, CONTINUOUS_MODALITIES, planTotal } from "./academy-pricing";
+import {
+  COURSE_MODALITIES,
+  CONTINUOUS_MODALITIES,
+  PRICES_VALID_UNTIL,
+  planTotal,
+} from "./academy-pricing";
 import { syllabusSchema } from "./academy-syllabus";
 
 export const academyName = "Academia de Oratoria Fernando Zea";
@@ -353,6 +358,7 @@ function courseOffers(url: string) {
       name: mode.plans.length > 1 ? `${mode.title} · ${plan.title}` : mode.title,
       price: planTotal(plan, "mxn"),
       priceCurrency: "MXN",
+      priceValidUntil: PRICES_VALID_UNTIL,
       category: mode.id === "autodidacta" ? "Autodidacta con 3 clases en vivo" : "Mentoría en vivo",
       availability: "https://schema.org/InStock",
       url,
@@ -371,7 +377,8 @@ function courseOffers(url: string) {
     hasCourseInstance: COURSE_MODALITIES.map((mode) => ({
       "@type": "CourseInstance",
       name: mode.title,
-      courseMode: mode.id === "presencial" ? "Onsite" : mode.id === "autodidacta" ? "Blended" : "Online",
+      courseMode:
+        mode.id === "presencial" ? "Onsite" : mode.id === "autodidacta" ? "Blended" : "Online",
       // Horas en vivo: 12 clases en mentoría, 3 en autodidacta.
       courseWorkload: `PT${((mode.id === "autodidacta" ? 3 : 12) * mode.minutes) / 60}H`,
       ...(mode.id === "presencial" ? { location: GUADALAJARA } : {}),
@@ -391,6 +398,7 @@ function continuousOffers(url: string) {
       lowPrice: Math.min(...plans),
       highPrice: Math.max(...plans),
       offerCount: plans.length,
+      priceValidUntil: PRICES_VALID_UNTIL,
       url,
     },
     hasCourseInstance: CONTINUOUS_MODALITIES.map((mode) => ({

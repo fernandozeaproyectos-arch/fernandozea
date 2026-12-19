@@ -20,7 +20,7 @@ import {
   paymentAmount,
   ZOOM_GROUP_COURSE_MXN,
 } from "@/lib/academy-pricing";
-import { CoursePlans, LaunchPriceNote } from "@/components/academy/CoursePlans";
+import { CoursePlans, PriceValidityNote } from "@/components/academy/CoursePlans";
 import { getSyllabus, isLiveForAll } from "@/lib/academy-syllabus";
 import { publicSeo, siteUrl, structuredData } from "@/lib/public-seo";
 
@@ -289,7 +289,7 @@ function AcademyCoursePage() {
           {continuous ? (
             <>
               <div className="mt-8">
-                <LaunchPriceNote />
+                <PriceValidityNote />
               </div>
               <div className="grid gap-4 md:grid-cols-2">
                 {CONTINUOUS_MODALITIES.map((mode) => {

@@ -7,7 +7,7 @@
  *  - Presencial: 3 pagos, antes de las clases 1, 4 y 8.
  *  - Presencial solo en Guadalajara, Jalisco, México.
  *  - Autodidacta: 20 % menos que el Zoom semipersonalizado ($6,050 → $4,840 MXN).
- *  - Precios de lanzamiento (diciembre 2026): 10 % más que la lista inicial; subirán después.
+ *  - Vigencia: PRICES_VALID_UNTIL. Al cambiar precios, actualizar también esa fecha.
  */
 
 export type Payment = { mxn: number; usd: number; beforeClass: number };
@@ -142,9 +142,10 @@ const usdFormat = new Intl.NumberFormat("en-US", {
   maximumFractionDigits: 2,
 });
 
-/** Aviso de precios de lanzamiento, visible junto a cada tabla de precios. */
-export const LAUNCH_PRICE_NOTE =
-  "Precios de lanzamiento para las primeras generaciones de la academia. Subirán conforme crezca el programa; si te inscribes ahora, conservas tu precio durante todo tu curso o mensualidad activa.";
+/** Fecha hasta la que están vigentes los precios publicados (ISO, para datos estructurados). */
+export const PRICES_VALID_UNTIL = "2026-12-31";
+/** Texto de vigencia, visible junto a cada tabla de precios. */
+export const PRICE_VALIDITY_NOTE = "Precios vigentes hasta el 31 de diciembre de 2026.";
 
 /** $4,840 · US$158.00 (los dólares siempre con dos decimales). */
 export function paymentAmount(amount: number, currency: "mxn" | "usd") {

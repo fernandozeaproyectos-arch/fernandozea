@@ -150,7 +150,7 @@ export const ACADEMY_FAQ = [
   {
     question: "¿Cómo se paga el curso?",
     answer:
-      "Los precios actuales son de lanzamiento para las primeras generaciones y subirán conforme crezca la academia; si te inscribes ahora, conservas tu precio durante todo tu curso. Por Zoom, tanto en autodidacta como en mentoría, en 2 pagos: antes de la clase 1 y antes de la clase 6; cada bloque de clases se habilita al cubrir su pago. En la modalidad presencial puedes pagar en 3 parcialidades sin recargos, antes de las clases 1, 4 y 8. También puedes pagar el curso completo.",
+      "Los precios publicados están vigentes hasta el 31 de diciembre de 2026. Por Zoom, tanto en autodidacta como en mentoría, en 2 pagos: antes de la clase 1 y antes de la clase 6; cada bloque de clases se habilita al cubrir su pago. En la modalidad presencial puedes pagar en 3 parcialidades sin recargos, antes de las clases 1, 4 y 8. También puedes pagar el curso completo.",
   },
   {
     question: "¿Puedo tomar el curso desde fuera de México?",

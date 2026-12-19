@@ -2,7 +2,7 @@ import { ChevronDown, Laptop, MapPin, Video } from "lucide-react";
 import {
   COURSE_MODALITIES,
   type CourseModality,
-  LAUNCH_PRICE_NOTE,
+  PRICE_VALIDITY_NOTE,
   paymentAmount,
   paymentSchedule,
   planTotal,
@@ -21,7 +21,7 @@ const ICONS: Record<CourseModality["id"], typeof Video> = {
 export function CoursePlans({ detailed = false }: { detailed?: boolean }) {
   return (
     <div>
-      <LaunchPriceNote />
+      <PriceValidityNote />
       <div className="grid items-start gap-4 lg:grid-cols-3 lg:gap-5">
         {COURSE_MODALITIES.map((mode) => {
           const Icon = ICONS[mode.id];
@@ -108,14 +108,7 @@ export function CoursePlans({ detailed = false }: { detailed?: boolean }) {
   );
 }
 
-/** Aviso de precio de lanzamiento (cursos y Entrenamiento Continuo). */
-export function LaunchPriceNote() {
-  return (
-    <p className="mb-5 rounded-md border border-gold/40 bg-gold/10 px-4 py-3 text-sm leading-relaxed">
-      <strong className="font-medium text-gold">Precio de lanzamiento.</strong>{" "}
-      <span className="text-muted-foreground">
-        {LAUNCH_PRICE_NOTE.replace(/^Precios de lanzamiento /, "Vigente ")}
-      </span>
-    </p>
-  );
+/** Vigencia de los precios (cursos y Entrenamiento Continuo). */
+export function PriceValidityNote() {
+  return <p className="mb-4 text-sm text-muted-foreground">{PRICE_VALIDITY_NOTE}</p>;
 }

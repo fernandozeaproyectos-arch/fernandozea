@@ -32,7 +32,7 @@ import { ArrowRight, Check, ChevronDown, LogIn } from "lucide-react";
 import { useEffect, useState, type ReactNode } from "react";
 import { PageShell, SectionLabel } from "@/components/site/PageShell";
 import { WhatsAppButton } from "@/components/site/WhatsAppButton";
-import { CoursePlans, LaunchPriceNote } from "@/components/academy/CoursePlans";
+import { CoursePlans, PriceValidityNote } from "@/components/academy/CoursePlans";
 import {
   Carousel,
   CarouselContent,
@@ -794,7 +794,7 @@ function Academia() {
               curso de 12 clases te da mejor precio por clase.
             </p>
             <div className="mt-6">
-              <LaunchPriceNote />
+              <PriceValidityNote />
             </div>
             <div className="grid gap-4 sm:grid-cols-2" aria-label="Modalidades del entrenamiento">
               {CONTINUOUS_MODALITIES.map((mode) => (
