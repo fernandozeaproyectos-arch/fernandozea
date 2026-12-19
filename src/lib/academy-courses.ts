@@ -278,9 +278,9 @@ export const academyCourses = [
     label: "Entrenamiento Continuo · Club de Oratoria",
     title: "Club de Oratoria · Entrenamiento Continuo del Método Fernando Zea",
     description:
-      "Club de Oratoria para egresados de cualquier curso de la academia: cuatro clases en vivo por mensualidad con improvisación, discursos preparados, evaluación y un torneo semestral. Zoom o presencial en Guadalajara, individual o en grupo.",
+      "Club de Oratoria del Método Fernando Zea, abierto a cualquier persona: cuatro clases en vivo al mes para hablar frente a un grupo real con improvisación, discursos preparados, evaluación con rúbrica y un torneo semestral. Pagas mes a mes y cancelas cuando quieras. Zoom o presencial en Guadalajara, individual o en grupo.",
     audience:
-      "Personas que ya terminaron un curso de la academia y quieren mantener una práctica semanal frente a un grupo real, con retroalimentación y metas mensuales.",
+      "Cualquier persona que quiera practicar oratoria de forma constante frente a un grupo real: egresados de la academia, profesionales que ya hablan en público y quieren pulir su estilo, o quien prefiere empezar con un mes de práctica.",
     goal: "Cada mes eliges un reto, lo practicas en el club y lo comparas con tu punto de partida en la sesión de evaluación.",
     continuous: true,
     topics: [

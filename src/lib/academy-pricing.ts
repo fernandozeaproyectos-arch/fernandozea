@@ -48,7 +48,7 @@ export const COURSE_MODALITIES: CourseModality[] = [
         id: "autodidacta",
         title: "Autodidacta",
         participants: "Campus + clases 1, 6 y 12 en vivo",
-        payments: payments(ZOOM_CLASSES, [2195, 2195], [142.5, 142.5]),
+        payments: payments(ZOOM_CLASSES, [2195, 2195], [143, 143]),
       },
     ],
   },
@@ -85,13 +85,13 @@ export const COURSE_MODALITIES: CourseModality[] = [
         id: "personalized",
         title: "Personalizado",
         participants: "1 a 1",
-        payments: payments(IN_PERSON_CLASSES, [7250, 7250, 7250], [456.25, 456.25, 456.25]),
+        payments: payments(IN_PERSON_CLASSES, [7250, 7250, 7250], [457, 457, 457]),
       },
       {
         id: "group",
         title: "Semipersonalizado",
         participants: "4 a 10 participantes",
-        payments: payments(IN_PERSON_CLASSES, [2490, 2500, 2500], [162.5, 162.5, 162.5]),
+        payments: payments(IN_PERSON_CLASSES, [2490, 2500, 2500], [163, 163, 163]),
       },
     ],
   },
@@ -106,10 +106,14 @@ export const AUTODIDACTA_MXN = planTotal(AUTODIDACTA_PLAN, "mxn");
 export const ZOOM_GROUP_PLAN = COURSE_MODALITIES[1].plans[1];
 export const ZOOM_GROUP_COURSE_MXN = planTotal(ZOOM_GROUP_PLAN, "mxn");
 
-/** Entrenamiento Continuo (mensualidad, 4 clases). */
+/**
+ * Entrenamiento Continuo · Club de Oratoria (mensualidad, 4 clases, abierto al público).
+ * Regla: el precio por clase es alrededor de 10 % mayor que en el curso equivalente,
+ * para que el curso completo siempre sea la opción con mejor precio por clase.
+ */
 export const CONTINUOUS_MODALITIES = [
-  { title: "Online en vivo — Zoom", type: "online", minutes: 60, mxn: { personalized: 4990, group: 1860 } },
-  { title: "Presencial · Guadalajara", type: "inPerson", minutes: 75, mxn: { personalized: 7240, group: 2490 } },
+  { title: "Online en vivo — Zoom", type: "online", minutes: 60, mxn: { personalized: 5490, group: 1990 } },
+  { title: "Presencial · Guadalajara", type: "inPerson", minutes: 75, mxn: { personalized: 7990, group: 2790 } },
 ] as const;
 
 export const FORMATS = [

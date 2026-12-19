@@ -283,7 +283,7 @@ function AcademyCoursePage() {
           </h2>
           <p className="mt-4 max-w-3xl leading-relaxed text-muted-foreground">
             {continuous
-              ? "Cuatro clases en vivo por mensualidad, una por semana, para egresados de los cursos de la academia. Puedes solicitar tu inscripción cualquier día y decidir si renuevas al cerrar el ciclo."
+              ? "Cuatro clases en vivo al mes, una por semana. Abierto a cualquier persona, hayas tomado o no un curso de la academia. Pagas mes a mes, al inicio de cada ciclo, y cancelas cuando quieras: sin contratos ni permanencia mínima. Si quieres aprender el método completo, un curso de 12 clases tiene mejor precio por clase."
               : "Doce clases en el curso elegido. En la modalidad autodidacta avanzas a tu ritmo y te conectas en vivo en las clases 1, 6 y 12; en la mentoría las 12 clases son en vivo. Por Zoom pagas en 2 partes, antes de las clases 1 y 6; en presencial, en 3 parcialidades sin recargos."}
           </p>
           {continuous ? (

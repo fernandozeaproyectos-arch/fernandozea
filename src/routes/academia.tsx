@@ -773,16 +773,21 @@ function Academia() {
       >
         <div className="container-px mx-auto grid max-w-7xl gap-8 lg:grid-cols-[3fr_2fr] lg:items-center">
           <div>
-            <SectionLabel>Para egresados</SectionLabel>
+            <SectionLabel>Práctica mes a mes</SectionLabel>
             <h2 id="continuo-titulo" className="font-display text-3xl leading-tight lg:text-4xl">
               {continuousTitle}
             </h2>
             <p className="mt-4 max-w-2xl leading-relaxed text-muted-foreground">
-              Para quienes ya terminaron cualquier curso de la academia y quieren seguir
-              practicando en el Club de Oratoria. Cada mensualidad cubre cuatro clases en vivo, una
-              por semana: sesión temática, dos sesiones de práctica con improvisación y discursos
-              preparados, y una sesión de evaluación. Al cierre de cada semestre, el Torneo de
-              Oratoria del Club. Tú decides si renuevas.
+              La oratoria se entrena como un músculo: con práctica constante. En el Club de
+              Oratoria hablas cada semana frente a un grupo real, recibes retroalimentación y mides
+              tu avance mes con mes. Cada mensualidad incluye cuatro clases en vivo: sesión
+              temática, dos sesiones de práctica con improvisación y discursos preparados, y una
+              sesión de evaluación. Al cierre de cada semestre, el Torneo de Oratoria del Club.
+            </p>
+            <p className="mt-3 max-w-2xl leading-relaxed text-muted-foreground">
+              Abierto a cualquier persona, hayas tomado o no un curso con nosotros. Sin contratos:
+              pagas mes a mes y cancelas cuando quieras. ¿Quieres aprender el método completo? Un
+              curso de 12 clases te da mejor precio por clase.
             </p>
             <div
               className="mt-6 grid gap-4 sm:grid-cols-2"
@@ -828,10 +833,10 @@ function Academia() {
               <WhatsAppButton
                 motion
                 message={
-                  "Hola, ya terminé un curso de la academia y quiero solicitar mi inscripción al Entrenamiento Continuo de Oratoria. ¿Podemos confirmar mi primera clase?\n\nCurso que terminé: \nModalidad (Zoom o presencial en Guadalajara): \nFormato (personalizado o semipersonalizado): "
+                  "Hola, quiero inscribirme al Club de Oratoria (Entrenamiento Continuo). ¿Podemos confirmar mi primera clase?\n\nModalidad (Zoom o presencial en Guadalajara): \nFormato (personalizado o semipersonalizado): \n¿Has tomado antes un curso de oratoria? (cuál): "
                 }
               >
-                Solicitar inscripción
+                Inscribirme al Club
               </WhatsAppButton>
               <Link
                 to="/academia/$curso"

@@ -100,7 +100,7 @@ ${HOW_IT_WORKS.map((step, index) => `${index + 1}. ${step.title}: ${step.detail}
 ## Al terminar podrás
 ${LEARNING_OUTCOMES.map((outcome) => `- ${outcome}`).join("\n")}
 
-## ${continuous?.label ?? "Entrenamiento Continuo"} (para egresados)
+## ${continuous?.label ?? "Entrenamiento Continuo"} (práctica mensual abierta al público, sin permanencia)
 ${continuous?.description ?? ""}
 URL: ${siteUrl}${academyCoursePath(continuous?.slug ?? "entrenamiento-continuo")}
 ${continuousText}

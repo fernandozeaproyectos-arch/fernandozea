@@ -171,4 +171,9 @@ export const ACADEMY_FAQ = [
     answer:
       "Puedes seguir practicando en el Club de Oratoria del Entrenamiento Continuo: cuatro clases en vivo por mensualidad con improvisación, discursos preparados, evaluación y un torneo semestral. También puedes tomar otro curso de la academia: Habla con Impacto, Comunicación que Conecta y El Arte de Convencer se complementan.",
   },
+  {
+    question: "¿Puedo entrar al Club de Oratoria sin haber tomado un curso?",
+    answer:
+      "Sí. El Club de Oratoria (Entrenamiento Continuo) está abierto a cualquier persona que quiera practicar cada semana frente a un grupo real. Pagas mes a mes y cancelas cuando quieras, sin contratos. Si lo que buscas es aprender el método completo desde la base, te conviene un curso de 12 clases: incluye el campus, los ejercicios y la evaluación, y el precio por clase es menor.",
+  },
 ];

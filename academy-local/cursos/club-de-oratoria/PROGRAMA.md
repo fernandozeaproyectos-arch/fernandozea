@@ -7,10 +7,14 @@
 
 ## 1. Qué es
 
-El **Club de Oratoria** es el formato de las clases del **Entrenamiento Continuo** para egresados de
-cualquier curso de la academia (Habla con Impacto, Curso Especializado en Certámenes de Belleza,
-Comunicación que Conecta, El Arte de Convencer). No es un curso nuevo: es la forma en que se practica
-cada mes para no perder lo aprendido.
+El **Club de Oratoria** es el formato de las clases del **Entrenamiento Continuo**: práctica mensual
+abierta a cualquier persona, sea egresada de un curso de la academia (Habla con Impacto, Curso
+Especializado en Certámenes de Belleza, Comunicación que Conecta, El Arte de Convencer) o no. No es un
+curso: es la forma de practicar cada mes. Se paga mes a mes y se cancela cuando se quiera.
+
+**Regla de precio:** la clase del Club cuesta alrededor de 10 % más que la clase equivalente de un curso,
+para que el curso completo siempre sea la opción con mejor precio por clase. Precios de egresado: fase
+posterior.
 
 **Por qué funciona:** la habilidad de hablar en público se mantiene con práctica frecuente frente a
 personas reales, retroalimentación concreta y metas pequeñas. El club da las tres cosas.
