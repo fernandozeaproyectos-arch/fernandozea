@@ -7,8 +7,17 @@ entrenamiento que transforma tu manera de expresarte. **PENSAR. CUESTIONAR. COMU
 
 | Curso | Modalidades | Clases |
 |---|---|---|
-| **Curso Especializado en Certamen de Belleza** | Actual | 12 clases |
-| **Habla con Impacto** | **Autodidacta** · **Mentoría en vivo** | 12 clases |
+| **Curso Especializado en Certamen de Belleza** | **Autodidacta** · **Mentoría en vivo** (Zoom o presencial) | 12 clases de 75 min |
+| **Habla con Impacto** | **Autodidacta** · **Mentoría en vivo** (Zoom o presencial) | 12 clases de 60 min |
+
+### Reglas comunes de modalidad (todos los cursos)
+
+- **Autodidacta:** a su ritmo en el campus. En las clases **1, 6 y 12** se une a la sesión en vivo
+  del grupo, guiada por Fernando Zea o un instructor del método, **para presentar su discurso y ser
+  evaluado/a y guiado/a**. Precio: **20 % menos que la modalidad grupal** (la más económica).
+- **Mentoría en vivo:** las 12 clases en vivo, por Zoom o **presenciales** (la presencial sigue el
+  mismo formato que la mentoría en vivo).
+- **Laboratorio de Oratoria:** videos en YouTube, parte del tronco común.
 
 Se agregarán más cursos con la misma arquitectura.
 
@@ -45,9 +54,9 @@ optimizando para que sirva a cualquier curso sin perder lo específico de cada u
 | Tronco común | ✔ | ✔ |
 | Certificado | “Modalidad autodidacta” | “Modalidad mentoría en vivo” |
 
-**Diferenciador del autodidacta:** a diferencia de los cursos que solo son grabados, aquí el maestro
-se conecta en vivo tres veces: para **explicar la metodología** (clase 1), para **dar
-retroalimentación a mitad del camino** (clase 6) y para **el cierre y el proyecto final** (clase 12).
+**Diferenciador del autodidacta:** a diferencia de los cursos que solo son grabados, en las clases
+1, 6 y 12 la persona se une en vivo al grupo para **presentar su discurso y recibir evaluación y
+guía** de Fernando Zea o de un instructor del método.
 
 **Regla de construcción:** cada bloque lleva la marca `tiers: ["autodidacta","mentoria"]`.
 Lo común se escribe una vez; cualquier mejora se refleja en ambas modalidades.
