@@ -14,11 +14,13 @@ import {
   HABLA_CON_IMPACTO,
 } from "@/lib/academy-courses";
 import {
-  ACADEMY_MODALITIES,
+  AUTODIDACTA_MXN,
+  CONTINUOUS_MODALITIES,
   FORMATS,
   paymentAmount,
   ZOOM_GROUP_COURSE_MXN,
 } from "@/lib/academy-pricing";
+import { CoursePlans } from "@/components/academy/CoursePlans";
 import { publicSeo, siteUrl, structuredData } from "@/lib/public-seo";
 
 export const Route = createFileRoute("/academia_/$curso")({
@@ -92,7 +94,7 @@ export const Route = createFileRoute("/academia_/$curso")({
 function AcademyCoursePage() {
   const course = Route.useLoaderData();
   const continuous = "continuous" in course && course.continuous;
-  const price = continuous ? ACADEMY_MODALITIES[0].continuousMxn.group : ZOOM_GROUP_COURSE_MXN;
+  const price = continuous ? CONTINUOUS_MODALITIES[0].mxn.group : AUTODIDACTA_MXN;
 
   return (
     <PageShell palette="academy">
@@ -142,10 +144,13 @@ function AcademyCoursePage() {
             </p>
             <p className="mt-5 border-l-2 border-gold pl-4 text-sm text-foreground">
               <strong className="block text-lg font-medium text-gold">
-                {paymentAmount(price, "mxn")} MXN {continuous ? "al mes" : "por el curso completo"}
+                {continuous
+                  ? `${paymentAmount(price, "mxn")} MXN al mes`
+                  : `Desde ${paymentAmount(price, "mxn")} MXN por el curso completo`}
               </strong>
-              Por persona en Zoom semipersonalizado ·{" "}
-              {continuous ? "4 clases por mensualidad" : "12 clases"}
+              {continuous
+                ? "Por persona en Zoom semipersonalizado · 4 clases por mensualidad"
+                : `Autodidacta con tres clases en vivo con tu maestro · Mentoría en vivo desde ${paymentAmount(ZOOM_GROUP_COURSE_MXN, "mxn")} MXN · 12 clases`}
             </p>
             {course.parent && (
               <p className="mt-5 max-w-2xl rounded-md border border-gold/40 p-4 text-sm leading-relaxed">
@@ -228,30 +233,27 @@ function AcademyCoursePage() {
           </h2>
           <p className="mt-4 max-w-3xl leading-relaxed text-muted-foreground">
             {continuous
-              ? "Cuatro clases en vivo por mensualidad, una por semana. Puedes solicitar tu inscripción cualquier día y decidir si renuevas al cerrar el ciclo."
-              : "Doce clases en vivo en el curso elegido. Puedes pagar el programa completo o en tres parcialidades sin recargos, antes de las clases 1, 4 y 8."}
+              ? "Cuatro clases en vivo por mensualidad, una por semana, para egresados de los cursos de la academia. Puedes solicitar tu inscripción cualquier día y decidir si renuevas al cerrar el ciclo."
+              : "Doce clases en el curso elegido. En la modalidad autodidacta avanzas a tu ritmo y te conectas en vivo en las clases 1, 6 y 12; en la mentoría las 12 clases son en vivo. Por Zoom pagas en 2 partes, antes de las clases 1 y 6; en presencial, en 3 parcialidades sin recargos."}
           </p>
-          <div className="mt-8 grid gap-4 md:grid-cols-2">
-            {ACADEMY_MODALITIES.map((mode) => {
-              const Icon = mode.type === "online" ? Video : MapPin;
-              return (
-                <article
-                  key={mode.type}
-                  data-motion-pointer
-                  data-motion-card
-                  className="rounded-md border border-border bg-card p-5 sm:p-6"
-                >
-                  <Icon aria-hidden="true" className="mb-3 size-5 text-gold" />
-                  <h3 className="font-display text-xl">{mode.title}</h3>
-                  <p className="mt-1 text-sm text-muted-foreground">
-                    {mode.minutes} minutos por clase
-                  </p>
-                  <dl className="mt-4 space-y-3">
-                    {FORMATS.map((format, index) => {
-                      const amount = continuous
-                        ? mode.continuousMxn[format.id]
-                        : mode.plans[index].mxn.reduce((total, payment) => total + payment, 0);
-                      return (
+          {continuous ? (
+            <div className="mt-8 grid gap-4 md:grid-cols-2">
+              {CONTINUOUS_MODALITIES.map((mode) => {
+                const Icon = mode.type === "online" ? Video : MapPin;
+                return (
+                  <article
+                    key={mode.type}
+                    data-motion-pointer
+                    data-motion-card
+                    className="rounded-md border border-border bg-card p-5 sm:p-6"
+                  >
+                    <Icon aria-hidden="true" className="mb-3 size-5 text-gold" />
+                    <h3 className="font-display text-xl">{mode.title}</h3>
+                    <p className="mt-1 text-sm text-muted-foreground">
+                      {mode.minutes} minutos por clase
+                    </p>
+                    <dl className="mt-4 space-y-3">
+                      {FORMATS.map((format) => (
                         <div
                           key={format.id}
                           className="flex flex-wrap items-center justify-between gap-x-4 gap-y-1 border-t border-border pt-3"
@@ -263,21 +265,25 @@ function AcademyCoursePage() {
                             </span>
                           </dt>
                           <dd className="font-medium text-gold">
-                            {paymentAmount(amount, "mxn")} MXN
+                            {paymentAmount(mode.mxn[format.id], "mxn")} MXN
                           </dd>
                         </div>
-                      );
-                    })}
-                  </dl>
-                </article>
-              );
-            })}
-          </div>
+                      ))}
+                    </dl>
+                  </article>
+                );
+              })}
+            </div>
+          ) : (
+            <div className="mt-8">
+              <CoursePlans />
+            </div>
+          )}
           <p className="mt-5 text-sm text-muted-foreground">
-            Tarifas por persona {continuous ? "por mensualidad" : "por las 12 clases"}.
+            Tarifas por persona {continuous ? "por mensualidad" : "por el curso completo"}.
             {continuous
               ? " La Academia confirma tu primera clase individual o tu lugar en un grupo activo por WhatsApp."
-              : " Consulta el desglose en pesos y dólares y las condiciones de facturación en la página de la Academia."}
+              : " Consulta cada pago en pesos y dólares y las condiciones de facturación en la página de la Academia."}
           </p>
           <div
             className="mt-6 flex flex-wrap items-center gap-3"
@@ -285,14 +291,14 @@ function AcademyCoursePage() {
           >
             <WhatsAppButton
               motion
-              message={`Hola, me interesa ${course.parent ? `${course.parent.label} (enfoque ${course.label})` : course.title}.\n\nModalidad (Zoom o presencial): \nFormato (personalizado o semipersonalizado): `}
+              message={`Hola, me interesa ${course.parent ? `${course.parent.label} (enfoque ${course.label})` : course.title}.\n\nModalidad (${continuous ? "Zoom o presencial" : "autodidacta, Zoom o presencial"}): \nFormato (personalizado o semipersonalizado): `}
             >
               Solicitar inscripción por WhatsApp
             </WhatsAppButton>
             {!continuous && (
               <Button asChild variant="ghost" className="min-h-11">
                 <Link to="/academia" hash="inversion">
-                  Ver parcialidades y facturación
+                  Ver pagos y facturación
                 </Link>
               </Button>
             )}

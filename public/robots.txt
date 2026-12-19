@@ -1,4 +1,30 @@
+# Buscadores y asistentes de IA son bienvenidos en las páginas públicas.
+# Las áreas privadas de la Academia (campus, administración y cuentas) no se indexan.
 User-agent: *
 Allow: /
+Disallow: /academia/campus
+Disallow: /academia/admin
+Disallow: /auth
+Disallow: /reset-password
+Disallow: /api/
+
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: Google-Extended
+User-agent: Googlebot
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Applebot-Extended
+User-agent: Bingbot
+Allow: /
+Disallow: /academia/campus
+Disallow: /academia/admin
+Disallow: /auth
+Disallow: /reset-password
+Disallow: /api/
 
 Sitemap: https://fernandozea.com/sitemap.xml

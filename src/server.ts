@@ -1,6 +1,7 @@
 import "./lib/error-capture";
 
 import { handleCampus } from "./lib/campus.server";
+import { llmsTxt } from "./lib/llms";
 
 import { consumeLastCapturedError } from "./lib/error-capture";
 import { renderErrorPage } from "./lib/error-page";
@@ -43,6 +44,14 @@ export default {
   async fetch(request: Request, env: unknown, ctx: unknown) {
     try {
       const { pathname } = new URL(request.url);
+      if (pathname === "/llms.txt") {
+        return new Response(llmsTxt(), {
+          headers: {
+            "content-type": "text/plain; charset=utf-8",
+            "cache-control": "public, max-age=3600",
+          },
+        });
+      }
       if (
         [
           "/api/campus/login",

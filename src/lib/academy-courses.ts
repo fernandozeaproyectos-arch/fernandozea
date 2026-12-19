@@ -1,5 +1,6 @@
 import { continuousTitle } from "./continuous-program";
 import { personId, siteUrl } from "./public-seo";
+import { COURSE_MODALITIES, CONTINUOUS_MODALITIES, planTotal } from "./academy-pricing";
 
 export const academyName = "Academia de Oratoria Fernando Zea";
 export const academyPath = "/academia";
@@ -30,7 +31,7 @@ export const academyCourses = [
     label: "Habla con Impacto",
     title: "Habla con Impacto: curso de oratoria y comunicación",
     description:
-      "Curso de oratoria y hablar en público del Método Fernando Zea para cualquier persona: confianza, mensaje, historias, estructura, voz, lenguaje corporal, persuasión, improvisación y comunicación en cámara y medios. 12 clases en vivo por Zoom o presencial.",
+      "Curso de oratoria y hablar en público del Método Fernando Zea para cualquier persona: confianza, mensaje, historias, estructura, voz, lenguaje corporal, persuasión, improvisación y comunicación en cámara y medios. 12 clases: autodidacta con tres clases en vivo o mentoría en vivo por Zoom o presencial.",
     audience:
       "Cualquier persona que quiera perder el miedo a hablar en público y comunicarse con seguridad en su trabajo, sus estudios, su negocio o su vida cotidiana.",
     goal: "Graba un diagnóstico al inicio, entrena una habilidad por clase y presenta un discurso final que puedas comparar con tu punto de partida.",
@@ -63,7 +64,7 @@ export const academyCourses = [
     label: "Curso Especializado en Certámenes de Belleza",
     title: "Curso Especializado en Certámenes de Belleza",
     description:
-      "Prepara tus entrevistas con el jurado, la pregunta final y tu presencia en el escenario. Curso de 12 clases en vivo por Zoom o presencial.",
+      "Prepara tus entrevistas con el jurado, la pregunta final y tu presencia en el escenario. Curso de 12 clases: autodidacta con tres clases en vivo o mentoría en vivo por Zoom o presencial.",
     audience:
       "Aspirantes y participantes en certámenes que quieran comunicar sus ideas con claridad ante un jurado, medios o público.",
     goal: "Ensaya una presentación personal y prepara respuestas que expliquen tu postura con una razón y un ejemplo, incluso si el jurado cambia la pregunta.",
@@ -97,7 +98,7 @@ export const academyCourses = [
     label: "Negocios y Liderazgo",
     title: "Oratoria para Negocios y Liderazgo · Habla con Impacto",
     description:
-      "Entrena presentaciones ejecutivas, negociación y comunicación con equipos en 12 clases en vivo por Zoom o presencial.",
+      "Entrena presentaciones ejecutivas, negociación y comunicación con equipos en 12 clases, autodidacta con tres clases en vivo o en mentoría en vivo por Zoom o presencial.",
     audience:
       "Empresarios, directivos, emprendedores y profesionales que presentan propuestas, lideran reuniones o negocian decisiones.",
     goal: "Llega a una reunión con una propuesta breve, un argumento que la sostenga y una petición clara para cerrar.",
@@ -131,7 +132,7 @@ export const academyCourses = [
     label: "Comunicación Pública",
     title: "Oratoria para Comunicación Pública · Habla con Impacto",
     description:
-      "Practica discursos, entrevistas, debate y vocería con argumentos verificables en 12 clases en vivo por Zoom o presencial.",
+      "Practica discursos, entrevistas, debate y vocería con argumentos verificables en 12 clases, autodidacta con tres clases en vivo o en mentoría en vivo por Zoom o presencial.",
     audience:
       "Personas del servicio público, voceros y líderes sociales que necesitan explicar decisiones y responder preguntas en espacios públicos.",
     goal: "Prepara una intervención con una postura clara, evidencia que puedas atribuir y una respuesta para la objeción más probable.",
@@ -255,6 +256,65 @@ export function academyCourseSchema(course: AcademyCourse) {
       url: siteUrl + academyPath,
     },
     creator: { "@id": personId, "@type": "Person", name: "Fernando Zea" },
+    instructor: { "@id": personId, "@type": "Person", name: "Fernando Zea" },
     teaches: course.topics.map(({ title }) => title),
+    educationalLevel: "Principiante a avanzado",
+    availableLanguage: "es",
+    ...(course.continuous ? continuousOffers(url) : courseOffers(url)),
+  };
+}
+
+function courseOffers(url: string) {
+  const plans = COURSE_MODALITIES.flatMap((mode) =>
+    mode.plans.map((plan) => ({
+      "@type": "Offer",
+      name: mode.plans.length > 1 ? `${mode.title} · ${plan.title}` : mode.title,
+      price: planTotal(plan, "mxn"),
+      priceCurrency: "MXN",
+      category: mode.id === "autodidacta" ? "Autodidacta con 3 clases en vivo" : "Mentoría en vivo",
+      availability: "https://schema.org/InStock",
+      url,
+    })),
+  );
+  const prices = plans.map(({ price }) => price);
+  return {
+    offers: {
+      "@type": "AggregateOffer",
+      priceCurrency: "MXN",
+      lowPrice: Math.min(...prices),
+      highPrice: Math.max(...prices),
+      offerCount: plans.length,
+      offers: plans,
+    },
+    hasCourseInstance: COURSE_MODALITIES.map((mode) => ({
+      "@type": "CourseInstance",
+      name: mode.title,
+      courseMode: mode.id === "presencial" ? "Onsite" : mode.id === "autodidacta" ? "Blended" : "Online",
+      // Horas en vivo: 12 clases en mentoría, 3 en autodidacta.
+      courseWorkload: `PT${((mode.id === "autodidacta" ? 3 : 12) * mode.minutes) / 60}H`,
+      instructor: { "@id": personId },
+    })),
+  };
+}
+
+function continuousOffers(url: string) {
+  const plans = CONTINUOUS_MODALITIES.flatMap((mode) =>
+    (["group", "personalized"] as const).map((format) => mode.mxn[format]),
+  );
+  return {
+    offers: {
+      "@type": "AggregateOffer",
+      priceCurrency: "MXN",
+      lowPrice: Math.min(...plans),
+      highPrice: Math.max(...plans),
+      offerCount: plans.length,
+      url,
+    },
+    hasCourseInstance: CONTINUOUS_MODALITIES.map((mode) => ({
+      "@type": "CourseInstance",
+      name: mode.title,
+      courseMode: mode.type === "online" ? "Online" : "Onsite",
+      courseWorkload: "P1M",
+    })),
   };
 }

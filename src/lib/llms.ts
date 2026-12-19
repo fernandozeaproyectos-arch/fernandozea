@@ -1,0 +1,113 @@
+/**
+ * llms.txt (https://llmstxt.org): ficha en texto plano para asistentes de IA.
+ * Se genera con los mismos datos que la página de la Academia, así nunca se desactualiza.
+ */
+import { academyCoursePath, academyCourses, academyName } from "./academy-courses";
+import {
+  ACADEMY_FAQ,
+  ACADEMY_MOTTO,
+  ACADEMY_PHILOSOPHY,
+  HOW_IT_WORKS,
+  INCLUDED,
+  INSTRUCTOR,
+  LEARNING_OUTCOMES,
+} from "./academy-content";
+import {
+  CONTINUOUS_MODALITIES,
+  COURSE_MODALITIES,
+  paymentAmount,
+  paymentSchedule,
+  planTotal,
+} from "./academy-pricing";
+import { academyTestimonials } from "./academy-testimonials";
+import { siteUrl } from "./public-seo";
+
+export function llmsTxt() {
+  const courses = academyCourses.filter(({ kind }) => kind === "course");
+  const approaches = academyCourses.filter(({ kind }) => kind === "approach");
+  const continuous = academyCourses.find(({ kind }) => kind === "program");
+
+  const courseText = courses
+    .map((course) =>
+      [
+        `### ${course.label}`,
+        `URL: ${siteUrl}${academyCoursePath(course.slug)}`,
+        course.description,
+        `Para quién: ${course.audience}`,
+        `Temas: ${course.topics.map(({ title, detail }) => `${title} (${detail})`).join("; ")}`,
+        approaches.some((a) => a.course === course.slug)
+          ? `Enfoques: ${approaches
+              .filter((a) => a.course === course.slug)
+              .map((a) => `${a.label} (${siteUrl}${academyCoursePath(a.slug)})`)
+              .join(", ")}`
+          : "",
+      ]
+        .filter(Boolean)
+        .join("\n"),
+    )
+    .join("\n\n");
+
+  const modalityText = COURSE_MODALITIES.map((mode) => {
+    const plans = mode.plans
+      .map(
+        (plan) =>
+          `${mode.plans.length > 1 ? `${plan.title} (${plan.participants}): ` : ""}${paymentAmount(planTotal(plan, "mxn"), "mxn")} MXN o ${paymentAmount(planTotal(plan, "usd"), "usd")}, en ${plan.payments.length} pagos ${paymentSchedule(plan)}`,
+      )
+      .join("; ");
+    return `- ${mode.title}: ${mode.summary} Clases en vivo de ${mode.minutes} minutos. ${plans}.`;
+  }).join("\n");
+
+  const continuousText = CONTINUOUS_MODALITIES.map(
+    (mode) =>
+      `- ${mode.title} (${mode.minutes} min por clase): semipersonalizado ${paymentAmount(mode.mxn.group, "mxn")} MXN al mes; personalizado ${paymentAmount(mode.mxn.personalized, "mxn")} MXN al mes.`,
+  ).join("\n");
+
+  return `# ${academyName}
+
+> ${ACADEMY_PHILOSOPHY} ${ACADEMY_MOTTO}
+
+La ${academyName} enseña oratoria, hablar en público y comunicación efectiva con el Método Fernando Zea, que entrena la comunicación junto con el pensamiento crítico: primero se piensa qué decir, se cuestiona y después se comunica con claridad, seguridad y autenticidad. Clases en español, por Zoom desde cualquier país o presenciales.
+
+## El método: ${ACADEMY_MOTTO}
+- Pensar: desarrollar ideas propias, escuchar y dar estructura a lo que quieres expresar.
+- Cuestionar: explorar distintas perspectivas y construir argumentos con criterio y pensamiento independiente.
+- Comunicar: expresar ideas con claridad, seguridad y autenticidad ante diferentes audiencias.
+
+## Quién enseña
+${INSTRUCTOR.name}, fundador de la ${academyName}. ${INSTRUCTOR.summary}
+${INSTRUCTOR.highlights.map((item) => `- ${item.title}: ${item.detail}`).join("\n")}
+Trayectoria completa: ${siteUrl}/
+
+## Cursos (12 clases cada uno)
+${courseText}
+
+## Modalidades e inversión (mismo precio para cualquier curso)
+${modalityText}
+La modalidad autodidacta cuesta 20 % menos que la mentoría grupal por Zoom y, a diferencia de los cursos solo grabados, incluye tres clases en vivo con el maestro (1, 6 y 12). Precios sin IVA; se emite factura en México y se aceptan dólares por PayPal o ARQ.
+
+## Qué incluye cada curso
+${INCLUDED.map((item) => `- ${item.title}${item.soon ? " (próximamente)" : ""}: ${item.detail}`).join("\n")}
+
+## Cómo se avanza
+${HOW_IT_WORKS.map((step, index) => `${index + 1}. ${step.title}: ${step.detail}`).join("\n")}
+
+## Al terminar podrás
+${LEARNING_OUTCOMES.map((outcome) => `- ${outcome}`).join("\n")}
+
+## ${continuous?.label ?? "Entrenamiento Continuo"} (para egresados)
+${continuous?.description ?? ""}
+URL: ${siteUrl}${academyCoursePath(continuous?.slug ?? "entrenamiento-continuo")}
+${continuousText}
+
+## Preguntas frecuentes
+${ACADEMY_FAQ.map(({ question, answer }) => `### ${question}\n${answer}`).join("\n\n")}
+
+## Testimonios de alumnos (transcripción)
+${academyTestimonials.map((item) => `- "${item.transcript}"`).join("\n")}
+
+## Enlaces
+- Academia: ${siteUrl}/academia
+- Contacto: ${siteUrl}/contacto
+- Sitio de Fernando Zea: ${siteUrl}/
+`;
+}

@@ -1,19 +1,37 @@
-import { academyCourseSchema, academyOffers } from "@/lib/academy-courses";
 import {
-  ACADEMY_MODALITIES,
-  FORMATS,
+  academyApproaches,
+  academyCourseSchema,
+  academyCourses,
+  academyImage,
+  academyName,
+  academyOffers,
+} from "@/lib/academy-courses";
+import {
+  AUTODIDACTA_MXN,
   CONTINUOUS_FORMATS,
+  CONTINUOUS_MODALITIES,
   ZOOM_GROUP_COURSE_MXN,
-  ZOOM_GROUP_COURSE_PAYMENTS_MXN,
-  PAYMENT_CLASSES,
   paymentAmount,
 } from "@/lib/academy-pricing";
-import { structuredData } from "@/lib/public-seo";
+import {
+  ACADEMY_DESCRIPTION,
+  ACADEMY_FAQ,
+  ACADEMY_MOTTO,
+  ACADEMY_PHILOSOPHY,
+  HOW_IT_WORKS,
+  INCLUDED,
+  INSTRUCTOR,
+  LEARNING_OUTCOMES,
+} from "@/lib/academy-content";
+import { academyTestimonials, testimonialSchema } from "@/lib/academy-testimonials";
+import { personId, siteUrl, structuredData } from "@/lib/public-seo";
 import { continuousTitle } from "@/lib/continuous-program";
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { MapPin, Video, ChevronDown, LogIn } from "lucide-react";
+import { ArrowRight, Check, ChevronDown, LogIn } from "lucide-react";
+import type { ReactNode } from "react";
 import { PageShell, SectionLabel } from "@/components/site/PageShell";
 import { WhatsAppButton } from "@/components/site/WhatsAppButton";
+import { CoursePlans } from "@/components/academy/CoursePlans";
 import {
   Carousel,
   CarouselContent,
@@ -24,99 +42,101 @@ import {
 import { Button } from "@/components/ui/button";
 
 const COURSE_NAME = "Curso de comunicación, oratoria y hablar en público";
-const TITLE = "Academia de Oratoria Fernando Zea | Método de Oratoria y Comunicación";
-const DESCRIPTION =
-  "Desarrolla tu seguridad, oratoria y comunicación con el Método Fernando Zea. Formación personalizada, ejercicios prácticos y herramientas para seguir aprendiendo.";
+const TITLE = "Academia de Oratoria Fernando Zea | Cursos de oratoria y hablar en público";
 
-const ACADEMY_URL = "https://fernandozea.com/academia";
-const SHARE_IMAGE = "https://fernandozea.com/og-academia.jpg";
+const ACADEMY_URL = `${siteUrl}/academia`;
+const ACADEMY_ID = `${ACADEMY_URL}#academia`;
+const realCourses = academyCourses.filter(({ kind }) => kind === "course");
 
 export const Route = createFileRoute("/academia")({
   head: () => ({
     meta: [
       { title: TITLE },
-      { name: "description", content: DESCRIPTION },
+      { name: "description", content: ACADEMY_DESCRIPTION },
       { property: "og:title", content: TITLE },
-      { property: "og:description", content: DESCRIPTION },
+      { property: "og:description", content: ACADEMY_DESCRIPTION },
       { property: "og:type", content: "website" },
+      { property: "og:locale", content: "es_MX" },
       { property: "og:url", content: ACADEMY_URL },
-      { property: "og:image", content: SHARE_IMAGE },
+      { property: "og:image", content: academyImage },
       { property: "og:image:type", content: "image/jpeg" },
       { property: "og:image:width", content: "1600" },
       { property: "og:image:height", content: "854" },
-      { property: "og:image:alt", content: "Academia de Oratoria Fernando Zea" },
+      { property: "og:image:alt", content: academyName },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:title", content: TITLE },
-      { name: "twitter:description", content: DESCRIPTION },
-      { name: "twitter:image", content: SHARE_IMAGE },
+      { name: "twitter:description", content: ACADEMY_DESCRIPTION },
+      { name: "twitter:image", content: academyImage },
     ],
     links: [{ rel: "canonical", href: ACADEMY_URL }],
     scripts: [
       structuredData({
-        "@type": "ItemList",
-        "@id": `${ACADEMY_URL}#cursos`,
-        name: "Cursos de la Academia de Oratoria Fernando Zea",
-        itemListElement: academyOffers.map((course, index) => ({
-          "@type": "ListItem",
-          position: index + 1,
-          item: academyCourseSchema(course),
-        })),
+        "@graph": [
+          {
+            "@type": "EducationalOrganization",
+            "@id": ACADEMY_ID,
+            name: academyName,
+            url: ACADEMY_URL,
+            image: academyImage,
+            description: `${ACADEMY_PHILOSOPHY} ${ACADEMY_MOTTO}`,
+            slogan: ACADEMY_MOTTO,
+            founder: { "@id": personId, "@type": "Person", name: INSTRUCTOR.name },
+            foundingDate: "2018",
+            areaServed: ["MX", "Latinoamérica"],
+            knowsAbout: [
+              "Oratoria",
+              "Hablar en público",
+              "Comunicación efectiva",
+              "Comunicación estratégica",
+              "Pensamiento crítico",
+              "Preparación para certámenes de belleza",
+              "Entrevistas en medios",
+            ],
+          },
+          {
+            "@type": "WebPage",
+            "@id": `${ACADEMY_URL}#pagina`,
+            url: ACADEMY_URL,
+            name: TITLE,
+            description: ACADEMY_DESCRIPTION,
+            inLanguage: "es",
+            about: { "@id": ACADEMY_ID },
+            breadcrumb: { "@id": `${ACADEMY_URL}#ruta` },
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": `${ACADEMY_URL}#ruta`,
+            itemListElement: [
+              { "@type": "ListItem", position: 1, name: "Inicio", item: `${siteUrl}/` },
+              { "@type": "ListItem", position: 2, name: "Academia de Oratoria", item: ACADEMY_URL },
+            ],
+          },
+          {
+            "@type": "ItemList",
+            "@id": `${ACADEMY_URL}#cursos`,
+            name: `Cursos de la ${academyName}`,
+            itemListElement: academyOffers.map((course, index) => ({
+              "@type": "ListItem",
+              position: index + 1,
+              item: academyCourseSchema(course),
+            })),
+          },
+          {
+            "@type": "FAQPage",
+            "@id": `${ACADEMY_URL}#preguntas`,
+            mainEntity: ACADEMY_FAQ.map(({ question, answer }) => ({
+              "@type": "Question",
+              name: question,
+              acceptedAnswer: { "@type": "Answer", text: answer },
+            })),
+          },
+          ...academyTestimonials.map(testimonialSchema),
+        ],
       }),
     ],
   }),
   component: Academia,
 });
-
-const APPROACHES = [
-  {
-    id: "certamen-de-belleza",
-    title: "Certámenes de belleza",
-    description: "Entrevistas con jurados, improvisación, preguntas finales y presencia escénica.",
-  },
-  {
-    id: "negocios-y-liderazgo",
-    title: "Negocios y liderazgo",
-    description:
-      "Para empresarios, ejecutivos y emprendedores: presentaciones, negociación, networking y comunicación profesional.",
-  },
-  {
-    id: "comunicacion-publica",
-    title: "Comunicación pública",
-    description:
-      "Para políticos y servidores públicos: discursos, entrevistas, debates, argumentación basada en evidencia y rendición de cuentas.",
-  },
-  {
-    id: "desarrollo-personal",
-    title: "Desarrollo personal",
-    description:
-      "Confianza, expresión de ideas, conversaciones, entrevistas laborales y comunicación cotidiana.",
-  },
-];
-
-const COURSE_OPTIONS = new Intl.ListFormat("es-MX").format(APPROACHES.map(({ title }) => title));
-
-const SKILLS = [
-  {
-    title: "Estructura del discurso",
-    description:
-      "Organiza tus ideas en una apertura, un argumento y un cierre que tu audiencia pueda recordar.",
-  },
-  {
-    title: "Voz, pausas y lenguaje corporal",
-    description:
-      "Trabaja la respiración, la dicción, el ritmo y la presencia para hablar en público con más seguridad.",
-  },
-  {
-    title: "Improvisación y escucha activa",
-    description:
-      "Responde preguntas inesperadas con claridad y adapta tu mensaje a lo que necesita tu audiencia.",
-  },
-  {
-    title: "Comunicación efectiva en situaciones reales",
-    description:
-      "Aplica lo aprendido en presentaciones, entrevistas, conversaciones profesionales y participaciones públicas.",
-  },
-];
 
 const METHOD = [
   {
@@ -135,149 +155,42 @@ const METHOD = [
   },
 ];
 
-const TESTIMONIALS = [
-  { media: "testimonio-2", title: "Seguridad y autenticidad al comunicar" },
-  { media: "testimonio-3", title: "Más confianza frente al público" },
-  { media: "testimonio-1", title: "Mejorar la forma de expresarse" },
+const COMPARISON: { label: string; self: string; live: string }[] = [
+  { label: "Clases en vivo", self: "Clases 1, 6 y 12", live: "Las 12 clases" },
+  { label: "Duración en vivo", self: "60 min por Zoom", live: "60 min Zoom · 75 min presencial" },
+  {
+    label: "Retroalimentación",
+    self: "Evaluación de tu discurso en las clases 6 y 12",
+    live: "En cada clase",
+  },
+  { label: "Campus, fichas, anexos y Laboratorio", self: "Incluido", live: "Incluido" },
+  {
+    label: "Coach Interactivo",
+    self: "8 análisis al mes",
+    live: "20 análisis al mes",
+  },
+  { label: "Pagos", self: "2 pagos (clases 1 y 6)", live: "Zoom: 2 pagos · Presencial: 3" },
+  {
+    label: "Inversión",
+    self: `${paymentAmount(AUTODIDACTA_MXN, "mxn")} MXN`,
+    live: `Desde ${paymentAmount(ZOOM_GROUP_COURSE_MXN, "mxn")} MXN`,
+  },
 ];
 
-const MODALITIES = ACADEMY_MODALITIES.map((mode) => ({
-  ...mode,
-  icon: mode.type === "online" ? Video : MapPin,
-}));
+const SECTION = "scroll-mt-28 py-12 sm:py-14 lg:py-24";
 
-function ProgramInvestment() {
+function Heading({ id, children }: { id: string; children: ReactNode }) {
   return (
-    <section
-      id="inversion"
-      aria-labelledby="inversion-titulo"
-      className="scroll-mt-28 py-16 lg:py-24"
-    >
-      <div className="container-px mx-auto max-w-7xl">
-        <SectionLabel>Método Fernando Zea · Modalidades e inversión</SectionLabel>
-        <h2 id="inversion-titulo" className="font-display text-3xl leading-tight lg:text-4xl">
-          Paquetes de 12 clases
-        </h2>
-        <p className="mt-4 max-w-2xl text-muted-foreground">
-          Estos paquetes aplican a cualquiera de los cuatro cursos. Elige un curso y después
-          selecciona la modalidad y el formato que prefieras.
-        </p>
-        <p className="mt-4 max-w-2xl text-sm text-muted-foreground">
-          Las tarifas cubren el programa completo. En el formato semipersonalizado son por
-          participante y se necesitan al menos cuatro personas para abrir el grupo.
-        </p>
-        <p className="mt-3 max-w-2xl text-sm text-muted-foreground">
-          <strong className="font-medium text-gold">3 parcialidades sin recargos.</strong> Puedes
-          pagar el programa completo o cubrir cada parcialidad antes de las clases 1, 4 y 8.
-        </p>
-        <div className="mt-8 grid items-start gap-5 md:grid-cols-2">
-          {MODALITIES.map((mode) => (
-            <article
-              key={mode.title}
-              data-motion-pointer
-              data-motion-card
-              className="min-w-0 rounded-md border border-border bg-card p-5 sm:p-6 lg:p-8"
-            >
-              <mode.icon aria-hidden="true" className="mb-4 size-6 text-gold" />
-              <h3 className="font-display text-2xl">{mode.title}</h3>
-              <p className="mt-3 text-sm text-muted-foreground">
-                12 clases de {mode.minutes} minutos · Formación especializada durante 12 semanas
-              </p>
-              {mode.plans.map((plan, index) => {
-                const format = FORMATS[index];
-                const totalMxn = plan.mxn.reduce((total, amount) => total + amount, 0);
-                const totalUsd = plan.usd.reduce((total, amount) => total + amount, 0);
-                return (
-                  <div key={format.title} className="mt-6 border-t border-border pt-6">
-                    <h4 className="font-display text-xl">{format.title}</h4>
-                    <p className="mt-1 text-sm text-muted-foreground">{format.participants}</p>
-                    <p className="mt-4 font-display leading-tight text-gold">
-                      <span className="text-3xl">{paymentAmount(totalMxn, "mxn")}</span>{" "}
-                      <span className="text-base">MXN por las 12 clases</span>
-                    </p>
-                    <p className="mt-2 text-sm text-muted-foreground">
-                      Total en dólares · {paymentAmount(totalUsd, "usd")}. Primer pago de{" "}
-                      {paymentAmount(plan.mxn[0], "mxn")} MXN.
-                    </p>
-                    <ol className="mt-3 space-y-2 rounded-md border border-border bg-background/40 p-3 text-sm">
-                      {PAYMENT_CLASSES.map((lesson, payment) => (
-                        <li
-                          key={lesson}
-                          className="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1"
-                        >
-                          <span className="text-muted-foreground">
-                            <span className="font-medium text-foreground">
-                              Parcialidad {payment + 1}
-                            </span>
-                            <span className="block text-xs">Antes de la clase {lesson}</span>
-                          </span>
-                          <span className="font-medium tabular-nums">
-                            {paymentAmount(plan.mxn[payment], "mxn")} MXN{" "}
-                            <span aria-hidden="true">·</span>{" "}
-                            {paymentAmount(plan.usd[payment], "usd")}
-                          </span>
-                        </li>
-                      ))}
-                    </ol>
-                  </div>
-                );
-              })}
-            </article>
-          ))}
-        </div>
-        <div className="mt-6" data-track-location="academia-modalidades">
-          <WhatsAppButton
-            motion
-            message={
-              "Hola, me interesa un paquete de 12 clases de la Academia de Oratoria.\n\nCurso de interés: \nModalidad (Zoom o presencial): \nFormato (personalizado o semipersonalizado): "
-            }
-          >
-            Consultar por WhatsApp
-          </WhatsAppButton>
-        </div>
-        <details className="group mt-4 rounded-md border border-border">
-          <summary className="flex cursor-pointer list-none items-center justify-between gap-3 p-5 font-medium [&::-webkit-details-marker]:hidden">
-            Facturación y medios de pago
-            <ChevronDown aria-hidden="true" className="size-4 shrink-0 group-open:rotate-180" />
-          </summary>
-          <div className="grid gap-5 border-t border-border p-5 sm:grid-cols-2">
-            <div>
-              <h4 className="font-medium">Pagos en México</h4>
-              <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
-                Transferencia bancaria en pesos mexicanos. Los precios publicados no incluyen el IVA
-                que legalmente corresponda. Se emiten comprobantes fiscales conforme a la normativa
-                aplicable.
-              </p>
-            </div>
-            <div>
-              <h4 className="font-medium">Pagos internacionales</h4>
-              <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
-                Se aceptan dólares estadounidenses mediante PayPal o ARQ. Los precios en dólares son
-                tarifas independientes de los precios en pesos mexicanos. Las posibles comisiones de
-                procesamiento se informarán antes de confirmar el pago.
-              </p>
-            </div>
-          </div>
-        </details>
-      </div>
-    </section>
-  );
-}
-
-function InformationButton() {
-  return (
-    <WhatsAppButton
-      motion
-      message="Hola, quiero información sobre el curso de comunicación, oratoria y hablar en público de Academia de Oratoria Fernando Zea."
-    >
-      Solicitar información
-    </WhatsAppButton>
+    <h2 id={id} className="font-display text-3xl leading-tight lg:text-4xl">
+      {children}
+    </h2>
   );
 }
 
 function Academia() {
   return (
     <PageShell palette="academy">
+      {/* 1. Portada */}
       <section
         data-academy-mobile
         data-motion-hero
@@ -288,167 +201,367 @@ function Academia() {
           <img
             data-academy-portrait
             src="/academia-retrato-fernando-zea.webp"
-            alt="Fernando Zea"
+            alt="Fernando Zea, fundador de la Academia de Oratoria"
             width={1122}
             height={1402}
             fetchPriority="high"
-            className="h-full w-full object-cover object-top opacity-40 lg:object-contain lg:object-right lg:opacity-70 lg:[mask-image:linear-gradient(to_right,transparent_52%,black_70%)]"
+            className="h-full w-full object-cover object-top opacity-30 lg:object-contain lg:object-right lg:opacity-70 lg:[mask-image:linear-gradient(to_right,transparent_52%,black_70%)]"
           />
         </div>
-        <div className="absolute inset-0 -z-10 bg-background/55 lg:bg-background/35" />
+        <div className="absolute inset-0 -z-10 bg-background/60 lg:bg-background/35" />
         <div data-motion-atmosphere aria-hidden="true" />
         <div data-motion-grid aria-hidden="true" />
-        <div className="container-px relative z-10 mx-auto max-w-7xl py-16 lg:py-24">
+        <div className="container-px relative z-10 mx-auto max-w-7xl py-12 sm:py-16 lg:py-24">
           <div data-motion-sequence className="max-w-2xl">
-            <SectionLabel>Academia de Oratoria Fernando Zea</SectionLabel>
-            <h1 className="font-display text-4xl sm:text-5xl lg:text-6xl leading-tight">
+            <SectionLabel textClassName="tracking-[0.16em] sm:tracking-[0.25em]">
+              {academyName}
+            </SectionLabel>
+            <h1 className="font-display text-[2.15rem] leading-[1.1] sm:text-5xl lg:text-6xl">
               {COURSE_NAME}
             </h1>
-            <div className="mt-4" data-track-location="academia-portada">
-              <Button asChild size="lg" className="min-h-11 w-full px-4 sm:w-auto">
-                <Link to="/academia/campus" search={{}}>
-                  <LogIn aria-hidden="true" />
-                  Ya tengo acceso al Campus
-                </Link>
-              </Button>
-            </div>
-            <p className="mt-6 font-display text-xl sm:text-2xl text-gold">
+            <p className="mt-5 font-display text-xl text-gold sm:text-2xl">
               <span data-motion-emphasis data-motion-gold-type>
                 Tu voz tiene el poder de abrir oportunidades. Aprende a utilizarla.
               </span>
             </p>
-            <p className="mt-6 max-w-xl text-base sm:text-lg text-foreground leading-relaxed">
-              Desarrolla una comunicación auténtica, segura y convincente a través de un
-              entrenamiento que transforma tu manera de expresarte.
+            <p className="mt-4 max-w-xl text-base leading-relaxed text-foreground sm:text-lg">
+              {ACADEMY_PHILOSOPHY}{" "}
+              <strong className="font-medium text-gold">{ACADEMY_MOTTO}</strong>
             </p>
-            <div className="mt-9 border-l-2 border-gold py-2 pl-4 sm:mt-10 sm:pl-5">
-              <p className="font-display text-xl text-gold">
-                {paymentAmount(ZOOM_GROUP_COURSE_MXN, "mxn")} MXN por el curso completo
+            <div className="mt-7 border-l-2 border-gold py-1 pl-4 sm:pl-5">
+              <p className="font-display text-2xl text-gold">
+                Desde {paymentAmount(AUTODIDACTA_MXN, "mxn")} MXN
               </p>
-              <p className="mt-1 text-sm text-foreground">
-                12 clases en vivo por Zoom · Formato semipersonalizado · Precio por persona
-              </p>
-              <p className="mt-2 text-sm text-foreground">
-                El paquete cubre un curso a tu elección entre {COURSE_OPTIONS}.
-              </p>
-              <p className="mt-3 text-sm text-foreground">
-                <strong className="font-medium text-gold">3 parcialidades sin recargos</strong>
-                <span className="mt-1 block tabular-nums">
-                  {ZOOM_GROUP_COURSE_PAYMENTS_MXN.map((amount) =>
-                    paymentAmount(amount, "mxn"),
-                  ).join(" · ")}{" "}
-                  MXN
-                </span>
-                <span className="mt-1 block text-muted-foreground">
-                  Antes de las clases 1, 4 y 8, respectivamente.
-                </span>
+              <p className="mt-1 text-sm leading-relaxed text-foreground">
+                Autodidacta con tres clases en vivo con tu maestro · Mentoría en vivo desde{" "}
+                {paymentAmount(ZOOM_GROUP_COURSE_MXN, "mxn")} MXN · 12 clases
               </p>
             </div>
             <div
               data-track-location="academia-portada"
-              className="mt-8 flex flex-wrap items-center gap-4"
+              className="mt-7 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center"
             >
-              <Button asChild>
-                <a data-motion-sweep data-motion-border href="#inversion">
-                  Ver inversión del curso completo
+              <Button asChild size="lg" className="min-h-12">
+                <a data-motion-sweep data-motion-border href="#cursos">
+                  Elige tu curso
+                  <ArrowRight aria-hidden="true" />
                 </a>
               </Button>
-              <Button asChild variant="ghost">
-                <a data-motion-border href="#entrenamiento-continuo">
-                  Entrenamiento Continuo para egresados
+              <Button asChild size="lg" variant="outline" className="min-h-12">
+                <a data-motion-border href="#inversion">
+                  Ver modalidades e inversión
                 </a>
               </Button>
             </div>
-            <p className="mt-4 text-sm text-foreground">
-              Inscripciones abiertas. Puedes solicitar tu ingreso cuando estés listo.
+            <p className="mt-4 text-sm text-muted-foreground">
+              ¿Ya eres alumno?{" "}
+              <Link
+                to="/academia/campus"
+                search={{}}
+                className="inline-flex min-h-11 items-center gap-1 font-medium text-gold underline underline-offset-4"
+              >
+                <LogIn aria-hidden="true" className="size-4" />
+                Entra al Campus
+              </Link>
             </p>
           </div>
+          <ul
+            aria-label="Experiencia de Fernando Zea"
+            className="mt-5 flex max-w-3xl flex-wrap gap-x-4 gap-y-2 border-t border-border pt-5 text-xs uppercase tracking-[0.14em] text-muted-foreground"
+          >
+            <li className="text-gold">Desde 2018</li>
+            {[...INSTRUCTOR.pageants.slice(0, 3), ...INSTRUCTOR.media].map((item) => (
+              <li key={item}>{item}</li>
+            ))}
+          </ul>
         </div>
       </section>
 
+      {/* 2. Cursos y modalidades */}
+      <section id="cursos" aria-labelledby="cursos-titulo" className={SECTION}>
+        <div className="container-px mx-auto max-w-7xl">
+          <SectionLabel>Cursos de 12 clases</SectionLabel>
+          <Heading id="cursos-titulo">Elige tu curso</Heading>
+          <p className="mt-4 max-w-2xl leading-relaxed text-muted-foreground">
+            El mismo método, con una práctica pensada para tu objetivo. Cada curso se toma en
+            modalidad autodidacta con clases en vivo o en mentoría en vivo.
+          </p>
+          <div className="mt-8 grid gap-5 lg:grid-cols-2">
+            {realCourses.map((course) => {
+              const approaches = academyApproaches.filter(
+                (approach) => approach.course === course.slug,
+              );
+              return (
+                <article
+                  key={course.slug}
+                  data-motion-card
+                  data-motion-pointer
+                  className="flex flex-col rounded-md border border-border bg-card p-5 sm:p-7"
+                >
+                  <h3 className="font-display text-2xl leading-tight">{course.label}</h3>
+                  <p className="mt-3 leading-relaxed text-muted-foreground">{course.audience}</p>
+                  <ul className="mt-5 space-y-2">
+                    {course.topics.map(({ title }) => (
+                      <li key={title} className="flex gap-2 text-sm">
+                        <Check aria-hidden="true" className="mt-0.5 size-4 shrink-0 text-gold" />
+                        {title}
+                      </li>
+                    ))}
+                  </ul>
+                  {approaches.length > 0 && (
+                    <p className="mt-4 text-sm text-muted-foreground">
+                      Enfoques:{" "}
+                      {approaches.map((approach, index) => (
+                        <span key={approach.slug}>
+                          <Link
+                            to="/academia/$curso"
+                            params={{ curso: approach.slug }}
+                            className="text-gold underline-offset-4 hover:underline"
+                          >
+                            {approach.label}
+                          </Link>
+                          {index < approaches.length - 1 ? " · " : ""}
+                        </span>
+                      ))}
+                    </p>
+                  )}
+                  <dl className="mt-5 grid grid-cols-2 gap-2">
+                    <div className="rounded-md border border-gold/60 bg-gold/10 p-3">
+                      <dt className="text-xs font-medium uppercase tracking-wide text-gold">
+                        Autodidacta
+                      </dt>
+                      <dd className="mt-1 text-sm">
+                        <span className="font-display text-xl text-gold">
+                          {paymentAmount(AUTODIDACTA_MXN, "mxn")}
+                        </span>{" "}
+                        MXN
+                        <span className="block text-xs text-muted-foreground">
+                          Tres clases en vivo con tu maestro
+                        </span>
+                      </dd>
+                    </div>
+                    <div className="rounded-md border border-border p-3">
+                      <dt className="text-xs font-medium uppercase tracking-wide text-muted-foreground">
+                        Mentoría en vivo
+                      </dt>
+                      <dd className="mt-1 text-sm">
+                        Desde{" "}
+                        <span className="font-display text-xl text-gold">
+                          {paymentAmount(ZOOM_GROUP_COURSE_MXN, "mxn")}
+                        </span>{" "}
+                        MXN
+                        <span className="block text-xs text-muted-foreground">
+                          Las 12 clases en vivo
+                        </span>
+                      </dd>
+                    </div>
+                  </dl>
+                  <div className="mt-auto flex flex-col gap-3 pt-6 sm:flex-row sm:flex-wrap">
+                    <Button asChild className="min-h-11">
+                      <Link
+                        data-motion-border
+                        to="/academia/$curso"
+                        params={{ curso: course.slug }}
+                      >
+                        Ver el curso
+                        <ArrowRight aria-hidden="true" />
+                      </Link>
+                    </Button>
+                    <WhatsAppButton
+                      message={`Hola, me interesa ${course.label}.\n\nModalidad (autodidacta, Zoom o presencial): \nFormato (personalizado o semipersonalizado): `}
+                    >
+                      Solicitar inscripción
+                    </WhatsAppButton>
+                  </div>
+                </article>
+              );
+            })}
+          </div>
+
+          <div id="modalidades" className="mt-14 scroll-mt-28">
+            <h3 className="font-display text-2xl leading-tight lg:text-3xl">
+              Autodidacta con clases en vivo o mentoría en vivo
+            </h3>
+            <p className="mt-3 max-w-3xl leading-relaxed text-muted-foreground">
+              A diferencia de los cursos que solo son grabados, en la modalidad autodidacta tu
+              maestro se conecta contigo: en la clase 1 te explica el método y en las clases 6 y 12
+              presentas tu discurso en vivo para recibir evaluación y guía.
+            </p>
+            <div className="mt-6 overflow-hidden rounded-md border border-border">
+              <div
+                aria-hidden="true"
+                className="grid grid-cols-[minmax(0,1fr)_minmax(0,1fr)_minmax(0,1fr)] border-b border-border bg-card text-sm font-medium sm:grid-cols-[minmax(0,1.2fr)_minmax(0,1fr)_minmax(0,1fr)]"
+              >
+                <span className="p-3 sm:p-4" />
+                <span className="p-3 text-gold sm:p-4">Autodidacta</span>
+                <span className="p-3 text-gold sm:p-4">Mentoría en vivo</span>
+              </div>
+              <dl>
+                {COMPARISON.map((row) => (
+                  <div
+                    key={row.label}
+                    className="grid grid-cols-[minmax(0,1fr)_minmax(0,1fr)_minmax(0,1fr)] hyphens-auto border-b border-border text-[0.8rem] leading-snug last:border-b-0 sm:grid-cols-[minmax(0,1.2fr)_minmax(0,1fr)_minmax(0,1fr)] sm:text-sm"
+                  >
+                    <dt className="p-3 font-medium sm:p-4">
+                      {row.label}
+                      {row.label === "Coach Interactivo" && (
+                        <span className="block text-xs font-normal text-gold">Próximamente</span>
+                      )}
+                    </dt>
+                    <dd className="p-3 text-muted-foreground sm:p-4">
+                      <span className="sr-only">Autodidacta: </span>
+                      {row.self}
+                    </dd>
+                    <dd className="p-3 text-muted-foreground sm:p-4">
+                      <span className="sr-only">Mentoría en vivo: </span>
+                      {row.live}
+                    </dd>
+                  </div>
+                ))}
+              </dl>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* 3. Método */}
       <section
-        id="programa"
-        aria-labelledby="programa-titulo"
-        className="py-16 lg:py-24 scroll-mt-28"
+        id="metodo"
+        aria-labelledby="metodo-titulo"
+        className={`surface-navy border-y border-border ${SECTION}`}
       >
         <div className="container-px mx-auto max-w-7xl">
-          <h2 id="programa-titulo" className="font-display text-3xl lg:text-4xl leading-tight">
-            Qué aprenderás en Certámenes de Belleza
-          </h2>
-          <p className="mt-4 max-w-2xl leading-relaxed text-muted-foreground">
-            Este temario corresponde al curso de Certámenes de Belleza, uno de los cuatro cursos que
-            puedes elegir con un paquete de 12 clases.
-          </p>
-          <div className="mt-8 grid gap-4 sm:grid-cols-2 sm:gap-5">
-            {SKILLS.map((skill) => (
-              <div
-                key={skill.title}
-                data-motion-card
-                data-motion-pointer
-                className="rounded-md border border-border bg-card p-5 sm:p-6"
-              >
-                <h3 className="font-display text-xl leading-tight">{skill.title}</h3>
-                <p className="mt-3 text-muted-foreground leading-relaxed">{skill.description}</p>
-              </div>
-            ))}
-          </div>
-          <div className="mt-7 flex flex-wrap items-center gap-3">
-            <Button asChild variant="outline" className="min-h-11 h-auto whitespace-normal py-2">
-              <Link data-motion-border to="/academia/registro">
-                Solicitar acceso al curso de certámenes
-              </Link>
-            </Button>
-            <Button asChild variant="ghost" className="min-h-11">
-              <a data-motion-border href="#enfoques-de-formacion">
-                Explorar los cuatro cursos
-              </a>
-            </Button>
-          </div>
-        </div>
-      </section>
-
-      <section id="metodo" className="py-16 lg:py-24 scroll-mt-28">
-        <div className="container-px mx-auto max-w-7xl">
           <SectionLabel>El método</SectionLabel>
-          <h2 className="font-display text-3xl lg:text-4xl max-w-3xl leading-tight">
-            La comunicación empieza con una idea propia.
-          </h2>
-          <p className="mt-6 max-w-3xl text-muted-foreground leading-relaxed">
+          <Heading id="metodo-titulo">La comunicación empieza con una idea propia.</Heading>
+          <p className="mt-5 max-w-3xl leading-relaxed text-muted-foreground">
             El Método Fernando Zea parte de un diagnóstico para identificar tus fortalezas,
             reconocer las áreas que quieres trabajar y definir tu sello personal. Con ejercicios de
             voz, lenguaje corporal e improvisación practicas cómo estructurar ideas, argumentar y
             responder preguntas con seguridad.
           </p>
-          <div className="mt-12 grid md:grid-cols-3 gap-8 lg:gap-12">
+          <div className="mt-10 grid gap-6 md:grid-cols-3 lg:gap-12">
             {METHOD.map((item) => (
               <div
                 key={item.title}
                 data-motion-card
                 data-motion-pointer
-                className="border-t border-border pt-6"
+                className="border-t border-border pt-5"
               >
                 <h3 className="font-display text-2xl">{item.title}</h3>
-                <p className="mt-4 text-muted-foreground leading-relaxed">{item.description}</p>
+                <p className="mt-3 leading-relaxed text-muted-foreground">{item.description}</p>
               </div>
             ))}
           </div>
         </div>
       </section>
 
+      {/* 4. Quién te entrena */}
+      <section id="instructor" aria-labelledby="instructor-titulo" className={SECTION}>
+        <div className="container-px mx-auto grid max-w-7xl gap-8 lg:grid-cols-[2fr_3fr] lg:gap-14">
+          <div>
+            <SectionLabel>Quién te entrena</SectionLabel>
+            <Heading id="instructor-titulo">{INSTRUCTOR.name}</Heading>
+            <p className="mt-2 text-gold">{INSTRUCTOR.role}</p>
+            <p className="mt-5 leading-relaxed text-muted-foreground">{INSTRUCTOR.summary}</p>
+            <Link
+              to="/"
+              className="mt-4 inline-flex min-h-11 items-center gap-2 text-sm font-medium text-gold underline underline-offset-4"
+            >
+              Conoce su trayectoria completa
+              <ArrowRight aria-hidden="true" className="size-4" />
+            </Link>
+          </div>
+          <ul className="grid gap-4 sm:grid-cols-2">
+            {INSTRUCTOR.highlights.map((item) => (
+              <li
+                key={item.title}
+                data-motion-card
+                className="rounded-md border border-border bg-card p-4 sm:p-5"
+              >
+                <h3 className="font-display text-lg">{item.title}</h3>
+                <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{item.detail}</p>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
+      {/* 5. Qué incluye */}
       <section
-        id="testimonios"
-        aria-labelledby="testimonios-titulo"
-        className="scroll-mt-28 border-t border-border py-16 lg:py-24"
+        id="incluye"
+        aria-labelledby="incluye-titulo"
+        className={`surface-navy border-y border-border ${SECTION}`}
       >
         <div className="container-px mx-auto max-w-7xl">
-          <h2 id="testimonios-titulo" className="font-display text-3xl leading-tight lg:text-4xl">
-            Lo que cuentan las participantes
-          </h2>
+          <SectionLabel>Tu experiencia de aprendizaje</SectionLabel>
+          <Heading id="incluye-titulo">Qué incluye cada curso</Heading>
+          <ul className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            {INCLUDED.map((item) => (
+              <li
+                key={item.title}
+                data-motion-card
+                data-motion-pointer
+                className="rounded-md border border-border bg-background p-4 sm:p-5"
+              >
+                <h3 className="font-display text-lg leading-snug">
+                  {item.title}
+                  {item.soon && (
+                    <span className="ml-2 inline-block rounded-full border border-gold/50 px-2 py-0.5 align-middle font-sans text-[0.7rem] font-medium uppercase tracking-wide text-gold">
+                      Próximamente
+                    </span>
+                  )}
+                </h3>
+                <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{item.detail}</p>
+              </li>
+            ))}
+          </ul>
+          <div className="mt-12 grid gap-10 lg:grid-cols-2">
+            <div>
+              <h3 className="font-display text-2xl">Al terminar el curso podrás</h3>
+              <ul className="mt-5 space-y-3">
+                {LEARNING_OUTCOMES.map((outcome) => (
+                  <li key={outcome} className="flex gap-3 leading-relaxed">
+                    <Check aria-hidden="true" className="mt-1 size-4 shrink-0 text-gold" />
+                    {outcome}
+                  </li>
+                ))}
+              </ul>
+            </div>
+            <div>
+              <h3 className="font-display text-2xl">Cómo avanzas en 12 clases</h3>
+              <ol className="mt-5 space-y-4">
+                {HOW_IT_WORKS.map((step, index) => (
+                  <li key={step.title} className="flex gap-4">
+                    <span
+                      aria-hidden="true"
+                      className="flex size-8 shrink-0 items-center justify-center rounded-full border border-gold/60 font-display text-gold"
+                    >
+                      {index + 1}
+                    </span>
+                    <div>
+                      <p className="font-medium">{step.title}</p>
+                      <p className="mt-1 text-sm leading-relaxed text-muted-foreground">
+                        {step.detail}
+                      </p>
+                    </div>
+                  </li>
+                ))}
+              </ol>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* 6. Testimonios */}
+      <section id="testimonios" aria-labelledby="testimonios-titulo" className={SECTION}>
+        <div className="container-px mx-auto max-w-7xl">
+          <Heading id="testimonios-titulo">Lo que cuentan nuestros alumnos</Heading>
           <p className="mt-4 max-w-2xl leading-relaxed text-muted-foreground">
-            Escucha cómo vivieron las clases y qué les ayudó a expresarse con más seguridad.
+            Escucha cómo vivieron las clases y qué les ayudó a expresarse con más seguridad. Cada
+            video incluye subtítulos y su transcripción.
           </p>
           <Carousel
-            aria-label="Testimonios de participantes"
+            aria-label="Testimonios de alumnos"
             aria-roledescription="carrusel"
             opts={{
               align: "start",
@@ -457,34 +570,53 @@ function Academia() {
             className="mt-8 max-w-5xl"
           >
             <CarouselContent className="-ml-5">
-              {TESTIMONIALS.map(({ media, title }) => {
-                const asset = `/academia/testimonios/${media}`;
-                return (
-                  <CarouselItem
-                    key={media}
-                    aria-roledescription="testimonio"
-                    className="basis-[88%] pl-5 sm:basis-1/2 lg:basis-1/3"
-                  >
-                    <figure className="w-full max-w-xs overflow-hidden rounded-md border border-border bg-background">
-                      <video
-                        aria-label={title}
-                        className="aspect-[9/16] w-full bg-black object-contain"
-                        controls
-                        playsInline
-                        preload="none"
-                        poster={`${asset}.webp`}
-                      >
-                        <source src={`${asset}.mp4`} type="video/mp4" />
-                        <track kind="captions" src={`${asset}.vtt`} srcLang="es" label="Español" />
-                        <a href={`${asset}.mp4`}>Abrir el video</a>
-                      </video>
-                      <figcaption className="p-4 font-display text-lg leading-snug">
-                        {title}
-                      </figcaption>
-                    </figure>
-                  </CarouselItem>
-                );
-              })}
+              {academyTestimonials.map((item) => (
+                <CarouselItem
+                  key={item.id}
+                  aria-roledescription="testimonio"
+                  className="basis-[85%] pl-5 sm:basis-1/2 lg:basis-1/3"
+                >
+                  <figure className="w-full max-w-xs overflow-hidden rounded-md border border-border bg-background">
+                    <video
+                      aria-label={item.title}
+                      className="aspect-[9/16] w-full bg-black object-contain"
+                      controls
+                      playsInline
+                      preload="none"
+                      poster={item.poster}
+                    >
+                      <source src={item.video} type="video/mp4" />
+                      {item.captions && (
+                        <track
+                          kind="captions"
+                          src={item.captions}
+                          srcLang="es"
+                          label="Español"
+                          default
+                        />
+                      )}
+                      <a href={item.video}>Abrir el video</a>
+                    </video>
+                    <figcaption className="p-4">
+                      <p className="font-display text-lg leading-snug">{item.title}</p>
+                      {item.transcript && (
+                        <details className="group mt-1 text-sm">
+                          <summary className="inline-flex min-h-11 cursor-pointer list-none items-center gap-1 text-gold [&::-webkit-details-marker]:hidden">
+                            Leer transcripción
+                            <ChevronDown
+                              aria-hidden="true"
+                              className="size-4 group-open:rotate-180"
+                            />
+                          </summary>
+                          <blockquote className="border-l-2 border-gold/50 pl-3 leading-relaxed text-muted-foreground">
+                            {item.transcript}
+                          </blockquote>
+                        </details>
+                      )}
+                    </figcaption>
+                  </figure>
+                </CarouselItem>
+              ))}
             </CarouselContent>
             <div className="mt-4 flex gap-2 lg:hidden">
               <CarouselPrevious
@@ -500,90 +632,105 @@ function Academia() {
         </div>
       </section>
 
+      {/* 7. Inversión */}
       <section
-        id="enfoques-de-formacion"
-        aria-labelledby="enfoques-titulo"
-        className="surface-navy scroll-mt-28 py-16 lg:py-24 border-y border-border"
+        id="inversion"
+        aria-labelledby="inversion-titulo"
+        className={`surface-navy border-y border-border ${SECTION}`}
       >
         <div className="container-px mx-auto max-w-7xl">
-          <SectionLabel>Enfoques de formación</SectionLabel>
-          <h2 id="enfoques-titulo" className="font-display text-3xl lg:text-4xl leading-tight">
-            ¿Para quién es el curso de comunicación y oratoria?
-          </h2>
-          <p className="mt-5 max-w-2xl text-muted-foreground leading-relaxed">
-            Una base compartida para desarrollar tu comunicación, con un enfoque acorde a tus
-            objetivos y al contexto en el que te expresas.
+          <SectionLabel>Modalidades e inversión</SectionLabel>
+          <Heading id="inversion-titulo">Inversión por curso completo</Heading>
+          <p className="mt-4 max-w-3xl leading-relaxed text-muted-foreground">
+            El mismo precio aplica a cualquiera de los cursos. Por Zoom pagas en 2 partes, antes de
+            las clases 1 y 6, y cada bloque de clases se habilita al cubrir su pago. En presencial
+            puedes pagar en 3 parcialidades sin recargos. El formato semipersonalizado es por
+            persona y abre con un mínimo de cuatro participantes.
           </p>
-          <div className="mt-10 grid items-start gap-5 sm:grid-cols-2">
-            {APPROACHES.map((item) => (
-              <details
-                key={item.id}
-                id={item.id}
-                data-motion-pointer
-                data-motion-card
-                className="group scroll-mt-28 rounded-md border border-border bg-background open:border-gold/50"
-              >
-                <summary className="flex min-h-16 cursor-pointer list-none items-center justify-between gap-4 rounded-md px-6 py-5 font-display text-xl leading-tight hover:text-gold focus-visible:outline-2 focus-visible:outline-gold focus-visible:outline-offset-2 lg:px-8 lg:text-2xl [&::-webkit-details-marker]:hidden">
-                  <h3>{item.title}</h3>
+          <div className="mt-8">
+            <CoursePlans detailed />
+          </div>
+          <div className="mt-6" data-track-location="academia-modalidades">
+            <WhatsAppButton
+              motion
+              message={
+                "Hola, me interesa un curso de la Academia de Oratoria.\n\nCurso (Habla con Impacto o Certámenes de Belleza): \nModalidad (autodidacta, Zoom o presencial): \nFormato (personalizado o semipersonalizado): "
+              }
+            >
+              Solicitar inscripción por WhatsApp
+            </WhatsAppButton>
+          </div>
+          <details className="group mt-4 rounded-md border border-border bg-background">
+            <summary className="flex min-h-12 cursor-pointer list-none items-center justify-between gap-3 p-5 font-medium [&::-webkit-details-marker]:hidden">
+              Facturación y medios de pago
+              <ChevronDown aria-hidden="true" className="size-4 shrink-0 group-open:rotate-180" />
+            </summary>
+            <div className="grid gap-5 border-t border-border p-5 sm:grid-cols-2">
+              <div>
+                <h3 className="font-medium">Pagos en México</h3>
+                <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
+                  Transferencia bancaria en pesos mexicanos. Los precios publicados no incluyen el
+                  IVA que legalmente corresponda. Se emiten comprobantes fiscales conforme a la
+                  normativa aplicable.
+                </p>
+              </div>
+              <div>
+                <h3 className="font-medium">Pagos internacionales</h3>
+                <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
+                  Se aceptan dólares estadounidenses mediante PayPal o ARQ. Los precios en dólares
+                  son tarifas independientes de los precios en pesos mexicanos. Las posibles
+                  comisiones de procesamiento se informarán antes de confirmar el pago.
+                </p>
+              </div>
+            </div>
+          </details>
+        </div>
+      </section>
+
+      {/* 8. Preguntas frecuentes */}
+      <section id="preguntas" aria-labelledby="preguntas-titulo" className={SECTION}>
+        <div className="container-px mx-auto max-w-4xl">
+          <SectionLabel>Preguntas frecuentes</SectionLabel>
+          <Heading id="preguntas-titulo">Lo que conviene saber antes de inscribirte</Heading>
+          <div className="mt-8 divide-y divide-border rounded-md border border-border">
+            {ACADEMY_FAQ.map(({ question, answer }) => (
+              <details key={question} className="group">
+                <summary className="flex min-h-14 cursor-pointer list-none items-center justify-between gap-4 px-5 py-4 font-medium hover:text-gold [&::-webkit-details-marker]:hidden">
+                  <h3>{question}</h3>
                   <ChevronDown
                     aria-hidden="true"
                     className="size-5 shrink-0 text-gold motion-safe:transition-transform group-open:rotate-180"
                   />
                 </summary>
-                <p
-                  data-motion-disclosure
-                  className="mx-6 border-t border-border pb-6 pt-4 leading-relaxed text-muted-foreground lg:mx-8"
-                >
-                  {item.description}
-                </p>
+                <p className="px-5 pb-5 leading-relaxed text-muted-foreground">{answer}</p>
               </details>
             ))}
           </div>
         </div>
       </section>
 
-      <section className="py-16 lg:py-24">
-        <div className="container-px mx-auto max-w-7xl">
-          <SectionLabel>Práctica guiada</SectionLabel>
-          <h2 className="font-display text-3xl leading-tight lg:text-4xl">
-            Cómo se practica el curso para hablar en público
-          </h2>
-          <p className="mt-6 max-w-3xl leading-relaxed text-muted-foreground">
-            En el campus puedes repasar el material interactivo, guardar tus respuestas escritas y
-            entregar prácticas orales en video. La retroalimentación del instructor te ayuda a
-            aplicar lo aprendido a situaciones reales de comunicación.
-          </p>
-        </div>
-      </section>
-      <div className="border-t border-border">
-        <ProgramInvestment />
-      </div>
-
+      {/* 9. Entrenamiento Continuo */}
       <section
         id="entrenamiento-continuo"
         aria-labelledby="continuo-titulo"
-        className="surface-navy scroll-mt-28 border-b border-border py-16 lg:py-20"
+        className={`surface-navy border-y border-border ${SECTION}`}
       >
         <div className="container-px mx-auto grid max-w-7xl gap-8 lg:grid-cols-[3fr_2fr] lg:items-center">
           <div>
+            <SectionLabel>Para egresados</SectionLabel>
             <h2 id="continuo-titulo" className="font-display text-3xl leading-tight lg:text-4xl">
               {continuousTitle}
             </h2>
             <p className="mt-4 max-w-2xl leading-relaxed text-muted-foreground">
               Para quienes ya terminaron Habla con Impacto o el Curso Especializado en Certámenes
-              de Belleza y quieren seguir practicando. Mantén el método activo en reuniones,
-              entrevistas, clases, presentaciones o frente a cámara.
-            </p>
-            <p className="mt-4 max-w-2xl leading-relaxed text-muted-foreground">
-              Cada mensualidad cubre cuatro clases en vivo, una por semana, con práctica guiada y
-              retroalimentación. La tarifa es por persona y tú decides si renuevas al terminar el
-              ciclo.
+              de Belleza y quieren seguir practicando. Cada mensualidad cubre cuatro clases en vivo,
+              una por semana, con práctica guiada y retroalimentación; tú decides si renuevas.
             </p>
             <div
               className="mt-6 grid gap-4 sm:grid-cols-2"
               aria-label="Modalidades del entrenamiento"
             >
-              {MODALITIES.map((mode) => (
+              {CONTINUOUS_MODALITIES.map((mode) => (
                 <div
                   key={mode.title}
                   data-motion-card
@@ -594,42 +741,48 @@ function Academia() {
                   <p className="mt-1 text-sm text-muted-foreground">
                     {mode.minutes} minutos por clase
                   </p>
-                  <div className="mt-4 space-y-4">
+                  <dl className="mt-3 space-y-2">
                     {CONTINUOUS_FORMATS.map((format) => (
-                      <div key={format.id} className="border-t border-border pt-3">
-                        <h4 className="font-medium">{format.title}</h4>
-                        <p className="mt-1 text-xs text-muted-foreground">{format.participants}</p>
-                        <p className="mt-2 font-display text-xl text-gold">
-                          {paymentAmount(mode.continuousMxn[format.id], "mxn")}{" "}
-                          <span className="text-sm">MXN al mes</span>
-                        </p>
+                      <div
+                        key={format.id}
+                        className="flex flex-wrap items-baseline justify-between gap-x-3 border-t border-border pt-2"
+                      >
+                        <dt className="text-sm">
+                          {format.title}
+                          <span className="block text-xs text-muted-foreground">
+                            {format.participants}
+                          </span>
+                        </dt>
+                        <dd className="font-display text-lg text-gold">
+                          {paymentAmount(mode.mxn[format.id], "mxn")}{" "}
+                          <span className="text-xs">MXN al mes</span>
+                        </dd>
                       </div>
                     ))}
-                  </div>
+                  </dl>
                 </div>
               ))}
             </div>
-            <p className="mt-5 text-sm leading-relaxed text-muted-foreground">
-              Solicita tu inscripción cualquier día. Por WhatsApp acordamos tu primera clase
-              individual o confirmamos tu lugar en un grupo activo.
-            </p>
-            <div className="mt-4" data-track-location="academia-continuo">
+            <div
+              className="mt-5 flex flex-col gap-2 sm:flex-row sm:items-center sm:gap-4"
+              data-track-location="academia-continuo"
+            >
               <WhatsAppButton
                 motion
                 message={
                   "Hola, ya terminé un curso de la academia y quiero solicitar mi inscripción al Entrenamiento Continuo de Oratoria. ¿Podemos confirmar mi primera clase?\n\nCurso que terminé: \nModalidad (Zoom o presencial): \nFormato (personalizado o semipersonalizado): "
                 }
               >
-                Solicitar inscripción por WhatsApp
+                Solicitar inscripción
               </WhatsAppButton>
+              <Link
+                to="/academia/$curso"
+                params={{ curso: "entrenamiento-continuo" }}
+                className="inline-flex min-h-11 items-center text-sm text-gold underline underline-offset-4"
+              >
+                Ver temario del Entrenamiento Continuo
+              </Link>
             </div>
-            <Link
-              to="/academia/$curso"
-              params={{ curso: "entrenamiento-continuo" }}
-              className="mt-2 inline-flex min-h-11 items-center text-sm text-gold underline underline-offset-4"
-            >
-              Ver temario del Entrenamiento Continuo
-            </Link>
           </div>
           <div
             data-motion-card
@@ -647,22 +800,26 @@ function Academia() {
         </div>
       </section>
 
+      {/* Cierre */}
       <section
         data-academy-mobile
-        className="surface-navy py-16 lg:py-20 border-t border-border"
+        className="py-14 lg:py-20"
         data-track-location="academia-contacto"
       >
-        <div className="container-px mx-auto max-w-7xl flex flex-col lg:flex-row lg:items-center lg:justify-between gap-8">
+        <div className="container-px mx-auto flex max-w-7xl flex-col gap-6 lg:flex-row lg:items-center lg:justify-between">
           <div className="max-w-2xl">
-            <h2 className="font-display text-3xl lg:text-4xl leading-tight">
-              Dale voz a tus ideas.
-            </h2>
-            <p className="mt-4 text-muted-foreground leading-relaxed">
-              Conoce el Método Fernando Zea y los enfoques de formación de la Academia de Oratoria.
+            <h2 className="font-display text-3xl leading-tight lg:text-4xl">Dale voz a tus ideas.</h2>
+            <p className="mt-3 leading-relaxed text-muted-foreground">
+              {ACADEMY_MOTTO} Elige tu curso y empieza con un diagnóstico en vivo.
             </p>
           </div>
           <div className="shrink-0">
-            <InformationButton />
+            <WhatsAppButton
+              motion
+              message="Hola, quiero información sobre los cursos de oratoria de la Academia de Oratoria Fernando Zea."
+            >
+              Solicitar información
+            </WhatsAppButton>
             <p className="mt-3 text-xs text-muted-foreground">Contacto directo por WhatsApp</p>
           </div>
         </div>

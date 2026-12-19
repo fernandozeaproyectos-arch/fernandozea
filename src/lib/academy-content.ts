@@ -1,0 +1,155 @@
+/** Textos de la página de la Academia que también usan los datos estructurados y llms.txt. */
+import { AUTODIDACTA_MXN, ZOOM_GROUP_COURSE_MXN, paymentAmount } from "./academy-pricing";
+
+export const ACADEMY_PHILOSOPHY =
+  "Desarrolla una comunicación auténtica, segura y convincente a través de un entrenamiento que transforma tu manera de expresarte.";
+export const ACADEMY_MOTTO = "Pensar. Cuestionar. Comunicar.";
+
+/** Descripción para buscadores: cursos, modalidad autodidacta y filosofía. */
+export const ACADEMY_DESCRIPTION = `Cursos de oratoria y hablar en público del Método Fernando Zea: Habla con Impacto y Curso Especializado en Certámenes de Belleza. Autodidacta con clases en vivo desde ${paymentAmount(AUTODIDACTA_MXN, "mxn")} MXN o mentoría en vivo. ${ACADEMY_MOTTO}`;
+
+export const INSTRUCTOR = {
+  name: "Fernando Zea",
+  role: "Fundador de la Academia de Oratoria Fernando Zea",
+  summary:
+    "Desde 2018 prepara a reinas de belleza, emprendedores, empresarios y funcionarios públicos para comunicar con seguridad, claridad y autenticidad.",
+  highlights: [
+    {
+      title: "Certámenes de belleza",
+      detail:
+        "Preparación de candidatas y candidatos rumbo a Miss Universe, Mexicana Universal, Miss Earth, Miss Jalisco, Teen Universe y Mr. Model.",
+    },
+    {
+      title: "Radio y medios",
+      detail: "Experiencia al micrófono en Grupo Radio Fórmula y MVS Radio.",
+    },
+    {
+      title: "Conferencista y maestro de ceremonias",
+      detail: "Conferencias y conducción de eventos ante audiencias profesionales.",
+    },
+    {
+      title: "Sector público",
+      detail: "Coach en comunicación en la Secretaría de Desarrollo Económico.",
+    },
+    {
+      title: "Empresas y liderazgo",
+      detail:
+        "Comunicación en empresas privadas y entrenamiento de líderes distribuidores de empresas multinivel.",
+    },
+  ],
+  pageants: ["Miss Universe", "Mexicana Universal", "Miss Earth", "Miss Jalisco", "Teen Universe", "Mr. Model"],
+  media: ["Radio Fórmula", "MVS Radio"],
+};
+
+export const LEARNING_OUTCOMES = [
+  "Hablar en público con seguridad y manejar los nervios con técnicas concretas.",
+  "Construir un mensaje claro con una idea central, argumentos y ejemplos verificables.",
+  "Estructurar cualquier intervención con una apertura que capte la atención y un cierre que se recuerde.",
+  "Usar la voz, las pausas, la mirada y el lenguaje corporal con intención.",
+  "Responder preguntas difíciles e improvisar sin perder el hilo.",
+  "Comunicar con autenticidad en reuniones, entrevistas, cámara y escenarios.",
+];
+
+export const HOW_IT_WORKS = [
+  {
+    title: "Diagnóstico en vivo",
+    detail:
+      "En la clase 1 conoces el método, presentas tu punto de partida y defines tus metas de comunicación.",
+  },
+  {
+    title: "Estudia y practica en el campus",
+    detail:
+      "Lecturas interactivas, fichas, ejercicios con respuesta guardada, prácticas orales y el Laboratorio de Oratoria.",
+  },
+  {
+    title: "Evaluación de avance",
+    detail:
+      "En la clase 6 presentas tu discurso en vivo y recibes retroalimentación concreta para la segunda mitad del curso.",
+  },
+  {
+    title: "Discurso final",
+    detail:
+      "En la clase 12 presentas tu discurso final, lo comparas con tu diagnóstico y te llevas un plan para seguir mejorando.",
+  },
+];
+
+export const INCLUDED: { title: string; detail: string; soon?: boolean }[] = [
+  {
+    title: "Campus interactivo",
+    detail:
+      "Las 12 clases con lecturas, ejercicios y respuestas que se guardan en tu cuenta. Disponible en computadora y celular.",
+  },
+  {
+    title: "Introducción, fichas y anexos",
+    detail:
+      "Material de consulta común a todos los cursos: fichas de técnica, guías y anexos de práctica.",
+  },
+  {
+    title: "Laboratorio de Oratoria",
+    detail:
+      "Videoteca de ejercicios y ejemplos para observar, practicar y guardar tus reflexiones, abierta a todos los alumnos.",
+  },
+  {
+    title: "Prácticas orales con retroalimentación",
+    detail:
+      "Entregas tus prácticas en video y el instructor te indica qué conservar y qué ajustar.",
+  },
+  {
+    title: "Coach Interactivo del Método Fernando Zea",
+    detail:
+      "Herramienta de práctica que analiza tu ritmo, tus pausas y tus muletillas para que llegues mejor preparado a clase.",
+    soon: true,
+  },
+  {
+    title: "Certificado con folio verificable",
+    detail:
+      "Al cumplir los requisitos del curso recibes un certificado con folio que cualquier persona puede verificar en fernandozea.com.",
+    soon: true,
+  },
+];
+
+export const ACADEMY_FAQ = [
+  {
+    question: "¿Necesito experiencia previa para tomar un curso?",
+    answer:
+      "No. Los cursos parten de un diagnóstico de tu punto de partida y avanzan paso a paso, tanto si nunca has hablado en público como si ya lo haces y quieres perfeccionarte.",
+  },
+  {
+    question: "¿Qué diferencia hay entre la modalidad autodidacta y la mentoría en vivo?",
+    answer: `En la modalidad autodidacta (${paymentAmount(AUTODIDACTA_MXN, "mxn")} MXN) avanzas a tu ritmo en el campus y te conectas en vivo en las clases 1, 6 y 12. En la mentoría en vivo (desde ${paymentAmount(ZOOM_GROUP_COURSE_MXN, "mxn")} MXN) las 12 clases son en vivo con práctica y retroalimentación en cada sesión.`,
+  },
+  {
+    question: "¿Qué pasa en las clases en vivo de la modalidad autodidacta?",
+    answer:
+      "En las clases 1, 6 y 12 te unes a la sesión en vivo del grupo, guiada por Fernando Zea o por un instructor del método. En la clase 1 conoces la metodología; en la 6 y en la 12 presentas tu discurso y recibes evaluación y guía sobre tu avance.",
+  },
+  {
+    question: "¿Cuánto dura cada clase?",
+    answer: "Las clases por Zoom duran 60 minutos y las presenciales 75 minutos.",
+  },
+  {
+    question: "¿Cómo se paga el curso?",
+    answer:
+      "Por Zoom, tanto en autodidacta como en mentoría, en 2 pagos: antes de la clase 1 y antes de la clase 6; cada bloque de clases se habilita al cubrir su pago. En la modalidad presencial puedes pagar en 3 parcialidades sin recargos, antes de las clases 1, 4 y 8. También puedes pagar el curso completo.",
+  },
+  {
+    question: "¿Puedo tomar el curso desde fuera de México?",
+    answer:
+      "Sí. Las modalidades por Zoom se toman desde cualquier país y se aceptan pagos en dólares estadounidenses mediante PayPal o ARQ.",
+  },
+  {
+    question: "¿Qué es el Laboratorio de Oratoria?",
+    answer:
+      "Es una videoteca dentro del campus con ejercicios y ejemplos de oratoria. Todas las personas inscritas en cualquier curso de la academia pueden verlo, marcar favoritos y guardar reflexiones.",
+  },
+  {
+    question: "¿Emiten factura?",
+    answer:
+      "Sí. Los pagos en México se realizan por transferencia en pesos mexicanos; los precios publicados no incluyen el IVA que corresponda y se emiten comprobantes fiscales conforme a la normativa aplicable.",
+  },
+  {
+    question: "¿Qué hago al terminar un curso?",
+    answer:
+      "Puedes seguir practicando en el Entrenamiento Continuo de Oratoria: cuatro clases en vivo por mensualidad para egresados de los cursos de la academia.",
+  },
+];
