@@ -63,7 +63,7 @@ redes.
 ## 5. Modalidades, sesiones en vivo y evaluación
 
 Iguales a todos los cursos de la academia (ver `habla-con-impacto/PROGRAMA.md`): autodidacta con
-clases en vivo 1, 6 y 12 ($4,390 MXN en 2 pagos) y mentoría en vivo (Zoom 60 min o presencial en
+clases en vivo 1, 6 y 12 ($4,840 MXN en 2 pagos) y mentoría en vivo (Zoom 60 min o presencial en
 Guadalajara 75 min); tronco común; Coach Interactivo 8/20 análisis al mes.
 
 **Rúbrica de persuasión (1 a 5):** claridad de la conclusión · calidad de la evidencia · adaptación

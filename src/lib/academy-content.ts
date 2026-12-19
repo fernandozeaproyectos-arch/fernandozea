@@ -22,8 +22,7 @@ export const INSTRUCTOR = {
     },
     {
       title: "Radio, televisión y medios",
-      detail:
-        `Más de ${TRAJECTORY.liveBroadcasts} emisiones de radio en vivo en Grupo Radio Fórmula, donde condujo Capitaliza tu Talento, y experiencia en MVS Radio. Colaboraciones en TV Azteca, Telediario de Multimedios, Canal 13 y programas digitales, y participación con temas de comunicación en Mural de Grupo Reforma, Mundo Ejecutivo, Univisión, Newsweek y Yahoo.`,
+      detail: `Más de ${TRAJECTORY.liveBroadcasts} emisiones de radio en vivo en Grupo Radio Fórmula, donde condujo Capitaliza tu Talento, y experiencia en MVS Radio. Colaboraciones en TV Azteca, Telediario de Multimedios, Canal 13 y programas digitales, y participación con temas de comunicación en Mural de Grupo Reforma, Mundo Ejecutivo, Univisión, Newsweek y Yahoo.`,
     },
     {
       title: "Conferencista y maestro de ceremonias",
@@ -40,7 +39,14 @@ export const INSTRUCTOR = {
         "Comunicación en empresas privadas y entrenamiento de líderes distribuidores de empresas multinivel.",
     },
   ],
-  pageants: ["Miss Universe", "Mexicana Universal", "Miss Earth", "Miss Jalisco", "Teen Universe", "Mr. Model"],
+  pageants: [
+    "Miss Universe",
+    "Mexicana Universal",
+    "Miss Earth",
+    "Miss Jalisco",
+    "Teen Universe",
+    "Mr. Model",
+  ],
   media: ["Radio Fórmula", "MVS Radio"],
 };
 
@@ -144,7 +150,7 @@ export const ACADEMY_FAQ = [
   {
     question: "¿Cómo se paga el curso?",
     answer:
-      "Por Zoom, tanto en autodidacta como en mentoría, en 2 pagos: antes de la clase 1 y antes de la clase 6; cada bloque de clases se habilita al cubrir su pago. En la modalidad presencial puedes pagar en 3 parcialidades sin recargos, antes de las clases 1, 4 y 8. También puedes pagar el curso completo.",
+      "Los precios actuales son de lanzamiento para las primeras generaciones y subirán conforme crezca la academia; si te inscribes ahora, conservas tu precio durante todo tu curso. Por Zoom, tanto en autodidacta como en mentoría, en 2 pagos: antes de la clase 1 y antes de la clase 6; cada bloque de clases se habilita al cubrir su pago. En la modalidad presencial puedes pagar en 3 parcialidades sin recargos, antes de las clases 1, 4 y 8. También puedes pagar el curso completo.",
   },
   {
     question: "¿Puedo tomar el curso desde fuera de México?",

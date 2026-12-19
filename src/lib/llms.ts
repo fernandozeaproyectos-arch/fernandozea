@@ -89,7 +89,7 @@ ${courseText}
 
 ## Modalidades e inversión (mismo precio para cualquier curso)
 ${modalityText}
-La modalidad autodidacta cuesta 20 % menos que la mentoría grupal por Zoom y, a diferencia de los cursos solo grabados, incluye tres clases en vivo con el maestro (1, 6 y 12). Precios sin IVA; se emite factura en México y se aceptan dólares por PayPal o ARQ.
+La modalidad autodidacta cuesta 20 % menos que la mentoría grupal por Zoom y, a diferencia de los cursos solo grabados, incluye tres clases en vivo con el maestro (1, 6 y 12). Son precios de lanzamiento para las primeras generaciones. Precios sin IVA; se emite factura en México y se aceptan dólares por PayPal o ARQ.
 
 ## Qué incluye cada curso
 ${INCLUDED.map((item) => `- ${item.title}${item.soon ? " (próximamente)" : ""}: ${item.detail}`).join("\n")}

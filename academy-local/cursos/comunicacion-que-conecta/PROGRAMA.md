@@ -68,7 +68,7 @@ Al terminar podrás:
 
 - **Autodidacta:** a tu ritmo en el campus; en las clases **1, 6 y 12** te unes en vivo al grupo
   para presentar tu ejercicio y recibir evaluación y guía de Fernando Zea o de un instructor del
-  método. $4,390 MXN en 2 pagos (antes de las clases 1 y 6).
+  método. $4,840 MXN en 2 pagos (antes de las clases 1 y 6).
 - **Mentoría en vivo:** las 12 clases en vivo por Zoom (60 min) o presenciales en Guadalajara (75 min).
 - **Tronco común:** introducción y fichas, anexos y Laboratorio de Oratoria.
 - **Coach Interactivo:** 8 análisis al mes en autodidacta y 20 en mentoría.

@@ -32,7 +32,7 @@ import { ArrowRight, Check, ChevronDown, LogIn } from "lucide-react";
 import { useEffect, useState, type ReactNode } from "react";
 import { PageShell, SectionLabel } from "@/components/site/PageShell";
 import { WhatsAppButton } from "@/components/site/WhatsAppButton";
-import { CoursePlans } from "@/components/academy/CoursePlans";
+import { CoursePlans, LaunchPriceNote } from "@/components/academy/CoursePlans";
 import {
   Carousel,
   CarouselContent,
@@ -166,7 +166,11 @@ const METHOD = [
 
 const COMPARISON: { label: string; self: string; live: string }[] = [
   { label: "Clases en vivo", self: "Clases 1, 6 y 12", live: "Las 12 clases" },
-  { label: "Duración en vivo", self: "60 min por Zoom", live: "60 min Zoom · 75 min presencial en Guadalajara" },
+  {
+    label: "Duración en vivo",
+    self: "60 min por Zoom",
+    live: "60 min Zoom · 75 min presencial en Guadalajara",
+  },
   {
     label: "Retroalimentación",
     self: "Evaluación de tu discurso en las clases 6 y 12",
@@ -778,21 +782,21 @@ function Academia() {
               {continuousTitle}
             </h2>
             <p className="mt-4 max-w-2xl leading-relaxed text-muted-foreground">
-              La oratoria se entrena como un músculo: con práctica constante. En el Club de
-              Oratoria hablas cada semana frente a un grupo real, recibes retroalimentación y mides
-              tu avance mes con mes. Cada mensualidad incluye cuatro clases en vivo: sesión
-              temática, dos sesiones de práctica con improvisación y discursos preparados, y una
-              sesión de evaluación. Al cierre de cada semestre, el Torneo de Oratoria del Club.
+              La oratoria se entrena como un músculo: con práctica constante. En el Club de Oratoria
+              hablas cada semana frente a un grupo real, recibes retroalimentación y mides tu avance
+              mes con mes. Cada mensualidad incluye cuatro clases en vivo: sesión temática, dos
+              sesiones de práctica con improvisación y discursos preparados, y una sesión de
+              evaluación. Al cierre de cada semestre, el Torneo de Oratoria del Club.
             </p>
             <p className="mt-3 max-w-2xl leading-relaxed text-muted-foreground">
               Abierto a cualquier persona, hayas tomado o no un curso con nosotros. Sin contratos:
               pagas mes a mes y cancelas cuando quieras. ¿Quieres aprender el método completo? Un
               curso de 12 clases te da mejor precio por clase.
             </p>
-            <div
-              className="mt-6 grid gap-4 sm:grid-cols-2"
-              aria-label="Modalidades del entrenamiento"
-            >
+            <div className="mt-6">
+              <LaunchPriceNote />
+            </div>
+            <div className="grid gap-4 sm:grid-cols-2" aria-label="Modalidades del entrenamiento">
               {CONTINUOUS_MODALITIES.map((mode) => (
                 <div
                   key={mode.title}
@@ -871,7 +875,9 @@ function Academia() {
       >
         <div className="container-px mx-auto flex max-w-7xl flex-col gap-6 lg:flex-row lg:items-center lg:justify-between">
           <div className="max-w-2xl">
-            <h2 className="font-display text-3xl leading-tight lg:text-4xl">Dale voz a tus ideas.</h2>
+            <h2 className="font-display text-3xl leading-tight lg:text-4xl">
+              Dale voz a tus ideas.
+            </h2>
             <p className="mt-3 leading-relaxed text-muted-foreground">
               {ACADEMY_MOTTO} Elige tu curso y empieza con un diagnóstico en vivo.
             </p>

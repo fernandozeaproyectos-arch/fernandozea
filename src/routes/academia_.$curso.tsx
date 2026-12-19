@@ -20,7 +20,7 @@ import {
   paymentAmount,
   ZOOM_GROUP_COURSE_MXN,
 } from "@/lib/academy-pricing";
-import { CoursePlans } from "@/components/academy/CoursePlans";
+import { CoursePlans, LaunchPriceNote } from "@/components/academy/CoursePlans";
 import { getSyllabus, isLiveForAll } from "@/lib/academy-syllabus";
 import { publicSeo, siteUrl, structuredData } from "@/lib/public-seo";
 
@@ -287,43 +287,48 @@ function AcademyCoursePage() {
               : "Doce clases en el curso elegido. En la modalidad autodidacta avanzas a tu ritmo y te conectas en vivo en las clases 1, 6 y 12; en la mentoría las 12 clases son en vivo. Por Zoom pagas en 2 partes, antes de las clases 1 y 6; en presencial, en 3 parcialidades sin recargos."}
           </p>
           {continuous ? (
-            <div className="mt-8 grid gap-4 md:grid-cols-2">
-              {CONTINUOUS_MODALITIES.map((mode) => {
-                const Icon = mode.type === "online" ? Video : MapPin;
-                return (
-                  <article
-                    key={mode.type}
-                    data-motion-pointer
-                    data-motion-card
-                    className="rounded-md border border-border bg-card p-5 sm:p-6"
-                  >
-                    <Icon aria-hidden="true" className="mb-3 size-5 text-gold" />
-                    <h3 className="font-display text-xl">{mode.title}</h3>
-                    <p className="mt-1 text-sm text-muted-foreground">
-                      {mode.minutes} minutos por clase
-                    </p>
-                    <dl className="mt-4 space-y-3">
-                      {FORMATS.map((format) => (
-                        <div
-                          key={format.id}
-                          className="flex flex-wrap items-center justify-between gap-x-4 gap-y-1 border-t border-border pt-3"
-                        >
-                          <dt>
-                            {format.title}
-                            <span className="block text-sm text-muted-foreground">
-                              {format.participants}
-                            </span>
-                          </dt>
-                          <dd className="font-medium text-gold">
-                            {paymentAmount(mode.mxn[format.id], "mxn")} MXN
-                          </dd>
-                        </div>
-                      ))}
-                    </dl>
-                  </article>
-                );
-              })}
-            </div>
+            <>
+              <div className="mt-8">
+                <LaunchPriceNote />
+              </div>
+              <div className="grid gap-4 md:grid-cols-2">
+                {CONTINUOUS_MODALITIES.map((mode) => {
+                  const Icon = mode.type === "online" ? Video : MapPin;
+                  return (
+                    <article
+                      key={mode.type}
+                      data-motion-pointer
+                      data-motion-card
+                      className="rounded-md border border-border bg-card p-5 sm:p-6"
+                    >
+                      <Icon aria-hidden="true" className="mb-3 size-5 text-gold" />
+                      <h3 className="font-display text-xl">{mode.title}</h3>
+                      <p className="mt-1 text-sm text-muted-foreground">
+                        {mode.minutes} minutos por clase
+                      </p>
+                      <dl className="mt-4 space-y-3">
+                        {FORMATS.map((format) => (
+                          <div
+                            key={format.id}
+                            className="flex flex-wrap items-center justify-between gap-x-4 gap-y-1 border-t border-border pt-3"
+                          >
+                            <dt>
+                              {format.title}
+                              <span className="block text-sm text-muted-foreground">
+                                {format.participants}
+                              </span>
+                            </dt>
+                            <dd className="font-medium text-gold">
+                              {paymentAmount(mode.mxn[format.id], "mxn")} MXN
+                            </dd>
+                          </div>
+                        ))}
+                      </dl>
+                    </article>
+                  );
+                })}
+              </div>
+            </>
           ) : (
             <div className="mt-8">
               <CoursePlans />

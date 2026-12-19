@@ -6,7 +6,8 @@
  *  - Zoom (autodidacta y mentoría): 2 pagos, antes de la clase 1 y antes de la clase 6.
  *  - Presencial: 3 pagos, antes de las clases 1, 4 y 8.
  *  - Presencial solo en Guadalajara, Jalisco, México.
- *  - Autodidacta: 20 % menos que el Zoom semipersonalizado, redondeado a $4,390 MXN.
+ *  - Autodidacta: 20 % menos que el Zoom semipersonalizado ($6,050 → $4,840 MXN).
+ *  - Precios de lanzamiento (diciembre 2026): 10 % más que la lista inicial; subirán después.
  */
 
 export type Payment = { mxn: number; usd: number; beforeClass: number };
@@ -48,14 +49,15 @@ export const COURSE_MODALITIES: CourseModality[] = [
         id: "autodidacta",
         title: "Autodidacta",
         participants: "Campus + clases 1, 6 y 12 en vivo",
-        payments: payments(ZOOM_CLASSES, [2195, 2195], [143, 143]),
+        payments: payments(ZOOM_CLASSES, [2420, 2420], [158, 158]),
       },
     ],
   },
   {
     id: "zoom",
     title: "Mentoría en vivo — Zoom",
-    summary: "Las 12 clases en vivo por Zoom, con práctica guiada y retroalimentación en cada sesión.",
+    summary:
+      "Las 12 clases en vivo por Zoom, con práctica guiada y retroalimentación en cada sesión.",
     minutes: 60,
     liveClasses: "12 clases en vivo",
     plans: [
@@ -63,13 +65,13 @@ export const COURSE_MODALITIES: CourseModality[] = [
         id: "personalized",
         title: "Personalizado",
         participants: "1 a 1",
-        payments: payments(ZOOM_CLASSES, [7450, 7450], [460, 460]),
+        payments: payments(ZOOM_CLASSES, [8200, 8200], [506, 506]),
       },
       {
         id: "group",
         title: "Semipersonalizado",
         participants: "4 a 10 participantes",
-        payments: payments(ZOOM_CLASSES, [2745, 2745], [179, 179]),
+        payments: payments(ZOOM_CLASSES, [3025, 3025], [197, 197]),
       },
     ],
   },
@@ -85,20 +87,22 @@ export const COURSE_MODALITIES: CourseModality[] = [
         id: "personalized",
         title: "Personalizado",
         participants: "1 a 1",
-        payments: payments(IN_PERSON_CLASSES, [7250, 7250, 7250], [457, 457, 457]),
+        payments: payments(IN_PERSON_CLASSES, [7990, 7990, 7990], [503, 503, 503]),
       },
       {
         id: "group",
         title: "Semipersonalizado",
         participants: "4 a 10 participantes",
-        payments: payments(IN_PERSON_CLASSES, [2490, 2500, 2500], [163, 163, 163]),
+        payments: payments(IN_PERSON_CLASSES, [2750, 2750, 2750], [180, 180, 180]),
       },
     ],
   },
 ];
 
 export function planTotal(plan: CoursePlan, currency: "mxn" | "usd") {
-  return Math.round(plan.payments.reduce((total, payment) => total + payment[currency], 0) * 100) / 100;
+  return (
+    Math.round(plan.payments.reduce((total, payment) => total + payment[currency], 0) * 100) / 100
+  );
 }
 
 export const AUTODIDACTA_PLAN = COURSE_MODALITIES[0].plans[0];
@@ -112,8 +116,18 @@ export const ZOOM_GROUP_COURSE_MXN = planTotal(ZOOM_GROUP_PLAN, "mxn");
  * para que el curso completo siempre sea la opción con mejor precio por clase.
  */
 export const CONTINUOUS_MODALITIES = [
-  { title: "Online en vivo — Zoom", type: "online", minutes: 60, mxn: { personalized: 5490, group: 1990 } },
-  { title: "Presencial · Guadalajara", type: "inPerson", minutes: 75, mxn: { personalized: 7990, group: 2790 } },
+  {
+    title: "Online en vivo — Zoom",
+    type: "online",
+    minutes: 60,
+    mxn: { personalized: 6090, group: 2190 },
+  },
+  {
+    title: "Presencial · Guadalajara",
+    type: "inPerson",
+    minutes: 75,
+    mxn: { personalized: 8790, group: 3090 },
+  },
 ] as const;
 
 export const FORMATS = [
@@ -128,7 +142,11 @@ const usdFormat = new Intl.NumberFormat("en-US", {
   maximumFractionDigits: 2,
 });
 
-/** $4,390 · US$142.50 (los dólares siempre con dos decimales). */
+/** Aviso de precios de lanzamiento, visible junto a cada tabla de precios. */
+export const LAUNCH_PRICE_NOTE =
+  "Precios de lanzamiento para las primeras generaciones de la academia. Subirán conforme crezca el programa; si te inscribes ahora, conservas tu precio durante todo tu curso o mensualidad activa.";
+
+/** $4,840 · US$158.00 (los dólares siempre con dos decimales). */
 export function paymentAmount(amount: number, currency: "mxn" | "usd") {
   return currency === "usd" ? `US$${usdFormat.format(amount)}` : `$${mxnFormat.format(amount)}`;
 }
