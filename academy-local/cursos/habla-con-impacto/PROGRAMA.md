@@ -27,7 +27,7 @@ Se agregarán más cursos con la misma arquitectura.
 
 Toda persona inscrita en **cualquier** curso tiene acceso a:
 
-1. **Introducción y fichas** (perfil, punto de partida, registro de muletillas, cómo usar el material,
+1. **Introducción y fichas** (perfil, autoevaluación inicial, registro de muletillas, cómo usar el material,
    recursos para captar la atención, etc.).
 2. **Anexos** (preguntas para practicar, juegos de agilidad mental, bitácora, fuentes y estadísticas).
 3. **Laboratorio de Oratoria** (videos).

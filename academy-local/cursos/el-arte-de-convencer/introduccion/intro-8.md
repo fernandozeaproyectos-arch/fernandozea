@@ -6,7 +6,7 @@ Al terminar el curso puedes recibir uno de dos documentos con folio único y có
 
 Lo recibes cuando cumples los cuatro requisitos:
 
-- Completaste tu ficha personal y tu punto de partida antes de la clase 2.
+- Completaste tu ficha personal y tu autoevaluación inicial antes de la clase 2.
 - Entregaste en el campus las 12 prácticas orales, una por clase.
 - Asististe a las sesiones en vivo de tu modalidad: en autodidacta, las clases 1, 6 y 12; en mentoría, al menos 10 de las 12.
 - Presentaste tu proyecto final en la clase 12 y obtuviste un promedio mínimo de 3.5 de 5 en la rúbrica, sin ningún criterio por debajo de 3.
