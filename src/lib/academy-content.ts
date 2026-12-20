@@ -109,9 +109,9 @@ export const INCLUDED: { title: string; detail: string; soon?: boolean }[] = [
       "Herramienta de práctica que analiza tu ritmo, tus pausas, tus muletillas, tu mensaje y tu estructura para que llegues mejor preparado a clase. Autodidacta: 8 análisis al mes; mentoría: 20.",
   },
   {
-    title: "Certificado con folio verificable",
+    title: "Diploma con folio y código QR",
     detail:
-      "Al cumplir los requisitos del curso recibes un certificado con folio que cualquier persona puede verificar en fernandozea.com/verificar.",
+      "Al acreditar el curso recibes un diploma con horas, fechas y competencias trabajadas, firmado por la dirección de la academia, con folio y código QR que cualquier persona puede verificar en fernandozea.com/verificar.",
   },
 ];
 

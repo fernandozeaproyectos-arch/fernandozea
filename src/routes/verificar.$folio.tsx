@@ -1,9 +1,20 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import type { ReactNode } from "react";
+import { useEffect, useState, type ReactNode } from "react";
 import { BadgeCheck, Printer, ShieldAlert } from "lucide-react";
 import fzLogo from "@/assets/fz-logo.png.asset.json";
 import { Button } from "@/components/ui/button";
-import { modalityLabel, verifyCertificate } from "@/lib/certificate-client";
+import {
+  calendarDate,
+  documentTitle,
+  modalityLabel,
+  verifyCertificate,
+  type OwnCertificate,
+} from "@/lib/certificate-client";
+import { siteUrl } from "@/lib/public-seo";
+import { qrMatrix, qrPath } from "@/lib/qr";
+
+// Transparent PNG of the director's signature; until it is uploaded the line stays blank to sign by hand.
+const signatureSrc = "/academia/firma-director.png";
 
 export const Route = createFileRoute("/verificar/$folio")({
   loader: async ({ params }) => {
@@ -79,15 +90,10 @@ function Verification() {
               className="flex items-center gap-2 rounded-xl border border-emerald-400/40 bg-emerald-400/10 p-4 text-sm print:hidden"
             >
               <BadgeCheck aria-hidden="true" className="size-5 shrink-0 text-emerald-300" />
-              Certificado válido emitido por la Academia Fernando Zea.
+              {documentTitle[certificate.document_type]} válido, emitido por la Academia Fernando
+              Zea.
             </p>
-            <CertificateSheet
-              name={certificate.full_name}
-              course={certificate.course_title}
-              modality={modalityLabel[certificate.modality]}
-              date={issuedOn(certificate.issued_at)}
-              folio={certificate.folio}
-            />
+            <CertificateSheet certificate={certificate} />
             <div className="flex flex-wrap gap-3 print:hidden">
               <Button onClick={() => window.print()}>
                 <Printer aria-hidden="true" /> Descargar en PDF o imprimir
@@ -123,77 +129,136 @@ function Notice({ title, children }: { title: string; children: ReactNode }) {
   );
 }
 
-export function CertificateSheet({
-  name,
-  course,
-  modality,
-  date,
-  folio,
-}: {
-  name: string;
-  course: string;
-  modality: string;
-  date: string;
-  folio: string;
-}) {
+export function CertificateSheet({ certificate }: { certificate: OwnCertificate }) {
   const gold = "#a8874f";
+  const verifyUrl = `${siteUrl}/verificar/${certificate.folio}`;
+  const qr = qrPath(qrMatrix(verifyUrl), 2);
+  const qrSize = qrMatrix(verifyUrl).length + 4;
+  const signature = useOptionalImage(signatureSrc);
+  const diploma = certificate.document_type === "diploma";
+  const period =
+    certificate.starts_on === certificate.ends_on
+      ? `el ${calendarDate(certificate.starts_on)}`
+      : `del ${calendarDate(certificate.starts_on)} al ${calendarDate(certificate.ends_on)}`;
   return (
     <article
-      aria-label={`Certificado de ${name}`}
+      aria-label={`${documentTitle[certificate.document_type]} de ${certificate.full_name}`}
       className="mx-auto aspect-[297/210] w-full overflow-hidden rounded-lg bg-[#fbf8f2] text-[#14213d] shadow-2xl [print-color-adjust:exact] print:h-[210mm] print:w-[297mm] print:rounded-none print:shadow-none"
       style={{ containerType: "inline-size" }}
     >
       <div
-        className="m-[2.2cqw] flex h-[calc(100%-4.4cqw)] flex-col items-center justify-between border-[0.35cqw] px-[6cqw] py-[3.5cqw] text-center"
+        className="m-[2.2cqw] flex h-[calc(100%-4.4cqw)] flex-col items-center justify-between border-[0.35cqw] px-[5cqw] py-[2.6cqw] text-center"
         style={{ borderColor: gold, outline: `0.12cqw solid ${gold}`, outlineOffset: "-1.1cqw" }}
       >
-        <div className="flex flex-col items-center gap-[0.8cqw]">
+        <div className="flex flex-col items-center gap-[0.6cqw]">
           {/* The site logo is white; the certificate is printed on a light sheet. */}
           <img
             src={fzLogo.url}
             alt=""
             width={962}
             height={900}
-            className="h-[7cqw] w-auto opacity-90 [filter:brightness(0)]"
+            className="h-[5.2cqw] w-auto opacity-90 [filter:brightness(0)]"
           />
           <p
-            className="font-display text-[1.6cqw] uppercase tracking-[0.35em]"
+            className="font-display text-[1.4cqw] uppercase tracking-[0.35em]"
             style={{ color: gold }}
           >
             Academia Fernando Zea
           </p>
         </div>
-        <div className="space-y-[1.2cqw]">
-          <h1 className="font-display text-[4.6cqw] font-bold uppercase tracking-[0.12em]">
-            Certificado
+        <div className="space-y-[0.8cqw]">
+          <h1 className="font-display text-[3.6cqw] font-bold uppercase leading-none tracking-[0.1em]">
+            {documentTitle[certificate.document_type]}
           </h1>
-          <p className="text-[1.7cqw]">Se otorga a</p>
+          <p className="text-[1.5cqw]">Se otorga a</p>
           <p
-            className="border-b pb-[0.6cqw] font-display text-[4.2cqw] font-semibold leading-tight"
+            className="border-b pb-[0.4cqw] font-display text-[3.6cqw] font-semibold leading-tight"
             style={{ borderColor: gold }}
           >
-            {name}
+            {certificate.full_name}
           </p>
-          <p className="text-[1.7cqw]">por haber concluido satisfactoriamente el curso</p>
-          <p className="font-display text-[2.8cqw] font-semibold">{course}</p>
-          <p className="text-[1.6cqw]">{modality} · Método Fernando Zea</p>
+          <p className="text-[1.5cqw]">
+            {diploma
+              ? "por haber acreditado satisfactoriamente el curso"
+              : "por su participación en el curso"}
+          </p>
+          <p className="font-display text-[2.5cqw] font-semibold leading-tight">
+            {certificate.course_title}
+          </p>
+          <p className="text-[1.35cqw]">
+            {modalityLabel[certificate.modality]} · {certificate.hours} horas · {period}
+          </p>
         </div>
-        <div className="grid w-full grid-cols-3 items-end gap-[2cqw] text-[1.25cqw]">
-          <p className="text-left">
+        <div className="w-full space-y-[0.5cqw]">
+          <p
+            className="text-[1.15cqw] font-semibold uppercase tracking-[0.2em]"
+            style={{ color: gold }}
+          >
+            Competencias trabajadas
+          </p>
+          <ul className="flex flex-wrap justify-center gap-x-[1.6cqw] gap-y-[0.3cqw] text-[1.25cqw]">
+            {certificate.competencies.map((competency) => (
+              <li key={competency} className="flex items-center gap-[0.6cqw]">
+                <span aria-hidden="true" style={{ color: gold }}>
+                  ◆
+                </span>
+                {competency}
+              </li>
+            ))}
+          </ul>
+        </div>
+        <div className="grid w-full grid-cols-[1fr_1.3fr_1fr] items-end gap-[2cqw] text-[1.1cqw]">
+          <div className="flex items-end gap-[1cqw] text-left">
+            <svg
+              viewBox={`0 0 ${qrSize} ${qrSize}`}
+              role="img"
+              aria-label={`Código QR para verificar el folio ${certificate.folio}`}
+              className="size-[8.5cqw] shrink-0 bg-white"
+              shapeRendering="crispEdges"
+            >
+              <path d={qr} fill="#14213d" />
+            </svg>
+            <p className="leading-snug">
+              Folio
+              <br />
+              <strong className="font-mono text-[1.2cqw]">{certificate.folio}</strong>
+              <br />
+              Verifica en fernandozea.com/verificar
+            </p>
+          </div>
+          <div className="flex flex-col items-center">
+            <div className="flex h-[5.5cqw] items-end justify-center">
+              {signature && (
+                <img src={signatureSrc} alt="Firma" className="max-h-full w-auto object-contain" />
+              )}
+            </div>
+            <div className="w-full border-t pt-[0.4cqw]" style={{ borderColor: "#14213d" }}>
+              <p className="font-semibold">Director de la Academia Fernando Zea</p>
+              <p>Instructor del Método Fernando Zea</p>
+            </div>
+          </div>
+          <p className="text-right leading-snug">
             Emitido el
             <br />
-            {date}
-          </p>
-          <p className="font-display text-[1.5cqw] italic" style={{ color: gold }}>
-            Pensar. Cuestionar. Comunicar.
-          </p>
-          <p className="text-right">
-            Folio <strong className="font-mono">{folio}</strong>
+            {issuedOn(certificate.issued_at)}
             <br />
-            Verifica en fernandozea.com/verificar
+            <span className="font-display italic" style={{ color: gold }}>
+              Pensar. Cuestionar. Comunicar.
+            </span>
           </p>
         </div>
       </div>
     </article>
   );
+}
+
+/** Shows the signature only once the file exists, so a missing upload never prints a broken image. */
+function useOptionalImage(src: string) {
+  const [available, setAvailable] = useState(false);
+  useEffect(() => {
+    const image = new Image();
+    image.onload = () => setAvailable(true);
+    image.src = src;
+  }, [src]);
+  return available;
 }

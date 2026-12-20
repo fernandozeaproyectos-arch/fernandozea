@@ -4,14 +4,22 @@ import { useEffect, useState } from "react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
+import { Textarea } from "@/components/ui/textarea";
 import { coachModalities, type CoachModality } from "@/lib/campus-coach";
 import {
   certificateRequest,
+  defaultCompetencies,
+  documentTitle,
   modalityLabel,
+  type DocumentType,
   type CertificateAction,
   type OwnCertificate,
   type StudentExtras,
 } from "@/lib/certificate-client";
+
+function localDate(value: Date) {
+  return value.toLocaleDateString("en-CA", { timeZone: "America/Mexico_City" });
+}
 
 function issued(value: string) {
   return new Date(value).toLocaleDateString("es-MX", {
@@ -41,12 +49,12 @@ export function StudentCertificates() {
       className="mx-auto max-w-6xl space-y-3 px-4 py-5 sm:px-8"
     >
       <h2 id="student-certificates" className="flex items-center gap-2 font-display text-xl">
-        <Award aria-hidden="true" className="size-5 text-gold" /> Mis certificados
+        <Award aria-hidden="true" className="size-5 text-gold" /> Mis diplomas y constancias
       </h2>
       {!certificates && <p role="status">Cargando…</p>}
       {certificates?.length === 0 && (
         <p className="text-sm text-muted-foreground">
-          Cuando cumplas los requisitos del curso, tu certificado con folio aparecerá aquí.
+          Cuando la Academia emita tu diploma o constancia con folio, aparecerá aquí.
         </p>
       )}
       {certificates?.map((certificate) => (
@@ -55,7 +63,9 @@ export function StudentCertificates() {
           className="flex flex-wrap items-center justify-between gap-3 rounded-xl border border-border bg-card p-4"
         >
           <div>
-            <p className="font-medium">{certificate.course_title}</p>
+            <p className="font-medium">
+              {documentTitle[certificate.document_type]} · {certificate.course_title}
+            </p>
             <p className="text-sm text-muted-foreground">
               {modalityLabel[certificate.modality]} · {issued(certificate.issued_at)} · Folio{" "}
               {certificate.folio}
@@ -75,7 +85,13 @@ export function StudentCertificates() {
 /** Admin: modality (sets the Coach allowance) and certificate issuance for one student. */
 export function StudentRecord({ student, name }: { student: string; name: string }) {
   const [extras, setExtras] = useState<StudentExtras>();
+  const today = localDate(new Date());
   const [course, setCourse] = useState("");
+  const [kind, setKind] = useState<DocumentType>("diploma");
+  const [hours, setHours] = useState("");
+  const [startsOn, setStartsOn] = useState("");
+  const [endsOn, setEndsOn] = useState(today);
+  const [competencies, setCompetencies] = useState(defaultCompetencies.join("\n"));
   const [confirmed, setConfirmed] = useState(false);
   const [busy, setBusy] = useState(false);
   const [notice, setNotice] = useState("");
@@ -89,6 +105,7 @@ export function StudentRecord({ student, name }: { student: string; name: string
         if (!active) return;
         setExtras(data);
         setCourse((current) => current || data.program_title || "");
+        setStartsOn((current) => current || data.enrolled_on || "");
       })
       .catch(
         (reason: unknown) => active && setError(reason instanceof Error ? reason.message : "Error"),
@@ -114,7 +131,24 @@ export function StudentRecord({ student, name }: { student: string; name: string
     }
   }
 
-  const active = extras?.certificates.filter(({ revoked_at }) => !revoked_at) ?? [];
+  const skills = competencies
+    .split("\n")
+    .map((line) => line.trim())
+    .filter(Boolean);
+  const hoursValue = Number(hours);
+  const ready =
+    confirmed &&
+    !!course.trim() &&
+    Number.isInteger(hoursValue) &&
+    hoursValue >= 1 &&
+    hoursValue <= 500 &&
+    !!startsOn &&
+    !!endsOn &&
+    startsOn <= endsOn &&
+    endsOn <= today &&
+    skills.length >= 1 &&
+    skills.length <= 8 &&
+    skills.every((skill) => skill.length <= 80);
   return (
     <div className="w-full space-y-5 border-t border-border pt-4">
       {!extras && !error && <p role="status">Cargando…</p>}
@@ -160,8 +194,9 @@ export function StudentRecord({ student, name }: { student: string; name: string
                 className="flex flex-wrap items-center justify-between gap-3 rounded-lg border border-border p-3 text-sm"
               >
                 <p>
-                  <strong>{certificate.folio}</strong> · {certificate.course_title} ·{" "}
-                  {modalityLabel[certificate.modality]} · {issued(certificate.issued_at)}
+                  <strong>{certificate.folio}</strong> · {documentTitle[certificate.document_type]}{" "}
+                  · {certificate.course_title} · {modalityLabel[certificate.modality]} ·{" "}
+                  {issued(certificate.issued_at)}
                   {certificate.revoked_at && " · Revocado"}
                 </p>
                 <div className="flex flex-wrap gap-2">
@@ -199,24 +234,98 @@ export function StudentRecord({ student, name }: { student: string; name: string
             ))}
             {extras.modality && (
               <form
-                className="space-y-3 rounded-lg border border-border p-3"
+                className="space-y-4 rounded-lg border border-border p-3"
                 onSubmit={(event) => {
                   event.preventDefault();
-                  if (confirmed && course.trim())
+                  if (ready)
                     void run(
-                      { action: "issue", student, course: course.trim() },
-                      "Certificado emitido.",
+                      {
+                        action: "issue",
+                        student,
+                        course: course.trim(),
+                        kind,
+                        hours: Number(hours),
+                        startsOn,
+                        endsOn,
+                        competencies: skills,
+                      },
+                      `${documentTitle[kind]} emitido.`,
                     );
                 }}
               >
-                <div className="space-y-2">
-                  <Label htmlFor={`course-${student}`}>Curso que aparecerá en el certificado</Label>
-                  <Input
-                    id={`course-${student}`}
-                    value={course}
-                    maxLength={200}
-                    onChange={(event) => setCourse(event.currentTarget.value)}
-                  />
+                <fieldset className="space-y-2">
+                  <legend className="text-sm font-medium">Documento</legend>
+                  <div className="flex flex-wrap gap-4 text-sm">
+                    {(Object.keys(documentTitle) as DocumentType[]).map((value) => (
+                      <label key={value} className="flex items-center gap-2">
+                        <input
+                          type="radio"
+                          name={`kind-${student}`}
+                          checked={kind === value}
+                          onChange={() => setKind(value)}
+                        />
+                        {documentTitle[value]}
+                      </label>
+                    ))}
+                  </div>
+                </fieldset>
+                <div className="grid gap-3 sm:grid-cols-2">
+                  <div className="space-y-2 sm:col-span-2">
+                    <Label htmlFor={`course-${student}`}>Curso</Label>
+                    <Input
+                      id={`course-${student}`}
+                      value={course}
+                      maxLength={200}
+                      onChange={(event) => setCourse(event.currentTarget.value)}
+                    />
+                  </div>
+                  <div className="space-y-2">
+                    <Label htmlFor={`hours-${student}`}>Horas totales</Label>
+                    <Input
+                      id={`hours-${student}`}
+                      type="number"
+                      inputMode="numeric"
+                      min={1}
+                      max={500}
+                      placeholder="Ejemplo: 24"
+                      value={hours}
+                      onChange={(event) => setHours(event.currentTarget.value)}
+                    />
+                  </div>
+                  <div className="grid grid-cols-2 gap-3">
+                    <div className="space-y-2">
+                      <Label htmlFor={`start-${student}`}>Inicio</Label>
+                      <Input
+                        id={`start-${student}`}
+                        type="date"
+                        value={startsOn}
+                        max={endsOn || today}
+                        onChange={(event) => setStartsOn(event.currentTarget.value)}
+                      />
+                    </div>
+                    <div className="space-y-2">
+                      <Label htmlFor={`end-${student}`}>Término</Label>
+                      <Input
+                        id={`end-${student}`}
+                        type="date"
+                        value={endsOn}
+                        min={startsOn}
+                        max={today}
+                        onChange={(event) => setEndsOn(event.currentTarget.value)}
+                      />
+                    </div>
+                  </div>
+                  <div className="space-y-2 sm:col-span-2">
+                    <Label htmlFor={`skills-${student}`}>
+                      Competencias trabajadas (una por renglón, máximo 8)
+                    </Label>
+                    <Textarea
+                      id={`skills-${student}`}
+                      rows={6}
+                      value={competencies}
+                      onChange={(event) => setCompetencies(event.currentTarget.value)}
+                    />
+                  </div>
                 </div>
                 <label className="flex items-start gap-2 text-sm">
                   <input
@@ -226,14 +335,20 @@ export function StudentRecord({ student, name }: { student: string; name: string
                     className="mt-1"
                   />
                   <span>
-                    Confirmo que {name} cumplió los requisitos: 12 clases, quizzes con promedio de
-                    80 % o más, retos y proyecto final entregados y la asistencia de su modalidad.
+                    {kind === "diploma"
+                      ? `Confirmo que ${name} cumplió los requisitos: 12 clases, quizzes con promedio de 80 % o más, retos y proyecto final entregados y la asistencia de su modalidad.`
+                      : `Confirmo que ${name} participó en el curso en las fechas indicadas.`}{" "}
                     Se emitirá con su nombre actual de la ficha y la modalidad{" "}
                     {coachModalities[extras.modality].toLowerCase()}.
                   </span>
                 </label>
-                <Button type="submit" disabled={busy || !confirmed || !course.trim()}>
-                  {active.length ? "Emitir otro certificado" : "Emitir certificado"}
+                {skills.length > 8 && (
+                  <p role="alert" className="text-sm">
+                    Deja como máximo 8 competencias.
+                  </p>
+                )}
+                <Button type="submit" disabled={busy || !ready}>
+                  Emitir {documentTitle[kind].toLowerCase()}
                 </Button>
               </form>
             )}

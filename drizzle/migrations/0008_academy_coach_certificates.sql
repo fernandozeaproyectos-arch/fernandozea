@@ -24,9 +24,15 @@ CREATE TABLE public.academy_certificates (
   full_name text NOT NULL CHECK (length(btrim(full_name)) BETWEEN 1 AND 200),
   course_title text NOT NULL CHECK (length(btrim(course_title)) BETWEEN 1 AND 200),
   modality text NOT NULL CHECK (modality IN ('autodidacta', 'mentoria')),
+  document_type text NOT NULL CHECK (document_type IN ('diploma', 'constancia')),
+  hours smallint NOT NULL CHECK (hours BETWEEN 1 AND 500),
+  starts_on date NOT NULL,
+  ends_on date NOT NULL,
+  competencies text[] NOT NULL CHECK (cardinality(competencies) BETWEEN 1 AND 8 AND array_position(competencies, NULL) IS NULL),
   issued_at timestamptz NOT NULL DEFAULT now(),
   issued_by uuid NOT NULL,
-  revoked_at timestamptz
+  revoked_at timestamptz,
+  CHECK (ends_on >= starts_on)
 );
 CREATE UNIQUE INDEX academy_certificates_active ON public.academy_certificates (program_id, student_id, lower(course_title))
   WHERE revoked_at IS NULL;
@@ -111,10 +117,12 @@ BEGIN
   RETURN jsonb_build_object(
     'modality', (SELECT e.modality FROM public.academy_enrollments e WHERE e.program_id = target_program AND e.student_id = target_user),
     'program_title', (SELECT p.title FROM public.academy_programs p WHERE p.id = target_program),
+    'enrolled_on', (SELECT (e.starts_at AT TIME ZONE 'America/Mexico_City')::date FROM public.academy_enrollments e
+      WHERE e.program_id = target_program AND e.student_id = target_user),
     'coach_used', (SELECT count(*) FROM public.academy_coach_reports r WHERE r.program_id = target_program
       AND r.student_id = target_user AND r.completed_at IS NOT NULL AND r.created_at >= month_start),
     'certificates', COALESCE((SELECT jsonb_agg(jsonb_build_object('folio', c.folio, 'course_title', c.course_title,
-        'modality', c.modality, 'issued_at', c.issued_at, 'revoked_at', c.revoked_at) ORDER BY c.issued_at DESC)
+        'modality', c.modality, 'document_type', c.document_type, 'issued_at', c.issued_at, 'revoked_at', c.revoked_at) ORDER BY c.issued_at DESC)
       FROM public.academy_certificates c WHERE c.program_id = target_program AND c.student_id = target_user), '[]'::jsonb)
   );
 END;
@@ -133,7 +141,8 @@ BEGIN
 END;
 $$;
 
-CREATE FUNCTION public.academy_admin_issue_certificate(target_program uuid, target_user uuid, course text)
+CREATE FUNCTION public.academy_admin_issue_certificate(target_program uuid, target_user uuid, course text,
+  kind text, total_hours integer, start_date date, end_date date, skills text[])
 RETURNS text LANGUAGE plpgsql SECURITY DEFINER SET search_path = '' AS $$
 DECLARE
   alphabet constant text := '23456789ABCDEFGHJKLMNPQRSTUVWXYZ';
@@ -144,6 +153,13 @@ BEGIN
   IF NOT public.academy_is_admin() THEN RAISE EXCEPTION 'Administrator required' USING ERRCODE = '42501'; END IF;
   IF course IS NULL OR length(btrim(course)) NOT BETWEEN 1 AND 200 THEN
     RAISE EXCEPTION 'Invalid course' USING ERRCODE = '22023';
+  END IF;
+  IF kind IS NULL OR kind NOT IN ('diploma', 'constancia') OR total_hours IS NULL OR total_hours NOT BETWEEN 1 AND 500
+    OR start_date IS NULL OR end_date IS NULL OR end_date < start_date
+    OR end_date > (now() AT TIME ZONE 'America/Mexico_City')::date
+    OR skills IS NULL OR cardinality(skills) NOT BETWEEN 1 AND 8
+    OR EXISTS (SELECT 1 FROM unnest(skills) s WHERE s IS NULL OR length(btrim(s)) NOT BETWEEN 1 AND 80) THEN
+    RAISE EXCEPTION 'Invalid certificate data' USING ERRCODE = '22023';
   END IF;
   SELECT e.modality, p.full_name INTO enrollment
   FROM public.academy_enrollments e JOIN public.academy_profiles p ON p.user_id = e.student_id
@@ -157,8 +173,10 @@ BEGIN
     END LOOP;
     EXIT WHEN NOT EXISTS (SELECT 1 FROM public.academy_certificates c WHERE c.folio = candidate);
   END LOOP;
-  INSERT INTO public.academy_certificates (folio, program_id, student_id, full_name, course_title, modality, issued_by)
-  VALUES (candidate, target_program, target_user, btrim(enrollment.full_name), btrim(course), enrollment.modality, auth.uid());
+  INSERT INTO public.academy_certificates (folio, program_id, student_id, full_name, course_title, modality,
+    document_type, hours, starts_on, ends_on, competencies, issued_by)
+  VALUES (candidate, target_program, target_user, btrim(enrollment.full_name), btrim(course), enrollment.modality,
+    kind, total_hours, start_date, end_date, ARRAY(SELECT btrim(s) FROM unnest(skills) s), auth.uid());
   RETURN candidate;
 END;
 $$;
@@ -173,18 +191,22 @@ END;
 $$;
 
 CREATE FUNCTION public.academy_my_certificates(target_program uuid)
-RETURNS TABLE (folio text, full_name text, course_title text, modality text, issued_at timestamptz)
+RETURNS TABLE (folio text, full_name text, course_title text, modality text, document_type text,
+  hours smallint, starts_on date, ends_on date, competencies text[], issued_at timestamptz)
 LANGUAGE sql STABLE SECURITY DEFINER SET search_path = '' AS $$
-  SELECT c.folio, c.full_name, c.course_title, c.modality, c.issued_at FROM public.academy_certificates c
+  SELECT c.folio, c.full_name, c.course_title, c.modality, c.document_type, c.hours, c.starts_on, c.ends_on,
+    c.competencies, c.issued_at FROM public.academy_certificates c
   WHERE c.program_id = target_program AND c.student_id = auth.uid() AND c.revoked_at IS NULL
   ORDER BY c.issued_at DESC
 $$;
 
 -- Public verification answers only for an exact folio, so certificates cannot be listed.
 CREATE FUNCTION public.academy_verify_certificate(target_folio text)
-RETURNS TABLE (folio text, full_name text, course_title text, modality text, issued_at timestamptz, revoked boolean)
+RETURNS TABLE (folio text, full_name text, course_title text, modality text, document_type text,
+  hours smallint, starts_on date, ends_on date, competencies text[], issued_at timestamptz, revoked boolean)
 LANGUAGE sql STABLE SECURITY DEFINER SET search_path = '' AS $$
-  SELECT c.folio, c.full_name, c.course_title, c.modality, c.issued_at, c.revoked_at IS NOT NULL
+  SELECT c.folio, c.full_name, c.course_title, c.modality, c.document_type, c.hours, c.starts_on, c.ends_on,
+    c.competencies, c.issued_at, c.revoked_at IS NOT NULL
   FROM public.academy_certificates c
   WHERE c.folio = upper(btrim(target_folio))
 $$;
@@ -192,12 +214,12 @@ $$;
 REVOKE ALL ON FUNCTION public.academy_coach_status(uuid), public.academy_coach_reserve(uuid, smallint, text),
   public.academy_coach_complete(uuid, jsonb), public.academy_coach_release(uuid), public.academy_coach_history(uuid),
   public.academy_admin_student_extras(uuid, uuid), public.academy_admin_set_modality(uuid, uuid, text),
-  public.academy_admin_issue_certificate(uuid, uuid, text), public.academy_admin_revoke_certificate(text),
+  public.academy_admin_issue_certificate(uuid, uuid, text, text, integer, date, date, text[]), public.academy_admin_revoke_certificate(text),
   public.academy_my_certificates(uuid), public.academy_verify_certificate(text) FROM PUBLIC, anon;
 GRANT EXECUTE ON FUNCTION public.academy_coach_status(uuid), public.academy_coach_reserve(uuid, smallint, text),
   public.academy_coach_complete(uuid, jsonb), public.academy_coach_release(uuid), public.academy_coach_history(uuid),
   public.academy_admin_student_extras(uuid, uuid), public.academy_admin_set_modality(uuid, uuid, text),
-  public.academy_admin_issue_certificate(uuid, uuid, text), public.academy_admin_revoke_certificate(text),
+  public.academy_admin_issue_certificate(uuid, uuid, text, text, integer, date, date, text[]), public.academy_admin_revoke_certificate(text),
   public.academy_my_certificates(uuid) TO authenticated;
 GRANT EXECUTE ON FUNCTION public.academy_verify_certificate(text) TO anon, authenticated;
 

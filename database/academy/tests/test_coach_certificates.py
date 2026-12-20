@@ -153,14 +153,21 @@ GRANT EXECUTE ON FUNCTION auth.uid() TO anon, authenticated, service_role;
 
     def test_certificates_admin_only_and_publicly_verifiable(self):
         program, student = uid(PROGRAM), uid(MENTORED)
-        issue = f"SELECT public.academy_admin_issue_certificate('{program}','{student}','Habla con Impacto');"
+        issue = (f"SELECT public.academy_admin_issue_certificate('{program}','{student}','Habla con Impacto',"
+                 f"'diploma', 24, current_date - 90, current_date, ARRAY['Estructura del discurso',' Voz ']);")
+        invalid = [issue.replace("'diploma'", "'titulo'"), issue.replace(" 24,", " 0,"),
+                   issue.replace("current_date - 90, current_date", "current_date, current_date - 1"),
+                   issue.replace("current_date - 90, current_date", "current_date, current_date + 1"),
+                   issue.replace("ARRAY['Estructura del discurso',' Voz ']", "ARRAY[]::text[]")]
+        for query in invalid:
+            self.assertIn("22023", self.attempt(query, ADMIN)[1], query)
         self.assertFalse(self.attempt(issue, MENTORED)[0])
         ok, folio = self.attempt(issue, ADMIN, commit=True)
         self.assertTrue(ok, folio)
         self.assertRegex(folio, r"^FZ-\d{4}-[2-9A-HJ-NP-Z]{6}$")
         self.assertIn("23505", self.attempt(issue, ADMIN)[1])  # one active certificate per course
-        verify = f"SELECT full_name || '|' || modality || '|' || revoked FROM public.academy_verify_certificate('{folio.lower()}');"
-        self.assertEqual(self.attempt(verify, None, role="anon"), (True, "Persona 2|mentoria|false"))
+        verify = f"SELECT full_name || '|' || modality || '|' || revoked || '|' || hours || '|' || array_to_string(competencies, ',') FROM public.academy_verify_certificate('{folio.lower()}');"
+        self.assertEqual(self.attempt(verify, None, role="anon"), (True, "Persona 2|mentoria|false|24|Estructura del discurso,Voz"))
         self.assertEqual(self.attempt("SELECT count(*) FROM public.academy_verify_certificate('FZ-2026-AAAAAA');",
                                       None, role="anon")[1], "0")
         self.assertFalse(self.attempt("SELECT count(*) FROM public.academy_certificates;", None, role="anon")[0])
@@ -168,7 +175,7 @@ GRANT EXECUTE ON FUNCTION auth.uid() TO anon, authenticated, service_role;
         self.assertEqual(self.attempt(f"SELECT count(*) FROM public.academy_my_certificates('{program}');", SELF_PACED)[1], "0")
         self.assertFalse(self.attempt(f"SELECT public.academy_admin_revoke_certificate('{folio}');", MENTORED)[0])
         self.assertTrue(self.attempt(f"SELECT public.academy_admin_revoke_certificate('{folio}');", ADMIN, commit=True)[0])
-        self.assertEqual(self.attempt(verify, None, role="anon")[1], "Persona 2|mentoria|true")
+        self.assertEqual(self.attempt(verify, None, role="anon")[1], "Persona 2|mentoria|true|24|Estructura del discurso,Voz")
         self.assertEqual(self.attempt(f"SELECT count(*) FROM public.academy_my_certificates('{program}');", MENTORED)[1], "0")
         ok, extras = self.attempt(f"SELECT public.academy_admin_student_extras('{program}','{student}')->>'modality';", ADMIN)
         self.assertEqual((ok, extras), (True, "mentoria"))

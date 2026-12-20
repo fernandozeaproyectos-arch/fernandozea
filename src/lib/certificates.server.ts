@@ -13,6 +13,11 @@ export const certificateAction = z.discriminatedUnion("action", [
     action: z.literal("issue"),
     student: z.string().uuid(),
     course: z.string().trim().min(1).max(200),
+    kind: z.enum(["diploma", "constancia"]),
+    hours: z.number().int().min(1).max(500),
+    startsOn: z.string().regex(/^\d{4}-\d{2}-\d{2}$/),
+    endsOn: z.string().regex(/^\d{4}-\d{2}-\d{2}$/),
+    competencies: z.array(z.string().trim().min(1).max(80)).min(1).max(8),
   }),
   z.object({
     action: z.literal("revoke"),
@@ -56,6 +61,11 @@ export async function handleCertificates(
       target_program,
       target_user: payload.student,
       course: payload.course,
+      kind: payload.kind,
+      total_hours: payload.hours,
+      start_date: payload.startsOn,
+      end_date: payload.endsOn,
+      skills: payload.competencies,
     });
     return result.ok ? reply(200, { folio: await result.json() }) : rpcError(result, reply);
   }

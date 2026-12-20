@@ -1,22 +1,31 @@
 import { supabase } from "@/integrations/supabase/client";
 import type { CoachModality } from "./campus-coach";
 
+export type DocumentType = "diploma" | "constancia";
+
 export type OwnCertificate = {
   folio: string;
   full_name: string;
   course_title: string;
   modality: CoachModality;
+  document_type: DocumentType;
+  hours: number;
+  starts_on: string;
+  ends_on: string;
+  competencies: string[];
   issued_at: string;
 };
 
 export type StudentExtras = {
   modality: CoachModality | null;
   program_title: string | null;
+  enrolled_on: string | null;
   coach_used: number;
   certificates: {
     folio: string;
     course_title: string;
     modality: CoachModality;
+    document_type: DocumentType;
     issued_at: string;
     revoked_at: string | null;
   }[];
@@ -24,7 +33,16 @@ export type StudentExtras = {
 
 export type CertificateAction =
   | { action: "modality"; student: string; modality: CoachModality }
-  | { action: "issue"; student: string; course: string }
+  | {
+      action: "issue";
+      student: string;
+      course: string;
+      kind: DocumentType;
+      hours: number;
+      startsOn: string;
+      endsOn: string;
+      competencies: string[];
+    }
   | { action: "revoke"; folio: string };
 
 export type VerifiedCertificate = OwnCertificate & { revoked: boolean };
@@ -33,6 +51,31 @@ export const modalityLabel: Record<CoachModality, string> = {
   autodidacta: "Modalidad autodidacta",
   mentoria: "Modalidad mentoría en vivo",
 };
+
+export const documentTitle: Record<DocumentType, string> = {
+  diploma: "Diploma",
+  constancia: "Constancia de participación",
+};
+
+export const defaultCompetencies = [
+  "Estructura del discurso",
+  "Manejo de nervios y miedo escénico",
+  "Voz, dicción y pausas",
+  "Lenguaje corporal",
+  "Mensaje claro y pensamiento crítico",
+  "Persuasión e historias que conectan",
+];
+
+/** Dates are stored as calendar days; format them without shifting time zones. */
+export function calendarDate(value: string) {
+  const [year, month, day] = value.slice(0, 10).split("-").map(Number);
+  return new Date(Date.UTC(year, month - 1, day)).toLocaleDateString("es-MX", {
+    day: "numeric",
+    month: "long",
+    year: "numeric",
+    timeZone: "UTC",
+  });
+}
 
 export const folioPattern = /^FZ-\d{4}-[2-9A-HJ-NP-Z]{6}$/;
 
