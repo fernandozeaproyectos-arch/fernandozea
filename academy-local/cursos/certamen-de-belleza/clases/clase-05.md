@@ -126,7 +126,7 @@ R: c · La evidencia muestra que lo concreto conecta y que el dato verificado da
 
 **Fuentes citadas en esta clase**
 
-- Minto, B. (1987). *The Minto pyramid principle: Logic in writing, thinking and problem solving*. Minto International.
+- Minto, B. (1987). *The pyramid principle: Logic in writing and thinking* (ed. rev.). Minto International.
 - Murdock, B. B. (1962). The serial position effect of free recall. *Journal of Experimental Psychology, 64*(5), 482–488.
 - Small, D. A., Loewenstein, G. y Slovic, P. (2007). Sympathy and callousness: The impact of deliberative thought on donations to identifiable and statistical victims. *Organizational Behavior and Human Decision Processes, 102*(2), 143–153.
 

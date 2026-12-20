@@ -121,11 +121,11 @@ R: a · Es un apoyo opcional; la articulación se entrena con calentamiento, pr�
 
 - Goldman-Eisler, F. (1968). *Psycholinguistics: Experiments in spontaneous speech*. Academic Press.
 - Klofstad, C. A., Anderson, R. C. y Peters, S. (2012). Sounds like a winner: Voice pitch influences perception of leadership capacity in both men and women. *Proceedings of the Royal Society B, 279*(1738), 2698–2704.
-- Zaccaro, A. y colaboradores (2018). How breath-control can change your life: A systematic review on psycho-physiological correlates of slow breathing. *Frontiers in Human Neuroscience, 12*, 353.
+- Zaccaro, A., Piarulli, A., Laurino, M., Garbella, E., Menicucci, D., Neri, B. y Gemignani, A. (2018). How breath-control can change your life: A systematic review on psycho-physiological correlates of slow breathing. *Frontiers in Human Neuroscience, 12*, 353.
 
 **Para leer más**
 
-- Treasure, J. (2017). *How to be heard: Secrets for powerful speaking and listening*. Mango. Sobre la voz y la escucha en la comunicación diaria.
+- Treasure, J. (2017). *How to be heard: Secrets for powerful speaking and listening*. Mango Media. Sobre la voz y la escucha en la comunicación diaria.
 
 ## Para la sesión en vivo
 

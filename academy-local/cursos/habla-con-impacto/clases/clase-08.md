@@ -139,7 +139,7 @@ R: b · Las pausas son parte normal de la planeación del habla; usarlas con int
 
 **Para leer más**
 
-- Treasure, J. (2017). *How to be heard: Secrets for powerful speaking and listening*. Mango. Herramientas prácticas para la voz y la escucha.
+- Treasure, J. (2017). *How to be heard: Secrets for powerful speaking and listening*. Mango Media. Herramientas prácticas para la voz y la escucha.
 
 ## Para la sesión en vivo
 
