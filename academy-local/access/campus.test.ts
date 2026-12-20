@@ -990,6 +990,9 @@ test("the pageant program serves its rewritten classes and keeps earlier class e
     "anexo-c",
     "anexo-d",
     "anexo-e",
+    "anexo-f",
+    "anexo-g",
+    "anexo-h",
   ]);
   expect(annexes[1].title).toBe("ANEXO B · Gimnasio de agilidad mental");
   expect(annexes.every(({ editUnit }: { editUnit?: string }) => !editUnit)).toBe(true);

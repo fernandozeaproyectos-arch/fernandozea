@@ -77,6 +77,16 @@ Material: giro
 
 Tiempo: 60 segundos
 
+## Juego · Una frase, seis intenciones
+
+Di la misma frase seis veces, cada una con una intención distinta. Escucha cómo cambia el significado solo con tu voz: el volumen, la velocidad, las pausas y la palabra que resaltas.
+
+Material: lista Frases para entonar
+
+Tiempo: 10, 10, 10, 10, 10 y 10 segundos
+
+Partes: Con cariño | Con enojo contenido | Con duda | Con firmeza amable | Con sorpresa | Con calma
+
 ## Banco · Palabras
 
 Fácil: alegría, enojo, miedo, tristeza, sorpresa, cansancio, gratitud, calma, prisa, confianza, cariño, nervios, orgullo, aburrimiento, tranquilidad
@@ -167,3 +177,14 @@ Avanzado: ambivalencia, resentimiento, indignación, nostalgia, vulnerabilidad, 
 - Organizar un viaje en grupo
 - Dar malas noticias a un cliente
 - Pedir perdón a una amistad
+
+## Banco · Frases para entonar
+
+- Ya llegaron los resultados.
+- Mañana empezamos de nuevo.
+- Nadie me lo había dicho.
+- Esto es lo que vamos a hacer.
+- Lo logramos.
+- Tenemos que hablar.
+- Así fue como pasó.
+- Es la última oportunidad.

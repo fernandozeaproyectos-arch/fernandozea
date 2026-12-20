@@ -5,7 +5,8 @@ import type { CourseUnit } from "./types";
  * "## Título") and the campus turns it into an interactive tool. The content stays editable in
  * the course files; this module only reads it.
  */
-export type AnnexToolKind = "ruleta" | "gimnasio" | "bitacora" | "datos" | "frases";
+export type AnnexToolKind =
+  "ruleta" | "gimnasio" | "bitacora" | "datos" | "frases" | "historias" | "planificador";
 
 const toolByAnnex: Record<string, AnnexToolKind> = {
   "anexo-a": "ruleta",
@@ -13,6 +14,8 @@ const toolByAnnex: Record<string, AnnexToolKind> = {
   "anexo-c": "bitacora",
   "anexo-d": "datos",
   "anexo-e": "frases",
+  "anexo-f": "historias",
+  "anexo-g": "planificador",
 };
 
 export type AnnexSection = { title: string; paragraphs: string[]; prompts: string[] };
@@ -29,6 +32,8 @@ export function annexToolKind(unit: CourseUnit | undefined): AnnexToolKind | und
     bitacora: trainingLog(parts).routine.length > 0,
     datos: parts.some(({ title }) => /cinco recursos/i.test(title)),
     frases: parts.some(({ title }) => /^Tipos de frase/i.test(title)),
+    historias: parts.some(({ title }) => /^Estructura de una historia/i.test(title)),
+    planificador: parts.some(({ title }) => /^Mapa de audiencia/i.test(title)),
   };
   return ready[kind] ? kind : undefined;
 }
@@ -424,3 +429,47 @@ export const newEntryId = () =>
   `${Date.now().toString(36)}${Math.floor(Math.random() * 1296)
     .toString(36)
     .padStart(2, "0")}`;
+
+/* --------------------------- Anexo F · Historias ----------------------------- */
+
+export function storyBank(parts: AnnexSection[]) {
+  const structure = listOf(find(parts, /^Estructura de una historia/i)).map((item) => {
+    const [name, ...rest] = item.split(":");
+    return { name: name.trim(), description: rest.join(":").trim() };
+  });
+  const prompts = listOf(find(parts, /^Dónde encontrar/i));
+  const special = [/^Estructura de una historia/i, /^Dónde encontrar/i];
+  return {
+    guide: parts.filter(({ title }) => !special.some((pattern) => pattern.test(title))),
+    structure,
+    prompts,
+  };
+}
+
+/* ------------------------- Anexo G · Planificador ---------------------------- */
+
+export function speechPlanner(parts: AnnexSection[]) {
+  const audience = listOf(find(parts, /^Mapa de audiencia/i));
+  const checklist = parts
+    .filter(({ title }) => /^Lista del día/i.test(title))
+    .map((part) => ({
+      title: part.title.replace(/^Lista del día\s*·\s*/i, ""),
+      items: listOf(part),
+    }));
+  const guide = parts.filter(
+    ({ title }) => !/^Mapa de audiencia/i.test(title) && !/^Lista del día/i.test(title),
+  );
+  return { guide, audience, checklist };
+}
+
+/** Minutes per section of a plan against the time available, with a 10 % margin. */
+export function planTiming(sections: number[], available: number) {
+  const used = sections.reduce((sum, value) => sum + (Number.isFinite(value) ? value : 0), 0);
+  const target = Math.round(available * 0.9 * 10) / 10;
+  return {
+    used: Math.round(used * 100) / 100,
+    target,
+    over: used > target,
+    left: Math.round((target - used) * 100) / 100,
+  };
+}

@@ -83,6 +83,16 @@ Material: tema
 
 Tiempo: 60 segundos
 
+## Juego · Una frase, seis intenciones
+
+Di la misma frase seis veces, cada una con una intención distinta. Escucha cómo cambia el significado solo con tu voz: el volumen, la velocidad, las pausas y la palabra que resaltas.
+
+Material: lista Frases para entonar
+
+Tiempo: 10, 10, 10, 10, 10 y 10 segundos
+
+Partes: Con entusiasmo | Con tristeza | Con duda | Con firmeza | Con sorpresa | Con calma
+
 ## Banco · Palabras
 
 Fácil: amistad, viaje, música, ciudad, comida, deporte, familia, trabajo, tiempo, futuro, lluvia, escuela, mercado, bicicleta, abuela, cumpleaños, playa, mascota, cocina, domingo
@@ -168,3 +178,14 @@ Avanzado: paradoja, sesgo, ética, incertidumbre, polarización, autonomía, leg
 - Fruta o flor
 - Objeto
 - Valor
+
+## Banco · Frases para entonar
+
+- Ya llegaron los resultados.
+- Mañana empezamos de nuevo.
+- Nadie me lo había dicho.
+- Esto es lo que vamos a hacer.
+- Lo logramos.
+- Tenemos que hablar.
+- Así fue como pasó.
+- Es la última oportunidad.

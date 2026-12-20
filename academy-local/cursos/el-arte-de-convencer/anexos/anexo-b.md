@@ -81,6 +81,24 @@ Material: giro
 
 Tiempo: 60 segundos
 
+## Juego · Una frase, seis intenciones
+
+Di la misma frase seis veces, cada una con una intención distinta. Escucha cómo cambia el significado solo con tu voz: el volumen, la velocidad, las pausas y la palabra que resaltas.
+
+Material: lista Frases para entonar
+
+Tiempo: 10, 10, 10, 10, 10 y 10 segundos
+
+Partes: Con entusiasmo | Con escepticismo | Con duda | Con firmeza | Con urgencia | Con calma
+
+## Juego · Pitch de 60 segundos
+
+Recibes un problema. Presenta una solución en un minuto con cinco piezas: problema, propuesta, prueba, beneficio y una petición concreta.
+
+Material: lista Problemas
+
+Tiempo: 60 segundos
+
 ## Banco · Palabras
 
 Fácil: tarea, uniforme, mascota, vacaciones, desayuno, lectura, ejercicio, celular, transporte, ahorro, horario de la tienda, comida en la oficina, días de descanso, música en el trabajo, tareas de la casa
@@ -147,3 +165,23 @@ Avanzado: inteligencia artificial en el aula, privacidad de datos, renta básica
 - Trabajar por un propósito
 - Cuidar el agua en casa
 - Votar en las elecciones
+
+## Banco · Frases para entonar
+
+- Ya llegaron los resultados.
+- Mañana empezamos de nuevo.
+- Nadie me lo había dicho.
+- Esto es lo que vamos a hacer.
+- Lo logramos.
+- Tenemos que hablar.
+- Así fue como pasó.
+- Es la última oportunidad.
+
+## Banco · Problemas
+
+- Los jóvenes de tu colonia no tienen un lugar seguro para hacer deporte.
+- Tu equipo pierde horas cada semana en reuniones sin decisiones.
+- Muchas personas mayores no saben usar la banca en línea.
+- El comedor de tu escuela o trabajo desperdicia mucha comida.
+- Las tiendas del barrio están perdiendo clientes.
+- Nadie recicla en tu edificio aunque hay contenedores.

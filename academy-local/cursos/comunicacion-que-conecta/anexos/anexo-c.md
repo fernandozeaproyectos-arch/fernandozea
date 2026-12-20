@@ -28,6 +28,11 @@ Tu bitácora es tu diario de práctica. Hablar bien se entrena como un deporte: 
 - En mi familia nunca hablábamos de dinero. Cuando mi hermano perdió su trabajo, tardó tres meses en decírnoslo. No por falta de confianza, sino porque nadie nos enseñó a hablar de lo que da vergüenza.
 - Decir que no también es una forma de cuidar una relación. Quien acepta todo por miedo a decepcionar termina cansado y resentido. Un no claro y amable hoy evita un conflicto mucho mayor mañana.
 - Mi jefa me dijo «buen trabajo» al pasar. Me alegró, pero no supe qué había hecho bien. A la semana siguiente me dijo: «tu resumen para el cliente fue claro y llegó a tiempo». Esa frase me ayudó más, porque me dijo qué repetir.
+- «Juventud, divino tesoro, ¡ya te vas para no volver! Cuando quiero llorar, no lloro… y a veces lloro sin querer.» (Rubén Darío, «Canción de otoño en primavera», 1905). Léelo en voz alta marcando las pausas y la emoción de cada verso.
+- «Caminante, son tus huellas el camino y nada más; caminante, no hay camino, se hace camino al andar.» (Antonio Machado, «Proverbios y cantares», 1912). Léelo despacio, con una pausa en cada coma.
+- «¿Qué es poesía?, dices mientras clavas en mi pupila tu pupila azul. ¿Qué es poesía? ¿Y tú me lo preguntas? Poesía… eres tú.» (Gustavo Adolfo Bécquer, Rima XXI, 1871). Cambia la entonación entre la pregunta y la respuesta.
+- «Hombres necios que acusáis a la mujer sin razón, sin ver que sois la ocasión de lo mismo que culpáis.» (Sor Juana Inés de la Cruz, redondillas, 1689). Dilo con firmeza, marcando cada palabra al final del verso.
+- «Muy cerca de mi ocaso, yo te bendigo, Vida, porque nunca me diste ni esperanza fallida, ni trabajos injustos, ni pena inmerecida.» (Amado Nervo, «En paz», 1915). Léelo con calma y gratitud, sin prisa.
 
 ## Banco · Retos
 

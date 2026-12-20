@@ -28,6 +28,11 @@ Tu bitácora es tu diario de práctica. Hablar bien se entrena como un deporte: 
 - Las empresas deberían publicar los rangos de sueldo en sus vacantes. Ahorra tiempo a quien busca trabajo y a quien contrata, y reduce las diferencias injustas entre personas que hacen el mismo trabajo. Algunas empresas temen perder candidatos, pero los que se van por el sueldo se habrían ido de todos modos.
 - Comprar en el mercado de tu colonia es una forma de cuidar tu ciudad. El dinero se queda cerca, conoces a quien te vende y los productos suelen ser más frescos. Es cierto que a veces cuesta un poco más, pero lo que pagas incluye algo que el supermercado no vende: comunidad.
 - Las reuniones de trabajo deberían durar la mitad. La mayoría se alarga porque no tiene un objetivo claro ni una persona que cuide el tiempo. Con una agenda de tres puntos y un cierre con acuerdos, se logra lo mismo en menos tiempo y con más energía.
+- «Juventud, divino tesoro, ¡ya te vas para no volver! Cuando quiero llorar, no lloro… y a veces lloro sin querer.» (Rubén Darío, «Canción de otoño en primavera», 1905). Léelo en voz alta marcando las pausas y la emoción de cada verso.
+- «Caminante, son tus huellas el camino y nada más; caminante, no hay camino, se hace camino al andar.» (Antonio Machado, «Proverbios y cantares», 1912). Léelo despacio, con una pausa en cada coma.
+- «¿Qué es poesía?, dices mientras clavas en mi pupila tu pupila azul. ¿Qué es poesía? ¿Y tú me lo preguntas? Poesía… eres tú.» (Gustavo Adolfo Bécquer, Rima XXI, 1871). Cambia la entonación entre la pregunta y la respuesta.
+- «Hombres necios que acusáis a la mujer sin razón, sin ver que sois la ocasión de lo mismo que culpáis.» (Sor Juana Inés de la Cruz, redondillas, 1689). Dilo con firmeza, marcando cada palabra al final del verso.
+- «Muy cerca de mi ocaso, yo te bendigo, Vida, porque nunca me diste ni esperanza fallida, ni trabajos injustos, ni pena inmerecida.» (Amado Nervo, «En paz», 1915). Léelo con calma y gratitud, sin prisa.
 
 ## Banco · Retos
 

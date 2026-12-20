@@ -41,6 +41,11 @@ Tu bitácora es tu diario de práctica. Hablar bien se entrena como un deporte: 
 - Las pausas no son silencios incómodos: son el espacio donde la audiencia piensa. Una pausa antes de una idea importante la anuncia; una pausa después la deja resonar. Quien domina las pausas parece seguro aunque esté nervioso.
 - Escuchar también es parte de hablar bien. Cuando sabes qué le preocupa a tu audiencia, eliges mejor tus palabras, tus ejemplos y tu tono. La mejor preparación de un discurso empieza con una pregunta: ¿quién me va a escuchar?
 - Mi abuela decía que las palabras son como semillas: lo que siembras hoy, alguien lo cosecha mañana. Por eso vale la pena elegirlas con cuidado, decirlas con claridad y acompañarlas con hechos.
+- «Juventud, divino tesoro, ¡ya te vas para no volver! Cuando quiero llorar, no lloro… y a veces lloro sin querer.» (Rubén Darío, «Canción de otoño en primavera», 1905). Léelo en voz alta marcando las pausas y la emoción de cada verso.
+- «Caminante, son tus huellas el camino y nada más; caminante, no hay camino, se hace camino al andar.» (Antonio Machado, «Proverbios y cantares», 1912). Léelo despacio, con una pausa en cada coma.
+- «¿Qué es poesía?, dices mientras clavas en mi pupila tu pupila azul. ¿Qué es poesía? ¿Y tú me lo preguntas? Poesía… eres tú.» (Gustavo Adolfo Bécquer, Rima XXI, 1871). Cambia la entonación entre la pregunta y la respuesta.
+- «Hombres necios que acusáis a la mujer sin razón, sin ver que sois la ocasión de lo mismo que culpáis.» (Sor Juana Inés de la Cruz, redondillas, 1689). Dilo con firmeza, marcando cada palabra al final del verso.
+- «Muy cerca de mi ocaso, yo te bendigo, Vida, porque nunca me diste ni esperanza fallida, ni trabajos injustos, ni pena inmerecida.» (Amado Nervo, «En paz», 1915). Léelo con calma y gratitud, sin prisa.
 
 ## Banco · Retos
 

@@ -81,6 +81,24 @@ Material: letra
 
 Tiempo: 40 segundos
 
+## Juego · Una frase, seis intenciones
+
+Di la misma frase seis veces, cada una con una intención distinta. Escucha cómo cambia el significado solo con tu voz: el volumen, la velocidad, las pausas y la palabra que resaltas.
+
+Material: lista Frases para entonar
+
+Tiempo: 10, 10, 10, 10, 10 y 10 segundos
+
+Partes: Con alegría | Con emoción contenida | Con duda | Con firmeza | Con sorpresa | Con serenidad
+
+## Juego · Tu causa en 60 segundos
+
+Recibes un tema. Conéctalo con tu causa social y preséntala en un minuto: el problema, lo que haces, una prueba de que funciona y lo que pides al público.
+
+Material: tema
+
+Tiempo: 60 segundos
+
 ## Banco · Palabras
 
 Fácil: amor, familia, éxito, belleza, amistad, sonrisa, futuro, confianza, educación, salud, hogar, música, viaje, escuela, mamá, sueño, flores, tradición, raíces, alegría
@@ -158,3 +176,14 @@ Avanzado: paradigma, ética, contradicción, sesgo, autonomía, polarización, r
 - Fruta o flor
 - Objeto
 - Valor
+
+## Banco · Frases para entonar
+
+- Ya llegaron los resultados.
+- Mañana empezamos de nuevo.
+- Nadie me lo había dicho.
+- Esto es lo que vamos a hacer.
+- Lo logramos.
+- Tenemos que hablar.
+- Así fue como pasó.
+- Es la última oportunidad.

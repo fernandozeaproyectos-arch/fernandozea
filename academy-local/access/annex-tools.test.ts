@@ -12,7 +12,10 @@ import {
   gym,
   phraseBank,
   questionBank,
+  planTiming,
   savedEntries,
+  speechPlanner,
+  storyBank,
   trainingLog,
 } from "../../src/components/campus/annex-tools";
 import type { CourseUnit } from "../../src/components/campus/types";
@@ -33,9 +36,32 @@ for (const [name, course] of Object.entries(courses))
       "anexo-c",
       "anexo-d",
       "anexo-e",
+      "anexo-f",
+      "anexo-g",
+      "anexo-h",
     ]);
-    expect(units.map(annexToolKind)).toEqual(["ruleta", "gimnasio", "bitacora", "datos", "frases"]);
-    const [a, b, c, d, e] = units.map(annexSections);
+    // Anexo H (fichas de consulta) is reading, so it keeps its slides.
+    expect(units.map(annexToolKind)).toEqual([
+      "ruleta",
+      "gimnasio",
+      "bitacora",
+      "datos",
+      "frases",
+      "historias",
+      "planificador",
+      undefined,
+    ]);
+    const [a, b, c, d, e, f, g] = units.map(annexSections);
+    expect(storyBank(f).structure).toHaveLength(3);
+    expect(storyBank(f).prompts.length).toBeGreaterThanOrEqual(8);
+    const planner = speechPlanner(g);
+    expect(planner.audience).toHaveLength(6);
+    expect(planner.checklist.map(({ items }) => items.length > 2)).toEqual([
+      true,
+      true,
+      true,
+      true,
+    ]);
 
     const bank = questionBank(a);
     expect(bank.levels.flatMap(({ questions }) => questions)).toHaveLength(50);
@@ -104,4 +130,14 @@ test("an annex in the earlier reading format keeps its slides", () => {
     blocks: [{ kind: "paragraph", text: "Práctica 1 | Fecha: ____" }],
   } as CourseUnit;
   expect(annexToolKind(unit)).toBeUndefined();
+});
+
+test("the planner keeps a 10 % margin for questions", () => {
+  expect(planTiming([0.75, 1, 1, 1, 0.5], 5)).toEqual({
+    used: 4.25,
+    target: 4.5,
+    over: false,
+    left: 0.25,
+  });
+  expect(planTiming([0.75, 2, 2, 0.5], 5).over).toBe(true);
 });

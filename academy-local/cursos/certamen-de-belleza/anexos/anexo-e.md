@@ -13,6 +13,7 @@ La frase es el primero de los cinco recursos para captar la atención (frase, hi
 - Pregunta poderosa: hace que cada persona piense su propia respuesta.
 - Analogía: compara tu idea con algo que todos conocen.
 - Refrán o dicho: sabiduría popular que la audiencia reconoce al instante.
+- Figura retórica: una forma de ordenar las palabras que vuelve memorable la idea (repetición, contraste, tres elementos).
 - Frase de cierre: la última idea que quieres que se lleven.
 
 ## Reglas para citar bien
@@ -36,6 +37,11 @@ Muchas frases famosas circulan con el autor equivocado. Tres ejemplos: «Sé el 
 - Lo difícil no es ___; lo difícil es ___.
 - ¿Qué pasaría si ___?
 - Si recuerdas una sola cosa de hoy, que sea esta: ___.
+- Anáfora (repetir el inicio): Es tiempo de ___. Es tiempo de ___. Es tiempo de ___.
+- Antítesis (contraste): No vinimos a ___; vinimos a ___.
+- Tríada (tres elementos): ___, ___ y, sobre todo, ___.
+- Quiasmo (invertir el orden): No se trata de ___ el ___, sino de ___ el ___.
+- Paralelismo: Cuando ___, ___. Cuando ___, ___.
 
 ## Para empezar tu colección
 

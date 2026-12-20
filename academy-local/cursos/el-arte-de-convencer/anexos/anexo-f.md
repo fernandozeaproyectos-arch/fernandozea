@@ -1,0 +1,34 @@
+# Anexo F · Mi banco de historias
+
+Las personas que comunican bien no inventan una historia cada vez que hablan: tienen un repertorio y eligen la adecuada para cada mensaje. Aquí guardas tus historias reales con su enseñanza, para encontrarlas cuando las necesites y practicarlas en voz alta hasta que salgan naturales.
+
+## Por qué tener un banco de historias
+
+La historia es uno de los cinco recursos para captar la atención (frase, historia, dato verificable, analogía y pregunta). Una historia breve y real hace que la audiencia imagine, sienta y recuerde tu idea. Pero en el momento de hablar casi nadie recuerda sus mejores historias. Si las tienes guardadas por enseñanza, eliges en segundos la que sostiene tu mensaje.
+
+## Estructura de una historia
+
+- Situación: dónde, cuándo y quién. Solo el contexto indispensable para imaginar la escena.
+- Conflicto: qué estaba en juego, qué salió mal o qué decisión difícil había. Sin conflicto no hay historia, solo un relato.
+- Cambio: qué pasó al final y qué aprendiste. Termina conectando con la idea que quieres sostener.
+
+## Reglas para contar bien
+
+- **Que sea real.** Usa tus experiencias o las de alguien que te autorizó a contarlas. No inventes historias ni las presentes como propias si no lo son.
+- **Un detalle concreto vale más que diez adjetivos.** «Eran las once de la noche y el reporte seguía en blanco» se imagina mejor que «fue una situación muy estresante».
+- **Corta el principio.** Empieza lo más cerca posible del conflicto.
+- **Ten tres versiones:** de 30 segundos para una respuesta, de un minuto para una junta y de tres minutos para un discurso.
+- **Cuida a las personas de tu historia.** No expongas a nadie ni cuentes algo que pueda avergonzarlo.
+
+## Dónde encontrar tus historias
+
+- ¿Cuándo convenciste a alguien de algo que hoy agradece?
+- ¿Cuándo alguien te convenció y cambió tu forma de pensar?
+- ¿Qué error te enseñó más que cualquier curso?
+- ¿Qué decisión difícil tomaste y cómo resultó?
+- ¿Cuándo un dato te hizo cambiar de opinión?
+- ¿Qué injusticia viste que te hizo querer cambiar algo?
+- ¿Qué momento de tu trabajo te hizo sentir más orgullo?
+- ¿Cuándo una idea pequeña tuvo un gran resultado?
+- ¿Cuándo alguien te ayudó sin esperar nada a cambio?
+- ¿Qué tradición o costumbre de tu familia explica quién eres?

@@ -41,6 +41,11 @@ Tu bitácora es tu diario de práctica. Hablar bien se entrena como un deporte: 
 - Mi causa nació en mi comunidad. Vi a niñas que dejaban la escuela para ayudar en casa y entendí que una oportunidad puede cambiar una vida entera. Por eso trabajo para que más niñas terminen sus estudios.
 - Una corona no es un premio: es una responsabilidad. Significa tener una voz que muchas personas van a escuchar y usarla para algo más grande que una misma.
 - Si mañana te preguntan quién eres, no respondas con tu nombre ni con tu título. Responde con lo que te mueve, con lo que defiendes y con lo que quieres construir. Eso es lo que el público recuerda.
+- «Juventud, divino tesoro, ¡ya te vas para no volver! Cuando quiero llorar, no lloro… y a veces lloro sin querer.» (Rubén Darío, «Canción de otoño en primavera», 1905). Léelo en voz alta marcando las pausas y la emoción de cada verso.
+- «Caminante, son tus huellas el camino y nada más; caminante, no hay camino, se hace camino al andar.» (Antonio Machado, «Proverbios y cantares», 1912). Léelo despacio, con una pausa en cada coma.
+- «¿Qué es poesía?, dices mientras clavas en mi pupila tu pupila azul. ¿Qué es poesía? ¿Y tú me lo preguntas? Poesía… eres tú.» (Gustavo Adolfo Bécquer, Rima XXI, 1871). Cambia la entonación entre la pregunta y la respuesta.
+- «Hombres necios que acusáis a la mujer sin razón, sin ver que sois la ocasión de lo mismo que culpáis.» (Sor Juana Inés de la Cruz, redondillas, 1689). Dilo con firmeza, marcando cada palabra al final del verso.
+- «Muy cerca de mi ocaso, yo te bendigo, Vida, porque nunca me diste ni esperanza fallida, ni trabajos injustos, ni pena inmerecida.» (Amado Nervo, «En paz», 1915). Léelo con calma y gratitud, sin prisa.
 
 ## Banco · Retos
 

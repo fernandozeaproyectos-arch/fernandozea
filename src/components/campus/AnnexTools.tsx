@@ -27,6 +27,9 @@ import {
   drawChallenge,
   factsGuide,
   gym,
+  planTiming,
+  speechPlanner,
+  storyBank,
   newEntryId,
   phraseBank,
   pick,
@@ -80,6 +83,8 @@ export function AnnexWorkspace({ kind, ...props }: ToolProps & { kind: AnnexTool
   if (kind === "gimnasio") return <AgilityGym {...props} />;
   if (kind === "bitacora") return <TrainingLog {...props} />;
   if (kind === "datos") return <FactsBank {...props} />;
+  if (kind === "historias") return <StoryBank {...props} />;
+  if (kind === "planificador") return <SpeechPlanner {...props} />;
   return <PhrasesBank {...props} />;
 }
 
@@ -310,16 +315,19 @@ function RecordToggle({
   const [open, setOpen] = useState(false);
   return (
     <div className="space-y-3">
-      <Button
-        type="button"
-        variant="outline"
-        aria-expanded={open}
-        onClick={() => setOpen(!open)}
-        className="border-rose-300/60 text-rose-100"
-      >
-        <Mic aria-hidden="true" />
-        {open ? "Cerrar la grabadora" : "Grabarme"}
-      </Button>
+      <div className="flex flex-wrap gap-2">
+        <Button
+          type="button"
+          variant="outline"
+          aria-expanded={open}
+          onClick={() => setOpen(!open)}
+          className="border-rose-300/60 text-rose-100"
+        >
+          <Mic aria-hidden="true" />
+          {open ? "Cerrar la grabadora" : "Grabarme"}
+        </Button>
+        <StageMode />
+      </div>
       {open && (
         <PracticeStudio
           key={id}
@@ -1725,6 +1733,735 @@ function PhrasesBank({ unit, answers, onAnswer }: ToolProps) {
           </ul>
         </section>
       )}
+      <Guide sections={data.guide.filter(({ title }) => title)} />
+    </div>
+  );
+}
+
+/* ------------------------------- Modo escenario ------------------------------ */
+
+type Stage = { stop: () => void };
+
+/** A simulated audience: room murmur, applause and (on the hard level) distractions. */
+function startStage(level: "sala" | "reto"): Stage | undefined {
+  try {
+    const AudioCtx =
+      window.AudioContext ??
+      (window as unknown as { webkitAudioContext?: typeof AudioContext }).webkitAudioContext;
+    if (!AudioCtx) return undefined;
+    const context = new AudioCtx();
+    const noise = context.createBuffer(1, context.sampleRate * 2, context.sampleRate);
+    const data = noise.getChannelData(0);
+    let last = 0;
+    for (let i = 0; i < data.length; i++) {
+      // Brown noise: a soft, room-like murmur.
+      last = (last + 0.02 * (Math.random() * 2 - 1)) / 1.02;
+      data[i] = last * 3.5;
+    }
+    const murmur = context.createBufferSource();
+    murmur.buffer = noise;
+    murmur.loop = true;
+    const band = context.createBiquadFilter();
+    band.type = "bandpass";
+    band.frequency.value = 450;
+    band.Q.value = 0.6;
+    const roomGain = context.createGain();
+    roomGain.gain.value = 0.22;
+    murmur.connect(band).connect(roomGain).connect(context.destination);
+    murmur.start();
+
+    const burst = (seconds: number, volume: number, frequency: number) => {
+      const source = context.createBufferSource();
+      source.buffer = noise;
+      const filter = context.createBiquadFilter();
+      filter.type = "bandpass";
+      filter.frequency.value = frequency;
+      const gain = context.createGain();
+      const now = context.currentTime;
+      gain.gain.setValueAtTime(0.0001, now);
+      gain.gain.exponentialRampToValueAtTime(volume, now + 0.05);
+      gain.gain.exponentialRampToValueAtTime(0.0001, now + seconds);
+      source.connect(filter).connect(gain).connect(context.destination);
+      source.start(now, Math.random());
+      source.stop(now + seconds + 0.05);
+    };
+    const applause = () => {
+      for (let i = 0; i < 26; i++)
+        setTimeout(
+          () => burst(0.08, 0.5, 1800 + Math.random() * 1600),
+          i * 90 + Math.random() * 60,
+        );
+    };
+    const phone = () => {
+      [0, 0.5, 1.4, 1.9].forEach((offset) => {
+        const tone = context.createOscillator();
+        const gain = context.createGain();
+        tone.frequency.value = offset % 1 === 0 ? 880 : 660;
+        const start = context.currentTime + offset;
+        gain.gain.setValueAtTime(0.08, start);
+        gain.gain.setValueAtTime(0, start + 0.4);
+        tone.connect(gain).connect(context.destination);
+        tone.start(start);
+        tone.stop(start + 0.42);
+      });
+    };
+    const question = () => {
+      try {
+        const lines = [
+          "Perdón, ¿puede repetir eso último?",
+          "¿Y eso cuánto cuesta?",
+          "No se escucha bien al fondo.",
+          "¿Tiene un ejemplo?",
+        ];
+        const voice = new SpeechSynthesisUtterance(lines[Math.floor(Math.random() * lines.length)]);
+        voice.lang = "es-MX";
+        voice.volume = 0.7;
+        window.speechSynthesis?.speak(voice);
+      } catch {
+        // Speech is optional.
+      }
+    };
+    applause();
+    const timers: ReturnType<typeof setTimeout>[] = [];
+    if (level === "reto") {
+      const schedule = () => {
+        timers.push(
+          setTimeout(
+            () => {
+              const pick = Math.random();
+              if (pick < 0.35) phone();
+              else if (pick < 0.7) burst(0.35, 0.6, 700);
+              else question();
+              schedule();
+            },
+            12000 + Math.random() * 14000,
+          ),
+        );
+      };
+      schedule();
+    }
+    return {
+      stop: () => {
+        timers.forEach(clearTimeout);
+        applause();
+        setTimeout(() => void context.close(), 2600);
+        try {
+          window.speechSynthesis?.cancel();
+        } catch {
+          // Nothing to cancel.
+        }
+      },
+    };
+  } catch {
+    return undefined;
+  }
+}
+
+function StageMode() {
+  const [level, setLevel] = useState<"sala" | "reto" | null>(null);
+  const stage = useRef<Stage | undefined>(undefined);
+  useEffect(() => () => stage.current?.stop(), []);
+  function toggle(next: "sala" | "reto") {
+    stage.current?.stop();
+    stage.current = undefined;
+    if (level === next) {
+      setLevel(null);
+      return;
+    }
+    stage.current = startStage(next);
+    setLevel(stage.current ? next : null);
+  }
+  return (
+    <div className="flex flex-wrap items-center gap-2" role="group" aria-label="Modo escenario">
+      <button
+        type="button"
+        aria-pressed={level === "sala"}
+        className={`${chip} ${level === "sala" ? chipOn : chipOff}`}
+        onClick={() => toggle("sala")}
+        title="Murmullo de sala y aplausos al empezar y terminar"
+      >
+        {level === "sala" ? "Detener escenario" : "Modo escenario"}
+      </button>
+      <button
+        type="button"
+        aria-pressed={level === "reto"}
+        className={`${chip} ${level === "reto" ? chipOn : chipOff}`}
+        onClick={() => toggle("reto")}
+        title="Además: un teléfono, una tos o una pregunta inesperada"
+      >
+        {level === "reto" ? "Detener" : "Con distracciones"}
+      </button>
+      {level && (
+        <span className="text-xs text-slate-400">
+          Si te grabas, usa audífonos para que el micrófono no capte la audiencia.
+        </span>
+      )}
+    </div>
+  );
+}
+
+/* ----------------------------- Anexo F · Historias ---------------------------- */
+
+type Story = {
+  title: string;
+  lesson: string;
+  situation: string;
+  conflict: string;
+  change: string;
+  emotion: string;
+  topics: string;
+  length: string;
+};
+const lengths = ["30 segundos", "1 minuto", "3 minutos"];
+
+function StoryBank({ unit, answers, onAnswer, preview, accountId, onDraftChange }: ToolProps) {
+  const data = useMemo(() => storyBank(annexSections(unit)), [unit]);
+  const stories = savedEntries<Story>(answers, unit.id, "h");
+  const blank: Story = {
+    title: "",
+    lesson: "",
+    situation: "",
+    conflict: "",
+    change: "",
+    emotion: "",
+    topics: "",
+    length: lengths[1],
+  };
+  const [draft, setDraft] = useState<Story>(blank);
+  const [query, setQuery] = useState("");
+  const [practice, setPractice] = useState<string>();
+  const formRef = useRef<HTMLDivElement>(null);
+  const shown = stories.filter((story) =>
+    `${story.title} ${story.lesson} ${story.topics}`.toLowerCase().includes(query.toLowerCase()),
+  );
+  const field = (key: keyof Story, label: string, placeholder: string, area = false) => (
+    <div className="space-y-1.5">
+      <Label htmlFor={`historia-${key}`} className="text-slate-200">
+        {label}
+      </Label>
+      {area ? (
+        <Textarea
+          id={`historia-${key}`}
+          className={fieldClass}
+          value={draft[key]}
+          placeholder={placeholder}
+          onChange={(event) => setDraft({ ...draft, [key]: event.target.value })}
+        />
+      ) : (
+        <Input
+          id={`historia-${key}`}
+          className={fieldClass}
+          value={draft[key]}
+          placeholder={placeholder}
+          onChange={(event) => setDraft({ ...draft, [key]: event.target.value })}
+        />
+      )}
+    </div>
+  );
+  const seconds = (length: string) =>
+    length.startsWith("30") ? 30 : length.startsWith("3") ? 180 : 60;
+
+  return (
+    <div className="space-y-5">
+      <Intro sections={data.guide} />
+      {data.structure.length > 0 && (
+        <div className="grid gap-2 sm:grid-cols-3">
+          {data.structure.map((part, index) => (
+            <div key={part.name} className="rounded-xl border border-slate-700 bg-slate-950/70 p-3">
+              <p className="font-semibold text-amber-200">
+                {index + 1}. {part.name}
+              </p>
+              <p className="text-sm text-slate-300">{part.description}</p>
+            </div>
+          ))}
+        </div>
+      )}
+
+      <section ref={formRef} className={`${card} scroll-mt-6 space-y-4`}>
+        <h3 className="font-display text-2xl text-amber-200">Guarda una historia</h3>
+        <div className="grid gap-4 sm:grid-cols-2">
+          {field("title", "Título corto", "La junta en la que nadie habló")}
+          {field("lesson", "Su enseñanza en una frase", "Escuchar antes de proponer")}
+        </div>
+        <div className="grid gap-4 lg:grid-cols-3">
+          {field("situation", "1. Situación", "Dónde, cuándo y quién", true)}
+          {field("conflict", "2. Conflicto", "Qué salió mal o qué estaba en juego", true)}
+          {field("change", "3. Cambio", "Qué pasó al final y qué aprendiste", true)}
+        </div>
+        <div className="grid gap-4 sm:grid-cols-2">
+          {field("emotion", "Emoción principal", "Frustración, alivio, orgullo…")}
+          {field("topics", "¿Para qué temas sirve?", "Liderazgo, servicio al cliente…")}
+        </div>
+        <div className="flex flex-wrap items-center gap-2" role="radiogroup" aria-label="Duración">
+          <span className="text-sm text-slate-300">Duración:</span>
+          {lengths.map((length) => (
+            <button
+              key={length}
+              type="button"
+              role="radio"
+              aria-checked={draft.length === length}
+              className={`${chip} ${draft.length === length ? chipOn : chipOff}`}
+              onClick={() => setDraft({ ...draft, length })}
+            >
+              {length}
+            </button>
+          ))}
+        </div>
+        <Button
+          type="button"
+          disabled={!draft.title.trim() || !draft.lesson.trim()}
+          onClick={() => {
+            onAnswer(`${unit.id}:h-${newEntryId()}`, JSON.stringify(draft));
+            setDraft(blank);
+          }}
+        >
+          <BookmarkPlus aria-hidden="true" /> Guardar en mi banco de historias
+        </Button>
+      </section>
+
+      {data.prompts.length > 0 && (
+        <section className={`${card} space-y-3`}>
+          <h3 className="font-display text-xl text-amber-200">¿No sabes qué historia contar?</h3>
+          <p className="text-sm text-slate-300">
+            Toca una pregunta para usarla como punto de partida.
+          </p>
+          <div className="flex flex-wrap gap-2">
+            {data.prompts.map((prompt) => (
+              <button
+                key={prompt}
+                type="button"
+                className="rounded-xl border border-slate-600 bg-slate-900 px-3 py-2 text-left text-slate-100 hover:border-sky-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-300"
+                onClick={() => {
+                  setDraft({ ...draft, situation: prompt });
+                  formRef.current?.scrollIntoView({ behavior: "smooth", block: "start" });
+                }}
+              >
+                {prompt}
+              </button>
+            ))}
+          </div>
+        </section>
+      )}
+
+      {stories.length > 0 && (
+        <section className={`${card} space-y-3`}>
+          <div className="flex flex-wrap items-center justify-between gap-3">
+            <h3 className="font-display text-xl text-amber-200">
+              Mi banco de historias ({stories.length})
+            </h3>
+            <Input
+              aria-label="Buscar por enseñanza o tema"
+              className={`${fieldClass} max-w-xs`}
+              placeholder="Buscar por enseñanza o tema"
+              value={query}
+              onChange={(event) => setQuery(event.target.value)}
+            />
+          </div>
+          <ul className="space-y-3">
+            {shown.map((story) => (
+              <li
+                key={story.id}
+                className="space-y-2 rounded-xl border border-slate-700 p-3 text-sm text-slate-200"
+              >
+                <p className="font-display text-xl text-slate-50">{story.title}</p>
+                <p className="text-amber-200">Enseñanza: {story.lesson}</p>
+                {(story.situation || story.conflict || story.change) && (
+                  <p>
+                    {[story.situation, story.conflict, story.change].filter(Boolean).join(" → ")}
+                  </p>
+                )}
+                <p className="text-xs text-slate-400">
+                  {story.length}
+                  {story.emotion && ` · ${story.emotion}`}
+                  {story.topics && ` · ${story.topics}`}
+                </p>
+                <div className="flex flex-wrap gap-2">
+                  <Button
+                    type="button"
+                    size="sm"
+                    variant="outline"
+                    onClick={() => setPractice(practice === story.id ? undefined : story.id)}
+                  >
+                    <Play aria-hidden="true" />{" "}
+                    {practice === story.id ? "Cerrar práctica" : "Practicar en voz alta"}
+                  </Button>
+                  <Button
+                    type="button"
+                    size="sm"
+                    variant="ghost"
+                    className="text-slate-300"
+                    onClick={() => onAnswer(`${unit.id}:h-${story.id}`, "")}
+                  >
+                    <Trash2 aria-hidden="true" /> Quitar
+                  </Button>
+                </div>
+                {practice === story.id && (
+                  <div className="space-y-3 rounded-xl border border-slate-600 p-3">
+                    <Timer phases={[seconds(story.length)]} />
+                    <RecordToggle
+                      id={`historia-${story.id}`}
+                      goal={[Math.round(seconds(story.length) * 0.7), seconds(story.length) + 15]}
+                      preview={preview}
+                      accountId={accountId}
+                      onDraftChange={onDraftChange}
+                    />
+                  </div>
+                )}
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
+      <Guide sections={data.guide.filter(({ title }) => title)} />
+    </div>
+  );
+}
+
+/* ---------------------------- Anexo G · Planificador --------------------------- */
+
+type PlanPoint = { text: string; minutes: number };
+type Plan = {
+  name: string;
+  available: number;
+  audience: string[];
+  purpose: string;
+  opening: string;
+  points: PlanPoint[];
+  closing: string;
+  checks: string[];
+  updated: string;
+};
+
+function SpeechPlanner({ unit, answers, onAnswer, preview, accountId, onDraftChange }: ToolProps) {
+  const data = useMemo(() => speechPlanner(annexSections(unit)), [unit]);
+  const plans = savedEntries<Plan>(answers, unit.id, "p");
+  const blank = (): Plan => ({
+    name: "",
+    available: 5,
+    audience: data.audience.map(() => ""),
+    purpose: "",
+    opening: "",
+    points: [
+      { text: "", minutes: 1 },
+      { text: "", minutes: 1 },
+      { text: "", minutes: 1 },
+    ],
+    closing: "",
+    checks: [],
+    updated: today(),
+  });
+  const [id, setId] = useState<string>();
+  const [plan, setPlan] = useState<Plan>(blank);
+  const [step, setStep] = useState(0);
+  const [saved, setSaved] = useState(false);
+  const [rehearse, setRehearse] = useState(false);
+  const openingMinutes = 0.75;
+  const closingMinutes = 0.5;
+  const timing = planTiming(
+    [openingMinutes, ...plan.points.map(({ minutes }) => minutes), closingMinutes],
+    plan.available,
+  );
+
+  function save(next = plan) {
+    const key = id ?? newEntryId();
+    onAnswer(`${unit.id}:p-${key}`, JSON.stringify({ ...next, updated: today() }));
+    setId(key);
+    setSaved(true);
+    setTimeout(() => setSaved(false), 2000);
+  }
+  function update(change: Partial<Plan>) {
+    setPlan({ ...plan, ...change });
+  }
+  const steps = ["1 · Audiencia", "2 · Estructura y tiempos", "3 · Día de la presentación"];
+  const phases = [
+    Math.round(openingMinutes * 60),
+    ...plan.points.map(({ minutes }) => Math.max(10, Math.round(minutes * 60))),
+    Math.round(closingMinutes * 60),
+  ];
+
+  return (
+    <div className="space-y-5">
+      <Intro sections={data.guide} />
+      <section className={`${card} space-y-4`}>
+        <div className="flex flex-wrap items-end gap-3">
+          <div className="min-w-[12rem] flex-1 space-y-1.5">
+            <Label htmlFor="plan-nombre" className="text-slate-200">
+              Mi presentación
+            </Label>
+            <Input
+              id="plan-nombre"
+              className={fieldClass}
+              placeholder="Ejemplo: Resultados del trimestre ante dirección"
+              value={plan.name}
+              onChange={(event) => update({ name: event.target.value })}
+            />
+          </div>
+          <div className="w-28 space-y-1.5">
+            <Label htmlFor="plan-minutos" className="text-slate-200">
+              Minutos
+            </Label>
+            <Input
+              id="plan-minutos"
+              type="number"
+              min={1}
+              max={120}
+              className={fieldClass}
+              value={plan.available}
+              onChange={(event) => update({ available: Number(event.target.value) })}
+            />
+          </div>
+          {plans.length > 0 && (
+            <div className="space-y-1.5">
+              <Label htmlFor="plan-abrir" className="text-slate-200">
+                Abrir un plan guardado
+              </Label>
+              <select
+                id="plan-abrir"
+                className={`h-10 rounded-md border px-3 ${fieldClass}`}
+                value={id ?? ""}
+                onChange={(event) => {
+                  const chosen = plans.find((item) => item.id === event.target.value);
+                  if (chosen) {
+                    const { id: chosenId, ...rest } = chosen;
+                    setId(chosenId);
+                    setPlan({ ...blank(), ...rest });
+                  } else {
+                    setId(undefined);
+                    setPlan(blank());
+                  }
+                  setStep(0);
+                }}
+              >
+                <option value="">Plan nuevo</option>
+                {plans.map((item) => (
+                  <option key={item.id} value={item.id}>
+                    {item.name || "Sin nombre"} · {item.updated}
+                  </option>
+                ))}
+              </select>
+            </div>
+          )}
+        </div>
+        <div className="flex flex-wrap gap-2" role="tablist" aria-label="Pasos del plan">
+          {steps.map((name, index) => (
+            <button
+              key={name}
+              type="button"
+              role="tab"
+              aria-selected={step === index}
+              className={`${chip} ${step === index ? chipOn : chipOff}`}
+              onClick={() => setStep(index)}
+            >
+              {name}
+            </button>
+          ))}
+        </div>
+
+        {step === 0 && (
+          <div className="space-y-4" role="tabpanel">
+            {data.audience.map((question, index) => (
+              <div key={question} className="space-y-1.5">
+                <Label htmlFor={`plan-aud-${index}`} className="text-slate-200">
+                  {question}
+                </Label>
+                <Textarea
+                  id={`plan-aud-${index}`}
+                  className={`${fieldClass} min-h-16`}
+                  value={plan.audience[index] ?? ""}
+                  onChange={(event) => {
+                    const audience = [...plan.audience];
+                    audience[index] = event.target.value;
+                    update({ audience });
+                  }}
+                />
+              </div>
+            ))}
+          </div>
+        )}
+
+        {step === 1 && (
+          <div className="space-y-4" role="tabpanel">
+            <div className="space-y-1.5">
+              <Label htmlFor="plan-proposito" className="text-slate-200">
+                Mi propósito en una frase: qué quiero que piensen, sientan o hagan
+              </Label>
+              <Input
+                id="plan-proposito"
+                className={fieldClass}
+                value={plan.purpose}
+                onChange={(e) => update({ purpose: e.target.value })}
+              />
+            </div>
+            <div className="space-y-1.5">
+              <Label htmlFor="plan-apertura" className="text-slate-200">
+                Mi primer minuto (abre con uno de los cinco recursos)
+              </Label>
+              <Textarea
+                id="plan-apertura"
+                className={fieldClass}
+                value={plan.opening}
+                onChange={(e) => update({ opening: e.target.value })}
+              />
+            </div>
+            <div className="space-y-2">
+              <p className="text-sm font-medium text-slate-200">Mis puntos y sus minutos</p>
+              {plan.points.map((point, index) => (
+                <div key={index} className="flex flex-wrap items-center gap-2">
+                  <span className="w-6 text-amber-200">{index + 1}.</span>
+                  <Input
+                    aria-label={`Punto ${index + 1}`}
+                    className={`${fieldClass} min-w-[12rem] flex-1`}
+                    value={point.text}
+                    onChange={(event) => {
+                      const points = [...plan.points];
+                      points[index] = { ...point, text: event.target.value };
+                      update({ points });
+                    }}
+                  />
+                  <Input
+                    aria-label={`Minutos del punto ${index + 1}`}
+                    type="number"
+                    min={0.5}
+                    step={0.5}
+                    className={`${fieldClass} w-24`}
+                    value={point.minutes}
+                    onChange={(event) => {
+                      const points = [...plan.points];
+                      points[index] = { ...point, minutes: Number(event.target.value) };
+                      update({ points });
+                    }}
+                  />
+                  <Button
+                    type="button"
+                    size="sm"
+                    variant="ghost"
+                    className="text-slate-300"
+                    aria-label={`Quitar el punto ${index + 1}`}
+                    disabled={plan.points.length <= 1}
+                    onClick={() =>
+                      update({ points: plan.points.filter((_, position) => position !== index) })
+                    }
+                  >
+                    <Trash2 aria-hidden="true" />
+                  </Button>
+                </div>
+              ))}
+              {plan.points.length < 5 && (
+                <Button
+                  type="button"
+                  size="sm"
+                  variant="outline"
+                  onClick={() => update({ points: [...plan.points, { text: "", minutes: 1 }] })}
+                >
+                  Agregar un punto
+                </Button>
+              )}
+            </div>
+            <div className="space-y-1.5">
+              <Label htmlFor="plan-cierre" className="text-slate-200">
+                Mi último minuto: lo que quiero que recuerden o hagan
+              </Label>
+              <Textarea
+                id="plan-cierre"
+                className={fieldClass}
+                value={plan.closing}
+                onChange={(e) => update({ closing: e.target.value })}
+              />
+            </div>
+            <p
+              className={`rounded-xl px-4 py-3 text-sm ${timing.over ? "bg-rose-500/15 text-rose-100" : "bg-emerald-400/10 text-emerald-100"}`}
+              role="status"
+            >
+              Planeado: <b>{timing.used} min</b> de {plan.available} min disponibles.{" "}
+              {timing.over
+                ? `Te pasas del tiempo con margen (${timing.target} min). Recorta ${Math.abs(timing.left)} min.`
+                : `Te quedan ${timing.left} min de colchón para preguntas o imprevistos.`}{" "}
+              Incluye apertura y cierre.
+            </p>
+            <Button type="button" variant="outline" onClick={() => setRehearse(!rehearse)}>
+              <Play aria-hidden="true" /> {rehearse ? "Cerrar el ensayo" : "Ensayar por secciones"}
+            </Button>
+            {rehearse && (
+              <div className="space-y-3 rounded-xl border border-slate-600 p-4">
+                <Timer
+                  phases={phases}
+                  labels={[
+                    "Apertura",
+                    ...plan.points.map((point, index) => point.text || `Punto ${index + 1}`),
+                    "Cierre",
+                  ]}
+                />
+                <RecordToggle
+                  id={`plan-${id ?? "nuevo"}`}
+                  goal={[Math.round(timing.used * 60 * 0.8), Math.round(timing.used * 60) + 20]}
+                  preview={preview}
+                  accountId={accountId}
+                  onDraftChange={onDraftChange}
+                />
+              </div>
+            )}
+          </div>
+        )}
+
+        {step === 2 && (
+          <div className="grid gap-4 lg:grid-cols-2" role="tabpanel">
+            {data.checklist.map((group) => (
+              <fieldset
+                key={group.title}
+                className="space-y-2 rounded-xl border border-slate-700 p-3"
+              >
+                <legend className="px-1 font-semibold text-amber-200">{group.title}</legend>
+                {group.items.map((item) => {
+                  const key = `${group.title}:${item}`;
+                  const on = plan.checks.includes(key);
+                  return (
+                    <label key={item} className="flex items-start gap-2 text-slate-100">
+                      <input
+                        type="checkbox"
+                        className="mt-1 size-4 accent-amber-300"
+                        checked={on}
+                        onChange={() => {
+                          const checks = on
+                            ? plan.checks.filter((value) => value !== key)
+                            : [...plan.checks, key];
+                          const next = { ...plan, checks };
+                          setPlan(next);
+                          if (id) save(next);
+                        }}
+                      />
+                      <span>{item}</span>
+                    </label>
+                  );
+                })}
+              </fieldset>
+            ))}
+          </div>
+        )}
+
+        <div className="flex flex-wrap items-center gap-2">
+          <Button type="button" onClick={() => save()} disabled={!plan.name.trim()}>
+            {saved ? <Check aria-hidden="true" /> : <BookmarkPlus aria-hidden="true" />}
+            {saved ? "¡Guardado!" : id ? "Guardar cambios" : "Guardar plan"}
+          </Button>
+          {id && (
+            <Button
+              type="button"
+              variant="ghost"
+              className="text-slate-300"
+              onClick={() => {
+                onAnswer(`${unit.id}:p-${id}`, "");
+                setId(undefined);
+                setPlan(blank());
+              }}
+            >
+              <Trash2 aria-hidden="true" /> Borrar este plan
+            </Button>
+          )}
+          {!plan.name.trim() && (
+            <span className="text-xs text-slate-400">Ponle nombre para guardarlo.</span>
+          )}
+        </div>
+      </section>
       <Guide sections={data.guide.filter(({ title }) => title)} />
     </div>
   );
