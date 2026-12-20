@@ -834,6 +834,11 @@ test("lab student preview uses admin authorization and returns only published co
   expect((await handleCampus(request(), config)).status).toBe(403);
 
   const rpc = mock(async (url: string, init: RequestInit) => {
+    // The academy's analyses are read from private storage with the server's key, not the user's.
+    if (url.includes("/storage/v1/object/authenticated/academy-private/lab-analysis/")) {
+      expect(new Headers(init.headers).get("authorization")).not.toBe(`Bearer ${token}`);
+      return Response.json({ error: "not_found" }, { status: 400 });
+    }
     expect(url).toEndWith("/rest/v1/rpc/academy_lab_catalog");
     expect(JSON.parse(String(init.body))).toEqual({ target_program: program, admin_view: true });
     expect(new Headers(init.headers).get("authorization")).toBe(`Bearer ${token}`);
@@ -844,7 +849,7 @@ test("lab student preview uses admin authorization and returns only published co
   expect(response.status).toBe(200);
   expect(await response.json()).toEqual({ ...catalog, videos: [video], activity: [] });
   expect((await handleCampus(request("POST"), config)).status).toBe(405);
-  expect(rpc).toHaveBeenCalledTimes(1);
+  expect(rpc).toHaveBeenCalledTimes(2);
 });
 
 test("guided practice resolves the take label on the server and uses the verified participant", async () => {

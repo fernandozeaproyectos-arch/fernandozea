@@ -211,3 +211,66 @@ export async function draftLabAnalysis(
   if (!analysis) return { ok: false, status: 502, error: "lab-analysis-unavailable" };
   return { ok: true, analysis };
 }
+
+// The academy's analyses live in one private file per program, next to the course manual:
+// academy-private/lab-analysis/<program>.json. Only this server reads and writes it, with the
+// service key, after checking the caller; browsers never reach the file.
+const storedSchema = z.record(
+  z.string().uuid(),
+  z.object({ analysis: labAnalysisSchema, published: z.boolean(), updated_at: z.string() }),
+);
+export type StoredAnalyses = z.infer<typeof storedSchema>;
+
+type Upstream = (path: string, key: string, init?: RequestInit) => Promise<Response>;
+const analysesPath = (programId: string) =>
+  `/storage/v1/object/academy-private/lab-analysis/${programId}.json`;
+const auth = (key: string): Record<string, string> =>
+  key.startsWith("sb_") ? {} : { Authorization: `Bearer ${key}` };
+
+export async function readAnalyses(
+  upstream: Upstream,
+  key: string,
+  programId: string,
+): Promise<StoredAnalyses> {
+  const response = await upstream(
+    analysesPath(programId).replace("/object/", "/object/authenticated/"),
+    key,
+    { headers: auth(key), cache: "no-store" },
+  );
+  // No analysis has been saved yet.
+  if (response.status === 400 || response.status === 404) return {};
+  if (!response.ok) throw new Error("Analyses unavailable");
+  const parsed = storedSchema.safeParse(await response.json().catch(() => null));
+  if (!parsed.success) throw new Error("Analyses unreadable");
+  return parsed.data;
+}
+
+export async function writeAnalysis(
+  upstream: Upstream,
+  key: string,
+  programId: string,
+  videoId: string,
+  value: { analysis: LabAnalysis; published: boolean },
+) {
+  const current = await readAnalyses(upstream, key, programId);
+  current[videoId] = { ...value, updated_at: new Date().toISOString() };
+  const response = await upstream(analysesPath(programId), key, {
+    method: "POST",
+    headers: { ...auth(key), "Content-Type": "application/json", "x-upsert": "true" },
+    body: JSON.stringify(current),
+  });
+  if (!response.ok) throw new Error("Analysis not saved");
+}
+
+/** Adds the stored analyses to a catalog; viewers who are not administrators get published ones only. */
+export function withAnalyses<T extends { id: string }>(
+  videos: T[],
+  stored: StoredAnalyses,
+  admin: boolean,
+): (T & { analysis?: LabAnalysis; analysis_published?: boolean })[] {
+  return videos.map((video) => {
+    const entry = stored[video.id];
+    if (!entry || (!admin && !entry.published)) return video;
+    return { ...video, analysis: entry.analysis, analysis_published: entry.published };
+  });
+}

@@ -11,7 +11,7 @@ import {
 } from "./campus-lab";
 import { practiceAction } from "./campus-practice";
 import { handleCoach } from "./coach.server";
-import { draftLabAnalysis } from "./lab-analysis.server";
+import { draftLabAnalysis, readAnalyses, withAnalyses, writeAnalysis } from "./lab-analysis.server";
 import { handleCertificates } from "./certificates.server";
 import { canReadManual } from "./manual-access";
 import { courseSlides } from "../components/campus/course-fields";
@@ -393,6 +393,13 @@ export async function handleCampus(request: Request, env: unknown): Promise<Resp
 
     if (laboratory) {
       const params = { target_program: programId };
+      const labStorageKey = () => {
+        const key = z
+          .string()
+          .min(1)
+          .safeParse(bindings.SUPABASE_SERVICE_ROLE_KEY ?? bindings.ACADEMY_SUPABASE_SERVICE_KEY);
+        return key.success ? key.data : null;
+      };
       const view = url.searchParams.get("view");
       const studentPreview = view === "student-preview";
       if (method === "POST") {
@@ -400,13 +407,26 @@ export async function handleCampus(request: Request, env: unknown): Promise<Resp
         const action = labAction.safeParse(await request.json().catch(() => null));
         if (!action.success) return reply(400, { error: "lab-data" });
         if (action.data.action === "analysis") {
-          const saved = await rpc("academy_admin_lab_analysis", {
-            ...params,
-            target_video: action.data.video_id,
-            value: action.data.analysis,
-            publish: action.data.publish,
-          });
-          return saved.ok ? reply(200, await saved.json()) : labRpcError(saved);
+          const { video_id, analysis, publish } = action.data;
+          if (publish && !analysis.verdict) return reply(400, { error: "lab-analysis-empty" });
+          // The admin catalog checks the role and that the video belongs to the Laboratorio.
+          const catalog = await rpc("academy_lab_catalog", { ...params, admin_view: true });
+          if (!catalog.ok) return labRpcError(catalog);
+          const parsed = labCatalogSchema.safeParse(await catalog.json().catch(() => null));
+          if (!parsed.success) return reply(502, { error: "lab-catalog-contract" });
+          if (!parsed.data.videos.some(({ id }) => id === video_id))
+            return reply(404, { error: "lab-video-missing" });
+          const key = labStorageKey();
+          if (!key) return reply(503, { error: "lab-analysis-storage" });
+          try {
+            await writeAnalysis(upstream, key, programId, video_id, {
+              analysis,
+              published: publish,
+            });
+          } catch {
+            return reply(502, { error: "lab-analysis-storage" });
+          }
+          return reply(200, { ok: true, analysis_published: publish });
         }
         if (action.data.action === "analysis-draft") {
           const draft = action.data;
@@ -479,23 +499,26 @@ export async function handleCampus(request: Request, env: unknown): Promise<Resp
       });
       if (!result.ok) return labRpcError(result);
       const catalog = labCatalogSchema.safeParse(await result.json().catch(() => null));
-      return catalog.success
-        ? reply(
-            200,
-            studentPreview
-              ? {
-                  ...catalog.data,
-                  // The student preview shows only what students see: published videos and analyses.
-                  videos: catalog.data.videos
-                    .filter((video) => video.published)
-                    .map(({ analysis, ...video }) =>
-                      video.analysis_published ? { ...video, analysis } : video,
-                    ),
-                  activity: [],
-                }
-              : catalog.data,
-          )
-        : reply(502, { error: "lab-catalog-contract" });
+      if (!catalog.success) return reply(502, { error: "lab-catalog-contract" });
+      const adminView = view === "admin";
+      let stored = {};
+      const key = labStorageKey();
+      try {
+        if (key) stored = await readAnalyses(upstream, key, programId);
+      } catch {
+        // The library still works without analyses if the file cannot be read.
+      }
+      const videos = withAnalyses(
+        studentPreview
+          ? catalog.data.videos.filter((video) => video.published)
+          : catalog.data.videos,
+        stored,
+        adminView,
+      );
+      return reply(
+        200,
+        studentPreview ? { ...catalog.data, videos, activity: [] } : { ...catalog.data, videos },
+      );
     }
 
     if (practice) {
@@ -1067,7 +1090,6 @@ async function labRpcError(response: Response) {
       "Unknown video": "lab-video-missing",
       "Unavailable video": "lab-video-unavailable",
       "Invalid program": "lab-program",
-      "Empty analysis": "lab-analysis-empty",
     };
     const error = reasons[detail.message as keyof typeof reasons];
     if (typeof error === "string") return reply(400, { error });

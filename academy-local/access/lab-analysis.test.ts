@@ -1,6 +1,12 @@
 import { afterEach, expect, test } from "bun:test";
 import { readAnalysis, labAction } from "../../src/lib/campus-lab";
-import { draftLabAnalysis, normalizeAnalysis } from "../../src/lib/lab-analysis.server";
+import {
+  draftLabAnalysis,
+  normalizeAnalysis,
+  readAnalyses,
+  withAnalyses,
+  writeAnalysis,
+} from "../../src/lib/lab-analysis.server";
 
 const model = {
   verdict: "Apertura magistral con una pregunta.",
@@ -118,4 +124,44 @@ test("analysis actions are validated before reaching the database", () => {
     labAction.safeParse({ action: "analysis-draft", video_id: id, transcript: "", notes: "" })
       .success,
   ).toBe(true);
+});
+
+test("analyses are stored in one private file and students only get published ones", async () => {
+  const files = new Map<string, string>();
+  const calls: { path: string; method: string; headers: Record<string, string> }[] = [];
+  const upstream = async (path: string, _key: string, init: RequestInit = {}) => {
+    const method = init.method ?? "GET";
+    calls.push({ path, method, headers: (init.headers ?? {}) as Record<string, string> });
+    const name = path.replace("/authenticated/", "/");
+    if (method === "POST") {
+      files.set(name, String(init.body));
+      return Response.json({ Key: name });
+    }
+    const body = files.get(name);
+    return body ? new Response(body) : Response.json({ error: "not_found" }, { status: 400 });
+  };
+  const program = "00000000-0000-0000-0000-000000000011";
+  const draftId = "00000000-0000-0000-0000-000000000041";
+  const publishedId = "00000000-0000-0000-0000-000000000042";
+  expect(await readAnalyses(upstream, "service", program)).toEqual({});
+  const analysis = normalizeAnalysis(model, "video", { start: null, end: null })!;
+  await writeAnalysis(upstream, "service", program, draftId, { analysis, published: false });
+  await writeAnalysis(upstream, "service", program, publishedId, { analysis, published: true });
+  expect(calls.at(-1)?.path).toBe(
+    `/storage/v1/object/academy-private/lab-analysis/${program}.json`,
+  );
+  expect(calls.at(-1)?.headers["x-upsert"]).toBe("true");
+  expect(calls.at(-1)?.headers.Authorization).toBe("Bearer service");
+  const stored = await readAnalyses(upstream, "service", program);
+  expect(Object.keys(stored).sort()).toEqual([draftId, publishedId]);
+
+  const videos = [
+    { id: draftId },
+    { id: publishedId },
+    { id: "00000000-0000-0000-0000-000000000043" },
+  ];
+  const student = withAnalyses(videos, stored, false);
+  expect(student.map((video) => "analysis" in video)).toEqual([false, true, false]);
+  const admin = withAnalyses(videos, stored, true);
+  expect(admin.map((video) => video.analysis_published)).toEqual([false, true, undefined]);
 });

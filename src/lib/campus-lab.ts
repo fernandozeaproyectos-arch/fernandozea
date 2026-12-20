@@ -203,7 +203,7 @@ export const labCatalogSchema: z.ZodType<LabCatalog> = z.object({
       sort_order: z.number().int(),
       featured: z.boolean(),
       published: z.boolean(),
-      // Absent until migration 0009 is applied.
+      // Added by the campus server from the private analyses file, never by the database.
       analysis: z.unknown().optional(),
       analysis_published: z.boolean().optional(),
     }),

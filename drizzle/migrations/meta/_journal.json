@@ -64,13 +64,6 @@
       "when": 1795075200000,
       "tag": "0008_academy_coach_certificates",
       "breakpoints": true
-    },
-    {
-      "idx": 9,
-      "version": "7",
-      "when": 1795078800000,
-      "tag": "0009_academy_lab_analysis",
-      "breakpoints": true
     }
   ]
 }

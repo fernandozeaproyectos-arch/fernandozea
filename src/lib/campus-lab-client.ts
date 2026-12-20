@@ -37,6 +37,8 @@ export async function labRequest<T>(query = "", action?: LabAction, timeout = 20
         "La base de datos rechazó la solicitud del Laboratorio. Actualiza la biblioteca y vuelve a intentar.",
       "campus-migrations": "Falta aplicar la migración del Laboratorio en Supabase.",
       "lab-analysis-empty": "Escribe al menos el veredicto antes de publicar el análisis.",
+      "lab-analysis-storage":
+        "No se pudo guardar el análisis en el almacenamiento privado del campus. Vuelve a intentar.",
       "lab-analysis-video":
         "La IA no pudo ver este video (puede ser privado o demasiado largo). Pega su transcripción y vuelve a generar el borrador.",
       "lab-analysis-timeout":
