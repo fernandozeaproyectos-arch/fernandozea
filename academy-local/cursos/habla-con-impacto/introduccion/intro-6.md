@@ -2,23 +2,35 @@
 
 ## Frase
 
-Introduce una idea memorable. “La confianza no se anuncia: se demuestra”. Debe conectar con tu mensaje, nunca sustituirlo.
+Introduce una idea memorable. Debe conectar con tu mensaje, nunca sustituirlo.
+
+**Ejemplo:** “Comunicar no es lo que dices: es lo que la otra persona entiende”.
 
 ## Historia
 
 Humaniza y facilita recordar. Una experiencia breve y auténtica: situación, aprendizaje y vínculo con tu idea.
 
+**Ejemplo:** “La primera vez que presenté un proyecto, me aprendí cada palabra. Al terminar, pregunté qué recordaban… y nadie supo decirme la idea principal. Ese día entendí que hablar mucho no es lo mismo que comunicar”. Usa una experiencia tuya, real.
+
 ## Dato o estadística
 
 Da fundamento si es verificable. Aprende la cifra, la fuente, el año, la población y lo que significa. Nunca inventes porcentajes.
 
+**Ejemplo:** “En una encuesta a 815 universitarios de Estados Unidos (Dwyer y Davidson, 2012), 6 de cada 10 dijeron que les da miedo hablar en público. Fue el miedo más mencionado”.
+
+Ojo: el estudio no dice que le teman más que a la muerte; dice que fue el miedo que más personas eligieron. Cita los datos tal como son.
+
 ## Ejemplo o analogía
 
-Aclara lo abstracto. “La confianza es como un músculo: se fortalece con práctica”.
+Aclara lo abstracto.
+
+**Ejemplo:** “Comunicar es como pasar un balón: no basta con lanzarlo, alguien tiene que poder atraparlo”.
 
 ## Pregunta
 
-Activa la curiosidad. “¿De qué sirve una voz poderosa sin una idea que compartir?”
+Activa la curiosidad.
+
+**Ejemplo:** “¿Cuántas veces has dicho algo con toda claridad… y aun así te entendieron otra cosa?”
 
 Frases comodín: memoriza una o dos frases significativas, pero úsalas solo cuando sean pertinentes. Por ejemplo: “No podemos elegir todas nuestras circunstancias, pero sí cómo respondemos a ellas”. Primero atiende lo que te preguntan o lo que la situación necesita.
 
