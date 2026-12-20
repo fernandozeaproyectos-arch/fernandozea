@@ -18,7 +18,7 @@ export const previewCourseOptions: {
     label: "Curso Especializado en Certámenes de Belleza",
     ready: true,
   },
-  { slug: "habla-con-impacto", label: "Habla con Impacto (clases en preparación)", ready: false },
+  { slug: "habla-con-impacto", label: "Habla con Impacto", ready: true },
   { slug: "comunicacion-que-conecta", label: "Comunicación que Conecta", ready: true },
   { slug: "el-arte-de-convencer", label: "El Arte de Convencer", ready: true },
 ];

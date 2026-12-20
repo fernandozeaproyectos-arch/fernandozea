@@ -1,0 +1,4034 @@
+{
+ "title": "Habla con Impacto",
+ "slug": "habla-con-impacto",
+ "units": [
+  {
+   "id": "clase-01",
+   "kind": "session",
+   "title": "CLASE 01 · Punto de partida",
+   "sessionNumber": 1,
+   "liveForAll": true,
+   "blocks": [
+    {
+     "kind": "heading",
+     "text": "Reflexión para pensar y subrayar"
+    },
+    {
+     "kind": "paragraph",
+     "text": "“Nadie nace hablando bien en público: se entrena, igual que cualquier habilidad que hoy admiras en otra persona.”"
+    },
+    {
+     "kind": "heading",
+     "text": "Lo que vas a lograr"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Explicar con tus palabras las tres etapas del método: Pensar, Cuestionar y Comunicar."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Grabar un diagnóstico de 60 segundos y calificarlo con la rúbrica del curso."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Definir tres metas observables que podrás comparar en la clase 12."
+    },
+    {
+     "kind": "heading",
+     "text": "La idea clave"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Hablar en público no es un talento reservado para unas cuantas personas. Es un conjunto de habilidades concretas que se pueden observar, practicar y mejorar: ordenar una idea, elegir un ejemplo, sostener la mirada, hacer una pausa, responder una pregunta difícil. Cuando separas la oratoria en piezas, deja de ser un “don” y se convierte en un entrenamiento."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Este curso sigue el Método Fernando Zea, que tiene tres etapas:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Pensar. Antes de hablar decides qué quieres lograr y con quién. Una presentación sin propósito puede sonar fluida y aun así no servir para nada."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Cuestionar. Revisas tus ideas con honestidad: qué sabes, qué supones, de dónde sale cada dato y qué podría pensar alguien que no está de acuerdo."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Comunicar. Entrenas con grabación, cronómetro y retroalimentación concreta hasta que tu voz, tu cuerpo y tu mensaje digan lo mismo."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Cómo se estudia este curso"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Cada clase sigue el mismo recorrido: una reflexión, objetivos que puedes comprobar, la idea clave, lo que dice la investigación, un ejemplo, un entrenamiento guiado, preguntas que se guardan en tu campus y un breve quiz. Al final eliges una fortaleza y una mejora. Esa repetición es intencional: te permite concentrarte en practicar, no en descifrar el formato."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Tienes cuatro herramientas en el campus:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Estudio de Práctica: graba tomas de hasta tres minutos desde tu computadora o tu celular y vuelve a verlas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Coach Interactivo del Método Fernando Zea: analiza una toma, con tu permiso, y te entrega ritmo, pausas, muletillas, claridad del mensaje y estructura, con tres fortalezas y dos mejoras."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Laboratorio de Oratoria: videos seleccionados para observar técnicas en acción."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Mi ficha: tus datos, tu avance y, al terminar, tu diploma con folio verificable."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Por qué empezamos grabándote"
+    },
+    {
+     "kind": "paragraph",
+     "text": "La mayoría de las personas nunca se ha visto hablar. Tenemos una imagen mental de cómo sonamos que casi nunca coincide con lo que percibe el público. La grabación es incómoda al principio, pero es la forma más rápida de pasar de “creo que lo hago así” a “veo lo que hago”. Tu diagnóstico de hoy no es un examen: es la foto del punto de partida que vas a comparar con tu discurso final."
+    },
+    {
+     "kind": "heading",
+     "text": "Lo que dice la evidencia"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Ericsson, Krampe y Tesch-Römer (1993) estudiaron a músicos de alto nivel y encontraron que lo que mejor distinguía a quienes llegaban más lejos era la práctica deliberada: ejercicios diseñados para mejorar un aspecto concreto, con retroalimentación y repetición. No basta con hablar mucho; hay que practicar con intención."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Kruger y Dunning (1999) mostraron que, en varias habilidades, las personas con menor desempeño tienden a sobrestimar su nivel porque les faltan los criterios para evaluarse. Una rúbrica clara y una grabación te dan esos criterios."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Locke y Latham (2002), tras revisar décadas de investigación, concluyeron que las metas específicas y desafiantes producen mejor desempeño que el simple “haz tu mejor esfuerzo”. Por eso hoy escribirás metas que se puedan observar."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Mito: “hay quien nace para hablar en público y quien no”. El carisma que admiras en una buena conferencia casi siempre es el resultado visible de horas de ensayo, errores corregidos y retroalimentación. La personalidad influye en el estilo, no en la posibilidad de aprender."
+    },
+    {
+     "kind": "heading",
+     "text": "Ejemplo"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Dos personas se inscriben al mismo curso con el mismo objetivo: “quiero hablar mejor en público”."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Meta vaga: “Quiero tener más seguridad”. Después de doce semanas no sabe si avanzó, porque nunca definió cómo se ve esa seguridad."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Meta observable: “Quiero presentar dos minutos sin leer, mirando al público al menos la mitad del tiempo y con menos de cinco muletillas por minuto”. En la clase 12 puede comparar su diagnóstico con su discurso final y ver exactamente qué cambió."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Las dos personas sienten lo mismo al empezar. La diferencia es que la segunda convirtió una emoción en algo que se puede entrenar y medir."
+    },
+    {
+     "kind": "heading",
+     "text": "Entrenamiento"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Este es tu diagnóstico de punto de partida. No prepares un discurso perfecto: buscamos tu forma natural de hablar hoy."
+    },
+    {
+     "kind": "paragraph",
+     "text": "1. Elige un tema (3 min). Responde en voz alta: “¿Quién soy y qué quiero lograr al comunicar mejor?”. Anota solo tres palabras clave."
+    },
+    {
+     "kind": "paragraph",
+     "text": "2. Graba en el Estudio de Práctica (60 s con cronómetro). Colócate a la altura de los ojos, con luz de frente y la cámara a un brazo de distancia. Habla como si le explicaras tu respuesta a una persona que te importa."
+    },
+    {
+     "kind": "paragraph",
+     "text": "3. Mira la toma completa una vez, sin detenerla (2 min). Solo observa. Es normal que te incomode tu voz: casi a todas las personas les pasa."
+    },
+    {
+     "kind": "paragraph",
+     "text": "4. Analiza con el Coach Interactivo. Autoriza el análisis de esta toma. Anota tu ritmo (palabras por minuto), tus pausas y tus muletillas. Ese reporte es tu línea base."
+    },
+    {
+     "kind": "paragraph",
+     "text": "5. Califícate con la rúbrica (1 a 5) en cada criterio:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Claridad: ¿se entiende tu idea principal en una frase?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Estructura: ¿hay inicio, desarrollo y cierre?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Voz: volumen, ritmo y pausas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Cuerpo y mirada: postura, gestos y contacto con la cámara."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Conexión: ¿suena a ti hablando con alguien, o a alguien recitando?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "6. Escribe tres metas observables (5 min) con la forma: “En la clase 12 quiero ___, y lo voy a comprobar con ___”."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Guarda tu toma, tu reporte y tus calificaciones: volverás a ellos en las clases 6 y 12."
+    },
+    {
+     "kind": "heading",
+     "text": "Mi práctica"
+    },
+    {
+     "kind": "prompt",
+     "text": "¿En qué situaciones de tu vida te gustaría comunicar mejor y qué te ha costado hasta ahora?"
+    },
+    {
+     "kind": "prompt",
+     "text": "Al verte en la grabación, ¿qué te sorprendió para bien y qué quieres cambiar primero?"
+    },
+    {
+     "kind": "prompt",
+     "text": "Escribe tus tres metas observables para la clase 12."
+    },
+    {
+     "kind": "prompt",
+     "text": "¿Qué cifra del reporte del Coach Interactivo quieres mejorar y a cuánto te gustaría llegar?"
+    },
+    {
+     "kind": "heading",
+     "text": "Comprueba lo aprendido"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Te das cuenta de que en tu diagnóstico hablaste muy rápido y casi no hiciste pausas. ¿Qué es lo más útil hacer ahora?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) Borrar la grabación y repetirla hasta que salga bien."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) Guardarla como línea base y convertir lo que viste en una meta observable."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) Ignorarla, porque el primer intento nunca cuenta."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: b) La línea base sirve precisamente para comparar. Borrarla te quita la evidencia de tu avance."
+    },
+    {
+     "kind": "paragraph",
+     "text": "¿Cuál de estas metas es más fácil de entrenar y comprobar?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) “Quiero ser una persona más carismática”."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) “Quiero sentirme bien cuando hablo”."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) “Quiero presentar dos minutos sin leer y con menos de cinco muletillas por minuto”."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: c) Una meta específica indica qué practicar y cómo saber si lo lograste."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Según la investigación sobre práctica deliberada, ¿qué hace que hablar en público mejore con el tiempo?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) Hablar muchas veces, aunque nadie te dé retroalimentación."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) Practicar un aspecto concreto, recibir retroalimentación y repetir."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) Tener una personalidad extrovertida desde la infancia."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: b) La mejora viene de ejercicios con intención y retroalimentación, no solo de la cantidad de horas."
+    },
+    {
+     "kind": "heading",
+     "text": "Mi fortaleza de hoy y mi siguiente mejora"
+    },
+    {
+     "kind": "prompt",
+     "text": "Mi fortaleza de hoy fue…"
+    },
+    {
+     "kind": "prompt",
+     "text": "Mi siguiente mejora será…"
+    },
+    {
+     "kind": "heading",
+     "text": "Para la sesión en vivo"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Esta sesión es en vivo para las dos modalidades (autodidacta y mentoría), por Zoom (60 min) o presencial en Guadalajara (75 min)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Qué preparar: tu toma de 60 segundos, el reporte del Coach Interactivo, tu autoevaluación y tus tres metas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Cómo se trabaja:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "1. Metodología: Fernando Zea o un instructor del método presenta el recorrido de las 12 clases, cómo usar el campus y qué se evalúa en las clases 6 y 12."
+    },
+    {
+     "kind": "paragraph",
+     "text": "2. Presentaciones breves: cada participante se presenta en vivo en 60 segundos. El grupo escucha con una sola pregunta en mente: ¿qué recuerdo de esta persona?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "3. Retroalimentación: el instructor señala una fortaleza y una prioridad de mejora por persona, con base en la rúbrica."
+    },
+    {
+     "kind": "paragraph",
+     "text": "4. Compromiso: cada quien confirma sus metas y la primera práctica de la semana."
+    }
+   ],
+   "quiz": [
+    {
+     "question": "Te das cuenta de que en tu diagnóstico hablaste muy rápido y casi no hiciste pausas. ¿Qué es lo más útil hacer ahora?",
+     "options": [
+      "Borrar la grabación y repetirla hasta que salga bien.",
+      "Guardarla como línea base y convertir lo que viste en una meta observable.",
+      "Ignorarla, porque el primer intento nunca cuenta."
+     ],
+     "answer": "b",
+     "explanation": "La línea base sirve precisamente para comparar. Borrarla te quita la evidencia de tu avance."
+    },
+    {
+     "question": "¿Cuál de estas metas es más fácil de entrenar y comprobar?",
+     "options": [
+      "“Quiero ser una persona más carismática”.",
+      "“Quiero sentirme bien cuando hablo”.",
+      "“Quiero presentar dos minutos sin leer y con menos de cinco muletillas por minuto”."
+     ],
+     "answer": "c",
+     "explanation": "Una meta específica indica qué practicar y cómo saber si lo lograste."
+    },
+    {
+     "question": "Según la investigación sobre práctica deliberada, ¿qué hace que hablar en público mejore con el tiempo?",
+     "options": [
+      "Hablar muchas veces, aunque nadie te dé retroalimentación.",
+      "Practicar un aspecto concreto, recibir retroalimentación y repetir.",
+      "Tener una personalidad extrovertida desde la infancia."
+     ],
+     "answer": "b",
+     "explanation": "La mejora viene de ejercicios con intención y retroalimentación, no solo de la cantidad de horas."
+    }
+   ]
+  },
+  {
+   "id": "clase-02",
+   "kind": "session",
+   "title": "CLASE 02 · Nervios y audiencia",
+   "sessionNumber": 2,
+   "liveForAll": false,
+   "blocks": [
+    {
+     "kind": "heading",
+     "text": "Reflexión para pensar y subrayar"
+    },
+    {
+     "kind": "paragraph",
+     "text": "“Los nervios no significan que no estés a la altura: significan que lo que vas a decir te importa.”"
+    },
+    {
+     "kind": "heading",
+     "text": "Lo que vas a lograr"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Aplicar una rutina de respiración y reinterpretación de los nervios antes de hablar."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Diseñar una escalera de exposición gradual con cinco situaciones reales."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Completar una ficha de audiencia y adaptar un mensaje a lo que esa audiencia necesita."
+    },
+    {
+     "kind": "heading",
+     "text": "La idea clave"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Los nervios son energía sin dirección"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Antes de hablar, el cuerpo se activa: el corazón se acelera, la respiración se vuelve corta, las manos se enfrían. Es la misma respuesta que aparece antes de una competencia o de una cita importante. El problema no es la activación, sino lo que nos decimos sobre ella. Si la interpretas como “algo va mal”, la ansiedad crece. Si la interpretas como “mi cuerpo se está preparando”, esa energía puede ayudarte a hablar con más presencia."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El objetivo de esta clase no es que dejes de sentir nervios. Es que sepas qué hacer con ellos en tres momentos:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Antes: preparación suficiente, una primera frase ensayada y una rutina corporal breve."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Durante: respiración lenta, una mirada amable en el público y permiso para hacer pausas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Después: revisar qué funcionó, en lugar de repasar solo lo que salió mal."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Exposición gradual"
+    },
+    {
+     "kind": "paragraph",
+     "text": "La confianza para hablar se construye como la condición física: con cargas que aumentan poco a poco. Si tu único entrenamiento es el gran discurso del año, cada vez será igual de difícil. Si hablas en situaciones pequeñas y frecuentes, el cuerpo aprende que puede hacerlo."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La audiencia primero"
+    },
+    {
+     "kind": "paragraph",
+     "text": "La segunda mitad de esta clase cambia el foco: de ti a las personas que te escuchan. Cuando piensas en la audiencia, la pregunta deja de ser “¿cómo me veo?” y se vuelve “¿qué necesitan entender?”. Ese cambio, por sí solo, reduce la ansiedad y mejora el mensaje. Una ficha de audiencia responde cinco preguntas: quiénes son, qué saben del tema, qué les preocupa, qué esperan de ti y qué podría hacer que se desconecten."
+    },
+    {
+     "kind": "heading",
+     "text": "Lo que dice la evidencia"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Jamieson, Mendes, Blackstock y Schmader (2010) pidieron a un grupo de estudiantes que interpretara su activación como algo que podía mejorar su desempeño antes de un examen de matemáticas. Ese grupo obtuvo mejores resultados que el grupo de control."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Brooks (2014) encontró que decirse “siento entusiasmo” antes de hablar en público funcionaba mejor que intentar calmarse: las personas fueron evaluadas como más persuasivas y con más confianza."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Gilovich, Medvec y Savitsky (2000) describieron el efecto foco: sobrestimamos cuánto nota la gente nuestros errores y detalles. Lo que a ti te parece evidente, para el público suele pasar desapercibido."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Savitsky y Gilovich (2003) estudiaron la ilusión de transparencia al hablar en público: creemos que los nervios se nos notan mucho más de lo que realmente se perciben. Quienes conocieron este dato antes de hablar dieron discursos mejor evaluados."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Zaccaro y colaboradores (2018), en una revisión sistemática, encontraron que las técnicas de respiración lenta se asocian con mayor sensación de calma y menor activación."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Mito: “imagina a tu público en ropa interior”. Es un consejo popular sin respaldo. Distraerte del público te aleja justo de lo que más ayuda: concentrarte en comunicarle algo útil."
+    },
+    {
+     "kind": "heading",
+     "text": "Ejemplo"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Una persona debe presentar un informe de diez minutos ante la dirección de su empresa."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Sin estrategia: la noche anterior repasa todo lo que podría salir mal. Antes de entrar se dice “tengo que tranquilizarme”, no lo logra y empieza leyendo la diapositiva para no mirar a nadie."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Con estrategia: completa una ficha de audiencia y descubre que a la dirección le importan dos cosas: el costo y el plazo. Ensaya su primera frase hasta poder decirla sin pensar: “Les traigo una forma de terminar el proyecto tres semanas antes sin aumentar el presupuesto”. Cinco minutos antes hace la respiración 4-6 y se dice “esta energía me ayuda a presentar”. Siente los mismos nervios, pero ahora tiene a dónde dirigirlos."
+    },
+    {
+     "kind": "heading",
+     "text": "Entrenamiento"
+    },
+    {
+     "kind": "paragraph",
+     "text": "1. Respiración 4-6 (3 min con cronómetro). Inhala por la nariz contando cuatro y exhala lento por la boca contando seis. Repite durante tres minutos. Observa cómo cambia tu ritmo cardiaco."
+    },
+    {
+     "kind": "paragraph",
+     "text": "2. Reinterpretación (1 min). Escribe la frase que vas a usar antes de hablar. Por ejemplo: “Mi cuerpo se está preparando para algo que me importa”."
+    },
+    {
+     "kind": "paragraph",
+     "text": "3. Escalera de exposición (10 min). Escribe cinco situaciones, de la más fácil a la más difícil. Ejemplo: dar tu opinión en una conversación de tres personas; hacer una pregunta en una junta; presentarte ante un grupo pequeño; explicar un tema durante dos minutos; dar un discurso formal. Elige el primer escalón para practicarlo esta semana."
+    },
+    {
+     "kind": "paragraph",
+     "text": "4. Ficha de audiencia (10 min). Piensa en una presentación real que tengas pronto y responde: ¿quiénes son?, ¿qué saben?, ¿qué les preocupa?, ¿qué esperan de ti?, ¿qué los desconectaría?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "5. Graba (90 s). En el Estudio de Práctica, explica tu tema a esa audiencia. Haz la respiración 4-6 justo antes de grabar."
+    },
+    {
+     "kind": "paragraph",
+     "text": "6. Coach Interactivo. Compara el reporte con tu línea base de la clase 1. ¿Cambió tu ritmo? ¿Hiciste más pausas?"
+    },
+    {
+     "kind": "heading",
+     "text": "Mi práctica"
+    },
+    {
+     "kind": "prompt",
+     "text": "¿Qué te dices hoy antes de hablar en público y qué frase quieres usar a partir de ahora?"
+    },
+    {
+     "kind": "prompt",
+     "text": "¿Cuál es el primer escalón de tu escalera de exposición y cuándo lo vas a practicar?"
+    },
+    {
+     "kind": "prompt",
+     "text": "Según tu ficha, ¿qué es lo que más le importa a tu audiencia y cómo cambia eso tu mensaje?"
+    },
+    {
+     "kind": "heading",
+     "text": "Comprueba lo aprendido"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Minutos antes de presentar sientes el corazón acelerado. Según la investigación, ¿qué te conviene decirte?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) “Tengo que calmarme ya”."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) “Esta energía me ayuda: mi cuerpo se está preparando”."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) “Seguro todo el público nota que tengo nervios”."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: b) Reinterpretar la activación como energía útil mejora el desempeño más que intentar suprimirla."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Después de tu presentación te preocupa que todo el público haya notado que te temblaba la voz. ¿Qué explica mejor esa preocupación?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) La ilusión de transparencia: los nervios se perciben mucho menos de lo que creemos."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) Que el público siempre detecta cualquier error."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) Que no tienes talento para hablar en público."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: a) Creemos que nuestros nervios son evidentes, pero el público rara vez los nota con la intensidad que imaginamos."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Vas a explicar un proyecto técnico a personas de otra área. ¿Qué pregunta de tu ficha de audiencia es la más importante?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) ¿Qué saben del tema y qué les preocupa?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) ¿Cuánta información técnica puedo incluir?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) ¿Cómo me voy a ver frente a ellas?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: a) Adaptar el mensaje depende de lo que la audiencia ya sabe y de lo que le importa."
+    },
+    {
+     "kind": "heading",
+     "text": "Mi fortaleza de hoy y mi siguiente mejora"
+    },
+    {
+     "kind": "prompt",
+     "text": "Mi fortaleza de hoy fue…"
+    },
+    {
+     "kind": "prompt",
+     "text": "Mi siguiente mejora será…"
+    },
+    {
+     "kind": "heading",
+     "text": "Para la sesión en vivo"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Sesión para la mentoría en vivo (Zoom 60 min o presencial 75 min). Si estudias en modalidad autodidacta, haz el mismo ejercicio por tu cuenta y califícate con la rúbrica."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Qué preparar: tu escalera de exposición, tu ficha de audiencia y tu toma de 90 segundos."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Cómo se trabaja:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "1. Respiración guiada en grupo antes de empezar a hablar."
+    },
+    {
+     "kind": "paragraph",
+     "text": "2. Rondas de exposición: cada participante habla 30 segundos, luego 60 y luego 90, con temas cada vez más personales."
+    },
+    {
+     "kind": "paragraph",
+     "text": "3. Cambio de audiencia: el instructor asigna una audiencia distinta (la dirección, un grupo de estudiantes, clientes) y cada persona adapta el mismo mensaje."
+    },
+    {
+     "kind": "paragraph",
+     "text": "4. Retroalimentación centrada en qué cambió cuando el foco pasó de ti a la audiencia."
+    }
+   ],
+   "quiz": [
+    {
+     "question": "Minutos antes de presentar sientes el corazón acelerado. Según la investigación, ¿qué te conviene decirte?",
+     "options": [
+      "“Tengo que calmarme ya”.",
+      "“Esta energía me ayuda: mi cuerpo se está preparando”.",
+      "“Seguro todo el público nota que tengo nervios”."
+     ],
+     "answer": "b",
+     "explanation": "Reinterpretar la activación como energía útil mejora el desempeño más que intentar suprimirla."
+    },
+    {
+     "question": "Después de tu presentación te preocupa que todo el público haya notado que te temblaba la voz. ¿Qué explica mejor esa preocupación?",
+     "options": [
+      "La ilusión de transparencia: los nervios se perciben mucho menos de lo que creemos.",
+      "Que el público siempre detecta cualquier error.",
+      "Que no tienes talento para hablar en público."
+     ],
+     "answer": "a",
+     "explanation": "Creemos que nuestros nervios son evidentes, pero el público rara vez los nota con la intensidad que imaginamos."
+    },
+    {
+     "question": "Vas a explicar un proyecto técnico a personas de otra área. ¿Qué pregunta de tu ficha de audiencia es la más importante?",
+     "options": [
+      "¿Qué saben del tema y qué les preocupa?",
+      "¿Cuánta información técnica puedo incluir?",
+      "¿Cómo me voy a ver frente a ellas?"
+     ],
+     "answer": "a",
+     "explanation": "Adaptar el mensaje depende de lo que la audiencia ya sabe y de lo que le importa."
+    }
+   ]
+  },
+  {
+   "id": "clase-03",
+   "kind": "session",
+   "title": "CLASE 03 · Mensaje y pensamiento crítico",
+   "sessionNumber": 3,
+   "liveForAll": false,
+   "blocks": [
+    {
+     "kind": "heading",
+     "text": "Reflexión para pensar y subrayar"
+    },
+    {
+     "kind": "paragraph",
+     "text": "“Si no puedes decir tu idea en una frase, todavía no es una idea: es un tema.”"
+    },
+    {
+     "kind": "heading",
+     "text": "Lo que vas a lograr"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Formular el mensaje central de una presentación en una frase de menos de 25 palabras."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Distinguir hechos, opiniones e inferencias en un texto o discurso."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Verificar un dato con al menos dos fuentes independientes antes de usarlo."
+    },
+    {
+     "kind": "heading",
+     "text": "La idea clave"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Tema no es mensaje"
+    },
+    {
+     "kind": "paragraph",
+     "text": "“Hablaré sobre el cambio climático” es un tema. “Cada familia puede reducir su consumo de energía en casa con tres cambios que no cuestan dinero” es un mensaje. El tema dice de qué vas a hablar; el mensaje dice qué quieres que la audiencia piense, sienta o haga al terminar."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Para construir tu mensaje central usa esta fórmula: para [audiencia], quiero que [piense, sienta o haga] [algo concreto], porque [la razón más importante]. Después redúcela a una frase que cualquiera pueda repetir."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Una buena prueba es la del elevador: si solo tuvieras 30 segundos con la persona más importante de tu audiencia, ¿qué le dirías? Lo que quede después de esa compresión es tu mensaje."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Cuestionar antes de hablar"
+    },
+    {
+     "kind": "paragraph",
+     "text": "La etapa Cuestionar del método te pide revisar tu propio mensaje con la exigencia con la que revisarías el de alguien más. Usa tres preguntas:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• ¿Es un hecho, una opinión o una inferencia? Un hecho se puede verificar (“las ventas bajaron 12 % en marzo”). Una opinión expresa una valoración (“fue un mal mes”). Una inferencia conecta datos con una conclusión (“bajaron porque subimos el precio”). Las tres son válidas, pero debes saber cuál estás usando."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• ¿De dónde sale el dato? Nombra la fuente, su fecha y quién la produjo. Si no puedes atribuir un dato, no lo uses."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• ¿Qué sesgo podría estar influyendo? El más común es el sesgo de confirmación: buscar y recordar solo la información que confirma lo que ya creemos."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Verificar como lo hacen los profesionales"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Cuando encuentres un dato en internet, no te quedes en la página que lo publica. Abre otras pestañas y busca qué dicen otras fuentes sobre ese sitio y ese dato. Esa técnica se llama lectura lateral."
+    },
+    {
+     "kind": "heading",
+     "text": "Lo que dice la evidencia"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Camerer, Loewenstein y Weber (1989) describieron la maldición del conocimiento: cuando sabemos algo, nos cuesta imaginar cómo lo ve quien no lo sabe. Por eso quienes dominan un tema suelen explicarlo peor de lo que creen."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Newton (1990), en un experimento de la Universidad de Stanford, pidió a unas personas que tamborilearan canciones conocidas para que otras las adivinaran. Quienes tamborileaban creían que acertarían cerca de la mitad; acertaron alrededor de una de cada cuarenta."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Wineburg y McGrew (2019) compararon cómo evaluaban sitios web profesionales de la historia, estudiantes de una universidad de élite y profesionales de la verificación de datos. Quienes verificaban datos acertaban más y en menos tiempo porque practicaban la lectura lateral."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Open Science Collaboration (2015) intentó replicar 100 estudios de psicología publicados y obtuvo resultados significativos en menos de la mitad. Un solo estudio es una pista, no una ley."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Mito: “si lo dice un estudio, es verdad”. Un estudio aislado puede estar equivocado o mal interpretado. Busca revisiones que reúnan muchos estudios y comprueba que la conclusión que citas sea la del estudio y no la de un titular."
+    },
+    {
+     "kind": "heading",
+     "text": "Ejemplo"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Una persona prepara una charla para madres y padres de familia sobre el uso del celular en la adolescencia."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Versión sin cuestionar: “Está comprobado que el celular destruye el cerebro de los jóvenes. Lo leí en un artículo”. Mezcla una opinión fuerte con un dato sin fuente y una conclusión exagerada."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Versión cuestionada: “Mi mensaje es que pueden acordar reglas de uso en casa sin prohibir el celular (mensaje central). Hay estudios que asocian el uso excesivo con dormir menos; la evidencia sobre otros efectos todavía se discute (hechos y límites). Por eso propongo tres acuerdos sencillos que pueden probar este mes (propuesta)”."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La segunda versión es menos dramática y mucho más creíble. Además, nadie puede desmentirla con una búsqueda de cinco minutos."
+    },
+    {
+     "kind": "heading",
+     "text": "Entrenamiento"
+    },
+    {
+     "kind": "paragraph",
+     "text": "1. Mensaje central (10 min). Elige una presentación real. Escribe la fórmula completa y redúcela a una frase de menos de 25 palabras."
+    },
+    {
+     "kind": "paragraph",
+     "text": "2. Reto de 30 segundos (5 min). Con cronómetro, explica tu mensaje en voz alta en 30 segundos. Si no te alcanza el tiempo, tu mensaje todavía es un tema."
+    },
+    {
+     "kind": "paragraph",
+     "text": "3. Clasifica (10 min). Escribe cinco afirmaciones que usarías en tu presentación. Marca cada una como hecho, opinión o inferencia."
+    },
+    {
+     "kind": "paragraph",
+     "text": "4. Verifica (15 min). Elige el dato más importante y búscalo con lectura lateral en al menos dos fuentes independientes. Anota fuente, fecha y autor."
+    },
+    {
+     "kind": "paragraph",
+     "text": "5. Graba (60 s). En el Estudio de Práctica, presenta tu mensaje central y tu dato verificado, mencionando la fuente."
+    },
+    {
+     "kind": "paragraph",
+     "text": "6. Coach Interactivo. Revisa en el reporte la sección de mensaje central. ¿El Coach entendió la misma idea que tú querías transmitir?"
+    },
+    {
+     "kind": "heading",
+     "text": "Mi práctica"
+    },
+    {
+     "kind": "prompt",
+     "text": "Escribe tu mensaje central en una frase de menos de 25 palabras."
+    },
+    {
+     "kind": "prompt",
+     "text": "¿Qué afirmación de tu presentación era una opinión que presentabas como hecho?"
+    },
+    {
+     "kind": "prompt",
+     "text": "¿Qué dato verificaste, en qué fuentes y qué descubriste al hacerlo?"
+    },
+    {
+     "kind": "prompt",
+     "text": "¿En qué tema dominas tanto la información que podrías estar explicándolo peor de lo que crees?"
+    },
+    {
+     "kind": "heading",
+     "text": "Comprueba lo aprendido"
+    },
+    {
+     "kind": "paragraph",
+     "text": "“Las ventas bajaron porque subimos el precio”. ¿Qué tipo de afirmación es?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) Un hecho verificable."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) Una inferencia que conecta un dato con una causa."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) Una opinión personal sin relación con los datos."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: b) Que las ventas bajaron es un hecho; que fue por el precio es una inferencia que necesita sustento."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Encuentras un dato sorprendente en un sitio que no conoces. ¿Qué haces primero?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) Lo citas, porque el sitio se ve profesional."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) Abres otras fuentes para ver qué dicen sobre ese sitio y ese dato."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) Lo descartas, porque nada en internet es confiable."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: b) La lectura lateral consiste en comprobar fuera de la página qué tan confiable es la fuente y el dato."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Tu compañera, especialista en finanzas, explica un tema y nadie le entiende, aunque ella cree que fue muy clara. ¿Qué lo explica mejor?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) La maldición del conocimiento."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) El sesgo de confirmación."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) La ilusión de transparencia."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: a) Cuando dominamos un tema, olvidamos cómo se ve desde fuera y omitimos pasos que para nosotros son obvios."
+    },
+    {
+     "kind": "heading",
+     "text": "Mi fortaleza de hoy y mi siguiente mejora"
+    },
+    {
+     "kind": "prompt",
+     "text": "Mi fortaleza de hoy fue…"
+    },
+    {
+     "kind": "prompt",
+     "text": "Mi siguiente mejora será…"
+    },
+    {
+     "kind": "heading",
+     "text": "Para la sesión en vivo"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Sesión para la mentoría en vivo (Zoom 60 min o presencial 75 min). Si estudias en modalidad autodidacta, haz el mismo ejercicio por tu cuenta y califícate con la rúbrica."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Qué preparar: tu mensaje central, tus cinco afirmaciones clasificadas y tu dato verificado."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Cómo se trabaja:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "1. Ronda de elevador: cada participante dice su mensaje en 30 segundos y el grupo lo repite con sus palabras. Si el grupo no puede repetirlo, se reescribe en vivo."
+    },
+    {
+     "kind": "paragraph",
+     "text": "2. Detector de afirmaciones: el instructor lee fragmentos de discursos reales y el grupo identifica hechos, opiniones e inferencias."
+    },
+    {
+     "kind": "paragraph",
+     "text": "3. Verificación en vivo: se revisa un dato elegido por el grupo con lectura lateral."
+    },
+    {
+     "kind": "paragraph",
+     "text": "4. Retroalimentación sobre claridad y solidez del mensaje."
+    }
+   ],
+   "quiz": [
+    {
+     "question": "“Las ventas bajaron porque subimos el precio”. ¿Qué tipo de afirmación es?",
+     "options": [
+      "Un hecho verificable.",
+      "Una inferencia que conecta un dato con una causa.",
+      "Una opinión personal sin relación con los datos."
+     ],
+     "answer": "b",
+     "explanation": "Que las ventas bajaron es un hecho; que fue por el precio es una inferencia que necesita sustento."
+    },
+    {
+     "question": "Encuentras un dato sorprendente en un sitio que no conoces. ¿Qué haces primero?",
+     "options": [
+      "Lo citas, porque el sitio se ve profesional.",
+      "Abres otras fuentes para ver qué dicen sobre ese sitio y ese dato.",
+      "Lo descartas, porque nada en internet es confiable."
+     ],
+     "answer": "b",
+     "explanation": "La lectura lateral consiste en comprobar fuera de la página qué tan confiable es la fuente y el dato."
+    },
+    {
+     "question": "Tu compañera, especialista en finanzas, explica un tema y nadie le entiende, aunque ella cree que fue muy clara. ¿Qué lo explica mejor?",
+     "options": [
+      "La maldición del conocimiento.",
+      "El sesgo de confirmación.",
+      "La ilusión de transparencia."
+     ],
+     "answer": "a",
+     "explanation": "Cuando dominamos un tema, olvidamos cómo se ve desde fuera y omitimos pasos que para nosotros son obvios."
+    }
+   ]
+  },
+  {
+   "id": "clase-04",
+   "kind": "session",
+   "title": "CLASE 04 · Emoción, razón e historias",
+   "sessionNumber": 4,
+   "liveForAll": false,
+   "blocks": [
+    {
+     "kind": "heading",
+     "text": "Reflexión para pensar y subrayar"
+    },
+    {
+     "kind": "paragraph",
+     "text": "“Los datos convencen a la mente; las historias le dan a la mente un motivo para recordar.”"
+    },
+    {
+     "kind": "heading",
+     "text": "Lo que vas a lograr"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Identificar credibilidad, emoción y lógica en un discurso propio o ajeno."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Construir una historia breve con personaje, conflicto, decisión y aprendizaje."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Unir una historia con un dato verificable para sostener un mismo mensaje en 90 segundos."
+    },
+    {
+     "kind": "heading",
+     "text": "La idea clave"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Los tres caminos de la persuasión"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Hace más de 2,300 años, Aristóteles describió en su Retórica tres medios para convencer que siguen vigentes:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Credibilidad (ethos): por qué deberían escucharte. Se construye con competencia, honestidad y buena voluntad hacia la audiencia."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Emoción (pathos): cómo se siente la audiencia frente a tu idea. No es dramatismo; es conectar tu propuesta con lo que a la gente le importa."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Lógica (logos): las razones y la evidencia que hacen que tu conclusión se sostenga."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Un buen discurso equilibra los tres. Solo lógica suena frío y rara vez mueve a la acción. Solo emoción convence hoy y se cae mañana, cuando alguien revisa los datos. Solo credibilidad (“confía en mí”) pide fe en lugar de ofrecer razones."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La historia como puente"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Una historia bien contada une los tres caminos: muestra quién eres (credibilidad), despierta interés (emoción) e ilustra un argumento (lógica). Para que funcione necesita cuatro piezas:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "1. Personaje: alguien con quien la audiencia pueda identificarse."
+    },
+    {
+     "kind": "paragraph",
+     "text": "2. Conflicto: un problema, una tensión o una decisión difícil."
+    },
+    {
+     "kind": "paragraph",
+     "text": "3. Decisión: lo que el personaje hizo."
+    },
+    {
+     "kind": "paragraph",
+     "text": "4. Aprendizaje: lo que esa historia demuestra y que conecta con tu mensaje central."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La historia no reemplaza al dato. Lo acompaña. Primero haces que la audiencia sienta el problema con un caso concreto; después muestras con evidencia que ese caso no es una excepción."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Historias verdaderas"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Usa historias reales: propias, de personas que te dieron permiso o casos públicos documentados. Si construyes un ejemplo hipotético, dilo con claridad (“imagina a una persona que…”). Presentar como real una anécdota inventada puede funcionar una vez, pero cuando se descubre destruye tu credibilidad."
+    },
+    {
+     "kind": "heading",
+     "text": "Lo que dice la evidencia"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Small, Loewenstein y Slovic (2007) compararon donaciones para una campaña contra el hambre. Las personas donaron más cuando conocieron la historia de una niña con nombre y fotografía que cuando leyeron estadísticas sobre millones de personas afectadas. Las historias concretas movilizan más que las cifras abstractas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Green y Brock (2000) llamaron transportación narrativa al estado en el que una historia nos absorbe. Cuanto más transportada se siente una persona, más tiende a adoptar las creencias que la historia sugiere y menos busca contraargumentos."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Damasio (1994) estudió a pacientes con lesiones en zonas del cerebro relacionadas con la emoción. Conservaban su capacidad de razonar, pero tenían enormes dificultades para tomar decisiones cotidianas. La emoción no es enemiga del buen juicio: participa en él."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Mito: “para convencer basta con tener la razón”. Tener los mejores datos no garantiza que la audiencia los escuche. Si la gente no siente que el tema le importa, ni siquiera procesa tus argumentos. La emoción abre la puerta; la lógica sostiene la decisión."
+    },
+    {
+     "kind": "heading",
+     "text": "Ejemplo"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Una persona quiere convencer al comité de su colonia de instalar mejor iluminación en una calle."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Solo lógica: “Según el reporte municipal, la calle tiene cuatro lámparas fundidas en 300 metros”. Es un dato útil, pero nadie se mueve."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Historia y dato: “El martes, una vecina de 70 años regresaba de la farmacia a las siete de la noche. No vio un desnivel en la banqueta y se cayó. Hoy tiene un yeso en la muñeca (personaje y conflicto). Revisé el reporte municipal: hay cuatro lámparas fundidas en esos 300 metros, y es la ruta que usan muchas personas para llegar al transporte (dato verificable). Propongo que hoy firmemos la solicitud de reparación (decisión que pide el discurso)”."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La historia hace que el comité imagine el problema; el dato demuestra que no es un caso aislado; la propuesta les dice qué hacer."
+    },
+    {
+     "kind": "heading",
+     "text": "Entrenamiento"
+    },
+    {
+     "kind": "paragraph",
+     "text": "1. Detecta los tres caminos (10 min). Elige un discurso del Laboratorio de Oratoria. Anota un ejemplo de credibilidad, uno de emoción y uno de lógica. ¿Cuál predomina?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "2. Tu banco de historias (10 min). Escribe tres historias reales de tu vida que podrías usar en presentaciones: un error del que aprendiste, una decisión difícil y un momento en que alguien te ayudó."
+    },
+    {
+     "kind": "paragraph",
+     "text": "3. Estructura una historia (10 min). Elige una y escríbela en cuatro líneas: personaje, conflicto, decisión y aprendizaje."
+    },
+    {
+     "kind": "paragraph",
+     "text": "4. Une historia y dato (5 min). Busca un dato verificable que muestre que tu historia representa algo más grande."
+    },
+    {
+     "kind": "paragraph",
+     "text": "5. Reto de 90 segundos. Graba en el Estudio de Práctica: historia (45 s), dato (20 s) y mensaje con propuesta (25 s)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "6. Coach Interactivo. Revisa si el reporte identifica tu mensaje central y qué dice sobre la estructura. Si el Coach no encontró el mensaje, tu historia quizá se quedó sin conclusión."
+    },
+    {
+     "kind": "heading",
+     "text": "Mi práctica"
+    },
+    {
+     "kind": "prompt",
+     "text": "¿Cuál de los tres caminos usas más al hablar y cuál dejas de lado?"
+    },
+    {
+     "kind": "prompt",
+     "text": "Escribe tu historia en cuatro líneas: personaje, conflicto, decisión y aprendizaje."
+    },
+    {
+     "kind": "prompt",
+     "text": "¿Qué dato verificable acompaña tu historia y de qué fuente lo obtuviste?"
+    },
+    {
+     "kind": "heading",
+     "text": "Comprueba lo aprendido"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Tu presentación tiene cifras correctas, pero el público la escucha sin interés. ¿Qué te conviene agregar?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) Más cifras para reforzar el argumento."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) Un caso concreto que muestre a quién afecta el problema, seguido de tus datos."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) Un tono más fuerte para imponer tu postura."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: b) Un caso concreto despierta interés y los datos demuestran que no es una excepción."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Quieres usar una historia que escuchaste, pero no sabes si es verdadera. ¿Qué haces?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) La cuentas como si te hubiera pasado a ti."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) La presentas como un ejemplo hipotético o buscas un caso documentado."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) La cuentas sin aclarar nada, porque todas las historias se exageran."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: b) Una historia presentada como real que resulta falsa destruye tu credibilidad."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Según la investigación de Damasio, ¿qué papel tiene la emoción en las decisiones?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) Ninguno: las buenas decisiones son solo racionales."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) Participa en el buen juicio; sin ella decidir se vuelve muy difícil."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) Siempre distorsiona las decisiones y hay que eliminarla."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: b) Las personas con daño en áreas emocionales razonaban, pero no lograban decidir en su vida diaria."
+    },
+    {
+     "kind": "heading",
+     "text": "Mi fortaleza de hoy y mi siguiente mejora"
+    },
+    {
+     "kind": "prompt",
+     "text": "Mi fortaleza de hoy fue…"
+    },
+    {
+     "kind": "prompt",
+     "text": "Mi siguiente mejora será…"
+    },
+    {
+     "kind": "heading",
+     "text": "Para la sesión en vivo"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Sesión para la mentoría en vivo (Zoom 60 min o presencial 75 min). Si estudias en modalidad autodidacta, haz el mismo ejercicio por tu cuenta y califícate con la rúbrica."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Qué preparar: tu banco de tres historias y tu toma de 90 segundos."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Cómo se trabaja:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "1. Clasificación en grupo: el instructor presenta fragmentos de discursos y el grupo identifica credibilidad, emoción y lógica."
+    },
+    {
+     "kind": "paragraph",
+     "text": "2. Historias en vivo: cada participante cuenta su historia de 90 segundos. El grupo responde dos preguntas: ¿qué sentí? y ¿qué idea me llevo?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "3. Ajuste: el instructor ayuda a recortar detalles que no aportan y a conectar la historia con el mensaje central."
+    },
+    {
+     "kind": "paragraph",
+     "text": "4. Retroalimentación individual con la rúbrica del curso."
+    }
+   ],
+   "quiz": [
+    {
+     "question": "Tu presentación tiene cifras correctas, pero el público la escucha sin interés. ¿Qué te conviene agregar?",
+     "options": [
+      "Más cifras para reforzar el argumento.",
+      "Un caso concreto que muestre a quién afecta el problema, seguido de tus datos.",
+      "Un tono más fuerte para imponer tu postura."
+     ],
+     "answer": "b",
+     "explanation": "Un caso concreto despierta interés y los datos demuestran que no es una excepción."
+    },
+    {
+     "question": "Quieres usar una historia que escuchaste, pero no sabes si es verdadera. ¿Qué haces?",
+     "options": [
+      "La cuentas como si te hubiera pasado a ti.",
+      "La presentas como un ejemplo hipotético o buscas un caso documentado.",
+      "La cuentas sin aclarar nada, porque todas las historias se exageran."
+     ],
+     "answer": "b",
+     "explanation": "Una historia presentada como real que resulta falsa destruye tu credibilidad."
+    },
+    {
+     "question": "Según la investigación de Damasio, ¿qué papel tiene la emoción en las decisiones?",
+     "options": [
+      "Ninguno: las buenas decisiones son solo racionales.",
+      "Participa en el buen juicio; sin ella decidir se vuelve muy difícil.",
+      "Siempre distorsiona las decisiones y hay que eliminarla."
+     ],
+     "answer": "b",
+     "explanation": "Las personas con daño en áreas emocionales razonaban, pero no lograban decidir en su vida diaria."
+    }
+   ]
+  },
+  {
+   "id": "clase-05",
+   "kind": "session",
+   "title": "CLASE 05 · Aperturas y estructura",
+   "sessionNumber": 5,
+   "liveForAll": false,
+   "blocks": [
+    {
+     "kind": "heading",
+     "text": "Reflexión para pensar y subrayar"
+    },
+    {
+     "kind": "paragraph",
+     "text": "“Los primeros 30 segundos deciden si te escuchan; la estructura decide si te recuerdan.”"
+    },
+    {
+     "kind": "heading",
+     "text": "Lo que vas a lograr"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Abrir una presentación de cinco formas distintas en menos de 30 segundos cada una."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Elegir la estructura adecuada para un propósito: informar, proponer o inspirar."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Ordenar un discurso de tres minutos en un máximo de tres ideas principales."
+    },
+    {
+     "kind": "heading",
+     "text": "La idea clave"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Los primeros 30 segundos"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Al empezar a hablar, la audiencia decide muy rápido si vale la pena prestarte atención. Por eso las aperturas débiles cuestan tanto: “Bueno, este, buenas tardes, gracias por estar aquí, hoy les voy a hablar de…”. Nada de eso es incorrecto, pero tampoco le da a nadie una razón para escuchar."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Una buena apertura hace dos cosas: capta la atención y anuncia por qué importa el tema. Tienes cinco recursos, que también aparecen en las fichas del tronco común:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "1. Una frase con fuerza: una idea breve y propia que resume tu postura. “No necesitas más tiempo; necesitas menos interrupciones”."
+    },
+    {
+     "kind": "paragraph",
+     "text": "2. Una historia breve: un momento concreto contado en tres o cuatro frases."
+    },
+    {
+     "kind": "paragraph",
+     "text": "3. Un dato verificable y sorprendente: con su fuente. “Según el INEGI…”."
+    },
+    {
+     "kind": "paragraph",
+     "text": "4. Una analogía: comparar tu tema con algo que la audiencia ya entiende."
+    },
+    {
+     "kind": "paragraph",
+     "text": "5. Una pregunta: que la audiencia pueda responder mentalmente y que conecte con su experiencia."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Después de la apertura, agrega una frase puente: “Hoy les voy a mostrar tres cambios para lograrlo”. Esa frase le da a la audiencia un mapa."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Estructuras que ordenan"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Una estructura es un recorrido que la audiencia puede seguir sin esfuerzo. Elige según tu propósito:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Para informar: idea, razón, ejemplo e idea. Dices tu punto, explicas por qué, lo ilustras y lo repites al final."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Para proponer: problema, solución y beneficio. Muestras qué pasa, qué propones y qué se gana."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Para inspirar: pasado, presente y futuro. De dónde venimos, dónde estamos y hacia dónde podemos ir."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Y en todos los casos: la conclusión primero. En contextos profesionales, la audiencia quiere saber desde el inicio a dónde vas. Si guardas la conclusión para el final, muchas personas se desconectan antes de llegar a ella."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La regla de tres"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Tres ideas principales son suficientes para la mayoría de las presentaciones de hasta diez minutos. Más de tres se vuelve difícil de recordar; menos de tres puede sentirse incompleto."
+    },
+    {
+     "kind": "heading",
+     "text": "Lo que dice la evidencia"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Murdock (1962) describió el efecto de posición serial: en una lista, recordamos mejor los primeros y los últimos elementos. En un discurso, el inicio y el cierre son los momentos de mayor memoria."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Ambady y Rosenthal (1993) mostraron que personas que veían solo segundos de video, sin sonido, de clases universitarias podían predecir con bastante acierto la evaluación que el grupo de estudiantes daría al final del semestre. Las primeras impresiones se forman muy rápido."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Cowan (2001) revisó la investigación sobre memoria de trabajo y concluyó que podemos sostener alrededor de cuatro unidades de información al mismo tiempo. Organizar tu mensaje en pocas ideas claras respeta ese límite."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Minto (1987) popularizó el principio de la pirámide en consultoría: empezar por la conclusión y agrupar debajo los argumentos que la sostienen."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Mito: “hay que empezar con un chiste”. El humor puede funcionar si es natural y tiene relación con el tema. Un chiste forzado que no conecta con tu mensaje gasta tus primeros segundos y puede incomodar a parte de la audiencia."
+    },
+    {
+     "kind": "heading",
+     "text": "Ejemplo"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Una persona debe presentar a su equipo un nuevo sistema de registro de horas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Apertura débil: “Buenos días. Bueno, me pidieron que les platicara del nuevo sistema. Es un sistema que, este, vamos a empezar a usar”."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Apertura con pregunta y mapa: “¿Cuántas veces este mes llenaron el mismo reporte en dos lugares distintos? (pregunta). Con el nuevo sistema, eso se acaba: se registra una vez y se reporta solo (conclusión primero). En cinco minutos les muestro qué cambia, qué se queda igual y cómo empezar mañana (mapa)”."
+    },
+    {
+     "kind": "paragraph",
+     "text": "En la segunda versión, la audiencia sabe en 20 segundos por qué escuchar y qué viene después."
+    },
+    {
+     "kind": "heading",
+     "text": "Entrenamiento"
+    },
+    {
+     "kind": "paragraph",
+     "text": "1. Cinco aperturas (15 min con cronómetro). Elige un tema real. Escribe una apertura con cada uno de los cinco recursos. Dila en voz alta en menos de 30 segundos cada una."
+    },
+    {
+     "kind": "paragraph",
+     "text": "2. Elige la mejor (3 min). ¿Cuál te parece más natural? ¿Cuál engancharía más a tu audiencia según tu ficha de la clase 2?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "3. Constructor de estructura (10 min). Define tu propósito (informar, proponer o inspirar) y llena la estructura correspondiente con tres ideas como máximo."
+    },
+    {
+     "kind": "paragraph",
+     "text": "4. Frase puente (2 min). Escribe la frase que conecta tu apertura con tu estructura."
+    },
+    {
+     "kind": "paragraph",
+     "text": "5. Graba (2 min). En el Estudio de Práctica, presenta apertura, frase puente y las tres ideas, sin cierre todavía."
+    },
+    {
+     "kind": "paragraph",
+     "text": "6. Coach Interactivo. Revisa la calificación de apertura y de desarrollo. Si el Coach no reconoce tu estructura, probablemente tus transiciones no son claras."
+    },
+    {
+     "kind": "heading",
+     "text": "Mi práctica"
+    },
+    {
+     "kind": "prompt",
+     "text": "¿Cuál de los cinco recursos de apertura te resultó más natural y por qué?"
+    },
+    {
+     "kind": "prompt",
+     "text": "Escribe la estructura de tu presentación: propósito y tres ideas principales."
+    },
+    {
+     "kind": "prompt",
+     "text": "¿Cómo empiezas normalmente tus presentaciones y qué vas a cambiar?"
+    },
+    {
+     "kind": "heading",
+     "text": "Comprueba lo aprendido"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Vas a proponer un cambio a la dirección de tu empresa. ¿Qué estructura te conviene?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) Pasado, presente y futuro."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) Problema, solución y beneficio, con la conclusión al inicio."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) Una lista de todos los datos que encontraste."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: b) Para proponer, la audiencia necesita entender el problema, tu solución y lo que gana, y saber desde el inicio a dónde vas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "¿Por qué conviene limitar tu presentación a tres ideas principales?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) Porque la memoria de trabajo sostiene pocas unidades de información a la vez."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) Porque así la presentación dura menos."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) Porque los números impares se recuerdan mejor."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: a) La investigación sobre memoria de trabajo muestra que retenemos pocas ideas al mismo tiempo."
+    },
+    {
+     "kind": "paragraph",
+     "text": "¿Qué hace una buena frase puente después de la apertura?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) Agradece al público por asistir."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) Le da a la audiencia un mapa de lo que viene."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) Repite la apertura con otras palabras."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: b) El mapa ayuda a la audiencia a seguir tu recorrido sin esfuerzo."
+    },
+    {
+     "kind": "heading",
+     "text": "Mi fortaleza de hoy y mi siguiente mejora"
+    },
+    {
+     "kind": "prompt",
+     "text": "Mi fortaleza de hoy fue…"
+    },
+    {
+     "kind": "prompt",
+     "text": "Mi siguiente mejora será…"
+    },
+    {
+     "kind": "heading",
+     "text": "Para la sesión en vivo"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Sesión para la mentoría en vivo (Zoom 60 min o presencial 75 min). Si estudias en modalidad autodidacta, haz el mismo ejercicio por tu cuenta y califícate con la rúbrica."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Qué preparar: tus cinco aperturas escritas y tu estructura de tres ideas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Cómo se trabaja:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "1. Ronda de aperturas: cada participante presenta tres de sus aperturas y el grupo vota cuál le dio más ganas de seguir escuchando."
+    },
+    {
+     "kind": "paragraph",
+     "text": "2. Estructura en vivo: el instructor da un tema al azar y cada persona tiene dos minutos para armar apertura, puente y tres ideas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "3. Presentación: cada participante presenta su estructura en dos minutos."
+    },
+    {
+     "kind": "paragraph",
+     "text": "4. Retroalimentación sobre claridad del recorrido y fuerza de la apertura."
+    }
+   ],
+   "quiz": [
+    {
+     "question": "Vas a proponer un cambio a la dirección de tu empresa. ¿Qué estructura te conviene?",
+     "options": [
+      "Pasado, presente y futuro.",
+      "Problema, solución y beneficio, con la conclusión al inicio.",
+      "Una lista de todos los datos que encontraste."
+     ],
+     "answer": "b",
+     "explanation": "Para proponer, la audiencia necesita entender el problema, tu solución y lo que gana, y saber desde el inicio a dónde vas."
+    },
+    {
+     "question": "¿Por qué conviene limitar tu presentación a tres ideas principales?",
+     "options": [
+      "Porque la memoria de trabajo sostiene pocas unidades de información a la vez.",
+      "Porque así la presentación dura menos.",
+      "Porque los números impares se recuerdan mejor."
+     ],
+     "answer": "a",
+     "explanation": "La investigación sobre memoria de trabajo muestra que retenemos pocas ideas al mismo tiempo."
+    },
+    {
+     "question": "¿Qué hace una buena frase puente después de la apertura?",
+     "options": [
+      "Agradece al público por asistir.",
+      "Le da a la audiencia un mapa de lo que viene.",
+      "Repite la apertura con otras palabras."
+     ],
+     "answer": "b",
+     "explanation": "El mapa ayuda a la audiencia a seguir tu recorrido sin esfuerzo."
+    }
+   ]
+  },
+  {
+   "id": "clase-06",
+   "kind": "session",
+   "title": "CLASE 06 · Cierres y primer reto integrador",
+   "sessionNumber": 6,
+   "liveForAll": true,
+   "blocks": [
+    {
+     "kind": "heading",
+     "text": "Reflexión para pensar y subrayar"
+    },
+    {
+     "kind": "paragraph",
+     "text": "“La audiencia olvida la mayor parte de lo que dijiste, pero recuerda cómo terminaste y qué le pediste hacer.”"
+    },
+    {
+     "kind": "heading",
+     "text": "Lo que vas a lograr"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Diseñar tres tipos de cierre: resumen memorable, llamada a la acción y regreso al inicio."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Presentar el Reto 1 “Preséntate con impacto” en 60 segundos con apertura, mensaje y cierre."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Comparar tu reto con tu diagnóstico de la clase 1 e identificar tu avance concreto."
+    },
+    {
+     "kind": "heading",
+     "text": "La idea clave"
+    },
+    {
+     "kind": "paragraph",
+     "text": "El final pesa más de lo que crees"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Muchas presentaciones terminan con un “bueno, eso es todo, ¿alguna pregunta?”. Es un final que se apaga solo. El cierre es uno de los dos momentos que la audiencia recuerda mejor, junto con la apertura, y es la última oportunidad de decirle qué hacer con lo que escuchó."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Un buen cierre cumple una de estas tres funciones (o varias a la vez):"
+    },
+    {
+     "kind": "paragraph",
+     "text": "1. Resumen memorable: repite tu mensaje central en una frase breve y distinta a como la dijiste al inicio."
+    },
+    {
+     "kind": "paragraph",
+     "text": "2. Llamada a la acción: pide algo concreto, posible y con fecha. “Revisen la propuesta y respondan antes del viernes” funciona mucho mejor que “piénsenlo”."
+    },
+    {
+     "kind": "paragraph",
+     "text": "3. Regreso al inicio: retoma la pregunta, la historia o la imagen con la que abriste, ahora con una respuesta. Este recurso cierra el círculo y da una sensación de unidad."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Tres reglas del cierre"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Anúncialo sin rodeos: “Para cerrar…” avisa a la audiencia que debe prestar atención."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• No agregues información nueva: el cierre consolida; no abre temas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Termina con fuerza y en silencio: di tu última frase, sostén la mirada dos segundos y después agradece. Si respondes preguntas, vuelve a cerrar con tu mensaje al terminar la ronda: así la última palabra es tuya y no la última pregunta."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Reto integrador 1: “Preséntate con impacto”"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Hoy integras lo aprendido en las clases 1 a 6 en una presentación personal de 60 segundos. No es un currículum hablado: es una respuesta a la pregunta “¿quién eres y por qué debería importarme?”. Debe tener:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Una apertura con uno de los cinco recursos."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Un mensaje central sobre ti, sostenido por una historia breve o un dato."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Un cierre con alguno de los tres tipos."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Tu rutina de respiración antes de empezar."
+    },
+    {
+     "kind": "heading",
+     "text": "Lo que dice la evidencia"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Kahneman, Fredrickson, Schreiber y Redelmeier (1993) pidieron a un grupo de personas que mantuvieran la mano en agua fría en dos ensayos. En uno, al final se añadían 30 segundos con el agua apenas menos fría. Muchas personas prefirieron repetir el ensayo más largo, porque terminaba menos mal. Llamaron a este fenómeno la regla del pico y el final: recordamos una experiencia por su momento más intenso y por cómo terminó."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Murdock (1962) también mostró el efecto de recencia: los últimos elementos de una lista se recuerdan mejor que los del medio."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Gollwitzer (1999) estudió las intenciones de implementación: cuando una meta se acompaña de un plan concreto (“cuando pase X, haré Y”), aumenta mucho la probabilidad de cumplirla. Una llamada a la acción específica ayuda a tu audiencia a convertir la intención en conducta."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Mito: “hay que terminar con una pregunta para que el público participe”. Abrir preguntas al final está bien, pero no como cierre. Si la última intervención es una pregunta difícil o una respuesta improvisada, eso es lo que la audiencia recordará. Cierra después de las preguntas."
+    },
+    {
+     "kind": "heading",
+     "text": "Ejemplo"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Una persona presenta en 60 segundos su proyecto de un huerto escolar ante la asociación de madres y padres."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Cierre débil: “Y bueno, pues eso era lo que quería platicarles. No sé si tengan preguntas”."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Cierre que regresa al inicio y pide acción: “Empecé preguntándoles cuántos de sus hijos saben de dónde viene un jitomate (regreso al inicio). Con este huerto, en seis meses lo sabrán porque lo habrán sembrado (resumen). Les pido una sola cosa: firmen hoy la lista de voluntariado para el primer sábado del mes (llamada a la acción)”."
+    },
+    {
+     "kind": "paragraph",
+     "text": "En la segunda versión la audiencia sale con un recuerdo claro y con algo que hacer antes de irse."
+    },
+    {
+     "kind": "heading",
+     "text": "Entrenamiento"
+    },
+    {
+     "kind": "paragraph",
+     "text": "1. Tres cierres (10 min). Para la presentación que estructuraste en la clase 5, escribe un cierre de cada tipo. Dilos en voz alta en menos de 20 segundos cada uno."
+    },
+    {
+     "kind": "paragraph",
+     "text": "2. Prepara el Reto 1 (15 min). Escribe en una tarjeta solo cinco palabras clave: apertura, mensaje, historia o dato, cierre y lo que pides."
+    },
+    {
+     "kind": "paragraph",
+     "text": "3. Ensaya tres veces sin grabar (5 min). Cada vez sin leer la tarjeta. No memorices palabra por palabra: memoriza el recorrido."
+    },
+    {
+     "kind": "paragraph",
+     "text": "4. Respiración 4-6 (1 min) antes de grabar."
+    },
+    {
+     "kind": "paragraph",
+     "text": "5. Graba el Reto 1 (60 s). En el Estudio de Práctica. Si te pasas de tiempo, no repitas: el exceso también es información."
+    },
+    {
+     "kind": "paragraph",
+     "text": "6. Coach Interactivo. Analiza la toma y compárala con el reporte de tu diagnóstico de la clase 1: ritmo, pausas, muletillas, mensaje central y estructura."
+    },
+    {
+     "kind": "paragraph",
+     "text": "7. Autoevaluación con la rúbrica (1 a 5) en claridad, estructura, voz, cuerpo y mirada, y conexión. Compara cada calificación con la de la clase 1."
+    },
+    {
+     "kind": "heading",
+     "text": "Mi práctica"
+    },
+    {
+     "kind": "prompt",
+     "text": "¿Qué cierre elegiste para tu Reto 1 y por qué es el adecuado para tu audiencia?"
+    },
+    {
+     "kind": "prompt",
+     "text": "Compara tu Reto 1 con tu diagnóstico: ¿qué cifra del Coach Interactivo cambió más?"
+    },
+    {
+     "kind": "prompt",
+     "text": "¿Qué criterio de la rúbrica mejoró desde la clase 1 y cuál sigue siendo tu prioridad?"
+    },
+    {
+     "kind": "heading",
+     "text": "Comprueba lo aprendido"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Terminaste tu presentación y abriste una ronda de preguntas. La última pregunta fue difícil y tu respuesta no quedó del todo clara. ¿Qué haces?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) Agradeces y te retiras."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) Respondes y vuelves a cerrar con tu mensaje central en una frase."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) Pides otra pregunta para compensar."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: b) Volver a cerrar después de las preguntas asegura que la última idea que escuche la audiencia sea tu mensaje."
+    },
+    {
+     "kind": "paragraph",
+     "text": "¿Cuál de estas llamadas a la acción tiene más probabilidad de cumplirse?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) “Ojalá lo piensen”."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) “Apoyen esta iniciativa”."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) “Firmen hoy la lista y asistan el primer sábado del mes”."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: c) Una acción concreta, posible y con fecha facilita pasar de la intención a la conducta."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Según la regla del pico y el final, ¿qué recuerda más la audiencia de tu presentación?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) El promedio de todo lo que dijiste."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) El momento más intenso y cómo terminaste."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) La cantidad de datos que mostraste."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: b) La experiencia se recuerda por su punto más intenso y por su final, no por el promedio."
+    },
+    {
+     "kind": "heading",
+     "text": "Mi fortaleza de hoy y mi siguiente mejora"
+    },
+    {
+     "kind": "prompt",
+     "text": "Mi fortaleza de hoy fue…"
+    },
+    {
+     "kind": "prompt",
+     "text": "Mi siguiente mejora será…"
+    },
+    {
+     "kind": "heading",
+     "text": "Para la sesión en vivo"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Esta sesión es en vivo para las dos modalidades (autodidacta y mentoría), por Zoom (60 min) o presencial en Guadalajara (75 min)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Qué preparar: tu Reto 1 grabado, el reporte del Coach Interactivo, tu autoevaluación y la comparación con tu diagnóstico."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Cómo se trabaja:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "1. Presentación en vivo del Reto 1: cada participante se presenta en 60 segundos frente al grupo."
+    },
+    {
+     "kind": "paragraph",
+     "text": "2. Evaluación con rúbrica: el instructor y el grupo califican claridad, estructura, voz, cuerpo y conexión."
+    },
+    {
+     "kind": "paragraph",
+     "text": "3. Comparación de avance: el instructor señala el cambio más visible desde la clase 1 y la prioridad para la segunda mitad del curso."
+    },
+    {
+     "kind": "paragraph",
+     "text": "4. Plan para las clases 7 a 12: cada persona elige el aspecto que más trabajará en voz, cuerpo y persuasión."
+    }
+   ],
+   "quiz": [
+    {
+     "question": "Terminaste tu presentación y abriste una ronda de preguntas. La última pregunta fue difícil y tu respuesta no quedó del todo clara. ¿Qué haces?",
+     "options": [
+      "Agradeces y te retiras.",
+      "Respondes y vuelves a cerrar con tu mensaje central en una frase.",
+      "Pides otra pregunta para compensar."
+     ],
+     "answer": "b",
+     "explanation": "Volver a cerrar después de las preguntas asegura que la última idea que escuche la audiencia sea tu mensaje."
+    },
+    {
+     "question": "¿Cuál de estas llamadas a la acción tiene más probabilidad de cumplirse?",
+     "options": [
+      "“Ojalá lo piensen”.",
+      "“Apoyen esta iniciativa”.",
+      "“Firmen hoy la lista y asistan el primer sábado del mes”."
+     ],
+     "answer": "c",
+     "explanation": "Una acción concreta, posible y con fecha facilita pasar de la intención a la conducta."
+    },
+    {
+     "question": "Según la regla del pico y el final, ¿qué recuerda más la audiencia de tu presentación?",
+     "options": [
+      "El promedio de todo lo que dijiste.",
+      "El momento más intenso y cómo terminaste.",
+      "La cantidad de datos que mostraste."
+     ],
+     "answer": "b",
+     "explanation": "La experiencia se recuerda por su punto más intenso y por su final, no por el promedio."
+    }
+   ]
+  },
+  {
+   "id": "clase-07",
+   "kind": "session",
+   "title": "CLASE 07 · Mirada, cuerpo y espacio",
+   "sessionNumber": 7,
+   "liveForAll": false,
+   "blocks": [
+    {
+     "kind": "heading",
+     "text": "Reflexión para pensar y subrayar"
+    },
+    {
+     "kind": "paragraph",
+     "text": "“Tu cuerpo habla antes que tú; procura que diga lo mismo que tus palabras.”"
+    },
+    {
+     "kind": "heading",
+     "text": "Lo que vas a lograr"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Sostener la mirada con distintas personas del público durante una idea completa."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Usar gestos que acompañen tu mensaje y eliminar los que distraen."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Planear tu posición y tus desplazamientos para que tengan intención."
+    },
+    {
+     "kind": "heading",
+     "text": "La idea clave"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Congruencia, no poses"
+    },
+    {
+     "kind": "paragraph",
+     "text": "El objetivo del lenguaje corporal no es aprender poses “de poder” ni gestos ensayados. Es que tu cuerpo no contradiga lo que dices. Si hablas de algo que te entusiasma con los brazos cruzados y la mirada en el piso, la audiencia percibe una contradicción y duda. Si tu cuerpo acompaña tu mensaje, el público ni siquiera piensa en él: solo te entiende mejor."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La mirada: una idea, una persona"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Mirar al público no es recorrer la sala con la vista como un faro. Es sostener la mirada con una persona mientras terminas una idea o una frase, y luego pasar a otra persona en otra zona del lugar. Así cada quien siente que le hablas a ella. En una sala grande, divide al público en zonas y visita todas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "En videollamada, la “mirada al público” es mirar al lente de la cámara, no a las caras en la pantalla. Coloca la ventana de las personas que te escuchan justo debajo de la cámara para que tus ojos no se alejen demasiado."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Postura y gestos"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Base estable: pies separados al ancho de la cadera, peso repartido en ambos pies. Evita balancearte o cruzar las piernas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Manos visibles: entre la cintura y los hombros, libres para gesticular. Las manos en los bolsillos, detrás de la espalda o aferradas al micrófono limitan tu expresión."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Gestos que ilustran: contar con los dedos cuando enumeras, abrir las manos al invitar, marcar distancias al comparar tamaños. El gesto acompaña la palabra; no la reemplaza."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Gestos que distraen: tocarse la cara, jugar con la pluma, ajustar la ropa. No se corrigen prohibiéndolos, sino dándole a tus manos algo útil que hacer."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El espacio"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Muévete con intención: avanza hacia el público para un punto importante, desplázate a otro lado del escenario al cambiar de idea y detente en el momento clave. Caminar sin rumbo transmite nervios; quedarse inmóvil detrás de un atril durante media hora transmite distancia."
+    },
+    {
+     "kind": "heading",
+     "text": "Lo que dice la evidencia"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Mehrabian (1971) estudió cómo interpretamos los sentimientos cuando las palabras, el tono y la expresión facial se contradicen. De ahí salió la famosa fórmula “7 % palabras, 38 % voz, 55 % cuerpo”. El propio autor aclaró que no se aplica a la comunicación en general, sino a mensajes sobre agrado o desagrado con señales contradictorias. Las palabras sí importan, y mucho."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Kleinke (1986), en una revisión de la investigación sobre la mirada, encontró que el contacto visual adecuado se asocia con percepciones de atención, competencia y sinceridad, y que su ausencia suele leerse como desinterés o evasión."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Goldin-Meadow, Nusbaum, Kelly y Wagner (2001) pidieron a un grupo de participantes que explicara problemas de matemáticas mientras recordaba una lista. Quienes podían gesticular recordaban más que quienes tenían las manos quietas. Los gestos no solo ayudan al público: también ayudan a quien habla a pensar."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Ranehill y colaboradores (2015) intentaron replicar el estudio de las “poses de poder” con una muestra más grande y no encontraron los cambios hormonales ni en la toma de riesgos que se habían reportado."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Mito: “dos minutos en pose de superhéroe cambian tus hormonas”. Una postura abierta puede darte algo más de comodidad, pero no sustituye la práctica. La presencia se construye ensayando."
+    },
+    {
+     "kind": "heading",
+     "text": "Ejemplo"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Una persona presenta resultados trimestrales ante 20 colegas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Sin intención corporal: lee las diapositivas de espaldas al público, con una mano en el bolsillo y la otra jugando con el control. Cuando alguien pregunta, mira al techo para pensar y luego al piso para responder."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Con intención corporal: se coloca a un lado de la pantalla, mirando al público. Cuenta con los dedos al presentar tres resultados, avanza un paso al llegar al dato más importante y se queda quieta mientras lo dice. Cuando recibe una pregunta, mira a quien la hizo mientras la escucha y, al responder, reparte la mirada entre todo el grupo para que la respuesta sea para todas las personas."
+    },
+    {
+     "kind": "heading",
+     "text": "Entrenamiento"
+    },
+    {
+     "kind": "paragraph",
+     "text": "1. Observa en el Laboratorio (10 min). Mira un video del Laboratorio de Oratoria sin sonido durante un minuto. Anota tres cosas que comunica el cuerpo de quien habla."
+    },
+    {
+     "kind": "paragraph",
+     "text": "2. Ejercicio de mirada (5 min). Coloca tres objetos en distintos puntos del cuarto. Di una frase completa mirando a cada objeto antes de pasar al siguiente."
+    },
+    {
+     "kind": "paragraph",
+     "text": "3. Gestos con propósito (10 min). Toma tu estructura de la clase 5. Marca en el texto dónde vas a enumerar, dónde vas a comparar y dónde vas a invitar a la acción. Ensaya con esos gestos."
+    },
+    {
+     "kind": "paragraph",
+     "text": "4. Graba en video de cuerpo completo (2 min). En el Estudio de Práctica, coloca la cámara a unos dos metros para que se vea tu cuerpo. Presenta tu estructura con apertura y cierre."
+    },
+    {
+     "kind": "paragraph",
+     "text": "5. Revisa con la rúbrica corporal (10 min). Mira la toma sin sonido y califica de 1 a 5: base estable, manos visibles, gestos que ilustran, ausencia de gestos que distraen y mirada sostenida."
+    },
+    {
+     "kind": "paragraph",
+     "text": "6. Coach Interactivo. Analiza la misma toma para confirmar que el trabajo corporal no afectó tu ritmo ni tus pausas."
+    },
+    {
+     "kind": "heading",
+     "text": "Mi práctica"
+    },
+    {
+     "kind": "prompt",
+     "text": "¿Qué comunicó tu cuerpo en la grabación sin sonido que no querías comunicar?"
+    },
+    {
+     "kind": "prompt",
+     "text": "¿Qué gesto que distrae vas a sustituir y con qué gesto útil?"
+    },
+    {
+     "kind": "prompt",
+     "text": "¿Cómo vas a organizar tu mirada y tus desplazamientos en tu próxima presentación real?"
+    },
+    {
+     "kind": "heading",
+     "text": "Comprueba lo aprendido"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Alguien te dice que “el 93 % de la comunicación es no verbal”. ¿Qué respondes?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) Que es cierto, por eso las palabras importan poco."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) Que esa cifra viene de estudios muy específicos sobre mensajes contradictorios y no se aplica a cualquier discurso."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) Que en realidad el 100 % es no verbal."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: b) Mehrabian estudió situaciones concretas; su propio autor aclaró que la fórmula no describe la comunicación en general."
+    },
+    {
+     "kind": "paragraph",
+     "text": "En una videollamada importante, ¿hacia dónde conviene mirar mientras hablas?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) A las caras de las personas en la pantalla."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) Al lente de la cámara, con la ventana de las personas justo debajo."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) A tus notas, para no perderte."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: b) Para quien te ve, mirar al lente equivale a mirarle a los ojos."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Te cuesta dejar de tocarte la cara cuando hablas. ¿Qué estrategia funciona mejor?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) Darle a tus manos gestos útiles que ilustren tu mensaje."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) Poner las manos detrás de la espalda todo el tiempo."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) Sostener algo entre las manos para que no se muevan."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: a) Los gestos que distraen se sustituyen con gestos que acompañan el mensaje, no se esconden."
+    },
+    {
+     "kind": "heading",
+     "text": "Mi fortaleza de hoy y mi siguiente mejora"
+    },
+    {
+     "kind": "prompt",
+     "text": "Mi fortaleza de hoy fue…"
+    },
+    {
+     "kind": "prompt",
+     "text": "Mi siguiente mejora será…"
+    },
+    {
+     "kind": "heading",
+     "text": "Para la sesión en vivo"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Sesión para la mentoría en vivo (Zoom 60 min o presencial 75 min). Si estudias en modalidad autodidacta, haz el mismo ejercicio por tu cuenta y califícate con la rúbrica."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Qué preparar: tu toma de cuerpo completo y tu rúbrica corporal."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Cómo se trabaja:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "1. Calentamiento corporal: postura, respiración y gestos en grupo."
+    },
+    {
+     "kind": "paragraph",
+     "text": "2. Presentación con observación silenciosa: cada participante presenta dos minutos y el grupo observa sin escuchar el contenido, solo el cuerpo."
+    },
+    {
+     "kind": "paragraph",
+     "text": "3. Ajuste en vivo: el instructor propone un cambio de posición, mirada o gesto y la persona repite el fragmento."
+    },
+    {
+     "kind": "paragraph",
+     "text": "4. En Zoom: práctica de mirada al lente y encuadre; en presencial: uso del espacio y desplazamientos."
+    }
+   ],
+   "quiz": [
+    {
+     "question": "Alguien te dice que “el 93 % de la comunicación es no verbal”. ¿Qué respondes?",
+     "options": [
+      "Que es cierto, por eso las palabras importan poco.",
+      "Que esa cifra viene de estudios muy específicos sobre mensajes contradictorios y no se aplica a cualquier discurso.",
+      "Que en realidad el 100 % es no verbal."
+     ],
+     "answer": "b",
+     "explanation": "Mehrabian estudió situaciones concretas; su propio autor aclaró que la fórmula no describe la comunicación en general."
+    },
+    {
+     "question": "En una videollamada importante, ¿hacia dónde conviene mirar mientras hablas?",
+     "options": [
+      "A las caras de las personas en la pantalla.",
+      "Al lente de la cámara, con la ventana de las personas justo debajo.",
+      "A tus notas, para no perderte."
+     ],
+     "answer": "b",
+     "explanation": "Para quien te ve, mirar al lente equivale a mirarle a los ojos."
+    },
+    {
+     "question": "Te cuesta dejar de tocarte la cara cuando hablas. ¿Qué estrategia funciona mejor?",
+     "options": [
+      "Darle a tus manos gestos útiles que ilustren tu mensaje.",
+      "Poner las manos detrás de la espalda todo el tiempo.",
+      "Sostener algo entre las manos para que no se muevan."
+     ],
+     "answer": "a",
+     "explanation": "Los gestos que distraen se sustituyen con gestos que acompañan el mensaje, no se esconden."
+    }
+   ]
+  },
+  {
+   "id": "clase-08",
+   "kind": "session",
+   "title": "CLASE 08 · Voz, pausas y muletillas",
+   "sessionNumber": 8,
+   "liveForAll": false,
+   "blocks": [
+    {
+     "kind": "heading",
+     "text": "Reflexión para pensar y subrayar"
+    },
+    {
+     "kind": "paragraph",
+     "text": "“El silencio bien colocado no es un hueco en tu discurso: es el momento en que la audiencia piensa contigo.”"
+    },
+    {
+     "kind": "heading",
+     "text": "Lo que vas a lograr"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Ajustar volumen, ritmo y énfasis según el espacio y la importancia de cada idea."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Reducir tus muletillas sustituyéndolas por pausas con intención."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Presentar el Reto 2 “Lo que me importa” en dos minutos y medirlo con el Coach Interactivo."
+    },
+    {
+     "kind": "heading",
+     "text": "La idea clave"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Tu voz es un instrumento que se entrena"
+    },
+    {
+     "kind": "paragraph",
+     "text": "La voz tiene cuatro controles que puedes ajustar con práctica:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Volumen: suficiente para que te escuche la última fila sin gritar. El volumen viene de una respiración profunda, no de forzar la garganta."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Ritmo: la velocidad a la que hablas. Una referencia útil para presentaciones está entre 110 y 170 palabras por minuto, la misma que usa el Coach Interactivo. Más rápido cuesta seguirte; más lento puede sonar sin energía."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Énfasis: subir o bajar la intensidad en las palabras clave. Si todo suena igual de importante, nada lo parece."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Entonación: las variaciones de tono que evitan la voz monótona. Una pregunta, una cifra sorprendente y una conclusión no suenan igual."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El poder de la pausa"
+    },
+    {
+     "kind": "paragraph",
+     "text": "La pausa tiene tres usos:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "1. Antes de una idea importante, para crear expectativa."
+    },
+    {
+     "kind": "paragraph",
+     "text": "2. Después de una idea importante, para que la audiencia la procese."
+    },
+    {
+     "kind": "paragraph",
+     "text": "3. En lugar de una muletilla, para pensar sin llenar el silencio con sonidos."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Una pausa de uno o dos segundos se siente eterna para quien habla, pero para el público es natural. Las pausas muy largas (más de tres segundos) en medio de una frase sí pueden sentirse como un bloqueo; por eso el Coach Interactivo cuenta por separado las pausas largas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Muletillas: observar antes de corregir"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Las muletillas (“este”, “eh”, “o sea”, “¿no?”, “bueno”, “tipo”) aparecen cuando el cerebro necesita tiempo para planear lo que sigue. No son un defecto moral ni desaparecen por fuerza de voluntad. El camino es:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "1. Contarlas: el Coach Interactivo te dice cuáles usas y cuántas veces por minuto."
+    },
+    {
+     "kind": "paragraph",
+     "text": "2. Detectar cuándo aparecen: casi siempre al empezar, al cambiar de idea o al buscar una palabra."
+    },
+    {
+     "kind": "paragraph",
+     "text": "3. Sustituirlas por una pausa: en esos momentos, cierra la boca y respira."
+    },
+    {
+     "kind": "paragraph",
+     "text": "4. Preparar las transiciones: si sabes cómo pasar de una idea a otra, no necesitas ganar tiempo."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Reto integrador 2: “Lo que me importa”"
+    },
+    {
+     "kind": "paragraph",
+     "text": "En dos minutos, habla de una causa, un valor o un proyecto que de verdad te importe. Usa lo aprendido hasta ahora y concéntrate en la voz: varía el énfasis, haz al menos tres pausas intencionales y reduce tus muletillas respecto a tu diagnóstico."
+    },
+    {
+     "kind": "heading",
+     "text": "Lo que dice la evidencia"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Goldman-Eisler (1968) estudió el habla espontánea y encontró que las pausas suelen aparecer antes de las partes del discurso que requieren más planeación. Pausar es parte normal de pensar mientras hablamos."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Clark y Fox Tree (2002) analizaron grandes colecciones de conversaciones en inglés y propusieron que “uh” y “um” funcionan como señales: avisan al oyente que viene una demora corta o una más larga. Las muletillas tienen una función, aunque en exceso distraen."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Zaccaro y colaboradores (2018) relacionaron la respiración lenta con mayor sensación de control; respirar antes de hablar también mejora el volumen y la estabilidad de la voz."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Mito: “hay que eliminar por completo las muletillas”. Una o dos ocasionales no afectan tu credibilidad y forzarte a no usarlas nunca puede ponerte más tensión. La meta es que no se noten: reducirlas lo suficiente para que la audiencia escuche tus ideas y no tus “este”."
+    },
+    {
+     "kind": "heading",
+     "text": "Ejemplo"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Una persona explica a su equipo un cambio de procedimiento."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Sin trabajo de voz: “Entonces, este, lo que vamos a hacer es, o sea, cambiar el registro, ¿no? Este, a partir del lunes, eh, ya no se va a usar el formato anterior, entonces, este, todo el mundo va a usar el nuevo”. El mensaje se pierde entre las muletillas y el tono plano."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Con trabajo de voz: “A partir del lunes cambia el registro. (Pausa). Ya no usaremos el formato anterior. (Pausa). Todo el equipo usará el nuevo, y hoy les muestro cómo en tres pasos”. Las pausas reemplazan las muletillas, el énfasis cae en “lunes” y “tres pasos”, y el mensaje es claro a la primera."
+    },
+    {
+     "kind": "heading",
+     "text": "Entrenamiento"
+    },
+    {
+     "kind": "paragraph",
+     "text": "1. Calentamiento vocal (5 min). Respiración 4-6, tres sirenas suaves de grave a agudo y articulación exagerada de “pa, ta, ka” durante un minuto."
+    },
+    {
+     "kind": "paragraph",
+     "text": "2. Lectura con marcas (10 min). Toma un párrafo de tu presentación. Marca con una barra (/) las pausas y subraya las palabras de énfasis. Léelo en voz alta respetando las marcas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "3. Ritmo controlado (5 min). Lee el mismo párrafo tres veces: muy lento, muy rápido y a tu ritmo ideal. Nota la diferencia."
+    },
+    {
+     "kind": "paragraph",
+     "text": "4. Prepara el Reto 2 (10 min). Escribe solo tus palabras clave y las transiciones entre ideas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "5. Graba el Reto 2 (2 min). En el Estudio de Práctica."
+    },
+    {
+     "kind": "paragraph",
+     "text": "6. Coach Interactivo. Revisa palabras por minuto, número de pausas, pausas largas y muletillas. Compara con tu diagnóstico de la clase 1 y con el Reto 1."
+    },
+    {
+     "kind": "paragraph",
+     "text": "7. Ronda de corrección (5 min). Identifica en qué momentos aparecieron tus muletillas. Graba de nuevo solo ese fragmento con una pausa en su lugar."
+    },
+    {
+     "kind": "heading",
+     "text": "Mi práctica"
+    },
+    {
+     "kind": "prompt",
+     "text": "¿Cuál es tu muletilla más frecuente y en qué momentos aparece?"
+    },
+    {
+     "kind": "prompt",
+     "text": "Compara tus palabras por minuto con tu diagnóstico: ¿estás dentro del rango de 110 a 170?"
+    },
+    {
+     "kind": "prompt",
+     "text": "¿Dónde hiciste tus tres pausas intencionales en el Reto 2 y cómo se sintió?"
+    },
+    {
+     "kind": "heading",
+     "text": "Comprueba lo aprendido"
+    },
+    {
+     "kind": "paragraph",
+     "text": "El Coach Interactivo te indica que hablaste a 190 palabras por minuto. ¿Qué te conviene practicar?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) Agregar pausas después de cada idea importante."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) Hablar más fuerte para compensar."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) Quitar contenido sin cambiar el ritmo."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: a) Las pausas bajan tu ritmo de manera natural y le dan tiempo a la audiencia para procesar."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Notas que tus muletillas aparecen sobre todo al pasar de una idea a otra. ¿Qué estrategia es más efectiva?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) Hablar más rápido en esas partes."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) Preparar tus transiciones y hacer una pausa en lugar de la muletilla."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) Repetir la idea anterior para ganar tiempo."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: b) Las muletillas aparecen cuando el cerebro planea; una transición preparada y una pausa resuelven esa necesidad."
+    },
+    {
+     "kind": "paragraph",
+     "text": "¿Qué función tienen las pausas según la investigación sobre el habla espontánea?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) Indican que la persona no domina el tema."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) Aparecen de forma natural cuando planeamos lo que vamos a decir."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) Deben evitarse siempre porque aburren."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: b) Las pausas son parte normal de la planeación del habla; usarlas con intención mejora la claridad."
+    },
+    {
+     "kind": "heading",
+     "text": "Mi fortaleza de hoy y mi siguiente mejora"
+    },
+    {
+     "kind": "prompt",
+     "text": "Mi fortaleza de hoy fue…"
+    },
+    {
+     "kind": "prompt",
+     "text": "Mi siguiente mejora será…"
+    },
+    {
+     "kind": "heading",
+     "text": "Para la sesión en vivo"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Sesión para la mentoría en vivo (Zoom 60 min o presencial 75 min). Si estudias en modalidad autodidacta, haz el mismo ejercicio por tu cuenta y califícate con la rúbrica."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Qué preparar: tu Reto 2 grabado y el reporte del Coach Interactivo."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Cómo se trabaja:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "1. Calentamiento vocal en grupo."
+    },
+    {
+     "kind": "paragraph",
+     "text": "2. Contador de muletillas en vivo: cada participante presenta su Reto 2 mientras una persona del grupo cuenta muletillas y otra marca pausas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "3. Repetición inmediata: el instructor elige el fragmento con más muletillas y la persona lo repite con pausas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "4. Retroalimentación sobre volumen, énfasis y ritmo."
+    }
+   ],
+   "quiz": [
+    {
+     "question": "El Coach Interactivo te indica que hablaste a 190 palabras por minuto. ¿Qué te conviene practicar?",
+     "options": [
+      "Agregar pausas después de cada idea importante.",
+      "Hablar más fuerte para compensar.",
+      "Quitar contenido sin cambiar el ritmo."
+     ],
+     "answer": "a",
+     "explanation": "Las pausas bajan tu ritmo de manera natural y le dan tiempo a la audiencia para procesar."
+    },
+    {
+     "question": "Notas que tus muletillas aparecen sobre todo al pasar de una idea a otra. ¿Qué estrategia es más efectiva?",
+     "options": [
+      "Hablar más rápido en esas partes.",
+      "Preparar tus transiciones y hacer una pausa en lugar de la muletilla.",
+      "Repetir la idea anterior para ganar tiempo."
+     ],
+     "answer": "b",
+     "explanation": "Las muletillas aparecen cuando el cerebro planea; una transición preparada y una pausa resuelven esa necesidad."
+    },
+    {
+     "question": "¿Qué función tienen las pausas según la investigación sobre el habla espontánea?",
+     "options": [
+      "Indican que la persona no domina el tema.",
+      "Aparecen de forma natural cuando planeamos lo que vamos a decir.",
+      "Deben evitarse siempre porque aburren."
+     ],
+     "answer": "b",
+     "explanation": "Las pausas son parte normal de la planeación del habla; usarlas con intención mejora la claridad."
+    }
+   ]
+  },
+  {
+   "id": "clase-09",
+   "kind": "session",
+   "title": "CLASE 09 · Credibilidad y persuasión",
+   "sessionNumber": 9,
+   "liveForAll": false,
+   "blocks": [
+    {
+     "kind": "heading",
+     "text": "Reflexión para pensar y subrayar"
+    },
+    {
+     "kind": "paragraph",
+     "text": "“Convencer con honestidad toma más tiempo que manipular, pero solo lo primero te deja volver a hablar mañana.”"
+    },
+    {
+     "kind": "heading",
+     "text": "Lo que vas a lograr"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Identificar las tres fuentes de credibilidad y fortalecer la tuya antes de una presentación."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Construir un discurso persuasivo con los cinco pasos de la secuencia de Monroe."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Responder la objeción principal de tu audiencia dentro de tu propio discurso."
+    },
+    {
+     "kind": "heading",
+     "text": "La idea clave"
+    },
+    {
+     "kind": "paragraph",
+     "text": "La credibilidad se construye antes, durante y después"
+    },
+    {
+     "kind": "paragraph",
+     "text": "La audiencia decide cuánto creerte a partir de tres preguntas:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• ¿Sabe de lo que habla? (competencia). Se demuestra con preparación, datos con fuente y ejemplos de tu experiencia."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• ¿Es honesta? (integridad). Se demuestra reconociendo límites, citando bien y no exagerando."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• ¿Le importo? (buena voluntad). Se demuestra hablando de lo que la audiencia gana, no solo de lo que tú ganas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La credibilidad empieza antes de hablar (cómo te presentan, cómo llegas), crece durante el discurso (lo que dices y cómo lo dices) y se confirma después (si cumples lo que prometiste)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Persuasión paso a paso: la secuencia de Monroe"
+    },
+    {
+     "kind": "paragraph",
+     "text": "En la década de 1930, el profesor Alan Monroe propuso una secuencia de cinco pasos que sigue usándose en cursos de comunicación de todo el mundo:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "1. Atención: una apertura que enganche (clase 5)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "2. Necesidad: muestra el problema y por qué le importa a tu audiencia, con un caso y un dato."
+    },
+    {
+     "kind": "paragraph",
+     "text": "3. Satisfacción: presenta tu propuesta y explica cómo resuelve el problema."
+    },
+    {
+     "kind": "paragraph",
+     "text": "4. Visualización: describe cómo será la situación si se adopta tu propuesta, y también qué pasará si no."
+    },
+    {
+     "kind": "paragraph",
+     "text": "5. Acción: pide algo concreto, posible y con fecha (clase 6)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Responde la objeción antes de que la digan"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Toda propuesta tiene una objeción principal: el costo, el tiempo, el riesgo o “siempre lo hemos hecho así”. Si la ignoras, la audiencia la piensa en silencio y deja de escucharte. Si la nombras y la respondes, demuestras que pensaste en ella. Usa la fórmula: “Quizá se pregunten ___. Es una duda razonable. Lo que encontré es ___”."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El límite ético"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Antes de presentar, hazte una pregunta: ¿podría explicar abiertamente a mi audiencia todo lo que hice para convencerla? Si la respuesta es no (escondiste un dato desfavorable, exageraste un riesgo, inventaste una urgencia), estás cruzando de la persuasión a la manipulación."
+    },
+    {
+     "kind": "heading",
+     "text": "Lo que dice la evidencia"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Hovland y Weiss (1951) presentaron el mismo mensaje atribuido a fuentes de alta o baja credibilidad. Al principio, el mensaje de la fuente creíble convenció más. La credibilidad de quien habla cambia cómo se recibe exactamente el mismo contenido."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Petty y Cacioppo (1986) propusieron el modelo de probabilidad de elaboración: cuando la audiencia está motivada y tiene tiempo, se convence por la calidad de los argumentos; cuando no, se guía por señales superficiales. Para cambios duraderos, apuesta por argumentos sólidos y haz que el tema le importe a la audiencia."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Allen (1991), en un metaanálisis, encontró que los mensajes que presentan el argumento contrario y lo refutan son más persuasivos que los que solo presentan un lado. Mencionar la objeción sin responderla, en cambio, resulta menos persuasivo."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Mito: “si reconoces una debilidad de tu propuesta, pierdes”. Reconocer un límite y explicar cómo lo manejarás aumenta tu credibilidad. Lo que debilita es esconderlo y que alguien más lo descubra."
+    },
+    {
+     "kind": "heading",
+     "text": "Ejemplo"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Una persona propone a la dirección de su escuela implementar un programa de tutorías entre estudiantes."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Atención: “El semestre pasado, uno de cada cinco estudiantes de primer año reprobó matemáticas”. Necesidad: “En una encuesta breve que hice en dos grupos, la razón más mencionada fue no preguntar en clase por miedo a quedar en ridículo”. Satisfacción: “Propongo que estudiantes de semestres avanzados den tutorías de una hora por semana. Así se resuelven dudas en confianza”. Objeción: “Quizá se pregunten si estudiantes pueden enseñar bien. Es una duda razonable. Por eso cada persona que dé tutorías recibirá una capacitación de dos horas y seguimiento mensual”. Visualización: “Imaginen que en un año la reprobación baje y que quienes dan tutorías también refuercen lo que saben”. Acción: “Les pido aprobar hoy un piloto de seis semanas con dos grupos”."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La propuesta es honesta: el dato tiene fuente, la encuesta se puede mostrar y la objeción se responde en lugar de esconderse."
+    },
+    {
+     "kind": "heading",
+     "text": "Entrenamiento"
+    },
+    {
+     "kind": "paragraph",
+     "text": "1. Inventario de credibilidad (10 min). Para tu próxima presentación real, anota qué demuestra tu competencia, tu integridad y tu buena voluntad. Si falta alguna, decide cómo reforzarla."
+    },
+    {
+     "kind": "paragraph",
+     "text": "2. Constructor de discurso persuasivo (20 min). Escribe una frase por cada paso de la secuencia de Monroe para una propuesta real."
+    },
+    {
+     "kind": "paragraph",
+     "text": "3. La objeción (5 min). Escribe la objeción más probable y tu respuesta con la fórmula de la clase."
+    },
+    {
+     "kind": "paragraph",
+     "text": "4. Revisión ética (3 min). Lee tu discurso y responde: ¿podría explicar abiertamente todo lo que hice para convencer?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "5. Graba (3 min). En el Estudio de Práctica, presenta tu discurso persuasivo completo."
+    },
+    {
+     "kind": "paragraph",
+     "text": "6. Coach Interactivo. Revisa la estructura (apertura, desarrollo y cierre) y el mensaje central. Verifica que tu llamada a la acción sea clara."
+    },
+    {
+     "kind": "heading",
+     "text": "Mi práctica"
+    },
+    {
+     "kind": "prompt",
+     "text": "¿Cuál de las tres fuentes de credibilidad necesitas reforzar más en tu próxima presentación?"
+    },
+    {
+     "kind": "prompt",
+     "text": "Escribe la objeción principal de tu audiencia y tu respuesta."
+    },
+    {
+     "kind": "prompt",
+     "text": "¿Hubo algo en tu discurso que no podrías explicar abiertamente a tu audiencia? ¿Qué cambiaste?"
+    },
+    {
+     "kind": "heading",
+     "text": "Comprueba lo aprendido"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Tu propuesta tiene un costo alto que la audiencia seguramente notará. ¿Qué te conviene hacer?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) No mencionarlo y esperar que nadie pregunte."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) Mencionarlo, explicar por qué vale la pena y cómo se puede manejar."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) Mencionarlo rápido al final para que no se note."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: b) Presentar el argumento contrario y refutarlo es más persuasivo que ignorarlo."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Tu audiencia tiene poco tiempo y poco interés en el tema. Según el modelo de probabilidad de elaboración, ¿qué pasa?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) Analiza con cuidado cada argumento."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) Se guía más por señales superficiales, así que debes hacer que el tema le importe."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) Rechaza cualquier propuesta."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: b) Con baja motivación, la audiencia procesa menos; conectar el tema con sus intereses aumenta la atención a tus argumentos."
+    },
+    {
+     "kind": "paragraph",
+     "text": "¿En qué paso de la secuencia de Monroe describes cómo será la situación si se adopta tu propuesta?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) Necesidad."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) Satisfacción."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) Visualización."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: c) La visualización ayuda a la audiencia a imaginar el resultado, positivo o negativo, antes de pedirle actuar."
+    },
+    {
+     "kind": "heading",
+     "text": "Mi fortaleza de hoy y mi siguiente mejora"
+    },
+    {
+     "kind": "prompt",
+     "text": "Mi fortaleza de hoy fue…"
+    },
+    {
+     "kind": "prompt",
+     "text": "Mi siguiente mejora será…"
+    },
+    {
+     "kind": "heading",
+     "text": "Para la sesión en vivo"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Sesión para la mentoría en vivo (Zoom 60 min o presencial 75 min). Si estudias en modalidad autodidacta, haz el mismo ejercicio por tu cuenta y califícate con la rúbrica."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Qué preparar: tu discurso persuasivo de tres minutos y tu objeción con respuesta."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Cómo se trabaja:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "1. Presentaciones persuasivas: cada participante presenta su propuesta."
+    },
+    {
+     "kind": "paragraph",
+     "text": "2. Abogado del diablo: una persona del grupo plantea una objeción distinta a la preparada y quien presenta responde en 30 segundos."
+    },
+    {
+     "kind": "paragraph",
+     "text": "3. Revisión ética en grupo: ¿algún argumento exageró o escondió información?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "4. Retroalimentación sobre credibilidad, estructura y llamada a la acción."
+    }
+   ],
+   "quiz": [
+    {
+     "question": "Tu propuesta tiene un costo alto que la audiencia seguramente notará. ¿Qué te conviene hacer?",
+     "options": [
+      "No mencionarlo y esperar que nadie pregunte.",
+      "Mencionarlo, explicar por qué vale la pena y cómo se puede manejar.",
+      "Mencionarlo rápido al final para que no se note."
+     ],
+     "answer": "b",
+     "explanation": "Presentar el argumento contrario y refutarlo es más persuasivo que ignorarlo."
+    },
+    {
+     "question": "Tu audiencia tiene poco tiempo y poco interés en el tema. Según el modelo de probabilidad de elaboración, ¿qué pasa?",
+     "options": [
+      "Analiza con cuidado cada argumento.",
+      "Se guía más por señales superficiales, así que debes hacer que el tema le importe.",
+      "Rechaza cualquier propuesta."
+     ],
+     "answer": "b",
+     "explanation": "Con baja motivación, la audiencia procesa menos; conectar el tema con sus intereses aumenta la atención a tus argumentos."
+    },
+    {
+     "question": "¿En qué paso de la secuencia de Monroe describes cómo será la situación si se adopta tu propuesta?",
+     "options": [
+      "Necesidad.",
+      "Satisfacción.",
+      "Visualización."
+     ],
+     "answer": "c",
+     "explanation": "La visualización ayuda a la audiencia a imaginar el resultado, positivo o negativo, antes de pedirle actuar."
+    }
+   ]
+  },
+  {
+   "id": "clase-10",
+   "kind": "session",
+   "title": "CLASE 10 · Guion, ensayo e improvisación",
+   "sessionNumber": 10,
+   "liveForAll": false,
+   "blocks": [
+    {
+     "kind": "heading",
+     "text": "Reflexión para pensar y subrayar"
+    },
+    {
+     "kind": "paragraph",
+     "text": "“Se improvisa bien lo que se preparó a fondo: la espontaneidad también se entrena.”"
+    },
+    {
+     "kind": "heading",
+     "text": "Lo que vas a lograr"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Convertir un guion en un mapa de palabras clave y ensayarlo sin leer."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Usar asistentes de inteligencia artificial de forma ética para preparar, sin delegar tu voz ni tus datos."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Responder temas al azar con una estructura de 60 segundos y presentar el Reto 3 “Convénceme”."
+    },
+    {
+     "kind": "heading",
+     "text": "La idea clave"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Del guion al mapa"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Escribir tu discurso completo sirve para ordenar ideas, encontrar las palabras exactas y medir el tiempo. Pero leerlo o memorizarlo palabra por palabra suele salir mal: suena rígido y, si olvidas una frase, te pierdes. El camino profesional tiene tres etapas:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "1. Guion completo: escribe todo para pensar con claridad."
+    },
+    {
+     "kind": "paragraph",
+     "text": "2. Mapa de palabras clave: reduce cada idea a una o dos palabras. Ese es el único apoyo que llevas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "3. Ensayo en voz alta: practica con el mapa, cada vez con palabras ligeramente distintas. Memorizas el recorrido, no el texto."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Cómo ensayar de verdad"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• En voz alta y de pie: repasar mentalmente no entrena la voz ni el cuerpo."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Con cronómetro: el tiempo real casi siempre es mayor que el que calculas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Recuperando, no releyendo: intenta decir cada parte sin ver tus notas y revisa después qué olvidaste."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Visualizando: imagina el lugar, la audiencia y tu primera frase antes de entrar."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Uso ético de la inteligencia artificial"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Los asistentes de inteligencia artificial pueden ayudarte a prepararte mejor, si los usas con criterio:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Úsalos para: ordenar una lluvia de ideas, encontrar objeciones posibles, simular preguntas difíciles de la audiencia, proponer formas de simplificar una explicación o revisar la claridad de un texto."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• No los uses para: inventar datos, citas o fuentes. Estas herramientas pueden producir información que suena convincente y es falsa. Todo dato que uses se verifica en una fuente original (clase 3)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Cuida tu voz: un discurso escrito por completo por una máquina suena genérico y no es tuyo. Usa sus sugerencias como borrador y reescribe con tus palabras, tus historias y tu forma de hablar."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Protege la información: no compartas datos personales, confidenciales o de tu empresa en herramientas que no estén autorizadas para ello."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Sé transparente cuando el contexto lo pida, por ejemplo en trabajos académicos."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El Coach Interactivo de este campus sigue la misma lógica: analiza tu práctica con tu permiso, no guarda el audio y no sustituye a tu instructor."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Improvisar bajo presión"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Improvisar no es hablar sin estructura; es tener estructuras listas para cualquier tema. Para responder en 60 segundos:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "1. Idea: responde primero, en una frase."
+    },
+    {
+     "kind": "paragraph",
+     "text": "2. Razón: di por qué."
+    },
+    {
+     "kind": "paragraph",
+     "text": "3. Ejemplo: ilústralo con un caso, una experiencia o un dato."
+    },
+    {
+     "kind": "paragraph",
+     "text": "4. Idea: cierra repitiendo tu respuesta."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Y una actitud tomada del teatro de improvisación: aceptar y construir. En lugar de bloquearte con “no sé de eso”, toma lo que sí sabes y conéctalo con la pregunta."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Reto integrador 3: “Convénceme”"
+    },
+    {
+     "kind": "paragraph",
+     "text": "En tres minutos, convence a tu audiencia de adoptar una idea, un hábito o una propuesta. Debes usar la secuencia de Monroe (clase 9), responder una objeción y presentar sin leer, solo con tu mapa de palabras clave."
+    },
+    {
+     "kind": "heading",
+     "text": "Lo que dice la evidencia"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Roediger y Karpicke (2006) compararon estudiar releyendo con estudiar intentando recordar sin ver el material. A largo plazo, quienes practicaban la recuperación recordaban mucho más. Ensayar sin notas funciona mejor que releer el guion."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Driskell, Copper y Moran (1994), en un metaanálisis, encontraron que la práctica mental mejora el desempeño, aunque menos que la práctica física. Visualizar complementa el ensayo en voz alta, no lo sustituye."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Johnstone (1979), en su libro Impro, describió cómo los actores de improvisación entrenan aceptar las propuestas en lugar de bloquearlas. Ese principio se usa hoy en programas de comunicación y liderazgo."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Mito: “si lo memorizo palabra por palabra, no me voy a equivocar”. La memorización literal es frágil: un olvido puede descarrilar todo el discurso. Un mapa de ideas bien ensayado te permite recuperarte con naturalidad."
+    },
+    {
+     "kind": "heading",
+     "text": "Ejemplo"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Una persona debe presentar en tres minutos una propuesta para que su empresa ofrezca un día de trabajo remoto a la semana."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Con un asistente de IA, mal usado: pide “escríbeme un discurso convincente sobre el trabajo remoto”. El texto incluye una cifra de productividad sin fuente que, al buscarla, no existe. Presenta leyendo y suena a anuncio."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Con un asistente de IA, bien usado: escribe su propio borrador y pide al asistente “dame las cinco objeciones más probables de una dirección de recursos humanos”. Elige la más fuerte, busca un estudio real y verificable para responderla, reescribe con sus palabras y ensaya cinco veces con un mapa de seis palabras. Presenta sin leer y responde la objeción con su fuente."
+    },
+    {
+     "kind": "heading",
+     "text": "Entrenamiento"
+    },
+    {
+     "kind": "paragraph",
+     "text": "1. Guion y mapa (15 min). Escribe tu Reto 3 completo con la secuencia de Monroe. Después redúcelo a un mapa de seis a ocho palabras clave."
+    },
+    {
+     "kind": "paragraph",
+     "text": "2. Asistente de IA con criterio (10 min). Si usas un asistente, pídele solo objeciones o preguntas difíciles. Verifica cualquier dato antes de usarlo."
+    },
+    {
+     "kind": "paragraph",
+     "text": "3. Ensayo por recuperación (10 min). Di tu discurso tres veces con el mapa y sin el guion. Después de cada ensayo, revisa qué olvidaste."
+    },
+    {
+     "kind": "paragraph",
+     "text": "4. Temas al azar (10 min). Toma cinco preguntas del Anexo A. Responde cada una en 60 segundos con idea, razón, ejemplo e idea."
+    },
+    {
+     "kind": "paragraph",
+     "text": "5. Graba el Reto 3 (3 min). En el Estudio de Práctica, solo con tu mapa."
+    },
+    {
+     "kind": "paragraph",
+     "text": "6. Coach Interactivo. Revisa estructura, mensaje central y muletillas. Compara con el Reto 1 y el Reto 2."
+    },
+    {
+     "kind": "heading",
+     "text": "Mi práctica"
+    },
+    {
+     "kind": "prompt",
+     "text": "¿Qué parte de tu discurso olvidaste en el ensayo sin notas y cómo la recordarás?"
+    },
+    {
+     "kind": "prompt",
+     "text": "Si usaste un asistente de inteligencia artificial, ¿qué te ayudó y qué dato tuviste que verificar o descartar?"
+    },
+    {
+     "kind": "prompt",
+     "text": "¿Qué pregunta al azar te costó más y qué estructura te habría ayudado?"
+    },
+    {
+     "kind": "heading",
+     "text": "Comprueba lo aprendido"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Un asistente de inteligencia artificial te da una estadística perfecta para tu discurso, pero sin fuente. ¿Qué haces?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) La usas, porque estas herramientas tienen acceso a mucha información."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) La buscas en una fuente original y solo la usas si la encuentras."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) La usas y mencionas que la obtuviste de una inteligencia artificial."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: b) Estas herramientas pueden producir datos falsos que suenan convincentes; todo dato se verifica en su fuente."
+    },
+    {
+     "kind": "paragraph",
+     "text": "¿Cuál es la forma más efectiva de ensayar un discurso?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) Releer el guion varias veces en silencio."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) Decirlo en voz alta sin ver las notas y revisar después qué olvidaste."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) Memorizarlo palabra por palabra."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: b) Practicar la recuperación fortalece la memoria más que releer, y te permite recuperarte de los olvidos."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Te hacen una pregunta inesperada sobre un tema que conoces poco. ¿Qué estructura te ayuda a responder en 60 segundos?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) Explicar todo lo que sabes del tema general."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) Idea, razón, ejemplo e idea."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) Decir que no sabes y pasar a otra pregunta."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: b) Una estructura breve te permite ordenar lo que sí sabes y conectarlo con la pregunta."
+    },
+    {
+     "kind": "heading",
+     "text": "Mi fortaleza de hoy y mi siguiente mejora"
+    },
+    {
+     "kind": "prompt",
+     "text": "Mi fortaleza de hoy fue…"
+    },
+    {
+     "kind": "prompt",
+     "text": "Mi siguiente mejora será…"
+    },
+    {
+     "kind": "heading",
+     "text": "Para la sesión en vivo"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Sesión para la mentoría en vivo (Zoom 60 min o presencial 75 min). Si estudias en modalidad autodidacta, haz el mismo ejercicio por tu cuenta y califícate con la rúbrica."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Qué preparar: tu Reto 3 grabado, tu mapa de palabras clave y cinco respuestas a temas al azar."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Cómo se trabaja:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "1. Rueda de improvisación: el instructor da temas al azar y cada participante responde en 60 segundos."
+    },
+    {
+     "kind": "paragraph",
+     "text": "2. Reto 3 en vivo: cada persona presenta “Convénceme” solo con su mapa."
+    },
+    {
+     "kind": "paragraph",
+     "text": "3. Pregunta sorpresa: después de cada presentación, el grupo hace una pregunta que no estaba preparada."
+    },
+    {
+     "kind": "paragraph",
+     "text": "4. Retroalimentación sobre naturalidad, estructura y uso del mapa."
+    }
+   ],
+   "quiz": [
+    {
+     "question": "Un asistente de inteligencia artificial te da una estadística perfecta para tu discurso, pero sin fuente. ¿Qué haces?",
+     "options": [
+      "La usas, porque estas herramientas tienen acceso a mucha información.",
+      "La buscas en una fuente original y solo la usas si la encuentras.",
+      "La usas y mencionas que la obtuviste de una inteligencia artificial."
+     ],
+     "answer": "b",
+     "explanation": "Estas herramientas pueden producir datos falsos que suenan convincentes; todo dato se verifica en su fuente."
+    },
+    {
+     "question": "¿Cuál es la forma más efectiva de ensayar un discurso?",
+     "options": [
+      "Releer el guion varias veces en silencio.",
+      "Decirlo en voz alta sin ver las notas y revisar después qué olvidaste.",
+      "Memorizarlo palabra por palabra."
+     ],
+     "answer": "b",
+     "explanation": "Practicar la recuperación fortalece la memoria más que releer, y te permite recuperarte de los olvidos."
+    },
+    {
+     "question": "Te hacen una pregunta inesperada sobre un tema que conoces poco. ¿Qué estructura te ayuda a responder en 60 segundos?",
+     "options": [
+      "Explicar todo lo que sabes del tema general.",
+      "Idea, razón, ejemplo e idea.",
+      "Decir que no sabes y pasar a otra pregunta."
+     ],
+     "answer": "b",
+     "explanation": "Una estructura breve te permite ordenar lo que sí sabes y conectarlo con la pregunta."
+    }
+   ]
+  },
+  {
+   "id": "clase-11",
+   "kind": "session",
+   "title": "CLASE 11 · Preguntas difíciles, cámara y medios",
+   "sessionNumber": 11,
+   "liveForAll": false,
+   "blocks": [
+    {
+     "kind": "heading",
+     "text": "Reflexión para pensar y subrayar"
+    },
+    {
+     "kind": "paragraph",
+     "text": "“Una pregunta difícil no es un ataque: es la oportunidad de demostrar que tu mensaje resiste la presión.”"
+    },
+    {
+     "kind": "heading",
+     "text": "Lo que vas a lograr"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Responder preguntas difíciles, hostiles o fuera de tema con un método de cuatro pasos."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Hablar frente a una cámara o en una videollamada con presencia y naturalidad."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Grabar un video vertical de 45 segundos con un mensaje claro para redes sociales o medios."
+    },
+    {
+     "kind": "heading",
+     "text": "La idea clave"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Las preguntas también se preparan"
+    },
+    {
+     "kind": "paragraph",
+     "text": "La sesión de preguntas no es improvisación pura. Antes de cualquier presentación, escribe las cinco preguntas que menos te gustaría recibir y prepara tu respuesta. Casi siempre aparece al menos una."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Método de cuatro pasos para preguntas difíciles"
+    },
+    {
+     "kind": "paragraph",
+     "text": "1. Escucha completa: deja terminar a la persona sin interrumpir. Haz una pausa de uno o dos segundos antes de responder."
+    },
+    {
+     "kind": "paragraph",
+     "text": "2. Reconoce: valida la preocupación, no necesariamente la afirmación. “Entiendo que el costo es una preocupación importante”."
+    },
+    {
+     "kind": "paragraph",
+     "text": "3. Responde directo: contesta la pregunta que te hicieron, en la primera frase. Si la respuesta es “no” o “no lo sé”, dilo."
+    },
+    {
+     "kind": "paragraph",
+     "text": "4. Puentea al mensaje: conecta con tu idea central. “Y por eso propongo empezar con un piloto”."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Casos especiales"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Pregunta hostil: baja el volumen y el ritmo, no la intensidad de tu atención. Responde al fondo, no al tono. Nunca repitas las palabras agresivas de la pregunta."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Pregunta con premisa falsa: corrige la premisa con respeto antes de responder. “El dato que mencionas en realidad es otro; según ___, es ___”."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• No sabes la respuesta: “No tengo ese dato ahora. Lo verifico y te respondo antes del viernes”. Y cumple."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Pregunta fuera de tema: “Es un tema importante y merece más tiempo; lo platicamos al terminar”."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El puente es honesto o no sirve"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Puentear al mensaje funciona solo después de responder. Si esquivas la pregunta y saltas a tu mensaje, la audiencia lo nota y tu credibilidad cae."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Frente a la cámara"
+    },
+    {
+     "kind": "paragraph",
+     "text": "La cámara exige ajustes que una sala no pide:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Mira al lente, no a la pantalla. En la cámara, el lente es la mirada de tu audiencia. Coloca la cámara a la altura de tus ojos."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Luz de frente: una ventana o una lámpara detrás de la cámara, nunca detrás de ti."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Encuadre: tus ojos a un tercio de la altura desde arriba, con un poco de espacio sobre la cabeza."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Audio primero: el público tolera una imagen regular, pero abandona un audio malo. Usa un micrófono cercano y un lugar sin eco."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Energía un poco más alta: la cámara aplana la expresión; sonríe y gesticula un poco más que en persona, dentro del encuadre."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Videollamadas largas: apaga tu vista propia cuando no la necesites y alterna con pausas sin cámara cuando el contexto lo permita."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Video vertical de 45 segundos"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Para redes sociales y medios digitales, la estructura es aún más compacta:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "1. Gancho (0 a 3 s): una pregunta o un dato que detenga el desplazamiento."
+    },
+    {
+     "kind": "paragraph",
+     "text": "2. Idea (3 a 35 s): un solo mensaje con un ejemplo."
+    },
+    {
+     "kind": "paragraph",
+     "text": "3. Cierre (35 a 45 s): una frase memorable o una acción concreta."
+    },
+    {
+     "kind": "heading",
+     "text": "Lo que dice la evidencia"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Rogers y Norton (2011) encontraron que cuando una persona esquiva una pregunta con una respuesta similar pero no idéntica, muchos espectadores no lo notan; pero cuando la pregunta se muestra en pantalla durante la respuesta, la evasión se detecta mucho más y la persona se evalúa peor. En una época de clips y transcripciones, esquivar es más riesgoso que nunca."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Bailenson (2021) propuso cuatro causas de la fatiga en videollamadas: contacto visual cercano y constante, verse a uno mismo todo el tiempo, menos movilidad y mayor esfuerzo para enviar e interpretar señales no verbales. Sus recomendaciones incluyen ocultar la vista propia y tomar pausas sin video."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Hovland y Weiss (1951), citado en la clase 9, recuerda que la credibilidad cambia cómo se recibe el mismo mensaje; una respuesta honesta a una pregunta difícil es una de las formas más visibles de construirla."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Mito: “nunca hay que decir ‘no sé’”. Decir “no sé, lo verifico” con un compromiso concreto proyecta integridad. Inventar una respuesta que después resulta falsa destruye la credibilidad que construiste."
+    },
+    {
+     "kind": "heading",
+     "text": "Ejemplo"
+    },
+    {
+     "kind": "paragraph",
+     "text": "En la presentación de un proyecto de reciclaje en un conjunto habitacional, una persona del público pregunta en tono molesto: “¿Y quién va a pagar esto? Siempre terminamos pagando los mismos”."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta débil: “Bueno, este, no es tan caro, y además el reciclaje es muy importante para el planeta”. Esquiva la pregunta y suena a evasión."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta con el método: (Pausa). “Entiendo la preocupación; nadie quiere pagar más por algo que no le beneficia. (Reconoce). El costo inicial es de 40 pesos por vivienda, una sola vez, y se cubre con la venta del material reciclado en unos seis meses. (Responde directo). Por eso propongo que el comité publique las cuentas cada mes, para que cualquier persona pueda verificarlo”. (Puentea a una acción concreta)."
+    },
+    {
+     "kind": "heading",
+     "text": "Entrenamiento"
+    },
+    {
+     "kind": "paragraph",
+     "text": "1. Las cinco preguntas temidas (10 min). Para tu proyecto final, escribe las cinco preguntas que menos te gustaría recibir. Prepara una respuesta con los cuatro pasos para cada una."
+    },
+    {
+     "kind": "paragraph",
+     "text": "2. Simulador de preguntas (10 min). Pide a una persona de confianza, o a un asistente de inteligencia artificial, que te haga esas preguntas y otras inesperadas. Responde en voz alta, en menos de 45 segundos cada una."
+    },
+    {
+     "kind": "paragraph",
+     "text": "3. Prepara tu espacio (5 min). Coloca la cámara a la altura de tus ojos, revisa la luz y el audio, y haz una prueba de diez segundos."
+    },
+    {
+     "kind": "paragraph",
+     "text": "4. Graba tu video vertical de 45 segundos. Usa la estructura de gancho, idea y cierre. Mira al lente."
+    },
+    {
+     "kind": "paragraph",
+     "text": "5. Coach Interactivo. Revisa el mensaje central, la apertura y las muletillas. Verifica que tu gancho funcione en los primeros tres segundos."
+    },
+    {
+     "kind": "paragraph",
+     "text": "6. Graba una respuesta difícil (1 min). En el Estudio de Práctica, responde tu pregunta más temida con los cuatro pasos."
+    },
+    {
+     "kind": "heading",
+     "text": "Mi práctica"
+    },
+    {
+     "kind": "prompt",
+     "text": "¿Cuál es la pregunta que menos te gustaría recibir sobre tu proyecto final y cómo la responderás?"
+    },
+    {
+     "kind": "prompt",
+     "text": "Al revisar tu video, ¿miraste al lente o a la pantalla? ¿Qué ajustarás?"
+    },
+    {
+     "kind": "prompt",
+     "text": "¿Qué gancho usaste en los primeros tres segundos y por qué crees que detendría a alguien?"
+    },
+    {
+     "kind": "heading",
+     "text": "Comprueba lo aprendido"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Te hacen una pregunta cuya respuesta no conoces. ¿Qué es lo más profesional?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) Responder algo general para no quedar mal."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) Decir que no tienes el dato, comprometerte a verificarlo y cumplir."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) Pasar a otra pregunta sin comentar."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: b) Reconocer el límite con un compromiso concreto protege tu integridad, una de las fuentes de credibilidad."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Durante una videollamada, ¿hacia dónde debes mirar para que la audiencia sienta contacto visual?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) A la pantalla, donde están las caras."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) Al lente de la cámara."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) A tus notas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: b) El lente funciona como la mirada de tu audiencia; mirarlo genera la sensación de contacto visual."
+    },
+    {
+     "kind": "paragraph",
+     "text": "¿En qué orden van los pasos para responder una pregunta difícil?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) Puentear al mensaje, reconocer, responder y escuchar."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) Escuchar completa, reconocer, responder directo y puentear al mensaje."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) Responder directo, escuchar y reconocer."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: b) Primero se escucha y se reconoce la preocupación; después se responde de forma directa y al final se conecta con el mensaje."
+    },
+    {
+     "kind": "heading",
+     "text": "Mi fortaleza de hoy y mi siguiente mejora"
+    },
+    {
+     "kind": "prompt",
+     "text": "Mi fortaleza de hoy fue…"
+    },
+    {
+     "kind": "prompt",
+     "text": "Mi siguiente mejora será…"
+    },
+    {
+     "kind": "heading",
+     "text": "Para la sesión en vivo"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Sesión para la mentoría en vivo (Zoom 60 min o presencial 75 min). Si estudias en modalidad autodidacta, haz el mismo ejercicio por tu cuenta y califícate con la rúbrica."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Qué preparar: tus cinco preguntas temidas con respuesta y tu video vertical de 45 segundos."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Cómo se trabaja:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "1. Conferencia de prensa simulada: cada participante presenta su proyecto en un minuto y el grupo hace preguntas difíciles durante tres minutos."
+    },
+    {
+     "kind": "paragraph",
+     "text": "2. Pregunta hostil: el instructor plantea una pregunta con tono agresivo o premisa falsa."
+    },
+    {
+     "kind": "paragraph",
+     "text": "3. Revisión de videos: el grupo ve los videos verticales y vota qué gancho detiene mejor la atención."
+    },
+    {
+     "kind": "paragraph",
+     "text": "4. Retroalimentación sobre honestidad de las respuestas, calma y presencia en cámara."
+    }
+   ],
+   "quiz": [
+    {
+     "question": "Te hacen una pregunta cuya respuesta no conoces. ¿Qué es lo más profesional?",
+     "options": [
+      "Responder algo general para no quedar mal.",
+      "Decir que no tienes el dato, comprometerte a verificarlo y cumplir.",
+      "Pasar a otra pregunta sin comentar."
+     ],
+     "answer": "b",
+     "explanation": "Reconocer el límite con un compromiso concreto protege tu integridad, una de las fuentes de credibilidad."
+    },
+    {
+     "question": "Durante una videollamada, ¿hacia dónde debes mirar para que la audiencia sienta contacto visual?",
+     "options": [
+      "A la pantalla, donde están las caras.",
+      "Al lente de la cámara.",
+      "A tus notas."
+     ],
+     "answer": "b",
+     "explanation": "El lente funciona como la mirada de tu audiencia; mirarlo genera la sensación de contacto visual."
+    },
+    {
+     "question": "¿En qué orden van los pasos para responder una pregunta difícil?",
+     "options": [
+      "Puentear al mensaje, reconocer, responder y escuchar.",
+      "Escuchar completa, reconocer, responder directo y puentear al mensaje.",
+      "Responder directo, escuchar y reconocer."
+     ],
+     "answer": "b",
+     "explanation": "Primero se escucha y se reconoce la preocupación; después se responde de forma directa y al final se conecta con el mensaje."
+    }
+   ]
+  },
+  {
+   "id": "clase-12",
+   "kind": "session",
+   "title": "CLASE 12 · Proyecto final y plan de por vida",
+   "sessionNumber": 12,
+   "liveForAll": true,
+   "blocks": [
+    {
+     "kind": "heading",
+     "text": "Reflexión para pensar y subrayar"
+    },
+    {
+     "kind": "paragraph",
+     "text": "“Un curso termina en una fecha; una persona que se comunica bien sigue entrenando toda la vida.”"
+    },
+    {
+     "kind": "heading",
+     "text": "Lo que vas a lograr"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Presentar tu proyecto final de cinco minutos integrando todo lo aprendido en el curso."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Medir tu progreso comparando tu proyecto final con tu diagnóstico de la clase 1."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Diseñar un plan personal de práctica para los próximos doce meses."
+    },
+    {
+     "kind": "heading",
+     "text": "La idea clave"
+    },
+    {
+     "kind": "paragraph",
+     "text": "El proyecto final"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Tu proyecto final es un discurso de cinco minutos sobre un tema real de tu vida profesional, académica o comunitaria. Debe integrar:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Una apertura que enganche en los primeros 30 segundos (clase 5)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Un mensaje central que quepa en una frase (clase 3)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Una estructura clara con tres ideas como máximo (clase 5)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Una historia o un caso y al menos un dato con fuente verificable (clases 3 y 4)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• La objeción principal de tu audiencia, nombrada y respondida (clase 9)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Un cierre con una frase memorable y una llamada a la acción concreta (clase 6)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Voz, mirada y cuerpo trabajados de forma consciente (clases 7 y 8)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Presentación sin leer, solo con tu mapa de palabras clave (clase 10)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Después de tu discurso, responderás preguntas durante tres minutos con el método de cuatro pasos (clase 11)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Cómo medir tu progreso"
+    },
+    {
+     "kind": "paragraph",
+     "text": "En la clase 1 grabaste tu diagnóstico. Hoy lo compararás con tu proyecto final en los mismos indicadores:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Palabras por minuto (referencia: 110 a 170)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Muletillas por minuto."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Pausas intencionales."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Claridad del mensaje central, del 1 al 5."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Estructura, del 1 al 5."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Tu calificación de seguridad, del 1 al 10."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El Estudio de Práctica y el Coach Interactivo analizan tomas de hasta tres minutos. Para comparar en las mismas condiciones, graba en el Estudio un fragmento de tres minutos de tu proyecto final (la apertura y la primera idea, por ejemplo) y analízalo con el Coach. El discurso completo de cinco minutos se presenta en la sesión en vivo."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El plan de por vida"
+    },
+    {
+     "kind": "paragraph",
+     "text": "La oratoria se parece a un deporte: si dejas de practicar, pierdes nivel. Tu plan para los próximos doce meses debe tener:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "1. Una meta medible a tres meses, por ejemplo: “reducir mis muletillas a menos de dos por minuto”."
+    },
+    {
+     "kind": "paragraph",
+     "text": "2. Una práctica semanal pequeña: una toma de dos minutos en el Laboratorio de Oratoria o una respuesta a una pregunta al azar."
+    },
+    {
+     "kind": "paragraph",
+     "text": "3. Una revisión mensual: analiza una toma con el Coach Interactivo y compara con el mes anterior."
+    },
+    {
+     "kind": "paragraph",
+     "text": "4. Oportunidades reales: identifica tres espacios en los próximos seis meses donde puedas hablar en público (una junta, una clase, un evento de tu comunidad)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "5. Una comunidad: practicar con otras personas acelera la mejora. El Club de Oratoria del Método Fernando Zea es un espacio para seguir entrenando con retroalimentación."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Para cada acción, usa una intención de implementación: “Si es ___ (momento), entonces haré ___ (acción) en ___ (lugar)”."
+    },
+    {
+     "kind": "heading",
+     "text": "Lo que dice la evidencia"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Gollwitzer (1999) mostró que formular intenciones de implementación del tipo “si ocurre X, entonces haré Y” aumenta la probabilidad de cumplir una meta, porque asocia la acción a una señal concreta del entorno."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Cepeda y colaboradores (2006), en un metaanálisis sobre la práctica espaciada, encontraron que distribuir la práctica en el tiempo produce un aprendizaje más duradero que concentrarla en pocas sesiones intensas. Una práctica breve y regular vale más que un esfuerzo grande cada varios meses."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Ericsson y colaboradores (1993), citado en la clase 1, recuerda que la mejora viene de la práctica deliberada: metas específicas, retroalimentación inmediata y trabajo en lo que todavía cuesta."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Mito: “quien ya tomó un curso de oratoria ya sabe hablar en público”. El curso te da método y herramientas; la habilidad se consolida con práctica distribuida a lo largo del tiempo, en situaciones reales."
+    },
+    {
+     "kind": "heading",
+     "text": "Ejemplo"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Una persona que en su diagnóstico habló a 185 palabras por minuto, con siete muletillas por minuto y sin un mensaje central claro, presenta su proyecto final sobre la importancia de crear un programa de mentoría en su empresa."
+    },
+    {
+     "kind": "paragraph",
+     "text": "En el fragmento de tres minutos analizado por el Coach Interactivo, habla a 145 palabras por minuto, con dos muletillas por minuto y cinco pausas intencionales. Su mensaje cabe en una frase: “Un programa de mentoría reduce la rotación de personal nuevo”. Abre con una pregunta, cuenta un caso real con permiso de la persona involucrada, responde la objeción del costo y cierra pidiendo aprobar un piloto de tres meses."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Su plan de por vida: “Si es lunes a las 8:00, entonces grabaré una toma de dos minutos en el Laboratorio de Oratoria desde mi escritorio”. Meta a tres meses: mantener menos de dos muletillas por minuto en juntas reales."
+    },
+    {
+     "kind": "heading",
+     "text": "Entrenamiento"
+    },
+    {
+     "kind": "paragraph",
+     "text": "1. Prepara tu proyecto final (40 min). Escribe el guion con la lista de verificación de la clase y redúcelo a un mapa de palabras clave."
+    },
+    {
+     "kind": "paragraph",
+     "text": "2. Cinco preguntas probables (10 min). Prepara respuestas con el método de cuatro pasos."
+    },
+    {
+     "kind": "paragraph",
+     "text": "3. Ensayo completo (15 min). Presenta tu discurso de cinco minutos al menos tres veces, de pie y con cronómetro."
+    },
+    {
+     "kind": "paragraph",
+     "text": "4. Graba tu fragmento (3 min). En el Estudio de Práctica, graba tres minutos de tu proyecto final."
+    },
+    {
+     "kind": "paragraph",
+     "text": "5. Coach Interactivo. Analiza el fragmento y compara los seis indicadores con tu diagnóstico."
+    },
+    {
+     "kind": "paragraph",
+     "text": "6. Diseña tu plan (15 min). Escribe tu meta a tres meses, tu práctica semanal con una intención de implementación y tres oportunidades reales para hablar en público."
+    },
+    {
+     "kind": "heading",
+     "text": "Mi práctica"
+    },
+    {
+     "kind": "prompt",
+     "text": "Compara tus seis indicadores con tu diagnóstico: ¿en qué indicador mejoraste más y en cuál menos?"
+    },
+    {
+     "kind": "prompt",
+     "text": "Escribe tu intención de implementación para tu práctica semanal: “Si es ___, entonces haré ___ en ___”."
+    },
+    {
+     "kind": "prompt",
+     "text": "Nombra tres oportunidades reales para hablar en público en los próximos seis meses."
+    },
+    {
+     "kind": "heading",
+     "text": "Comprueba lo aprendido"
+    },
+    {
+     "kind": "paragraph",
+     "text": "¿Qué forma de práctica produce un aprendizaje más duradero según la investigación sobre la práctica espaciada?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) Una sesión larga e intensa antes de cada presentación."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) Sesiones breves y regulares distribuidas en el tiempo."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) Practicar solo cuando hay una presentación importante."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: b) Distribuir la práctica en el tiempo produce aprendizaje más duradero que concentrarla."
+    },
+    {
+     "kind": "paragraph",
+     "text": "¿Cuál de estas frases es una intención de implementación bien formulada?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) “Voy a practicar más oratoria este año”."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) “Si es miércoles al terminar la comida, entonces responderé una pregunta al azar en voz alta en mi oficina”."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) “Quiero ser una persona que habla muy bien en público”."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: b) Una intención de implementación asocia una acción concreta a un momento y un lugar específicos."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El Coach Interactivo analiza tomas de hasta tres minutos y tu proyecto final dura cinco. ¿Cómo comparas tu progreso?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) No se puede comparar."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) Analizas un fragmento de tres minutos y lo comparas con tu diagnóstico en los mismos indicadores."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) Hablas más rápido para que quepa en tres minutos."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: b) Comparar en las mismas condiciones y con los mismos indicadores permite ver tu progreso real."
+    },
+    {
+     "kind": "heading",
+     "text": "Mi fortaleza de hoy y mi siguiente mejora"
+    },
+    {
+     "kind": "prompt",
+     "text": "Mi fortaleza de hoy fue…"
+    },
+    {
+     "kind": "prompt",
+     "text": "Mi siguiente mejora será…"
+    },
+    {
+     "kind": "heading",
+     "text": "Para la sesión en vivo"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Esta sesión es en vivo para las dos modalidades (Zoom 60 min o presencial 75 min): es la presentación de tu proyecto final."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Qué preparar: tu discurso de cinco minutos, tu comparación de indicadores y tu plan de por vida."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Cómo se trabaja:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "1. Presentación del proyecto final: cada participante presenta su discurso de cinco minutos."
+    },
+    {
+     "kind": "paragraph",
+     "text": "2. Ronda de preguntas: el grupo y el instructor hacen preguntas durante tres minutos."
+    },
+    {
+     "kind": "paragraph",
+     "text": "3. Progreso compartido: cada persona comparte en un minuto su mayor avance respecto a su diagnóstico."
+    },
+    {
+     "kind": "paragraph",
+     "text": "4. Compromiso público: cada participante lee en voz alta su intención de implementación."
+    },
+    {
+     "kind": "paragraph",
+     "text": "5. Cierre del curso y retroalimentación final del instructor."
+    }
+   ],
+   "quiz": [
+    {
+     "question": "¿Qué forma de práctica produce un aprendizaje más duradero según la investigación sobre la práctica espaciada?",
+     "options": [
+      "Una sesión larga e intensa antes de cada presentación.",
+      "Sesiones breves y regulares distribuidas en el tiempo.",
+      "Practicar solo cuando hay una presentación importante."
+     ],
+     "answer": "b",
+     "explanation": "Distribuir la práctica en el tiempo produce aprendizaje más duradero que concentrarla."
+    },
+    {
+     "question": "¿Cuál de estas frases es una intención de implementación bien formulada?",
+     "options": [
+      "“Voy a practicar más oratoria este año”.",
+      "“Si es miércoles al terminar la comida, entonces responderé una pregunta al azar en voz alta en mi oficina”.",
+      "“Quiero ser una persona que habla muy bien en público”."
+     ],
+     "answer": "b",
+     "explanation": "Una intención de implementación asocia una acción concreta a un momento y un lugar específicos."
+    },
+    {
+     "question": "El Coach Interactivo analiza tomas de hasta tres minutos y tu proyecto final dura cinco. ¿Cómo comparas tu progreso?",
+     "options": [
+      "No se puede comparar.",
+      "Analizas un fragmento de tres minutos y lo comparas con tu diagnóstico en los mismos indicadores.",
+      "Hablas más rápido para que quepa en tres minutos."
+     ],
+     "answer": "b",
+     "explanation": "Comparar en las mismas condiciones y con los mismos indicadores permite ver tu progreso real."
+    }
+   ]
+  }
+ ]
+}

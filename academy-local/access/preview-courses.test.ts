@@ -20,17 +20,16 @@ const base = {
   ],
 };
 
-test("keeps the enabled program for its own slug, unknown values and courses without classes", () => {
-  for (const slug of [
-    null,
-    parsePreviewCourse("certamen-de-belleza"),
-    parsePreviewCourse("habla-con-impacto"),
-  ])
+test("keeps the enabled program for its own slug and unknown values", () => {
+  for (const slug of [null, parsePreviewCourse("certamen-de-belleza")])
     expect(previewCourse(base, slug)).toEqual({ course: base, replaced: false });
   expect(parsePreviewCourse("../../etc")).toBeNull();
 });
 
 test("swaps only the 12 sessions and isolates edits for a prepared course", () => {
+  const impacto = previewCourse(base, parsePreviewCourse("habla-con-impacto"));
+  expect(impacto.replaced).toBe(true);
+  expect(impacto.course.units.filter(({ kind }) => kind === "session")).toHaveLength(12);
   const { course, replaced } = previewCourse(base, parsePreviewCourse("el-arte-de-convencer"));
   expect(replaced).toBe(true);
   expect(course.title).toBe("El Arte de Convencer");

@@ -1,0 +1,119 @@
+# Clase 06 · Cierres y primer reto integrador
+
+## Reflexión para pensar y subrayar
+
+“La audiencia olvida la mayor parte de lo que dijiste, pero recuerda cómo terminaste y qué le pediste hacer.”
+
+## Lo que vas a lograr
+
+- Diseñar tres tipos de cierre: resumen memorable, llamada a la acción y regreso al inicio.
+- Presentar el Reto 1 “Preséntate con impacto” en 60 segundos con apertura, mensaje y cierre.
+- Comparar tu reto con tu diagnóstico de la clase 1 e identificar tu avance concreto.
+
+## La idea clave
+
+**El final pesa más de lo que crees**
+
+Muchas presentaciones terminan con un “bueno, eso es todo, ¿alguna pregunta?”. Es un final que se apaga solo. El cierre es uno de los dos momentos que la audiencia recuerda mejor, junto con la apertura, y es la última oportunidad de decirle qué hacer con lo que escuchó.
+
+Un buen cierre cumple una de estas tres funciones (o varias a la vez):
+
+1. **Resumen memorable:** repite tu mensaje central en una frase breve y distinta a como la dijiste al inicio.
+2. **Llamada a la acción:** pide algo concreto, posible y con fecha. “Revisen la propuesta y respondan antes del viernes” funciona mucho mejor que “piénsenlo”.
+3. **Regreso al inicio:** retoma la pregunta, la historia o la imagen con la que abriste, ahora con una respuesta. Este recurso cierra el círculo y da una sensación de unidad.
+
+**Tres reglas del cierre**
+
+- **Anúncialo sin rodeos:** “Para cerrar…” avisa a la audiencia que debe prestar atención.
+- **No agregues información nueva:** el cierre consolida; no abre temas.
+- **Termina con fuerza y en silencio:** di tu última frase, sostén la mirada dos segundos y después agradece. Si respondes preguntas, vuelve a cerrar con tu mensaje al terminar la ronda: así la última palabra es tuya y no la última pregunta.
+
+**Reto integrador 1: “Preséntate con impacto”**
+
+Hoy integras lo aprendido en las clases 1 a 6 en una presentación personal de 60 segundos. No es un currículum hablado: es una respuesta a la pregunta “¿quién eres y por qué debería importarme?”. Debe tener:
+
+- Una apertura con uno de los cinco recursos.
+- Un mensaje central sobre ti, sostenido por una historia breve o un dato.
+- Un cierre con alguno de los tres tipos.
+- Tu rutina de respiración antes de empezar.
+
+## Lo que dice la evidencia
+
+- **Kahneman, Fredrickson, Schreiber y Redelmeier (1993)** pidieron a un grupo de personas que mantuvieran la mano en agua fría en dos ensayos. En uno, al final se añadían 30 segundos con el agua apenas menos fría. Muchas personas prefirieron repetir el ensayo más largo, porque terminaba menos mal. Llamaron a este fenómeno la **regla del pico y el final**: recordamos una experiencia por su momento más intenso y por cómo terminó.
+- **Murdock (1962)** también mostró el **efecto de recencia**: los últimos elementos de una lista se recuerdan mejor que los del medio.
+- **Gollwitzer (1999)** estudió las **intenciones de implementación**: cuando una meta se acompaña de un plan concreto (“cuando pase X, haré Y”), aumenta mucho la probabilidad de cumplirla. Una llamada a la acción específica ayuda a tu audiencia a convertir la intención en conducta.
+
+**Mito: “hay que terminar con una pregunta para que el público participe”.** Abrir preguntas al final está bien, pero no como cierre. Si la última intervención es una pregunta difícil o una respuesta improvisada, eso es lo que la audiencia recordará. Cierra después de las preguntas.
+
+## Ejemplo
+
+Una persona presenta en 60 segundos su proyecto de un huerto escolar ante la asociación de madres y padres.
+
+**Cierre débil:** “Y bueno, pues eso era lo que quería platicarles. No sé si tengan preguntas”.
+
+**Cierre que regresa al inicio y pide acción:** “Empecé preguntándoles cuántos de sus hijos saben de dónde viene un jitomate (regreso al inicio). Con este huerto, en seis meses lo sabrán porque lo habrán sembrado (resumen). Les pido una sola cosa: firmen hoy la lista de voluntariado para el primer sábado del mes (llamada a la acción)”.
+
+En la segunda versión la audiencia sale con un recuerdo claro y con algo que hacer antes de irse.
+
+## Entrenamiento
+
+1. **Tres cierres (10 min).** Para la presentación que estructuraste en la clase 5, escribe un cierre de cada tipo. Dilos en voz alta en menos de 20 segundos cada uno.
+
+2. **Prepara el Reto 1 (15 min).** Escribe en una tarjeta solo cinco palabras clave: apertura, mensaje, historia o dato, cierre y lo que pides.
+
+3. **Ensaya tres veces sin grabar (5 min).** Cada vez sin leer la tarjeta. No memorices palabra por palabra: memoriza el recorrido.
+
+4. **Respiración 4-6 (1 min)** antes de grabar.
+
+5. **Graba el Reto 1 (60 s).** En el Estudio de Práctica. Si te pasas de tiempo, no repitas: el exceso también es información.
+
+6. **Coach Interactivo.** Analiza la toma y compárala con el reporte de tu diagnóstico de la clase 1: ritmo, pausas, muletillas, mensaje central y estructura.
+
+7. **Autoevaluación con la rúbrica (1 a 5)** en claridad, estructura, voz, cuerpo y mirada, y conexión. Compara cada calificación con la de la clase 1.
+
+## Mi práctica
+
+? ¿Qué cierre elegiste para tu Reto 1 y por qué es el adecuado para tu audiencia?
+? Compara tu Reto 1 con tu diagnóstico: ¿qué cifra del Coach Interactivo cambió más?
+? ¿Qué criterio de la rúbrica mejoró desde la clase 1 y cuál sigue siendo tu prioridad?
+
+## Comprueba lo aprendido
+
+P: Terminaste tu presentación y abriste una ronda de preguntas. La última pregunta fue difícil y tu respuesta no quedó del todo clara. ¿Qué haces?
+a) Agradeces y te retiras.
+b) Respondes y vuelves a cerrar con tu mensaje central en una frase.
+c) Pides otra pregunta para compensar.
+R: b · Volver a cerrar después de las preguntas asegura que la última idea que escuche la audiencia sea tu mensaje.
+
+P: ¿Cuál de estas llamadas a la acción tiene más probabilidad de cumplirse?
+a) “Ojalá lo piensen”.
+b) “Apoyen esta iniciativa”.
+c) “Firmen hoy la lista y asistan el primer sábado del mes”.
+R: c · Una acción concreta, posible y con fecha facilita pasar de la intención a la conducta.
+
+P: Según la regla del pico y el final, ¿qué recuerda más la audiencia de tu presentación?
+a) El promedio de todo lo que dijiste.
+b) El momento más intenso y cómo terminaste.
+c) La cantidad de datos que mostraste.
+R: b · La experiencia se recuerda por su punto más intenso y por su final, no por el promedio.
+
+## Mi fortaleza de hoy y mi siguiente mejora
+
+? Mi fortaleza de hoy fue…
+? Mi siguiente mejora será…
+
+## Para la sesión en vivo
+
+Esta sesión es **en vivo para las dos modalidades** (autodidacta y mentoría), por Zoom (60 min) o presencial en Guadalajara (75 min).
+
+**Qué preparar:** tu Reto 1 grabado, el reporte del Coach Interactivo, tu autoevaluación y la comparación con tu diagnóstico.
+
+**Cómo se trabaja:**
+
+1. **Presentación en vivo del Reto 1:** cada participante se presenta en 60 segundos frente al grupo.
+
+2. **Evaluación con rúbrica:** el instructor y el grupo califican claridad, estructura, voz, cuerpo y conexión.
+
+3. **Comparación de avance:** el instructor señala el cambio más visible desde la clase 1 y la prioridad para la segunda mitad del curso.
+
+4. **Plan para las clases 7 a 12:** cada persona elige el aspecto que más trabajará en voz, cuerpo y persuasión.

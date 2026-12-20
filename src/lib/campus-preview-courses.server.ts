@@ -3,6 +3,7 @@
 // course bodies never reach public bundles.
 import conecta from "../../academy-local/cursos/comunicacion-que-conecta/manual.json";
 import convencer from "../../academy-local/cursos/el-arte-de-convencer/manual.json";
+import impacto from "../../academy-local/cursos/habla-con-impacto/manual.json";
 import { previewCourseSlugs, type PreviewCourseSlug } from "./campus-preview-courses";
 
 type Block = { kind: "heading" | "paragraph" | "prompt"; text: string };
@@ -20,6 +21,7 @@ type Source = {
 };
 
 const sources: Partial<Record<PreviewCourseSlug, Source>> = {
+  "habla-con-impacto": impacto as Source,
   "comunicacion-que-conecta": conecta as Source,
   "el-arte-de-convencer": convencer as Source,
 };

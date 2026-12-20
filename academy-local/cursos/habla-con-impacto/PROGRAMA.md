@@ -132,7 +132,7 @@ de cierre y tarea.
 
 ## 6. Coach Interactivo
 
-> Nombre público: **Coach Interactivo del Método Fernando Zea**. Nunca se anuncia como “Coach IA”:
+> Nombre público: **Coach Interactivo del Método Fernando Zea**. No se anuncia como un producto de IA:
 > es una herramienta de práctica dentro del método estructurado. El uso de IA se informa con
 > transparencia en la pregunta frecuente y en el aviso de permiso antes de cada análisis.
 
