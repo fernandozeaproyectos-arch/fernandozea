@@ -283,17 +283,18 @@ function Academia() {
                 </a>
               </Button>
             </div>
-            <p className="mt-4 text-sm text-muted-foreground">
-              ¿Ya tienes acceso al campus?{" "}
-              <Link
-                to="/academia/campus"
-                search={{}}
-                className="inline-flex min-h-11 items-center gap-1 font-medium text-gold underline underline-offset-4"
-              >
-                <LogIn aria-hidden="true" className="size-4" />
-                Entra al Campus
-              </Link>
-            </p>
+            <div className="mt-6 flex flex-col gap-3 rounded-lg border border-gold/40 bg-card/70 px-4 py-3 sm:flex-row sm:items-center sm:justify-between">
+              <p className="text-sm text-foreground">
+                <strong className="font-medium">¿Ya eres estudiante?</strong> Entra con tu correo y
+                contraseña.
+              </p>
+              <Button asChild className="min-h-11 shrink-0">
+                <Link to="/academia/campus" search={{}}>
+                  <LogIn aria-hidden="true" />
+                  Entrar al campus
+                </Link>
+              </Button>
+            </div>
           </div>
           <ul
             aria-label="Experiencia de Fernando Zea"

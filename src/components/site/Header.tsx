@@ -181,15 +181,22 @@ export function Header() {
           <div className="flex items-center gap-2">
             <Button
               asChild
-              variant="ghost"
-              size="icon"
-              title={signedIn ? "Mi cuenta" : "Ingresar"}
-              aria-label={signedIn ? "Mi cuenta" : "Ingresar"}
+              variant="outline"
+              className="min-h-10 gap-1.5 rounded-sm border-gold/60 px-3 text-foreground hover:border-gold hover:text-gold"
             >
-              <Link to="/auth">
-                {signedIn ? <UserRound aria-hidden="true" /> : <LogIn aria-hidden="true" />}
+              <Link to="/academia/campus" search={{}}>
+                <LogIn aria-hidden="true" className="size-4" />
+                <span className="sm:hidden">Campus</span>
+                <span className="hidden sm:inline">Entrar al campus</span>
               </Link>
             </Button>
+            {signedIn && (
+              <Button asChild variant="ghost" size="icon" title="Mi cuenta" aria-label="Mi cuenta">
+                <Link to="/auth">
+                  <UserRound aria-hidden="true" />
+                </Link>
+              </Button>
+            )}
             <Button
               asChild
               className="hidden lg:inline-flex bg-gradient-gold text-primary-foreground rounded-sm shadow-gold hover:opacity-90"
@@ -246,6 +253,12 @@ export function Header() {
             aria-label="Navegación móvil"
             className="container-px mx-auto max-w-7xl mt-4 flex flex-col gap-2 pb-12"
           >
+            <Button asChild className="mb-4 min-h-12 justify-center text-base">
+              <Link to="/academia/campus" search={{}} onClick={closeMenu}>
+                <LogIn aria-hidden="true" />
+                Entrar al campus
+              </Link>
+            </Button>
             {NAV.map((n) =>
               n.children ? (
                 <div key={n.label} className="border-b border-border">
