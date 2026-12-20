@@ -47,6 +47,73 @@ export type Database = {
           },
         ]
       }
+      academy_certificates: {
+        Row: {
+          competencies: string[]
+          course_title: string
+          document_type: string
+          ends_on: string
+          folio: string
+          full_name: string
+          hours: number
+          issued_at: string
+          issued_by: string
+          modality: string
+          program_id: string
+          revoked_at: string | null
+          starts_on: string
+          student_id: string
+        }
+        ComputedFields: never
+        Insert: {
+          competencies: string[]
+          course_title: string
+          document_type: string
+          ends_on: string
+          folio: string
+          full_name: string
+          hours: number
+          issued_at?: string
+          issued_by: string
+          modality: string
+          program_id: string
+          revoked_at?: string | null
+          starts_on: string
+          student_id: string
+        }
+        Update: {
+          competencies?: string[]
+          course_title?: string
+          document_type?: string
+          ends_on?: string
+          folio?: string
+          full_name?: string
+          hours?: number
+          issued_at?: string
+          issued_by?: string
+          modality?: string
+          program_id?: string
+          revoked_at?: string | null
+          starts_on?: string
+          student_id?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "academy_certificates_program_id_fkey"
+            columns: ["program_id"]
+            isOneToOne: false
+            referencedRelation: "academy_programs"
+            referencedColumns: ["id"]
+          },
+          {
+            foreignKeyName: "academy_certificates_student_id_fkey"
+            columns: ["student_id"]
+            isOneToOne: false
+            referencedRelation: "academy_profiles"
+            referencedColumns: ["user_id"]
+          },
+        ]
+      }
       academy_class_access: {
         Row: {
           lesson: number
@@ -74,11 +141,61 @@ export type Database = {
           },
         ]
       }
+      academy_coach_reports: {
+        Row: {
+          completed_at: string | null
+          created_at: string
+          id: string
+          lesson: number | null
+          program_id: string
+          prompt: string | null
+          report: Json | null
+          student_id: string
+        }
+        ComputedFields: never
+        Insert: {
+          completed_at?: string | null
+          created_at?: string
+          id?: string
+          lesson?: number | null
+          program_id: string
+          prompt?: string | null
+          report?: Json | null
+          student_id: string
+        }
+        Update: {
+          completed_at?: string | null
+          created_at?: string
+          id?: string
+          lesson?: number | null
+          program_id?: string
+          prompt?: string | null
+          report?: Json | null
+          student_id?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "academy_coach_reports_program_id_fkey"
+            columns: ["program_id"]
+            isOneToOne: false
+            referencedRelation: "academy_programs"
+            referencedColumns: ["id"]
+          },
+          {
+            foreignKeyName: "academy_coach_reports_student_id_fkey"
+            columns: ["student_id"]
+            isOneToOne: false
+            referencedRelation: "academy_profiles"
+            referencedColumns: ["user_id"]
+          },
+        ]
+      }
       academy_enrollments: {
         Row: {
           created_at: string
           ends_at: string | null
           id: string
+          modality: string
           program_id: string
           starts_at: string
           status: Database["public"]["Enums"]["academy_enrollment_status"]
@@ -89,6 +206,7 @@ export type Database = {
           created_at?: string
           ends_at?: string | null
           id?: string
+          modality?: string
           program_id: string
           starts_at?: string
           status?: Database["public"]["Enums"]["academy_enrollment_status"]
@@ -98,6 +216,7 @@ export type Database = {
           created_at?: string
           ends_at?: string | null
           id?: string
+          modality?: string
           program_id?: string
           starts_at?: string
           status?: Database["public"]["Enums"]["academy_enrollment_status"]
@@ -548,6 +667,19 @@ export type Database = {
           status: string
         }[]
       }
+      academy_admin_issue_certificate: {
+        Args: {
+          course: string
+          end_date: string
+          kind: string
+          skills: string[]
+          start_date: string
+          target_program: string
+          target_user: string
+          total_hours: number
+        }
+        Returns: string
+      }
       academy_admin_lab_review: {
         Args: { target_program: string; target_student: string }
         Returns: {
@@ -566,9 +698,25 @@ export type Database = {
         }
         Returns: number[]
       }
+      academy_admin_revoke_certificate: {
+        Args: { target_folio: string }
+        Returns: undefined
+      }
       academy_admin_set_access: {
         Args: { decision: string; target_program: string; target_user: string }
         Returns: undefined
+      }
+      academy_admin_set_modality: {
+        Args: {
+          new_modality: string
+          target_program: string
+          target_user: string
+        }
+        Returns: undefined
+      }
+      academy_admin_student_extras: {
+        Args: { target_program: string; target_user: string }
+        Returns: Json
       }
       academy_admin_write_question: {
         Args: {
@@ -606,6 +754,40 @@ export type Database = {
         Args: { target_user: string }
         Returns: boolean
       }
+      academy_coach_complete: {
+        Args: { payload: Json; target_report: string }
+        Returns: undefined
+      }
+      academy_coach_history: {
+        Args: { target_program: string }
+        Returns: {
+          completed_at: string
+          id: string
+          lesson: number
+          prompt: string
+          report: Json
+        }[]
+      }
+      academy_coach_release: {
+        Args: { target_report: string }
+        Returns: undefined
+      }
+      academy_coach_reserve: {
+        Args: {
+          target_lesson: number
+          target_program: string
+          target_prompt: string
+        }
+        Returns: string
+      }
+      academy_coach_status: {
+        Args: { target_program: string }
+        Returns: {
+          monthly_limit: number
+          resets_at: string
+          used: number
+        }[]
+      }
       academy_has_active_access: {
         Args: Record<PropertyKey, never>
         Returns: boolean
@@ -626,6 +808,21 @@ export type Database = {
       academy_lab_write: {
         Args: { payload: Json; target_program: string }
         Returns: Json
+      }
+      academy_my_certificates: {
+        Args: { target_program: string }
+        Returns: {
+          competencies: string[]
+          course_title: string
+          document_type: string
+          ends_on: string
+          folio: string
+          full_name: string
+          hours: number
+          issued_at: string
+          modality: string
+          starts_on: string
+        }[]
       }
       academy_my_lessons: {
         Args: { target_program: string }
@@ -700,6 +897,22 @@ export type Database = {
       academy_recording_access: {
         Args: { object_name: string; writing: boolean }
         Returns: boolean
+      }
+      academy_verify_certificate: {
+        Args: { target_folio: string }
+        Returns: {
+          competencies: string[]
+          course_title: string
+          document_type: string
+          ends_on: string
+          folio: string
+          full_name: string
+          hours: number
+          issued_at: string
+          modality: string
+          revoked: boolean
+          starts_on: string
+        }[]
       }
     }
     Enums: {
