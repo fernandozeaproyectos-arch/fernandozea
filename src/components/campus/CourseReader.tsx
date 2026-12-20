@@ -358,6 +358,14 @@ export function CourseReader({
   }
   const slideRef = useRef<HTMLDivElement>(null);
   const narrator = useNarrator(slideRef, slideKey);
+  const [narrationSeen, setNarrationSeen] = useState(true);
+  useEffect(() => {
+    try {
+      setNarrationSeen(localStorage.getItem("campus-escuchar-visto") === "1");
+    } catch {
+      // Without storage the hint stays hidden.
+    }
+  }, []);
   const canNarrate = visibleBlocks.length > 0 && !isCover && !activeField && !activeQuiz;
   const streakKey = `campus-dias:${accountId}`;
   const [streak, setStreak] = useState(0);
@@ -912,13 +920,23 @@ export function CourseReader({
               className={`relative border-b border-slate-700 bg-slate-900 px-5 py-3 sm:px-10 ${narrator.supported && canNarrate ? "sm:pr-52" : ""}`}
             >
               {narrator.supported && canNarrate && (
-                <div className="mb-2 flex items-center justify-end gap-1.5 sm:absolute sm:right-10 sm:top-3 sm:mb-0">
+                <div className="relative mb-2 flex items-center justify-end gap-1.5 sm:absolute sm:right-10 sm:top-3 sm:mb-0">
                   <Button
                     variant="outline"
                     size="sm"
                     aria-pressed={narrator.speaking}
-                    onClick={narrator.toggle}
-                    className={`campus-narrate rounded-full border-sky-300/70 bg-slate-900 text-sky-100 hover:bg-slate-800 hover:text-white ${narrator.speaking ? "is-speaking" : ""}`}
+                    onClick={() => {
+                      narrator.toggle();
+                      if (!narrationSeen) {
+                        setNarrationSeen(true);
+                        try {
+                          localStorage.setItem("campus-escuchar-visto", "1");
+                        } catch {
+                          // The hint may show again next visit.
+                        }
+                      }
+                    }}
+                    className={`campus-narrate h-9 rounded-full border-amber-200 bg-amber-300 px-4 font-semibold text-slate-950 shadow-lg shadow-amber-500/20 hover:bg-amber-200 hover:text-slate-950 ${narrator.speaking ? "is-speaking" : ""} ${narrationSeen ? "" : "is-new"}`}
                   >
                     {narrator.speaking ? (
                       narrator.loading ? (
@@ -935,18 +953,13 @@ export function CourseReader({
                       <i />
                       <i />
                     </span>
-                    <span className="hidden sm:inline">
-                      {narrator.speaking ? "Detener" : "Escuchar"}
-                    </span>
-                    <span className="sr-only sm:hidden">
-                      {narrator.speaking ? "Detener narración" : "Escuchar esta diapositiva"}
-                    </span>
+                    {narrator.speaking ? "Detener" : "Escuchar"}
                   </Button>
                   <select
                     aria-label="Velocidad de la narración"
                     value={String(narrator.speed)}
                     onChange={(event) => narrator.setSpeed(Number(event.currentTarget.value))}
-                    className="h-8 rounded-full border border-sky-300/50 bg-slate-900 px-2 text-xs font-semibold text-sky-100 tabular-nums focus-visible:outline-2 focus-visible:outline-sky-300"
+                    className="h-9 rounded-full border border-amber-200/60 bg-slate-900 px-2 text-sm font-semibold text-amber-100 tabular-nums focus-visible:outline-2 focus-visible:outline-sky-300"
                   >
                     {narrationSpeeds.map((value) => (
                       <option key={value} value={value}>
@@ -954,6 +967,12 @@ export function CourseReader({
                       </option>
                     ))}
                   </select>
+                  {!narrationSeen && (
+                    <span className="campus-new-hint pointer-events-none absolute right-0 top-full z-30 mt-2 w-60 rounded-xl border border-amber-200/70 bg-slate-950 px-3 py-2 text-left text-xs text-slate-100 shadow-xl">
+                      <b className="text-amber-200">Nuevo:</b> escucha cada diapositiva con voz
+                      natural y elige la velocidad.
+                    </span>
+                  )}
                 </div>
               )}
               <p className="mb-1 text-sm font-semibold text-sky-300">

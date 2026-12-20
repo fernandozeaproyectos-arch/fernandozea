@@ -974,3 +974,25 @@ h3[data-speaking] {
     height: 100%;
   }
 }
+@media (prefers-reduced-motion: no-preference) {
+  .campus-narrate.is-new:not(.is-speaking) {
+    animation: campusPulse 1.8s ease-out infinite;
+  }
+  .campus-new-hint {
+    animation: campusRise 500ms 600ms cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+}
+@keyframes campusPulse {
+  0% {
+    box-shadow: 0 0 0 0 rgb(252 211 77 / 0.55);
+  }
+  70% {
+    box-shadow: 0 0 0 12px rgb(252 211 77 / 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgb(252 211 77 / 0);
+  }
+}
+.campus-narrate .campus-eq i {
+  background: #0f172a;
+}
