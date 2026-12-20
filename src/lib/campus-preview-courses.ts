@@ -5,6 +5,7 @@ export const previewCourseSlugs = [
   "comunicacion-que-conecta",
   "el-arte-de-convencer",
   "comunica-como-lider",
+  "vende-con-confianza",
 ] as const;
 export type PreviewCourseSlug = (typeof previewCourseSlugs)[number];
 
@@ -23,4 +24,5 @@ export const previewCourseOptions: {
   { slug: "comunicacion-que-conecta", label: "Comunicación que Conecta", ready: true },
   { slug: "el-arte-de-convencer", label: "El Arte de Convencer", ready: true },
   { slug: "comunica-como-lider", label: "Comunica como Líder", ready: true },
+  { slug: "vende-con-confianza", label: "Vende con Confianza", ready: true },
 ];

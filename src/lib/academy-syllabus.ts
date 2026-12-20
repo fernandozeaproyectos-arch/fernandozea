@@ -300,6 +300,62 @@ export const academySyllabus: Record<string, SyllabusClass[]> = {
         "Presenta tu proyecto ante un comité, compáralo con tu diagnóstico y diseña tu plan de 90 días.",
     },
   ],
+  "vende-con-confianza": [
+    {
+      title: "Punto de partida: vender es ayudar a decidir",
+      detail:
+        "Distingue vender con presión de vender con confianza y graba tu diagnóstico de dos minutos.",
+    },
+    {
+      title: "Mentalidad y hábitos de quien vende",
+      detail:
+        "Interpreta el rechazo como información y sostén hábitos comerciales que dependen de ti.",
+    },
+    {
+      title: "Conversa antes de proponer",
+      detail:
+        "Pregunta por la situación, el problema, el impacto y el resultado deseado antes de proponer.",
+    },
+    {
+      title: "Tu propuesta de valor en una frase",
+      detail: "Expresa tu propuesta de valor en una frase y acompáñala de una prueba verificable.",
+    },
+    {
+      title: "Influencia ética en las ventas",
+      detail:
+        "Usa los principios de la influencia con verdad y recuerda al cliente que es libre de decidir.",
+    },
+    {
+      title: "Reto intermedio: tu presentación de venta completa",
+      detail: "Presenta tu oferta completa en cuatro minutos y responde la objeción más probable.",
+    },
+    {
+      title: "Objeciones y cierre sin presión",
+      detail:
+        "Responde las cinco objeciones más comunes y cierra con un siguiente paso sin presión.",
+    },
+    {
+      title: "Marca personal y contenido que atrae",
+      detail: "Define tu marca personal y crea contenido útil que atrae a tu cliente ideal.",
+    },
+    {
+      title: "Llena tus eventos, talleres y cursos",
+      detail: "Cuida el recorrido de tus asistentes con invitaciones personales y recordatorios.",
+    },
+    {
+      title: "Experiencias que se recuerdan y se recomiendan",
+      detail: "Diseña talleres y eventos con un momento cumbre, práctica y un cierre memorable.",
+    },
+    {
+      title: "Vender desde el escenario y en línea, con ética",
+      detail: "Enseña de verdad y presenta una oferta transparente desde el escenario y en línea.",
+    },
+    {
+      title: "Proyecto final: tu presentación de venta y tu plan de 90 días",
+      detail:
+        "Presenta tu venta final con objeciones, compárala con tu diagnóstico y planea 90 días.",
+    },
+  ],
 };
 
 export function getSyllabus(slug: string) {

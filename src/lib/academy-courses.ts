@@ -37,6 +37,8 @@ export const COMUNICACION_QUE_CONECTA = "comunicacion-que-conecta";
 export const EL_ARTE_DE_CONVENCER = "el-arte-de-convencer";
 /** En preparación: solo en la vista de administrador hasta que se publique en el catálogo. */
 export const COMUNICA_COMO_LIDER = "comunica-como-lider";
+/** En preparación: solo en la vista de administrador hasta que se publique en el catálogo. */
+export const VENDE_CON_CONFIANZA = "vende-con-confianza";
 
 /** Las clases presenciales se imparten solo en Guadalajara. */
 export const GUADALAJARA = {

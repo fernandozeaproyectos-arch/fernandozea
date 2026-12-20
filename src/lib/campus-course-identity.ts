@@ -49,6 +49,13 @@ const identities: Record<string, CourseIdentity> = {
     accent: "text-indigo-200",
     practice: [critical],
   },
+  "vende-con-confianza": {
+    name: "Vende con Confianza",
+    tagline: "Comunicación para vender productos, servicios, eventos y desde el escenario",
+    stage: "from-slate-950 via-slate-950 to-emerald-950",
+    accent: "text-emerald-200",
+    practice: [critical],
+  },
 };
 
 export function courseIdentity(slug?: string): CourseIdentity {
