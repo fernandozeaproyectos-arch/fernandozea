@@ -84,7 +84,7 @@ Mientras lo ves, observa:
 
 4. **Prepara el Reto 2 (10 min).** Escribe solo tus palabras clave y las transiciones entre ideas.
 
-5. **Graba el Reto 2 (2 min).** En el Estudio de Práctica. **Este ejercicio es tu entrega: ensáyalo aquí y entrégalo al final de la clase, en «Tu entrega».**
+5. **Graba el Reto 2 (2 min).** En el Estudio de Práctica. **Este ejercicio es tu entrega: grábalo y entrégalo en la siguiente diapositiva.**
 
 6. **Coach Interactivo.** Revisa palabras por minuto, número de pausas, pausas largas y muletillas. Compara con tu diagnóstico de la clase 1 y con el Reto 1.
 
@@ -165,6 +165,6 @@ Sesión para la **mentoría en vivo** (Zoom 60 min o presencial 75 min). Si estu
 
 **En esta clase se observa especialmente:** volumen, ritmo, énfasis y pausas en lugar de muletillas.
 
-**Cómo entregarla:** presiona **Siguiente** para abrir la práctica oral. Ahí verás esta consigna; graba con la cámara del campus o sube tu video y presiona **Entregar grabación**. Puedes ensayar las veces que quieras, pero solo entregas una toma.
+**Cómo entregarla:** la diapositiva que sigue al paso 5 del entrenamiento abre la grabadora con esta consigna. Si no la entregaste ahí, presiona **Siguiente** para hacerlo ahora. Ahí verás esta consigna; graba con la cámara del campus o sube tu video y presiona **Entregar grabación**. Puedes ensayar las veces que quieras, pero solo entregas una toma.
 
 **Cómo se revisa:** el Coach Interactivo puede darte un reporte al instante. Tu instructora o instructor revisa tu entrega con la rúbrica del curso y te envía un informe de evaluación, que también sirve de base para la sesión en vivo. Entregar la práctica de cada clase es requisito para tu diploma.

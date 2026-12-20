@@ -62,7 +62,7 @@ Mientras lo ves, observa:
 
 3. **Pausa de dos segundos (5 min).** Responde tres preguntas del Anexo A. Antes de empezar y entre cada idea, haz una pausa de dos segundos con la mirada sostenida.
 
-4. **Segunda toma (2 min).** Graba otra vez la misma pregunta del paso 1 en el Estudio de Práctica y vuelve a contar. **Este ejercicio es tu entrega: ensáyalo aquí y entrégalo al final de la clase, en «Tu entrega».**
+4. **Segunda toma (2 min).** Graba otra vez la misma pregunta del paso 1 en el Estudio de Práctica y vuelve a contar. **Este ejercicio es tu entrega: grábalo y entrégalo en la siguiente diapositiva.**
 
 5. **Escucha y parafrasea (5 min).** Con una amiga, un familiar o en voz alta con una pregunta leída: escucha la pregunta completa, haz una pausa, parafraséala en una frase y luego responde.
 
@@ -144,6 +144,6 @@ Sesión para la **mentoría en vivo** (Zoom 60 min o presencial 75 min). Si estu
 
 **En esta clase se observa especialmente:** menos muletillas que en tu primera toma y pausas con la mirada sostenida.
 
-**Cómo entregarla:** presiona **Siguiente** para abrir la práctica oral. Ahí verás esta consigna; graba con la cámara del campus o sube tu video y presiona **Entregar grabación**. Puedes ensayar las veces que quieras, pero solo entregas una toma.
+**Cómo entregarla:** la diapositiva que sigue al paso 4 del entrenamiento abre la grabadora con esta consigna. Si no la entregaste ahí, presiona **Siguiente** para hacerlo ahora. Ahí verás esta consigna; graba con la cámara del campus o sube tu video y presiona **Entregar grabación**. Puedes ensayar las veces que quieras, pero solo entregas una toma.
 
 **Cómo se revisa:** el Coach Interactivo puede darte un reporte al instante. Tu instructora o instructor revisa tu entrega con la rúbrica del curso y te envía un informe de evaluación, que también sirve de base para la sesión en vivo. Entregar la práctica de cada clase es requisito para tu diploma.

@@ -42,7 +42,7 @@ Todas las clases siguen el mismo recorrido, en este orden:
 - **Entrena:** ejercicios con cronómetro; ensaya en voz alta las veces que necesites.
 - **Reflexiona:** respondes preguntas que se guardan en tu campus.
 - **Comprueba:** repasas lo que te llevas y respondes un quiz de tres preguntas.
-- **Entrega:** al final, en **Tu entrega**, grabas la práctica de la clase. El Coach Interactivo te da un reporte al instante y tu instructora o instructor te envía un informe de evaluación.
+- **Graba y entrega:** cuando un paso del entrenamiento te pide grabar, la diapositiva siguiente abre la grabadora para que lo hagas en ese momento. Una de esas grabaciones es tu entrega de la clase: el Coach Interactivo te da un reporte al instante y tu instructora o instructor te envía un informe de evaluación.
 
 ## Lo que dice la evidencia
 
@@ -76,7 +76,7 @@ Este es tu **diagnóstico de punto de partida**. No prepares un discurso perfect
 
 1. **Calienta la voz (2 min).** Di las vocales A-E-I-O-U alargando cada una, sin forzar mandíbula ni garganta. Luego repite tres veces, despacio y después más rápido: “Tres tristes tigres tragan trigo en un trigal”.
 2. **Prepara tu presentación (3 min).** Responde tres preguntas: ¿quién soy?, ¿qué me importa?, ¿qué quiero aportar con este certamen? Escribe solo tres palabras clave, no un guion.
-3. **Graba en el Estudio de Práctica (45 s con cronómetro).** Elige la categoría de certamen. De pie, con luz de frente y la cámara a la altura de tus ojos. **Este ejercicio es tu entrega: ensáyalo aquí y entrégalo al final de la clase, en «Tu entrega».**
+3. **Graba en el Estudio de Práctica (45 s con cronómetro).** Elige la categoría de certamen. De pie, con luz de frente y la cámara a la altura de tus ojos. **Este ejercicio es tu entrega: grábalo y entrégalo en la siguiente diapositiva.**
 4. **Mira la toma completa una vez, sin detenerla (2 min).** Solo observa.
 5. **Analiza con el Coach Interactivo.** Autoriza el análisis y revisa tu ritmo, tus pausas y tus muletillas.
 6. **Califícate con la rúbrica (1 a 5)** en cada criterio:
@@ -165,6 +165,6 @@ Esta sesión es **en vivo para las dos modalidades** (autodidacta y mentoría), 
 
 **En esta clase se observa especialmente:** tu punto de partida en claridad, mirada, sonrisa, voz y postura.
 
-**Cómo entregarla:** presiona **Siguiente** para abrir la práctica oral. Ahí verás esta consigna; graba con la cámara del campus y presiona **Entregar grabación**. Puedes ensayar las veces que quieras, pero solo entregas una toma.
+**Cómo entregarla:** la diapositiva que sigue al paso 3 del entrenamiento abre la grabadora con esta consigna. Si no la entregaste ahí, presiona **Siguiente** para hacerlo ahora. Ahí verás esta consigna; graba con la cámara del campus y presiona **Entregar grabación**. Puedes ensayar las veces que quieras, pero solo entregas una toma.
 
 **Cómo se revisa:** el Coach Interactivo puede darte un reporte al instante. Tu instructora o instructor revisa tu entrega con la rúbrica del curso y te envía un informe de evaluación, que también sirve de base para la sesión en vivo. Entregar la práctica de cada clase es requisito para tu diploma.

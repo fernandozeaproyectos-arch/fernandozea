@@ -84,7 +84,7 @@ Saca el promedio de cada grupo: 1 a 3 (pasivo), 4 a 6 (agresivo), 7 y 8 (pasivo-
 
 2. **Tres frases propias (10 min).** Escribe una petición, un no y un desacuerdo para situaciones reales de tu vida, con la estructura de esta clase.
 
-3. **Reto integrador: la conversación que has postergado (2 a 3 min, grabado).** Elige una conversación real que llevas tiempo evitando. Prepárala con lo visto: qué necesitas y qué efecto buscas, una petición clara, voz y cuerpo congruentes, paráfrasis y validación, y firmeza respetuosa. Grábala como simulación con una persona que haga el papel del otro o, si practicas a solas, interpretando ambos papeles y cambiando de silla en cada turno. **Este ejercicio es tu entrega: ensáyalo aquí y entrégalo al final de la clase, en «Tu entrega».**
+3. **Reto integrador: la conversación que has postergado (2 a 3 min, grabado).** Elige una conversación real que llevas tiempo evitando. Prepárala con lo visto: qué necesitas y qué efecto buscas, una petición clara, voz y cuerpo congruentes, paráfrasis y validación, y firmeza respetuosa. Grábala como simulación con una persona que haga el papel del otro o, si practicas a solas, interpretando ambos papeles y cambiando de silla en cada turno. **Este ejercicio es tu entrega: grábalo y entrégalo en la siguiente diapositiva.**
 
 4. **Evalúa con la rúbrica (10 min).** Califica del 1 al 5 cada criterio: claridad de la petición, escucha y paráfrasis, tono y cuerpo congruentes, manejo de la emoción, respeto por la otra persona, y acuerdo o siguiente paso. El máximo es 30.
 
@@ -162,6 +162,6 @@ Esta sesión es **en vivo para las dos modalidades**: si estudias en autodidacta
 
 **En esta clase se observa especialmente:** una petición clara, tono congruente y respeto por la otra persona.
 
-**Cómo entregarla:** presiona **Siguiente** para abrir la práctica oral. Ahí verás esta consigna; graba con la cámara del campus o sube tu video y presiona **Entregar grabación**. Puedes ensayar las veces que quieras, pero solo entregas una toma.
+**Cómo entregarla:** la diapositiva que sigue al paso 3 del entrenamiento abre la grabadora con esta consigna. Si no la entregaste ahí, presiona **Siguiente** para hacerlo ahora. Ahí verás esta consigna; graba con la cámara del campus o sube tu video y presiona **Entregar grabación**. Puedes ensayar las veces que quieras, pero solo entregas una toma.
 
 **Cómo se revisa:** el Coach Interactivo puede darte un reporte al instante. Tu instructora o instructor revisa tu entrega con la rúbrica del curso y te envía un informe de evaluación, que también sirve de base para la sesión en vivo. Entregar la práctica de cada clase es requisito para tu diploma.

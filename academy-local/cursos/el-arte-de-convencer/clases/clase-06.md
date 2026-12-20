@@ -75,7 +75,7 @@ Este es tu **reto integrador**: reúne audiencia, pirámide, argumento, revisió
 
 5. **Escribe tu llamada a la acción (3 min).** Concreta, posible y con fecha o primer paso: qué, quién y cuándo.
 
-6. **Ensaya y graba (2 min con cronómetro).** Estructura sugerida: conclusión breve, historia, evidencia, respuesta a la objeción principal y llamada a la acción. Graba en una sola toma. **Este ejercicio es tu entrega: ensáyalo aquí y entrégalo al final de la clase, en «Tu entrega».**
+6. **Ensaya y graba (2 min con cronómetro).** Estructura sugerida: conclusión breve, historia, evidencia, respuesta a la objeción principal y llamada a la acción. Graba en una sola toma. **Este ejercicio es tu entrega: grábalo y entrégalo en la siguiente diapositiva.**
 
 7. **Coach Interactivo.** Analiza tu grabación con el Coach Interactivo para revisar estructura, claridad del mensaje y cierre.
 
@@ -157,6 +157,6 @@ Esta sesión es **en vivo para las dos modalidades** (autodidacta y mentoría), 
 
 **En esta clase se observa especialmente:** historia al servicio del argumento y una acción con fecha.
 
-**Cómo entregarla:** presiona **Siguiente** para abrir la práctica oral. Ahí verás esta consigna; graba con la cámara del campus o sube tu video y presiona **Entregar grabación**. Puedes ensayar las veces que quieras, pero solo entregas una toma.
+**Cómo entregarla:** la diapositiva que sigue al paso 6 del entrenamiento abre la grabadora con esta consigna. Si no la entregaste ahí, presiona **Siguiente** para hacerlo ahora. Ahí verás esta consigna; graba con la cámara del campus o sube tu video y presiona **Entregar grabación**. Puedes ensayar las veces que quieras, pero solo entregas una toma.
 
 **Cómo se revisa:** el Coach Interactivo puede darte un reporte al instante. Tu instructora o instructor revisa tu entrega con la rúbrica del curso y te envía un informe de evaluación, que también sirve de base para la sesión en vivo. Entregar la práctica de cada clase es requisito para tu diploma.

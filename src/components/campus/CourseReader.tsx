@@ -332,6 +332,7 @@ export function CourseReader({
   const visibleBlocks = activity || isPractice ? [] : currentSlide.blocks;
   const activeField = activity || isPractice ? undefined : currentSlide.field;
   const activeQuiz = activity || isPractice ? undefined : currentSlide.quiz;
+  const activeRecording = activity || isPractice ? undefined : currentSlide.record;
   const leadText =
     activeField || activeQuiz
       ? (currentSlide.lead ?? []).map((index) => {
@@ -1154,7 +1155,63 @@ export function CourseReader({
                   </Button>
                 </div>
               )}
-            {isPractice && unit.sessionNumber ? (
+            {activeRecording && unit.sessionNumber ? (
+              <div
+                className={`relative isolate overflow-hidden bg-gradient-to-br ${identity.stage} px-4 py-5 sm:px-10 sm:py-8`}
+              >
+                <div className="relative z-10 mx-auto w-full max-w-[76rem] space-y-4">
+                  <p className="flex items-center gap-2 text-sm font-semibold uppercase tracking-[0.12em] text-rose-200">
+                    <span aria-hidden="true" className="size-2.5 rounded-full bg-rose-400" />
+                    {activeRecording.assignment ? "Graba y entrega" : "Graba ahora"}
+                  </p>
+                  {!activeRecording.assignment && (
+                    <div className="rounded-xl border border-slate-600 bg-slate-950/60 p-4 text-slate-100 sm:text-lg">
+                      <ReadingText
+                        text={(
+                          unit.readingEdits?.[activeRecording.step] ??
+                          unit.blocks[activeRecording.step].text
+                        )
+                          .replace(/^\d+\.\s*/, "")
+                          .replace(/\s*\*\*Este ejercicio es tu entrega[^*]*\*\*/, "")}
+                      />
+                    </div>
+                  )}
+                  {activeRecording.assignment ? (
+                    <PracticeStudio
+                      key={`entrega-${unit.sessionNumber}`}
+                      lesson={unit.sessionNumber}
+                      preview={preview}
+                      categories={identity.practice.map(({ id }) => id)}
+                      assignment={unit.assignment}
+                      onDraftChange={setPracticeInProgress}
+                      onSubmitted={completeLesson}
+                    />
+                  ) : (
+                    <PracticeStudio
+                      key={`${unit.id}:${activeRecording.step}`}
+                      lesson={unit.sessionNumber}
+                      preview={preview}
+                      localPractice
+                      guided={{ takes: ["Tu toma de práctica"], goal: activeRecording.goal }}
+                      activity={{ id: `ensayo-${activeRecording.step}`, title: "Toma de práctica" }}
+                      accountId={preview ? undefined : accountId}
+                      draftScope={
+                        preview
+                          ? undefined
+                          : `${accountId}:${unit.id}:ensayo-${activeRecording.step}`
+                      }
+                      onDraftChange={setPracticeInProgress}
+                    />
+                  )}
+                  {!activeRecording.assignment && (
+                    <p className="text-sm text-slate-300">
+                      Esta toma es de práctica: revísala, guárdala en este navegador o descárgala.
+                      Tu entrega de la clase está en el ejercicio marcado como entrega.
+                    </p>
+                  )}
+                </div>
+              </div>
+            ) : isPractice && unit.sessionNumber ? (
               <PracticeStudio
                 key={unit.sessionNumber}
                 lesson={unit.sessionNumber}
@@ -1311,7 +1368,7 @@ export function CourseReader({
             )}
             <nav
               aria-label="Navegación de diapositivas"
-              className={`z-20 grid grid-cols-2 gap-2 border-t border-slate-700 bg-slate-900/95 px-4 py-2.5 backdrop-blur sm:grid-cols-[auto_minmax(0,1fr)_auto] sm:items-center sm:gap-4 sm:px-10 ${isPractice ? "" : "sticky bottom-0"}`}
+              className={`z-20 grid grid-cols-2 gap-2 border-t border-slate-700 bg-slate-900/95 px-4 py-2.5 backdrop-blur sm:grid-cols-[auto_minmax(0,1fr)_auto] sm:items-center sm:gap-4 sm:px-10 ${isPractice || activeRecording ? "" : "sticky bottom-0"}`}
             >
               <Button
                 variant="outline"

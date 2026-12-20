@@ -76,7 +76,7 @@ Mientras lo ves, observa:
 2. **Prueba de la luz (10 min).** Para cada uno, escribe: ¿es verdadero?, ¿es verificable?, ¿lo podrían explicar en voz alta sin perder al cliente?
 3. **Tu mensaje (15 min).** Toma una propuesta tuya y reescríbela con al menos tres principios que puedas usar con verdad.
 4. **Ganancia y pérdida (5 min).** Escribe el beneficio principal en dos encuadres. Elige el más honesto para tu audiencia, no el más presionante.
-5. **Grabación (5 min).** Graba tu propuesta en 90 segundos. Revísala con el **Coach Interactivo** y observa: ¿suena a invitación o a presión? ¿Hay alguna afirmación que no podrías comprobar si te la pidieran? **Este ejercicio es tu entrega: ensáyalo aquí y entrégalo al final de la clase, en «Tu entrega».**
+5. **Grabación (5 min).** Graba tu propuesta en 90 segundos. Revísala con el **Coach Interactivo** y observa: ¿suena a invitación o a presión? ¿Hay alguna afirmación que no podrías comprobar si te la pidieran? **Este ejercicio es tu entrega: grábalo y entrégalo en la siguiente diapositiva.**
 
 ## Mi práctica
 
@@ -145,6 +145,6 @@ R: c · La evidencia de este tipo de efectos es débil y, además, una influenci
 
 **En esta clase se observa especialmente:** influencia ética y afirmaciones que puedas comprobar.
 
-**Cómo entregarla:** presiona **Siguiente** para abrir la práctica oral. Ahí verás esta consigna; graba con la cámara del campus o sube tu video y presiona **Entregar grabación**. Puedes ensayar las veces que quieras, pero solo entregas una toma.
+**Cómo entregarla:** la diapositiva que sigue al paso 5 del entrenamiento abre la grabadora con esta consigna. Si no la entregaste ahí, presiona **Siguiente** para hacerlo ahora. Ahí verás esta consigna; graba con la cámara del campus o sube tu video y presiona **Entregar grabación**. Puedes ensayar las veces que quieras, pero solo entregas una toma.
 
 **Cómo se revisa:** el Coach Interactivo puede darte un reporte al instante. Tu instructora o instructor revisa tu entrega con la rúbrica del curso y te envía un informe de evaluación, que también sirve de base para la sesión en vivo. Entregar la práctica de cada clase es requisito para tu diploma.

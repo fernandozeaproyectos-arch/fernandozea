@@ -70,6 +70,8 @@ Mientras lo ves, observa:
 
 5. **Una validación al día (durante la semana).** Practica una frase de validación diaria en situaciones reales, especialmente cuando no estés de acuerdo. Anota cómo cambió la respuesta de la otra persona.
 
+6. **Graba tu resumen (1 a 2 min).** Resume con tus palabras lo que te contó tu pareja de práctica en el ejercicio de escucha, valida su emoción y termina con una pregunta abierta. **Este ejercicio es tu entrega: grábalo y entrégalo en la siguiente diapositiva.**
+
 ## Mi práctica
 
 ? ¿Cuál es tu hábito más frecuente cuando no estás escuchando de verdad: interrumpir, aconsejar, juzgar o hablar de ti?
@@ -139,6 +141,6 @@ Esta es una **sesión de mentoría** (Zoom 60 min o presencial en Guadalajara 75
 
 **En esta clase se observa especialmente:** parafrasear con precisión y validar sin dar consejos.
 
-**Cómo entregarla:** presiona **Siguiente** para abrir la práctica oral. Ahí verás esta consigna; graba con la cámara del campus o sube tu video y presiona **Entregar grabación**. Puedes ensayar las veces que quieras, pero solo entregas una toma.
+**Cómo entregarla:** la diapositiva que sigue al paso 6 del entrenamiento abre la grabadora con esta consigna. Si no la entregaste ahí, presiona **Siguiente** para hacerlo ahora. Ahí verás esta consigna; graba con la cámara del campus o sube tu video y presiona **Entregar grabación**. Puedes ensayar las veces que quieras, pero solo entregas una toma.
 
 **Cómo se revisa:** el Coach Interactivo puede darte un reporte al instante. Tu instructora o instructor revisa tu entrega con la rúbrica del curso y te envía un informe de evaluación, que también sirve de base para la sesión en vivo. Entregar la práctica de cada clase es requisito para tu diploma.

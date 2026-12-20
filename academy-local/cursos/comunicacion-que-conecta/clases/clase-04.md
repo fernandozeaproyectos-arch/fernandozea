@@ -58,7 +58,7 @@ Mientras lo ves, observa:
 
 3. **Prueba de reconocimiento (5 min).** Muestra tus cuatro versiones a una persona de confianza y pídele que identifique cada intención. Si confunde dos, regrésate a practicar esas. Analiza las versiones con el Coach Interactivo para revisar volumen, ritmo y pausas.
 
-4. **Congruencia en una conversación real (2 min con cronómetro).** Graba cómo le contarías a alguien una noticia que te alegra de verdad y luego una que te preocupa. Revisa si tu voz y tu cuerpo cambian con el contenido o se quedan iguales. **Este ejercicio es tu entrega: ensáyalo aquí y entrégalo al final de la clase, en «Tu entrega».**
+4. **Congruencia en una conversación real (2 min con cronómetro).** Graba cómo le contarías a alguien una noticia que te alegra de verdad y luego una que te preocupa. Revisa si tu voz y tu cuerpo cambian con el contenido o se quedan iguales. **Este ejercicio es tu entrega: grábalo y entrégalo en la siguiente diapositiva.**
 
 5. **Observación de distancia (durante la semana).** En tres conversaciones, observa a qué distancia te colocas y cómo reacciona la otra persona. Anota si retrocede, se acerca o se gira.
 
@@ -132,6 +132,6 @@ Esta es una **sesión de mentoría** (Zoom 60 min o presencial en Guadalajara 75
 
 **En esta clase se observa especialmente:** que tu voz, tu rostro y tu cuerpo cambien con el contenido.
 
-**Cómo entregarla:** presiona **Siguiente** para abrir la práctica oral. Ahí verás esta consigna; graba con la cámara del campus o sube tu video y presiona **Entregar grabación**. Puedes ensayar las veces que quieras, pero solo entregas una toma.
+**Cómo entregarla:** la diapositiva que sigue al paso 4 del entrenamiento abre la grabadora con esta consigna. Si no la entregaste ahí, presiona **Siguiente** para hacerlo ahora. Ahí verás esta consigna; graba con la cámara del campus o sube tu video y presiona **Entregar grabación**. Puedes ensayar las veces que quieras, pero solo entregas una toma.
 
 **Cómo se revisa:** el Coach Interactivo puede darte un reporte al instante. Tu instructora o instructor revisa tu entrega con la rúbrica del curso y te envía un informe de evaluación, que también sirve de base para la sesión en vivo. Entregar la práctica de cada clase es requisito para tu diploma.

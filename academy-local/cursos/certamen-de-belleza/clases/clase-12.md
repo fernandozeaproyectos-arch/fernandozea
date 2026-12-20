@@ -60,7 +60,7 @@ Mientras lo ves, observa:
 
 1. **Prepara tu simulación (20 min).** Revisa tu ficha, tus temas, tus mensajes clave y tus frases de cierre. Prepara palabras clave, no guiones.
 
-2. **Graba tu presentación (45 s).** En el Estudio de Práctica, categoría de certamen, con la misma pregunta de tu diagnóstico de la clase 1. **Este ejercicio es tu entrega: ensáyalo aquí y entrégalo al final de la clase, en «Tu entrega».**
+2. **Graba tu presentación (45 s).** En el Estudio de Práctica, categoría de certamen, con la misma pregunta de tu diagnóstico de la clase 1. **Este ejercicio es tu entrega: grábalo y entrégalo en la siguiente diapositiva.**
 
 3. **Entrevista simulada (5 min).** Pide a alguien que haga de jurado con tus preguntas probables y dos repreguntas. Grábala si es posible.
 
@@ -149,6 +149,6 @@ Esta sesión es **en vivo para las dos modalidades** (autodidacta y mentoría), 
 
 **En esta clase se observa especialmente:** tu avance frente al diagnóstico en todos los criterios.
 
-**Cómo entregarla:** presiona **Siguiente** para abrir la práctica oral. Ahí verás esta consigna; graba con la cámara del campus o sube tu video y presiona **Entregar grabación**. Puedes ensayar las veces que quieras, pero solo entregas una toma.
+**Cómo entregarla:** la diapositiva que sigue al paso 2 del entrenamiento abre la grabadora con esta consigna. Si no la entregaste ahí, presiona **Siguiente** para hacerlo ahora. Ahí verás esta consigna; graba con la cámara del campus o sube tu video y presiona **Entregar grabación**. Puedes ensayar las veces que quieras, pero solo entregas una toma.
 
 **Cómo se revisa:** el Coach Interactivo puede darte un reporte al instante. Tu instructora o instructor revisa tu entrega con la rúbrica del curso y te envía un informe de evaluación, que también sirve de base para la sesión en vivo. Entregar la práctica de cada clase es requisito para tu diploma.

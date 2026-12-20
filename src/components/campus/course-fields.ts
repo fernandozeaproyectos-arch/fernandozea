@@ -148,7 +148,94 @@ export type CourseSlide = {
   quiz?: CourseQuiz;
   /** The short lead-in shown above a field or quiz (a section title, a one-line instruction). */
   lead?: number[];
+  /** A recording slide right after a training step that asks to record. */
+  record?: CourseRecording;
 };
+
+export type CourseRecording = {
+  /** The training step (block index) that asks for the recording. */
+  step: number;
+  /** True when this recording is the class assignment the student hands in. */
+  assignment: boolean;
+  goal: [number, number];
+};
+
+const recordingVerb = /\b(graba|grábate|grábala|grábalo|grábalas|grábalos)\b|grabad[oa]\)/i;
+const reviewStep = /^\d+\.\s+\*\*(coach|observa|mira|revis|analiza|escucha|califica|compara)/i;
+const isRecordingStep = (text: string) =>
+  /^\d+\.\s/.test(text) &&
+  (assignmentMark.test(text) || (recordingVerb.test(text) && !reviewStep.test(text)));
+const assignmentMark = /es tu entrega/i;
+
+/**
+ * The recording length named in a step: "(60 s con cronómetro)", "(90 segundos)", "(2 min)",
+ * "(2 a 3 min)". Longer minute counts ("(10 min)") are the time for the whole exercise, so the
+ * campus limit of three minutes applies instead.
+ */
+export function recordingGoal(text: string): [number, number] {
+  const fallback: [number, number] = [20, 180];
+  const seconds = /(\d+)\s*(?:a\s*(\d+)\s*)?(?:s|segundos)\b/i.exec(text);
+  if (seconds) {
+    const high = Math.min(180, Number(seconds[2] ?? seconds[1]));
+    const low = seconds[2] ? Number(seconds[1]) : Math.round(high * 0.8);
+    return [Math.min(low, high), high];
+  }
+  const minutes = /(\d+)\s*(?:a\s*(\d+)\s*)?min\b/i.exec(text);
+  if (minutes && Number(minutes[2] ?? minutes[1]) <= 3) {
+    const high = Math.min(180, Number(minutes[2] ?? minutes[1]) * 60);
+    const low = minutes[2] ? Number(minutes[1]) * 60 : Math.round(high * 0.8);
+    return [Math.min(low, high), high];
+  }
+  return fallback;
+}
+
+/** Splits a reading slide after each step that asks to record and inserts the recorder there. */
+function withRecordings(unit: CourseUnit, slides: CourseSlide[]): CourseSlide[] {
+  if (unit.kind !== "session") return slides;
+  const training = unit.blocks.findIndex(
+    (block) => block.kind === "heading" && block.text === "Entrenamiento",
+  );
+  if (training < 0) return slides;
+  let trainingEnd = unit.blocks.findIndex(
+    (block, index) => index > training && block.kind === "heading",
+  );
+  if (trainingEnd < 0) trainingEnd = unit.blocks.length;
+  const result: CourseSlide[] = [];
+  for (const slide of slides) {
+    if (slide.field || slide.quiz) {
+      result.push(slide);
+      continue;
+    }
+    let current: number[] = [];
+    for (const index of slide.blocks) {
+      current.push(index);
+      const text = unit.blocks[index]?.text ?? "";
+      if (
+        index > training &&
+        index < trainingEnd &&
+        unit.blocks[index]?.kind === "paragraph" &&
+        isRecordingStep(text)
+      ) {
+        result.push({ blocks: current });
+        const assignment = assignmentMark.test(text) && !!unit.assignment;
+        result.push({
+          blocks: [],
+          record: {
+            step: index,
+            assignment,
+            goal:
+              assignment && unit.assignment
+                ? [unit.assignment.minSeconds, unit.assignment.maxSeconds]
+                : recordingGoal(text),
+          },
+        });
+        current = [];
+      }
+    }
+    if (current.length) result.push({ blocks: current });
+  }
+  return result;
+}
 
 function applyEdit(field: CourseField, edit: QuestionEdit): CourseField {
   const options =
@@ -396,5 +483,5 @@ export function courseSlides(
       });
     }
   }
-  return slides.length ? slides : [{ blocks: [] }];
+  return slides.length ? withRecordings(unit, slides) : [{ blocks: [] }];
 }

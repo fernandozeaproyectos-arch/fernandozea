@@ -100,7 +100,7 @@ Total aproximado: 40 minutos, más la consulta a tres personas durante la semana
 5. **Auditoría digital (10 min).** Busca tu nombre en un buscador y revisa tus perfiles. Califica de
    1 a 5: fotografía actual y profesional, descripción clara, publicaciones coherentes con tus tres
    palabras. Define tres cambios concretos.
-6. **Tus presentaciones (10 min).** Escribe tu versión de 30 segundos y la de 2 minutos. Grábalas con **Este ejercicio es tu entrega: ensáyalo aquí y entrégalo al final de la clase, en «Tu entrega».**
+6. **Tus presentaciones (10 min).** Escribe tu versión de 30 segundos y la de 2 minutos. Grábalas con **Este ejercicio es tu entrega: grábalo y entrégalo en la siguiente diapositiva.**
    cronómetro y súbelas al **Coach Interactivo**: revisa duración, muletillas y si tu tono transmite
    calidez además de competencia.
 
@@ -180,6 +180,6 @@ natural.
 
 **En esta clase se observa especialmente:** calidez y competencia, coherentes con tus tres palabras.
 
-**Cómo entregarla:** presiona **Siguiente** para abrir la práctica oral. Ahí verás esta consigna; graba con la cámara del campus o sube tu video y presiona **Entregar grabación**. Puedes ensayar las veces que quieras, pero solo entregas una toma.
+**Cómo entregarla:** la diapositiva que sigue al paso 6 del entrenamiento abre la grabadora con esta consigna. Si no la entregaste ahí, presiona **Siguiente** para hacerlo ahora. Ahí verás esta consigna; graba con la cámara del campus o sube tu video y presiona **Entregar grabación**. Puedes ensayar las veces que quieras, pero solo entregas una toma.
 
 **Cómo se revisa:** el Coach Interactivo puede darte un reporte al instante. Tu instructora o instructor revisa tu entrega con la rúbrica del curso y te envía un informe de evaluación, que también sirve de base para la sesión en vivo. Entregar la práctica de cada clase es requisito para tu diploma.

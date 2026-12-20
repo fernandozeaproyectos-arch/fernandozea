@@ -79,7 +79,7 @@ Mientras lo ves, observa:
 
 1. **Propuesta de valor (5 min).** Escribe tu frase con la fórmula. Léela en voz alta: ¿la entendería alguien ajeno a tu área?
 2. **Guion con Monroe (15 min).** Elige una propuesta real. Escribe una o dos frases para cada paso. Incluye el costo de no actuar con una cifra verificable y una historia breve de tu banco en la atención o la visualización.
-3. **Ensayo cronometrado (10 min).** Di tu propuesta en 3 minutos. Si te pasas, recorta la satisfacción, no la necesidad ni la acción. **Graba la versión final.** **Este ejercicio es tu entrega: ensáyalo aquí y entrégalo al final de la clase, en «Tu entrega».**
+3. **Ensayo cronometrado (10 min).** Di tu propuesta en 3 minutos. Si te pasas, recorta la satisfacción, no la necesidad ni la acción. **Graba la versión final.** **Este ejercicio es tu entrega: grábalo y entrégalo en la siguiente diapositiva.**
 4. **Banco de objeciones (5 min).** Escribe las cinco objeciones más probables de tu audiencia.
 5. **Simulacro de objeciones (10 min).** Pide a alguien que te lance tus objeciones al azar, o léelas tú de tarjetas boca abajo. Responde cada una con los cuatro pasos en menos de un minuto.
 6. **PREP (5 min).** Responde con PREP tres preguntas cortas: “¿Por qué ahora?”, “¿Cuánto cuesta?”, “¿Qué pasa si falla?”.
@@ -150,6 +150,6 @@ R: c · Reconocer y aclarar antes de responder te permite conocer la objeción r
 
 **En esta clase se observa especialmente:** que la necesidad se sienta antes de la solución.
 
-**Cómo entregarla:** presiona **Siguiente** para abrir la práctica oral. Ahí verás esta consigna; graba con la cámara del campus o sube tu video y presiona **Entregar grabación**. Puedes ensayar las veces que quieras, pero solo entregas una toma.
+**Cómo entregarla:** la diapositiva que sigue al paso 3 del entrenamiento abre la grabadora con esta consigna. Si no la entregaste ahí, presiona **Siguiente** para hacerlo ahora. Ahí verás esta consigna; graba con la cámara del campus o sube tu video y presiona **Entregar grabación**. Puedes ensayar las veces que quieras, pero solo entregas una toma.
 
 **Cómo se revisa:** el Coach Interactivo puede darte un reporte al instante. Tu instructora o instructor revisa tu entrega con la rúbrica del curso y te envía un informe de evaluación, que también sirve de base para la sesión en vivo. Entregar la práctica de cada clase es requisito para tu diploma.

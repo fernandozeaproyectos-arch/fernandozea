@@ -53,7 +53,12 @@ test("the initial assessment hides the final comparison until course completion"
 });
 
 test("prepared classes group by section, keep lead-ins with activities and make the quiz interactive", () => {
-  for (const slug of ["habla-con-impacto", "comunicacion-que-conecta", "el-arte-de-convencer"]) {
+  for (const slug of [
+    "certamen-de-belleza",
+    "habla-con-impacto",
+    "comunicacion-que-conecta",
+    "el-arte-de-convencer",
+  ]) {
     const prepared = require(`../cursos/${slug}/manual.json`) as {
       units: (Course["units"][number] & { quiz: unknown[] })[];
     };
@@ -66,10 +71,17 @@ test("prepared classes group by section, keep lead-ins with activities and make 
       });
       expect(slides.filter(({ quiz }) => quiz)).toHaveLength(unit.quiz.length);
       // No slide is only a title.
-      for (const { blocks, field, quiz } of slides)
-        if (!field && !quiz)
+      for (const { blocks, field, quiz, record } of slides)
+        if (!field && !quiz && !record)
           expect(blocks.some((index) => unit.blocks[index].kind !== "heading")).toBe(true);
-      expect(slides.length).toBeLessThanOrEqual(30);
+      // Every slide that asks to record is followed by the recorder; one of them is the assignment.
+      slides.forEach((slide, position) => {
+        if (!slide.record) return;
+        expect(slides[position - 1].blocks.at(-1)).toBe(slide.record.step);
+      });
+      if (unit.assignment)
+        expect(slides.filter(({ record }) => record?.assignment)).toHaveLength(1);
+      expect(slides.length).toBeLessThanOrEqual(34);
       // Pageant-only exercises keyed by position never reach other courses.
       for (const { field } of slides) expect(field?.label ?? "").not.toContain("¿Qué es el éxito?");
     }
