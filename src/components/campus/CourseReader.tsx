@@ -968,7 +968,7 @@ export function CourseReader({
                     ))}
                   </select>
                   {!narrationSeen && (
-                    <span className="campus-new-hint pointer-events-none absolute right-0 top-full z-30 mt-2 w-60 rounded-xl border border-amber-200/70 bg-slate-950 px-3 py-2 text-left text-xs text-slate-100 shadow-xl">
+                    <span className="campus-new-hint pointer-events-none absolute right-0 top-full z-30 mt-2 hidden w-60 sm:block rounded-xl border border-amber-200/70 bg-slate-950 px-3 py-2 text-left text-xs text-slate-100 shadow-xl">
                       <b className="text-amber-200">Nuevo:</b> escucha cada diapositiva con voz
                       natural y elige la velocidad.
                     </span>
@@ -1004,10 +1004,10 @@ export function CourseReader({
             </div>
             {!isPractice && (
               <div
-                className="flex flex-wrap items-center gap-x-4 gap-y-2 border-b border-slate-700 bg-slate-950/80 px-5 py-2 text-xs text-slate-300 sm:px-10"
+                className={`items-center gap-x-3 gap-y-2 border-b border-slate-700 bg-slate-950/80 px-5 py-2 text-xs text-slate-300 sm:flex sm:flex-wrap sm:gap-x-4 sm:px-10 ${slideCardCount > 0 ? "flex" : "hidden"}`}
                 aria-live="polite"
               >
-                <span className="shrink-0">Avance del curso</span>
+                <span className="hidden shrink-0 sm:inline">Avance del curso</span>
                 <span className="h-2 min-w-24 flex-1 overflow-hidden rounded-full bg-slate-800">
                   <span
                     className="campus-live-bar block h-full rounded-full bg-gradient-to-r from-sky-300 to-amber-300"
@@ -1018,7 +1018,7 @@ export function CourseReader({
                   {percent} %
                 </span>
                 {streak > 0 && (
-                  <span className="inline-flex items-center gap-1 rounded-full border border-slate-600 px-2.5 py-1">
+                  <span className="hidden items-center gap-1 rounded-full border border-slate-600 px-2.5 py-1 sm:inline-flex">
                     <Flame aria-hidden="true" className="size-3.5 text-amber-300" />
                     Racha: <b className="text-amber-200">{streak}</b>
                     {streak === 1 ? " día" : " días"}
@@ -1229,7 +1229,7 @@ export function CourseReader({
               {questionCount > 0 && (
                 <select
                   aria-label="Ir a una pregunta"
-                  className="col-span-2 row-start-2 w-full min-w-0 rounded-md border border-slate-500 bg-slate-950 px-3 py-2 text-sm text-slate-100 focus-visible:outline-2 focus-visible:outline-sky-300 sm:col-span-1 sm:row-start-1 sm:col-start-2"
+                  className="hidden w-full min-w-0 max-w-md justify-self-center rounded-md border border-slate-600 bg-slate-950 px-3 py-2 text-sm text-slate-300 focus-visible:outline-2 focus-visible:outline-sky-300 md:col-span-1 md:col-start-2 md:row-start-1 md:block"
                   value={activeField ? String(slide) : ""}
                   disabled={practiceInProgress}
                   onChange={(event) => {
