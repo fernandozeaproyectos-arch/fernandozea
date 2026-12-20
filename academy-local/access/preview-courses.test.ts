@@ -1,0 +1,45 @@
+import { expect, test } from "bun:test";
+import { parsePreviewCourse, previewCourse } from "../../src/lib/campus-preview-courses.server";
+
+const unit = (id: string, kind: "introduction" | "session" | "annex", sessionNumber?: number) => ({
+  id,
+  kind,
+  title: id,
+  sourcePages: [1],
+  blocks: [{ kind: "paragraph" as const, text: id }],
+  sessionNumber,
+});
+const base = {
+  title: "Certámenes",
+  sourceSha256: "abc",
+  sourcePageCount: 25,
+  units: [
+    unit("intro-1", "introduction"),
+    unit("clase-01", "session", 1),
+    unit("anexo-a", "annex"),
+  ],
+};
+
+test("keeps the enabled program for its own slug, unknown values and courses without classes", () => {
+  for (const slug of [
+    null,
+    parsePreviewCourse("certamen-de-belleza"),
+    parsePreviewCourse("habla-con-impacto"),
+  ])
+    expect(previewCourse(base, slug)).toEqual({ course: base, replaced: false });
+  expect(parsePreviewCourse("../../etc")).toBeNull();
+});
+
+test("swaps only the 12 sessions and isolates edits for a prepared course", () => {
+  const { course, replaced } = previewCourse(base, parsePreviewCourse("el-arte-de-convencer"));
+  expect(replaced).toBe(true);
+  expect(course.title).toBe("El Arte de Convencer");
+  expect(course.sourceSha256).toBe("preview-el-arte-de-convencer");
+  expect(course.units[0].id).toBe("intro-1");
+  expect(course.units.at(-1)?.id).toBe("anexo-a");
+  const sessions = course.units.filter(({ kind }) => kind === "session");
+  expect(sessions.map(({ sessionNumber }) => sessionNumber)).toEqual([
+    1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12,
+  ]);
+  expect(sessions[0].title).toContain("Punto de partida");
+});

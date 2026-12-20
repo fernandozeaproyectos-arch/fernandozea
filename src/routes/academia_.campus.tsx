@@ -10,13 +10,18 @@ import { CourseReader } from "@/components/campus/CourseReader";
 import type { Course } from "@/components/campus/types";
 import { Button } from "@/components/ui/button";
 import { supabase } from "@/integrations/supabase/client";
+import { previewCourseSlugs, type PreviewCourseSlug } from "@/lib/campus-preview-courses";
 
 export const Route = createFileRoute("/academia_/campus")({
-  validateSearch: (search): { preview?: boolean; program?: "continuo" } =>
+  validateSearch: (
+    search,
+  ): { preview?: boolean; program?: "continuo"; curso?: PreviewCourseSlug } =>
     search.program === "continuo"
       ? { program: "continuo" }
       : search.preview === true
-        ? { preview: true }
+        ? previewCourseSlugs.includes(search.curso as PreviewCourseSlug)
+          ? { preview: true, curso: search.curso as PreviewCourseSlug }
+          : { preview: true }
         : {},
   head: () => ({
     meta: [
@@ -53,28 +58,32 @@ const signIn: SignIn = async (credentials) => {
 type CampusState =
   | {
       status:
-        | "loading"
-        | "signed-out"
-        | "session-lost"
-        | "denied"
-        | "unavailable"
-        | "logout-failed";
+        "loading" | "signed-out" | "session-lost" | "denied" | "unavailable" | "logout-failed";
     }
   | { status: "ready"; course: Course; accountId: string }
   | { status: "continuous"; course: ContinuousCourse; accountId: string };
 
 function Campus() {
-  const { preview, program } = Route.useSearch();
+  const { preview, program, curso } = Route.useSearch();
   return (
     <CampusMode
-      key={program ?? (preview ? "preview" : "student")}
+      key={program ?? (preview ? `preview-${curso ?? ""}` : "student")}
       preview={preview === true}
+      previewCourse={curso}
       continuous={program === "continuo"}
     />
   );
 }
 
-function CampusMode({ preview, continuous }: { preview: boolean; continuous: boolean }) {
+function CampusMode({
+  preview,
+  previewCourse,
+  continuous,
+}: {
+  preview: boolean;
+  previewCourse?: PreviewCourseSlug;
+  continuous: boolean;
+}) {
   const [state, setState] = useState<CampusState>({ status: "loading" });
   const [attempt, setAttempt] = useState(0);
   const [participantName, setParticipantName] = useState("");
@@ -101,7 +110,7 @@ function CampusMode({ preview, continuous }: { preview: boolean; continuous: boo
           continuous
             ? "/api/campus/course?program=continuo"
             : preview
-              ? "/api/campus/course?view=student-preview"
+              ? `/api/campus/course?view=student-preview${previewCourse ? `&curso=${previewCourse}` : ""}`
               : "/api/campus/course",
           {
             cache: "no-store",
@@ -151,7 +160,7 @@ function CampusMode({ preview, continuous }: { preview: boolean; continuous: boo
     }
     void loadCourse();
     return () => controller.abort();
-  }, [attempt, continuous, preview, readAccount]);
+  }, [attempt, continuous, preview, previewCourse, readAccount]);
 
   useEffect(() => {
     function restore(event: PageTransitionEvent) {
@@ -227,6 +236,7 @@ function CampusMode({ preview, continuous }: { preview: boolean; continuous: boo
         accountId={state.accountId}
         participantName={participantName}
         preview={preview}
+        previewCourse={previewCourse}
         studentManual={studentManual && !preview}
         onLogout={() => void logout()}
       />

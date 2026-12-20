@@ -1,0 +1,66 @@
+// Server-only: course sessions prepared in academy-local for the admin "Ver como estudiante" view.
+// Imported only by campus.server.ts, after the administrator role has been verified, so these
+// course bodies never reach public bundles.
+import conecta from "../../academy-local/cursos/comunicacion-que-conecta/manual.json";
+import convencer from "../../academy-local/cursos/el-arte-de-convencer/manual.json";
+import { previewCourseSlugs, type PreviewCourseSlug } from "./campus-preview-courses";
+
+type Block = { kind: "heading" | "paragraph" | "prompt"; text: string };
+type Unit = {
+  id: string;
+  kind: "introduction" | "session" | "annex";
+  title: string;
+  sourcePages: number[];
+  blocks: Block[];
+  sessionNumber?: number;
+};
+type Source = {
+  title: string;
+  units: { id: string; title: string; sessionNumber: number; blocks: Block[] }[];
+};
+
+const sources: Partial<Record<PreviewCourseSlug, Source>> = {
+  "comunicacion-que-conecta": conecta as Source,
+  "el-arte-de-convencer": convencer as Source,
+};
+
+export function parsePreviewCourse(value: string | null): PreviewCourseSlug | null {
+  return previewCourseSlugs.includes(value as PreviewCourseSlug)
+    ? (value as PreviewCourseSlug)
+    : null;
+}
+
+/**
+ * The enabled program's introduction, sheets and annexes are the shared trunk of every course;
+ * a prepared course replaces only the 12 sessions. Without prepared sessions, the enabled
+ * program is shown unchanged.
+ */
+export function previewCourse<T extends { title: string; sourceSha256: string; units: Unit[] }>(
+  base: T,
+  slug: PreviewCourseSlug | null,
+): { course: T; replaced: boolean } {
+  const source = slug ? sources[slug] : undefined;
+  if (!source) return { course: base, replaced: false };
+  const sessions: Unit[] = source.units.map((unit) => ({
+    id: unit.id,
+    kind: "session",
+    title: unit.title,
+    sourcePages: [],
+    blocks: unit.blocks,
+    sessionNumber: unit.sessionNumber,
+  }));
+  return {
+    replaced: true,
+    course: {
+      ...base,
+      title: source.title,
+      // A separate key keeps the enabled program's reading and question edits out of this view.
+      sourceSha256: `preview-${slug}`,
+      units: [
+        ...base.units.filter(({ kind }) => kind === "introduction"),
+        ...sessions,
+        ...base.units.filter(({ kind }) => kind === "annex"),
+      ],
+    },
+  };
+}

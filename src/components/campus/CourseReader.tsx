@@ -5,7 +5,8 @@ import { usePageMotion } from "@/hooks/use-page-motion";
 import { ReadingText } from "./ReadingText";
 import { ParticipantProfile } from "./ParticipantProfile";
 import { readParticipantProfile } from "@/lib/academy-profile";
-import { Link } from "@tanstack/react-router";
+import { Link, useNavigate } from "@tanstack/react-router";
+import { previewCourseOptions, type PreviewCourseSlug } from "@/lib/campus-preview-courses";
 import { useAcademyAnswers } from "@/hooks/use-academy-answers";
 import { ManualReader } from "./ManualReader";
 import { StudentCertificates } from "./CertificatePanels";
@@ -42,6 +43,7 @@ export function CourseReader({
   onLogout,
   participantName,
   preview = false,
+  previewCourse,
   accountId,
   studentManual = false,
 }: {
@@ -49,10 +51,20 @@ export function CourseReader({
   participantName?: string;
   accountId: string;
   preview?: boolean;
+  previewCourse?: PreviewCourseSlug;
   studentManual?: boolean;
   onLogout?: () => void;
 }) {
   const motionRef = usePageMotion<HTMLDivElement>();
+  const navigate = useNavigate();
+  const structure = useMemo(
+    () => ({
+      introduction: course.units.filter(({ kind }) => kind === "introduction").length,
+      sessions: course.units.filter(({ kind }) => kind === "session").length,
+      annexes: course.units.filter(({ kind }) => kind === "annex").length,
+    }),
+    [course.units],
+  );
   const [direction, setDirection] = useState<"forward" | "backward">("forward");
   const [selected, setSelected] = useState(0);
   const storageKey = `campus-respuestas:${accountId}:${course.sourceSha256}`;
@@ -361,14 +373,45 @@ export function CourseReader({
       className="min-h-dvh bg-background text-foreground print:hidden"
     >
       {preview && (
-        <div className="sticky top-0 z-30 flex flex-wrap items-center justify-between gap-3 border-b border-border bg-card px-6 py-3">
-          <p className="text-sm">
-            <strong>Vista de estudiante</strong> · Simulación con acceso completo. Los cambios de
-            esta vista son temporales.
+        <div className="sticky top-0 z-30 space-y-2 border-b border-border bg-card px-6 py-3">
+          <div className="flex flex-wrap items-center justify-between gap-3">
+            <div className="flex flex-wrap items-center gap-2 text-sm">
+              <strong>Vista de estudiante</strong>
+              <label htmlFor="preview-course" className="sr-only">
+                Curso que quieres revisar
+              </label>
+              <select
+                id="preview-course"
+                value={previewCourse ?? "certamen-de-belleza"}
+                onChange={(event) =>
+                  void navigate({
+                    to: "/academia/campus",
+                    search: {
+                      preview: true,
+                      curso: event.currentTarget.value as PreviewCourseSlug,
+                    },
+                  })
+                }
+                className="min-h-9 rounded-md border border-input bg-background px-2 text-sm"
+              >
+                {previewCourseOptions.map(({ slug, label, ready }) => (
+                  <option key={slug} value={slug} disabled={!ready}>
+                    {label}
+                  </option>
+                ))}
+              </select>
+            </div>
+            <Button asChild size="sm">
+              <Link to="/academia/admin">Volver al panel administrativo</Link>
+            </Button>
+          </div>
+          <p className="text-xs text-muted-foreground">
+            Recorrido del estudiante: {structure.introduction} secciones de introducción y fichas →{" "}
+            {structure.sessions} clases (la 1, la 6 y la 12 en vivo en las dos modalidades) →{" "}
+            {structure.annexes} anexos · Además: Laboratorio de Oratoria, Estudio de Práctica con
+            Coach Interactivo y Mi ficha con diplomas. Simulación con todas las clases abiertas; los
+            cambios son temporales.
           </p>
-          <Button asChild size="sm">
-            <Link to="/academia/admin">Volver al panel administrativo</Link>
-          </Button>
         </div>
       )}
       <header

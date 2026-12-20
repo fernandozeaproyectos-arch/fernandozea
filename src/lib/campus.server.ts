@@ -1,5 +1,6 @@
 import { continuousCourse } from "../../academy-local/course/continuous";
 import { guidedSessions } from "../../academy-local/course/guided-sessions";
+import { parsePreviewCourse, previewCourse } from "./campus-preview-courses.server";
 import {
   labAction,
   labCatalogSchema,
@@ -928,9 +929,12 @@ export async function handleCampus(request: Request, env: unknown): Promise<Resp
       if ((await permission.json()) !== true) return reply(403, { error: "access" });
     }
 
-    const course = studentPreview
-      ? await deps.readCourse(programId)
-      : await loadAuthorizedCourse(session.data, programId, deps);
+    const { course, replaced } = previewCourse(
+      studentPreview
+        ? await deps.readCourse(programId)
+        : await loadAuthorizedCourse(session.data, programId, deps),
+      studentPreview ? parsePreviewCourse(url.searchParams.get("curso")) : null,
+    );
     let unlockedLessons = Array.from({ length: 12 }, (_, index) => index + 1);
     if (!studentPreview) {
       const grants = await rpc("academy_my_lessons", { target_program: programId });
@@ -994,7 +998,8 @@ export async function handleCampus(request: Request, env: unknown): Promise<Resp
         }
         return {
           ...unit,
-          guidedSlides: guidedSessions(course.units, unit.sessionNumber),
+          // Guided activities belong to the enabled program's sessions.
+          guidedSlides: replaced ? undefined : guidedSessions(course.units, unit.sessionNumber),
           title: byBlock.get(`${unit.id}:${sectionTitleIndex}`) ?? unit.title,
           readingEdits: Object.keys(overrides).length ? overrides : undefined,
           hiddenReadingBlocks: hidden.length ? hidden : undefined,
