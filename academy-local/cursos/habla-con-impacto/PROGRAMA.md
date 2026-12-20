@@ -19,7 +19,7 @@ entrenamiento que transforma tu manera de expresarte. **PENSAR. CUESTIONAR. COMU
 - **Coach Interactivo (todos los cursos):** autodidacta 8 · mentoría 20 análisis al mes.
 - **Mentoría en vivo:** las 12 clases en vivo, por Zoom o **presenciales** (la presencial sigue el
   mismo formato que la mentoría en vivo).
-- **Laboratorio de Oratoria:** videos en YouTube, parte del tronco común.
+- **Videoteca de Oratoria:** videos en YouTube, parte del tronco común.
 
 Se agregarán más cursos con la misma arquitectura.
 
@@ -30,7 +30,7 @@ Toda persona inscrita en **cualquier** curso tiene acceso a:
 1. **Introducción y fichas** (perfil, autoevaluación inicial, registro de muletillas, cómo usar el material,
    recursos para captar la atención, etc.).
 2. **Anexos** (preguntas para practicar, juegos de agilidad mental, bitácora, fuentes y estadísticas).
-3. **Laboratorio de Oratoria** (videos).
+3. **Videoteca de Oratoria** (videos).
 
 Hoy ese material vive dentro del curso de certámenes; se separará como bloque propio y se irá
 optimizando para que sirva a cualquier curso sin perder lo específico de cada uno.
@@ -115,7 +115,7 @@ Cada tema se presenta en pantallas tipo presentación:
 | **11 · Preguntas difíciles, cámara y medios** | Preguntas difíciles y entrevistas · Cámara, videollamadas, redes y medios | Banco de preguntas al azar, grabación vertical 45 s | Mentoría |
 | **12 · Proyecto final y plan de por vida** | Discurso de 5 min comparado con la línea base · Plan personal de entrenamiento | Grabación final, Coach Interactivo, comparación | **Ambas modalidades** |
 
-Además, el **tronco común**: introducción y fichas, anexos y Laboratorio de Oratoria.
+Además, el **tronco común**: introducción y fichas, anexos y Videoteca de Oratoria.
 
 ## 5. Sesiones en vivo (60 min)
 

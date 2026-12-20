@@ -68,7 +68,7 @@ export const HOW_IT_WORKS = [
   {
     title: "Estudia y practica en el campus",
     detail:
-      "Lecturas interactivas, fichas, ejercicios con respuesta guardada, prácticas orales y el Laboratorio de Oratoria.",
+      "Lecturas interactivas, fichas, ejercicios con respuesta guardada, prácticas orales y la Videoteca de Oratoria.",
   },
   {
     title: "Evaluación de avance",
@@ -94,9 +94,9 @@ export const INCLUDED: { title: string; detail: string; soon?: boolean }[] = [
       "Material de consulta común a todos los cursos: fichas de técnica, guías y anexos de práctica.",
   },
   {
-    title: "Laboratorio de Oratoria",
+    title: "Videoteca de Oratoria",
     detail:
-      "Videoteca de ejercicios y ejemplos para observar, practicar y guardar tus reflexiones, abierta a todo el alumnado.",
+      "Discursos reales con análisis profesional para observar técnicas y guardar tus reflexiones, abierta a todo el alumnado.",
   },
   {
     title: "Prácticas orales con retroalimentación",
@@ -156,9 +156,9 @@ export const ACADEMY_FAQ = [
       "Sí. Las modalidades por Zoom se toman desde cualquier país y se aceptan pagos en dólares estadounidenses mediante PayPal o ARQ.",
   },
   {
-    question: "¿Qué es el Laboratorio de Oratoria?",
+    question: "¿Qué es la Videoteca de Oratoria?",
     answer:
-      "Es una videoteca dentro del campus con ejercicios y ejemplos de oratoria. Todas las personas inscritas en cualquier curso de la academia pueden verlo, marcar favoritos y guardar reflexiones.",
+      "Es una biblioteca de discursos reales dentro del campus, cada uno con un análisis profesional de la academia. Todas las personas inscritas en cualquier curso de la academia pueden verlo, marcar favoritos y guardar reflexiones.",
   },
   {
     question: "¿Tienen precios para empresas o grupos?",

@@ -65,7 +65,7 @@ export function ClassAccess({ student }: { student: string }) {
             <legend className="mb-2 text-sm font-medium">Clases habilitadas</legend>
             <p className="mb-2 text-xs text-muted-foreground">
               Habilita las clases conforme se cubre cada pago. La introducción, las fichas, los
-              anexos y el Laboratorio se abren desde el primer pago.
+              anexos y la Videoteca se abren desde el primer pago.
             </p>
             <div className="flex flex-wrap gap-2">
               {Array.from({ length: 12 }, (_, index) => index + 1).map((number) => (

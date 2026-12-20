@@ -175,7 +175,7 @@ function Admin() {
           onClick={() => setView("lab")}
           className="whitespace-normal"
         >
-          Laboratorio de Oratoria
+          Videoteca de Oratoria
         </Button>
       </nav>
       {view === "applicants" ? (

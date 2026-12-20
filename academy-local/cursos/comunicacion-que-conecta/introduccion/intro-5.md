@@ -10,7 +10,7 @@ Subraya o marca las frases y los ejercicios que tengan especial significado para
 
 La mayoría de los problemas en un equipo, una familia o una pareja no nacen de la mala intención, sino de lo que no se dijo, se dijo mal o no se escuchó. Este curso entrena la comunicación de persona a persona: escuchar para comprender, pedir con claridad, decir que no con respeto y sostener conversaciones difíciles sin romper la relación.
 
-Las mejores universidades del mundo enseñan comunicación con la misma lógica que este curso: teoría breve respaldada por investigación, práctica frecuente con retroalimentación, grabación y revisión, y un proyecto final que demuestra lo aprendido. Aquí sumamos herramientas que hace pocos años no existían: el Estudio de Práctica para grabarte, el Coach Interactivo para medir tu ritmo, tus pausas y tus muletillas, y el Laboratorio de Oratoria para seguir entrenando.
+Las mejores universidades del mundo enseñan comunicación con la misma lógica que este curso: teoría breve respaldada por investigación, práctica frecuente con retroalimentación, grabación y revisión, y un proyecto final que demuestra lo aprendido. Aquí sumamos herramientas que hace pocos años no existían: el Estudio de Práctica para grabarte, el Coach Interactivo para medir tu ritmo, tus pausas y tus muletillas, y la Videoteca de Oratoria para aprender de discursos reales analizados.
 
 ## La filosofía del método
 

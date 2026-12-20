@@ -176,7 +176,7 @@ const COMPARISON: { label: string; self: string; live: string }[] = [
     self: "Evaluación de tu discurso en las clases 6 y 12",
     live: "En cada clase",
   },
-  { label: "Campus, fichas, anexos y Laboratorio", self: "Incluido", live: "Incluido" },
+  { label: "Campus, fichas, anexos y Videoteca", self: "Incluido", live: "Incluido" },
   {
     label: "Coach Interactivo",
     self: "8 análisis al mes",

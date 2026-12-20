@@ -66,7 +66,7 @@ Mientras lo ves, observa:
 
 ## Entrenamiento
 
-1. **Observa en el Laboratorio (10 min).** Mira un video del Laboratorio de Oratoria sin sonido durante un minuto. Anota tres cosas que comunica el cuerpo de quien habla.
+1. **Observa en la Videoteca (10 min).** Mira un video de la Videoteca de Oratoria sin sonido durante un minuto. Anota tres cosas que comunica el cuerpo de quien habla.
 
 2. **Ejercicio de mirada (5 min).** Coloca tres objetos en distintos puntos del cuarto. Di una frase completa mirando a cada objeto antes de pasar al siguiente.
 

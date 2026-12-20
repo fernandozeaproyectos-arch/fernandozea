@@ -73,7 +73,7 @@ R: b · Explicación breve de por qué.
 
 - 12 clases. Clase 1: punto de partida (diagnóstico grabado). Clase 6: reto integrador intermedio.
   Clase 12: proyecto final comparado con el diagnóstico y plan para seguir practicando.
-- Tronco común compartido por todos los cursos: introducción y fichas, anexos y Laboratorio de
+- Tronco común compartido por todos los cursos: introducción y fichas, anexos y Videoteca de
   Oratoria. No se repite dentro de cada curso.
 
 ## Anexos como herramientas interactivas

@@ -827,7 +827,7 @@ export function OratoryLabAdmin() {
   return (
     <section aria-labelledby="lab-admin-heading" className="space-y-5">
       <h2 id="lab-admin-heading" className="font-display text-2xl">
-        Laboratorio de Oratoria
+        Videoteca de Oratoria
       </h2>
       {notice && <p role="status">{notice}</p>}
       {error && editing === null && (
@@ -851,7 +851,7 @@ export function OratoryLabAdmin() {
       {!catalog && !catalogError && <p role="status">Cargando biblioteca…</p>}
       {catalog && (
         <>
-          <nav aria-label="Administrar laboratorio" className="flex flex-wrap gap-2">
+          <nav aria-label="Administrar videoteca" className="flex flex-wrap gap-2">
             {(
               [
                 ["videos", "Videos"],

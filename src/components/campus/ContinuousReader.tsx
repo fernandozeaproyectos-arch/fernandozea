@@ -112,14 +112,14 @@ export function ContinuousReader({
               disabled={locked}
               aria-pressed={showLab}
               onClick={() => {
-                if (labPending && !window.confirm("¿Salir del Laboratorio con cambios pendientes?"))
+                if (labPending && !window.confirm("¿Salir de la Videoteca con cambios pendientes?"))
                   return;
                 setShowLab(!showLab);
                 setIndex(false);
               }}
             >
               {showLab ? <ArrowLeft aria-hidden="true" /> : <Film aria-hidden="true" />}
-              {showLab ? "Volver al entrenamiento" : "Laboratorio de Oratoria"}
+              {showLab ? "Volver al entrenamiento" : "Videoteca de Oratoria"}
             </Button>
             <Button
               variant="outline"
@@ -127,7 +127,7 @@ export function ContinuousReader({
               onClick={() => {
                 if (
                   !labPending ||
-                  window.confirm("¿Cerrar sesión con cambios pendientes en el Laboratorio?")
+                  window.confirm("¿Cerrar sesión con cambios pendientes en la Videoteca?")
                 )
                   onLogout();
               }}

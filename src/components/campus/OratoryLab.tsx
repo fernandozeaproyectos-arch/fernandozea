@@ -166,17 +166,17 @@ export function OratoryLab({
     <section className="mx-auto max-w-6xl space-y-6 px-4 py-8 sm:px-8" aria-labelledby="lab-title">
       <header data-campus-panel>
         <h1 id="lab-title" className="font-display text-3xl sm:text-4xl">
-          Laboratorio de Oratoria
+          Videoteca de Oratoria
         </h1>
         <p className="mt-2 max-w-2xl text-muted-foreground">
-          Aprende a comunicar mejor observando, analizando y cuestionando la manera en que otros
-          comunican.
+          Discursos reales seleccionados por la academia, con su análisis profesional. Aprende a
+          comunicar mejor observando, analizando y cuestionando la manera en que otros comunican.
         </p>
       </header>
       {preview && (
         <p className="rounded-md border border-gold/30 px-4 py-3 text-sm text-muted-foreground">
           Vista de estudiante. Los favoritos, videos vistos y reflexiones se simulan hasta que
-          salgas del Laboratorio.
+          salgas de la Videoteca.
         </p>
       )}
       {error && (
@@ -334,7 +334,7 @@ export function OratoryLab({
             role="status"
           >
             <Film aria-hidden="true" className="size-6 text-gold" />
-            <h2 className="font-display text-xl">Próximamente en el Laboratorio</h2>
+            <h2 className="font-display text-xl">Próximamente en la Videoteca</h2>
             <p className="max-w-xl text-muted-foreground">
               Pronto encontrarás nuevos recursos audiovisuales para observar y analizar cómo
               comunican otras personas.

@@ -789,7 +789,7 @@ export function CourseReader({
           <p className="text-xs text-muted-foreground">
             Recorrido del estudiante: {structure.introduction} secciones de introducción y fichas →{" "}
             {structure.sessions} clases (la 1, la 6 y la 12 en vivo en las dos modalidades) →{" "}
-            {structure.annexes} anexos · Además: Laboratorio de Oratoria, Estudio de Práctica con
+            {structure.annexes} anexos · Además: Videoteca de Oratoria, Estudio de Práctica con
             Coach Interactivo y Mi ficha con diplomas. Simulación con todas las clases abiertas; los
             cambios son temporales.
           </p>
@@ -862,7 +862,7 @@ export function CourseReader({
             disabled={practiceInProgress}
             aria-pressed={showLab}
             onClick={() => {
-              if (labPending && !window.confirm("¿Salir del Laboratorio con cambios pendientes?"))
+              if (labPending && !window.confirm("¿Salir de la Videoteca con cambios pendientes?"))
                 return;
               setShowLab(!showLab);
               setShowIndex(false);
@@ -870,7 +870,7 @@ export function CourseReader({
             }}
           >
             {showLab ? <ArrowLeft aria-hidden="true" /> : <Film aria-hidden="true" />}
-            {showLab ? "Volver al curso" : "Laboratorio de Oratoria"}
+            {showLab ? "Volver al curso" : "Videoteca de Oratoria"}
           </Button>
           {onLogout && (
             <Button
@@ -879,7 +879,7 @@ export function CourseReader({
               onClick={() => {
                 if (
                   !labPending ||
-                  window.confirm("¿Cerrar sesión con cambios pendientes en el Laboratorio?")
+                  window.confirm("¿Cerrar sesión con cambios pendientes en la Videoteca?")
                 )
                   onLogout();
               }}

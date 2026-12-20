@@ -71,7 +71,7 @@ Mientras lo ves, observa:
 
 ## Entrenamiento
 
-1. **Detecta los tres caminos (10 min).** Elige un discurso del Laboratorio de Oratoria. Anota un ejemplo de credibilidad, uno de emoción y uno de lógica. ¿Cuál predomina?
+1. **Detecta los tres caminos (10 min).** Elige un discurso de la Videoteca de Oratoria. Anota un ejemplo de credibilidad, uno de emoción y uno de lógica. ¿Cuál predomina?
 
 2. **Tu banco de historias (10 min).** Escribe tres historias reales de tu vida que podrías usar en presentaciones: un error del que aprendiste, una decisión difícil y un momento en que alguien te ayudó.
 

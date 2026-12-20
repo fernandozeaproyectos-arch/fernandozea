@@ -36,7 +36,7 @@ Tienes cuatro herramientas en el campus:
 
 - **Estudio de Práctica:** graba tomas de hasta tres minutos desde tu computadora o tu celular y vuelve a verlas.
 - **Coach Interactivo del Método Fernando Zea:** analiza una toma, con tu permiso, y te entrega ritmo, pausas, muletillas, claridad del mensaje y estructura, con tres fortalezas y dos mejoras.
-- **Laboratorio de Oratoria:** videos seleccionados para observar técnicas en acción.
+- **Videoteca de Oratoria:** discursos reales seleccionados y analizados para observar técnicas en acción.
 - **Mi ficha:** tus datos, tu avance y, al terminar, tu diploma con folio verificable.
 
 **Por qué empezamos grabándote**

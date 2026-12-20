@@ -10,7 +10,7 @@ Subraya o marca las frases y los ejercicios que tengan especial significado para
 
 Convencer no es imponer ni engañar: es ayudar a otra persona a ver lo que tú ves, con razones que resistan el escrutinio. Este curso entrena las dos caras de la persuasión: construir argumentos, historias y propuestas que muevan a la acción, y reconocer cuándo alguien intenta manipularte.
 
-Las mejores universidades del mundo enseñan comunicación con la misma lógica que este curso: teoría breve respaldada por investigación, práctica frecuente con retroalimentación, grabación y revisión, y un proyecto final que demuestra lo aprendido. Aquí sumamos herramientas que hace pocos años no existían: el Estudio de Práctica para grabarte, el Coach Interactivo para medir tu ritmo, tus pausas y tus muletillas, y el Laboratorio de Oratoria para seguir entrenando.
+Las mejores universidades del mundo enseñan comunicación con la misma lógica que este curso: teoría breve respaldada por investigación, práctica frecuente con retroalimentación, grabación y revisión, y un proyecto final que demuestra lo aprendido. Aquí sumamos herramientas que hace pocos años no existían: el Estudio de Práctica para grabarte, el Coach Interactivo para medir tu ritmo, tus pausas y tus muletillas, y la Videoteca de Oratoria para aprender de discursos reales analizados.
 
 ## La filosofía del método
 

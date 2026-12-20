@@ -32,10 +32,10 @@ export async function labRequest<T>(query = "", action?: LabAction, timeout = 20
       "lab-video-missing": "El video ya no existe. Actualiza la biblioteca.",
       "lab-video-unavailable": "El video ya no está publicado. Vuelve a la biblioteca.",
       "lab-program":
-        "El programa configurado para el Laboratorio no existe. Revisa la configuración del campus.",
+        "El programa configurado para la Videoteca no existe. Revisa la configuración del campus.",
       "lab-upstream":
-        "La base de datos rechazó la solicitud del Laboratorio. Actualiza la biblioteca y vuelve a intentar.",
-      "campus-migrations": "Falta aplicar la migración del Laboratorio en Supabase.",
+        "La base de datos rechazó la solicitud de la Videoteca. Actualiza la biblioteca y vuelve a intentar.",
+      "campus-migrations": "Falta aplicar la migración de la Videoteca en Supabase.",
       "lab-analysis-empty": "Escribe al menos el veredicto antes de publicar el análisis.",
       "lab-analysis-storage":
         "No se pudo guardar el análisis en el almacenamiento privado del campus. Vuelve a intentar.",
@@ -56,12 +56,12 @@ export async function labRequest<T>(query = "", action?: LabAction, timeout = 20
     const message =
       details?.error && Object.hasOwn(messages, details.error) ? messages[details.error] : "";
     throw new Error(
-      message || "El Laboratorio no está disponible en este momento. Intenta nuevamente.",
+      message || "La Videoteca no está disponible en este momento. Intenta nuevamente.",
     );
   }
   return response.json().catch(() => {
     throw new Error(
-      "El servidor no devolvió JSON del Laboratorio. Revisa que Preview ejecute la versión correcta.",
+      "El servidor no devolvió JSON de la Videoteca. Revisa que Preview ejecute la versión correcta.",
     );
   }) as Promise<T>;
 }
@@ -71,7 +71,7 @@ export async function loadLabCatalog(view: "student" | "admin" | "student-previe
   const parsed = labCatalogSchema.safeParse(data);
   if (!parsed.success)
     throw new Error(
-      "El catálogo recibido no tiene el formato del Laboratorio. Revisa la versión activa en Preview.",
+      "El catálogo recibido no tiene el formato de la Videoteca. Revisa la versión activa en Preview.",
     );
   return parsed.data;
 }
