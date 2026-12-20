@@ -939,3 +939,42 @@ test("continuous campus requires its own enrollment and serves only open session
   ).toHaveLength(3);
   expect(course.cycles[0].sessions[1].slides).toBeUndefined();
 });
+
+test("the pageant program serves its rewritten classes and keeps earlier class edits off them", async () => {
+  globalThis.fetch = mock(async (input: string) => {
+    const path = new URL(input).pathname;
+    if (path.endsWith("/academy_is_admin")) return Response.json(true);
+    if (path.endsWith("/academy_read_question_edits")) return Response.json([]);
+    if (path.endsWith("/academy_reading_edits"))
+      return Response.json([
+        // An edit made to the earlier class 1 must not land on the new text.
+        { unit_id: "clase-01", block_index: 1, body: "Texto anterior editado" },
+        { unit_id: "v2/clase-01", block_index: 2, body: "Edición de la versión nueva" },
+        { unit_id: "intro-2", block_index: 0, body: "Ficha editada" },
+      ]);
+    return Response.json(manual);
+  }) as unknown as typeof fetch;
+  const response = await handleCampus(
+    new Request(`${origin}/api/campus/course?view=student-preview`, {
+      headers: { Authorization: `Bearer ${token}` },
+    }),
+    config,
+  );
+  expect(response.status).toBe(200);
+  const served = await response.json();
+  expect(served.sourceSha256).toBe(manual.sourceSha256);
+  expect(served.courseSlug).toBe("certamen-de-belleza");
+  const first = served.units.find(({ id }: { id: string }) => id === "clase-01");
+  expect(first.blocks.length).toBeGreaterThan(50);
+  expect(
+    first.blocks.some(({ text }: { text: string }) => text === "Lo que te llevas de esta clase"),
+  ).toBe(true);
+  expect(first.guidedSlides).toBeUndefined();
+  expect(first.readingEdits).toEqual({ 2: "Edición de la versión nueva" });
+  expect(first).not.toHaveProperty("editUnit");
+  expect(served.units.filter(({ kind }: { kind: string }) => kind === "session")).toHaveLength(12);
+  expect(served.units.find(({ id }: { id: string }) => id === "intro-2")?.readingEdits).toEqual({
+    0: "Ficha editada",
+  });
+  expect(served.units.some(({ id }: { id: string }) => id === "anexo-b")).toBe(true);
+});

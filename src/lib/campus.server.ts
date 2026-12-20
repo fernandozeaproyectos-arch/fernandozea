@@ -1,6 +1,6 @@
 import { continuousCourse } from "../../academy-local/course/continuous";
 import { guidedSessions } from "../../academy-local/course/guided-sessions";
-import { parsePreviewCourse, previewCourse } from "./campus-preview-courses.server";
+import { liveCourse, parsePreviewCourse, previewCourse } from "./campus-preview-courses.server";
 import {
   labAction,
   labCatalogSchema,
@@ -67,11 +67,15 @@ type ProjectedUnit = z.infer<typeof courseSchema>["units"][number] & {
   blockOffset: number;
   continuationStart?: number;
   answerSource?: { unitId: string; offset: number };
+  /** Set on rewritten classes; their reading edits are stored under this key. */
+  editUnit?: string;
 };
 
 function splitIntroductionSections(units: z.infer<typeof courseSchema>["units"]): ProjectedUnit[] {
   const sections = units.flatMap((unit) => {
-    const original = { ...unit, sourceUnitId: unit.id, blockOffset: 0 };
+    // Rewritten classes keep their reading edits under their own key (see liveCourse).
+    const editUnit = (unit as { editUnit?: string }).editUnit;
+    const original = { ...unit, sourceUnitId: editUnit ?? unit.id, blockOffset: 0 };
     const sections = independentSections[unit.id];
     if (!sections || unit.kind !== "introduction") return [original];
     const offsets = sections.map(({ title }) =>
@@ -769,7 +773,7 @@ export async function handleCampus(request: Request, env: unknown): Promise<Resp
       const permission = await rpc("academy_is_admin", {});
       if (!permission.ok) return adminRpcError(permission);
       if ((await permission.json()) !== true) return reply(403, { error: "access" });
-      const course = await deps.readCourse(programId);
+      const course = liveCourse(await deps.readCourse(programId));
       const readingResponse = await readReadingEdits(course.sourceSha256);
       const readingView =
         url.searchParams.get("view") === "reading" || mutation?.data?.action === "reading";
@@ -1044,11 +1048,14 @@ export async function handleCampus(request: Request, env: unknown): Promise<Resp
       ? parsePreviewCourse(url.searchParams.get("curso"))
       : null;
     const { course, replaced } = previewCourse(
-      studentPreview
-        ? await deps.readCourse(programId)
-        : await loadAuthorizedCourse(session.data, programId, deps),
+      liveCourse(
+        studentPreview
+          ? await deps.readCourse(programId)
+          : await loadAuthorizedCourse(session.data, programId, deps),
+      ),
       requestedCourse,
     );
+    const rewritten = course.units.some((unit) => "editUnit" in unit);
     let unlockedLessons = Array.from({ length: 12 }, (_, index) => index + 1);
     if (!studentPreview) {
       const grants = await rpc("academy_my_lessons", { target_program: programId });
@@ -1099,7 +1106,7 @@ export async function handleCampus(request: Request, env: unknown): Promise<Resp
           ({ unit_id, block_index }) =>
             unit_id === sectionOrderUnit && block_index === sectionOrderIndex,
         )?.body,
-      ).map(({ blockOffset, sourceUnitId, continuationStart, ...unit }) => {
+      ).map(({ blockOffset, sourceUnitId, continuationStart, editUnit: _editUnit, ...unit }) => {
         const overrides: Record<number, string> = {};
         const hidden: number[] = [];
         for (const index of unit.blocks.keys()) {
@@ -1114,8 +1121,10 @@ export async function handleCampus(request: Request, env: unknown): Promise<Resp
         }
         return {
           ...unit,
-          // Guided activities belong to the enabled program's sessions.
-          guidedSlides: replaced ? undefined : guidedSessions(course.units, unit.sessionNumber),
+          // The rewritten classes carry their exercises in the reading; guided activities only
+          // belong to the earlier version of the enabled program's sessions.
+          guidedSlides:
+            replaced || rewritten ? undefined : guidedSessions(course.units, unit.sessionNumber),
           title: byBlock.get(`${unit.id}:${sectionTitleIndex}`) ?? unit.title,
           readingEdits: Object.keys(overrides).length ? overrides : undefined,
           hiddenReadingBlocks: hidden.length ? hidden : undefined,

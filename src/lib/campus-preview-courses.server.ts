@@ -24,8 +24,6 @@ type Source = {
 };
 
 const sources: Partial<Record<PreviewCourseSlug, Source>> = {
-  // The new pageant course keeps the enabled program's introduction, sheets and annexes.
-  "certamen-nuevo": certamen as Source,
   "habla-con-impacto": impacto as Source,
   "comunicacion-que-conecta": conecta as Source,
   "el-arte-de-convencer": convencer as Source,
@@ -82,5 +80,49 @@ export function previewCourse<T extends { title: string; sourceSha256: string; u
       sourceSha256: `preview-${slug}`,
       units: [...introduction, ...sessions, ...annexes],
     },
+  };
+}
+
+/**
+ * The enabled program (Certámenes de Belleza) is served with its rewritten 12 classes, keeping the
+ * program's own introduction, sheets, annexes, title and source version (so students' answers and
+ * the introduction edits stay). Reading edits of the new classes are stored under their own unit
+ * key, so edits made to the earlier classes never land on the new text.
+ */
+export function liveCourse<T extends { title: string; sourceSha256: string; units: Unit[] }>(
+  base: T,
+): T {
+  const source = certamen as Source;
+  // Only the pageant program's own manual is replaced: its classes must carry the same titles.
+  const name = (title: string) =>
+    title
+      .replace(/^clase\s*\d+\s*·\s*/i, "")
+      .trim()
+      .toLowerCase();
+  const baseSessions = base.units.filter(({ kind }) => kind === "session");
+  const matches =
+    baseSessions.length === source.units.length &&
+    baseSessions.every((unit) =>
+      source.units.some(
+        (own) => own.sessionNumber === unit.sessionNumber && name(own.title) === name(unit.title),
+      ),
+    );
+  if (!matches) return base;
+  const sessions = source.units.map((unit) => ({
+    id: unit.id,
+    kind: "session" as const,
+    title: unit.title,
+    sourcePages: [],
+    blocks: unit.blocks,
+    sessionNumber: unit.sessionNumber,
+    editUnit: `v2/${unit.id}`,
+  }));
+  return {
+    ...base,
+    units: [
+      ...base.units.filter(({ kind }) => kind === "introduction"),
+      ...sessions,
+      ...base.units.filter(({ kind }) => kind === "annex"),
+    ],
   };
 }
