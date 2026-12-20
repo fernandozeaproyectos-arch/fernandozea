@@ -313,10 +313,39 @@ function Academia() {
           <SectionLabel>Cursos de 12 clases</SectionLabel>
           <Heading id="cursos-titulo">Elige tu curso</Heading>
           <p className="mt-4 max-w-2xl leading-relaxed text-muted-foreground">
-            El mismo método, con una práctica pensada para tu objetivo. Cada curso se toma en
-            modalidad autodidacta con clases en vivo o en mentoría en vivo.
+            El mismo método, con una práctica pensada para tu objetivo. Los cuatro cursos tienen 12
+            clases, las mismas modalidades y el mismo precio.
           </p>
-          <div className="mt-8 grid gap-5 lg:grid-cols-2">
+          {/* Precio común a todos los cursos: se muestra una vez, no en cada tarjeta. */}
+          <div className="mt-6 flex flex-col gap-3 rounded-md border border-gold/40 bg-card p-4 sm:flex-row sm:flex-wrap sm:items-center sm:gap-x-8 sm:p-5">
+            <p className="text-sm">
+              <span className="block text-xs font-medium uppercase tracking-wide text-gold">
+                Autodidacta
+              </span>
+              <span className="font-display text-2xl text-gold">
+                {paymentAmount(AUTODIDACTA_MXN, "mxn")}
+              </span>{" "}
+              MXN · tres clases en vivo con tu maestro
+            </p>
+            <p className="text-sm">
+              <span className="block text-xs font-medium uppercase tracking-wide text-muted-foreground">
+                Mentoría en vivo
+              </span>
+              Desde{" "}
+              <span className="font-display text-2xl text-gold">
+                {paymentAmount(ZOOM_GROUP_COURSE_MXN, "mxn")}
+              </span>{" "}
+              MXN · las 12 clases en vivo
+            </p>
+            <a
+              href="#modalidades"
+              className="inline-flex min-h-11 items-center gap-2 text-sm text-gold hover:underline sm:ml-auto"
+            >
+              Comparar modalidades
+              <ArrowRight aria-hidden="true" className="size-4 rotate-90" />
+            </a>
+          </div>
+          <div className="mt-6 grid gap-5 lg:grid-cols-2">
             {realCourses.map((course) => {
               const approaches = academyApproaches.filter(
                 (approach) => approach.course === course.slug,
@@ -355,37 +384,6 @@ function Academia() {
                       ))}
                     </p>
                   )}
-                  <dl className="mt-5 grid grid-cols-2 gap-2">
-                    <div className="rounded-md border border-gold/60 bg-gold/10 p-3">
-                      <dt className="text-xs font-medium uppercase tracking-wide text-gold">
-                        Autodidacta
-                      </dt>
-                      <dd className="mt-1 text-sm">
-                        <span className="font-display text-xl text-gold">
-                          {paymentAmount(AUTODIDACTA_MXN, "mxn")}
-                        </span>{" "}
-                        MXN
-                        <span className="block text-xs text-muted-foreground">
-                          Tres clases en vivo con tu maestro
-                        </span>
-                      </dd>
-                    </div>
-                    <div className="rounded-md border border-border p-3">
-                      <dt className="text-xs font-medium uppercase tracking-wide text-muted-foreground">
-                        Mentoría en vivo
-                      </dt>
-                      <dd className="mt-1 text-sm">
-                        Desde{" "}
-                        <span className="font-display text-xl text-gold">
-                          {paymentAmount(ZOOM_GROUP_COURSE_MXN, "mxn")}
-                        </span>{" "}
-                        MXN
-                        <span className="block text-xs text-muted-foreground">
-                          Las 12 clases en vivo
-                        </span>
-                      </dd>
-                    </div>
-                  </dl>
                   <div className="mt-auto flex flex-col gap-3 pt-6 sm:flex-row sm:flex-wrap">
                     <Button asChild className="min-h-11">
                       <Link
