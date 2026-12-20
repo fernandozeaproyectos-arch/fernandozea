@@ -1,6 +1,7 @@
 // Server-only: course sessions prepared in academy-local for the admin "Ver como estudiante" view.
 // Imported only by campus.server.ts, after the administrator role has been verified, so these
 // course bodies never reach public bundles.
+import certamen from "../../academy-local/cursos/certamen-de-belleza/manual.json";
 import conecta from "../../academy-local/cursos/comunicacion-que-conecta/manual.json";
 import convencer from "../../academy-local/cursos/el-arte-de-convencer/manual.json";
 import impacto from "../../academy-local/cursos/habla-con-impacto/manual.json";
@@ -23,6 +24,8 @@ type Source = {
 };
 
 const sources: Partial<Record<PreviewCourseSlug, Source>> = {
+  // The new pageant course keeps the enabled program's introduction, sheets and annexes.
+  "certamen-nuevo": certamen as Source,
   "habla-con-impacto": impacto as Source,
   "comunicacion-que-conecta": conecta as Source,
   "el-arte-de-convencer": convencer as Source,
@@ -77,11 +80,7 @@ export function previewCourse<T extends { title: string; sourceSha256: string; u
       title: source.title,
       // A separate key keeps the enabled program's reading and question edits out of this view.
       sourceSha256: `preview-${slug}`,
-      units: [
-        ...introduction,
-        ...sessions,
-        ...annexes,
-      ],
+      units: [...introduction, ...sessions, ...annexes],
     },
   };
 }

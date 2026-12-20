@@ -1,0 +1,140 @@
+# Clase 12 · Simulación final y plan de continuidad
+
+## Reflexión para pensar y subrayar
+
+“El triunfo de la oratoria es aprender a pensar por ti misma y expresarlo con libertad.”
+
+## Lo que vas a lograr
+
+- Presentar una simulación integral de certamen: presentación, entrevista y pregunta final.
+- Comparar tu diagnóstico de la clase 1 con tu simulación final usando la rúbrica del curso.
+- Diseñar un plan de entrenamiento de 30 días hasta tu certamen y un hábito para después.
+
+## La idea clave
+
+**La simulación final integra todo el curso**
+
+Tu simulación final reproduce los tres momentos donde el jurado te escucha:
+
+- **Presentación (45 segundos):** quién eres, qué te importa y qué quieres aportar, con una primera impresión preparada (clases 1 y 8).
+- **Entrevista (3 a 5 minutos):** preguntas de tu ficha y de actualidad, con repreguntas (clases 5, 7 y 10).
+- **Pregunta final (30 a 60 segundos):** una pregunta al azar, con cronómetro y una idea central (clases 6 y 11).
+
+En los tres momentos se notará lo que entrenaste: voz y pausas (clases 3 y 4), seguridad ante los nervios (clase 2), lenguaje corporal congruente (clase 8) y adaptación al formato (clase 9).
+
+**Comparar para ver tu avance**
+
+Hace once clases grabaste una presentación de 45 segundos y escribiste tres metas. Hoy vuelves a hacer lo mismo, con la misma rúbrica. La comparación no es para juzgarte, sino para ver con evidencia lo que ya cambió y decidir qué sigue. La mayoría de las participantes descubren avances que no habían notado y uno o dos hábitos que todavía conviene trabajar.
+
+**Del curso al certamen y a la vida**
+
+El curso termina, pero tu preparación no. Las habilidades que entrenaste se mantienen con práctica frecuente y se pierden si las dejas. Un plan concreto, con días, horas y ejercicios, es la diferencia entre lo que aprendiste y lo que vas a poder hacer el día del certamen. Y después del certamen, estas habilidades te sirven en entrevistas de trabajo, presentaciones, medios y cualquier momento en que tu voz importe.
+
+## Lo que dice la evidencia
+
+- **Gollwitzer (1999)** mostró que las intenciones de implementación (“si es lunes a las 8 p. m., entonces practico la pregunta final 15 minutos”) aumentan la probabilidad de cumplir una meta frente a intenciones generales.
+- **Lally, van Jaarsveld, Potts y Wardle (2010)** siguieron a personas que intentaban formar un hábito y encontraron que la automatización tomó en promedio 66 días, con mucha variación entre personas. Un plan de 30 días es el inicio, no el final.
+- **Cepeda y colaboradores (2006)** revisaron cientos de estudios y confirmaron que la práctica distribuida en varias sesiones fija mejor lo aprendido que la práctica concentrada en una sola.
+
+**Mito:** “Antes del certamen hay que practicar muchas horas los últimos días”. Sesiones breves y frecuentes durante semanas preparan mejor que un maratón de ensayos la última noche.
+
+## Ejemplo
+
+Una participante compara sus dos grabaciones. En la clase 1 dijo once muletillas en 45 segundos, miró al piso cuatro veces y cerró con “y pues, eso”. En la simulación final dice dos muletillas, sostiene la mirada y cierra con una frase propia. Su plan de 30 días tiene tres ejercicios fijos: lunes y jueves, pregunta final con cronómetro; martes, entrevista simulada con una amiga; sábado, un video vertical sobre su causa. Sabe qué hacer cada día hasta su certamen.
+
+## Caso para analizar
+
+Mira o lee: [Steve Jobs · “Discurso de graduación en Stanford” (2005)](https://www.youtube.com/watch?v=UF8uR6Z6KLc). El fundador de Apple estructura su discurso con tres historias personales y un cierre que se convirtió en una de las frases más citadas de los discursos de graduación. Si está en inglés, activa los subtítulos.
+
+Mientras lo ves, observa:
+
+- Cómo anuncia la estructura desde el inicio.
+- Qué aprendizaje deja cada historia.
+- Cómo construye y entrega su cierre.
+
+? ¿Qué historia de tu propio proceso en este curso contarías para cerrar una presentación?
+
+## Entrenamiento
+
+1. **Prepara tu simulación (20 min).** Revisa tu ficha, tus temas, tus mensajes clave y tus frases de cierre. Prepara palabras clave, no guiones.
+
+2. **Graba tu presentación (45 s).** En el Estudio de Práctica, categoría de certamen, con la misma pregunta de tu diagnóstico de la clase 1.
+
+3. **Entrevista simulada (5 min).** Pide a alguien que haga de jurado con tus preguntas probables y dos repreguntas. Grábala si es posible.
+
+4. **Pregunta final (45 s).** Responde una pregunta al azar del Anexo A con cronómetro y grábala en el Estudio de Práctica.
+
+5. **Coach Interactivo.** Analiza tu presentación y tu pregunta final.
+
+6. **Compara con tu diagnóstico (15 min).** Pon lado a lado tu grabación de la clase 1 y la de hoy. Califica ambas con la misma rúbrica y revisa tus tres metas.
+
+7. **Plan de 30 días (10 min).** Escribe tres ejercicios fijos con día y hora, y un hábito que mantendrás después del certamen. Regístralo en tu Anexo C · Bitácora de entrenamiento.
+
+## Mi práctica
+
+? ¿Qué aprendí al realizar este ejercicio?
+? ¿Qué cambió entre mi diagnóstico de la clase 1 y mi simulación final?
+? ¿Cumplí mis tres metas? ¿Cuáles sí y cuáles siguen en proceso?
+? ¿Qué seguiré entrenando después de estas 12 clases?
+? ¿Qué deseo proyectar durante mi certamen y en mi vida cotidiana?
+
+## Lo que te llevas de esta clase
+
+- **Todo se integra en tres momentos.** Presentación, entrevista y pregunta final muestran lo que entrenaste.
+- **Tu avance tiene evidencia.** Comparar tu diagnóstico con tu simulación final te muestra qué cambió y qué sigue.
+- **La preparación continúa con un plan.** Sesiones breves y frecuentes, con día y hora, te llevan lista a tu certamen.
+- **Lo que practicaste:** tu simulación integral, la comparación con tu diagnóstico y tu plan de 30 días.
+- **Lo que sigue:** el Club de Oratoria es el espacio para seguir practicando cada mes con retroalimentación.
+
+## Comprueba lo aprendido
+
+P: Faltan cuatro semanas para tu certamen. ¿Qué plan de práctica es más efectivo?
+a) Practicar todo el día anterior al certamen.
+b) Sesiones breves varios días a la semana, con ejercicios y horarios definidos.
+c) Esperar a sentirte inspirada para practicar.
+R: b · La práctica distribuida y planeada fija mejor lo aprendido.
+
+P: ¿Para qué sirve comparar tu diagnóstico con tu simulación final?
+a) Para ver con evidencia qué cambió y decidir qué seguir entrenando.
+b) Para demostrar que ya no necesitas practicar.
+c) Para borrar la grabación de la clase 1.
+R: a · La comparación con la misma rúbrica muestra tu avance y tus siguientes prioridades.
+
+P: ¿Cuál de estas intenciones tiene más probabilidad de cumplirse?
+a) “Voy a practicar más”.
+b) “Ojalá tenga tiempo para practicar”.
+c) “Los lunes a las 8 p. m. practico la pregunta final durante 15 minutos”.
+R: c · Definir cuándo, dónde y qué harás aumenta la probabilidad de cumplirlo.
+
+## Mi fortaleza de hoy y mi siguiente mejora
+
+? Mi fortaleza de hoy fue…
+? Mi siguiente mejora será…
+
+## Para profundizar
+
+**Fuentes citadas en esta clase**
+
+- Cepeda, N. J., Pashler, H., Vul, E., Wixted, J. T. y Rohrer, D. (2006). Distributed practice in verbal recall tasks: A review and quantitative synthesis. *Psychological Bulletin, 132*(3), 354–380.
+- Gollwitzer, P. M. (1999). Implementation intentions: Strong effects of simple plans. *American Psychologist, 54*(7), 493–503.
+- Lally, P., van Jaarsveld, C. H. M., Potts, H. W. W. y Wardle, J. (2010). How are habits formed: Modelling habit formation in the real world. *European Journal of Social Psychology, 40*(6), 998–1009.
+
+**Para leer más**
+
+- Clear, J. (2018). *Atomic habits*. Avery. Sobre cómo construir hábitos pequeños y sostenibles.
+
+## Para la sesión en vivo
+
+Esta sesión es **en vivo para las dos modalidades** (autodidacta y mentoría), por Zoom (60 min) o presencial en Guadalajara (75 min).
+
+**Qué preparar:** tu simulación grabada, tu comparación con el diagnóstico y tu plan de 30 días.
+
+**Cómo se trabaja:**
+
+1. **Simulación en vivo:** cada participante hace su presentación de 45 segundos y responde una pregunta final al azar frente al grupo.
+
+2. **Entrevista breve:** un panel hace dos preguntas y una repregunta a cada participante.
+
+3. **Retroalimentación final:** se reconoce el avance principal de cada participante y se define su prioridad para el certamen.
+
+4. **Cierre y diploma:** se revisan los criterios para obtener el diploma con folio verificable y cada participante comparte su compromiso de práctica.

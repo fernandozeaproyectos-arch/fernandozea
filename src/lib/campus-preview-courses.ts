@@ -1,6 +1,7 @@
 // Browser-safe list of the courses an administrator can open in "Ver como estudiante".
 export const previewCourseSlugs = [
   "certamen-de-belleza",
+  "certamen-nuevo",
   "habla-con-impacto",
   "comunicacion-que-conecta",
   "el-arte-de-convencer",
@@ -16,6 +17,11 @@ export const previewCourseOptions: {
   {
     slug: "certamen-de-belleza",
     label: "Curso Especializado en Certámenes de Belleza",
+    ready: true,
+  },
+  {
+    slug: "certamen-nuevo",
+    label: "Certámenes de Belleza · versión nueva (aún sin publicar)",
     ready: true,
   },
   { slug: "habla-con-impacto", label: "Habla con Impacto", ready: true },
