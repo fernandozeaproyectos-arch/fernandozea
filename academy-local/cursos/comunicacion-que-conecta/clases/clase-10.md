@@ -81,6 +81,18 @@ dirección”. Es un salto a la zona de pánico; si sale mal, la conclusión ser
 Cada escalón se repite hasta que baja la incomodidad, y solo entonces se sube. El mensaje
 verdadero: **no esperes a sentir que ya es el momento; da el paso del tamaño correcto.**
 
+## Caso para analizar
+
+Mira o lee: [Brené Brown · “The power of vulnerability” (2010)](https://www.ted.com/talks/brene_brown_the_power_of_vulnerability). Una investigadora cuenta, con humor y honestidad, lo que encontró al estudiar la conexión humana. Si está en inglés, activa los subtítulos en español o la traducción del navegador.
+
+Mientras lo ves, observa:
+
+- Cómo se muestra vulnerable sin perder autoridad.
+- Cómo combina datos de investigación con anécdotas propias.
+- Qué diferencia marca entre vulnerabilidad y contarlo todo.
+
+? ¿Qué podrías compartir de ti que genere confianza sin exponer más de lo necesario?
+
 ## Entrenamiento
 
 Total aproximado: 35 minutos.
@@ -131,6 +143,22 @@ R: b · Combina amabilidad, humanidad compartida y una mejora concreta (Neff, 20
 
 ? Mi fortaleza de hoy fue…
 ? Mi siguiente mejora será…
+
+## Para profundizar
+
+**Fuentes citadas en esta clase**
+
+- Bandura, A. (1977). Self-efficacy: Toward a unifying theory of behavioral change. *Psychological Review, 84*(2), 191–215.
+- Branden, N. (1994). *The six pillars of self-esteem*. Bantam.
+- Brown, B. (2012). *Daring greatly*. Gotham Books.
+- Neff, K. D. (2003). Self-compassion: An alternative conceptualization of a healthy attitude toward oneself. *Self and Identity, 2*(2), 85–101.
+- Breines, J. G. y Chen, S. (2012). Self-compassion increases self-improvement motivation. *Personality and Social Psychology Bulletin, 38*(9), 1133–1143.
+- Senninger, T. (2000). *Abenteuer leiten – in Abenteuern lernen*. Ökotopia.
+- Ranehill, E., Dreber, A., Johannesson, M., Leiberg, S., Sul, S. y Weber, R. A. (2015). Assessing the robustness of power posing: No effect on hormones and risk tolerance in a large sample of men and women. *Psychological Science, 26*(5), 653–656.
+
+**Para leer más**
+
+- Neff, K. (2011). *Self-compassion*. William Morrow. La autocompasión como base de la confianza.
 
 ## Para la sesión en vivo
 

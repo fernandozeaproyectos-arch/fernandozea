@@ -75,6 +75,18 @@ prueba por dos semanas.
 En su mapa, el manejo emocional pasa de 4 a 7. No es perfecto: todavía interrumpe una vez. El
 mensaje verdadero: **el progreso real se mide en conductas pequeñas que antes no existían.**
 
+## Caso para analizar
+
+Mira o lee: [Megan Phelps-Roper · “I grew up in the Westboro Baptist Church. Here's why I left” (2017)](https://www.ted.com/talks/megan_phelps_roper_i_grew_up_in_the_westboro_baptist_church_here_s_why_i_left). Una mujer cuenta cómo conversaciones respetuosas con desconocidos en redes la llevaron a cuestionar todo lo que creía. Si está en inglés, activa los subtítulos en español o la traducción del navegador.
+
+Mientras lo ves, observa:
+
+- Qué hicieron distinto las personas que lograron hacerla pensar.
+- Cómo describe el papel de la curiosidad y del buen trato.
+- Qué propone para hablar con quien piensa muy distinto.
+
+? ¿Qué conversación de tu vida podría transformarse si aplicaras lo que hicieron esas personas?
+
 ## Entrenamiento
 
 Total aproximado: 60 minutos, en uno o dos días.
@@ -129,6 +141,18 @@ R: c · Lally et al. (2010) encontraron una mediana de 66 días y que fallar una
 
 ? Mi fortaleza de hoy fue…
 ? Mi siguiente mejora será…
+
+## Para profundizar
+
+**Fuentes citadas en esta clase**
+
+- Ericsson, K. A., Krampe, R. T. y Tesch-Römer, C. (1993). The role of deliberate practice in the acquisition of expert performance. *Psychological Review, 100*(3), 363–406.
+- Kruger, J. y Dunning, D. (1999). Unskilled and unaware of it: How difficulties in recognizing one's own incompetence lead to inflated self-assessments. *Journal of Personality and Social Psychology, 77*(6), 1121–1134.
+- Lally, P., van Jaarsveld, C. H. M., Potts, H. W. W. y Wardle, J. (2010). How are habits formed: Modelling habit formation in the real world. *European Journal of Social Psychology, 40*(6), 998–1009.
+
+**Para leer más**
+
+- Duhigg, C. (2024). *Supercommunicators: How to unlock the secret language of connection*. Random House. Investigación reciente sobre lo que hacen quienes conectan mejor.
 
 ## Para la sesión en vivo
 

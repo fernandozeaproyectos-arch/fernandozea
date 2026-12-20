@@ -70,6 +70,18 @@ Una persona debe presentar en tres minutos una propuesta para que su empresa ofr
 
 **Con un asistente de IA, bien usado:** escribe su propio borrador y pide al asistente “dame las cinco objeciones más probables de una dirección de recursos humanos”. Elige la más fuerte, busca un estudio real y verificable para responderla, reescribe con sus palabras y ensaya cinco veces con un mapa de seis palabras. Presenta sin leer y responde la objeción con su fuente.
 
+## Caso para analizar
+
+Mira o lee: [Matt Abrahams · “Think Fast, Talk Smart: Communication Techniques” (2014)](https://www.youtube.com/watch?v=HAnw168huqA). Un profesor de comunicación de la Escuela de Negocios de Stanford enseña a hablar bien cuando no hubo tiempo de preparar. Si está en inglés, activa los subtítulos en español o la traducción del navegador.
+
+Mientras lo ves, observa:
+
+- Qué estructuras propone para responder de improviso.
+- Cómo maneja la ansiedad de equivocarse.
+- Qué ejercicios hace con el público.
+
+? ¿Qué estructura de improvisación vas a usar en la próxima pregunta inesperada?
+
 ## Entrenamiento
 
 1. **Guion y mapa (15 min).** Escribe tu Reto 3 completo con la secuencia de Monroe. Después redúcelo a un mapa de seis a ocho palabras clave.
@@ -114,6 +126,18 @@ R: b · Una estructura breve te permite ordenar lo que sí sabes y conectarlo co
 
 ? Mi fortaleza de hoy fue…
 ? Mi siguiente mejora será…
+
+## Para profundizar
+
+**Fuentes citadas en esta clase**
+
+- Roediger, H. L. y Karpicke, J. D. (2006). Test-enhanced learning: Taking memory tests improves long-term retention. *Psychological Science, 17*(3), 249–255.
+- Driskell, J. E., Copper, C. y Moran, A. (1994). Does mental practice enhance performance? *Journal of Applied Psychology, 79*(4), 481–492.
+- Johnstone, K. (1979). *Impro: Improvisation and the theatre*. Faber and Faber.
+
+**Para leer más**
+
+- Abrahams, M. (2023). *Think faster, talk smarter*. Simon & Schuster. Técnicas del profesor de Stanford para hablar bien sin preparación.
 
 ## Para la sesión en vivo
 

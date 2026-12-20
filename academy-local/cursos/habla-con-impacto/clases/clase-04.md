@@ -55,6 +55,18 @@ Una persona quiere convencer al comité de su colonia de instalar mejor iluminac
 
 La historia hace que el comité imagine el problema; el dato demuestra que no es un caso aislado; la propuesta les dice qué hacer.
 
+## Caso para analizar
+
+Mira o lee: [Chimamanda Ngozi Adichie · “The danger of a single story” (2009)](https://www.ted.com/talks/chimamanda_ngozi_adichie_the_danger_of_a_single_story). Una escritora nigeriana usa experiencias personales para explicar el riesgo de conocer a otros por una sola historia. Si está en inglés, activa los subtítulos en español o la traducción del navegador.
+
+Mientras lo ves, observa:
+
+- Cómo cada anécdota personal sostiene una idea más grande.
+- Cómo equilibra emoción y argumento sin perder el hilo.
+- Cómo el humor abre espacio para un mensaje serio.
+
+? ¿Qué historia tuya sostiene mejor la idea central de tu próxima presentación?
+
 ## Entrenamiento
 
 1. **Detecta los tres caminos (10 min).** Elige un discurso del Laboratorio de Oratoria. Anota un ejemplo de credibilidad, uno de emoción y uno de lógica. ¿Cuál predomina?
@@ -99,6 +111,18 @@ R: b · Las personas con daño en áreas emocionales razonaban, pero no lograban
 
 ? Mi fortaleza de hoy fue…
 ? Mi siguiente mejora será…
+
+## Para profundizar
+
+**Fuentes citadas en esta clase**
+
+- Damasio, A. R. (1994). *Descartes' error: Emotion, reason, and the human brain*. Putnam.
+- Green, M. C. y Brock, T. C. (2000). The role of transportation in the persuasiveness of public narratives. *Journal of Personality and Social Psychology, 79*(5), 701–721.
+- Small, D. A., Loewenstein, G. y Slovic, P. (2007). Sympathy and callousness: The impact of deliberative thought on donations to identifiable and statistical victims. *Organizational Behavior and Human Decision Processes, 102*(2), 143–153.
+
+**Para leer más**
+
+- Heath, C. y Heath, D. (2007). *Made to stick: Why some ideas survive and others die*. Random House. Seis principios para que una idea se entienda y se recuerde.
 
 ## Para la sesión en vivo
 

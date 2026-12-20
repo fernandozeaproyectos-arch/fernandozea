@@ -56,6 +56,18 @@ Un taller de finanzas personales tiene esta página de venta: “¡Solo hoy! Úl
 
 Los mismos principios, ahora visibles y comprobables.
 
+## Caso para analizar
+
+Mira o lee: [Dan Ariely · “Are we in control of our own decisions?” (2008)](https://www.ted.com/talks/dan_ariely_are_we_in_control_of_our_own_decisions). Un economista conductual usa ilusiones y experimentos para mostrar cuánto influye el contexto en lo que decidimos. Si está en inglés, activa los subtítulos en español o la traducción del navegador.
+
+Mientras lo ves, observa:
+
+- Qué ejemplos muestran el poder de las opciones predeterminadas.
+- Cómo usa ilusiones visuales para preparar un argumento.
+- Dónde está la frontera entre facilitar una decisión y manipularla.
+
+? ¿Qué opción predeterminada de tu entorno influye en tus decisiones sin que lo notes?
+
 ## Entrenamiento
 
 1. **Auditoría (15 min).** Elige una página de venta o un anuncio. Marca cada principio y sesgo.
@@ -94,6 +106,20 @@ R: c · La evidencia de este tipo de efectos es débil y, además, una influenci
 
 ? Mi fortaleza de hoy fue…
 ? Mi siguiente mejora será…
+
+## Para profundizar
+
+**Fuentes citadas en esta clase**
+
+- Tversky, A. y Kahneman, D. (1974). Judgment under uncertainty: Heuristics and biases. *Science, 185*(4157), 1124–1131.
+- Kahneman, D. y Tversky, A. (1979). Prospect theory: An analysis of decision under risk. *Econometrica, 47*(2), 263–291.
+- Worchel, S., Lee, J. y Adewole, A. (1975). Effects of supply and demand on ratings of object value. *Journal of Personality and Social Psychology, 32*(5), 906–914.
+- Bargh, J. A., Chen, M. y Burrows, L. (1996). Automaticity of social behavior: Direct effects of trait construct and stereotype activation on action. *Journal of Personality and Social Psychology, 71*(2), 230–244.
+- Doyen, S., Klein, O., Pichon, C.-L. y Cleeremans, A. (2012). Behavioral priming: It's all in the mind, but whose mind? *PLoS ONE, 7*(1), e29081.
+
+**Para leer más**
+
+- Thaler, R. H. y Sunstein, C. R. (2008). *Nudge*. Yale University Press. Cómo el diseño de las opciones influye en las decisiones.
 
 ## Para la sesión en vivo
 

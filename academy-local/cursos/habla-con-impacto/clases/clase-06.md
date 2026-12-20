@@ -55,6 +55,18 @@ Una persona presenta en 60 segundos su proyecto de un huerto escolar ante la aso
 
 En la segunda versión la audiencia sale con un recuerdo claro y con algo que hacer antes de irse.
 
+## Caso para analizar
+
+Mira o lee: [Steve Jobs · “Discurso de graduación en Stanford” (2005)](https://www.youtube.com/watch?v=UF8uR6Z6KLc). El fundador de Apple estructura su discurso con tres historias personales y un cierre que se volvió célebre. Si está en inglés, activa los subtítulos en español o la traducción del navegador.
+
+Mientras lo ves, observa:
+
+- Cómo anuncia desde el inicio que contará tres historias (y cumple).
+- Cómo cada historia termina con un aprendizaje.
+- Cómo el cierre regresa a la idea central con una frase memorable.
+
+? ¿Cómo cerrarías tu Reto 1 si aplicaras la estructura de este discurso?
+
 ## Entrenamiento
 
 1. **Tres cierres (10 min).** Para la presentación que estructuraste en la clase 5, escribe un cierre de cada tipo. Dilos en voz alta en menos de 20 segundos cada uno.
@@ -101,6 +113,18 @@ R: b · La experiencia se recuerda por su punto más intenso y por su final, no 
 
 ? Mi fortaleza de hoy fue…
 ? Mi siguiente mejora será…
+
+## Para profundizar
+
+**Fuentes citadas en esta clase**
+
+- Gollwitzer, P. M. (1999). Implementation intentions: Strong effects of simple plans. *American Psychologist, 54*(7), 493–503.
+- Kahneman, D., Fredrickson, B. L., Schreiber, C. A. y Redelmeier, D. A. (1993). When more pain is preferred to less: Adding a better end. *Psychological Science, 4*(6), 401–405.
+- Murdock, B. B. (1962). The serial position effect of free recall. *Journal of Experimental Psychology, 64*(5), 482–488.
+
+**Para leer más**
+
+- Duarte, N. (2010). *Resonate: Present visual stories that transform audiences*. Wiley. La estructura de las presentaciones que mueven a la acción.
 
 ## Para la sesión en vivo
 

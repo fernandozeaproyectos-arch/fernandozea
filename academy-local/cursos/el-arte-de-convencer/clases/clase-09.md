@@ -61,6 +61,18 @@ Una coordinadora de una escuela propone a la dirección eliminar las juntas gene
 
 En la ronda de preguntas, el director objeta: “La gente no lee los boletines”. Ella **reconoce** (“Es un riesgo real”), **aclara** (“¿Le preocupa que no se enteren de las fechas importantes?”), **responde** (“Pondremos las fechas en el asunto del correo y mediremos cuántos lo abren”) y **verifica** (“¿Con eso podríamos intentarlo?”).
 
+## Caso para analizar
+
+Mira o lee: [Derek Sivers · “How to start a movement” (2010)](https://www.ted.com/talks/derek_sivers_how_to_start_a_movement). En tres minutos, un emprendedor analiza un video para mostrar cómo se suma la gente a una iniciativa. Si está en inglés, activa los subtítulos en español o la traducción del navegador.
+
+Mientras lo ves, observa:
+
+- Cómo narra lo que pasa en el video para mantener la atención.
+- Qué dice sobre la primera persona que se suma.
+- Qué acción concreta propone al final.
+
+? ¿Quién sería la primera persona que necesitas sumar a tu propuesta y qué le pedirías?
+
 ## Entrenamiento
 
 1. **Propuesta de valor (5 min).** Escribe tu frase con la fórmula. Léela en voz alta: ¿la entendería alguien ajeno a tu área?
@@ -101,6 +113,18 @@ R: c · Reconocer y aclarar antes de responder te permite conocer la objeción r
 
 ? Mi fortaleza de hoy fue…
 ? Mi siguiente mejora será…
+
+## Para profundizar
+
+**Fuentes citadas en esta clase**
+
+- Monroe, A. H. (1935). *Principles and types of speech*. Scott, Foresman.
+- Allen, M. (1991). Meta-analysis comparing the persuasiveness of one-sided and two-sided messages. *Western Journal of Speech Communication, 55*(4), 390–404.
+- McGuire, W. J. y Papageorgis, D. (1961). The relative efficacy of various types of prior belief-defense in producing immunity against persuasion. *Journal of Abnormal and Social Psychology, 62*(2), 327–337.
+
+**Para leer más**
+
+- Heath, C. y Heath, D. (2010). *Switch: How to change things when change is hard*. Broadway Books. Cómo mover a personas y equipos hacia la acción.
 
 ## Para la sesión en vivo
 

@@ -65,6 +65,18 @@ Tema de ejemplo: **“Leer 20 minutos al día.”**
 
 Mismo tema; cambian el objetivo, las herramientas y la petición.
 
+## Caso para analizar
+
+Mira o lee: [John F. Kennedy · “Discurso en la Universidad Rice sobre el programa espacial” (1962)](https://www.jfklibrary.org/learn/about-jfk/historic-speeches/address-at-rice-university-on-the-nations-space-effort). Un discurso que inspira, enseña y propone en una sola intervención: un buen modelo para tu proyecto final. Si está en inglés, activa los subtítulos en español o la traducción del navegador.
+
+Mientras lo ves, observa:
+
+- Dónde inspira, dónde explica y dónde propone.
+- Cómo reconoce el costo y la dificultad del objetivo.
+- Cómo cierra con una visión compartida.
+
+? ¿Cómo distribuirías los tres registros en tu proyecto final después de ver este discurso?
+
 ## Entrenamiento
 
 1. **Diagnóstico repetido (5 min).** Graba otra vez tu diagnóstico de 90 segundos con las instrucciones de la clase 1. Todavía no veas el anterior.
@@ -106,6 +118,20 @@ R: b · La práctica espaciada y deliberada produce mejor retención y mejora qu
 
 ? Mi fortaleza de hoy fue…
 ? Mi siguiente mejora será…
+
+## Para profundizar
+
+**Fuentes citadas en esta clase**
+
+- Gladwell, M. (2008). *Outliers: The story of success*. Little, Brown.
+- Ericsson, A. y Pool, R. (2016). *Peak: Secrets from the new science of expertise*. Houghton Mifflin Harcourt.
+- Macnamara, B. N., Hambrick, D. Z. y Oswald, F. L. (2014). Deliberate practice and performance in music, games, sports, education, and professions: A meta-analysis. *Psychological Science, 25*(8), 1608–1618.
+- Roediger, H. L. y Karpicke, J. D. (2006). Test-enhanced learning: Taking memory tests improves long-term retention. *Psychological Science, 17*(3), 249–255.
+- Cepeda, N. J., Pashler, H., Vul, E., Wixted, J. T. y Rohrer, D. (2006). Distributed practice in verbal recall tasks: A review and quantitative synthesis. *Psychological Bulletin, 132*(3), 354–380.
+
+**Para leer más**
+
+- Ericsson, A. y Pool, R. (2016). *Peak: Secrets from the new science of expertise*. Houghton Mifflin Harcourt. Sobre cómo se construye la maestría con práctica deliberada.
 
 ## Para la sesión en vivo
 

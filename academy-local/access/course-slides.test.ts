@@ -69,7 +69,7 @@ test("prepared classes group by section, keep lead-ins with activities and make 
       for (const { blocks, field, quiz } of slides)
         if (!field && !quiz)
           expect(blocks.some((index) => unit.blocks[index].kind !== "heading")).toBe(true);
-      expect(slides.length).toBeLessThanOrEqual(24);
+      expect(slides.length).toBeLessThanOrEqual(26);
       // Pageant-only exercises keyed by position never reach other courses.
       for (const { field } of slides) expect(field?.label ?? "").not.toContain("¿Qué es el éxito?");
     }

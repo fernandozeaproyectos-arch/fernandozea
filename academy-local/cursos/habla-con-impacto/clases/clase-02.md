@@ -48,6 +48,18 @@ Una persona debe presentar un informe de diez minutos ante la dirección de su e
 
 **Con estrategia:** completa una ficha de audiencia y descubre que a la dirección le importan dos cosas: el costo y el plazo. Ensaya su primera frase hasta poder decirla sin pensar: “Les traigo una forma de terminar el proyecto tres semanas antes sin aumentar el presupuesto”. Cinco minutos antes hace la respiración 4-6 y se dice “esta energía me ayuda a presentar”. Siente los mismos nervios, pero ahora tiene a dónde dirigirlos.
 
+## Caso para analizar
+
+Mira o lee: [Kelly McGonigal · “How to make stress your friend” (2013)](https://www.ted.com/talks/kelly_mcgonigal_how_to_make_stress_your_friend). Una psicóloga de Stanford cuenta cómo cambió su forma de enseñar sobre el estrés a partir de la investigación. Si está en inglés, activa los subtítulos en español o la traducción del navegador.
+
+Mientras lo ves, observa:
+
+- Cómo reinterpreta las señales del cuerpo (corazón acelerado, respiración) como preparación.
+- Cómo reconoce frente al público que ella misma estaba equivocada.
+- Cómo combina estudios con lenguaje cotidiano.
+
+? ¿Qué frase de reinterpretación vas a usar antes de tu próxima presentación?
+
 ## Entrenamiento
 
 1. **Respiración 4-6 (3 min con cronómetro).** Inhala por la nariz contando cuatro y exhala lento por la boca contando seis. Repite durante tres minutos. Observa cómo cambia tu ritmo cardiaco.
@@ -92,6 +104,20 @@ R: a · Adaptar el mensaje depende de lo que la audiencia ya sabe y de lo que le
 
 ? Mi fortaleza de hoy fue…
 ? Mi siguiente mejora será…
+
+## Para profundizar
+
+**Fuentes citadas en esta clase**
+
+- Jamieson, J. P., Mendes, W. B., Blackstock, E. y Schmader, T. (2010). Turning the knots in your stomach into bows: Reappraising arousal improves performance on the GRE. *Journal of Experimental Social Psychology, 46*(1), 208–212.
+- Brooks, A. W. (2014). Get excited: Reappraising pre-performance anxiety as excitement. *Journal of Experimental Psychology: General, 143*(3), 1144–1158.
+- Gilovich, T., Medvec, V. H. y Savitsky, K. (2000). The spotlight effect in social judgment. *Journal of Personality and Social Psychology, 78*(2), 211–222.
+- Savitsky, K. y Gilovich, T. (2003). The illusion of transparency and the alleviation of speech anxiety. *Journal of Experimental Social Psychology, 39*(6), 618–625.
+- Zaccaro, A., Piarulli, A., Laurino, M., Garbella, E., Menicucci, D., Neri, B. y Gemignani, A. (2018). How breath-control can change your life: A systematic review on psycho-physiological correlates of slow breathing. *Frontiers in Human Neuroscience, 12*, 353.
+
+**Para leer más**
+
+- McGonigal, K. (2015). *The upside of stress*. Avery. Cómo cambiar la relación con el estrés para rendir mejor.
 
 ## Para la sesión en vivo
 

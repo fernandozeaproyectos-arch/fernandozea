@@ -51,6 +51,18 @@ Una persona quiere convencer a su equipo de cambiar las juntas semanales de una 
 
 La segunda versión no garantiza que todos acepten, pero cualquiera puede ver lo que hizo y por qué. Eso es persuasión.
 
+## Caso para analizar
+
+Mira o lee: [Simon Sinek · “How great leaders inspire action” (2009)](https://www.ted.com/talks/simon_sinek_how_great_leaders_inspire_action). Una de las charlas más vistas sobre persuasión: empezar por el porqué. Si está en inglés, activa los subtítulos en español o la traducción del navegador.
+
+Mientras lo ves, observa:
+
+- Cómo usa un dibujo sencillo para ordenar toda la charla.
+- Qué ejemplos elige y qué tienen en común.
+- Qué afirmaciones son argumentos y cuáles son interpretaciones que convendría verificar.
+
+? ¿Cuál es el porqué de la propuesta que más necesitas comunicar este año?
+
 ## Entrenamiento
 
 Este es tu **diagnóstico de punto de partida**. No buscas que salga perfecto; buscas una foto honesta de cómo persuades hoy para compararla en la clase 12.
@@ -107,6 +119,17 @@ R: b · Un riesgo real bien explicado persuade y pasa la prueba de la luz; exage
 
 ? Mi fortaleza de hoy fue…
 ? Mi siguiente mejora será…
+
+## Para profundizar
+
+**Fuentes citadas en esta clase**
+
+- Bok, S. (1978). *Lying: Moral choice in public and private life*. Pantheon.
+- Fiske, S. T., Cuddy, A. J. C. y Glick, P. (2007). Universal dimensions of social cognition: Warmth and competence. *Trends in Cognitive Sciences, 11*(2), 77–83.
+
+**Para leer más**
+
+- Cialdini, R. B. (2021). *Influence: The psychology of persuasion* (ed. ampliada). Harper Business. Los principios de la influencia y cómo usarlos con ética.
 
 ## Para la sesión en vivo
 

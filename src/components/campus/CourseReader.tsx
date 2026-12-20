@@ -27,6 +27,7 @@ import {
   X,
 } from "lucide-react";
 import { courseIdentity } from "@/lib/campus-course-identity";
+import { INSTRUCTOR } from "@/lib/academy-content";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
@@ -822,6 +823,32 @@ export function CourseReader({
                       <p className="pt-4 font-display text-lg tracking-wide text-slate-300">
                         Pensar. Cuestionar. Comunicar.
                       </p>
+                      <section
+                        aria-label="Quién te entrena"
+                        className="flex flex-col gap-4 rounded-2xl border border-slate-700/80 bg-slate-900/60 p-4 sm:flex-row sm:items-center sm:p-5"
+                      >
+                        <img
+                          src="/academia-retrato-fernando-zea.webp"
+                          alt={`${INSTRUCTOR.name}, instructor del curso`}
+                          width={1122}
+                          height={1402}
+                          loading="lazy"
+                          className="h-24 w-20 shrink-0 rounded-xl object-cover object-top"
+                        />
+                        <div className="min-w-0 space-y-1">
+                          <p className="text-xs font-semibold uppercase tracking-[0.14em] text-amber-200">
+                            Quién te entrena
+                          </p>
+                          <p className="font-display text-xl text-white">{INSTRUCTOR.name}</p>
+                          <p className="text-sm text-slate-300">{INSTRUCTOR.role}</p>
+                          <p className="text-sm leading-relaxed text-slate-300">
+                            {INSTRUCTOR.summary}
+                          </p>
+                          <p className="text-xs text-slate-400">
+                            {INSTRUCTOR.highlights.map(({ title }) => title).join(" · ")}
+                          </p>
+                        </div>
+                      </section>
                       <div className="space-y-1 border-t border-slate-700/80 pt-4 text-sm text-slate-400">
                         {visibleBlocks.map((index) => (
                           <p key={index}>

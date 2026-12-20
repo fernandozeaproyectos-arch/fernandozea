@@ -51,6 +51,18 @@ A una persona le piden, por tercera vez en el mes, cubrir el turno de un compañ
 
 Su versión asertiva: “Te entiendo. Ya cubrí dos turnos este mes y este fin de semana no puedo. Si quieres, revisamos quién más podría apoyarte”. Si la otra persona insiste, aplica el disco rayado: “Lo entiendo, y este fin de semana no puedo”. No grita, no se justifica de más, no cede.
 
+## Caso para analizar
+
+Mira o lee: [Jia Jiang · “What I learned from 100 days of rejection” (2015)](https://www.ted.com/talks/jia_jiang_what_i_learned_from_100_days_of_rejection). Un emprendedor se propone recibir un “no” al día durante cien días para perder el miedo al rechazo. Si está en inglés, activa los subtítulos en español o la traducción del navegador.
+
+Mientras lo ves, observa:
+
+- Cómo formula sus peticiones y qué pasa cuando explica el porqué.
+- Cómo responde cuando le dicen que no.
+- Qué aprende sobre pedir sin sentirse en deuda.
+
+? ¿Qué petición llevas tiempo sin hacer y cómo la formularías de forma asertiva?
+
 ## Entrenamiento
 
 1. **Autoevaluación de tendencias (5 min).** Califica cada afirmación del 1 (casi nunca) al 5 (casi siempre). Es una herramienta de reflexión, **no un test clínico ni un diagnóstico**.
@@ -111,6 +123,18 @@ R: b · Alberti y Emmons (1970) definen la asertividad como expresarte sin viola
 ? Mi fortaleza de hoy fue…
 
 ? Mi siguiente mejora será…
+
+## Para profundizar
+
+**Fuentes citadas en esta clase**
+
+- Alberti, R. E. y Emmons, M. L. (1970). *Your perfect right: A guide to assertive behavior*. Impact.
+- Ames, D. R. y Flynn, F. J. (2007). What breaks a leader: The curvilinear relation between assertiveness and leadership. *Journal of Personality and Social Psychology, 92*(2), 307–324.
+- Smith, M. J. (1975). *When I say no, I feel guilty*. Dial Press.
+
+**Para leer más**
+
+- Scott, K. (2017). *Radical candor*. St. Martin's Press. Cómo ser claro sin dejar de mostrar que te importa la otra persona.
 
 ## Para la sesión en vivo
 

@@ -61,6 +61,18 @@ Una persona propone a la asociación de vecinos instalar iluminación en un parq
 
 La segunda versión es más larga, pero cualquiera puede revisarla y no promete lo que no puede cumplir.
 
+## Caso para analizar
+
+Mira o lee: [Dan Pink · “The puzzle of motivation” (2009)](https://www.ted.com/talks/dan_pink_the_puzzle_of_motivation). Un autor, que fue abogado, presenta su caso sobre la motivación como si estuviera ante un jurado. Si está en inglés, activa los subtítulos en español o la traducción del navegador.
+
+Mientras lo ves, observa:
+
+- Cómo anuncia su tesis y la sostiene con estudios.
+- Qué evidencia presenta y cómo la cita.
+- Qué partes son datos y qué partes son su interpretación.
+
+? ¿Qué parte del argumento de Dan Pink cuestionarías y qué evidencia pedirías?
+
 ## Entrenamiento
 
 1. **Escribe tu afirmación (3 min).** Usa tu objetivo de persuasión del curso. Una frase concreta.
@@ -106,6 +118,18 @@ R: b · Las cadenas son tan fuertes como su eslabón más débil. Las razones co
 
 ? Mi fortaleza de hoy fue…
 ? Mi siguiente mejora será…
+
+## Para profundizar
+
+**Fuentes citadas en esta clase**
+
+- Toulmin, S. E. (1958). *The uses of argument*. Cambridge University Press.
+- Nisbett, R. E., Zukier, H. y Lemley, R. E. (1981). The dilution effect: Nondiagnostic information weakens the implications of diagnostic information. *Cognitive Psychology, 13*(2), 248–277.
+- Petty, R. E. y Cacioppo, J. T. (1986). *Communication and persuasion: Central and peripheral routes to attitude change*. Springer.
+
+**Para leer más**
+
+- Weston, A. (2017). *A rulebook for arguments* (5.ª ed.). Hackett. Un manual breve y riguroso para construir argumentos.
 
 ## Para la sesión en vivo
 

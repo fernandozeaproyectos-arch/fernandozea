@@ -50,6 +50,18 @@ Una persona presenta resultados trimestrales ante 20 colegas.
 
 **Con intención corporal:** se coloca a un lado de la pantalla, mirando al público. Cuenta con los dedos al presentar tres resultados, avanza un paso al llegar al dato más importante y se queda quieta mientras lo dice. Cuando recibe una pregunta, mira a quien la hizo mientras la escucha y, al responder, reparte la mirada entre todo el grupo para que la respuesta sea para todas las personas.
 
+## Caso para analizar
+
+Mira o lee: [Amy Cuddy · “Your body language may shape who you are” (2012)](https://www.ted.com/talks/amy_cuddy_your_body_language_may_shape_who_you_are). Una de las charlas más vistas de la historia de TED y, a la vez, un caso de estudio sobre ciencia y comunicación: la página de TED advierte que algunos de sus hallazgos están en debate. Si está en inglés, activa los subtítulos en español o la traducción del navegador.
+
+Mientras lo ves, observa:
+
+- Qué recursos de presencia escénica usa ella: mirada, pausas, uso del espacio.
+- Qué afirmaciones presenta como hechos y cuáles se pusieron en duda después (clase 3).
+- Cómo cambia tu percepción de la charla al conocer el debate científico.
+
+? ¿Qué aprendes de este caso sobre la diferencia entre comunicar bien y comunicar algo comprobado?
+
 ## Entrenamiento
 
 1. **Observa en el Laboratorio (10 min).** Mira un video del Laboratorio de Oratoria sin sonido durante un minuto. Anota tres cosas que comunica el cuerpo de quien habla.
@@ -94,6 +106,19 @@ R: a · Los gestos que distraen se sustituyen con gestos que acompañan el mensa
 
 ? Mi fortaleza de hoy fue…
 ? Mi siguiente mejora será…
+
+## Para profundizar
+
+**Fuentes citadas en esta clase**
+
+- Goldin-Meadow, S., Nusbaum, H., Kelly, S. D. y Wagner, S. (2001). Explaining math: Gesturing lightens the load. *Psychological Science, 12*(6), 516–522.
+- Kleinke, C. L. (1986). Gaze and eye contact: A research review. *Psychological Bulletin, 100*(1), 78–100.
+- Mehrabian, A. (1971). *Silent messages*. Wadsworth.
+- Ranehill, E., Dreber, A., Johannesson, M., Leiberg, S., Sul, S. y Weber, R. A. (2015). Assessing the robustness of power posing: No effect on hormones and risk tolerance in a large sample of men and women. *Psychological Science, 26*(5), 653–656.
+
+**Para leer más**
+
+- Goldin-Meadow, S. (2003). *Hearing gesture: How our hands help us think*. Harvard University Press. Lo que la investigación sabe sobre los gestos al hablar.
 
 ## Para la sesión en vivo
 

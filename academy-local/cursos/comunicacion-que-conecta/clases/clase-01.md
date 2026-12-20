@@ -51,6 +51,18 @@ Piensa en una persona que se describe como “muy clara” al hablar. En su diag
 
 La grabación le mostró la distancia entre cómo se ve y cómo se escucha. Su meta cambió de “que mi equipo me haga caso” a “cuando asigne una tarea, diré qué, quién y para cuándo, y pediré que me la repitan”. Esa es la diferencia entre un deseo y una meta entrenable.
 
+## Caso para analizar
+
+Mira o lee: [Celeste Headlee · “10 ways to have a better conversation” (2015)](https://www.ted.com/talks/celeste_headlee_10_ways_to_have_a_better_conversation). Una periodista de radio comparte lo que aprendió entrevistando a cientos de personas. Si está en inglés, activa los subtítulos en español o la traducción del navegador.
+
+Mientras lo ves, observa:
+
+- Qué hábitos propone y cuáles reconoces en ti.
+- Cómo usa su experiencia profesional como evidencia.
+- Cómo cierra con una idea que se puede practicar ese mismo día.
+
+? ¿Cuál de sus diez recomendaciones necesitas más y por qué?
+
 ## Entrenamiento
 
 1. **Mapa de comunicación (10 min).** Califica del 1 al 10 cada una de las 8 competencias. Junto a cada número escribe una situación real que justifique la calificación. Si no encuentras ejemplo, tu número probablemente es una impresión.
@@ -102,6 +114,18 @@ R: a · “Seguro dirá que no” es una predicción, no un hecho. Cuestionar la
 ? Mi fortaleza de hoy fue…
 
 ? Mi siguiente mejora será…
+
+## Para profundizar
+
+**Fuentes citadas en esta clase**
+
+- Ericsson, K. A., Krampe, R. T. y Tesch-Römer, C. (1993). The role of deliberate practice in the acquisition of expert performance. *Psychological Review, 100*(3), 363–406.
+- Kruger, J. y Dunning, D. (1999). Unskilled and unaware of it: How difficulties in recognizing one's own incompetence lead to inflated self-assessments. *Journal of Personality and Social Psychology, 77*(6), 1121–1134.
+- Locke, E. A. y Latham, G. P. (2002). Building a practically useful theory of goal setting and task motivation: A 35-year odyssey. *American Psychologist, 57*(9), 705–717.
+
+**Para leer más**
+
+- Headlee, C. (2017). *We need to talk: How to have conversations that matter*. Harper Wave. La periodista amplía las ideas de su charla TED.
 
 ## Para la sesión en vivo
 

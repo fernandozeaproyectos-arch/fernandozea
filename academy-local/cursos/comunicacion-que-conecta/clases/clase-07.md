@@ -74,6 +74,18 @@ El segundo mensaje no es tímido: es más fuerte porque un hecho es mucho más d
 juicio. El mensaje verdadero: **cuando quitas el juicio, le quitas a la otra persona el motivo para
 defenderse.**
 
+## Caso para analizar
+
+Mira o lee: [William Ury · “The walk from “no” to “yes”” (2010)](https://www.ted.com/talks/william_ury_the_walk_from_no_to_yes). Un negociador de Harvard cuenta cómo una tercera perspectiva ayuda a destrabar conflictos difíciles. Si está en inglés, activa los subtítulos en español o la traducción del navegador.
+
+Mientras lo ves, observa:
+
+- Qué significa para él “ir al balcón” antes de responder.
+- Cómo separa la posición de la necesidad de cada parte.
+- Qué historia usa para que la idea se recuerde.
+
+? ¿Qué necesidad hay detrás de la posición de la persona con la que tienes un desacuerdo?
+
 ## Entrenamiento
 
 Cronómetro a la mano. Total aproximado: 35 minutos.
@@ -130,6 +142,17 @@ R: b · La diferencia entre petición y exigencia se ve en la reacción ante el 
 
 ? Mi fortaleza de hoy fue…
 ? Mi siguiente mejora será…
+
+## Para profundizar
+
+**Fuentes citadas en esta clase**
+
+- Rosenberg, M. B. (2015). *Nonviolent communication: A language of life* (3.ª ed.). PuddleDancer Press.
+- Argyris, C. (1990). *Overcoming organizational defenses: Facilitating organizational learning*. Allyn and Bacon.
+
+**Para leer más**
+
+- Patterson, K., Grenny, J., McMillan, R. y Switzler, A. (2002). *Crucial conversations: Tools for talking when stakes are high*. McGraw-Hill. Herramientas para conversaciones con mucho en juego.
 
 ## Para la sesión en vivo
 

@@ -61,6 +61,18 @@ Una persona propone a la dirección de su escuela implementar un programa de tut
 
 La propuesta es honesta: el dato tiene fuente, la encuesta se puede mostrar y la objeción se responde en lugar de esconderse.
 
+## Caso para analizar
+
+Mira o lee: [John F. Kennedy · “Discurso en la Universidad Rice sobre el programa espacial” (1962)](https://www.jfklibrary.org/learn/about-jfk/historic-speeches/address-at-rice-university-on-the-nations-space-effort). Un discurso clásico de persuasión: explicar por qué vale la pena un objetivo difícil y costoso. Si está en inglés, activa los subtítulos en español o la traducción del navegador.
+
+Mientras lo ves, observa:
+
+- Cómo presenta la necesidad antes de la propuesta.
+- Cómo reconoce el costo y la dificultad en lugar de esconderlos.
+- Cómo ayuda a la audiencia a imaginar el resultado (visualización).
+
+? ¿Qué paso de la secuencia de Monroe identificas con más claridad en este discurso?
+
 ## Entrenamiento
 
 1. **Inventario de credibilidad (10 min).** Para tu próxima presentación real, anota qué demuestra tu competencia, tu integridad y tu buena voluntad. Si falta alguna, decide cómo reforzarla.
@@ -105,6 +117,19 @@ R: c · La visualización ayuda a la audiencia a imaginar el resultado, positivo
 
 ? Mi fortaleza de hoy fue…
 ? Mi siguiente mejora será…
+
+## Para profundizar
+
+**Fuentes citadas en esta clase**
+
+- Hovland, C. I. y Weiss, W. (1951). The influence of source credibility on communication effectiveness. *Public Opinion Quarterly, 15*(4), 635–650.
+- Petty, R. E. y Cacioppo, J. T. (1986). *Communication and persuasion: Central and peripheral routes to attitude change*. Springer.
+- Allen, M. (1991). Meta-analysis comparing the persuasiveness of one-sided and two-sided messages. *Western Journal of Speech Communication, 55*(4), 390–404.
+- Monroe, A. H. (1935). *Principles and types of speech*. Scott, Foresman.
+
+**Para leer más**
+
+- Cialdini, R. B. (2021). *Influence: The psychology of persuasion* (ed. ampliada). Harper Business. Los principios de la influencia y cómo usarlos con ética.
 
 ## Para la sesión en vivo
 

@@ -44,6 +44,18 @@ Una persona llega a casa y dice: “Tuve un día horrible, en el trabajo me volv
 
 Respuesta con escucha activa: “Otra vez cambió todo… ¿qué fue lo que pasó hoy?”. Después de escuchar: “Entonces lo que más te pesa es que trabajaste en eso toda la semana y nadie te avisó, ¿es así?”. Quizá al final la persona sí quiera un consejo. Pero ahora lo pedirá, y lo podrá recibir.
 
+## Caso para analizar
+
+Mira o lee: [Julian Treasure · “5 ways to listen better” (2011)](https://www.ted.com/talks/julian_treasure_5_ways_to_listen_better). Un especialista en sonido propone ejercicios concretos para recuperar la escucha consciente. Si está en inglés, activa los subtítulos en español o la traducción del navegador.
+
+Mientras lo ves, observa:
+
+- Cuáles de sus ejercicios puedes practicar hoy.
+- Cómo distingue oír de escuchar.
+- Cómo termina con una invitación concreta.
+
+? ¿Qué ejercicio de escucha harás esta semana y en qué conversación?
+
 ## Entrenamiento
 
 1. **Mapa de tus hábitos (5 min).** Recuerda tus últimas tres conversaciones importantes. ¿Interrumpiste? ¿Diste consejos que no te pidieron? ¿Cambiaste el tema hacia tu experiencia? Anota tu hábito más frecuente.
@@ -91,6 +103,17 @@ R: b · Chartrand y Bargh (1999) estudiaron una imitación tan sutil que nadie l
 ? Mi fortaleza de hoy fue…
 
 ? Mi siguiente mejora será…
+
+## Para profundizar
+
+**Fuentes citadas en esta clase**
+
+- Chartrand, T. L. y Bargh, J. A. (1999). The chameleon effect: The perception–behavior link and social interaction. *Journal of Personality and Social Psychology, 76*(6), 893–910.
+- Rogers, C. R. y Farson, R. E. (1957). *Active listening*. Industrial Relations Center, University of Chicago.
+
+**Para leer más**
+
+- Murphy, K. (2020). *You're not listening: What you're missing and why it matters*. Celadon Books. La escucha como habilidad que se entrena.
 
 ## Para la sesión en vivo
 

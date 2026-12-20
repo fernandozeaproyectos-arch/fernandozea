@@ -53,6 +53,18 @@ Dos personas se inscriben al mismo curso con el mismo objetivo: “quiero hablar
 
 Las dos personas sienten lo mismo al empezar. La diferencia es que la segunda convirtió una emoción en algo que se puede entrenar y medir.
 
+## Caso para analizar
+
+Mira o lee: [Chris Anderson · “TED's secret to great public speaking” (2016)](https://www.ted.com/talks/chris_anderson_ted_s_secret_to_great_public_speaking). El curador de TED explica por qué hablar en público es una habilidad que se aprende y no un talento reservado. Si está en inglés, activa los subtítulos en español o la traducción del navegador.
+
+Mientras lo ves, observa:
+
+- Cuál es la idea central que quiere que te lleves y en qué momento la dice.
+- Cómo construye la idea paso a paso, con conceptos que la audiencia ya conoce.
+- Qué recursos usa para que una charla breve se sienta completa.
+
+? ¿Qué hace Chris Anderson que tú podrías aplicar desde tu diagnóstico de hoy?
+
 ## Entrenamiento
 
 Este es tu **diagnóstico de punto de partida**. No prepares un discurso perfecto: buscamos tu forma natural de hablar hoy.
@@ -107,6 +119,18 @@ R: b · La mejora viene de ejercicios con intención y retroalimentación, no so
 
 ? Mi fortaleza de hoy fue…
 ? Mi siguiente mejora será…
+
+## Para profundizar
+
+**Fuentes citadas en esta clase**
+
+- Ericsson, K. A., Krampe, R. T. y Tesch-Römer, C. (1993). The role of deliberate practice in the acquisition of expert performance. *Psychological Review, 100*(3), 363–406.
+- Kruger, J. y Dunning, D. (1999). Unskilled and unaware of it: How difficulties in recognizing one's own incompetence lead to inflated self-assessments. *Journal of Personality and Social Psychology, 77*(6), 1121–1134.
+- Locke, E. A. y Latham, G. P. (2002). Building a practically useful theory of goal setting and task motivation: A 35-year odyssey. *American Psychologist, 57*(9), 705–717.
+
+**Para leer más**
+
+- Ericsson, A. y Pool, R. (2016). *Peak: Secrets from the new science of expertise*. Houghton Mifflin Harcourt. Sobre cómo se construye la maestría con práctica deliberada.
 
 ## Para la sesión en vivo
 

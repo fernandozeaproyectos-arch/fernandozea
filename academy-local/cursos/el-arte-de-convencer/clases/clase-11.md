@@ -66,6 +66,18 @@ En una junta de padres de familia, alguien interrumpe a la coordinadora: “¡Es
 
 Termina con **decisión** (opción B), **responsables** (dirección y dos representantes) y **seguimiento** (mensaje al grupo esa tarde).
 
+## Caso para analizar
+
+Mira o lee: [Rory Sutherland · “Life lessons from an ad man” (2009)](https://www.ted.com/talks/rory_sutherland_life_lessons_from_an_ad_man). Un publicista explica con humor cómo cambiar la percepción puede valer tanto como cambiar la realidad. Si está en inglés, activa los subtítulos en español o la traducción del navegador.
+
+Mientras lo ves, observa:
+
+- Qué ejemplos usa para mostrar que la percepción importa.
+- Cómo usa el humor para sostener ideas serias.
+- Qué límites éticos tendría aplicar estas ideas en tu trabajo.
+
+? ¿Qué cambio de percepción, honesto, podría mejorar una propuesta que tienes en puerta?
+
 ## Entrenamiento
 
 1. **Simulacro de reunión (10 min).** Con dos o tres personas, en persona o por videollamada, elige una decisión real y pequeña. Prepara propósito y agenda en una tarjeta. Dirige con cronómetro. Debe terminar con decisión, responsables y fecha. **Graba la reunión.**
@@ -103,6 +115,21 @@ R: b · Pausar, reconocer y contestar primero mantiene la credibilidad; el puent
 
 ? Mi fortaleza de hoy fue…
 ? Mi siguiente mejora será…
+
+## Para profundizar
+
+**Fuentes citadas en esta clase**
+
+- Cain, S. (2012). *Quiet: The power of introverts in a world that can't stop talking*. Crown.
+- Grant, A. M., Gino, F. y Hofmann, D. A. (2011). Reversing the extraverted leadership advantage: The role of employee proactivity. *Academy of Management Journal, 54*(3), 528–550.
+- Dennett, D. C. (2013). *Intuition pumps and other tools for thinking*. W. W. Norton.
+- Rogelberg, S. G. (2019). *The surprising science of meetings*. Oxford University Press.
+- Bailenson, J. N. (2021). Nonverbal overload: A theoretical argument for the causes of Zoom fatigue. *Technology, Mind, and Behavior, 2*(1).
+- Fiske, S. T., Cuddy, A. J. C. y Glick, P. (2007). Universal dimensions of social cognition: Warmth and competence. *Trends in Cognitive Sciences, 11*(2), 77–83.
+
+**Para leer más**
+
+- Grant, A. (2021). *Think again: The power of knowing what you don't know*. Viking. Cómo persuadir sin imponer y cambiar de opinión con inteligencia.
 
 ## Para la sesión en vivo
 

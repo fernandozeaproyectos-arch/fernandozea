@@ -69,6 +69,18 @@ En la presentación de un proyecto de reciclaje en un conjunto habitacional, una
 
 **Respuesta con el método:** (Pausa). “Entiendo la preocupación; nadie quiere pagar más por algo que no le beneficia. (Reconoce). El costo inicial es de 40 pesos por vivienda, una sola vez, y se cubre con la venta del material reciclado en unos seis meses. (Responde directo). Por eso propongo que el comité publique las cuentas cada mes, para que cualquier persona pueda verificarlo”. (Puentea a una acción concreta).
 
+## Caso para analizar
+
+Mira o lee: [Steve Jobs · “Respuesta a una pregunta crítica en la WWDC de 1997” (1997)](https://www.youtube.com/watch?v=oeqPrUmVz-o). Fragmento publicado por un usuario de YouTube: en una conferencia para desarrolladores, Jobs recibe una pregunta abiertamente crítica y responde en vivo. Si está en inglés, activa los subtítulos en español o la traducción del navegador.
+
+Mientras lo ves, observa:
+
+- Cuánto tiempo deja pasar antes de responder.
+- Si reconoce algo de la crítica antes de dar su punto de vista.
+- Cómo conecta la respuesta con su mensaje central.
+
+? ¿Qué pasos del método de cuatro pasos reconoces en esta respuesta y cuál falta?
+
 ## Entrenamiento
 
 1. **Las cinco preguntas temidas (10 min).** Para tu proyecto final, escribe las cinco preguntas que menos te gustaría recibir. Prepara una respuesta con los cuatro pasos para cada una.
@@ -113,6 +125,18 @@ R: b · Primero se escucha y se reconoce la preocupación; después se responde 
 
 ? Mi fortaleza de hoy fue…
 ? Mi siguiente mejora será…
+
+## Para profundizar
+
+**Fuentes citadas en esta clase**
+
+- Rogers, T. y Norton, M. I. (2011). The artful dodger: Answering the wrong question the right way. *Journal of Experimental Psychology: Applied, 17*(2), 139–147.
+- Bailenson, J. N. (2021). Nonverbal overload: A theoretical argument for the causes of Zoom fatigue. *Technology, Mind, and Behavior, 2*(1).
+- Hovland, C. I. y Weiss, W. (1951). The influence of source credibility on communication effectiveness. *Public Opinion Quarterly, 15*(4), 635–650.
+
+**Para leer más**
+
+- Gallo, C. (2014). *Talk like TED: The 9 public-speaking secrets of the world's top minds*. St. Martin's Press. Análisis de charlas exitosas y lo que puedes aplicar.
 
 ## Para la sesión en vivo
 

@@ -83,6 +83,18 @@ cierto. Respondes: “Hoy sí llegué tarde, lo reconozco. Prefiero que lo plati
 
 El mensaje verdadero: **regularte no es reprimirte; es elegir cuándo y cómo expresas lo que sientes.**
 
+## Caso para analizar
+
+Mira o lee: [Susan David · “The gift and power of emotional courage” (2017)](https://www.ted.com/talks/susan_david_the_gift_and_power_of_emotional_courage). Una psicóloga de Harvard explica por qué reprimir o forzar emociones positivas nos hace daño. Si está en inglés, activa los subtítulos en español o la traducción del navegador.
+
+Mientras lo ves, observa:
+
+- Qué dice sobre ponerle nombre preciso a lo que sientes.
+- Cómo usa una historia personal para abrir un tema difícil.
+- Qué alternativa propone a la positividad forzada.
+
+? ¿Qué emoción te cuesta nombrar con precisión y qué palabra más exacta usarías?
+
 ## Entrenamiento
 
 Total aproximado: 35 minutos.
@@ -134,6 +146,22 @@ R: b · Bushman (2002) encontró más enojo y agresividad tras desahogarse golpe
 
 ? Mi fortaleza de hoy fue…
 ? Mi siguiente mejora será…
+
+## Para profundizar
+
+**Fuentes citadas en esta clase**
+
+- Beck, A. T. (1976). *Cognitive therapy and the emotional disorders*. International Universities Press.
+- Ellis, A. (1962). *Reason and emotion in psychotherapy*. Lyle Stuart.
+- Gross, J. J. (1998). The emerging field of emotion regulation: An integrative review. *Review of General Psychology, 2*(3), 271–299.
+- Lieberman, M. D., Eisenberger, N. I., Crockett, M. J., Tom, S. M., Pfeifer, J. H. y Way, B. M. (2007). Putting feelings into words: Affect labeling disrupts amygdala activity in response to affective stimuli. *Psychological Science, 18*(5), 421–428.
+- Balban, M. Y., Neri, E., Kogon, M. M., Weed, L., Nouriani, B., Jo, B., Holl, G., Zeitzer, J. M., Spiegel, D. y Huberman, A. D. (2023). Brief structured respiration practices enhance mood and reduce physiological arousal. *Cell Reports Medicine, 4*(1), 100895.
+- Bushman, B. J. (2002). Does venting anger feed or extinguish the flame? Catharsis, rumination, distraction, anger, and aggressive responding. *Personality and Social Psychology Bulletin, 28*(6), 724–731.
+- Brooks, A. W. (2014). Get excited: Reappraising pre-performance anxiety as excitement. *Journal of Experimental Psychology: General, 143*(3), 1144–1158.
+
+**Para leer más**
+
+- David, S. (2016). *Emotional agility*. Avery. Cómo relacionarte con tus emociones sin dejar que te dirijan.
 
 ## Para la sesión en vivo
 

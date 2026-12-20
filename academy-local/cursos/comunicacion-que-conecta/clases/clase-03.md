@@ -54,6 +54,18 @@ Versión clara: “Necesito que la mochila y los tenis estén en tu cuarto antes
 
 En el trabajo pasa lo mismo. “Mándame lo del cliente” genera tres preguntas. “Mándame hoy antes de las cinco la propuesta actualizada para el cliente de Monterrey, en PDF” no genera ninguna.
 
+## Caso para analizar
+
+Mira o lee: [Kathryn Schulz · “On being wrong” (2011)](https://www.ted.com/talks/kathryn_schulz_on_being_wrong). Una periodista explica por qué nos sentimos seguros de tener razón justo antes de descubrir que no la teníamos. Si está en inglés, activa los subtítulos en español o la traducción del navegador.
+
+Mientras lo ves, observa:
+
+- Qué suposiciones describe que damos por hechos.
+- Cómo conecta el error con la forma en que tratamos a quien piensa distinto.
+- Qué tono usa para hablar de un tema incómodo.
+
+? ¿En qué conversación reciente subiste la escalera de inferencias demasiado rápido?
+
 ## Entrenamiento
 
 1. **Caza de mensajes vagos (10 min).** Revisa tus últimos mensajes de trabajo y personales. Copia cinco que contengan palabras como “pronto”, “cuando puedas”, “mejor”, “más”, “eso”, “lo de”. Subraya la palabra que genera ambigüedad.
@@ -101,6 +113,18 @@ R: c · Se dirige a una persona concreta y dice qué y para cuándo. Las otras d
 ? Mi fortaleza de hoy fue…
 
 ? Mi siguiente mejora será…
+
+## Para profundizar
+
+**Fuentes citadas en esta clase**
+
+- Camerer, C., Loewenstein, G. y Weber, M. (1989). The curse of knowledge in economic settings: An experimental analysis. *Journal of Political Economy, 97*(5), 1232–1254.
+- Argyris, C. (1990). *Overcoming organizational defenses: Facilitating organizational learning*. Allyn and Bacon.
+- Senge, P. M., Kleiner, A., Roberts, C., Ross, R. B. y Smith, B. J. (1994). *The fifth discipline fieldbook*. Currency Doubleday.
+
+**Para leer más**
+
+- Pinker, S. (2014). *The sense of style*. Viking. Incluye un capítulo clásico sobre la maldición del conocimiento.
 
 ## Para la sesión en vivo
 

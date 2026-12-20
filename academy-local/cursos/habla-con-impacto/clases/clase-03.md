@@ -51,6 +51,18 @@ Una persona prepara una charla para madres y padres de familia sobre el uso del 
 
 La segunda versión es menos dramática y mucho más creíble. Además, nadie puede desmentirla con una búsqueda de cinco minutos.
 
+## Caso para analizar
+
+Mira o lee: [Hans Rosling · “The best stats you've ever seen” (2006)](https://www.ted.com/talks/hans_rosling_the_best_stats_you_ve_ever_seen). Un médico y estadístico sueco desmonta ideas preconcebidas sobre el mundo usando datos animados. Si está en inglés, activa los subtítulos en español o la traducción del navegador.
+
+Mientras lo ves, observa:
+
+- Cómo empieza mostrando lo que el público cree antes de mostrar los datos.
+- Cómo convierte cifras en una historia que se entiende sin ser especialista.
+- Cómo cita de dónde vienen los datos.
+
+? ¿Qué idea preconcebida de tu tema podrías desmontar con un dato verificable?
+
 ## Entrenamiento
 
 1. **Mensaje central (10 min).** Elige una presentación real. Escribe la fórmula completa y redúcela a una frase de menos de 25 palabras.
@@ -96,6 +108,19 @@ R: a · Cuando dominamos un tema, olvidamos cómo se ve desde fuera y omitimos p
 
 ? Mi fortaleza de hoy fue…
 ? Mi siguiente mejora será…
+
+## Para profundizar
+
+**Fuentes citadas en esta clase**
+
+- Camerer, C., Loewenstein, G. y Weber, M. (1989). The curse of knowledge in economic settings: An experimental analysis. *Journal of Political Economy, 97*(5), 1232–1254.
+- Newton, L. (1990). *Overconfidence in the communication of intent: Heard and unheard melodies* [Tesis doctoral]. Stanford University.
+- Wineburg, S. y McGrew, S. (2019). Lateral reading and the nature of expertise: Reading less and learning more when evaluating digital information. *Teachers College Record, 121*(11).
+- Open Science Collaboration. (2015). Estimating the reproducibility of psychological science. *Science, 349*(6251), aac4716.
+
+**Para leer más**
+
+- Rosling, H., Rosling, O. y Rosling Rönnlund, A. (2018). *Factfulness*. Flatiron Books. Diez instintos que distorsionan nuestra visión del mundo y cómo corregirlos con datos.
 
 ## Para la sesión en vivo
 

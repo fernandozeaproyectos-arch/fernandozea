@@ -69,6 +69,18 @@ La segunda versión dice qué haces **para quién** y **con qué resultado**, mu
 devuelve la conversación. El mensaje verdadero: **una buena presentación no te vende; abre una
 conversación.**
 
+## Caso para analizar
+
+Mira o lee: [Monica Lewinsky · “The price of shame” (2015)](https://www.ted.com/talks/monica_lewinsky_the_price_of_shame). Una charla sobre reputación digital y humillación pública, contada por alguien que la vivió a escala mundial. Si está en inglés, activa los subtítulos en español o la traducción del navegador.
+
+Mientras lo ves, observa:
+
+- Cómo aborda con serenidad un tema doloroso y muy conocido.
+- Qué dice sobre cómo se construye y se destruye una reputación en línea.
+- Qué responsabilidad propone para quienes comentan y comparten.
+
+? ¿Qué rastro digital tuyo dice algo que no quisieras que te representara?
+
 ## Entrenamiento
 
 Total aproximado: 40 minutos, más la consulta a tres personas durante la semana.
@@ -121,6 +133,17 @@ R: b · Las relaciones se construyen con interés genuino, escucha y reciprocida
 
 ? Mi fortaleza de hoy fue…
 ? Mi siguiente mejora será…
+
+## Para profundizar
+
+**Fuentes citadas en esta clase**
+
+- Fiske, S. T., Cuddy, A. J. C. y Glick, P. (2007). Universal dimensions of social cognition: Warmth and competence. *Trends in Cognitive Sciences, 11*(2), 77–83.
+- Willis, J. y Todorov, A. (2006). First impressions: Making up your mind after a 100-ms exposure to a face. *Psychological Science, 17*(7), 592–598.
+
+**Para leer más**
+
+- Clark, D. (2015). *Stand out: How to find your breakthrough idea and build a following around it*. Portfolio. Cómo construir una reputación profesional con ideas propias.
 
 ## Para la sesión en vivo
 

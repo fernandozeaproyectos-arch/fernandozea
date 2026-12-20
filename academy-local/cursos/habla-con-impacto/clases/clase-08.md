@@ -60,6 +60,18 @@ Una persona explica a su equipo un cambio de procedimiento.
 
 **Con trabajo de voz:** “A partir del lunes cambia el registro. (Pausa). Ya no usaremos el formato anterior. (Pausa). Todo el equipo usará el nuevo, y hoy les muestro cómo en tres pasos”. Las pausas reemplazan las muletillas, el énfasis cae en “lunes” y “tres pasos”, y el mensaje es claro a la primera.
 
+## Caso para analizar
+
+Mira o lee: [Julian Treasure · “How to speak so that people want to listen” (2013)](https://www.ted.com/talks/julian_treasure_how_to_speak_so_that_people_want_to_listen). Un experto en sonido explica las herramientas de la voz y hace ejercicios con la audiencia. Si está en inglés, activa los subtítulos en español o la traducción del navegador.
+
+Mientras lo ves, observa:
+
+- Cómo demuestra con su propia voz cada herramienta que menciona.
+- Dónde usa pausas y cómo cambia el ritmo.
+- Cómo involucra a la audiencia en un ejercicio vocal.
+
+? ¿Qué herramienta de la voz vas a practicar esta semana y en qué situación?
+
 ## Entrenamiento
 
 1. **Calentamiento vocal (5 min).** Respiración 4-6, tres sirenas suaves de grave a agudo y articulación exagerada de “pa, ta, ka” durante un minuto.
@@ -106,6 +118,18 @@ R: b · Las pausas son parte normal de la planeación del habla; usarlas con int
 
 ? Mi fortaleza de hoy fue…
 ? Mi siguiente mejora será…
+
+## Para profundizar
+
+**Fuentes citadas en esta clase**
+
+- Clark, H. H. y Fox Tree, J. E. (2002). Using uh and um in spontaneous speaking. *Cognition, 84*(1), 73–111.
+- Goldman-Eisler, F. (1968). *Psycholinguistics: Experiments in spontaneous speech*. Academic Press.
+- Zaccaro, A., Piarulli, A., Laurino, M., Garbella, E., Menicucci, D., Neri, B. y Gemignani, A. (2018). How breath-control can change your life: A systematic review on psycho-physiological correlates of slow breathing. *Frontiers in Human Neuroscience, 12*, 353.
+
+**Para leer más**
+
+- Treasure, J. (2017). *How to be heard: Secrets for powerful speaking and listening*. Mango. Herramientas prácticas para la voz y la escucha.
 
 ## Para la sesión en vivo
 

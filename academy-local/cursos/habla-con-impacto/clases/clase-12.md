@@ -68,6 +68,18 @@ En el fragmento de tres minutos analizado por el Coach Interactivo, habla a 145 
 
 Su plan de por vida: “Si es lunes a las 8:00, entonces grabaré una toma de dos minutos en el Laboratorio de Oratoria desde mi escritorio”. Meta a tres meses: mantener menos de dos muletillas por minuto en juntas reales.
 
+## Caso para analizar
+
+Mira o lee: [Malala Yousafzai · “Conferencia del Premio Nobel de la Paz” (2014)](https://www.nobelprize.org/prizes/peace/2014/yousafzai/lecture/). Un discurso completo que integra historia personal, datos, propósito y una llamada a la acción. Si está en inglés, activa los subtítulos en español o la traducción del navegador.
+
+Mientras lo ves, observa:
+
+- Cómo abre y cómo se presenta ante una audiencia mundial.
+- Cómo alterna historia personal y argumentos.
+- Cuál es la acción concreta que pide al final.
+
+? ¿Qué elemento de este discurso integrarías en tu proyecto final?
+
 ## Entrenamiento
 
 1. **Prepara tu proyecto final (40 min).** Escribe el guion con la lista de verificación de la clase y redúcelo a un mapa de palabras clave.
@@ -112,6 +124,18 @@ R: b · Comparar en las mismas condiciones y con los mismos indicadores permite 
 
 ? Mi fortaleza de hoy fue…
 ? Mi siguiente mejora será…
+
+## Para profundizar
+
+**Fuentes citadas en esta clase**
+
+- Ericsson, K. A., Krampe, R. T. y Tesch-Römer, C. (1993). The role of deliberate practice in the acquisition of expert performance. *Psychological Review, 100*(3), 363–406.
+- Cepeda, N. J., Pashler, H., Vul, E., Wixted, J. T. y Rohrer, D. (2006). Distributed practice in verbal recall tasks: A review and quantitative synthesis. *Psychological Bulletin, 132*(3), 354–380.
+- Gollwitzer, P. M. (1999). Implementation intentions: Strong effects of simple plans. *American Psychologist, 54*(7), 493–503.
+
+**Para leer más**
+
+- Clear, J. (2018). *Atomic habits*. Avery. Cómo convertir una práctica pequeña en un hábito que dure.
 
 ## Para la sesión en vivo
 

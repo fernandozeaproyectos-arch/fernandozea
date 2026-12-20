@@ -49,6 +49,18 @@ La propuesta aparece al final y es vaga. La jefa tiene que leer todo para entend
 
 El dato de la red lenta se eliminó: es cierto, pero no sostiene la propuesta tanto como los otros y llevaba el mensaje a cuatro razones dispersas.
 
+## Caso para analizar
+
+Mira o lee: [Bill Gates · “The next outbreak? We're not ready” (2015)](https://www.ted.com/talks/bill_gates_the_next_outbreak_we_re_not_ready). Una charla de 2015 que advertía sobre una pandemia y proponía soluciones concretas. Si está en inglés, activa los subtítulos en español o la traducción del navegador.
+
+Mientras lo ves, observa:
+
+- Cómo plantea el problema en el primer minuto.
+- Cómo ordena el mensaje: problema, causa y propuesta.
+- Qué apoyos visuales usa y para qué.
+
+? ¿Cómo ordenarías tu propuesta principal en problema, causa y solución en dos minutos?
+
 ## Entrenamiento
 
 1. **Elige un mensaje real desordenado (5 min).** Un correo largo que hayas enviado, una propuesta que no funcionó o lo que dijiste en tu diagnóstico de la clase 1.
@@ -96,6 +108,19 @@ R: a · Al hablar, la audiencia no puede volver atrás. Las señales de ruta le 
 
 ? Mi fortaleza de hoy fue…
 ? Mi siguiente mejora será…
+
+## Para profundizar
+
+**Fuentes citadas en esta clase**
+
+- Bransford, J. D. y Johnson, M. K. (1972). Contextual prerequisites for understanding: Some investigations of comprehension and recall. *Journal of Verbal Learning and Verbal Behavior, 11*(6), 717–726.
+- Miller, G. A. (1956). The magical number seven, plus or minus two: Some limits on our capacity for processing information. *Psychological Review, 63*(2), 81–97.
+- Cowan, N. (2001). The magical number 4 in short-term memory: A reconsideration of mental storage capacity. *Behavioral and Brain Sciences, 24*(1), 87–114.
+- Minto, B. (1987). *The pyramid principle: Logic in writing and thinking*. Minto International.
+
+**Para leer más**
+
+- Knaflic, C. N. (2015). *Storytelling with data*. Wiley. Cómo ordenar y mostrar datos para que la audiencia entienda y decida.
 
 ## Para la sesión en vivo
 

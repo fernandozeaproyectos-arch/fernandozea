@@ -51,6 +51,18 @@ Un mensaje en redes dice: “Mientras las familias trabajadoras pagan cada peso,
 
 **Reescritura neutral:** “Según el informe de auditoría de este año, algunos gastos del gobierno local no estaban justificados. El candidato propone publicar todos los contratos en línea. Puedes revisar su propuesta y compararla con la de otros”. Ahora hay algo que verificar y una decisión que puedes tomar tú.
 
+## Caso para analizar
+
+Mira o lee: [Julia Galef · “Why you think you're right — even if you're wrong” (2016)](https://www.ted.com/talks/julia_galef_why_you_think_you_re_right_even_if_you_re_wrong). Una divulgadora explica la diferencia entre defender lo que crees y buscar lo que es cierto. Si está en inglés, activa los subtítulos en español o la traducción del navegador.
+
+Mientras lo ves, observa:
+
+- Qué diferencia hace entre la mentalidad de soldado y la de explorador.
+- Qué ejemplos usa para mostrar cómo nos engañamos.
+- Qué preguntas propone para revisar nuestras creencias.
+
+? ¿Qué creencia tuya merece una revisión con mentalidad de explorador?
+
 ## Entrenamiento
 
 1. **Elige un mensaje real (5 min).** Un anuncio, un discurso político, una publicación viral o un correo de ventas. Que sea de una fuente pública y actual.
@@ -98,6 +110,17 @@ R: b · Una falacia invalida el razonamiento, no necesariamente la conclusión. 
 
 ? Mi fortaleza de hoy fue…
 ? Mi siguiente mejora será…
+
+## Para profundizar
+
+**Fuentes citadas en esta clase**
+
+- Kahneman, D. (2011). *Thinking, fast and slow*. Farrar, Straus and Giroux.
+- Tversky, A. y Kahneman, D. (1981). The framing of decisions and the psychology of choice. *Science, 211*(4481), 453–458.
+
+**Para leer más**
+
+- Galef, J. (2021). *The scout mindset*. Portfolio. Por qué buscar la verdad es más útil que defender lo que ya crees.
 
 ## Para la sesión en vivo
 

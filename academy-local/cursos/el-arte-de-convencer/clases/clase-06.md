@@ -47,6 +47,18 @@ Una persona quiere convencer a su comunidad de crear un banco de tiempo vecinal:
 
 **Llamada a la acción:** “Les propongo una reunión de 30 minutos el próximo sábado para registrar lo que cada quien puede ofrecer. Si somos al menos quince, empezamos el mes que entra”.
 
+## Caso para analizar
+
+Mira o lee: [Bryan Stevenson · “We need to talk about an injustice” (2012)](https://www.ted.com/talks/bryan_stevenson_we_need_to_talk_about_an_injustice). Un abogado de derechos civiles combina historias personales con datos para hablar de justicia. Si está en inglés, activa los subtítulos en español o la traducción del navegador.
+
+Mientras lo ves, observa:
+
+- Cómo una historia familiar abre un tema complejo.
+- En qué momento introduce las cifras y qué efecto tienen.
+- Cómo pide a la audiencia que se involucre.
+
+? ¿Qué historia y qué dato combinarías para sostener tu propuesta?
+
 ## Entrenamiento
 
 Este es tu **reto integrador**: reúne audiencia, pirámide, argumento, revisión crítica e historia.
@@ -98,6 +110,18 @@ R: b · Demasiados números pueden enfriar el efecto de la historia; ninguno dej
 
 ? Mi fortaleza de hoy fue…
 ? Mi siguiente mejora será…
+
+## Para profundizar
+
+**Fuentes citadas en esta clase**
+
+- Green, M. C. y Brock, T. C. (2000). The role of transportation in the persuasiveness of public narratives. *Journal of Personality and Social Psychology, 79*(5), 701–721.
+- Small, D. A., Loewenstein, G. y Slovic, P. (2007). Sympathy and callousness: The impact of deliberative thought on donations to identifiable and statistical victims. *Organizational Behavior and Human Decision Processes, 102*(2), 143–153.
+- Tversky, A. y Kahneman, D. (1973). Availability: A heuristic for judging frequency and probability. *Cognitive Psychology, 5*(2), 207–232.
+
+**Para leer más**
+
+- Gottschall, J. (2012). *The storytelling animal: How stories make us human*. Houghton Mifflin Harcourt. Por qué las historias nos mueven.
 
 ## Para la sesión en vivo
 

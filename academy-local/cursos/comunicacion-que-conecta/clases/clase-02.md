@@ -48,6 +48,18 @@ Una guía práctica para elegir canal:
 - **Llama o habla en persona** cuando hay emociones, desacuerdo, una mala noticia o el tema ya generó dos o tres mensajes de ida y vuelta sin resolverse.
 - **Combina** cuando conviene: habla primero y luego confirma por escrito los acuerdos.
 
+## Caso para analizar
+
+Mira o lee: [Sherry Turkle · “Connected, but alone?” (2012)](https://www.ted.com/talks/sherry_turkle_connected_but_alone). Una investigadora del MIT analiza cómo la tecnología cambia la forma en que conversamos. Si está en inglés, activa los subtítulos en español o la traducción del navegador.
+
+Mientras lo ves, observa:
+
+- Qué diferencia hace entre conectarse y conversar.
+- Qué ejemplos usa para mostrar lo que se pierde en los mensajes.
+- Qué propone sin rechazar la tecnología.
+
+? ¿Qué conversación de tu semana deberías tener por un canal más rico?
+
 ## Entrenamiento
 
 1. **Auditoría de una semana (10 min diarios durante 7 días).** Cada noche anota tres conversaciones relevantes del día. Para cada una registra: con quién, por qué canal, qué querías lograr, qué ruido apareció y qué efecto tuvo. Usa las cinco preguntas de Lasswell.
@@ -95,6 +107,20 @@ R: b · Cada persona interpreta desde su experiencia. Quien comunica es responsa
 ? Mi fortaleza de hoy fue…
 
 ? Mi siguiente mejora será…
+
+## Para profundizar
+
+**Fuentes citadas en esta clase**
+
+- Mark, G., Gudith, D. y Klocke, U. (2008). The cost of interrupted work: More speed and stress. En *Proceedings of the SIGCHI Conference on Human Factors in Computing Systems* (pp. 107–110). ACM.
+- Lasswell, H. D. (1948). The structure and function of communication in society. En L. Bryson (Ed.), *The communication of ideas* (pp. 37–51). Harper.
+- Shannon, C. E. y Weaver, W. (1949). *The mathematical theory of communication*. University of Illinois Press.
+- Schramm, W. (1954). How communication works. En W. Schramm (Ed.), *The process and effects of mass communication* (pp. 3–26). University of Illinois Press.
+- Daft, R. L. y Lengel, R. H. (1986). Organizational information requirements, media richness and structural design. *Management Science, 32*(5), 554–571.
+
+**Para leer más**
+
+- Turkle, S. (2015). *Reclaiming conversation: The power of talk in a digital age*. Penguin Press. Qué perdemos cuando la pantalla sustituye a la conversación.
 
 ## Para la sesión en vivo
 

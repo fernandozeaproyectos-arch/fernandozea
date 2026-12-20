@@ -79,6 +79,18 @@ La segunda versión no es más blanda: es más exigente, porque es imposible no 
 El mensaje verdadero: **ser claro es una forma de respeto; ser vago es dejar a la otra persona
 adivinando.**
 
+## Caso para analizar
+
+Mira o lee: [Julia Dhar · “How to disagree productively and find common ground” (2018)](https://www.ted.com/talks/julia_dhar_how_to_disagree_productively_and_find_common_ground). Una campeona mundial de debate explica cómo discrepar sin convertir la conversación en una pelea. Si está en inglés, activa los subtítulos en español o la traducción del navegador.
+
+Mientras lo ves, observa:
+
+- Por qué propone empezar por lo que comparten.
+- Cómo separa las ideas de la identidad de las personas.
+- Qué hábito propone para equipos y familias.
+
+? ¿Qué terreno común compartes con la persona con la que necesitas tener una conversación difícil?
+
 ## Entrenamiento
 
 Total aproximado: 40 minutos.
@@ -132,6 +144,18 @@ R: b · Stone y Heen (2014) sugieren entender antes de evaluar: pedir ejemplos c
 
 ? Mi fortaleza de hoy fue…
 ? Mi siguiente mejora será…
+
+## Para profundizar
+
+**Fuentes citadas en esta clase**
+
+- Kluger, A. N. y DeNisi, A. (1996). The effects of feedback interventions on performance: A historical review, a meta-analysis, and a preliminary feedback intervention theory. *Psychological Bulletin, 119*(2), 254–284.
+- Stone, D., Patton, B. y Heen, S. (1999). *Difficult conversations: How to discuss what matters most*. Viking.
+- Stone, D. y Heen, S. (2014). *Thanks for the feedback: The science and art of receiving feedback well*. Viking.
+
+**Para leer más**
+
+- Fisher, R., Ury, W. y Patton, B. (2011). *Getting to yes: Negotiating agreement without giving in* (3.ª ed.). Penguin. El método de negociación de Harvard.
 
 ## Para la sesión en vivo
 

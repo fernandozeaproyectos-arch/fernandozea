@@ -218,17 +218,37 @@ export function courseSlides(
     );
   function flushReading() {
     if (!reading.length) return;
-    slides.push({ blocks: reading });
+    // A short remainder (the last step of an exercise) joins the reading slide before it.
+    const previous = slides.at(-1);
+    if (
+      previous &&
+      !previous.field &&
+      !previous.quiz &&
+      length(reading) < 260 &&
+      length(previous.blocks) + length(reading) <= slideBudget * 1.3 &&
+      !reading.some((index) => unit.blocks[index].kind === "heading")
+    )
+      previous.blocks.push(...reading);
+    else slides.push({ blocks: reading });
     reading = [];
   }
-  /** Reading short enough to introduce the next activity instead of filling a slide alone. */
+  /**
+   * Titles right before an activity travel with it; so does a lone short instruction. Other
+   * reading (the last step of an exercise, a list) stays on its own slide.
+   */
   function takeLead() {
-    if (!reading.length || reading.length > 2 || length(reading) > leadBudget) {
-      flushReading();
-      return [];
+    const isTitle = (index: number) =>
+      unit.blocks[index].kind === "heading" || isSubheading(unit.blocks[index].text);
+    if (reading.length === 1 && length(reading) <= leadBudget) {
+      const lead = reading;
+      reading = [];
+      return lead;
     }
-    const lead = reading;
-    reading = [];
+    let split = reading.length;
+    while (split > 0 && isTitle(reading[split - 1])) split--;
+    const lead = reading.slice(split);
+    reading = reading.slice(0, split);
+    flushReading();
     return lead;
   }
 

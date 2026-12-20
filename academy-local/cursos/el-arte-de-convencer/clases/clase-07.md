@@ -67,6 +67,18 @@ Una gerente de proyectos quiere demostrar el mensaje “preguntar antes de supon
 
 **Versión vertical:** abre con “Tres semanas de trabajo para una sola cifra” y termina con “¿Qué pregunta te habría ahorrado a ti tres semanas?”.
 
+## Caso para analizar
+
+Mira o lee: [Andrew Stanton · “The clues to a great story” (2012)](https://www.ted.com/talks/andrew_stanton_the_clues_to_a_great_story). El guionista y director de películas de animación comparte lo que aprendió sobre contar historias. Si está en inglés, activa los subtítulos en español o la traducción del navegador.
+
+Mientras lo ves, observa:
+
+- Cómo engancha desde la primera frase.
+- Qué dice sobre hacer que la audiencia quiera saber qué pasa después.
+- Qué recomienda sobre el deseo y el conflicto de los personajes.
+
+? ¿Qué historia de tu banco abrirías como lo hace Andrew Stanton?
+
 ## Entrenamiento
 
 1. **Inventario (10 min).** Dos recuerdos por cada fuente, sin filtrar.
@@ -107,6 +119,18 @@ R: c · La historia debe pasar la prueba de la luz de la clase 1: contarla de fo
 
 ? Mi fortaleza de hoy fue…
 ? Mi siguiente mejora será…
+
+## Para profundizar
+
+**Fuentes citadas en esta clase**
+
+- Ebbinghaus, H. (1885). *Über das Gedächtnis*. Duncker & Humblot.
+- Green, M. C. y Brock, T. C. (2000). The role of transportation in the persuasiveness of public narratives. *Journal of Personality and Social Psychology, 79*(5), 701–721.
+- Gollwitzer, P. M. (1999). Implementation intentions: Strong effects of simple plans. *American Psychologist, 54*(7), 493–503.
+
+**Para leer más**
+
+- Dicks, M. (2018). *Storyworthy*. New World Library. Un método práctico para encontrar y contar historias propias.
 
 ## Para la sesión en vivo
 

@@ -36,6 +36,18 @@ Tres principios para usar el lenguaje no verbal con criterio:
 
 En una entrevista de trabajo, una persona dice “me encanta trabajar en equipo” con voz plana, sin mirar a quien entrevista y jugando con la pluma. No está mintiendo; está nerviosa. Pero quien entrevista percibe desinterés. La palabra decía una cosa y todo lo demás, otra. Cuando la persona vuelve a decirlo pensando en un proyecto concreto que disfrutó, la voz se anima sola, la mirada sube y las manos acompañan. No aprendió un gesto: conectó con lo que estaba diciendo.
 
+## Caso para analizar
+
+Mira o lee: [Lisa Feldman Barrett · “You aren't at the mercy of your emotions — your brain creates them” (2017)](https://www.ted.com/talks/lisa_feldman_barrett_you_aren_t_at_the_mercy_of_your_emotions_your_brain_creates_them). Una neurocientífica cuestiona la idea de que las emociones se leen en la cara como un código universal. Si está en inglés, activa los subtítulos en español o la traducción del navegador.
+
+Mientras lo ves, observa:
+
+- Qué ejemplos usa para mostrar que el contexto cambia lo que vemos en un rostro.
+- Cómo presenta una idea que contradice lo que mucha gente cree.
+- Qué implicaciones tiene para leer el lenguaje corporal de otros.
+
+? ¿Qué conclusión sobre otra persona basada en su cuerpo o su cara deberías volver a verificar?
+
 ## Entrenamiento
 
 1. **Tu grabación en silencio (5 min).** Vuelve a ver tu diagnóstico de la clase 1 sin sonido. Anota: ¿hacia dónde miras? ¿Qué hacen tus manos? ¿Tu rostro acompaña los momentos importantes? ¿Hay algún gesto que se repite sin función?
@@ -83,6 +95,18 @@ R: b · Hall (1966) mostró que las distancias de conversación varían entre cu
 ? Mi fortaleza de hoy fue…
 
 ? Mi siguiente mejora será…
+
+## Para profundizar
+
+**Fuentes citadas en esta clase**
+
+- Bond, C. F. y DePaulo, B. M. (2006). Accuracy of deception judgments. *Personality and Social Psychology Review, 10*(3), 214–234.
+- Ekman, P. y Friesen, W. V. (1971). Constants across cultures in the face and emotion. *Journal of Personality and Social Psychology, 17*(2), 124–129.
+- Hall, E. T. (1966). *The hidden dimension*. Doubleday.
+
+**Para leer más**
+
+- Barrett, L. F. (2017). *How emotions are made: The secret life of the brain*. Houghton Mifflin Harcourt. Por qué las expresiones no se leen como un código universal.
 
 ## Para la sesión en vivo
 

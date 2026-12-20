@@ -59,6 +59,18 @@ Una persona debe presentar a su equipo un nuevo sistema de registro de horas.
 
 En la segunda versión, la audiencia sabe en 20 segundos por qué escuchar y qué viene después.
 
+## Caso para analizar
+
+Mira o lee: [Ken Robinson · “Do schools kill creativity?” (2006)](https://www.ted.com/talks/sir_ken_robinson_do_schools_kill_creativity). Una de las charlas más vistas de TED: un educador británico cuestiona cómo la escuela trata la creatividad. Si está en inglés, activa los subtítulos en español o la traducción del navegador.
+
+Mientras lo ves, observa:
+
+- Qué hace en los primeros 60 segundos para ganarse a la audiencia.
+- Cómo usa el humor sin perder la idea principal.
+- Cómo ordena el recorrido para que no te pierdas.
+
+? ¿Qué técnica de apertura de Ken Robinson adaptarías a tu estilo y a tu tema?
+
 ## Entrenamiento
 
 1. **Cinco aperturas (15 min con cronómetro).** Elige un tema real. Escribe una apertura con cada uno de los cinco recursos. Dila en voz alta en menos de 30 segundos cada una.
@@ -103,6 +115,19 @@ R: b · El mapa ayuda a la audiencia a seguir tu recorrido sin esfuerzo.
 
 ? Mi fortaleza de hoy fue…
 ? Mi siguiente mejora será…
+
+## Para profundizar
+
+**Fuentes citadas en esta clase**
+
+- Ambady, N. y Rosenthal, R. (1993). Half a minute: Predicting teacher evaluations from thin slices of nonverbal behavior and physical attractiveness. *Journal of Personality and Social Psychology, 64*(3), 431–441.
+- Cowan, N. (2001). The magical number 4 in short-term memory: A reconsideration of mental storage capacity. *Behavioral and Brain Sciences, 24*(1), 87–114.
+- Minto, B. (1987). *The pyramid principle: Logic in writing and thinking*. Minto International.
+- Murdock, B. B. (1962). The serial position effect of free recall. *Journal of Experimental Psychology, 64*(5), 482–488.
+
+**Para leer más**
+
+- Anderson, C. (2016). *TED Talks: The official TED guide to public speaking*. Houghton Mifflin Harcourt. La guía del curador de TED para construir una charla memorable.
 
 ## Para la sesión en vivo
 

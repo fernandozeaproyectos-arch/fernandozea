@@ -46,6 +46,18 @@ Una persona quiere convencer a la dirección de su escuela de crear un taller de
 
 El mensaje cambia: “Propongo un taller de debate de un semestre, en el horario de actividades que ya existe, coordinado por mí sin costo adicional. Ayuda a practicar argumentación oral y escrita, que la escuela ya evalúa. Al final, los estudiantes presentan un debate abierto a las familias, lo que también muestra el trabajo de la escuela”. Cada frase responde a una preocupación real de quien decide.
 
+## Caso para analizar
+
+Mira o lee: [Nancy Duarte · “The secret structure of great talks” (2011)](https://www.ted.com/talks/nancy_duarte_the_secret_structure_of_great_talks). Una especialista en presentaciones muestra el patrón que comparten los discursos que mueven a las audiencias. Si está en inglés, activa los subtítulos en español o la traducción del navegador.
+
+Mientras lo ves, observa:
+
+- Por qué dice que la audiencia es la protagonista y no quien habla.
+- Cómo alterna entre lo que es y lo que podría ser.
+- Qué ejemplos históricos analiza.
+
+? ¿Qué es lo que es y lo que podría ser para la audiencia que quieres convencer?
+
 ## Entrenamiento
 
 1. **Elige tu objetivo (3 min).** Usa el que definiste en la clase 1 o uno nuevo y real: “Quiero convencer a ___ de ___”.
@@ -91,6 +103,17 @@ R: b · Cuestionar tu propia idea es parte del método. Ocultar el costo no pasa
 
 ? Mi fortaleza de hoy fue…
 ? Mi siguiente mejora será…
+
+## Para profundizar
+
+**Fuentes citadas en esta clase**
+
+- Petty, R. E. y Cacioppo, J. T. (1986). *Communication and persuasion: Central and peripheral routes to attitude change*. Springer.
+- Petty, R. E., Cacioppo, J. T. y Goldman, R. (1981). Personal involvement as a determinant of argument-based persuasion. *Journal of Personality and Social Psychology, 41*(5), 847–855.
+
+**Para leer más**
+
+- Heath, C. y Heath, D. (2007). *Made to stick: Why some ideas survive and others die*. Random House. Seis principios para que una idea se entienda y se recuerde.
 
 ## Para la sesión en vivo
 

@@ -62,6 +62,18 @@ La meta **no es fingir certeza**. Es ser preciso: di con firmeza lo que sabes y 
 
 Cambió el ritmo, apareció una imagen concreta y la petición es observable. Desaparecieron los atenuantes que diluían el mensaje.
 
+## Caso para analizar
+
+Mira o lee: [Martin Luther King Jr. · “I Have a Dream (transcripción completa)” (1963)](https://www.npr.org/2010/01/18/122701268/i-have-a-dream-speech-in-its-entirety). Uno de los discursos más estudiados de la historia por su lenguaje: repetición, metáforas e imágenes. Si está en inglés, activa los subtítulos en español o la traducción del navegador.
+
+Mientras lo ves, observa:
+
+- Dónde usa la repetición al inicio de frases (anáfora) y qué efecto tiene.
+- Qué metáforas usa para hablar de ideas abstractas.
+- Cómo construye imágenes que la audiencia puede visualizar.
+
+? ¿Qué recurso de lenguaje de este discurso usarías en tu próxima propuesta?
+
 ## Entrenamiento
 
 1. **Reescritura (15 min).** Toma un párrafo plano tuyo (un correo, un informe, una presentación). Reescríbelo usando tres figuras distintas. Cambia al menos dos palabras abstractas por imágenes concretas.
@@ -100,6 +112,19 @@ R: c · Es precisa: afirma con firmeza lo que se sabe, sin absolutos falsos ni a
 
 ? Mi fortaleza de hoy fue…
 ? Mi siguiente mejora será…
+
+## Para profundizar
+
+**Fuentes citadas en esta clase**
+
+- Erickson, B., Lind, E. A., Johnson, B. C. y O'Barr, W. M. (1978). Speech style and impression formation in a court setting: The effects of “powerful” and “powerless” speech. *Journal of Experimental Social Psychology, 14*(3), 266–279.
+- Langer, E., Blank, A. y Chanowitz, B. (1978). The mindlessness of ostensibly thoughtful action: The role of “placebic” information in interpersonal interaction. *Journal of Personality and Social Psychology, 36*(6), 635–642.
+- McGlone, M. S. y Tofighbakhsh, J. (2000). Birds of a feather flock conjointly (?): Rhyme as reason in aphorisms. *Psychological Science, 11*(5), 424–428.
+- Paivio, A. (1971). *Imagery and verbal processes*. Holt, Rinehart and Winston.
+
+**Para leer más**
+
+- Leith, S. (2012). *You talkin' to me? Rhetoric from Aristotle to Obama*. Profile Books. Historia y herramientas de la retórica.
 
 ## Para la sesión en vivo
 
