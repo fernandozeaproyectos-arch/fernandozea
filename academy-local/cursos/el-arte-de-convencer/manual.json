@@ -63,7 +63,7 @@
     },
     {
      "kind": "paragraph",
-     "text": "Para distinguirlas usarás una pregunta sencilla, la prueba de la luz: ¿te sentirías cómodo si tu audiencia supiera exactamente lo que hiciste y por qué lo hiciste? Si la respuesta es sí, estás persuadiendo. Si necesitas que no se enteren de que elegiste solo los datos favorables, o de que inventaste una fecha límite, estás manipulando. La prueba funciona en las dos direcciones: también te sirve para revisar lo que otros hacen contigo."
+     "text": "Para distinguirlas usarás una pregunta sencilla, la prueba de la luz: ¿te sentirías en paz si tu audiencia supiera exactamente lo que hiciste y por qué lo hiciste? Si la respuesta es sí, estás persuadiendo. Si necesitas que no se enteren de que elegiste solo los datos favorables, o de que inventaste una fecha límite, estás manipulando. La prueba funciona en las dos direcciones: también te sirve para revisar lo que otros hacen contigo."
     },
     {
      "kind": "paragraph",
@@ -103,7 +103,7 @@
     },
     {
      "kind": "paragraph",
-     "text": "Mito: “persuadir es lo mismo que manipular”. Muchas personas evitan convencer porque sienten que es “vender humo”. La diferencia no está en querer influir, sino en los medios. Explicar con claridad, mostrar evidencia y nombrar los riesgos es un servicio a quien decide. Callar una buena idea por miedo a parecer manipulador también tiene un costo."
+     "text": "Mito: “persuadir es lo mismo que manipular”. Muchas personas evitan convencer porque sienten que es “vender humo”. La diferencia no está en querer influir, sino en los medios. Explicar con claridad, mostrar evidencia y nombrar los riesgos es un servicio a quien decide. Callar una buena idea por miedo a parecer manipulación también tiene un costo."
     },
     {
      "kind": "heading",
@@ -428,7 +428,7 @@
     },
     {
      "kind": "paragraph",
-     "text": "• Petty y Cacioppo (1986), Modelo de Probabilidad de Elaboración: las personas procesan un mensaje por dos rutas. En la ruta central analizan con cuidado los argumentos; ocurre cuando el tema les afecta directamente y tienen tiempo y capacidad para pensarlo. En la ruta periférica se guían por señales rápidas: quién lo dice, cuántos están de acuerdo, qué tan seguro suena el orador. Las actitudes formadas por la ruta central tienden a durar más y a resistir mejor los contraargumentos."
+     "text": "• Petty y Cacioppo (1986), Modelo de Probabilidad de Elaboración: las personas procesan un mensaje por dos rutas. En la ruta central analizan con cuidado los argumentos; ocurre cuando el tema les afecta directamente y tienen tiempo y capacidad para pensarlo. En la ruta periférica se guían por señales rápidas: quién lo dice, cuántos están de acuerdo, cuánta seguridad proyecta quien habla. Las actitudes formadas por la ruta central tienden a durar más y a resistir mejor los contraargumentos."
     },
     {
      "kind": "paragraph",
@@ -3020,7 +3020,7 @@
     },
     {
      "kind": "paragraph",
-     "text": "• Justificarte antes de hablar: “No soy experto, pero…”, “Perdón que les quite tiempo…”."
+     "text": "• Justificarte antes de hablar: “No sé mucho del tema, pero…”, “Perdón que les quite tiempo…”."
     },
     {
      "kind": "paragraph",
@@ -3927,6 +3927,915 @@
      ],
      "answer": "b",
      "explanation": "La práctica espaciada y deliberada produce mejor retención y mejora que concentrarla en un solo bloque."
+    }
+   ]
+  }
+ ],
+ "introduction": [
+  {
+   "id": "intro-1",
+   "kind": "introduction",
+   "title": "Método Fernando Zea",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Manual del curso · Cuaderno de trabajo · Pensar. Cuestionar. Comunicar."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El Arte de Convencer · Programa de persuasión ética, argumentación y storytelling."
+    },
+    {
+     "kind": "paragraph",
+     "text": "12 clases | Zoom 60 min o presencial 75 min | Práctica continua en el campus"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Academia de Oratoria Fernando Zea • fernandozea.com • @fernandoszea"
+    }
+   ]
+  },
+  {
+   "id": "intro-2",
+   "kind": "introduction",
+   "title": "Mi perfil como participante",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Ficha personal · Completa los campos antes de la primera clase"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Nombre y apellidos"
+    },
+    {
+     "kind": "paragraph",
+     "text": "¿Cómo te gusta que te llamen?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Edad (años)"
+    },
+    {
+     "kind": "paragraph",
+     "text": "¿A quién necesitas convencer y de qué (clientes, equipo, dirección, comunidad)?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "¿Qué estudias o cuál es tu último grado de estudios?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "¿A qué te dedicas actualmente?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "¿Qué te gustaría lograr al terminar este curso?"
+    },
+    {
+     "kind": "heading",
+     "text": "Experiencia previa"
+    },
+    {
+     "kind": "paragraph",
+     "text": "¿Has tenido que presentar propuestas, vender una idea o debatir?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Sí No"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Si respondiste sí, ¿en qué situaciones y qué resultado obtuviste?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "¿Has tomado clases de oratoria o comunicación?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Sí No"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Si respondiste sí, ¿qué aprendiste o qué te gustaría reforzar?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Tus respuestas ayudan a adaptar los ejercicios; evita compartir datos que no desees proporcionar."
+    }
+   ]
+  },
+  {
+   "id": "intro-3",
+   "kind": "introduction",
+   "title": "Mi punto de partida",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Autoevaluación · No hay respuestas correctas o incorrectas"
+    },
+    {
+     "kind": "paragraph",
+     "text": "1. ¿Cómo calificas hoy tu capacidad para convencer con argumentos?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "1 2 3 4 5 6 7 8 9 10"
+    },
+    {
+     "kind": "paragraph",
+     "text": "1 = necesito mejorar mucho    10 = lo hago con mucha facilidad"
+    },
+    {
+     "kind": "paragraph",
+     "text": "2. ¿Qué tanta facilidad tienes para detectar un argumento engañoso?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "1 2 3 4 5 6 7 8 9 10"
+    },
+    {
+     "kind": "paragraph",
+     "text": "1 = muy poca facilidad    10 = muchísima facilidad"
+    },
+    {
+     "kind": "paragraph",
+     "text": "3. ¿Qué te gustaría mejorar primero?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "4. ¿Qué consideras tu mayor fortaleza al comunicar?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Volveremos a responder las preguntas 1 y 2 al terminar las 12 clases."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La autopercepción no sustituye la evaluación práctica de tu instructor ni los reportes del Coach Interactivo: úsala para comparar contigo, no para juzgarte."
+    },
+    {
+     "kind": "heading",
+     "text": "Comparación al finalizar el curso"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Mi capacidad para convencer con argumentos al terminar:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "1 2 3 4 5 6 7 8 9 10"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Mi facilidad para detectar argumentos engañosos al terminar:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "1 2 3 4 5 6 7 8 9 10"
+    }
+   ]
+  },
+  {
+   "id": "intro-4",
+   "kind": "introduction",
+   "title": "Mis muletillas: observar y mejorar",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Registro inicial y seguimiento · Clases 1, 6 y 12"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Una muletilla es una palabra, un sonido, una expresión o un movimiento que repetimos por hábito y que, cuando no aporta al mensaje o distrae, resta claridad a lo que decimos."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Verbales o vocales: «eh», «este», «o sea», «pues», «¿no?», «bueno». Físicas o gestuales: tocarse el cabello o la cara, balancearse, ajustar la ropa, jugar con una pluma o con el teléfono sin propósito comunicativo."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Un gesto aislado no prueba nerviosismo. Observa la frecuencia y el contexto. El objetivo es comunicar con naturalidad, no quedarse sin moverse. El Coach Interactivo cuenta tus muletillas verbales por minuto; las gestuales las observas tú al revisar tus grabaciones."
+    },
+    {
+     "kind": "paragraph",
+     "text": "¿Qué muletillas verbales o vocales identifico?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "¿Qué muletillas físicas o gestuales identifico?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "¿En qué situaciones aparecen?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "¿Qué haré en su lugar? (pausa, respiración, gesto intencional...)"
+    },
+    {
+     "kind": "paragraph",
+     "text": "¿Qué hábito trabajaré primero esta semana?"
+    }
+   ]
+  },
+  {
+   "id": "intro-5",
+   "kind": "introduction",
+   "title": "Este manual es tu espacio de entrenamiento",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Este manual de trabajo es un material original de la Academia de Oratoria Fernando Zea para acompañarte durante las 12 clases y después de ellas. No fue creado solo para leerse: úsalo, cuestiónalo, responde, escribe y vuelve a practicar. Tus respuestas se guardan en tu campus."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Subraya o marca las frases y los ejercicios que tengan especial significado para ti, así como los temas en los que necesitas entrenar más. Tus anotaciones son parte del aprendizaje."
+    },
+    {
+     "kind": "paragraph",
+     "text": "© 2026 Academia de Oratoria Fernando Zea. Todos los derechos reservados. Material para uso personal de quienes participan en el curso. Se agradece no divulgarlo, reproducirlo, distribuirlo ni utilizarlo para impartir cursos sin autorización escrita, salvo los usos permitidos por la ley. Las técnicas generales y las fuentes externas conservan su atribución correspondiente."
+    },
+    {
+     "kind": "heading",
+     "text": "Por qué existe este curso"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Convencer no es imponer ni engañar: es ayudar a otra persona a ver lo que tú ves, con razones que resistan el escrutinio. Este curso entrena las dos caras de la persuasión: construir argumentos, historias y propuestas que muevan a la acción, y reconocer cuándo alguien intenta manipularte."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Las mejores universidades del mundo enseñan comunicación con la misma lógica que este curso: teoría breve respaldada por investigación, práctica frecuente con retroalimentación, grabación y revisión, y un proyecto final que demuestra lo aprendido. Aquí sumamos herramientas que hace pocos años no existían: el Estudio de Práctica para grabarte, el Coach Interactivo para medir tu ritmo, tus pausas y tus muletillas, y el Laboratorio de Oratoria para seguir entrenando."
+    },
+    {
+     "kind": "heading",
+     "text": "La filosofía del método"
+    },
+    {
+     "kind": "paragraph",
+     "text": "La oratoria es como el gimnasio: nadie se gradúa de entrenar. No existe la perfección absoluta. Incluso quien enseña o trabaja profesionalmente en comunicación necesita practicar, escuchar y corregir de forma constante."
+    },
+    {
+     "kind": "paragraph",
+     "text": "“Nadie puede comunicar bien si no sabe qué decir”. Por eso este método entrena tanto la capacidad de pensar como la de expresar. Leer, escuchar, investigar, distinguir hechos de opiniones y cuestionar ideas heredadas son parte del entrenamiento."
+    },
+    {
+     "kind": "paragraph",
+     "text": "“Donde todo el mundo piensa igual, nadie está pensando mucho”. No buscamos imponer posturas; buscamos aprender a sostener ideas propias con argumentos, apertura y respeto."
+    },
+    {
+     "kind": "heading",
+     "text": "Seis principios de trabajo"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Conocimiento: aprender antes de afirmar."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Pensamiento crítico: cuestionar, contrastar y reconocer sesgos, empezando por los propios."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Autoconocimiento: reconocer fortalezas y áreas de oportunidad."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Entrenamiento: repetir, grabar, observar y mejorar."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Impacto: conectar con una frase, una historia, un dato, una analogía o una pregunta."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Evolución: adaptar la comunicación al medio y practicar toda la vida."
+    }
+   ]
+  },
+  {
+   "id": "intro-6",
+   "kind": "introduction",
+   "title": "Cinco recursos para captar la atención",
+   "blocks": [
+    {
+     "kind": "heading",
+     "text": "Frase"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Introduce una idea memorable. “La confianza no se anuncia: se demuestra”. Debe conectar con tu mensaje, nunca sustituirlo."
+    },
+    {
+     "kind": "heading",
+     "text": "Historia"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Humaniza y facilita recordar. Una experiencia breve y auténtica: situación, aprendizaje y vínculo con tu idea."
+    },
+    {
+     "kind": "heading",
+     "text": "Dato o estadística"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Da fundamento si es verificable. Aprende la cifra, la fuente, el año, la población y lo que significa. Nunca inventes porcentajes."
+    },
+    {
+     "kind": "heading",
+     "text": "Ejemplo o analogía"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Aclara lo abstracto. “La confianza es como un músculo: se fortalece con práctica”."
+    },
+    {
+     "kind": "heading",
+     "text": "Pregunta"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Activa la curiosidad. “¿De qué sirve una voz poderosa sin una idea que compartir?”"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Frases comodín: memoriza una o dos frases significativas, pero úsalas solo cuando sean pertinentes. Por ejemplo: “No podemos elegir todas nuestras circunstancias, pero sí cómo respondemos a ellas”. Primero atiende lo que te preguntan o lo que la situación necesita."
+    },
+    {
+     "kind": "heading",
+     "text": "La comunicación cambia con el contexto"
+    },
+    {
+     "kind": "heading",
+     "text": "Una persona"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Escucha en dos direcciones, cercanía y turnos naturales."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Atención especial: evita monopolizar la conversación; pregunta y verifica que te entendieron."
+    },
+    {
+     "kind": "heading",
+     "text": "Diez personas"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Mirada distribuida, interacción y ejemplos compartidos."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Atención especial: no hables solo a una persona; adapta el nivel de detalle al grupo."
+    },
+    {
+     "kind": "heading",
+     "text": "Auditorio"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Proyección, pausas, estructura, gestos visibles y ritmo."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Atención especial: no aceleres ni dependas de leer diapositivas."
+    },
+    {
+     "kind": "heading",
+     "text": "Videollamada"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Mirada al lente, buena luz, audio claro y mensajes breves."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Atención especial: apaga tu vista propia cuando no la necesites y verifica comprensión con preguntas."
+    },
+    {
+     "kind": "heading",
+     "text": "Radio o pódcast"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Voz, ritmo, pronunciación y descripciones que se entiendan sin imagen."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Atención especial: evita “como pueden ver”; da contexto a nombres y cifras."
+    }
+   ]
+  },
+  {
+   "id": "intro-7",
+   "kind": "introduction",
+   "title": "Más canales y mi diagnóstico",
+   "blocks": [
+    {
+     "kind": "heading",
+     "text": "Transmisión en vivo"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Claridad, escucha, improvisación y prudencia verbal."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Atención especial: no afirmes datos sin comprobar ni reveles información privada."
+    },
+    {
+     "kind": "heading",
+     "text": "Video corto"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Gancho inicial, una sola idea, lenguaje directo, subtítulos y cierre."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Atención especial: no confundas velocidad con claridad; evita promesas engañosas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Antes de comunicar: ¿a quién me dirijo? ¿Qué necesita saber? ¿Qué quiero que comprenda, sienta o haga? ¿Cuánto tiempo tengo? ¿Qué tono, palabras, ritmo y lenguaje corporal requiere este canal?"
+    },
+    {
+     "kind": "heading",
+     "text": "Mi diagnóstico de comunicación"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Marca tus fortalezas actuales: argumentos, datos, historias, analogías, preguntas, estructura, escucha, manejo de objeciones, credibilidad, lenguaje memorable. Identifica dos fortalezas para convertirlas en tu sello personal y dos áreas de oportunidad para trabajar hasta que dejen de interferir con tu mensaje."
+    },
+    {
+     "kind": "prompt",
+     "text": "Mis dos fortalezas principales son…"
+    },
+    {
+     "kind": "prompt",
+     "text": "Mi sello personal al comunicar será…"
+    },
+    {
+     "kind": "prompt",
+     "text": "Mis dos áreas de oportunidad son…"
+    },
+    {
+     "kind": "prompt",
+     "text": "Cuando hablo, quiero que los demás perciban…"
+    },
+    {
+     "kind": "prompt",
+     "text": "Fuera del curso, quiero convencer mejor cuando…"
+    }
+   ]
+  }
+ ],
+ "annexes": [
+  {
+   "id": "anexo-a",
+   "kind": "annex",
+   "title": "ANEXO A · 50 retos para convencer",
+   "blocks": [
+    {
+     "kind": "heading",
+     "text": "Cómo usar este banco de retos"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Cada reto te pide convencer a alguien, defender una postura o desarmar un argumento. Los temas son variados a propósito: quien persuade bien no depende de que el tema le resulte cómodo."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Elige un reto al azar: piensa un número del 1 al 50, pide a alguien que te lo diga o usa un generador de números. Tienes diez segundos para pensar y después respondes en voz alta."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Usa la arquitectura del curso: tesis en una frase, razones con evidencia verificable, una historia o un ejemplo, la objeción más fuerte con su respuesta y una petición concreta. En los niveles 2 y 3, si no tienes un dato a la mano, no lo inventes: argumenta con razones y ejemplos, y anota qué tendrías que verificar."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Cuando te toque una postura con la que no estás de acuerdo, defiéndela con honestidad intelectual: buscar el mejor argumento del otro lado es uno de los ejercicios más valiosos del curso."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Avanza por niveles. Cuando resuelvas con claridad tres retos seguidos de un nivel, pasa al siguiente. Graba al menos un reto por semana en el Laboratorio de Oratoria y revisa con el Coach Interactivo tu estructura, tu ritmo y tus muletillas."
+    },
+    {
+     "kind": "heading",
+     "text": "Nivel 1 · Convénceme (30 segundos)"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Propuestas cotidianas. El reto es formular una petición clara y dar una sola razón poderosa."
+    },
+    {
+     "kind": "paragraph",
+     "text": "1. Convence a tu equipo de cambiar la hora de la junta semanal."
+    },
+    {
+     "kind": "paragraph",
+     "text": "2. Convence a una amistad de leer el último libro que te gustó."
+    },
+    {
+     "kind": "paragraph",
+     "text": "3. Convence a tu familia de ir a un lugar distinto en las próximas vacaciones."
+    },
+    {
+     "kind": "paragraph",
+     "text": "4. Convence a alguien de probar un platillo que nunca ha comido."
+    },
+    {
+     "kind": "paragraph",
+     "text": "5. Convence a tu equipo de trabajo de celebrar los logros pequeños."
+    },
+    {
+     "kind": "paragraph",
+     "text": "6. Convence a una persona de que empiece a ahorrar un poco cada semana."
+    },
+    {
+     "kind": "paragraph",
+     "text": "7. Convence a tu colonia de organizar una limpieza del parque."
+    },
+    {
+     "kind": "paragraph",
+     "text": "8. Convence a una persona joven de aprender a cocinar."
+    },
+    {
+     "kind": "paragraph",
+     "text": "9. Convence a quien dirige tu área de darte un día para capacitarte."
+    },
+    {
+     "kind": "paragraph",
+     "text": "10. Convence a alguien de dejar el teléfono durante la comida familiar."
+    },
+    {
+     "kind": "paragraph",
+     "text": "11. Convence a tu grupo de amistades de hacer ejercicio juntos una vez por semana."
+    },
+    {
+     "kind": "paragraph",
+     "text": "12. Convence a un cliente de que vale la pena pagar un poco más por calidad."
+    },
+    {
+     "kind": "paragraph",
+     "text": "13. Convence a alguien de visitar tu ciudad."
+    },
+    {
+     "kind": "paragraph",
+     "text": "14. Convence a una persona de que pida ayuda cuando la necesita."
+    },
+    {
+     "kind": "paragraph",
+     "text": "15. Convence a tu equipo de probar una herramienta nueva durante un mes."
+    },
+    {
+     "kind": "paragraph",
+     "text": "16. Convence a alguien de que aprenda a decir que no."
+    },
+    {
+     "kind": "paragraph",
+     "text": "17. Convence a tu familia de adoptar una mascota, o de no hacerlo."
+    },
+    {
+     "kind": "heading",
+     "text": "Nivel 2 · Toma postura (45 segundos)"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Debates de opinión. El reto es dar tu tesis, dos razones, un ejemplo y responder la objeción más probable."
+    },
+    {
+     "kind": "paragraph",
+     "text": "18. ¿Deberían prohibirse los teléfonos celulares en las aulas de secundaria?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "19. ¿Es mejor una semana laboral de cuatro días con jornadas más largas?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "20. ¿Las propinas deberían estar incluidas en la cuenta?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "21. ¿Debería ser obligatorio aprender una segunda lengua en la escuela?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "22. ¿El trabajo remoto debería ser un derecho cuando el puesto lo permite?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "23. ¿Es ético que la publicidad se dirija a niñas y niños?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "24. ¿Deberían cobrarse las bolsas de plástico en todas las tiendas?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "25. ¿Conviene más rentar o comprar vivienda en una ciudad grande?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "26. ¿Las tareas escolares ayudan a aprender o solo quitan tiempo de descanso?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "27. ¿Es mejor emprender joven o acumular experiencia antes?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "28. ¿Deberían las empresas publicar los sueldos de cada puesto?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "29. ¿Los videojuegos pueden ser una herramienta educativa?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "30. ¿Debería haber más días de vacaciones obligatorias por ley?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "31. ¿Las ciudades deberían dar prioridad a bicicletas y transporte público sobre los automóviles?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "32. ¿Es justo que los exámenes de admisión decidan el ingreso a la universidad?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "33. ¿Las redes sociales deberían verificar la identidad de quienes las usan?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "34. ¿El voluntariado debería ser parte obligatoria de la formación universitaria?"
+    },
+    {
+     "kind": "heading",
+     "text": "Nivel 3 · Argumenta y desarma (60 segundos)"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Mociones complejas y análisis de manipulación. El reto es presentar el mejor argumento de cada lado, tomar postura y refutar. En los retos 45 a 50, identifica la trampa y explica cómo responderías."
+    },
+    {
+     "kind": "paragraph",
+     "text": "35. ¿Debería usarse la inteligencia artificial para evaluar a estudiantes?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "36. ¿Es legítimo que un algoritmo filtre candidaturas en un proceso de contratación?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "37. ¿Debería existir una renta básica universal?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "38. ¿La energía nuclear es parte de la solución al cambio climático?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "39. ¿Es aceptable mentir para proteger a alguien?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "40. ¿Las plataformas digitales deberían ser responsables del contenido que publican sus usuarios?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "41. ¿Debería ser obligatorio el voto? Presenta el mejor argumento de cada lado antes de dar tu postura."
+    },
+    {
+     "kind": "paragraph",
+     "text": "42. ¿Es más importante la libertad individual o el bienestar colectivo cuando entran en conflicto?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "43. ¿Debería limitarse la publicidad de comida ultraprocesada?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "44. ¿Es justo que las herencias paguen impuestos altos?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "45. Analiza: “Nueve de cada diez especialistas lo recomiendan”. ¿Qué preguntarías antes de creerlo?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "46. Analiza: “Si no estás con nosotros, estás en contra”. ¿Qué trampa contiene y cómo respondes?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "47. Analiza: “Solo hoy, últimas piezas, la oferta termina en diez minutos”. ¿Qué técnica usa y cómo te defiendes?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "48. Analiza: “Esa propuesta la hizo alguien sin experiencia, así que no sirve”. ¿Qué falla en el argumento?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "49. Analiza: “Si permitimos esto, pronto lo permitiremos todo”. ¿Cuándo es razonable y cuándo es una falacia?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "50. Analiza un anuncio, un titular o un discurso real que hayas visto esta semana: identifica la tesis, la evidencia y la técnica de persuasión, y di si te parece ética."
+    },
+    {
+     "kind": "heading",
+     "text": "Cómo evaluar tus respuestas"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Después de cada reto, califícate del 1 al 5 en tres criterios:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Tesis: ¿se entendió tu postura en la primera frase?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Solidez: ¿tus razones y tu evidencia resistirían una pregunta difícil?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Ética: ¿podrías explicar abiertamente todo lo que hiciste para convencer?"
+    },
+    {
+     "kind": "prompt",
+     "text": "Anota el número del reto que más te costó y qué harías diferente la próxima vez."
+    },
+    {
+     "kind": "prompt",
+     "text": "¿En qué nivel estás hoy y qué necesitas para pasar al siguiente?"
+    }
+   ]
+  },
+  {
+   "id": "anexo-b",
+   "kind": "annex",
+   "title": "ANEXO B · Juegos de agilidad mental",
+   "blocks": [
+    {
+     "kind": "heading",
+     "text": "Tesis en una frase"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Escucha un tema y formula tu postura en una sola frase clara en 10 segundos; después da tu mejor razón en 20."
+    },
+    {
+     "kind": "heading",
+     "text": "Abogacía del diablo"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Defiende durante 30 segundos la postura contraria a la tuya con el argumento más fuerte que encuentres."
+    },
+    {
+     "kind": "heading",
+     "text": "Caza la falacia"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Escucha un anuncio, un titular o una frase y nombra en 20 segundos qué trampa del lenguaje o de la lógica contiene, si la tiene."
+    },
+    {
+     "kind": "heading",
+     "text": "Historia con moraleja"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Cuenta en un minuto una historia que sostenga una idea, sin decir la idea hasta el final."
+    },
+    {
+     "kind": "heading",
+     "text": "Tres registros"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Explica la misma idea en 20 segundos para inspirar, en 20 para enseñar y en 20 para proponer una acción."
+    },
+    {
+     "kind": "heading",
+     "text": "Objeción en espera"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Presenta una propuesta en 30 segundos; alguien plantea una objeción y la respondes en 20, reconociéndola antes de rebatirla."
+    },
+    {
+     "kind": "heading",
+     "text": "Banco de palabras para los juegos"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Fácil: tarea, uniforme, mascota, vacaciones, desayuno, lectura, ejercicio, celular, transporte, ahorro"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Intermedio: trabajo remoto, semana laboral de cuatro días, comida rápida, redes sociales, horario escolar, reciclaje, idiomas, voluntariado, propinas, publicidad"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Avanzado: inteligencia artificial en el aula, privacidad de datos, renta básica, energía nuclear, algoritmos de contratación, libertad de expresión en redes, impuestos verdes, ciudades sin autos, genética y salud, voto obligatorio"
+    }
+   ]
+  },
+  {
+   "id": "anexo-c",
+   "kind": "annex",
+   "title": "ANEXO C · Bitácora de entrenamiento",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Rutina sugerida de 15 minutos: 3 de articulación, 4 de lectura crítica (identifica la tesis, las razones y la evidencia de una nota o un anuncio), 4 de defender una postura del Anexo A, 2 de responder la objeción más fuerte y 2 de autoevaluación."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Práctica 1 | Fecha: __________ | Habilidad: __________________ | Aprendizaje: __________________"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Práctica 2 | Fecha: __________ | Habilidad: __________________ | Aprendizaje: __________________"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Práctica 3 | Fecha: __________ | Habilidad: __________________ | Aprendizaje: __________________"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Práctica 4 | Fecha: __________ | Habilidad: __________________ | Aprendizaje: __________________"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Práctica 5 | Fecha: __________ | Habilidad: __________________ | Aprendizaje: __________________"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Práctica 6 | Fecha: __________ | Habilidad: __________________ | Aprendizaje: __________________"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Práctica 7 | Fecha: __________ | Habilidad: __________________ | Aprendizaje: __________________"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Práctica 8 | Fecha: __________ | Habilidad: __________________ | Aprendizaje: __________________"
+    }
+   ]
+  },
+  {
+   "id": "anexo-d",
+   "kind": "annex",
+   "title": "ANEXO D · Mis fuentes y estadísticas",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Dato 1: _______________________ Fuente: _______________________ Año: ______"
+    },
+    {
+     "kind": "paragraph",
+     "text": "¿A quién se refiere? ¿Qué significa? ¿En qué argumento o propuesta lo usaría?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Dato 2: _______________________ Fuente: _______________________ Año: ______"
+    },
+    {
+     "kind": "paragraph",
+     "text": "¿A quién se refiere? ¿Qué significa? ¿En qué argumento o propuesta lo usaría?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Dato 3: _______________________ Fuente: _______________________ Año: ______"
+    },
+    {
+     "kind": "paragraph",
+     "text": "¿A quién se refiere? ¿Qué significa? ¿En qué argumento o propuesta lo usaría?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Dato 4: _______________________ Fuente: _______________________ Año: ______"
+    },
+    {
+     "kind": "paragraph",
+     "text": "¿A quién se refiere? ¿Qué significa? ¿En qué argumento o propuesta lo usaría?"
+    },
+    {
+     "kind": "heading",
+     "text": "Mi compromiso de continuidad"
+    },
+    {
+     "kind": "prompt",
+     "text": "Al terminar estas 12 clases seguiré entrenando…"
     }
    ]
   }

@@ -4031,6 +4031,469 @@
    ]
   }
  ],
+ "introduction": [
+  {
+   "id": "intro-1",
+   "kind": "introduction",
+   "title": "Método Fernando Zea",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Manual del curso · Cuaderno de trabajo · Pensar. Cuestionar. Comunicar."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Habla con Impacto · Programa de oratoria, pensamiento crítico y comunicación estratégica."
+    },
+    {
+     "kind": "paragraph",
+     "text": "12 clases | Zoom 60 min o presencial 75 min | Práctica continua en el campus"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Academia de Oratoria Fernando Zea • fernandozea.com • @fernandoszea"
+    }
+   ]
+  },
+  {
+   "id": "intro-2",
+   "kind": "introduction",
+   "title": "Mi perfil como participante",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Ficha personal · Completa los campos antes de la primera clase"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Nombre y apellidos"
+    },
+    {
+     "kind": "paragraph",
+     "text": "¿Cómo te gusta que te llamen?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Edad (años)"
+    },
+    {
+     "kind": "paragraph",
+     "text": "¿En qué situación quieres hablar mejor (trabajo, escuela, comunidad, medios)?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "¿Qué estudias o cuál es tu último grado de estudios?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "¿A qué te dedicas actualmente?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "¿Qué te gustaría lograr al terminar este curso?"
+    },
+    {
+     "kind": "heading",
+     "text": "Experiencia previa"
+    },
+    {
+     "kind": "paragraph",
+     "text": "¿Has hablado en público en tu trabajo, tu escuela o tu comunidad?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Sí No"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Si respondiste sí, ¿en qué situaciones y con qué frecuencia?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "¿Has tomado clases de oratoria o comunicación?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Sí No"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Si respondiste sí, ¿qué aprendiste o qué te gustaría reforzar?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Tus respuestas ayudan a adaptar los ejercicios; evita compartir datos que no desees proporcionar."
+    }
+   ]
+  },
+  {
+   "id": "intro-3",
+   "kind": "introduction",
+   "title": "Mi punto de partida",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Autoevaluación · No hay respuestas correctas o incorrectas"
+    },
+    {
+     "kind": "paragraph",
+     "text": "1. ¿Cómo calificas hoy tus habilidades para hablar en público?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "1 2 3 4 5 6 7 8 9 10"
+    },
+    {
+     "kind": "paragraph",
+     "text": "1 = necesito mejorar mucho    10 = lo hago con mucha facilidad"
+    },
+    {
+     "kind": "paragraph",
+     "text": "2. ¿Qué tanta confianza tienes al hablar frente a un grupo?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "1 2 3 4 5 6 7 8 9 10"
+    },
+    {
+     "kind": "paragraph",
+     "text": "1 = muy poca confianza    10 = muchísima confianza"
+    },
+    {
+     "kind": "paragraph",
+     "text": "3. ¿Qué te gustaría mejorar primero?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "4. ¿Qué consideras tu mayor fortaleza al comunicar?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Volveremos a responder las preguntas 1 y 2 al terminar las 12 clases."
+    },
+    {
+     "kind": "paragraph",
+     "text": "La autopercepción no sustituye la evaluación práctica de tu instructor ni los reportes del Coach Interactivo: úsala para comparar contigo, no para juzgarte."
+    },
+    {
+     "kind": "heading",
+     "text": "Comparación al finalizar el curso"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Mis habilidades para hablar en público al terminar:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "1 2 3 4 5 6 7 8 9 10"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Mi confianza al hablar frente a un grupo al terminar:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "1 2 3 4 5 6 7 8 9 10"
+    }
+   ]
+  },
+  {
+   "id": "intro-4",
+   "kind": "introduction",
+   "title": "Mis muletillas: observar y mejorar",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Registro inicial y seguimiento · Clases 1, 6 y 12"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Una muletilla es una palabra, un sonido, una expresión o un movimiento que repetimos por hábito y que, cuando no aporta al mensaje o distrae, resta claridad a lo que decimos."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Verbales o vocales: «eh», «este», «o sea», «pues», «¿no?», «bueno». Físicas o gestuales: tocarse el cabello o la cara, balancearse, ajustar la ropa, jugar con una pluma o con el teléfono sin propósito comunicativo."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Un gesto aislado no prueba nerviosismo. Observa la frecuencia y el contexto. El objetivo es comunicar con naturalidad, no quedarse sin moverse. El Coach Interactivo cuenta tus muletillas verbales por minuto; las gestuales las observas tú al revisar tus grabaciones."
+    },
+    {
+     "kind": "paragraph",
+     "text": "¿Qué muletillas verbales o vocales identifico?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "¿Qué muletillas físicas o gestuales identifico?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "¿En qué situaciones aparecen?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "¿Qué haré en su lugar? (pausa, respiración, gesto intencional...)"
+    },
+    {
+     "kind": "paragraph",
+     "text": "¿Qué hábito trabajaré primero esta semana?"
+    }
+   ]
+  },
+  {
+   "id": "intro-5",
+   "kind": "introduction",
+   "title": "Este manual es tu espacio de entrenamiento",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Este manual de trabajo es un material original de la Academia de Oratoria Fernando Zea para acompañarte durante las 12 clases y después de ellas. No fue creado solo para leerse: úsalo, cuestiónalo, responde, escribe y vuelve a practicar. Tus respuestas se guardan en tu campus."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Subraya o marca las frases y los ejercicios que tengan especial significado para ti, así como los temas en los que necesitas entrenar más. Tus anotaciones son parte del aprendizaje."
+    },
+    {
+     "kind": "paragraph",
+     "text": "© 2026 Academia de Oratoria Fernando Zea. Todos los derechos reservados. Material para uso personal de quienes participan en el curso. Se agradece no divulgarlo, reproducirlo, distribuirlo ni utilizarlo para impartir cursos sin autorización escrita, salvo los usos permitidos por la ley. Las técnicas generales y las fuentes externas conservan su atribución correspondiente."
+    },
+    {
+     "kind": "heading",
+     "text": "Por qué existe este curso"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Hablar en público es una de las habilidades que más abre puertas y una de las que más miedo produce. Este curso la entrena como se entrena cualquier habilidad compleja: con método, práctica deliberada, retroalimentación y medición de tu progreso."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Las mejores universidades del mundo enseñan comunicación con la misma lógica que este curso: teoría breve respaldada por investigación, práctica frecuente con retroalimentación, grabación y revisión, y un proyecto final que demuestra lo aprendido. Aquí sumamos herramientas que hace pocos años no existían: el Estudio de Práctica para grabarte, el Coach Interactivo para medir tu ritmo, tus pausas y tus muletillas, y el Laboratorio de Oratoria para seguir entrenando."
+    },
+    {
+     "kind": "heading",
+     "text": "La filosofía del método"
+    },
+    {
+     "kind": "paragraph",
+     "text": "La oratoria es como el gimnasio: nadie se gradúa de entrenar. No existe la perfección absoluta. Incluso quien enseña o trabaja profesionalmente en comunicación necesita practicar, escuchar y corregir de forma constante."
+    },
+    {
+     "kind": "paragraph",
+     "text": "“Nadie puede comunicar bien si no sabe qué decir”. Por eso este método entrena tanto la capacidad de pensar como la de expresar. Leer, escuchar, investigar, distinguir hechos de opiniones y cuestionar ideas heredadas son parte del entrenamiento."
+    },
+    {
+     "kind": "paragraph",
+     "text": "“Donde todo el mundo piensa igual, nadie está pensando mucho”. No buscamos imponer posturas; buscamos aprender a sostener ideas propias con argumentos, apertura y respeto."
+    },
+    {
+     "kind": "heading",
+     "text": "Seis principios de trabajo"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Conocimiento: aprender antes de afirmar."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Pensamiento crítico: cuestionar, contrastar y reconocer sesgos, empezando por los propios."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Autoconocimiento: reconocer fortalezas y áreas de oportunidad."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Entrenamiento: repetir, grabar, observar y mejorar."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Impacto: conectar con una frase, una historia, un dato, una analogía o una pregunta."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Evolución: adaptar la comunicación al medio y practicar toda la vida."
+    }
+   ]
+  },
+  {
+   "id": "intro-6",
+   "kind": "introduction",
+   "title": "Cinco recursos para captar la atención",
+   "blocks": [
+    {
+     "kind": "heading",
+     "text": "Frase"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Introduce una idea memorable. “La confianza no se anuncia: se demuestra”. Debe conectar con tu mensaje, nunca sustituirlo."
+    },
+    {
+     "kind": "heading",
+     "text": "Historia"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Humaniza y facilita recordar. Una experiencia breve y auténtica: situación, aprendizaje y vínculo con tu idea."
+    },
+    {
+     "kind": "heading",
+     "text": "Dato o estadística"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Da fundamento si es verificable. Aprende la cifra, la fuente, el año, la población y lo que significa. Nunca inventes porcentajes."
+    },
+    {
+     "kind": "heading",
+     "text": "Ejemplo o analogía"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Aclara lo abstracto. “La confianza es como un músculo: se fortalece con práctica”."
+    },
+    {
+     "kind": "heading",
+     "text": "Pregunta"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Activa la curiosidad. “¿De qué sirve una voz poderosa sin una idea que compartir?”"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Frases comodín: memoriza una o dos frases significativas, pero úsalas solo cuando sean pertinentes. Por ejemplo: “No podemos elegir todas nuestras circunstancias, pero sí cómo respondemos a ellas”. Primero atiende lo que te preguntan o lo que la situación necesita."
+    },
+    {
+     "kind": "heading",
+     "text": "La comunicación cambia con el contexto"
+    },
+    {
+     "kind": "heading",
+     "text": "Una persona"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Escucha en dos direcciones, cercanía y turnos naturales."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Atención especial: evita monopolizar la conversación; pregunta y verifica que te entendieron."
+    },
+    {
+     "kind": "heading",
+     "text": "Diez personas"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Mirada distribuida, interacción y ejemplos compartidos."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Atención especial: no hables solo a una persona; adapta el nivel de detalle al grupo."
+    },
+    {
+     "kind": "heading",
+     "text": "Auditorio"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Proyección, pausas, estructura, gestos visibles y ritmo."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Atención especial: no aceleres ni dependas de leer diapositivas."
+    },
+    {
+     "kind": "heading",
+     "text": "Videollamada"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Mirada al lente, buena luz, audio claro y mensajes breves."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Atención especial: apaga tu vista propia cuando no la necesites y verifica comprensión con preguntas."
+    },
+    {
+     "kind": "heading",
+     "text": "Radio o pódcast"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Voz, ritmo, pronunciación y descripciones que se entiendan sin imagen."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Atención especial: evita “como pueden ver”; da contexto a nombres y cifras."
+    }
+   ]
+  },
+  {
+   "id": "intro-7",
+   "kind": "introduction",
+   "title": "Más canales y mi diagnóstico",
+   "blocks": [
+    {
+     "kind": "heading",
+     "text": "Transmisión en vivo"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Claridad, escucha, improvisación y prudencia verbal."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Atención especial: no afirmes datos sin comprobar ni reveles información privada."
+    },
+    {
+     "kind": "heading",
+     "text": "Video corto"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Gancho inicial, una sola idea, lenguaje directo, subtítulos y cierre."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Atención especial: no confundas velocidad con claridad; evita promesas engañosas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Antes de comunicar: ¿a quién me dirijo? ¿Qué necesita saber? ¿Qué quiero que comprenda, sienta o haga? ¿Cuánto tiempo tengo? ¿Qué tono, palabras, ritmo y lenguaje corporal requiere este canal?"
+    },
+    {
+     "kind": "heading",
+     "text": "Mi diagnóstico de comunicación"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Marca tus fortalezas actuales: claridad, historias, datos, analogías, preguntas, voz, pausas, postura, mirada, improvisación. Identifica dos fortalezas para convertirlas en tu sello personal y dos áreas de oportunidad para trabajar hasta que dejen de interferir con tu mensaje."
+    },
+    {
+     "kind": "prompt",
+     "text": "Mis dos fortalezas principales son…"
+    },
+    {
+     "kind": "prompt",
+     "text": "Mi sello personal al comunicar será…"
+    },
+    {
+     "kind": "prompt",
+     "text": "Mis dos áreas de oportunidad son…"
+    },
+    {
+     "kind": "prompt",
+     "text": "Cuando hablo, quiero que los demás perciban…"
+    },
+    {
+     "kind": "prompt",
+     "text": "Fuera del curso, quiero hablar mejor cuando…"
+    }
+   ]
+  }
+ ],
  "annexes": [
   {
    "id": "anexo-a",
@@ -4308,6 +4771,167 @@
     {
      "kind": "prompt",
      "text": "¿En qué nivel estás hoy y qué necesitas para pasar al siguiente?"
+    }
+   ]
+  },
+  {
+   "id": "anexo-b",
+   "kind": "annex",
+   "title": "ANEXO B · Juegos de agilidad mental",
+   "blocks": [
+    {
+     "kind": "heading",
+     "text": "Asociación inmediata"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Escucha una palabra, di la primera idea que te provoque y explícala en 20 segundos con un ejemplo."
+    },
+    {
+     "kind": "heading",
+     "text": "Preguntas relámpago"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Responde una pregunta en 15 segundos y después amplía la misma idea en 45, sin repetir frases."
+    },
+    {
+     "kind": "heading",
+     "text": "Tres palabras, una historia"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Conecta tres palabras al azar en una historia con inicio, conflicto y cierre de un minuto."
+    },
+    {
+     "kind": "heading",
+     "text": "La conexión imposible"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Relaciona dos conceptos lejanos (por ejemplo, café y democracia) en 30 segundos sin perder la lógica."
+    },
+    {
+     "kind": "heading",
+     "text": "Cinco aperturas"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Empieza la misma respuesta de cinco formas: frase, historia, dato verificable, analogía y pregunta."
+    },
+    {
+     "kind": "heading",
+     "text": "El experto por un minuto"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Explica durante un minuto un tema que conoces poco usando solo lo que sí sabes, sin inventar datos y reconociendo tus límites."
+    },
+    {
+     "kind": "heading",
+     "text": "Banco de palabras para los juegos"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Fácil: amistad, viaje, música, ciudad, comida, deporte, familia, trabajo, tiempo, futuro"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Intermedio: liderazgo, confianza, disciplina, libertad, curiosidad, cambio, empatía, tecnología, comunidad, propósito"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Avanzado: paradoja, sesgo, ética, incertidumbre, polarización, autonomía, legado, algoritmo, resiliencia, equidad"
+    }
+   ]
+  },
+  {
+   "id": "anexo-c",
+   "kind": "annex",
+   "title": "ANEXO C · Bitácora de entrenamiento",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Rutina sugerida de 15 minutos: 3 de respiración y articulación, 3 de lectura en voz alta, 4 de respuesta espontánea con una pregunta del Anexo A, 3 de un recurso de impacto (frase, historia, dato, analogía o pregunta) y 2 de autoevaluación."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Práctica 1 | Fecha: __________ | Habilidad: __________________ | Aprendizaje: __________________"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Práctica 2 | Fecha: __________ | Habilidad: __________________ | Aprendizaje: __________________"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Práctica 3 | Fecha: __________ | Habilidad: __________________ | Aprendizaje: __________________"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Práctica 4 | Fecha: __________ | Habilidad: __________________ | Aprendizaje: __________________"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Práctica 5 | Fecha: __________ | Habilidad: __________________ | Aprendizaje: __________________"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Práctica 6 | Fecha: __________ | Habilidad: __________________ | Aprendizaje: __________________"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Práctica 7 | Fecha: __________ | Habilidad: __________________ | Aprendizaje: __________________"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Práctica 8 | Fecha: __________ | Habilidad: __________________ | Aprendizaje: __________________"
+    }
+   ]
+  },
+  {
+   "id": "anexo-d",
+   "kind": "annex",
+   "title": "ANEXO D · Mis fuentes y estadísticas",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Dato 1: _______________________ Fuente: _______________________ Año: ______"
+    },
+    {
+     "kind": "paragraph",
+     "text": "¿A quién se refiere? ¿Qué significa? ¿En qué discurso o presentación lo usaría?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Dato 2: _______________________ Fuente: _______________________ Año: ______"
+    },
+    {
+     "kind": "paragraph",
+     "text": "¿A quién se refiere? ¿Qué significa? ¿En qué discurso o presentación lo usaría?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Dato 3: _______________________ Fuente: _______________________ Año: ______"
+    },
+    {
+     "kind": "paragraph",
+     "text": "¿A quién se refiere? ¿Qué significa? ¿En qué discurso o presentación lo usaría?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Dato 4: _______________________ Fuente: _______________________ Año: ______"
+    },
+    {
+     "kind": "paragraph",
+     "text": "¿A quién se refiere? ¿Qué significa? ¿En qué discurso o presentación lo usaría?"
+    },
+    {
+     "kind": "heading",
+     "text": "Mi compromiso de continuidad"
+    },
+    {
+     "kind": "prompt",
+     "text": "Al terminar estas 12 clases seguiré entrenando…"
     }
    ]
   }

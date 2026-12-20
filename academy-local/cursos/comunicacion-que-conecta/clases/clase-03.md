@@ -40,7 +40,7 @@ Una petición clara tiene tres piezas: **quién** se encarga, **qué** se entreg
 
 En 1990, Elizabeth Newton realizó en Stanford un experimento sencillo. Una persona tamborileaba con los dedos el ritmo de una canción conocida y otra intentaba adivinar cuál era. Quienes tamborileaban predijeron que los oyentes acertarían en cerca de la mitad de los casos. En realidad, los oyentes adivinaron solo 3 de 120 canciones. Quien tamborilea escucha la melodía en su cabeza; quien escucha solo oye golpes.
 
-Ese fenómeno tiene nombre: la **maldición del conocimiento**. Colin Camerer, George Loewenstein y Martin Weber (1989) mostraron que, una vez que sabemos algo, nos cuesta imaginar cómo lo ve alguien que no lo sabe, incluso cuando tenemos un incentivo para hacerlo. Por eso los expertos suelen explicar peor lo básico: dan por sabidos los pasos que para ellos ya son automáticos.
+Ese fenómeno tiene nombre: la **maldición del conocimiento**. Colin Camerer, George Loewenstein y Martin Weber (1989) mostraron que, una vez que sabemos algo, nos cuesta imaginar cómo lo ve alguien que no lo sabe, incluso cuando tenemos un incentivo para hacerlo. Por eso quienes dominan un tema suelen explicar peor lo básico: dan por sabidos los pasos que para ellas y ellos ya son automáticos.
 
 La escalera de inferencias de Argyris (1990) se difundió después en la práctica de las organizaciones, en especial a partir de Senge y sus colegas (1994), como herramienta para revisar el razonamiento propio antes de actuar. Los siete peldaños que usamos aquí siguen esa versión difundida.
 

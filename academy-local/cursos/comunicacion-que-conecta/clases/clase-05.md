@@ -20,7 +20,7 @@ Carl Rogers y Richard Farson (1957) llamaron a esto **escucha activa**. Activa p
 
 **2. Parafrasear.** Devuelve con tus palabras lo que entendiste: “Entonces, lo que te molesta no es el cambio de horario, sino que te enteraste por otra persona, ¿es así?”. La paráfrasis no repite como eco; resume y pide confirmación. Si te corrigen, ganaste: ahora sí entendiste.
 
-**3. Preguntar abierto.** Las preguntas cerradas se responden con sí o no y suelen llevar tu hipótesis escondida: “¿Estás enojado por lo de ayer?”. Las abiertas invitan a contar: “¿Qué fue lo que más te afectó?”, “¿Cómo lo ves tú?”, “¿Qué necesitarías para que esto funcionara?”.
+**3. Preguntar abierto.** Las preguntas cerradas se responden con sí o no y suelen llevar tu hipótesis escondida: “¿Te molestó lo de ayer?”. Las abiertas invitan a contar: “¿Qué fue lo que más te afectó?”, “¿Cómo lo ves tú?”, “¿Qué necesitarías para que esto funcionara?”.
 
 **4. Validar.** Validar es reconocer que la emoción del otro tiene sentido desde su punto de vista: “Entiendo que te frustre; llevabas semanas preparando esa propuesta”. **Validar no es estar de acuerdo.** Puedes validar la frustración de alguien y aun así sostener tu decisión. Lo que no funciona es corregir la emoción: “No es para tanto”.
 
@@ -40,7 +40,7 @@ Sobre la **sintonía**: Tanya Chartrand y John Bargh (1999) observaron que las p
 
 ## Ejemplo
 
-Una persona llega a casa y dice: “Tuve un día horrible, mi jefe me volvió a cambiar todo”. Respuesta habitual: “Ya te he dicho que deberías buscar otro trabajo”. Es un consejo, no escucha, y suele cerrar la conversación.
+Una persona llega a casa y dice: “Tuve un día horrible, en el trabajo me volvieron a cambiar todo”. Respuesta habitual: “Ya te he dicho que deberías buscar otro trabajo”. Es un consejo, no escucha, y suele cerrar la conversación.
 
 Respuesta con escucha activa: “Otra vez cambió todo… ¿qué fue lo que pasó hoy?”. Después de escuchar: “Entonces lo que más te pesa es que trabajaste en eso toda la semana y nadie te avisó, ¿es así?”. Quizá al final la persona sí quiera un consejo. Pero ahora lo pedirá, y lo podrá recibir.
 
@@ -70,7 +70,7 @@ Respuesta con escucha activa: “Otra vez cambió todo… ¿qué fue lo que pas�
 
 P: Un colaborador te dice: “Siento que mis ideas nunca se toman en cuenta en las juntas”. ¿Cuál respuesta muestra escucha activa?
 a) “No es cierto, la semana pasada aprobamos una de tus propuestas.”
-b) “Suena a que te has sentido ignorado. ¿En qué junta lo notaste más?”
+b) “Suena a que sientes que no te toman en cuenta. ¿En qué junta lo notaste más?”
 c) “A mí también me pasa, no te preocupes.”
 R: b · Valida la emoción y abre con una pregunta. La primera corrige al otro, y la tercera desvía la conversación hacia ti (Rogers y Farson, 1957).
 

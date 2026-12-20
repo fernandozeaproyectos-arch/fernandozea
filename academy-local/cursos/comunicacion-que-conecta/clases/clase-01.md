@@ -91,7 +91,7 @@ b) “Voy a comunicarme mejor en general.”
 c) “En las comidas de los domingos voy a preguntar ‘¿cómo te fue?’ y escuchar sin mirar el celular hasta que la otra persona termine.”
 R: c · Dice cuándo, qué conducta y cómo se comprueba. Las metas específicas orientan mejor el desempeño que las generales (Locke y Latham, 2002).
 
-P: Antes de pedir un aumento, alguien piensa: “Mi jefe seguro va a decir que no, nunca valora mi trabajo”. ¿Qué etapa del método le ayuda más en ese momento?
+P: Antes de pedir un aumento, alguien piensa: “Seguro me van a decir que no, aquí nunca valoran mi trabajo”. ¿Qué etapa del método le ayuda más en ese momento?
 a) Cuestionar: revisar si esa idea es un hecho o una suposición.
 b) Comunicar: decirlo rápido para quitárselo de encima.
 c) Ninguna: es mejor no pedir nada si ya sabe la respuesta.

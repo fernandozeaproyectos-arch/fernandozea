@@ -123,7 +123,7 @@ c) “En la junta de hoy, cuando dijiste ‘eso no va a funcionar’ sin dar raz
 R: c · Incluye situación, conducta observable, impacto y una pregunta; las otras califican la personalidad y, según Kluger y DeNisi (1996), eso puede empeorar el desempeño.
 
 P: Te dan una crítica y tu primera reacción es pensar “eso no es cierto”. ¿Qué te conviene hacer?
-a) Explicar de inmediato por qué está equivocado.
+a) Explicar de inmediato por qué se equivoca.
 b) Pedir un ejemplo concreto y buscar qué parte podría ser útil, aunque no estés de acuerdo con todo.
 c) Aceptarla toda sin preguntar para evitar conflicto.
 R: b · Stone y Heen (2014) sugieren entender antes de evaluar: pedir ejemplos convierte una etiqueta en información útil.

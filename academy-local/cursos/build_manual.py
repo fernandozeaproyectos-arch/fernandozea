@@ -133,13 +133,23 @@ def parse_class(path: Path) -> dict:
     }
 
 
-def parse_annex(path: Path) -> dict:
-    """Anexo propio del curso (anexos/anexo-x.md): sustituye al anexo del mismo id del tronco común."""
+def parse_page(path: Path, kind: str) -> dict:
+    """Páginas propias del curso fuera de las clases.
+
+    introduccion/intro-N.md (# Título) sustituye toda la introducción del tronco común;
+    anexos/anexo-x.md (# Anexo X · Título) sustituye al anexo del mismo id.
+    """
     lines = path.read_text(encoding="utf-8").splitlines()
     title_line = next(line for line in lines if line.startswith("# "))
-    match = re.match(r"# Anexo ([A-Z]) · (.+)$", title_line)
-    if not match:
-        raise ValueError(f"{path}: el título debe ser '# Anexo X · Título'")
+    if kind == "annex":
+        match = re.match(r"# Anexo ([A-Z]) · (.+)$", title_line)
+        if not match or path.stem != f"anexo-{match.group(1).lower()}":
+            raise ValueError(f"{path}: el título debe ser '# Anexo X · Título' y coincidir con el archivo")
+        title = f"ANEXO {match.group(1)} · {match.group(2).strip()}"
+    else:
+        if not re.match(r"intro-\d+$", path.stem):
+            raise ValueError(f"{path}: el archivo debe llamarse intro-N.md")
+        title = plain(title_line[2:])
     blocks: list[dict] = []
     paragraph: list[str] = []
 
@@ -167,13 +177,9 @@ def parse_annex(path: Path) -> dict:
         else:
             paragraph.append(line)
     flush()
-    letter = match.group(1)
-    return {
-        "id": f"anexo-{letter.lower()}",
-        "kind": "annex",
-        "title": f"ANEXO {letter} · {match.group(2).strip()}",
-        "blocks": blocks,
-    }
+    if not blocks:
+        raise ValueError(f"{path}: la página está vacía")
+    return {"id": path.stem, "kind": kind, "title": title, "blocks": blocks}
 
 
 def build(course_dir: Path) -> dict:
@@ -184,7 +190,13 @@ def build(course_dir: Path) -> dict:
     if numbers != list(range(1, len(units) + 1)):
         raise ValueError(f"{course_dir}: las clases deben ir de 1 a {len(units)} sin huecos")
     data = {"title": meta["title"], "slug": meta["slug"], "units": units}
-    annexes = [parse_annex(path) for path in sorted((course_dir / "anexos").glob("anexo-*.md"))]
+    intro_files = sorted(
+        (course_dir / "introduccion").glob("intro-*.md"), key=lambda p: int(p.stem.split("-")[1])
+    )
+    introduction = [parse_page(path, "introduction") for path in intro_files]
+    if introduction:
+        data["introduction"] = introduction
+    annexes = [parse_page(path, "annex") for path in sorted((course_dir / "anexos").glob("anexo-*.md"))]
     if annexes:
         data["annexes"] = annexes
     return data
@@ -195,4 +207,4 @@ if __name__ == "__main__":
     data = build(course)
     out = course / "manual.json"
     out.write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
-    print(f"{out}: {len(data['units'])} clases, {len(data.get('annexes', []))} anexos propios")
+    print(f"{out}: {len(data['units'])} clases, {len(data.get('introduction', []))} páginas de introducción, {len(data.get('annexes', []))} anexos propios")

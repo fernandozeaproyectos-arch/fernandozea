@@ -18,6 +18,7 @@ type Unit = {
 type Source = {
   title: string;
   units: { id: string; title: string; sessionNumber: number; blocks: Block[] }[];
+  introduction?: { id: string; title: string; blocks: Block[] }[];
   annexes?: { id: string; title: string; blocks: Block[] }[];
 };
 
@@ -35,8 +36,8 @@ export function parsePreviewCourse(value: string | null): PreviewCourseSlug | nu
 
 /**
  * The enabled program's introduction, sheets and annexes are the shared trunk of every course;
- * a prepared course replaces the 12 sessions and any annex it writes for itself (same id, such
- * as its own 50 practice questions). Without prepared sessions, the enabled
+ * a prepared course replaces the 12 sessions, its whole introduction when it writes one, and any
+ * annex it writes for itself (same id, such as its own 50 practice questions). Without prepared sessions, the enabled
  * program is shown unchanged.
  */
 export function previewCourse<T extends { title: string; sourceSha256: string; units: Unit[] }>(
@@ -60,6 +61,15 @@ export function previewCourse<T extends { title: string; sourceSha256: string; u
       const own = ownAnnexes.get(unit.id);
       return own ? { ...unit, title: own.title, sourcePages: [], blocks: own.blocks } : unit;
     });
+  const introduction: Unit[] = source.introduction?.length
+    ? source.introduction.map((page) => ({
+        id: page.id,
+        kind: "introduction",
+        title: page.title,
+        sourcePages: [],
+        blocks: page.blocks,
+      }))
+    : base.units.filter(({ kind }) => kind === "introduction");
   return {
     replaced: true,
     course: {
@@ -68,7 +78,7 @@ export function previewCourse<T extends { title: string; sourceSha256: string; u
       // A separate key keeps the enabled program's reading and question edits out of this view.
       sourceSha256: `preview-${slug}`,
       units: [
-        ...base.units.filter(({ kind }) => kind === "introduction"),
+        ...introduction,
         ...sessions,
         ...annexes,
       ],

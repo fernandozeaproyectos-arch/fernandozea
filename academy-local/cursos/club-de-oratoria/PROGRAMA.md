@@ -21,7 +21,7 @@ personas reales, retroalimentación concreta y metas pequeñas. El club da las t
 
 - Mismas modalidades y precios del Entrenamiento Continuo: 4 clases en vivo por mensualidad, Zoom
   (60 min) o presencial en Guadalajara (75 min), personalizado o semipersonalizado.
-- En semipersonalizado se trabaja con roles rotativos; en personalizado, el instructor asume los
+- En semipersonalizado se trabaja con roles rotativos; en personalizado, quien instruye asume los
   roles que faltan.
 
 ## 2. El ciclo mensual (4 sesiones)
@@ -37,7 +37,7 @@ personas reales, retroalimentación concreta y metas pequeñas. El club da las t
 
 | Bloque | Zoom 60 min | Presencial 75 min |
 |---|---|---|
-| Apertura y propósito del día (maestro de ceremonias) | 5 | 5 |
+| Apertura y propósito del día (conducción) | 5 | 5 |
 | Improvisación: tema al azar, 1 minuto por persona | 15 | 20 |
 | Discursos preparados (2 o 3 de 3 a 5 minutos) | 20 | 25 |
 | Evaluaciones con la rúbrica | 12 | 15 |
@@ -45,11 +45,11 @@ personas reales, retroalimentación concreta y metas pequeñas. El club da las t
 
 **Roles rotativos (cambian cada sesión):**
 
-- **Maestro de ceremonias:** abre, presenta a cada orador y cuida el tiempo general.
-- **Cronometrista:** señala verde (tiempo mínimo), ámbar (falta poco) y rojo (tiempo cumplido).
-- **Contador de muletillas:** registra muletillas y pausas efectivas de cada persona.
-- **Evaluador:** da retroalimentación con la fórmula “lo que funcionó, lo que ajustaría, cómo”.
-- **Guardián de la palabra del día:** propone una palabra o figura retórica que todos intentan usar.
+- **Conducción:** abre la sesión, presenta a cada participante y cuida el tiempo general.
+- **Cronometraje:** señala verde (tiempo mínimo), ámbar (falta poco) y rojo (tiempo cumplido).
+- **Conteo de muletillas:** registra muletillas y pausas efectivas de cada persona.
+- **Evaluación:** da retroalimentación con la fórmula “lo que funcionó, lo que ajustaría, cómo”.
+- **Palabra del día:** propone una palabra o figura retórica que el grupo intenta usar.
 
 Ejercer cada rol también entrena: escuchar, sintetizar y dar retroalimentación en público.
 

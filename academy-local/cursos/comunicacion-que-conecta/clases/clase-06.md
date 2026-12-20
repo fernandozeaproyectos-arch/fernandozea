@@ -1,4 +1,4 @@
-# Clase 06 · Asertividad: firme y respetuoso
+# Clase 06 · Asertividad: firmeza con respeto
 
 ## Reflexión para pensar y subrayar
 
@@ -20,7 +20,7 @@ Hay cuatro estilos. No son tipos de personas, sino formas de responder que todos
 
 **Agresivo.** Defiendes tu punto a costa del otro: subes la voz, interrumpes, descalificas o amenazas. Frase típica: “Siempre haces lo mismo, eres un desastre”.
 
-**Pasivo-agresivo.** No lo dices de frente, pero se nota: sarcasmo, silencios, retrasos “accidentales”, indirectas en el grupo de mensajes. Frase típica: “No, no estoy molesto… haz lo que quieras”.
+**Pasivo-agresivo.** No lo dices de frente, pero se nota: sarcasmo, silencios, retrasos “accidentales”, indirectas en el grupo de mensajes. Frase típica: “No, no me molesta… haz lo que quieras”.
 
 **Asertivo.** Dices lo que piensas y necesitas con claridad, reconoces la postura del otro y propones un camino. Frase típica: “Entiendo que es urgente para ti. Esta semana no puedo tomarlo sin retrasar el informe. ¿Lo vemos el lunes o le pedimos apoyo a otra persona?”.
 

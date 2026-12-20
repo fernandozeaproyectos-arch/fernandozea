@@ -22,7 +22,7 @@ Todos los días intentas convencer a alguien: a tu equipo de probar una forma nu
 
 Persuadir es ofrecer razones, evidencia y emociones legítimas para que alguien decida con más información. Manipular es influir aprovechando lo que la otra persona no ve: datos ocultos, presión artificial, miedo exagerado, halagos calculados.
 
-Para distinguirlas usarás una pregunta sencilla, la **prueba de la luz**: *¿te sentirías cómodo si tu audiencia supiera exactamente lo que hiciste y por qué lo hiciste?* Si la respuesta es sí, estás persuadiendo. Si necesitas que no se enteren de que elegiste solo los datos favorables, o de que inventaste una fecha límite, estás manipulando. La prueba funciona en las dos direcciones: también te sirve para revisar lo que otros hacen contigo.
+Para distinguirlas usarás una pregunta sencilla, la **prueba de la luz**: *¿te sentirías en paz si tu audiencia supiera exactamente lo que hiciste y por qué lo hiciste?* Si la respuesta es sí, estás persuadiendo. Si necesitas que no se enteren de que elegiste solo los datos favorables, o de que inventaste una fecha límite, estás manipulando. La prueba funciona en las dos direcciones: también te sirve para revisar lo que otros hacen contigo.
 
 **Los tres caminos de Aristóteles**
 
@@ -39,7 +39,7 @@ Un mensaje persuasivo equilibra los tres. Solo lógica suena frío y no mueve a 
 - **Bok (1978):** la filósofa Sissela Bok propuso una *prueba de publicidad* para evaluar el engaño: preguntarse si una acción podría justificarse abiertamente ante el público razonable que la recibe. La prueba de la luz de este curso es una versión práctica de esa idea, aplicada a cada mensaje que preparas.
 - **Fiske, Cuddy y Glick (2007):** cuando evaluamos a otra persona juzgamos dos dimensiones casi de inmediato: calidez (¿tiene buenas intenciones conmigo?) y competencia (¿es capaz de cumplirlas?). Es una forma moderna de entender el ethos: credibilidad sin calidez despierta desconfianza.
 
-**Mito: “persuadir es lo mismo que manipular”.** Muchas personas evitan convencer porque sienten que es “vender humo”. La diferencia no está en querer influir, sino en los medios. Explicar con claridad, mostrar evidencia y nombrar los riesgos es un servicio a quien decide. Callar una buena idea por miedo a parecer manipulador también tiene un costo.
+**Mito: “persuadir es lo mismo que manipular”.** Muchas personas evitan convencer porque sienten que es “vender humo”. La diferencia no está en querer influir, sino en los medios. Explicar con claridad, mostrar evidencia y nombrar los riesgos es un servicio a quien decide. Callar una buena idea por miedo a parecer manipulación también tiene un costo.
 
 ## Ejemplo
 

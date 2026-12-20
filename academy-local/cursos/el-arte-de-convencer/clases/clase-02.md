@@ -28,7 +28,7 @@ Este mapa no sirve para encontrar “botones” que apretar. Sirve para que tu p
 
 ## Lo que dice la evidencia
 
-- **Petty y Cacioppo (1986), Modelo de Probabilidad de Elaboración:** las personas procesan un mensaje por dos rutas. En la **ruta central** analizan con cuidado los argumentos; ocurre cuando el tema les afecta directamente y tienen tiempo y capacidad para pensarlo. En la **ruta periférica** se guían por señales rápidas: quién lo dice, cuántos están de acuerdo, qué tan seguro suena el orador. Las actitudes formadas por la ruta central tienden a durar más y a resistir mejor los contraargumentos.
+- **Petty y Cacioppo (1986), Modelo de Probabilidad de Elaboración:** las personas procesan un mensaje por dos rutas. En la **ruta central** analizan con cuidado los argumentos; ocurre cuando el tema les afecta directamente y tienen tiempo y capacidad para pensarlo. En la **ruta periférica** se guían por señales rápidas: quién lo dice, cuántos están de acuerdo, cuánta seguridad proyecta quien habla. Las actitudes formadas por la ruta central tienden a durar más y a resistir mejor los contraargumentos.
 - **Petty, Cacioppo y Goldman (1981):** en un estudio con estudiantes universitarios, cuando la propuesta (un examen general obligatorio) les afectaba directamente, la calidad de los argumentos determinó su opinión. Cuando la propuesta era para un futuro lejano y no los tocaba, pesó más el prestigio de quien la presentaba.
 - **Aristóteles, *Retórica*:** dedicó una parte de su obra a describir cómo cambian los argumentos según la edad, la situación y el estado de ánimo del auditorio. Adaptarse no es traicionar la idea; es hacerla comprensible.
 

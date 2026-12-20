@@ -27,7 +27,7 @@ petición**:
 2. **Emoción.** Lo que sientes, nombrado con precisión: preocupación, frustración, cansancio, tristeza,
    inquietud. Cuidado con los **falsos sentimientos**: “siento que me ignoras”, “siento que me manipulas” o
    “siento que no te importa” no describen lo que ocurre dentro de ti, sino lo que crees que la otra
-   persona te hizo. Son interpretaciones disfrazadas de emoción. Detrás de “me siento ignorado” puede
+   persona te hizo. Son interpretaciones disfrazadas de emoción. Detrás de “siento que me ignoras” puede
    haber tristeza, soledad o enojo; nombra eso.
 3. **Necesidad.** Lo que es valioso para ti y está en juego: respeto por tu tiempo, cooperación,
    descanso, confianza, claridad. Distingue la necesidad de la **estrategia**. “Necesito que me
@@ -64,7 +64,7 @@ me está pidiendo? Responder a la necesidad, y no al tono, suele bajar la tensi�
 
 Situación reconocible: en casa, una persona siempre termina lavando los trastes sola.
 
-**Reproche:** “Nunca ayudas en nada. Eres un cómodo”.
+**Reproche:** “Nunca ayudas en nada. Solo piensas en tu comodidad”.
 
 **Mensaje de cuatro pasos:** “Esta semana lavé los trastes las cinco noches (hecho). Me siento
 cansada y algo frustrada (emoción), porque para mí es importante que las tareas de la casa sean
@@ -98,13 +98,13 @@ Cronómetro a la mano. Total aproximado: 35 minutos.
    **Coach Interactivo** para revisar ritmo, muletillas y congruencia del tono.
 5. **Recibir una crítica (5 min).** Imagina que te dicen: “Contigo no se puede hablar”. Escribe una
    respuesta que adivine el hecho, la emoción y la necesidad de la otra persona: “¿Te refieres a lo de
-   ayer en la junta? ¿Te sentiste frustrado porque necesitabas que te dejara terminar?”.
+   ayer en la junta? ¿Sentiste frustración porque necesitabas que te dejara terminar?”.
 
 ## Mi práctica
 
 ? ¿Qué reproche repites con más frecuencia y qué necesidad tuya está detrás de él?
 ? Escribe tu mensaje completo de hecho, emoción, necesidad y petición para la situación real que elegiste.
-? ¿Qué falso sentimiento usas a menudo (“me siento ignorado”, “me siento atacado”) y qué emoción real hay detrás?
+? ¿Qué falso sentimiento usas a menudo (“siento que me ignoran”, “siento que me atacan”) y qué emoción real hay detrás?
 
 ## Comprueba lo aprendido
 

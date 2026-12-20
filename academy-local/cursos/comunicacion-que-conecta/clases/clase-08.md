@@ -30,7 +30,7 @@ momentos en los que puedes intervenir:
 
 Tres herramientas prácticas acompañan este modelo:
 
-- **Ponerle nombre.** Decirte “estoy enojado y también avergonzado” no es un detalle: nombrar la
+- **Ponerle nombre.** Decirte “siento enojo y también vergüenza” no es un detalle: nombrar la
   emoción ayuda a tomar distancia de ella. Cuanto más preciso el vocabulario, mejor: no es lo mismo
   frustración que decepción.
 - **Reinterpretar la activación.** El corazón acelerado antes de una conversación importante no

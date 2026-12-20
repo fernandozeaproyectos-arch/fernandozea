@@ -140,7 +140,7 @@ export const academySyllabus: Record<string, SyllabusClass[]> = {
       detail: "Parafrasea, pregunta y valida antes de responder: la base de cualquier conversación.",
     },
     {
-      title: "Asertividad: firme y respetuoso",
+      title: "Asertividad: firmeza con respeto",
       detail: "Pide, di que no y expresa desacuerdos; presenta en vivo la conversación que venías posponiendo.",
     },
     {

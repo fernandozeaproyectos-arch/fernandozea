@@ -56,7 +56,7 @@ Al terminar podrás:
 | 03 | Claridad: por qué no nos entendemos | Ambigüedad, suposiciones, escalera de inferencias, comprobar | Mentoría |
 | 04 | Lo que dice tu cuerpo, sin mitos | Congruencia, Mehrabian bien entendido, distancia, cultura, entonación | Mentoría |
 | 05 | Escuchar para comprender | Escucha activa, paráfrasis, preguntas abiertas, sintonía | Mentoría |
-| 06 | Asertividad: firme y respetuoso | Estilos pasivo, agresivo y asertivo; pedir y decir que no; **reto integrador** | **Ambas modalidades** |
+| 06 | Asertividad: firmeza con respeto | Estilos pasivo, agresivo y asertivo; pedir y decir que no; **reto integrador** | **Ambas modalidades** |
 | 07 | Hablar sin herir | Hecho, emoción, necesidad y petición (Rosenberg) | Mentoría |
 | 08 | Emociones en la conversación | Nombrar la emoción, reinterpretar, creencias que limitan | Mentoría |
 | 09 | Conversaciones difíciles y retroalimentación | Preparar, abrir, sostener y cerrar; retroalimentación útil | Mentoría |

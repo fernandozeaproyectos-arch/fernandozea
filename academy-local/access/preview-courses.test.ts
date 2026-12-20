@@ -35,6 +35,11 @@ test("swaps only the 12 sessions and isolates edits for a prepared course", () =
   expect(ownAnnex?.title).toContain("50 preguntas");
   expect(ownAnnex?.blocks.map(({ text }) => text).join(" ")).not.toContain("reina");
   expect(base.units.at(-1)?.blocks[0].text).toBe("anexo-a");
+  const intro = impacto.course.units.filter(({ kind }) => kind === "introduction");
+  expect(intro.map(({ id }) => id)).toEqual([1, 2, 3, 4, 5, 6, 7].map((n) => `intro-${n}`));
+  expect(intro.flatMap(({ blocks }) => blocks.map(({ text }) => text)).join(" ")).not.toMatch(
+    /certamen|reina|participante ·/i,
+  );
   const { course, replaced } = previewCourse(base, parsePreviewCourse("el-arte-de-convencer"));
   expect(replaced).toBe(true);
   expect(course.title).toBe("El Arte de Convencer");

@@ -33,7 +33,7 @@ Usa una o dos figuras en los momentos clave; el exceso suena a eslogan.
 **Hábitos que restan credibilidad.**
 
 - **Exceso de atenuantes:** “Bueno, nada más quería comentar, a lo mejor, si les parece…”.
-- **Justificarte antes de hablar:** “No soy experto, pero…”, “Perdón que les quite tiempo…”.
+- **Justificarte antes de hablar:** “No sé mucho del tema, pero…”, “Perdón que les quite tiempo…”.
 - **Quejarte:** “Me dieron muy poco tiempo para preparar esto.”
 - **Palabras absolutas:** “siempre”, “nunca”, “todos”, “nadie”. Una sola excepción destruye la frase.
 
