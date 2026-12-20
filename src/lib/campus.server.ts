@@ -12,7 +12,15 @@ import {
 import { practiceAction } from "./campus-practice";
 import { handleCoach } from "./coach.server";
 import { draftLabAnalysis, readAnalyses, withAnalyses, writeAnalysis } from "./lab-analysis.server";
-import { narrate, voiceRequestSchema } from "./campus-voice.server";
+import {
+  chooseVoice,
+  chosenVoice,
+  narrate,
+  sampleText,
+  voiceOption,
+  voiceOptions,
+  voiceRequestSchema,
+} from "./campus-voice.server";
 import { handleCertificates } from "./certificates.server";
 import { canReadManual } from "./manual-access";
 import { courseSlides } from "../components/campus/course-fields";
@@ -394,32 +402,49 @@ export async function handleCampus(request: Request, env: unknown): Promise<Resp
         return reply(415, { error: "content-type" });
       const body = voiceRequestSchema.safeParse(await request.json().catch(() => null));
       if (!body.success) return reply(400, { error: "voice-text" });
-      // Narration is for people in the course (or administrators previewing it).
-      const access = await rpc("academy_can_access_program", { target_program: programId });
-      if (!access.ok) return adminRpcError(access);
-      if ((await access.json()) !== true) {
+      const isAdmin = async () => {
         const permission = await rpc("academy_is_admin", {});
-        if (!permission.ok) return adminRpcError(permission);
-        if ((await permission.json()) !== true) return reply(403, { error: "access" });
-      }
+        return permission.ok && (await permission.json()) === true;
+      };
       const storage = z
         .string()
         .min(1)
         .safeParse(bindings.SUPABASE_SERVICE_ROLE_KEY ?? bindings.ACADEMY_SUPABASE_SERVICE_KEY);
-      const result = await narrate(body.data.text, {
-        upstream,
-        storageKey: storage.success ? storage.data : null,
-        bindings,
-      });
-      if (!result.ok) return reply(result.status, { error: result.error });
-      return new Response(result.audio, {
-        status: 200,
-        headers: {
-          "Content-Type": "audio/mpeg",
-          "Cache-Control": "private, max-age=86400",
-          "X-Content-Type-Options": "nosniff",
-          "X-Robots-Tag": "noindex, nofollow, noarchive",
-        },
+      const voiceDeps = { upstream, storageKey: storage.success ? storage.data : null, bindings };
+      const audioReply = (result: Awaited<ReturnType<typeof narrate>>) =>
+        result.ok
+          ? new Response(result.audio, {
+              status: 200,
+              headers: {
+                "Content-Type": result.type,
+                "Cache-Control": "private, max-age=86400",
+                "X-Content-Type-Options": "nosniff",
+                "X-Robots-Tag": "noindex, nofollow, noarchive",
+                "X-Academy-Voice": result.voice,
+              },
+            })
+          : reply(result.status, { error: result.error });
+      if ("text" in body.data) {
+        // Narration is for people in the course (or administrators previewing it).
+        const access = await rpc("academy_can_access_program", { target_program: programId });
+        if (!access.ok) return adminRpcError(access);
+        if ((await access.json()) !== true && !(await isAdmin()))
+          return reply(403, { error: "access" });
+        return audioReply(await narrate(body.data.text, voiceDeps));
+      }
+      // Trying and choosing voices is for administrators only.
+      if (!(await isAdmin())) return reply(403, { error: "access" });
+      if ("sample" in body.data)
+        return audioReply(await narrate(sampleText, voiceDeps, voiceOption(body.data.sample)));
+      if ("select" in body.data) {
+        if (!(await chooseVoice(body.data.select, voiceDeps)))
+          return reply(503, { error: "voice-storage" });
+        return reply(200, { voice: body.data.select });
+      }
+      const current = await chosenVoice(voiceDeps);
+      return reply(200, {
+        voice: current.id,
+        options: voiceOptions.map(({ id, label, description }) => ({ id, label, description })),
       });
     }
     if (coach) return await handleCoach(request, { rpc, reply, programId, bindings });

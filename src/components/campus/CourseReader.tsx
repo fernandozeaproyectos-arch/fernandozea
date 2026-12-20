@@ -15,6 +15,7 @@ import type { PracticeAttempt } from "@/lib/campus-practice";
 import fzLogo from "@/assets/fz-logo.png.asset.json";
 import { PracticeStudio } from "./PracticeStudio";
 import { narrationSpeeds, SlideBody, slideSegments, useNarrator } from "./SlideBody";
+import { VoicePicker } from "./VoicePicker";
 import { useEffect, useMemo, useRef, useState } from "react";
 import {
   ArrowLeft,
@@ -917,7 +918,7 @@ export function CourseReader({
             }}
           >
             <div
-              className={`relative border-b border-slate-700 bg-slate-900 px-5 py-3 sm:px-10 ${narrator.supported && canNarrate ? "sm:pr-52" : ""}`}
+              className={`relative border-b border-slate-700 bg-slate-900 px-5 py-3 sm:px-10 ${narrator.supported && canNarrate ? "sm:pr-72" : ""}`}
             >
               {narrator.supported && canNarrate && (
                 <div className="relative mb-2 flex items-center justify-end gap-1.5 sm:absolute sm:right-10 sm:top-3 sm:mb-0">
@@ -967,6 +968,7 @@ export function CourseReader({
                       </option>
                     ))}
                   </select>
+                  {preview && <VoicePicker />}
                   {!narrationSeen && (
                     <span className="campus-new-hint pointer-events-none absolute right-0 top-full z-30 mt-2 w-60 rounded-xl border border-amber-200/70 bg-slate-950 px-3 py-2 text-left text-xs text-slate-100 shadow-xl">
                       <b className="text-amber-200">Nuevo:</b> escucha cada diapositiva con voz

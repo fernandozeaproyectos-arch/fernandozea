@@ -357,6 +357,10 @@ const speedKey = "campus-velocidad";
 
 /** Natural narration recorded once by the campus server; null when it is not available. */
 const clips = new Map<string, Promise<string | null>>();
+/** After the academy's voice changes, narration is fetched again in the new voice. */
+export function clearVoiceClips() {
+  clips.clear();
+}
 function voiceClip(text: string): Promise<string | null> {
   let clip = clips.get(text);
   if (!clip) {
