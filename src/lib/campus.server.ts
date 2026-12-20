@@ -11,6 +11,7 @@ import {
 } from "./campus-lab";
 import { practiceAction } from "./campus-practice";
 import { handleCoach } from "./coach.server";
+import { draftLabAnalysis } from "./lab-analysis.server";
 import { handleCertificates } from "./certificates.server";
 import { canReadManual } from "./manual-access";
 import { courseSlides } from "../components/campus/course-fields";
@@ -398,6 +399,29 @@ export async function handleCampus(request: Request, env: unknown): Promise<Resp
         if (studentPreview) return reply(405, { error: "method" });
         const action = labAction.safeParse(await request.json().catch(() => null));
         if (!action.success) return reply(400, { error: "lab-data" });
+        if (action.data.action === "analysis") {
+          const saved = await rpc("academy_admin_lab_analysis", {
+            ...params,
+            target_video: action.data.video_id,
+            value: action.data.analysis,
+            publish: action.data.publish,
+          });
+          return saved.ok ? reply(200, await saved.json()) : labRpcError(saved);
+        }
+        if (action.data.action === "analysis-draft") {
+          const draft = action.data;
+          // The admin catalog both checks the role and returns the unpublished video to analyse.
+          const catalog = await rpc("academy_lab_catalog", { ...params, admin_view: true });
+          if (!catalog.ok) return labRpcError(catalog);
+          const parsed = labCatalogSchema.safeParse(await catalog.json().catch(() => null));
+          if (!parsed.success) return reply(502, { error: "lab-catalog-contract" });
+          const video = parsed.data.videos.find(({ id }) => id === draft.video_id);
+          if (!video) return reply(404, { error: "lab-video-missing" });
+          const result = await draftLabAnalysis(video, draft, bindings);
+          return result.ok
+            ? reply(200, { analysis: result.analysis })
+            : reply(result.status, { error: result.error });
+        }
         const result = await rpc("academy_lab_write", { ...params, payload: action.data });
         if (!result.ok) return labRpcError(result);
         const body = await result.json().catch(() => null);
@@ -461,7 +485,12 @@ export async function handleCampus(request: Request, env: unknown): Promise<Resp
             studentPreview
               ? {
                   ...catalog.data,
-                  videos: catalog.data.videos.filter((video) => video.published),
+                  // The student preview shows only what students see: published videos and analyses.
+                  videos: catalog.data.videos
+                    .filter((video) => video.published)
+                    .map(({ analysis, ...video }) =>
+                      video.analysis_published ? { ...video, analysis } : video,
+                    ),
                   activity: [],
                 }
               : catalog.data,
@@ -1038,6 +1067,7 @@ async function labRpcError(response: Response) {
       "Unknown video": "lab-video-missing",
       "Unavailable video": "lab-video-unavailable",
       "Invalid program": "lab-program",
+      "Empty analysis": "lab-analysis-empty",
     };
     const error = reasons[detail.message as keyof typeof reasons];
     if (typeof error === "string") return reply(400, { error });

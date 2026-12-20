@@ -5,6 +5,7 @@ import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Textarea } from "@/components/ui/textarea";
 import { labRequest, loadLabCatalog } from "@/lib/campus-lab-client";
+import { LabAnalysisEditor } from "./LabAnalysisEditor";
 import {
   labAction,
   labThumbnailUrl,
@@ -876,19 +877,30 @@ export function OratoryLabAdmin() {
           </nav>
           {tab === "videos" &&
             (editing !== null ? (
-              <VideoEditor
-                key={editing}
-                video={selected}
-                categories={catalog.categories}
-                videos={catalog.videos}
-                busy={busy}
-                save={save}
-                serverError={error}
-                close={() => {
-                  setEditing(null);
-                  setError("");
-                }}
-              />
+              <>
+                <VideoEditor
+                  key={editing}
+                  video={selected}
+                  categories={catalog.categories}
+                  videos={catalog.videos}
+                  busy={busy}
+                  save={save}
+                  serverError={error}
+                  close={() => {
+                    setEditing(null);
+                    setError("");
+                  }}
+                />
+                {selected && (
+                  <LabAnalysisEditor
+                    key={`${selected.id}:${selected.analysis_published ? "p" : "d"}`}
+                    video={selected}
+                    save={save}
+                    busy={busy}
+                    serverError={error}
+                  />
+                )}
+              </>
             ) : (
               <div className="space-y-6">
                 <div className="flex flex-wrap items-end justify-between gap-4">

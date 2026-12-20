@@ -55,6 +55,74 @@ export function youtubeEmbed(
   return url.href;
 }
 
+/** Criteria of the professional analysis; the first ones match the campus practice rubric. */
+export const analysisCriteria = [
+  "Claridad de idea",
+  "Estructura",
+  "Apertura y cierre",
+  "Evidencia y argumentos",
+  "Voz y pausas",
+  "Lenguaje corporal y mirada",
+  "Conexión con la audiencia",
+  "Presencia y autenticidad",
+] as const;
+
+const line = (max: number) => z.string().trim().min(1).max(max);
+export const labAnalysisSchema = z.object({
+  verdict: z.string().trim().max(400),
+  summary: z.string().trim().max(1500),
+  scores: z
+    .array(
+      z.object({
+        criterion: z.enum(analysisCriteria),
+        score: z.number().int().min(1).max(5),
+        comment: z.string().trim().max(600),
+      }),
+    )
+    .max(analysisCriteria.length),
+  moments: z
+    .array(
+      z.object({
+        seconds: z.number().int().min(0).max(86400),
+        kind: z.enum(["fortaleza", "mejora"]),
+        note: line(500),
+      }),
+    )
+    .max(10),
+  imitate: z.array(line(300)).max(6),
+  avoid: z.array(line(300)).max(6),
+  exercise: z.string().trim().max(800),
+  /** What the analysis is based on: watching the video, its transcript, or the academy's notes only. */
+  basis: z.enum(["video", "transcript", "manual"]),
+});
+export type LabAnalysis = z.infer<typeof labAnalysisSchema>;
+
+export const emptyAnalysis: LabAnalysis = {
+  verdict: "",
+  summary: "",
+  scores: [],
+  moments: [],
+  imitate: [],
+  avoid: [],
+  exercise: "",
+  basis: "manual",
+};
+
+/** A stored analysis, or null when there is none (or it predates this format). */
+export function readAnalysis(value: unknown): LabAnalysis | null {
+  const parsed = labAnalysisSchema.safeParse(value);
+  return parsed.success && parsed.data.verdict ? parsed.data : null;
+}
+
+export const asClock = (total: number) => {
+  const hours = Math.floor(total / 3600);
+  const minutes = Math.floor((total % 3600) / 60);
+  const seconds = String(total % 60).padStart(2, "0");
+  return hours
+    ? `${hours}:${String(minutes).padStart(2, "0")}:${seconds}`
+    : `${minutes}:${seconds}`;
+};
+
 export type LabCategory = { id: string; name: string; sort_order: number };
 export type LabVideo = {
   id: string;
@@ -71,6 +139,9 @@ export type LabVideo = {
   sort_order: number;
   featured: boolean;
   published: boolean;
+  /** Present for administrators, and for everyone once it is published. */
+  analysis?: unknown;
+  analysis_published?: boolean;
 };
 export type LabActivity = {
   video_id: string;
@@ -132,6 +203,9 @@ export const labCatalogSchema: z.ZodType<LabCatalog> = z.object({
       sort_order: z.number().int(),
       featured: z.boolean(),
       published: z.boolean(),
+      // Absent until migration 0009 is applied.
+      analysis: z.unknown().optional(),
+      analysis_published: z.boolean().optional(),
     }),
   ),
   activity: z.array(
@@ -159,6 +233,20 @@ export const labAction = z.discriminatedUnion("action", [
       .array(z.object({ youtube_id: id, title, thumbnail }))
       .min(1)
       .max(30),
+  }),
+  z.object({
+    action: z.literal("analysis"),
+    video_id: uuid,
+    analysis: labAnalysisSchema,
+    publish: z.boolean(),
+  }),
+  z.object({
+    action: z.literal("analysis-draft"),
+    video_id: uuid,
+    /** Optional transcript pasted from YouTube; used when the model cannot watch the video. */
+    transcript: z.string().trim().max(60000),
+    /** What the academy wants the analysis to focus on. */
+    notes: z.string().trim().max(2000),
   }),
   z.object({
     action: z.literal("activity"),

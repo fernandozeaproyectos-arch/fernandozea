@@ -5,8 +5,10 @@ import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Textarea } from "@/components/ui/textarea";
 import { labRequest, loadLabCatalog } from "@/lib/campus-lab-client";
+import { LabAnalysisView } from "./LabAnalysisView";
 import {
   labTypes,
+  readAnalysis,
   youtubeEmbed,
   youtubeThumbnail,
   youtubeWatch,
@@ -58,6 +60,8 @@ export function OratoryLab({
   const [busy, setBusy] = useState(false);
   const [feedback, setFeedback] = useState("");
   const [notice, setNotice] = useState("");
+  /** A key moment chosen in the analysis: the player restarts there. */
+  const [seek, setSeek] = useState<number | null>(null);
 
   useEffect(() => {
     let active = true;
@@ -108,6 +112,7 @@ export function OratoryLab({
 
   function openVideo(id: string) {
     setSelected(id);
+    setSeek(null);
     setReflection(activity.get(id)?.reflection ?? "");
     setFeedback("");
     setNotice("");
@@ -215,8 +220,14 @@ export function OratoryLab({
             </p>
           </div>
           <iframe
+            key={seek ?? "start"}
+            id="lab-player"
             className="aspect-video w-full rounded-md bg-background"
-            src={youtubeEmbed(video)}
+            src={
+              seek === null
+                ? youtubeEmbed(video)
+                : youtubeEmbed({ ...video, start_seconds: seek }) + "&autoplay=1"
+            }
             title={video.title}
             referrerPolicy="strict-origin-when-cross-origin"
             allow="encrypted-media; picture-in-picture; fullscreen"
@@ -261,6 +272,20 @@ export function OratoryLab({
               <p className="mt-1 whitespace-pre-wrap break-words">{video.observation}</p>
             </div>
           )}
+          {(() => {
+            const analysis = video.analysis_published ? readAnalysis(video.analysis) : null;
+            return analysis ? (
+              <LabAnalysisView
+                analysis={analysis}
+                onSeek={(seconds) => {
+                  setSeek(seconds);
+                  document
+                    .getElementById("lab-player")
+                    ?.scrollIntoView({ behavior: "smooth", block: "center" });
+                }}
+              />
+            ) : null;
+          })()}
           <form
             className="space-y-3 border-t border-border pt-4"
             onSubmit={(event) => {
