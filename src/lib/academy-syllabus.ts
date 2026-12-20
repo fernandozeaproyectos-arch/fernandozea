@@ -3,7 +3,7 @@
  *
  * Todos los cursos comparten la misma arquitectura: en la modalidad autodidacta las clases 1, 6 y 12
  * son en vivo (diagnóstico, evaluación intermedia y discurso final); en la mentoría las 12 son en vivo.
- * El contenido completo de cada clase vive en el campus, solo para alumnos inscritos.
+ * El contenido completo de cada clase vive en el campus, solo para personas inscritas.
  */
 export type SyllabusClass = { title: string; detail: string };
 

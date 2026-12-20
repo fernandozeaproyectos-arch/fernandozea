@@ -43,7 +43,7 @@ Por eso trabajarás **un solo tema en tres registros**. Elige algo que conozcas 
 
 **La prueba que atraviesa los tres registros:** la prueba de la luz de la clase 1. En ningún registro dices algo que no podrías explicar abiertamente a tu público.
 
-**La comparación con tu punto de partida.** Antes de presentar, repetirás el diagnóstico de 90 segundos de la clase 1 con las mismas instrucciones. No para medir si “ya eres bueno”, sino para ver qué cambió y qué sigue.
+**La comparación con tu punto de partida.** Antes de presentar, repetirás el diagnóstico de 90 segundos de la clase 1 con las mismas instrucciones. No para medir si “ya lo haces bien”, sino para ver qué cambió y qué sigue.
 
 ## Lo que dice la evidencia
 

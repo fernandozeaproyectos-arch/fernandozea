@@ -41,7 +41,7 @@ export const Route = createFileRoute("/academia_/admin")({
       { title: "Administración del campus | Academia de Oratoria Fernando Zea" },
       {
         name: "description",
-        content: "Administración privada de alumnas, clases y materiales de Academia de Oratoria Fernando Zea.",
+        content: "Administración privada del alumnado, clases y materiales de Academia de Oratoria Fernando Zea.",
       },
       { property: "og:title", content: "Administración del campus | Academia de Oratoria Fernando Zea" },
       {
@@ -146,7 +146,7 @@ function Admin() {
           aria-pressed={view === "applicants"}
           onClick={() => setView("applicants")}
         >
-          Alumnas
+          Alumnado
         </Button>
         <Button
           variant={view === "questions" ? "default" : "outline"}
@@ -293,7 +293,7 @@ function Applicants() {
       {notice && <p role="status">{notice}</p>}
       {(error || failure) && <p role="alert">{error || failure}</p>}
       {!data && !error && <p role="status">Cargando solicitudes…</p>}
-      {rows?.length === 0 && <p>No hay alumnas con este estado.</p>}
+      {rows?.length === 0 && <p>No hay estudiantes con este estado.</p>}
       {rows?.map((applicant) => (
         <article
           key={applicant.id}
@@ -477,7 +477,7 @@ function ApplicantResponses({ applicant }: { applicant: Applicant }) {
             <h4 className="font-semibold">Respuestas escritas</h4>
             {written.length === 0 && (
               <p className="text-sm text-muted-foreground">
-                No hay respuestas de actividades sincronizadas con esta cuenta. Si la alumna ya
+                No hay respuestas de actividades sincronizadas con esta cuenta. Si la persona ya
                 respondió, debe volver al campus desde la misma pestaña, navegador y dispositivo
                 antes de repetir las actividades; allí pueden quedar respuestas pendientes de
                 sincronizar.
@@ -916,7 +916,7 @@ function Questions() {
                     setEditing({ ...editing, hidden: event.currentTarget.checked })
                   }
                 />{" "}
-                Ocultar a las alumnas
+                Ocultar al alumnado
               </label>
               <div className="flex flex-wrap gap-2">
                 <Button type="submit" disabled={busy || !editing.label.trim()}>

@@ -95,7 +95,7 @@ c) “¿Otra vez? Deberías organizarte mejor.”
 R: b · Aplica el disco rayado (Smith, 1975): reconoce al otro y repite el no sin nuevas justificaciones. La primera respuesta es pasiva y la tercera, agresiva.
 
 P: En una junta, alguien dice que tu propuesta “no tiene ni pies ni cabeza”. ¿Cuál es la respuesta más asertiva?
-a) Quedarte callado y luego comentar con otros que esa persona nunca aporta nada.
+a) Guardar silencio y luego comentar con otros que esa persona nunca aporta nada.
 b) “Puede que no la haya explicado bien. ¿Qué parte te parece más débil? Me interesa revisarla.”
 c) “Pues la tuya tampoco es brillante.”
 R: b · Es un banco de niebla: reconoce la parte posible de la crítica y abre la conversación sin atacar. La primera es pasivo-agresiva y la tercera, agresiva.

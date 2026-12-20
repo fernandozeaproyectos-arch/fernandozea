@@ -72,7 +72,7 @@ En el trabajo pasa lo mismo. “Mándame lo del cliente” genera tres preguntas
 
 ? En tu escalera de inferencias, ¿en qué peldaño dejaste los hechos y empezaste a contarte una historia?
 
-? ¿En qué tema eres experto y por eso podrías estar explicando peor de lo que crees?
+? ¿Qué tema dominas tanto que por eso podrías estar explicando peor de lo que crees?
 
 ? Cuando pediste a alguien que resumiera lo que entendió, ¿qué diferencia encontraste con lo que tú querías decir?
 

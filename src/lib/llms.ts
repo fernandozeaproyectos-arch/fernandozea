@@ -108,7 +108,7 @@ ${continuousText}
 ## Preguntas frecuentes
 ${ACADEMY_FAQ.map(({ question, answer }) => `### ${question}\n${answer}`).join("\n\n")}
 
-## Testimonios de alumnos (transcripción)
+## Testimonios (transcripción)
 ${academyTestimonials.map((item) => `- "${item.transcript}"`).join("\n")}
 
 ## Enlaces

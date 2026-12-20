@@ -60,7 +60,7 @@ export function ManualReader({ kind }: { kind: "instructor" | "participant" }) {
           ? "Cerrar manual"
           : kind === "instructor"
             ? "Manual del instructor"
-            : "Manual de la participante"}
+            : "Manual del curso"}
       </Button>
       {open && (
         <div data-campus-panel className="mt-4 min-w-0 space-y-4" onContextMenu={(event) => event.preventDefault()}>
@@ -138,7 +138,7 @@ export function ManualReader({ kind }: { kind: "instructor" | "participant" }) {
               >
                 <img
                   src={image}
-                  alt={`Manual ${kind === "instructor" ? "del instructor" : "de la participante"}, página ${page}`}
+                  alt={`Manual ${kind === "instructor" ? "del instructor" : "del curso"}, página ${page}`}
                   draggable={false}
                   className="block h-auto max-w-none select-none"
                   style={{ width: `${zoom}%` }}

@@ -34,8 +34,8 @@ Tres herramientas prácticas acompañan este modelo:
   emoción ayuda a tomar distancia de ella. Cuanto más preciso el vocabulario, mejor: no es lo mismo
   frustración que decepción.
 - **Reinterpretar la activación.** El corazón acelerado antes de una conversación importante no
-  significa necesariamente miedo; también puede ser energía disponible. Decirte “estoy
-  entusiasmado” suele funcionar mejor que intentar convencerte de que estás tranquilo.
+  significa necesariamente miedo; también puede ser energía disponible. Decirte “siento
+  entusiasmo” suele funcionar mejor que intentar convencerte de que sientes calma.
 - **La pausa.** Entre lo que te dicen y lo que respondes cabe una respiración. Una exhalación larga
   y una frase puente (“déjame pensarlo un segundo”) evitan muchas respuestas automáticas.
 
@@ -56,8 +56,8 @@ Ese es el corazón de **cuestionar** en nuestro método: revisar la historia ant
   emoción de rostros con expresiones emocionales se asociaba con menor actividad de la amígdala que otras formas de
   procesarlas. Es la base de “nombrarlo para domarlo”.
 - **Brooks (2014)**, en *Journal of Experimental Psychology: General*, mostró que las personas que se
-  decían “estoy entusiasmado” antes de cantar, hablar en público o resolver problemas de matemáticas
-  se desempeñaban mejor que quienes se decían “estoy tranquilo” o “estoy nervioso”.
+  decían “siento entusiasmo” antes de cantar, hablar en público o resolver problemas de matemáticas
+  se desempeñaban mejor que quienes se decían “siento calma” o “siento nervios”.
 - **Ellis (1962)**, con el modelo A-B-C, y **Beck (1976)**, con la terapia cognitiva, sentaron las bases del trabajo con
   creencias que hoy usa la psicología clínica. Aquí lo aplicamos a la comunicación cotidiana, no como
   terapia.
@@ -116,9 +116,9 @@ P: Antes de pedir un aumento sientes el corazón acelerado. ¿Qué te conviene d
 a) “Estoy entusiasmado, tengo energía para esta conversación”.
 b) “Cálmate, no pasa nada”, repetido hasta que se te quite.
 c) Nada: es mejor ignorar lo que sientes.
-R: a · En los estudios de Brooks (2014), reinterpretar la activación como entusiasmo mejoró el desempeño más que decirse “estoy tranquilo”.
+R: a · En los estudios de Brooks (2014), reinterpretar la activación como entusiasmo mejoró el desempeño más que decirse “siento calma”.
 
-P: Tu compañero no te saluda en la mañana y pasas el día convencido de que está molesto contigo. ¿Dónde está la clave para cambiar cómo te sientes?
+P: Una persona de tu equipo no te saluda en la mañana y pasas el día con la idea de que tiene algo contra ti. ¿Dónde está la clave para cambiar cómo te sientes?
 a) En el acontecimiento: exigirle que te salude.
 b) En la creencia: revisar si hay evidencia de que está molesto o si hay otras explicaciones.
 c) En la consecuencia: aguantar la ansiedad hasta que pase.

@@ -96,7 +96,7 @@ export const INCLUDED: { title: string; detail: string; soon?: boolean }[] = [
   {
     title: "Laboratorio de Oratoria",
     detail:
-      "Videoteca de ejercicios y ejemplos para observar, practicar y guardar tus reflexiones, abierta a todos los alumnos.",
+      "Videoteca de ejercicios y ejemplos para observar, practicar y guardar tus reflexiones, abierta a todo el alumnado.",
   },
   {
     title: "Prácticas orales con retroalimentación",
@@ -106,7 +106,7 @@ export const INCLUDED: { title: string; detail: string; soon?: boolean }[] = [
   {
     title: "Coach Interactivo del Método Fernando Zea",
     detail:
-      "Herramienta de práctica que analiza tu ritmo, tus pausas, tus muletillas, tu mensaje y tu estructura para que llegues mejor preparado a clase. Autodidacta: 8 análisis al mes; mentoría: 20.",
+      "Herramienta de práctica que analiza tu ritmo, tus pausas, tus muletillas, tu mensaje y tu estructura para que llegues a clase con más preparación. Autodidacta: 8 análisis al mes; mentoría: 20.",
   },
   {
     title: "Diploma con folio y código QR",

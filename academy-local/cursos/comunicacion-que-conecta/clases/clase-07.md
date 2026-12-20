@@ -24,8 +24,8 @@ petición**:
 1. **Hecho (observación).** Lo que una cámara habría grabado: concreto, sin adjetivos ni
    generalizaciones. “Ayer llegaste a las 9:40 y la junta era a las 9:00” es un hecho. “Siempre llegas
    tarde” es una evaluación.
-2. **Emoción.** Lo que sientes, nombrado con precisión: preocupado, frustrado, cansado, triste,
-   inquieto. Cuidado con los **falsos sentimientos**: “me siento ignorado”, “me siento manipulado” o
+2. **Emoción.** Lo que sientes, nombrado con precisión: preocupación, frustración, cansancio, tristeza,
+   inquietud. Cuidado con los **falsos sentimientos**: “siento que me ignoras”, “siento que me manipulas” o
    “siento que no te importa” no describen lo que ocurre dentro de ti, sino lo que crees que la otra
    persona te hizo. Son interpretaciones disfrazadas de emoción. Detrás de “me siento ignorado” puede
    haber tristeza, soledad o enojo; nombra eso.

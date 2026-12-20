@@ -284,7 +284,7 @@ function Academia() {
               </Button>
             </div>
             <p className="mt-4 text-sm text-muted-foreground">
-              ¿Ya eres alumno?{" "}
+              ¿Ya tienes acceso al campus?{" "}
               <Link
                 to="/academia/campus"
                 search={{}}
@@ -578,14 +578,14 @@ function Academia() {
       {/* 6. Testimonios */}
       <section id="testimonios" aria-labelledby="testimonios-titulo" className={SECTION}>
         <div className="container-px mx-auto max-w-7xl">
-          <Heading id="testimonios-titulo">Lo que cuentan nuestros alumnos</Heading>
+          <Heading id="testimonios-titulo">Lo que cuentan quienes ya entrenaron aquí</Heading>
           <p className="mt-4 max-w-2xl leading-relaxed text-muted-foreground">
             Escucha cómo vivieron las clases y qué les ayudó a expresarse con más seguridad. Cada
             video incluye subtítulos y su transcripción.
           </p>
           <Carousel
             setApi={setTestimonialApi}
-            aria-label="Testimonios de alumnos"
+            aria-label="Testimonios"
             aria-roledescription="carrusel"
             opts={{
               align: "start",

@@ -38,6 +38,8 @@ Criterios:
 - "strengths": exactamente 3 fortalezas concretas que se notan en esta práctica.
 - "improvements": exactamente 2 mejoras concretas y accionables para la siguiente toma.
 Estilo: trato de tú, cálido, directo y específico; cita frases breves de la práctica cuando ayude.
+Usa lenguaje neutro de género: no asumas si la persona es hombre o mujer y evita adjetivos con
+género dirigidos a ella (escribe "hablaste con seguridad", no "estuviste seguro" ni "segura").
 No inventes datos sobre la persona ni evalúes su apariencia, su acento o temas personales. No das
 diagnósticos de salud ni de voz. Evalúas solo la comunicación; no sustituyes al instructor.`;
 

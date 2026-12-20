@@ -224,7 +224,7 @@ function VideoEditor({
     if (
       video?.published &&
       !published &&
-      !window.confirm("¿Retirar este video de la biblioteca de las alumnas?")
+      !window.confirm("¿Retirar este video de la biblioteca del alumnado?")
     )
       return;
     if (await save(payload.data, published ? "Video publicado." : "Borrador guardado.")) close();
@@ -374,7 +374,7 @@ function VideoEditor({
               {(
                 [
                   ["description", "Descripción breve", 3000],
-                  ["observation", "Qué debe observar la alumna", 3000],
+                  ["observation", "Qué debe observar cada estudiante", 3000],
                   ["question", "Pregunta de reflexión (opcional)", 1000],
                 ] as const
               ).map(([key, label, limit]) => (
@@ -613,7 +613,7 @@ function Review() {
   return (
     <div className={panel}>
       <h3 className="font-display text-xl">Avance y reflexiones</h3>
-      <Field name="lab-review-student" label="Alumna">
+      <Field name="lab-review-student" label="Estudiante">
         <select
           id="lab-review-student"
           className={selectClass}
@@ -624,7 +624,7 @@ function Review() {
             setStudent(event.currentTarget.value);
           }}
         >
-          <option value="">Seleccionar alumna</option>
+          <option value="">Seleccionar estudiante</option>
           {students?.map(({ id, full_name, email }) => (
             <option key={id} value={id}>
               {full_name} · {email}
@@ -632,7 +632,7 @@ function Review() {
           ))}
         </select>
       </Field>
-      {!students && !error && <p role="status">Cargando alumnas…</p>}
+      {!students && !error && <p role="status">Cargando alumnado…</p>}
       {student && !review && !error && <p role="status">Cargando actividad…</p>}
       {error && <p role="alert">{error}</p>}
       {review && (
@@ -642,7 +642,7 @@ function Review() {
         </p>
       )}
       {review?.length === 0 && (
-        <p className="text-muted-foreground">Esta alumna aún no registra actividad.</p>
+        <p className="text-muted-foreground">Esta persona aún no registra actividad.</p>
       )}
       {review?.map((item) => (
         <div className="space-y-2 rounded-md border border-border p-3" key={item.video_id}>
@@ -798,7 +798,7 @@ export function OratoryLabAdmin() {
     if (
       !window.confirm(
         published
-          ? `¿Publicar «${video.title}» en la biblioteca de las alumnas?`
+          ? `¿Publicar «${video.title}» en la biblioteca del alumnado?`
           : `¿Retirar «${video.title}»? Pasará a borrador.`,
       )
     )
@@ -993,7 +993,7 @@ export function OratoryLabAdmin() {
                     <p className="mt-1 text-sm text-muted-foreground">
                       {catalog.videos.length
                         ? "Prueba con otra búsqueda o cambia los filtros."
-                        : "Agrega tu primer video de YouTube para preparar un recurso para tus alumnas."}
+                        : "Agrega tu primer video de YouTube para preparar un recurso para tu alumnado."}
                     </p>
                   </div>
                 )}

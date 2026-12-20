@@ -91,7 +91,7 @@ export const academyCourses = [
     description:
       "Prepara tus entrevistas con el jurado, la pregunta final y tu presencia en el escenario. Curso de 12 clases: autodidacta con tres clases en vivo o mentoría en vivo por Zoom o presencial en Guadalajara.",
     audience:
-      "Aspirantes y participantes en certámenes que quieran comunicar sus ideas con claridad ante un jurado, medios o público.",
+      "Aspirantes, candidatas y reinas de belleza que quieran comunicar sus ideas con claridad y seguridad ante un jurado, los medios o el público.",
     goal: "Ensaya una presentación personal y prepara respuestas que expliquen tu postura con una razón y un ejemplo, incluso si el jurado cambia la pregunta.",
     topics: [
       {
@@ -453,7 +453,7 @@ export const academyCourses = [
       },
       {
         title: "Exponer un trabajo o un informe",
-        detail: "Presentas sin leer, con una estructura que te ordena aunque te pongas nervioso.",
+        detail: "Presentas sin leer, con una estructura que te ordena aunque sientas nervios.",
       },
       {
         title: "Un brindis o unas palabras en un evento familiar",
@@ -466,7 +466,7 @@ export const academyCourses = [
       },
       {
         title: "Dar una opinión distinta en una conversación",
-        detail: "Dices lo que piensas con calma y respeto, sin quedarte callado ni subir el tono.",
+        detail: "Dices lo que piensas con calma y respeto, sin guardar silencio ni subir el tono.",
       },
     ],
     adaptation: [
@@ -505,7 +505,7 @@ export const academyCourses = [
           "No. Empiezas desde tu nivel actual con un diagnóstico grabado y cada clase entrena una sola habilidad.",
       },
       {
-        question: "¿Me sirve si soy muy tímido?",
+        question: "¿Me sirve si la timidez me frena?",
         answer:
           "Sí. La práctica es gradual y tú eliges con qué situación empezar. Si el miedo a hablar te impide hacer tu vida diaria, te recomendamos acompañarlo con atención psicológica: el curso entrena comunicación, no sustituye una terapia.",
       },
@@ -524,7 +524,7 @@ export const academyCourses = [
     description:
       "Club de Oratoria del Método Fernando Zea, abierto a cualquier persona: cuatro clases en vivo al mes para hablar frente a un grupo real con improvisación, discursos preparados, evaluación con rúbrica y un torneo semestral. Pagas mes a mes y cancelas cuando quieras. Zoom o presencial en Guadalajara, individual o en grupo.",
     audience:
-      "Cualquier persona que quiera practicar oratoria de forma constante frente a un grupo real: egresados de la academia, profesionales que ya hablan en público y quieren pulir su estilo, o quien prefiere empezar con un mes de práctica.",
+      "Cualquier persona que quiera practicar oratoria de forma constante frente a un grupo real: personas egresadas de la academia, profesionales que ya hablan en público y quieren pulir su estilo, o quien prefiere empezar con un mes de práctica.",
     goal: "Cada mes eliges un reto, lo practicas en el club y lo comparas con tu punto de partida en la sesión de evaluación.",
     continuous: true,
     topics: [

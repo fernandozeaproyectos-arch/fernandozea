@@ -48,9 +48,9 @@ Para ahorrar energía, la mente usa atajos: si mucha gente lo hace, probablement
 
 ## Ejemplo
 
-Un taller de finanzas personales tiene esta página de venta: “¡Solo hoy! Últimos 3 lugares. Más de 10,000 alumnos felices. Recomendado por expertos”.
+Un taller de finanzas personales tiene esta página de venta: “¡Solo hoy! Últimos 3 lugares. Más de 10,000 estudiantes felices. Recomendado por expertos”.
 
-**Auditoría:** escasez (“solo hoy”, “últimos 3”), prueba social (“10,000 alumnos”), autoridad (“expertos”). Pero el taller abre cada mes, no hay límite de cupo, la cifra no se puede verificar y los “expertos” no tienen nombre.
+**Auditoría:** escasez (“solo hoy”, “últimos 3”), prueba social (“10,000 estudiantes”), autoridad (“expertos”). Pero el taller abre cada mes, no hay límite de cupo, la cifra no se puede verificar y los “expertos” no tienen nombre.
 
 **Versión ética:** “El próximo grupo empieza el 3 de marzo y cierra inscripciones el 28 de febrero. El grupo es de 25 personas para que cada una reciba revisión de su presupuesto. En 2025 terminaron el taller 312 personas; puedes leer sus comentarios sin editar en nuestra página. Lo imparte una planificadora financiera certificada con 12 años de práctica. Si no te sirve en la primera sesión, te devolvemos tu pago.”
 

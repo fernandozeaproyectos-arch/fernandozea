@@ -204,14 +204,14 @@ export function InstructorStudio() {
       {submissions?.length === 0 && <p>Todavía no hay grabaciones entregadas.</p>}
       {!!people.size && (
         <div className="space-y-2">
-          <Label htmlFor="evaluation-student">Alumna</Label>
+          <Label htmlFor="evaluation-student">Estudiante</Label>
           <select
             id="evaluation-student"
             value={selection}
             onChange={(event) => setSelection(event.currentTarget.value)}
             className="block rounded-md border border-input bg-background p-2"
           >
-            <option value="">Todas las alumnas</option>
+            <option value="">Todo el alumnado</option>
             {[...people].map(([id, name]) => (
               <option key={id} value={id}>
                 {name}
@@ -346,7 +346,7 @@ function Submission({ attempt, onSaved }: { attempt: PracticeAttempt; onSaved: (
           ))}
         </fieldset>
         <label className="block space-y-2 text-sm">
-          <span>Retroalimentación para la alumna</span>
+          <span>Retroalimentación para la persona participante</span>
           <Textarea
             value={feedback}
             disabled={busy}

@@ -25,7 +25,7 @@ export async function labRequest<T>(query = "", action?: LabAction): Promise<T> 
         "La base de datos no confirmó el guardado. Actualiza la biblioteca antes de volver a guardar.",
       "lab-data": "La solicitud contiene datos inválidos. Revisa los campos y vuelve a guardar.",
       "lab-url": "Pega un enlace válido de YouTube.",
-      "lab-student": "Selecciona una alumna válida para consultar su actividad.",
+      "lab-student": "Selecciona a una persona inscrita para consultar su actividad.",
       "lab-duplicate-video": "Este video ya está en la biblioteca. Busca su ficha para editarlo.",
       "lab-duplicate-category": "Ya existe una categoría con ese nombre. Elige otro nombre.",
       "lab-category-missing": "La categoría ya no existe. Actualiza la biblioteca y elige otra.",

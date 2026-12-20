@@ -32,7 +32,7 @@ Rogers y Farson (1957) propusieron que escuchar con atención y comprensión, si
 
 Harry Weger y sus colegas (2014) compararon en conversaciones de prueba tres tipos de respuesta: escucha activa con paráfrasis, solo consejo y reconocimientos breves (“ajá”, “entiendo”). Las personas que recibieron escucha activa reportaron sentirse más comprendidas.
 
-Karen Huang y sus colegas (2017) analizaron conversaciones por chat y citas rápidas, y encontraron que quienes hacían más preguntas, en especial preguntas de seguimiento sobre lo que el otro acababa de decir, resultaban más agradables para sus interlocutores. Preguntar no te resta; te hace ver interesado.
+Karen Huang y sus colegas (2017) analizaron conversaciones por chat y citas rápidas, y encontraron que quienes hacían más preguntas, en especial preguntas de seguimiento sobre lo que el otro acababa de decir, resultaban más agradables para sus interlocutores. Preguntar no te resta; muestra tu interés.
 
 Sobre la **sintonía**: Tanya Chartrand y John Bargh (1999) observaron que las personas tienden a imitar sin darse cuenta la postura y los gestos de con quien conversan, y que ser imitado de forma sutil, sin notarlo, se asocia con más agrado. Lo importante es la palabra *sutil*: en esos estudios nadie se daba cuenta de la imitación. La sintonía es una consecuencia de prestar atención genuina, no una técnica para manipular.
 

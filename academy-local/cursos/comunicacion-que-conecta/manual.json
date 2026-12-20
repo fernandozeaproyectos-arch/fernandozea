@@ -753,7 +753,7 @@
     },
     {
      "kind": "prompt",
-     "text": "¿En qué tema eres experto y por eso podrías estar explicando peor de lo que crees?"
+     "text": "¿Qué tema dominas tanto que por eso podrías estar explicando peor de lo que crees?"
     },
     {
      "kind": "prompt",
@@ -1207,7 +1207,7 @@
     },
     {
      "kind": "paragraph",
-     "text": "Karen Huang y sus colegas (2017) analizaron conversaciones por chat y citas rápidas, y encontraron que quienes hacían más preguntas, en especial preguntas de seguimiento sobre lo que el otro acababa de decir, resultaban más agradables para sus interlocutores. Preguntar no te resta; te hace ver interesado."
+     "text": "Karen Huang y sus colegas (2017) analizaron conversaciones por chat y citas rápidas, y encontraron que quienes hacían más preguntas, en especial preguntas de seguimiento sobre lo que el otro acababa de decir, resultaban más agradables para sus interlocutores. Preguntar no te resta; muestra tu interés."
     },
     {
      "kind": "paragraph",
@@ -1628,7 +1628,7 @@
     },
     {
      "kind": "paragraph",
-     "text": "a) Quedarte callado y luego comentar con otros que esa persona nunca aporta nada."
+     "text": "a) Guardar silencio y luego comentar con otros que esa persona nunca aporta nada."
     },
     {
      "kind": "paragraph",
@@ -1705,7 +1705,7 @@
     {
      "question": "En una junta, alguien dice que tu propuesta “no tiene ni pies ni cabeza”. ¿Cuál es la respuesta más asertiva?",
      "options": [
-      "Quedarte callado y luego comentar con otros que esa persona nunca aporta nada.",
+      "Guardar silencio y luego comentar con otros que esa persona nunca aporta nada.",
       "“Puede que no la haya explicado bien. ¿Qué parte te parece más débil? Me interesa revisarla.”",
       "“Pues la tuya tampoco es brillante.”"
      ],
@@ -1773,7 +1773,7 @@
     },
     {
      "kind": "paragraph",
-     "text": "2. Emoción. Lo que sientes, nombrado con precisión: preocupado, frustrado, cansado, triste, inquieto. Cuidado con los falsos sentimientos: “me siento ignorado”, “me siento manipulado” o “siento que no te importa” no describen lo que ocurre dentro de ti, sino lo que crees que la otra persona te hizo. Son interpretaciones disfrazadas de emoción. Detrás de “me siento ignorado” puede haber tristeza, soledad o enojo; nombra eso."
+     "text": "2. Emoción. Lo que sientes, nombrado con precisión: preocupación, frustración, cansancio, tristeza, inquietud. Cuidado con los falsos sentimientos: “siento que me ignoras”, “siento que me manipulas” o “siento que no te importa” no describen lo que ocurre dentro de ti, sino lo que crees que la otra persona te hizo. Son interpretaciones disfrazadas de emoción. Detrás de “me siento ignorado” puede haber tristeza, soledad o enojo; nombra eso."
     },
     {
      "kind": "paragraph",
@@ -2130,7 +2130,7 @@
     },
     {
      "kind": "paragraph",
-     "text": "significa necesariamente miedo; también puede ser energía disponible. Decirte “estoy entusiasmado” suele funcionar mejor que intentar convencerte de que estás tranquilo."
+     "text": "significa necesariamente miedo; también puede ser energía disponible. Decirte “siento entusiasmo” suele funcionar mejor que intentar convencerte de que sientes calma."
     },
     {
      "kind": "paragraph",
@@ -2170,7 +2170,7 @@
     },
     {
      "kind": "paragraph",
-     "text": "decían “estoy entusiasmado” antes de cantar, hablar en público o resolver problemas de matemáticas se desempeñaban mejor que quienes se decían “estoy tranquilo” o “estoy nervioso”."
+     "text": "decían “siento entusiasmo” antes de cantar, hablar en público o resolver problemas de matemáticas se desempeñaban mejor que quienes se decían “siento calma” o “siento nervios”."
     },
     {
      "kind": "paragraph",
@@ -2282,11 +2282,11 @@
     },
     {
      "kind": "paragraph",
-     "text": "Respuesta: a) En los estudios de Brooks (2014), reinterpretar la activación como entusiasmo mejoró el desempeño más que decirse “estoy tranquilo”."
+     "text": "Respuesta: a) En los estudios de Brooks (2014), reinterpretar la activación como entusiasmo mejoró el desempeño más que decirse “siento calma”."
     },
     {
      "kind": "paragraph",
-     "text": "Tu compañero no te saluda en la mañana y pasas el día convencido de que está molesto contigo. ¿Dónde está la clave para cambiar cómo te sientes?"
+     "text": "Una persona de tu equipo no te saluda en la mañana y pasas el día con la idea de que tiene algo contra ti. ¿Dónde está la clave para cambiar cómo te sientes?"
     },
     {
      "kind": "paragraph",
@@ -2374,10 +2374,10 @@
       "Nada: es mejor ignorar lo que sientes."
      ],
      "answer": "a",
-     "explanation": "En los estudios de Brooks (2014), reinterpretar la activación como entusiasmo mejoró el desempeño más que decirse “estoy tranquilo”."
+     "explanation": "En los estudios de Brooks (2014), reinterpretar la activación como entusiasmo mejoró el desempeño más que decirse “siento calma”."
     },
     {
-     "question": "Tu compañero no te saluda en la mañana y pasas el día convencido de que está molesto contigo. ¿Dónde está la clave para cambiar cómo te sientes?",
+     "question": "Una persona de tu equipo no te saluda en la mañana y pasas el día con la idea de que tiene algo contra ti. ¿Dónde está la clave para cambiar cómo te sientes?",
      "options": [
       "En el acontecimiento: exigirle que te salude.",
       "En la creencia: revisar si hay evidencia de que está molesto o si hay otras explicaciones.",
@@ -2852,7 +2852,7 @@
     },
     {
      "kind": "paragraph",
-     "text": "et al. (2015)*, en *Psychological Science, con una muestra mayor que el estudio original, no encontraron esos efectos hormonales ni en la toma de riesgos; solo un pequeño aumento en la sensación de poder reportada. Una postura abierta puede hacerte sentir algo más cómodo, pero no reemplaza la práctica. La confianza duradera viene de la exposición gradual y repetida."
+     "text": "et al. (2015)*, en *Psychological Science, con una muestra mayor que el estudio original, no encontraron esos efectos hormonales ni en la toma de riesgos; solo un pequeño aumento en la sensación de poder reportada. Una postura abierta puede darte algo más de comodidad, pero no reemplaza la práctica. La confianza duradera viene de la exposición gradual y repetida."
     },
     {
      "kind": "heading",
@@ -2860,7 +2860,7 @@
     },
     {
      "kind": "paragraph",
-     "text": "Situación reconocible: alguien quiere dejar de quedarse callado en las juntas de trabajo."
+     "text": "Situación reconocible: alguien quiere dejar de guardar silencio en las juntas de trabajo."
     },
     {
      "kind": "paragraph",
@@ -2892,7 +2892,7 @@
     },
     {
      "kind": "paragraph",
-     "text": "Cada escalón se repite hasta que baja la incomodidad, y solo entonces se sube. El mensaje verdadero: no esperes a sentirte listo; da el paso del tamaño correcto."
+     "text": "Cada escalón se repite hasta que baja la incomodidad, y solo entonces se sube. El mensaje verdadero: no esperes a sentir que ya es el momento; da el paso del tamaño correcto."
     },
     {
      "kind": "heading",
@@ -2984,7 +2984,7 @@
     },
     {
      "kind": "paragraph",
-     "text": "Respuesta: a) Ranehill et al. (2015) no replicaron los cambios hormonales; la postura puede ayudarte a sentirte cómodo, pero no sustituye el entrenamiento."
+     "text": "Respuesta: a) Ranehill et al. (2015) no replicaron los cambios hormonales; la postura puede darte más comodidad, pero no sustituye el entrenamiento."
     },
     {
      "kind": "paragraph",
@@ -3066,7 +3066,7 @@
       "Solo funciona si la postura se mantiene diez minutos."
      ],
      "answer": "a",
-     "explanation": "Ranehill et al. (2015) no replicaron los cambios hormonales; la postura puede ayudarte a sentirte cómodo, pero no sustituye el entrenamiento."
+     "explanation": "Ranehill et al. (2015) no replicaron los cambios hormonales; la postura puede darte más comodidad, pero no sustituye el entrenamiento."
     },
     {
      "question": "Tras una presentación con errores te dices: “Eres un desastre, nunca vas a aprender”. ¿Qué respuesta refleja autocompasión?",

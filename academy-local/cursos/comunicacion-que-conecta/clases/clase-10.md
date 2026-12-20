@@ -60,12 +60,12 @@ proyecto y esto aprendí” es valiente; narrar tu vida personal, no.
 - **Mito desmentido:** “Dos minutos en postura de poder elevan la testosterona y bajan el cortisol”. **Ranehill
   et al. (2015)**, en *Psychological Science*, con una muestra mayor que el estudio original, no
   encontraron esos efectos hormonales ni en la toma de riesgos; solo un pequeño aumento en la sensación
-  de poder reportada. Una postura abierta puede hacerte sentir algo más cómodo, pero no reemplaza la práctica. La confianza duradera viene de la exposición
+  de poder reportada. Una postura abierta puede darte algo más de comodidad, pero no reemplaza la práctica. La confianza duradera viene de la exposición
   gradual y repetida.
 
 ## Ejemplo
 
-Situación reconocible: alguien quiere dejar de quedarse callado en las juntas de trabajo.
+Situación reconocible: alguien quiere dejar de guardar silencio en las juntas de trabajo.
 
 **Lo que suele intentar:** “La próxima junta voy a presentar la propuesta completa frente a la
 dirección”. Es un salto a la zona de pánico; si sale mal, la conclusión será “yo no sirvo para esto”.
@@ -79,7 +79,7 @@ dirección”. Es un salto a la zona de pánico; si sale mal, la conclusión ser
 - Escalón 5: presentar ante la dirección.
 
 Cada escalón se repite hasta que baja la incomodidad, y solo entonces se sube. El mensaje
-verdadero: **no esperes a sentirte listo; da el paso del tamaño correcto.**
+verdadero: **no esperes a sentir que ya es el momento; da el paso del tamaño correcto.**
 
 ## Entrenamiento
 
@@ -119,7 +119,7 @@ P: Antes de una entrevista, alguien te recomienda dos minutos de postura de pode
 a) Los efectos hormonales no se replicaron; lo que construye confianza es la preparación y la práctica.
 b) Es la técnica con más evidencia para ganar seguridad.
 c) Solo funciona si la postura se mantiene diez minutos.
-R: a · Ranehill et al. (2015) no replicaron los cambios hormonales; la postura puede ayudarte a sentirte cómodo, pero no sustituye el entrenamiento.
+R: a · Ranehill et al. (2015) no replicaron los cambios hormonales; la postura puede darte más comodidad, pero no sustituye el entrenamiento.
 
 P: Tras una presentación con errores te dices: “Eres un desastre, nunca vas a aprender”. ¿Qué respuesta refleja autocompasión?
 a) “Estuvo perfecto, no hay nada que mejorar”.
