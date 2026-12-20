@@ -186,38 +186,53 @@ async function generate(text: string, option: VoiceOption, deps: Deps): Promise<
   }
   const key = z.string().min(1).safeParse(deps.bindings.LOVABLE_API_KEY);
   if (!key.success) return { ok: false, status: 503, error: "voice-config" };
-  let response: Response;
-  try {
-    response = await fetcher(voiceEndpoint, {
-      method: "POST",
-      headers: {
-        Authorization: `Bearer ${key.data}`,
-        "Lovable-API-Key": key.data,
-        "Content-Type": "application/json",
-      },
-      body: JSON.stringify({
-        model: option.model,
-        input: text,
-        voice: option.voice,
-        instructions: voiceInstructions,
-        response_format: "mp3",
-      }),
-      signal: AbortSignal.timeout(45000),
-    });
-  } catch {
-    return { ok: false, status: 504, error: "voice-timeout" };
-  }
-  if (response.status === 429) return { ok: false, status: 429, error: "voice-busy" };
-  if (response.status === 402) return { ok: false, status: 402, error: "voice-credits" };
-  if (!response.ok) {
+  // Google voices may not accept every OpenAI field; try simpler requests before giving up.
+  const google = option.model.startsWith("google/");
+  const models = google
+    ? [
+        ...new Set([
+          option.model,
+          "google/gemini-3.1-flash-tts-preview",
+          "google/gemini-2.5-flash-tts",
+        ]),
+      ]
+    : [option.model];
+  const shapes: Record<string, unknown>[] = google
+    ? [
+        { voice: option.voice, instructions: voiceInstructions, response_format: "mp3" },
+        { voice: option.voice, response_format: "wav" },
+        { voice: option.voice.toLowerCase() },
+      ]
+    : [{ voice: option.voice, instructions: voiceInstructions, response_format: "mp3" }];
+  const variants = models.flatMap((model) => shapes.map((shape) => ({ model, ...shape })));
+  let response: Response | null = null;
+  for (const variant of variants) {
+    try {
+      response = await fetcher(voiceEndpoint, {
+        method: "POST",
+        headers: {
+          Authorization: `Bearer ${key.data}`,
+          "Lovable-API-Key": key.data,
+          "Content-Type": "application/json",
+        },
+        body: JSON.stringify({ input: text, ...variant }),
+        signal: AbortSignal.timeout(45000),
+      });
+    } catch {
+      return { ok: false, status: 504, error: "voice-timeout" };
+    }
+    if (response.status === 429) return { ok: false, status: 429, error: "voice-busy" };
+    if (response.status === 402) return { ok: false, status: 402, error: "voice-credits" };
+    if (response.ok) break;
     console.error(
       "campus voice",
       option.model,
+      JSON.stringify(Object.keys(variant)),
       response.status,
       (await response.text().catch(() => "")).slice(0, 300),
     );
-    return { ok: false, status: 502, error: "voice-unavailable" };
   }
+  if (!response?.ok) return { ok: false, status: 502, error: "voice-unavailable" };
   let audio = await response.arrayBuffer();
   if (audio.byteLength < 256) return { ok: false, status: 502, error: "voice-unavailable" };
   let type = audioType(audio, response.headers.get("content-type"));

@@ -89,3 +89,27 @@ test("the voice reports missing configuration and spent credits clearly", async 
   });
   expect(credits).toMatchObject({ ok: false, error: "voice-credits" });
 });
+
+test("a Google voice is retried with simpler requests and other Google models", async () => {
+  const tries: Record<string, unknown>[] = [];
+  const result = await narrate(
+    "Hola",
+    {
+      storageKey: null,
+      bindings: { LOVABLE_API_KEY: "k" },
+      upstream: async () => missing(),
+      fetcher: async (_url, init) => {
+        const body = JSON.parse(String(init?.body));
+        tries.push(body);
+        return body.model === "google/gemini-3.1-flash-tts-preview" &&
+          body.response_format === "wav"
+          ? new Response(new Uint8Array(4800), { headers: { "Content-Type": "audio/wav" } })
+          : new Response("bad request", { status: 400 });
+      },
+    },
+    voiceOption("sulafat"),
+  );
+  expect(result).toMatchObject({ ok: true, voice: "sulafat" });
+  expect(tries.length).toBe(5);
+  expect(tries[0]).toMatchObject({ model: "google/gemini-2.5-pro-tts", voice: "Sulafat" });
+});
