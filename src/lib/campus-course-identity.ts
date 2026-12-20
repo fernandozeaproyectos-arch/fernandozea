@@ -42,6 +42,13 @@ const identities: Record<string, CourseIdentity> = {
     accent: "text-amber-200",
     practice: [critical],
   },
+  "comunica-como-lider": {
+    name: "Comunica como Líder",
+    tagline: "Presentaciones, reuniones y pitch para tu trabajo",
+    stage: "from-slate-950 via-slate-950 to-indigo-950",
+    accent: "text-indigo-200",
+    practice: [critical],
+  },
 };
 
 export function courseIdentity(slug?: string): CourseIdentity {

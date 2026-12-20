@@ -4,6 +4,7 @@
 import certamen from "../../academy-local/cursos/certamen-de-belleza/manual.json";
 import conecta from "../../academy-local/cursos/comunicacion-que-conecta/manual.json";
 import convencer from "../../academy-local/cursos/el-arte-de-convencer/manual.json";
+import lider from "../../academy-local/cursos/comunica-como-lider/manual.json";
 import impacto from "../../academy-local/cursos/habla-con-impacto/manual.json";
 import { previewCourseSlugs, type PreviewCourseSlug } from "./campus-preview-courses";
 
@@ -35,6 +36,7 @@ const sources: Partial<Record<PreviewCourseSlug, Source>> = {
   "habla-con-impacto": impacto as Source,
   "comunicacion-que-conecta": conecta as Source,
   "el-arte-de-convencer": convencer as Source,
+  "comunica-como-lider": lider as Source,
 };
 
 export function parsePreviewCourse(value: string | null): PreviewCourseSlug | null {

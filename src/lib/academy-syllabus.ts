@@ -41,7 +41,8 @@ export const academySyllabus: Record<string, SyllabusClass[]> = {
     },
     {
       title: "Cierres y primer reto integrador",
-      detail: "Diseña cierres que llamen a actuar y presenta en vivo tu reto “Preséntate con impacto”.",
+      detail:
+        "Diseña cierres que llamen a actuar y presenta en vivo tu reto “Preséntate con impacto”.",
     },
     {
       title: "Mirada, cuerpo y espacio",
@@ -49,7 +50,8 @@ export const academySyllabus: Record<string, SyllabusClass[]> = {
     },
     {
       title: "Voz, pausas y muletillas",
-      detail: "Trabaja ritmo, volumen y énfasis, y cambia las muletillas por silencios con intención.",
+      detail:
+        "Trabaja ritmo, volumen y énfasis, y cambia las muletillas por silencios con intención.",
     },
     {
       title: "Credibilidad y persuasión",
@@ -57,7 +59,8 @@ export const academySyllabus: Record<string, SyllabusClass[]> = {
     },
     {
       title: "Guion, ensayo e improvisación",
-      detail: "Del guion al ensayo, uso ético de la IA y respuestas con temas al azar bajo presión.",
+      detail:
+        "Del guion al ensayo, uso ético de la IA y respuestas con temas al azar bajo presión.",
     },
     {
       title: "Preguntas difíciles, cámara y medios",
@@ -65,7 +68,8 @@ export const academySyllabus: Record<string, SyllabusClass[]> = {
     },
     {
       title: "Proyecto final y plan de por vida",
-      detail: "Presenta un discurso de cinco minutos, compáralo con tu diagnóstico y diseña tu práctica.",
+      detail:
+        "Presenta un discurso de cinco minutos, compáralo con tu diagnóstico y diseña tu práctica.",
     },
   ],
   "certamen-de-belleza": [
@@ -87,11 +91,13 @@ export const academySyllabus: Record<string, SyllabusClass[]> = {
     },
     {
       title: "Mensajes claros y cinco recursos de impacto",
-      detail: "Responde primero y desarrolla tu idea con una frase, historia, dato, analogía o pregunta.",
+      detail:
+        "Responde primero y desarrolla tu idea con una frase, historia, dato, analogía o pregunta.",
     },
     {
       title: "Agilidad mental I: pensar bajo presión",
-      detail: "Organiza tus ideas sin depender de guiones memorizados y presenta tu avance en vivo.",
+      detail:
+        "Organiza tus ideas sin depender de guiones memorizados y presenta tu avance en vivo.",
     },
     {
       title: "Agilidad mental II: sesgos y debate",
@@ -103,7 +109,8 @@ export const academySyllabus: Record<string, SyllabusClass[]> = {
     },
     {
       title: "Presencia escénica y adaptación a medios",
-      detail: "Adapta tu comunicación al escenario, la radio, la televisión, el directo y los videos cortos.",
+      detail:
+        "Adapta tu comunicación al escenario, la radio, la televisión, el directo y los videos cortos.",
     },
     {
       title: "Entrevistas y preguntas del jurado",
@@ -121,57 +128,70 @@ export const academySyllabus: Record<string, SyllabusClass[]> = {
   "comunicacion-que-conecta": [
     {
       title: "Mi mapa de comunicación",
-      detail: "Evalúa ocho competencias, graba un diagnóstico de dos minutos y define metas observables.",
+      detail:
+        "Evalúa ocho competencias, graba un diagnóstico de dos minutos y define metas observables.",
     },
     {
       title: "Cómo nos comunicamos hoy",
-      detail: "Entiende los modelos de la comunicación, el ruido y la batalla por la atención digital.",
+      detail:
+        "Entiende los modelos de la comunicación, el ruido y la batalla por la atención digital.",
     },
     {
       title: "Claridad: por qué no nos entendemos",
-      detail: "Detecta suposiciones y ambigüedades, y comprueba que el otro entendió lo que quisiste decir.",
+      detail:
+        "Detecta suposiciones y ambigüedades, y comprueba que el otro entendió lo que quisiste decir.",
     },
     {
       title: "Lo que dice tu cuerpo, sin mitos",
-      detail: "Usa la congruencia entre palabras, voz y cuerpo, y deja atrás la falsa regla del 7-38-55.",
+      detail:
+        "Usa la congruencia entre palabras, voz y cuerpo, y deja atrás la falsa regla del 7-38-55.",
     },
     {
       title: "Escuchar para comprender",
-      detail: "Parafrasea, pregunta y valida antes de responder: la base de cualquier conversación.",
+      detail:
+        "Parafrasea, pregunta y valida antes de responder: la base de cualquier conversación.",
     },
     {
       title: "Asertividad: firmeza con respeto",
-      detail: "Pide, di que no y expresa desacuerdos; presenta en vivo la conversación que venías posponiendo.",
+      detail:
+        "Pide, di que no y expresa desacuerdos; presenta en vivo la conversación que venías posponiendo.",
     },
     {
       title: "Hablar sin herir",
-      detail: "Convierte reproches en peticiones con hechos, emociones, necesidades y acuerdos concretos.",
+      detail:
+        "Convierte reproches en peticiones con hechos, emociones, necesidades y acuerdos concretos.",
     },
     {
       title: "Emociones en la conversación",
-      detail: "Nombra lo que sientes, reinterpreta la tensión y cuestiona las creencias que te limitan.",
+      detail:
+        "Nombra lo que sientes, reinterpreta la tensión y cuestiona las creencias que te limitan.",
     },
     {
       title: "Conversaciones difíciles y retroalimentación",
-      detail: "Prepara, abre y cierra conversaciones difíciles, y da retroalimentación que ayude a mejorar.",
+      detail:
+        "Prepara, abre y cierra conversaciones difíciles, y da retroalimentación que ayude a mejorar.",
     },
     {
       title: "Confianza auténtica",
-      detail: "Construye seguridad con práctica gradual, autocompasión y una vulnerabilidad con criterio.",
+      detail:
+        "Construye seguridad con práctica gradual, autocompasión y una vulnerabilidad con criterio.",
     },
     {
       title: "Marca personal y reputación",
-      detail: "Alinea lo que dices, haces y muestras, en persona y en línea, y preséntate con claridad.",
+      detail:
+        "Alinea lo que dices, haces y muestras, en persona y en línea, y preséntate con claridad.",
     },
     {
       title: "Proyecto final: la conversación que transforma",
-      detail: "Simula una conversación difícil, compárala con tu diagnóstico y diseña tu práctica de por vida.",
+      detail:
+        "Simula una conversación difícil, compárala con tu diagnóstico y diseña tu práctica de por vida.",
     },
   ],
   "el-arte-de-convencer": [
     {
       title: "Punto de partida: el arte de persuadir",
-      detail: "Distingue persuadir de manipular, conoce credibilidad, emoción y lógica, y graba tu diagnóstico.",
+      detail:
+        "Distingue persuadir de manipular, conoce credibilidad, emoción y lógica, y graba tu diagnóstico.",
     },
     {
       title: "Conoce a quien quieres convencer",
@@ -183,11 +203,13 @@ export const academySyllabus: Record<string, SyllabusClass[]> = {
     },
     {
       title: "Argumentar con solidez",
-      detail: "Sostén cada afirmación con evidencia y un razonamiento explícito, y evalúa tus fuentes.",
+      detail:
+        "Sostén cada afirmación con evidencia y un razonamiento explícito, y evalúa tus fuentes.",
     },
     {
       title: "Cuestiona: falacias y trampas del lenguaje",
-      detail: "Detecta falacias, encuadres y palabras cargadas en la política, la publicidad y tus propios mensajes.",
+      detail:
+        "Detecta falacias, encuadres y palabras cargadas en la política, la publicidad y tus propios mensajes.",
     },
     {
       title: "Historias que convencen",
@@ -195,15 +217,18 @@ export const academySyllabus: Record<string, SyllabusClass[]> = {
     },
     {
       title: "Tu banco de historias",
-      detail: "Captura historias de tu vida, clasifícalas por mensaje y cuéntalas en 30 segundos o 5 minutos.",
+      detail:
+        "Captura historias de tu vida, clasifícalas por mensaje y cuéntalas en 30 segundos o 5 minutos.",
     },
     {
       title: "Psicología de la influencia ética",
-      detail: "Usa los principios de la influencia sin manipular y defiéndete cuando los usan contigo.",
+      detail:
+        "Usa los principios de la influencia sin manipular y defiéndete cuando los usan contigo.",
     },
     {
       title: "Estructuras que mueven a la acción",
-      detail: "Elige la secuencia persuasiva adecuada, formula tu propuesta de valor y responde objeciones.",
+      detail:
+        "Elige la secuencia persuasiva adecuada, formula tu propuesta de valor y responde objeciones.",
     },
     {
       title: "Lenguaje que se recuerda",
@@ -215,7 +240,64 @@ export const academySyllabus: Record<string, SyllabusClass[]> = {
     },
     {
       title: "Proyecto final: tres registros",
-      detail: "Presenta el mismo tema para inspirar, enseñar y proponer, y compáralo con tu diagnóstico.",
+      detail:
+        "Presenta el mismo tema para inspirar, enseñar y proponer, y compáralo con tu diagnóstico.",
+    },
+  ],
+  "comunica-como-lider": [
+    {
+      title: "Punto de partida: tu voz en el trabajo",
+      detail:
+        "Descubre cómo te perciben en el trabajo y graba un diagnóstico de dos minutos de un proyecto real.",
+    },
+    {
+      title: "La conclusión primero",
+      detail:
+        "Ordena cualquier mensaje con la conclusión primero y responde preguntas de pasillo en 30 segundos.",
+    },
+    {
+      title: "Habla para quien decide",
+      detail: "Haz un mapa de quién decide, influye y ejecuta, y traduce tu lenguaje técnico.",
+    },
+    {
+      title: "Datos que se entienden",
+      detail: "Traduce cifras a comparaciones que se imaginan y diseña gráficas con una sola idea.",
+    },
+    {
+      title: "Diapositivas que ayudan",
+      detail:
+        "Diseña diapositivas de afirmación y evidencia y separa el detalle en un documento de respaldo.",
+    },
+    {
+      title: "Reto intermedio: presenta resultados ante un comité",
+      detail: "Presenta resultados ante un comité, nombra el riesgo y responde sus preguntas.",
+    },
+    {
+      title: "Presentar en línea y en formato híbrido",
+      detail:
+        "Prepara tu espacio, mira a la cámara y planea la interacción en línea y en formato híbrido.",
+    },
+    {
+      title: "Reuniones que sirven",
+      detail: "Decide cuándo reunirte, escribe la agenda en preguntas y cierra con acuerdos.",
+    },
+    {
+      title: "Tu idea en 60 segundos: el pitch",
+      detail: "Presenta una idea en 60 segundos y en cinco minutos con una petición concreta.",
+    },
+    {
+      title: "Preguntas difíciles y objeciones",
+      detail: "Anticipa objeciones y responde preguntas difíciles sin evadir ni inventar.",
+    },
+    {
+      title: "Comunicar cambios y malas noticias",
+      detail:
+        "Da malas noticias, anuncia cambios y ofrece retroalimentación con claridad y respeto.",
+    },
+    {
+      title: "Proyecto final: presentación ejecutiva y plan de liderazgo",
+      detail:
+        "Presenta tu proyecto ante un comité, compáralo con tu diagnóstico y diseña tu plan de 90 días.",
     },
   ],
 };
