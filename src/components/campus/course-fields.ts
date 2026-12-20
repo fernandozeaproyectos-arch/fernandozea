@@ -210,6 +210,8 @@ export function courseSlides(
   );
   let reading: number[] = [];
   const hidden = new Set(unit.hiddenReadingBlocks);
+  const isTitleBlock = (item: number) =>
+    unit.blocks[item].kind === "heading" || isSubheading(unit.blocks[item].text);
   const examplePattern = /^\*\*Ejemplo[^*]*\*\*/;
   const groupHasExample = (start: number) => {
     for (let next = start + 1; next < unit.blocks.length; next++) {
@@ -332,8 +334,40 @@ export function courseSlides(
         (title || subtitle) &&
         reading.some((item) => examplePattern.test(unit.blocks[item].text)) &&
         groupHasExample(index);
-      if (!cards && ((title && crowded) || (subtitle && length(reading) > leadBudget) || full))
+      // A list never starts on a new slide without the sentence that introduces it
+      // ("…tiene tres etapas:") and is not cut in the middle.
+      // List items: "• …", "1. …" or a paragraph that opens with its bold name ("**A.** …").
+      const bullet = (item: number) =>
+        /^(•|\d+\.)\s|^\*\*[^*]+\*\*\s*\S/.test(unit.blocks[item].text.trim());
+      const continuesList =
+        !title &&
+        !subtitle &&
+        (bullet(index) || /:\s*$/.test(block.text)) &&
+        (bullet(reading[reading.length - 1]) ||
+          /:\s*$/.test(unit.blocks[reading[reading.length - 1]].text));
+      if (full && continuesList && !cards) {
+        let split = reading.length;
+        while (split > 0 && bullet(reading[split - 1])) split--;
+        if (split > 0 && /:\s*$/.test(unit.blocks[reading[split - 1]].text)) split--;
+        while (split > 0 && isTitleBlock(reading[split - 1])) split--;
+        if (split > 0) {
+          const tail = reading.slice(split);
+          reading = reading.slice(0, split);
+          flushReading();
+          reading = tail;
+        } else if (length(reading) + block.text.length > slideBudget * 1.8) flushReading();
+      } else if (
+        !cards &&
+        ((title && crowded) || (subtitle && length(reading) > leadBudget) || full)
+      ) {
+        // A slide never ends on a section title: the title moves with its content.
+        let keep = reading.length;
+        while (keep > 1 && isTitleBlock(reading[keep - 1])) keep--;
+        const tail = reading.slice(keep);
+        reading = reading.slice(0, keep);
         flushReading();
+        reading = tail;
+      }
     }
     reading.push(index);
   }
