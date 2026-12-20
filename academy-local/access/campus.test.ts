@@ -283,7 +283,7 @@ test("course response does not include material or question edits for other clas
         blocks: [],
         sessionNumber: 2,
       },
-      { id: "anexo-a", kind: "annex", title: "Hidden bank", sourcePages: [4], blocks: [] },
+      { id: "anexo-a", kind: "annex", title: "Question roulette", sourcePages: [4], blocks: [] },
     ],
   };
   const edits = [
@@ -308,7 +308,8 @@ test("course response does not include material or question edits for other clas
   const response = await handleCampus(sessionRequest(), config);
   expect(response.status).toBe(200);
   const body = await response.json();
-  expect(body.units.map(({ id }: { id: string }) => id)).toEqual(["intro", "clase-01"]);
+  // Annexes open with the first class; the question roulette (Anexo A) is one of them.
+  expect(body.units.map(({ id }: { id: string }) => id)).toEqual(["intro", "clase-01", "anexo-a"]);
   expect(body.questionEdits).toEqual(edits.slice(0, 1));
 });
 
@@ -981,7 +982,17 @@ test("the pageant program serves its rewritten classes and keeps earlier class e
   expect(served.units.find(({ id }: { id: string }) => id === "intro-2")?.readingEdits).toEqual({
     0: "Ficha editada",
   });
-  expect(served.units.some(({ id }: { id: string }) => id === "anexo-b")).toBe(true);
+  const annexes = served.units.filter(({ kind }: { kind: string }) => kind === "annex");
+  // The course's own annexes (tools) replace the program's, and its phrase bank is added.
+  expect(annexes.map(({ id }: { id: string }) => id)).toEqual([
+    "anexo-a",
+    "anexo-b",
+    "anexo-c",
+    "anexo-d",
+    "anexo-e",
+  ]);
+  expect(annexes[1].title).toBe("ANEXO B · Gimnasio de agilidad mental");
+  expect(annexes.every(({ editUnit }: { editUnit?: string }) => !editUnit)).toBe(true);
   expect(served.units.find(({ id }: { id: string }) => id === "intro-8")?.title).toBe(
     "Cómo obtienes tu diploma",
   );

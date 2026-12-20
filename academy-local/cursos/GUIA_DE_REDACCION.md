@@ -75,3 +75,15 @@ R: b · Explicación breve de por qué.
   Clase 12: proyecto final comparado con el diagnóstico y plan para seguir practicando.
 - Tronco común compartido por todos los cursos: introducción y fichas, anexos y Laboratorio de
   Oratoria. No se repite dentro de cada curso.
+
+## Anexos como herramientas interactivas
+
+Cada curso tiene cinco anexos en `anexos/` y el campus los convierte en herramientas. El texto sigue siendo Markdown; solo hay que respetar los títulos que lee cada herramienta:
+
+- **Anexo A · Ruleta:** secciones con preguntas numeradas `1. ¿…?`; el título de cada sección lleva el tiempo de respuesta, por ejemplo `## Nivel 1 · Básico (30 segundos)`. La sección `## Cómo evaluar tus respuestas` da los criterios (`- Claridad: ¿…?`). La ruleta las muestra de una en una, sin repetir.
+- **Anexo B · Gimnasio:** cada juego es `## Juego · Nombre` con su instrucción y las líneas `Material:` (palabra, palabras, par, pregunta, tema, letra, giro o `lista Nombre`), `Tiempo:` (por ejemplo `15 y 45 segundos`), `Partes:` (nombres de cada tramo separados por `|`) y `Reto extra:`. El material sale de las secciones `## Banco · Palabras` (`Fácil: a, b, c`), `## Banco · Historias`, `## Banco · Preguntas`, `## Banco · Pares` (`café / democracia`), `## Banco · Temas`, `## Banco · Categorías` y cualquier `## Banco · Nombre` que pida un juego.
+- **Anexo C · Bitácora:** `## Rutina guiada de 15 minutos` con pasos `1. **Nombre (N min).** Texto [material]`, donde el material es respiración, trabalenguas, lectura, pregunta (sale del Anexo A) o recurso; bancos `## Banco · Trabalenguas`, `## Banco · Lecturas`, `## Banco · Retos` y `## Banco · Qué practiqué`; cierra con `## Mi compromiso de continuidad`.
+- **Anexo D · Datos:** una sección cuyo título menciona los cinco recursos, `## Cómo comprobar un dato` (la lista de comprobación) y secciones `## Ejemplo…`.
+- **Anexo E · Frases:** `## Tipos de frase` (`- Nombre: descripción`), `## Fórmulas para crear tus propias frases` y `## Para empezar tu colección` (`- «Frase» — Autor | Tipo`). Toda cita con autor debe estar verificada.
+
+Lo que cada estudiante guarda en las herramientas (prácticas, datos, frases) se guarda en su cuenta.

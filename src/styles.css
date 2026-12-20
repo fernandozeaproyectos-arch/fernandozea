@@ -996,3 +996,24 @@ h3[data-speaking] {
 .campus-narrate .campus-eq i {
   background: #0f172a;
 }
+/* Anexos interactivos: entrada de cada reto y respiración guiada (4 · 4 · 6). */
+@media (prefers-reduced-motion: no-preference) {
+  .campus-rise {
+    animation: campusRise 0.45s cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+  .campus-breathe {
+    animation: campusBreathe 14s ease-in-out infinite;
+  }
+}
+@keyframes campusBreathe {
+  0% {
+    transform: scale(0.6);
+  }
+  28.6%,
+  57.1% {
+    transform: scale(1.15);
+  }
+  100% {
+    transform: scale(0.6);
+  }
+}

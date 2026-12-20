@@ -30,8 +30,16 @@ test("swaps only the 12 sessions and isolates edits for a prepared course", () =
   const impacto = previewCourse(base, parsePreviewCourse("habla-con-impacto"));
   expect(impacto.replaced).toBe(true);
   expect(impacto.course.units.filter(({ kind }) => kind === "session")).toHaveLength(12);
-  const ownAnnex = impacto.course.units.at(-1);
-  expect(ownAnnex?.id).toBe("anexo-a");
+  const annexes = impacto.course.units.filter(({ kind }) => kind === "annex");
+  // The program's annex is replaced by the course's own; annexes only the course has follow it.
+  expect(annexes.map(({ id }) => id)).toEqual([
+    "anexo-a",
+    "anexo-b",
+    "anexo-c",
+    "anexo-d",
+    "anexo-e",
+  ]);
+  const ownAnnex = annexes[0];
   expect(ownAnnex?.title).toContain("50 preguntas");
   expect(ownAnnex?.blocks.map(({ text }) => text).join(" ")).not.toContain("reina");
   expect(base.units.at(-1)?.blocks[0].text).toBe("anexo-a");
@@ -45,7 +53,7 @@ test("swaps only the 12 sessions and isolates edits for a prepared course", () =
   expect(course.title).toBe("El Arte de Convencer");
   expect(course.sourceSha256).toBe("preview-el-arte-de-convencer");
   expect(course.units[0].id).toBe("intro-1");
-  expect(course.units.at(-1)?.id).toBe("anexo-a");
+  expect(course.units.at(-1)?.id).toBe("anexo-e");
   const sessions = course.units.filter(({ kind }) => kind === "session");
   expect(sessions.map(({ sessionNumber }) => sessionNumber)).toEqual([
     1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12,

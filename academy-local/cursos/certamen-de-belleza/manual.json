@@ -5231,5 +5231,1190 @@
     }
    ]
   }
+ ],
+ "annexes": [
+  {
+   "id": "anexo-a",
+   "kind": "annex",
+   "title": "ANEXO A · Ruleta de 50 preguntas",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Estas son preguntas como las que hace un jurado en entrevista o en la pregunta final. No buscan una respuesta correcta: entrenan tu capacidad de responder con autenticidad, estructura y calma, aunque la pregunta te tome por sorpresa."
+    },
+    {
+     "kind": "heading",
+     "text": "Cómo usar la ruleta"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Elige una categoría y presiona **Dame una pregunta**: la ruleta la elige al azar y no repite las que ya salieron hasta que las veas todas. Tienes cinco segundos para pensar y después respondes en voz alta; el cronómetro te marca el tiempo."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Responde la pregunta concreta en tu primera frase, justifica con una razón, ofrece un ejemplo o un dato verificable cuando corresponda y cierra regresando a tu idea. No memorices respuestas completas: memoriza tus ideas, tus historias y tus datos."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Practica respuestas de 30, 45 y 60 segundos según la categoría. El botón **Grabarme** abre la grabadora ahí mismo para escuchar tu toma. Además, sube al menos una respuesta por semana al Laboratorio de Oratoria para que el Coach Interactivo revise tus muletillas, tus pausas y tu ritmo."
+    },
+    {
+     "kind": "heading",
+     "text": "Identidad y desarrollo personal (30 segundos)"
+    },
+    {
+     "kind": "paragraph",
+     "text": "1. ¿Quién eres más allá de tu apariencia?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "2. ¿Cuál es tu mayor fortaleza?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "3. ¿Qué habilidad necesitas mejorar?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "4. ¿Qué significa el éxito para ti?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "5. ¿Cuál ha sido tu mayor aprendizaje?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "6. ¿A quién admiras y por qué?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "7. ¿Qué te hace diferente?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "8. ¿Cómo enfrentas el fracaso?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "9. ¿Qué significa ser auténtica?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "10. ¿Qué le dirías a tu yo de niña?"
+    },
+    {
+     "kind": "heading",
+     "text": "Certámenes y belleza (45 segundos)"
+    },
+    {
+     "kind": "paragraph",
+     "text": "11. ¿Por qué quieres ganar esta corona?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "12. ¿Qué significa la belleza para ti?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "13. ¿Qué representa ser una reina de belleza?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "14. ¿Qué cambiarías de los certámenes?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "15. ¿Cómo utilizarías tu título?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "16. ¿Qué cualidad debe tener una reina?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "17. ¿Qué has aprendido de tus compañeras?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "18. ¿Qué harías si no ganas?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "19. ¿Cómo representarías a tu estado?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "20. ¿Qué mensaje quieres dejar al público?"
+    },
+    {
+     "kind": "heading",
+     "text": "Sociedad y liderazgo (45 segundos)"
+    },
+    {
+     "kind": "paragraph",
+     "text": "21. ¿Qué significa empoderar a una mujer?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "22. ¿Cuál es el mayor reto de los jóvenes?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "23. ¿Cómo combatirías la discriminación?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "24. ¿Qué significa igualdad de oportunidades?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "25. ¿Qué significa ser líder?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "26. ¿Cómo promoverías la educación?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "27. ¿Qué cambiarías de tu comunidad?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "28. ¿Qué causa social defenderías?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "29. ¿Cómo apoyarías a otras mujeres?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "30. ¿Qué responsabilidad tienen los jóvenes?"
+    },
+    {
+     "kind": "heading",
+     "text": "Actualidad y tecnología (45 segundos)"
+    },
+    {
+     "kind": "paragraph",
+     "text": "31. ¿Las redes sociales hacen más bien que mal?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "32. ¿Qué opinas de la inteligencia artificial?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "33. ¿Cómo combatirías el acoso digital?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "34. ¿Cómo enfrentarías la desinformación?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "35. ¿Cómo protegerías el medio ambiente?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "36. ¿Qué opinas de los influencers?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "37. ¿La tecnología nos acerca o nos aleja?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "38. ¿Cómo fomentarías la lectura?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "39. ¿Qué significa la educación digital?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "40. ¿Cómo usarías tus redes para ayudar?"
+    },
+    {
+     "kind": "heading",
+     "text": "Valores y pregunta final (60 segundos)"
+    },
+    {
+     "kind": "paragraph",
+     "text": "41. ¿Qué es más importante: amor o éxito?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "42. ¿Qué significa la libertad?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "43. ¿Qué valor necesita más la sociedad?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "44. ¿Qué significa la gratitud?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "45. ¿Qué le dirías al mundo?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "46. ¿Qué es la verdadera felicidad?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "47. ¿Qué significa tener propósito?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "48. ¿Qué legado quieres construir?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "49. ¿Qué cambiarías hoy en tu comunidad?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "50. ¿Por qué mereces ser la ganadora?"
+    },
+    {
+     "kind": "heading",
+     "text": "Cómo evaluar tus respuestas"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Después de cada respuesta, califícate del 1 al 5 en tres criterios:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Claridad: ¿respondiste la pregunta concreta en tu primera frase?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Estructura: ¿hubo razón, ejemplo y cierre?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Autenticidad: ¿sonó a ti, con tus palabras y tu historia?"
+    }
+   ]
+  },
+  {
+   "id": "anexo-b",
+   "kind": "annex",
+   "title": "ANEXO B · Gimnasio de agilidad mental",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "En un certamen, la pregunta que no esperabas llega frente al jurado, con luces y en segundos. Aquí entrenas exactamente eso: pensar y hablar al mismo tiempo, sin bloquearte. Elige un juego y la dificultad, y presiona **Empezar cronómetro**: el gimnasio te da las palabras, la pregunta o el tema, y te marca el tiempo."
+    },
+    {
+     "kind": "heading",
+     "text": "Cómo entrenar aquí"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Haz de tres a cinco retos al día, de pie, con la postura de pasarela y mirando al frente."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Empieza en Fácil. Cuando termines tres retos seguidos sin quedarte en blanco, sube de dificultad."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Si te bloqueas, conecta la pregunta con algo que ya tienes claro: tu causa, tus valores, una historia tuya o un dato verificado de tu Anexo D."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Usa **Grabarme** una vez por semana y revisa tu mirada, tu sonrisa y tu cierre."
+    },
+    {
+     "kind": "heading",
+     "text": "Juego · Asociación inmediata"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Lee la palabra, di la primera idea que te provoque y explícala con un ejemplo de tu vida."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Material: palabra"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Tiempo: 20 segundos"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Reto extra: termina conectando la palabra con tu causa social."
+    },
+    {
+     "kind": "heading",
+     "text": "Juego · Historia con palabras"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Recibes varias palabras y una misión. Cuenta una historia que use todas las palabras, con inicio, conflicto y cierre, y que diga algo de quién eres. Elige 3, 4 o 5 palabras."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Material: palabras"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Tiempo: 60 segundos"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Reto extra: que la última frase sea un mensaje para el público."
+    },
+    {
+     "kind": "heading",
+     "text": "Juego · Pregunta relámpago"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Responde la pregunta en 15 segundos con una idea clara. Después amplía la misma idea durante 45 segundos con una razón y un ejemplo, sin repetir frases."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Material: pregunta"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Tiempo: 15 y 45 segundos"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Partes: Tu respuesta en 15 segundos | Amplía con una razón y un ejemplo"
+    },
+    {
+     "kind": "heading",
+     "text": "Juego · Pregunta final"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Simula la pregunta final: responde en 30 segundos, con una idea, una razón y un cierre que deje un mensaje."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Material: pregunta"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Tiempo: 30 segundos"
+    },
+    {
+     "kind": "heading",
+     "text": "Juego · La conexión imposible"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Recibes dos conceptos que parecen no tener nada en común. Encuentra lo que los une y explícalo sin perder la lógica."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Material: par"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Tiempo: 30 segundos"
+    },
+    {
+     "kind": "heading",
+     "text": "Juego · Cinco aperturas"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Empieza a hablar del mismo tema de cinco formas distintas: con una frase, una historia, un dato verificable, una analogía y una pregunta. Cada apertura dura 15 segundos."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Material: tema"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Tiempo: 15, 15, 15, 15 y 15 segundos"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Partes: Abre con una frase | Abre con una historia | Abre con un dato verificable | Abre con una analogía | Abre con una pregunta"
+    },
+    {
+     "kind": "heading",
+     "text": "Juego · Cambio de rumbo"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Habla del tema que te toca. Cada 15 segundos aparece una palabra nueva y tienes que integrarla sin detenerte y sin perder la sonrisa."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Material: giro"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Tiempo: 60 segundos"
+    },
+    {
+     "kind": "heading",
+     "text": "Juego · Basta oral"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Te toca una letra. Di en voz alta una respuesta con esa letra para cada categoría y después arma una frase que conecte tres de tus respuestas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Material: letra"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Tiempo: 40 segundos"
+    },
+    {
+     "kind": "heading",
+     "text": "Banco · Palabras"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Fácil: amor, familia, éxito, belleza, amistad, sonrisa, futuro, confianza, educación, salud, hogar, música, viaje, escuela, mamá, sueño, flores, tradición, raíces, alegría"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Intermedio: libertad, liderazgo, justicia, gratitud, disciplina, identidad, empatía, diversidad, propósito, cambio, corona, comunidad, valentía, inclusión, voluntariado, respeto, perseverancia, humildad, esperanza, ejemplo"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Avanzado: paradigma, ética, contradicción, sesgo, autonomía, polarización, resiliencia, neuroplasticidad, equidad, conciencia, estereotipo, privilegio, sororidad, desinformación, sostenibilidad, legado, vulnerabilidad, migración, brecha digital, salud mental"
+    },
+    {
+     "kind": "heading",
+     "text": "Banco · Historias"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Cuenta el día en que decidiste participar en un certamen."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Narra un momento en que alguien te dijo que no podías y demostraste lo contrario."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Cuenta la historia de la persona que más te ha inspirado."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Narra un día de voluntariado que te cambió la forma de ver tu comunidad."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Cuenta un error del que aprendiste algo importante."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Narra el momento en que entendiste qué causa social querías defender."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Cuenta una tradición de tu estado y lo que significa para ti."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Narra cómo ayudaste a una compañera en un momento difícil."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Cuenta el día en que tuviste que hablar frente a mucha gente por primera vez."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Narra cómo sería tu primer día con la corona."
+    },
+    {
+     "kind": "heading",
+     "text": "Banco · Preguntas"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• ¿Qué cambiarías de tu ciudad si pudieras?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• ¿Qué te enseñó tu mamá o la persona que te crio?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• ¿Las redes sociales ayudan o perjudican a los jóvenes?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• ¿Qué significa para ti la palabra «reina»?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• ¿Qué harías con tu primer mes de reinado?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• ¿Cuál es el mayor reto de las mujeres jóvenes hoy?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• ¿Qué opinas de los estándares de belleza en internet?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• ¿Qué le dirías a una niña que no se siente suficiente?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• ¿Cómo convencerías a alguien de cuidar el medio ambiente?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• ¿Qué valor te define?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• ¿Por qué tu estado debería sentirse orgulloso?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• ¿Qué aprendiste de tus compañeras en esta preparación?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• ¿Qué harías si te equivocas en el escenario?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• ¿Qué es más importante: la belleza o la inteligencia?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• ¿Qué legado quieres dejar?"
+    },
+    {
+     "kind": "heading",
+     "text": "Banco · Pares"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• corona / responsabilidad"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• espejo / autoestima"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• tacones / disciplina"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• semilla / liderazgo"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• puente / diversidad"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• maquillaje / autenticidad"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• escenario / comunidad"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• reloj / sueños"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• brújula / valores"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• mariposa / cambio"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• jardín / educación"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• micrófono / empatía"
+    },
+    {
+     "kind": "heading",
+     "text": "Banco · Temas"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• La belleza más allá de la apariencia"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• La educación de las niñas"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• La salud mental de los jóvenes"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• El cuidado del medio ambiente"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• La inclusión de las personas con discapacidad"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Las tradiciones de tu estado"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• El acoso en redes sociales"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• El voluntariado"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• La seguridad de las mujeres"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• El valor de la familia"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• La confianza en una misma"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• El papel de una reina en su comunidad"
+    },
+    {
+     "kind": "heading",
+     "text": "Banco · Categorías"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Nombre"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Ciudad o país"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Animal"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Fruta o flor"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Objeto"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Valor"
+    }
+   ]
+  },
+  {
+   "id": "anexo-c",
+   "kind": "annex",
+   "title": "ANEXO C · Bitácora de entrenamiento",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Tu bitácora es tu diario de práctica. Hablar bien se entrena como un deporte: con sesiones cortas y frecuentes. Aquí haces tu rutina guiada de 15 minutos y después anotas en un minuto qué practicaste, qué te salió bien y qué vas a mejorar. Con el tiempo verás tu avance en números."
+    },
+    {
+     "kind": "heading",
+     "text": "Cómo se usa, en dos pasos"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• **Paso 1 · Practica.** Presiona **Empezar rutina** y sigue los cinco pasos: cada uno trae su instrucción, su material y su cronómetro. También puedes practicar por tu cuenta (la entrega de una clase, la ruleta del Anexo A o el gimnasio del Anexo B)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• **Paso 2 · Anota.** Al terminar, llena el registro: fecha, qué practicaste, cuántos minutos, cómo te sentiste, lo que te salió bien y lo que vas a mejorar la próxima vez."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• **La meta:** al menos tres prácticas por semana hasta el certamen. Lo que anotas en «lo que voy a mejorar» es tu objetivo para la siguiente práctica."
+    },
+    {
+     "kind": "heading",
+     "text": "Rutina guiada de 15 minutos"
+    },
+    {
+     "kind": "paragraph",
+     "text": "1. **Respiración (2 min).** De pie, con la postura de pasarela y los hombros sueltos, respira con el abdomen: inhala en cuatro tiempos, sostén cuatro y exhala en seis. Así entras tranquila al escenario. [respiración]"
+    },
+    {
+     "kind": "paragraph",
+     "text": "2. **Articulación (3 min).** Di el trabalenguas despacio y marcando cada sílaba; después repítelo más rápido sin perder claridad. Presiona **Otro** para cambiarlo. [trabalenguas]"
+    },
+    {
+     "kind": "paragraph",
+     "text": "3. **Lectura en voz alta (3 min).** Lee el texto como si lo dijeras frente al jurado: marca las pausas, sube la energía en las palabras clave, mira al frente al terminar cada frase y sonríe en el cierre. [lectura]"
+    },
+    {
+     "kind": "paragraph",
+     "text": "4. **Pregunta del Anexo A (4 min).** Responde la pregunta en voz alta: respuesta en una frase, razón, ejemplo o dato verificable y cierre. Presiona **Otro** y responde una segunda pregunta. [pregunta]"
+    },
+    {
+     "kind": "paragraph",
+     "text": "5. **Recurso de impacto (3 min).** Haz el reto: abre el tema con uno de los cinco recursos para captar la atención (frase, historia, dato verificable, analogía o pregunta). [recurso]"
+    },
+    {
+     "kind": "heading",
+     "text": "Banco · Trabalenguas"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Tres tristes tigres tragaban trigo en un trigal."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Pablito clavó un clavito; ¿qué clavito clavó Pablito?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• El cielo está enladrillado; ¿quién lo desenladrillará? El desenladrillador que lo desenladrille, buen desenladrillador será."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Erre con erre, cigarro; erre con erre, barril. Rápido ruedan los carros cargados de azúcar del ferrocarril."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Compadre, cómprame un coco. Compadre, coco no compro, que el que poco coco come, poco coco compra."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Pepe Pecas pica papas con un pico; con un pico pica papas Pepe Pecas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Como poco coco como, poco coco compro."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• María Chuchena su techo techaba, y un techador que por allí pasaba le dijo: «María Chuchena, ¿tú techas tu choza o techas la ajena?»."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Si tu gusto gustara del gusto que mi gusto gusta, mi gusto gustaría del gusto que gusta tu gusto."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Cuando cuentes cuentos, cuenta cuántos cuentos cuentas."
+    },
+    {
+     "kind": "heading",
+     "text": "Banco · Lecturas"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Buenas noches. Vengo de un lugar donde la gente se saluda en la calle y las fiestas se preparan entre todos. Ahí aprendí que nadie llega lejos sola. Hoy estoy aquí para representar a mi estado con orgullo, con preparación y con una causa que me importa."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• La belleza que dura no está en el espejo, está en lo que haces cuando nadie te está mirando: en cómo tratas a las personas, en las causas que defiendes y en la coherencia entre lo que dices y lo que haces."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Cuando era niña me daba miedo hablar en público. Me temblaban las manos y olvidaba lo que quería decir. Hoy sé que el miedo no desaparece: se entrena. Cada práctica me dio un poco más de voz, y esa voz hoy la quiero usar para quienes todavía no se atreven."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Mi causa nació en mi comunidad. Vi a niñas que dejaban la escuela para ayudar en casa y entendí que una oportunidad puede cambiar una vida entera. Por eso trabajo para que más niñas terminen sus estudios."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Una corona no es un premio: es una responsabilidad. Significa tener una voz que muchas personas van a escuchar y usarla para algo más grande que una misma."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Si mañana te preguntan quién eres, no respondas con tu nombre ni con tu título. Responde con lo que te mueve, con lo que defiendes y con lo que quieres construir. Eso es lo que el público recuerda."
+    },
+    {
+     "kind": "heading",
+     "text": "Banco · Retos"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Abre el tema «tu causa social» con una historia breve de alguien que conociste."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Abre el tema «la belleza» con una pregunta que haga pensar al jurado."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Abre el tema «la educación de las niñas» con un dato verificable y di de dónde viene."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Abre el tema «el liderazgo» con una analogía."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Abre el tema «tu estado» con una frase memorable."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Abre el tema «las redes sociales» con una pregunta y después con un dato verificable."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Abre el tema «la confianza en una misma» con una historia de 30 segundos."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Abre el tema «el medio ambiente» con una analogía que todos puedan imaginar."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Abre tu presentación personal con una frase que no empiece con tu nombre."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Abre el tema «el fracaso» con una historia y cierra con una enseñanza."
+    },
+    {
+     "kind": "heading",
+     "text": "Banco · Qué practiqué"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Rutina guiada de 15 minutos"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Entrega o ejercicio de una clase"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Ruleta de preguntas (Anexo A)"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Gimnasio de agilidad (Anexo B)"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Presentación personal o pregunta final"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Entrevista simulada"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Otra práctica"
+    },
+    {
+     "kind": "heading",
+     "text": "Mi compromiso de continuidad"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Al terminar las 12 clases, la práctica es lo que mantiene lo que aprendiste hasta el día del certamen y después. Escribe tus tres ejercicios fijos con día y hora, y el hábito que mantendrás después del certamen."
+    },
+    {
+     "kind": "prompt",
+     "text": "Al terminar estas 12 clases seguiré entrenando…"
+    }
+   ]
+  },
+  {
+   "id": "anexo-d",
+   "kind": "annex",
+   "title": "ANEXO D · Mis fuentes y datos",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Un dato bien elegido hace que la audiencia levante la mirada: convierte una opinión en algo que se puede comprobar. Frente a un jurado, un dato bien citado sobre tu causa demuestra que la conoces de verdad. Aquí aprendes a encontrar datos confiables, a comprobarlos y a decirlos en voz alta, y guardas los tuyos para tu entrevista, tu presentación y la pregunta final."
+    },
+    {
+     "kind": "heading",
+     "text": "El dato es uno de los cinco recursos para captar la atención"
+    },
+    {
+     "kind": "paragraph",
+     "text": "En el curso aprendes cinco formas de abrir o reforzar una idea: **frase**, **historia**, **dato verificable**, **analogía** y **pregunta**. El dato es el que más credibilidad da, pero solo funciona si la audiencia lo entiende y lo siente cerca. Por eso casi siempre se combina con otro recurso:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• **Dato + pregunta:** «¿Sabías que…?» invita a la audiencia a pensar antes de escuchar la cifra."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• **Dato + analogía:** traduce la cifra a algo que se puede imaginar («eso es como llenar un estadio…»)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• **Dato + historia:** detrás de cada número hay personas; cuenta el caso de una."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• **Dato + frase:** cierra con una idea memorable que explique por qué el dato importa."
+    },
+    {
+     "kind": "heading",
+     "text": "Dónde buscar datos confiables"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• **México:** INEGI (población, empleo, hogares, uso de tecnología), CONEVAL (pobreza y desarrollo social), Banco de México (economía) y las secretarías de gobierno en sus sitios oficiales."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• **Organismos internacionales:** ONU, UNICEF, UNESCO, OMS y OPS (salud), Banco Mundial, CEPAL y OCDE."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• **Investigación:** universidades (como la UNAM), revistas científicas y centros de estudio que publican su método."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• **Cuidado con:** cadenas de WhatsApp, imágenes sin fuente, notas que no dicen de dónde sale la cifra y sitios que buscan venderte algo."
+    },
+    {
+     "kind": "heading",
+     "text": "Cómo comprobar un dato"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Sé quién lo publica y es una fuente seria."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Sé de qué año es y sigue vigente."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Sé a quién se refiere: país, ciudad, edad o grupo."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Lo encontré en una segunda fuente o en el documento original."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Lo puedo explicar en una frase sencilla."
+    },
+    {
+     "kind": "heading",
+     "text": "Cómo decirlo en voz alta"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• **Di primero la fuente:** «Según el INEGI…» da credibilidad antes de la cifra."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• **Redondea:** «casi la mitad» se recuerda mejor que «48.7 %»."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• **Humaniza:** «uno de cada cuatro» se imagina mejor que «25 %»."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• **Haz una pausa** después del dato para que la audiencia lo procese."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• **Nunca inventes** ni exageres una cifra: si no recuerdas el número exacto, di la idea general con su fuente («según la UNESCO, millones de niñas no asisten a la escuela»)."
+    },
+    {
+     "kind": "heading",
+     "text": "Ejemplo: de la cifra a la frase"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Fórmula: «Según [fuente] ([año]), [dato]. Dicho de otra forma, [traducción a algo cotidiano]. Por eso, [tu idea].»"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Antes de usarla, busca la cifra real en la fuente y escríbela exactamente como la publica. Después tradúcela: si un dato habla de millones de personas, compáralo con la población de una ciudad que tu audiencia conozca."
+    }
+   ]
+  },
+  {
+   "id": "anexo-e",
+   "kind": "annex",
+   "title": "ANEXO E · Mi banco de frases",
+   "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Las personas que hablan bien casi nunca improvisan sus mejores frases: las coleccionan. Aquí guardas las frases que te gustaría usar en tu presentación personal, tu entrevista y la pregunta final (citas con autor, frases propias, preguntas, analogías y cierres) y las encuentras por tipo o por momento del discurso cuando las necesites."
+    },
+    {
+     "kind": "heading",
+     "text": "Por qué tener un banco de frases"
+    },
+    {
+     "kind": "paragraph",
+     "text": "La frase es el primero de los cinco recursos para captar la atención (frase, historia, dato verificable, analogía y pregunta). Una buena frase abre un discurso con fuerza, une dos ideas en una transición o cierra de forma que la audiencia la recuerde. Si las tienes guardadas, ya no dependes de la inspiración del momento."
+    },
+    {
+     "kind": "heading",
+     "text": "Tipos de frase"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Cita con autor: palabras de otra persona, con su nombre exacto y, si puedes, de dónde vienen."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Frase propia: tu idea dicha en pocas palabras, fácil de repetir."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Pregunta poderosa: hace que cada persona piense su propia respuesta."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Analogía: compara tu idea con algo que todos conocen."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Refrán o dicho: sabiduría popular que la audiencia reconoce al instante."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Frase de cierre: la última idea que quieres que se lleven."
+    },
+    {
+     "kind": "heading",
+     "text": "Reglas para citar bien"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• **Verifica que la persona sí lo dijo.** Busca la cita en un libro, un discurso o una fuente seria, no solo en imágenes de internet."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• **Di el nombre completo** y, si ayuda, el contexto: «Benito Juárez escribió en 1867…»."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• **Una cita por discurso corto** es suficiente: tus ideas son las protagonistas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• **Explica por qué la elegiste.** Una cita sin tu comentario se olvida; una cita conectada con tu historia se queda."
+    },
+    {
+     "kind": "heading",
+     "text": "Cuidado con las citas falsas"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Muchas frases famosas circulan con el autor equivocado. Tres ejemplos: «Sé el cambio que quieres ver en el mundo» se atribuye a Gandhi, pero no aparece así en sus escritos; «Somos lo que hacemos repetidamente» se atribuye a Aristóteles, pero es una paráfrasis del historiador Will Durant; «Dime y lo olvido, enséñame y lo recuerdo, involúcrame y lo aprendo» se atribuye a Benjamin Franklin, pero no aparece en su obra. Si no puedes confirmar al autor, preséntala como «una frase que se repite mucho»."
+    },
+    {
+     "kind": "heading",
+     "text": "Fórmulas para crear tus propias frases"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• No se trata de ___; se trata de ___."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Antes pensaba que ___. Hoy sé que ___."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• La pregunta no es si ___, sino cómo ___."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Hay dos maneras de ___: ___ y ___."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• ___ es como ___: ___."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Lo difícil no es ___; lo difícil es ___."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• ¿Qué pasaría si ___?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Si recuerdas una sola cosa de hoy, que sea esta: ___."
+    },
+    {
+     "kind": "heading",
+     "text": "Para empezar tu colección"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• «Entre los individuos, como entre las naciones, el respeto al derecho ajeno es la paz.» — Benito Juárez, manifiesto de 1867 | Cita con autor"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• «No es que tengamos poco tiempo, sino que perdemos mucho.» — Séneca, De la brevedad de la vida | Cita con autor"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• «Caminante, no hay camino, se hace camino al andar.» — Antonio Machado, Campos de Castilla | Cita con autor"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• «Me causa más contento poner riquezas en mi entendimiento que no mi entendimiento en las riquezas.» — Sor Juana Inés de la Cruz, soneto «En perseguirme, mundo, ¿qué interesas?» | Cita con autor"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• «La pluma es lengua del alma.» — Miguel de Cervantes, Don Quijote de la Mancha | Cita con autor"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• «Conócete a ti mismo.» — Inscripción del templo de Apolo en Delfos | Cita con autor"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• «Del dicho al hecho hay mucho trecho.» — Refrán popular | Refrán o dicho"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• «Más vale paso que dure y no trote que canse.» — Refrán popular | Refrán o dicho"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• «¿Qué harías si supieras que nadie te va a juzgar?» — Pregunta para abrir | Pregunta poderosa"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• «Una corona no es un premio: es una responsabilidad.» — Frase del curso | Frase propia"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• «¿Qué harías si supieras que una niña te está viendo ahora mismo?» — Pregunta para cerrar | Pregunta poderosa"
+    }
+   ]
+  }
  ]
 }

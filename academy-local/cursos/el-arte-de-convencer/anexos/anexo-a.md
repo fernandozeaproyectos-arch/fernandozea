@@ -1,16 +1,16 @@
-# Anexo A · 50 retos para convencer
+# Anexo A · Ruleta de 50 retos
 
 ## Cómo usar este banco de retos
 
 Cada reto te pide convencer a alguien, defender una postura o desarmar un argumento. Los temas son variados a propósito: quien persuade bien no depende de que el tema le resulte cómodo.
 
-Elige un reto al azar: piensa un número del 1 al 50, pide a alguien que te lo diga o usa un generador de números. Tienes diez segundos para pensar y después respondes en voz alta.
+Elige tu nivel y presiona **Dame una pregunta**: la ruleta elige un reto al azar y no repite los que ya salieron hasta que los veas todos. Tienes diez segundos para pensar y después respondes en voz alta.
 
 Usa la arquitectura del curso: tesis en una frase, razones con evidencia verificable, una historia o un ejemplo, la objeción más fuerte con su respuesta y una petición concreta. En los niveles 2 y 3, si no tienes un dato a la mano, no lo inventes: argumenta con razones y ejemplos, y anota qué tendrías que verificar.
 
 Cuando te toque una postura con la que no estás de acuerdo, defiéndela con honestidad intelectual: buscar el mejor argumento del otro lado es uno de los ejercicios más valiosos del curso.
 
-Avanza por niveles. Cuando resuelvas con claridad tres retos seguidos de un nivel, pasa al siguiente. Graba al menos un reto por semana en el Laboratorio de Oratoria y revisa con el Coach Interactivo tu estructura, tu ritmo y tus muletillas.
+Avanza por niveles. Cuando resuelvas con claridad tres retos seguidos de un nivel, pasa al siguiente. El botón **Grabarme** abre la grabadora ahí mismo para escuchar tu toma. Además, sube al menos un reto por semana al Laboratorio de Oratoria para que el Coach Interactivo revise tu estructura, tu ritmo y tus muletillas.
 
 ## Nivel 1 · Convénceme (30 segundos)
 

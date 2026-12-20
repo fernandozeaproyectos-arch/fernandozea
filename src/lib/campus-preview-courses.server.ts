@@ -64,13 +64,7 @@ export function previewCourse<T extends { title: string; sourceSha256: string; u
     sessionNumber: unit.sessionNumber,
     assignment: unit.assignment,
   }));
-  const ownAnnexes = new Map((source.annexes ?? []).map((annex) => [annex.id, annex]));
-  const annexes: Unit[] = base.units
-    .filter(({ kind }) => kind === "annex")
-    .map((unit) => {
-      const own = ownAnnexes.get(unit.id);
-      return own ? { ...unit, title: own.title, sourcePages: [], blocks: own.blocks } : unit;
-    });
+  const annexes = withOwnAnnexes(base.units, source.annexes);
   const introduction: Unit[] = source.introduction?.length
     ? source.introduction.map((page) => ({
         id: page.id,
@@ -143,9 +137,42 @@ export function liveCourse<T extends { title: string; sourceSha256: string; unit
       ...base.units.filter(({ kind }) => kind === "introduction"),
       ...added,
       ...sessions,
-      ...base.units.filter(({ kind }) => kind === "annex"),
+      ...withOwnAnnexes(base.units, source.annexes, "v2/"),
     ],
   };
+}
+
+/**
+ * The program's annexes with the course's own versions (same id) and the annexes only the
+ * course has (such as its phrase bank), in letter order. With `editPrefix`, reading edits made
+ * to the program's earlier annex text are kept apart from the course's new text.
+ */
+function withOwnAnnexes(units: Unit[], own: Source["annexes"], editPrefix?: string): Unit[] {
+  const mine = new Map((own ?? []).map((annex) => [annex.id, annex]));
+  const base = units.filter(({ kind }) => kind === "annex");
+  const merged: Unit[] = base.map((unit) => {
+    const page = mine.get(unit.id);
+    return page
+      ? {
+          ...unit,
+          title: page.title,
+          sourcePages: [],
+          blocks: page.blocks,
+          ...(editPrefix ? { editUnit: `${editPrefix}${unit.id}` } : {}),
+        }
+      : unit;
+  });
+  for (const page of own ?? [])
+    if (!base.some(({ id }) => id === page.id))
+      merged.push({
+        id: page.id,
+        kind: "annex",
+        title: page.title,
+        sourcePages: [],
+        blocks: page.blocks,
+        ...(editPrefix ? { editUnit: `${editPrefix}${page.id}` } : {}),
+      });
+  return merged.sort((left, right) => left.id.localeCompare(right.id));
 }
 
 /** The class assignment of the enabled program (Certámenes de Belleza), checked on the server. */

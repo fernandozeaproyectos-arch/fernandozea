@@ -1,33 +1,149 @@
-# Anexo B · Juegos de agilidad mental
+# Anexo B · Gimnasio de agilidad mental
 
-## Tesis en una frase
+Aquí entrenas lo que hace una persona persuasiva cuando no tiene tiempo de prepararse: tomar postura, dar su mejor razón, anticipar la objeción y detectar los trucos de los demás. Elige un juego y la dificultad, y presiona **Empezar cronómetro**: el gimnasio te da el tema o la frase y te marca el tiempo.
 
-Escucha un tema y formula tu postura en una sola frase clara en 10 segundos; después da tu mejor razón en 20.
+## Cómo entrenar aquí
 
-## Abogacía del diablo
+- Haz de tres a cinco retos al día, en voz alta y de pie.
+- Cuando te toque defender algo con lo que no estás de acuerdo, hazlo con honestidad intelectual: busca el mejor argumento, no el más fácil de tirar.
+- No inventes datos. Si no tienes uno, argumenta con razones y ejemplos.
+- Usa **Grabarme** una vez por semana y escucha si tu tesis se entiende en la primera frase.
 
-Defiende durante 30 segundos la postura contraria a la tuya con el argumento más fuerte que encuentres.
+## Juego · Tesis en una frase
 
-## Caza la falacia
+Lee el tema, formula tu postura en una sola frase clara y después da tu mejor razón.
 
-Escucha un anuncio, un titular o una frase y nombra en 20 segundos qué trampa del lenguaje o de la lógica contiene, si la tiene.
+Material: palabra
 
-## Historia con moraleja
+Tiempo: 10 y 20 segundos
 
-Cuenta en un minuto una historia que sostenga una idea, sin decir la idea hasta el final.
+Partes: Tu postura en una frase | Tu mejor razón
 
-## Tres registros
+## Juego · Abogacía del diablo
 
-Explica la misma idea en 20 segundos para inspirar, en 20 para enseñar y en 20 para proponer una acción.
+Defiende la postura contraria a la que tú tienes sobre el tema, con el argumento más fuerte que encuentres.
 
-## Objeción en espera
+Material: palabra
 
-Presenta una propuesta en 30 segundos; alguien plantea una objeción y la respondes en 20, reconociéndola antes de rebatirla.
+Tiempo: 30 segundos
 
-## Banco de palabras para los juegos
+Reto extra: al terminar, di en una frase qué argumento del otro lado te hizo dudar.
 
-Fácil: tarea, uniforme, mascota, vacaciones, desayuno, lectura, ejercicio, celular, transporte, ahorro
+## Juego · Caza la falacia
 
-Intermedio: trabajo remoto, semana laboral de cuatro días, comida rápida, redes sociales, horario escolar, reciclaje, idiomas, voluntariado, propinas, publicidad
+Lee la frase y nombra en voz alta qué trampa de lógica o de lenguaje contiene: generalización, ataque a la persona, falso dilema, pendiente resbaladiza, autoridad irrelevante o «todo el mundo lo hace». Explica por qué no convence.
 
-Avanzado: inteligencia artificial en el aula, privacidad de datos, renta básica, energía nuclear, algoritmos de contratación, libertad de expresión en redes, impuestos verdes, ciudades sin autos, genética y salud, voto obligatorio
+Material: lista Frases tramposas
+
+Tiempo: 20 segundos
+
+## Juego · Historia con palabras
+
+Recibes varias palabras y una misión. Cuenta una historia que use todas las palabras y que convenza sin decir la idea hasta el final. Elige 3, 4 o 5 palabras.
+
+Material: palabras
+
+Tiempo: 60 segundos
+
+## Juego · Historia con moraleja
+
+Cuenta en un minuto una historia que sostenga la idea que te toca. No digas la idea hasta la última frase.
+
+Material: lista Moralejas
+
+Tiempo: 60 segundos
+
+## Juego · Tres registros
+
+Explica el mismo tema tres veces: para inspirar, para enseñar y para proponer una acción concreta.
+
+Material: tema
+
+Tiempo: 20, 20 y 20 segundos
+
+Partes: Para inspirar | Para enseñar | Para proponer una acción
+
+## Juego · Objeción en espera
+
+Presenta la propuesta en 30 segundos. Después responde la objeción en 20: primero reconócela («tienes razón en que…») y luego rebátela.
+
+Material: par
+
+Tiempo: 30 y 20 segundos
+
+Partes: Presenta la propuesta | Reconoce y responde la objeción
+
+## Juego · Cambio de rumbo
+
+Defiende tu postura sobre el tema durante un minuto. Cada 15 segundos aparece un tema nuevo que tienes que conectar con tu argumento sin perder tu tesis.
+
+Material: giro
+
+Tiempo: 60 segundos
+
+## Banco · Palabras
+
+Fácil: tarea, uniforme, mascota, vacaciones, desayuno, lectura, ejercicio, celular, transporte, ahorro, horario de la tienda, comida en la oficina, días de descanso, música en el trabajo, tareas de la casa
+
+Intermedio: trabajo remoto, semana laboral de cuatro días, comida rápida, redes sociales, horario escolar, reciclaje, idiomas, voluntariado, propinas, publicidad, servicio militar, ciclovías, uso de plásticos, deberes escolares, compras en línea
+
+Avanzado: inteligencia artificial en el aula, privacidad de datos, renta básica, energía nuclear, algoritmos de contratación, libertad de expresión en redes, impuestos verdes, ciudades sin autos, genética y salud, voto obligatorio, jornada de cuatro días por ley, edad mínima para redes sociales, turismo masivo, comida ultraprocesada, trabajo de plataformas
+
+## Banco · Historias
+
+- Convence a tu audiencia de que vale la pena pedir ayuda.
+- Convence a tu equipo de probar una idea nueva aunque pueda fallar.
+- Convence a una persona joven de ahorrar desde ahora.
+- Convence a tu familia de cambiar un hábito de la casa.
+- Convence a tu colonia de organizarse para un problema común.
+- Convence a alguien de que la honestidad conviene, aunque cueste.
+- Convence a tu jefa o jefe de darle una oportunidad a alguien sin experiencia.
+- Convence a una amistad de no rendirse con un proyecto.
+
+## Banco · Frases tramposas
+
+- Si dejamos que trabajen desde casa un día, pronto nadie va a querer venir nunca.
+- ¿Cómo le vas a creer a alguien que ni siquiera terminó la universidad?
+- O estás con nosotros o estás en contra.
+- Todo el mundo lo compra; por algo será.
+- Un actor famoso lo recomienda, así que debe ser bueno para la salud.
+- Mi abuelo fumó toda su vida y vivió 90 años; fumar no es tan malo.
+- Si no apoyas esta ley, es porque no te importan los niños.
+- Los jóvenes de hoy no quieren trabajar.
+- Siempre se ha hecho así y nunca ha fallado.
+- Este producto es natural, por lo tanto no puede hacer daño.
+
+## Banco · Moralejas
+
+- Pedir ayuda es una forma de valentía.
+- Escuchar antes de hablar ahorra conflictos.
+- Lo que no se mide no se mejora.
+- La confianza se gana con hechos pequeños y constantes.
+- El primer intento casi nunca es el mejor, y está bien.
+- Decir la verdad a tiempo cuesta menos que decirla tarde.
+- Un buen equipo vale más que un genio solitario.
+- Preparar es respetar a la audiencia.
+
+## Banco · Pares
+
+- Cambiar la junta semanal a 30 minutos / «Treinta minutos no alcanzan para todos los temas.»
+- Dar un día al mes para capacitación / «Es un día menos de trabajo y hay mucho pendiente.»
+- Usar transporte público una vez por semana / «Es más lento y menos cómodo.»
+- Prohibir el celular en las comidas familiares / «Es una regla imposible de cumplir.»
+- Contratar a una persona sin experiencia, pero con muchas ganas / «Es un riesgo; vamos a tener que capacitarla desde cero.»
+- Cobrar por las bolsas en las tiendas / «Afecta a quien menos tiene.»
+- Hacer una feria de proyectos en la escuela / «Va a quitar tiempo de clases.»
+- Abrir los parques de noche con iluminación / «Va a aumentar la inseguridad.»
+
+## Banco · Temas
+
+- El valor de equivocarse
+- Leer en papel o en pantalla
+- La puntualidad
+- Comprar local
+- El uso del celular en la escuela
+- Hacer ejercicio en la mañana
+- Aprender un segundo idioma
+- Trabajar por un propósito
+- Cuidar el agua en casa
+- Votar en las elecciones

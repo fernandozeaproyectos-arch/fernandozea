@@ -1157,8 +1157,9 @@ export async function handleCampus(request: Request, env: unknown): Promise<Resp
         (unit.kind === "session" &&
           unit.sessionNumber &&
           unlockedLessons.includes(unit.sessionNumber)) ||
-        // Tronco común: los anexos se abren con el primer pago (al habilitar cualquier clase).
-        (unit.kind === "annex" && unit.id !== "anexo-a" && unlockedLessons.length > 0),
+        // Tronco común: los anexos (herramientas de práctica, incluida la ruleta de preguntas del
+        // Anexo A, que las muestra de una en una) se abren con el primer pago.
+        (unit.kind === "annex" && unlockedLessons.length > 0),
     );
     const unitIds = new Set(units.map((unit) => unit.id));
     const [edits, readingResponse] = await Promise.all([

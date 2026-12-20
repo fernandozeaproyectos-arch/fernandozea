@@ -1,14 +1,14 @@
-# Anexo A · 50 preguntas para practicar
+# Anexo A · Ruleta de 50 preguntas
 
 ## Cómo usar este banco de preguntas
 
 Estas preguntas no buscan una respuesta correcta: entrenan tu capacidad de ordenar ideas bajo presión. Los temas son variados a propósito, porque en la vida real casi nunca eliges de qué te van a preguntar.
 
-Elige una pregunta al azar: piensa un número del 1 al 50, pide a alguien que te lo diga o usa un generador de números. No leas la pregunta antes de tiempo. Tienes cinco segundos para pensar y después respondes en voz alta.
+Elige tu nivel y presiona **Dame una pregunta**: la ruleta la elige al azar y no repite las que ya salieron hasta que las veas todas. Tienes cinco segundos para pensar y después respondes en voz alta; el cronómetro te marca el tiempo de tu nivel.
 
 Usa la estructura de la clase 10: idea, razón, ejemplo e idea. Responde primero, en una frase; después justifica, ilustra con un caso o un dato y cierra repitiendo tu idea.
 
-Avanza por niveles. Cuando respondas con claridad tres preguntas seguidas de un nivel, pasa al siguiente. Graba al menos una respuesta por semana en el Laboratorio de Oratoria y revisa con el Coach Interactivo tus muletillas y tus pausas.
+Avanza por niveles. Cuando respondas con claridad tres preguntas seguidas de un nivel, pasa al siguiente. El botón **Grabarme** abre la grabadora ahí mismo para escuchar tu toma. Además, sube al menos una respuesta por semana al Laboratorio de Oratoria para que el Coach Interactivo revise tus muletillas y tus pausas.
 
 ## Nivel 1 · Básico (30 segundos)
 

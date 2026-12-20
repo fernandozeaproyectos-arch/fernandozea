@@ -1,0 +1,106 @@
+import { expect, test } from "bun:test";
+import certamen from "../cursos/certamen-de-belleza/manual.json";
+import conecta from "../cursos/comunicacion-que-conecta/manual.json";
+import convencer from "../cursos/el-arte-de-convencer/manual.json";
+import impacto from "../cursos/habla-con-impacto/manual.json";
+import {
+  annexSections,
+  annexToolKind,
+  drawChallenge,
+  factsGuide,
+  gym,
+  phraseBank,
+  questionBank,
+  savedEntries,
+  trainingLog,
+} from "../../src/components/campus/annex-tools";
+import type { CourseUnit } from "../../src/components/campus/types";
+
+const courses = { certamen, conecta, convencer, impacto } as Record<
+  string,
+  { annexes: { id: string; title: string; blocks: CourseUnit["blocks"] }[] }
+>;
+const asUnit = (annex: { id: string; title: string; blocks: CourseUnit["blocks"] }) =>
+  ({ ...annex, kind: "annex", sourcePages: [] }) as CourseUnit;
+
+for (const [name, course] of Object.entries(courses))
+  test(`${name}: every annex opens as a complete practice tool`, () => {
+    const units = course.annexes.map(asUnit);
+    expect(units.map(({ id }) => id)).toEqual([
+      "anexo-a",
+      "anexo-b",
+      "anexo-c",
+      "anexo-d",
+      "anexo-e",
+    ]);
+    expect(units.map(annexToolKind)).toEqual(["ruleta", "gimnasio", "bitacora", "datos", "frases"]);
+    const [a, b, c, d, e] = units.map(annexSections);
+
+    const bank = questionBank(a);
+    expect(bank.levels.flatMap(({ questions }) => questions)).toHaveLength(50);
+    expect(bank.levels.every(({ seconds }) => seconds >= 30 && seconds <= 60)).toBe(true);
+    expect(bank.criteria).toHaveLength(3);
+
+    const { games, banks } = gym(b);
+    expect(games.length).toBeGreaterThanOrEqual(7);
+    // Story games give several words and a mission, as the student asked.
+    expect(games.some(({ material }) => material === "palabras")).toBe(true);
+    for (const game of games) {
+      expect(game.seconds.length).toBeGreaterThan(0);
+      if (game.parts) expect(game.parts).toHaveLength(game.seconds.length);
+      for (let level = 0; level < 3; level++) {
+        const challenge = drawChallenge(game, banks, level, Math.random, 5);
+        expect(challenge.chips.every((chip) => chip.trim().length > 0)).toBe(true);
+        expect(challenge.chips.length).toBeGreaterThan(0);
+        if (game.material === "palabras") {
+          expect(challenge.chips).toHaveLength(5);
+          expect(new Set(challenge.chips).size).toBe(5);
+          expect(challenge.mission).toBeTruthy();
+        }
+      }
+    }
+
+    const log = trainingLog(c);
+    expect(log.routine.reduce((sum, step) => sum + step.minutes, 0)).toBe(15);
+    for (const step of log.routine.filter(({ material }) => material && material !== "respiración"))
+      expect(
+        {
+          trabalenguas: log.banks.tongueTwisters,
+          lectura: log.banks.readings,
+          recurso: log.banks.resources,
+          pregunta: bank.levels.flatMap(({ questions }) => questions),
+        }[step.material as "trabalenguas"].length,
+      ).toBeGreaterThan(3);
+    expect(log.commitment?.prompts).toHaveLength(1);
+
+    expect(factsGuide(d).checklist).toHaveLength(5);
+    const phrases = phraseBank(e);
+    const types = phrases.types.map(({ name }) => name);
+    expect(phrases.starters.every(({ type }) => types.includes(type))).toBe(true);
+    expect(phrases.templates.length).toBeGreaterThan(5);
+  });
+
+test("saved entries ignore removed and damaged rows and list the newest first", () => {
+  const answers = {
+    "anexo-c:r-a1": JSON.stringify({ minutes: 15 }),
+    "anexo-c:r-b2": JSON.stringify({ minutes: 10 }),
+    "anexo-c:r-c3": "",
+    "anexo-c:r-d4": "{oops",
+    "anexo-c:compromiso": "Seguiré",
+  };
+  expect(savedEntries<{ minutes: number }>(answers, "anexo-c", "r")).toEqual([
+    { minutes: 10, id: "b2" },
+    { minutes: 15, id: "a1" },
+  ]);
+});
+
+test("an annex in the earlier reading format keeps its slides", () => {
+  const unit = {
+    id: "anexo-c",
+    kind: "annex",
+    title: "Bitácora",
+    sourcePages: [],
+    blocks: [{ kind: "paragraph", text: "Práctica 1 | Fecha: ____" }],
+  } as CourseUnit;
+  expect(annexToolKind(unit)).toBeUndefined();
+});

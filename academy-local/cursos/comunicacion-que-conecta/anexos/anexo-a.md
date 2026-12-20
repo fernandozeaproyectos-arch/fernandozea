@@ -1,14 +1,14 @@
-# Anexo A · 50 situaciones para practicar
+# Anexo A · Ruleta de 50 situaciones
 
 ## Cómo usar este banco de situaciones
 
 Cada situación es una conversación real que tarde o temprano vas a tener. No hay una respuesta correcta: el objetivo es entrenar tu capacidad de decir lo que piensas con claridad, respeto y firmeza, aun con presión.
 
-Elige una situación al azar: piensa un número del 1 al 50, pide a alguien que te lo diga o usa un generador de números. Lee la situación, toma cinco segundos y responde en voz alta como si la otra persona estuviera frente a ti.
+Elige tu nivel y presiona **Dame una pregunta**: la ruleta elige una situación al azar y no repite las que ya salieron hasta que las veas todas. Tienes cinco segundos para pensar y después respondes en voz alta, como si la otra persona estuviera frente a ti.
 
 Usa lo que aprendiste en el curso: describe hechos observables, nombra lo que sientes o lo que te importa, haz una petición concreta y escucha la respuesta. Si practicas en pareja o en grupo, alguien toma el papel de la otra persona y responde con naturalidad.
 
-Avanza por niveles. Cuando resuelvas con claridad tres situaciones seguidas de un nivel, pasa al siguiente. Graba al menos una respuesta por semana en el Laboratorio de Oratoria y revisa con el Coach Interactivo tu ritmo, tus pausas y tus muletillas.
+Avanza por niveles. Cuando resuelvas con claridad tres situaciones seguidas de un nivel, pasa al siguiente. El botón **Grabarme** abre la grabadora ahí mismo para escuchar tu toma. Además, sube al menos una respuesta por semana al Laboratorio de Oratoria para que el Coach Interactivo revise tu ritmo, tus pausas y tus muletillas.
 
 ## Nivel 1 · Cotidiano (30 segundos)
 

@@ -1,33 +1,169 @@
-# Anexo B · Juegos de agilidad mental
+# Anexo B · Gimnasio de agilidad mental
 
-## Parafraseo en espejo
+Aquí entrenas lo que pasa en una conversación real: escuchar, nombrar lo que sientes, pedir, poner límites y responder sin atacar, todo en pocos segundos. Elige un juego y la dificultad, y presiona **Empezar cronómetro**: el gimnasio te da la situación o las palabras y te marca el tiempo.
 
-Escucha a alguien durante un minuto y repite en 20 segundos lo que entendiste, con tus palabras, antes de opinar.
+## Cómo entrenar aquí
 
-## Del juicio al hecho
+- Haz de tres a cinco retos al día, en voz alta, como si la otra persona estuviera frente a ti.
+- Si practicas en pareja, una persona lee el reto y la otra responde; después cambien de papel.
+- Empieza en Fácil. Cuando resuelvas tres retos seguidos con calma y claridad, sube de dificultad.
+- Usa **Grabarme** una vez por semana y escucha tu tono: ¿suenas firme y respetuoso a la vez?
 
-Convierte una frase de juicio (“siempre llegas tarde”) en un hecho observable (“las últimas tres juntas llegaste 15 minutos después”) en 15 segundos.
+## Juego · Ponle nombre
 
-## Ponle nombre
+Lee la palabra y cuenta en voz alta una situación real en la que sentiste esa emoción: qué pasó, qué sentiste en el cuerpo y qué necesitabas en ese momento.
 
-Escucha una situación y nombra con precisión tres emociones posibles; evita palabras vagas como “bien”, “mal” o “estrés” y busca términos más exactos.
+Material: palabra
 
-## El no amable
+Tiempo: 30 segundos
 
-Recibe una petición inesperada y di que no en 30 segundos, con respeto, una razón breve y, si es posible, una alternativa.
+Reto extra: nombra otra emoción, más precisa, que también estuvo presente.
 
-## Pregunta abierta
+## Juego · Del juicio al hecho
 
-Responde a una frase cerrada (“¿estás de acuerdo?”) transformándola en tres preguntas abiertas que inviten a conversar.
+Lee la frase de juicio y conviértela en un hecho observable: qué pasó, cuándo y cuántas veces, sin adjetivos ni etiquetas.
 
-## Cambio de silla
+Material: lista Juicios
 
-Explica un desacuerdo durante 30 segundos desde tu punto de vista y otros 30 desde el de la otra persona, con la misma seriedad.
+Tiempo: 15 segundos
 
-## Banco de palabras para los juegos
+## Juego · Parafraseo en espejo
 
-Fácil: alegría, enojo, miedo, tristeza, sorpresa, cansancio, gratitud, calma, prisa, confianza
+Alguien te cuenta lo que le pasa. Antes de opinar, repite con tus palabras lo que entendiste y termina con una pregunta para confirmar: «¿Es así?».
 
-Intermedio: frustración, decepción, entusiasmo, vergüenza, alivio, inquietud, orgullo, culpa, impaciencia, esperanza
+Material: lista Confidencias
 
-Avanzado: ambivalencia, resentimiento, indignación, nostalgia, vulnerabilidad, desconcierto, abrumación, serenidad, desilusión, compasión
+Tiempo: 20 segundos
+
+## Juego · El no amable
+
+Recibes una petición que no quieres o no puedes aceptar. Di que no con respeto, da una razón breve y, si es posible, ofrece una alternativa.
+
+Material: lista Peticiones
+
+Tiempo: 30 segundos
+
+## Juego · Pregunta abierta
+
+Lee la pregunta cerrada y transfórmala en tres preguntas abiertas que inviten a la otra persona a contar más.
+
+Material: lista Preguntas cerradas
+
+Tiempo: 30 segundos
+
+## Juego · Cambio de silla
+
+Explica el desacuerdo durante 30 segundos desde tu punto de vista y otros 30 desde el de la otra persona, con la misma seriedad y sin caricaturizarla.
+
+Material: lista Desacuerdos
+
+Tiempo: 30 y 30 segundos
+
+Partes: Desde tu punto de vista | Desde el punto de vista de la otra persona
+
+## Juego · Historia con palabras
+
+Recibes varias palabras y una misión. Cuenta una historia que use todas las palabras y que muestre una conversación: qué se dijo, cómo se sintió cada persona y cómo terminó. Elige 3, 4 o 5 palabras.
+
+Material: palabras
+
+Tiempo: 60 segundos
+
+## Juego · Cambio de rumbo
+
+Habla del tema durante un minuto. Cada 15 segundos aparece una emoción nueva: intégrala a lo que dices sin perder el hilo y sin subir la voz.
+
+Material: giro
+
+Tiempo: 60 segundos
+
+## Banco · Palabras
+
+Fácil: alegría, enojo, miedo, tristeza, sorpresa, cansancio, gratitud, calma, prisa, confianza, cariño, nervios, orgullo, aburrimiento, tranquilidad
+
+Intermedio: frustración, decepción, entusiasmo, vergüenza, alivio, inquietud, culpa, impaciencia, esperanza, celos, inseguridad, ternura, desánimo, admiración, incomodidad
+
+Avanzado: ambivalencia, resentimiento, indignación, nostalgia, vulnerabilidad, desconcierto, abrumación, serenidad, desilusión, compasión, melancolía, desamparo, plenitud, recelo, añoranza
+
+## Banco · Historias
+
+- Cuenta una conversación difícil que salió mejor de lo que esperabas.
+- Narra el día en que alguien te escuchó de verdad.
+- Cuenta cómo se resolvió un malentendido entre dos amistades.
+- Narra una reunión de trabajo en la que alguien se atrevió a decir que no.
+- Cuenta la historia de una disculpa que llegó tarde, pero llegó.
+- Narra una discusión familiar en la mesa y cómo terminó.
+- Cuenta cómo alguien pidió ayuda por primera vez.
+- Narra una llamada que cambió tu día.
+- Cuenta la historia de un vecino o vecina con quien no te llevabas bien.
+- Narra cómo un equipo superó un conflicto antes de una entrega importante.
+
+## Banco · Juicios
+
+- Siempre llegas tarde.
+- Nunca me escuchas.
+- Eres muy desordenado.
+- Ese equipo es un desastre.
+- No te importa lo que yo digo.
+- Eres un exagerado.
+- Todo lo dejas para el último momento.
+- Contigo no se puede hablar.
+- Eres muy grosero en las juntas.
+- Nunca ayudas en la casa.
+- Tu trabajo está mal hecho.
+- Solo piensas en ti.
+
+## Banco · Confidencias
+
+- Me cambiaron de área sin avisarme y siento que nadie valora lo que hice durante dos años.
+- Mi hermana organizó la comida familiar y no me preguntó si podía ese día; ahora todos dicen que yo no quiero ir.
+- Llevo semanas durmiendo mal porque tengo demasiadas cosas pendientes y no sé por dónde empezar.
+- Mi amiga canceló otra vez nuestro plan a última hora y ya no sé si decirle algo o dejarlo pasar.
+- En la junta presenté una idea, nadie dijo nada y diez minutos después otra persona dijo lo mismo y la felicitaron.
+- Mi papá quiere que estudie lo mismo que él, pero a mí me interesa otra cosa y no sé cómo decírselo.
+- Me ofrecieron un ascenso, pero implica mudarme de ciudad y mi familia no está segura.
+- Mi equipo no entregó su parte a tiempo y ahora el cliente está molesto conmigo.
+
+## Banco · Peticiones
+
+- ¿Me cubres el turno de este sábado? Ya sé que es tu día libre.
+- ¿Me prestas tu coche el fin de semana para un viaje?
+- ¿Puedes quedarte hoy dos horas más para terminar el informe?
+- ¿Me prestas dinero hasta la próxima quincena?
+- ¿Te encargas tú de organizar la fiesta de la oficina este año?
+- ¿Puedes revisar mi tesis completa para mañana?
+- ¿Me acompañas a una reunión a las seis de la mañana?
+- ¿Te unes al comité de la colonia? Nadie más quiere.
+
+## Banco · Preguntas cerradas
+
+- ¿Estás de acuerdo?
+- ¿Te gustó la presentación?
+- ¿Tuviste un buen día?
+- ¿Entendiste las instrucciones?
+- ¿Todo bien en el equipo?
+- ¿Te sientes bien con el cambio?
+- ¿Te parece justo?
+- ¿Ya terminaste?
+
+## Banco · Desacuerdos
+
+- Una persona quiere trabajar desde casa todos los días y su jefa quiere que vaya a la oficina tres veces por semana.
+- Dos hermanos discuten si deben vender la casa de sus padres.
+- Una pareja no se pone de acuerdo sobre cuánto gastar en vacaciones.
+- Un equipo debate si entregar a tiempo con errores o pedir una semana más.
+- Una madre quiere limitar el celular de su hijo adolescente y él quiere más libertad.
+- Dos vecinos discuten por el ruido de una fiesta un martes por la noche.
+
+## Banco · Temas
+
+- Cómo pedir un aumento
+- La primera cita con alguien nuevo
+- Una reunión familiar en diciembre
+- El primer día en un trabajo nuevo
+- Una queja en un restaurante
+- Cómo despedirse de un equipo
+- Una conversación con tu vecino
+- Organizar un viaje en grupo
+- Dar malas noticias a un cliente
+- Pedir perdón a una amistad

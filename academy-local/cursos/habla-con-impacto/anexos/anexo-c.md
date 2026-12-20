@@ -1,19 +1,72 @@
 # Anexo C · Bitácora de entrenamiento
 
-Rutina sugerida de 15 minutos: 3 de respiración y articulación, 3 de lectura en voz alta, 4 de respuesta espontánea con una pregunta del Anexo A, 3 de un recurso de impacto (frase, historia, dato, analogía o pregunta) y 2 de autoevaluación.
+Tu bitácora es tu diario de práctica. Hablar bien se entrena como un deporte: con sesiones cortas y frecuentes. Aquí haces tu rutina guiada de 15 minutos y después anotas en un minuto qué practicaste, qué te salió bien y qué vas a mejorar. Con el tiempo verás tu avance en números.
 
-Práctica 1 | Fecha: __________ | Habilidad: __________________ | Aprendizaje: __________________
+## Cómo se usa, en dos pasos
 
-Práctica 2 | Fecha: __________ | Habilidad: __________________ | Aprendizaje: __________________
+- **Paso 1 · Practica.** Presiona **Empezar rutina** y sigue los cinco pasos: cada uno trae su instrucción, su material y su cronómetro. También puedes practicar por tu cuenta (la entrega de una clase, la ruleta del Anexo A o el gimnasio del Anexo B).
+- **Paso 2 · Anota.** Al terminar, llena el registro: fecha, qué practicaste, cuántos minutos, cómo te sentiste, lo que te salió bien y lo que vas a mejorar la próxima vez.
+- **La meta:** al menos tres prácticas por semana durante el curso. Lo que anotas en «lo que voy a mejorar» es tu objetivo para la siguiente práctica.
 
-Práctica 3 | Fecha: __________ | Habilidad: __________________ | Aprendizaje: __________________
+## Rutina guiada de 15 minutos
 
-Práctica 4 | Fecha: __________ | Habilidad: __________________ | Aprendizaje: __________________
+1. **Respiración (2 min).** De pie, con los hombros sueltos, respira con el abdomen: inhala en cuatro tiempos, sostén cuatro y exhala en seis. Siente cómo se calma tu cuerpo antes de hablar. [respiración]
 
-Práctica 5 | Fecha: __________ | Habilidad: __________________ | Aprendizaje: __________________
+2. **Articulación (3 min).** Di el trabalenguas despacio y marcando cada sílaba; después repítelo más rápido sin perder claridad. Presiona **Otro** para cambiarlo. [trabalenguas]
 
-Práctica 6 | Fecha: __________ | Habilidad: __________________ | Aprendizaje: __________________
+3. **Lectura en voz alta (3 min).** Lee el texto como si se lo contaras a una persona que te importa: marca las pausas, sube la energía en las palabras clave y mira al frente al terminar cada frase. [lectura]
 
-Práctica 7 | Fecha: __________ | Habilidad: __________________ | Aprendizaje: __________________
+4. **Respuesta espontánea (4 min).** Responde la pregunta en voz alta con la estructura idea, razón, ejemplo e idea. Presiona **Otro** y responde una segunda pregunta. [pregunta]
 
-Práctica 8 | Fecha: __________ | Habilidad: __________________ | Aprendizaje: __________________
+5. **Recurso de impacto (3 min).** Haz el reto: abre un tema con uno de los cinco recursos para captar la atención (frase, historia, dato verificable, analogía o pregunta). [recurso]
+
+## Banco · Trabalenguas
+
+- Tres tristes tigres tragaban trigo en un trigal.
+- Pablito clavó un clavito; ¿qué clavito clavó Pablito?
+- El cielo está enladrillado; ¿quién lo desenladrillará? El desenladrillador que lo desenladrille, buen desenladrillador será.
+- Erre con erre, cigarro; erre con erre, barril. Rápido ruedan los carros cargados de azúcar del ferrocarril.
+- Compadre, cómprame un coco. Compadre, coco no compro, que el que poco coco come, poco coco compra.
+- Pepe Pecas pica papas con un pico; con un pico pica papas Pepe Pecas.
+- Como poco coco como, poco coco compro.
+- María Chuchena su techo techaba, y un techador que por allí pasaba le dijo: «María Chuchena, ¿tú techas tu choza o techas la ajena?».
+- Si tu gusto gustara del gusto que mi gusto gusta, mi gusto gustaría del gusto que gusta tu gusto.
+- Cuando cuentes cuentos, cuenta cuántos cuentos cuentas.
+
+## Banco · Lecturas
+
+- Todos los días tenemos pequeñas oportunidades de hablar: en una junta, en una comida familiar, en una llamada. Casi nunca las vemos como un escenario, pero lo son. Quien aprende a aprovecharlas no necesita un gran auditorio para dejar huella.
+- La confianza no aparece antes de hablar; aparece mientras hablas. Por eso esperar a sentirte listo es una trampa. El primer paso es abrir la boca con una idea clara, aunque la voz tiemble un poco. La seguridad llega con la repetición.
+- Una buena historia tiene tres momentos: alguien quiere algo, algo se lo impide y al final algo cambia. Con esa estructura sencilla puedes contar tu día, presentar un proyecto o explicar por qué una idea vale la pena.
+- Las pausas no son silencios incómodos: son el espacio donde la audiencia piensa. Una pausa antes de una idea importante la anuncia; una pausa después la deja resonar. Quien domina las pausas parece seguro aunque esté nervioso.
+- Escuchar también es parte de hablar bien. Cuando sabes qué le preocupa a tu audiencia, eliges mejor tus palabras, tus ejemplos y tu tono. La mejor preparación de un discurso empieza con una pregunta: ¿quién me va a escuchar?
+- Mi abuela decía que las palabras son como semillas: lo que siembras hoy, alguien lo cosecha mañana. Por eso vale la pena elegirlas con cuidado, decirlas con claridad y acompañarlas con hechos.
+
+## Banco · Retos
+
+- Abre el tema «el tiempo libre» con una pregunta que haga pensar a tu audiencia.
+- Abre el tema «aprender de los errores» con una historia breve de tu vida.
+- Abre el tema «el uso del celular» con un dato verificable y di de dónde viene.
+- Abre el tema «trabajar en equipo» con una analogía.
+- Abre el tema «la familia» con una frase memorable, tuya o de un autor que puedas citar.
+- Abre el tema «la puntualidad» con una pregunta y después con una historia; compara cuál funcionó mejor.
+- Abre el tema «cuidar el agua» con una analogía que todos puedan imaginar.
+- Abre el tema «la amistad» con una historia de 30 segundos y cierra con una frase.
+- Abre el tema «leer más» con un dato verificable y después tradúcelo a algo cotidiano.
+- Abre el tema «hablar en público» con una pregunta que la audiencia responda en silencio.
+
+## Banco · Qué practiqué
+
+- Rutina guiada de 15 minutos
+- Entrega o ejercicio de una clase
+- Ruleta de preguntas (Anexo A)
+- Gimnasio de agilidad (Anexo B)
+- Un discurso o una presentación real
+- Lectura en voz alta
+- Otra práctica
+
+## Mi compromiso de continuidad
+
+Al terminar las 12 clases, la práctica es lo que mantiene lo que aprendiste. Escribe cuándo, cuánto y cómo vas a seguir entrenando.
+
+? Al terminar estas 12 clases seguiré entrenando…

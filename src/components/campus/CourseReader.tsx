@@ -14,6 +14,8 @@ import { practiceRequest } from "@/lib/campus-practice-client";
 import type { PracticeAttempt } from "@/lib/campus-practice";
 import fzLogo from "@/assets/fz-logo.png.asset.json";
 import { PracticeStudio } from "./PracticeStudio";
+import { AnnexWorkspace } from "./AnnexTools";
+import { annexToolKind } from "./annex-tools";
 import { narrationSpeeds, SlideBody, slideSegments, useNarrator } from "./SlideBody";
 import { useEffect, useMemo, useRef, useState } from "react";
 import {
@@ -154,7 +156,10 @@ export function CourseReader({
   const slidesByUnit = useMemo(
     () =>
       course.units.map((item) =>
-        courseSlides(item, course.questionEdits, courseComplete || preview),
+        // An annex written as a tool is one interactive page, not a set of slides.
+        annexToolKind(item)
+          ? [{ blocks: [] }]
+          : courseSlides(item, course.questionEdits, courseComplete || preview),
       ),
     [course.units, course.questionEdits, courseComplete, preview],
   );
@@ -340,6 +345,7 @@ export function CourseReader({
           return text.replace(/\*\*/g, "");
         })
       : [];
+  const annexTool = annexToolKind(realUnit);
   const isCover = unit.id === "intro-1" && !activeField && !activeQuiz && readingPosition === 0;
   const exploredKey = `campus-explorado:${accountId}:${course.sourceSha256}`;
   const [explored, setExplored] = useState<Set<string>>(() => {
@@ -1090,7 +1096,9 @@ export function CourseReader({
                   : `${unit.kind === "annex" ? "Anexo" : "Sección"} ${groupPosition} de ${groupUnits.length} · `}
                 {isArchive
                   ? `Material anterior · Diapositiva ${readingPosition + 1} de ${slides.length}`
-                  : `Diapositiva ${slide + 1} de ${slideCount}`}
+                  : annexTool
+                    ? "Herramienta interactiva de práctica"
+                    : `Diapositiva ${slide + 1} de ${slideCount}`}
               </p>
               <progress
                 className="campus-stage-progress mt-2 h-1.5 w-full max-w-xs overflow-hidden rounded-full accent-sky-400"
@@ -1209,6 +1217,24 @@ export function CourseReader({
                       Tu entrega de la clase está en el ejercicio marcado como entrega.
                     </p>
                   )}
+                </div>
+              </div>
+            ) : annexTool ? (
+              <div
+                className={`relative isolate overflow-hidden bg-gradient-to-br ${identity.stage} px-4 py-5 sm:px-10 sm:py-8`}
+              >
+                <div className="relative z-10 mx-auto w-full max-w-[76rem]">
+                  <AnnexWorkspace
+                    key={unit.id}
+                    kind={annexTool}
+                    unit={unit}
+                    units={course.units}
+                    answers={answers}
+                    onAnswer={(key, value) => answer(unit.id, key, value)}
+                    preview={preview}
+                    accountId={accountId}
+                    onDraftChange={setPracticeInProgress}
+                  />
                 </div>
               </div>
             ) : isPractice && unit.sessionNumber ? (
@@ -1368,7 +1394,7 @@ export function CourseReader({
             )}
             <nav
               aria-label="Navegación de diapositivas"
-              className={`z-20 grid grid-cols-2 gap-2 border-t border-slate-700 bg-slate-900/95 px-4 py-2.5 backdrop-blur sm:grid-cols-[auto_minmax(0,1fr)_auto] sm:items-center sm:gap-4 sm:px-10 ${isPractice || activeRecording ? "" : "sticky bottom-0"}`}
+              className={`z-20 grid grid-cols-2 gap-2 border-t border-slate-700 bg-slate-900/95 px-4 py-2.5 backdrop-blur sm:grid-cols-[auto_minmax(0,1fr)_auto] sm:items-center sm:gap-4 sm:px-10 ${isPractice || activeRecording || annexTool ? "" : "sticky bottom-0"}`}
             >
               <Button
                 variant="outline"
