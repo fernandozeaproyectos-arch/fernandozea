@@ -352,12 +352,79 @@ async function bestVoice() {
     .sort((a, b) => voiceScore(b) - voiceScore(a))[0];
 }
 
+export const narrationSpeeds = [1, 1.25, 1.5, 1.75, 2] as const;
+const speedKey = "campus-velocidad";
+
+/** Natural narration recorded once by the campus server; null when it is not available. */
+const clips = new Map<string, Promise<string | null>>();
+function voiceClip(text: string): Promise<string | null> {
+  let clip = clips.get(text);
+  if (!clip) {
+    clip = (async () => {
+      try {
+        const { supabase } = await import("@/integrations/supabase/client");
+        const { data } = await supabase.auth.getSession();
+        if (!data.session) return null;
+        const response = await fetch("/api/campus/voice", {
+          method: "POST",
+          headers: {
+            Authorization: `Bearer ${data.session.access_token}`,
+            "Content-Type": "application/json",
+          },
+          body: JSON.stringify({ text }),
+          signal: AbortSignal.timeout(50000),
+        });
+        if (!response.ok || !response.headers.get("content-type")?.startsWith("audio/"))
+          return null;
+        return URL.createObjectURL(await response.blob());
+      } catch {
+        return null;
+      }
+    })();
+    clips.set(text, clip);
+    // A failed clip may be retried later.
+    void clip.then((url) => url || clips.delete(text));
+  }
+  return clip;
+}
+
+function narrationText(node: HTMLElement) {
+  return speechChunks(readable(node)).join(" ");
+}
+
 /** Reads the slide aloud, block by block, highlighting what is being read. */
 export function useNarrator(container: RefObject<HTMLElement | null>, resetKey: string) {
   const [speaking, setSpeaking] = useState(false);
   const [supported, setSupported] = useState(false);
+  const [loading, setLoading] = useState(false);
+  const [speed, setSpeedState] = useState<number>(1);
   const run = useRef(0);
-  useEffect(() => setSupported(typeof window !== "undefined" && "speechSynthesis" in window), []);
+  const audio = useRef<HTMLAudioElement | null>(null);
+  const speedRef = useRef(1);
+  // Once the natural voice fails, the device voice reads the rest of the visit.
+  const fallback = useRef(false);
+  useEffect(() => {
+    setSupported(typeof window !== "undefined" && typeof Audio !== "undefined");
+    try {
+      const saved = Number(localStorage.getItem(speedKey));
+      if ((narrationSpeeds as readonly number[]).includes(saved)) {
+        speedRef.current = saved;
+        setSpeedState(saved);
+      }
+    } catch {
+      // Default speed.
+    }
+  }, []);
+  function setSpeed(value: number) {
+    speedRef.current = value;
+    setSpeedState(value);
+    if (audio.current) audio.current.playbackRate = value;
+    try {
+      localStorage.setItem(speedKey, String(value));
+    } catch {
+      // The speed applies to this visit only.
+    }
+  }
   function clear() {
     container.current
       ?.querySelectorAll("[data-speaking]")
@@ -365,13 +432,16 @@ export function useNarrator(container: RefObject<HTMLElement | null>, resetKey: 
   }
   function stop() {
     run.current++;
+    audio.current?.pause();
+    audio.current = null;
     try {
-      window.speechSynthesis.cancel();
+      window.speechSynthesis?.cancel();
     } catch {
       // Nothing is playing.
     }
     clear();
     setSpeaking(false);
+    setLoading(false);
   }
   useEffect(() => {
     if (!speaking) return;
@@ -381,41 +451,92 @@ export function useNarrator(container: RefObject<HTMLElement | null>, resetKey: 
   }, [resetKey]);
   useEffect(() => () => stop(), []); // eslint-disable-line react-hooks/exhaustive-deps
 
+  function playClip(url: string, id: number) {
+    return new Promise<boolean>((resolve) => {
+      const player = new Audio(url);
+      player.playbackRate = speedRef.current;
+      audio.current = player;
+      player.onended = () => resolve(true);
+      player.onerror = () => resolve(false);
+      player.play().catch(() => resolve(false));
+      const check = setInterval(() => {
+        if (run.current !== id) {
+          clearInterval(check);
+          player.pause();
+          resolve(true);
+        }
+      }, 200);
+      player.addEventListener("ended", () => clearInterval(check));
+    });
+  }
+
+  async function speakWithDevice(text: string, id: number) {
+    if (!("speechSynthesis" in window)) return;
+    const synth = window.speechSynthesis;
+    const voice = await bestVoice();
+    for (const chunk of speechChunks(text)) {
+      if (run.current !== id) return;
+      await new Promise<void>((resolve) => {
+        const utterance = new SpeechSynthesisUtterance(chunk);
+        utterance.lang = voice?.lang ?? "es-MX";
+        if (voice) utterance.voice = voice;
+        utterance.rate = Math.min(2, 1.05 * speedRef.current);
+        const timer = setTimeout(resolve, (chunk.length * 95) / speedRef.current + 4000);
+        utterance.onend = utterance.onerror = () => {
+          clearTimeout(timer);
+          resolve();
+        };
+        synth.speak(utterance);
+      });
+    }
+  }
+
   async function start() {
     const id = ++run.current;
     setSpeaking(true);
-    const synth = window.speechSynthesis;
-    synth.cancel();
-    const voice = await bestVoice();
+    try {
+      window.speechSynthesis?.cancel();
+    } catch {
+      // Nothing is playing.
+    }
     const nodes = [...(container.current?.querySelectorAll<HTMLElement>("[data-say]") ?? [])];
-    for (const node of nodes) {
+    // Cards open first so their examples are part of what is read.
+    nodes.forEach((node) => node.dispatchEvent(new Event("campus-narrate")));
+    await new Promise((resolve) => requestAnimationFrame(() => setTimeout(resolve, 80)));
+    const texts = nodes.map(narrationText);
+    if (!fallback.current && texts[0]) voiceClip(texts[0]);
+    for (const [position, node] of nodes.entries()) {
       if (run.current !== id) return;
+      const text = texts[position];
+      if (!text) continue;
       clear();
-      node.dispatchEvent(new Event("campus-narrate"));
       node.setAttribute("data-speaking", "true");
       node.scrollIntoView({ block: "nearest", behavior: "smooth" });
-      await new Promise((resolve) => requestAnimationFrame(() => setTimeout(resolve, 60)));
-      for (const chunk of speechChunks(readable(node))) {
+      let played = false;
+      if (!fallback.current) {
+        setLoading(true);
+        const url = await voiceClip(text);
+        setLoading(false);
         if (run.current !== id) return;
-        await new Promise<void>((resolve) => {
-          const utterance = new SpeechSynthesisUtterance(chunk);
-          utterance.lang = voice?.lang ?? "es-MX";
-          if (voice) utterance.voice = voice;
-          utterance.rate = 0.98;
-          const timer = setTimeout(resolve, chunk.length * 95 + 4000);
-          utterance.onend = utterance.onerror = () => {
-            clearTimeout(timer);
-            resolve();
-          };
-          synth.speak(utterance);
-        });
+        // Prepare the next block while this one plays.
+        if (texts[position + 1]) void voiceClip(texts[position + 1]);
+        if (url) played = await playClip(url, id);
+        if (!played) fallback.current = true;
       }
-      await new Promise((resolve) => setTimeout(resolve, 250));
+      if (!played) await speakWithDevice(text, id);
+      await new Promise((resolve) => setTimeout(resolve, 180 / speedRef.current));
     }
     if (run.current === id) {
       clear();
       setSpeaking(false);
     }
   }
-  return { speaking, supported, toggle: () => (speaking ? stop() : void start()) };
+  return {
+    speaking,
+    loading,
+    supported,
+    speed,
+    setSpeed,
+    toggle: () => (speaking ? stop() : void start()),
+  };
 }

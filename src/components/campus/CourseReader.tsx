@@ -14,7 +14,7 @@ import { practiceRequest } from "@/lib/campus-practice-client";
 import type { PracticeAttempt } from "@/lib/campus-practice";
 import fzLogo from "@/assets/fz-logo.png.asset.json";
 import { PracticeStudio } from "./PracticeStudio";
-import { SlideBody, slideSegments, useNarrator } from "./SlideBody";
+import { narrationSpeeds, SlideBody, slideSegments, useNarrator } from "./SlideBody";
 import { useEffect, useMemo, useRef, useState } from "react";
 import {
   ArrowLeft,
@@ -32,6 +32,7 @@ import {
   Film,
   X,
   Volume2,
+  LoaderCircle,
   Square,
   Flame,
   Trophy,
@@ -908,34 +909,52 @@ export function CourseReader({
             }}
           >
             <div
-              className={`relative border-b border-slate-700 bg-slate-900 px-5 py-3 sm:px-10 ${narrator.supported && canNarrate ? "pr-16 sm:pr-40" : ""}`}
+              className={`relative border-b border-slate-700 bg-slate-900 px-5 py-3 sm:px-10 ${narrator.supported && canNarrate ? "sm:pr-52" : ""}`}
             >
               {narrator.supported && canNarrate && (
-                <Button
-                  variant="outline"
-                  size="sm"
-                  aria-pressed={narrator.speaking}
-                  onClick={narrator.toggle}
-                  className={`campus-narrate absolute right-5 top-3 rounded-full border-sky-300/70 bg-slate-900 text-sky-100 hover:bg-slate-800 hover:text-white sm:right-10 ${narrator.speaking ? "is-speaking" : ""}`}
-                >
-                  {narrator.speaking ? (
-                    <Square aria-hidden="true" className="size-3.5" />
-                  ) : (
-                    <Volume2 aria-hidden="true" />
-                  )}
-                  <span className="campus-eq" aria-hidden="true">
-                    <i />
-                    <i />
-                    <i />
-                    <i />
-                  </span>
-                  <span className="hidden sm:inline">
-                    {narrator.speaking ? "Detener" : "Escuchar"}
-                  </span>
-                  <span className="sr-only sm:hidden">
-                    {narrator.speaking ? "Detener narración" : "Escuchar esta diapositiva"}
-                  </span>
-                </Button>
+                <div className="mb-2 flex items-center justify-end gap-1.5 sm:absolute sm:right-10 sm:top-3 sm:mb-0">
+                  <Button
+                    variant="outline"
+                    size="sm"
+                    aria-pressed={narrator.speaking}
+                    onClick={narrator.toggle}
+                    className={`campus-narrate rounded-full border-sky-300/70 bg-slate-900 text-sky-100 hover:bg-slate-800 hover:text-white ${narrator.speaking ? "is-speaking" : ""}`}
+                  >
+                    {narrator.speaking ? (
+                      narrator.loading ? (
+                        <LoaderCircle aria-hidden="true" className="size-3.5 animate-spin" />
+                      ) : (
+                        <Square aria-hidden="true" className="size-3.5" />
+                      )
+                    ) : (
+                      <Volume2 aria-hidden="true" />
+                    )}
+                    <span className="campus-eq" aria-hidden="true">
+                      <i />
+                      <i />
+                      <i />
+                      <i />
+                    </span>
+                    <span className="hidden sm:inline">
+                      {narrator.speaking ? "Detener" : "Escuchar"}
+                    </span>
+                    <span className="sr-only sm:hidden">
+                      {narrator.speaking ? "Detener narración" : "Escuchar esta diapositiva"}
+                    </span>
+                  </Button>
+                  <select
+                    aria-label="Velocidad de la narración"
+                    value={String(narrator.speed)}
+                    onChange={(event) => narrator.setSpeed(Number(event.currentTarget.value))}
+                    className="h-8 rounded-full border border-sky-300/50 bg-slate-900 px-2 text-xs font-semibold text-sky-100 tabular-nums focus-visible:outline-2 focus-visible:outline-sky-300"
+                  >
+                    {narrationSpeeds.map((value) => (
+                      <option key={value} value={value}>
+                        {value}x
+                      </option>
+                    ))}
+                  </select>
+                </div>
               )}
               <p className="mb-1 text-sm font-semibold text-sky-300">
                 {eyebrow(unit, groups[selected])}

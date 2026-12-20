@@ -12,6 +12,7 @@ import {
 import { practiceAction } from "./campus-practice";
 import { handleCoach } from "./coach.server";
 import { draftLabAnalysis, readAnalyses, withAnalyses, writeAnalysis } from "./lab-analysis.server";
+import { narrate, voiceRequestSchema } from "./campus-voice.server";
 import { handleCertificates } from "./certificates.server";
 import { canReadManual } from "./manual-access";
 import { courseSlides } from "../components/campus/course-fields";
@@ -388,6 +389,39 @@ export async function handleCampus(request: Request, env: unknown): Promise<Resp
         body: JSON.stringify(args),
       });
 
+    if (endpoint === "/api/campus/voice") {
+      if (request.headers.get("content-type")?.split(";")[0] !== "application/json")
+        return reply(415, { error: "content-type" });
+      const body = voiceRequestSchema.safeParse(await request.json().catch(() => null));
+      if (!body.success) return reply(400, { error: "voice-text" });
+      // Narration is for people in the course (or administrators previewing it).
+      const access = await rpc("academy_can_access_program", { target_program: programId });
+      if (!access.ok) return adminRpcError(access);
+      if ((await access.json()) !== true) {
+        const permission = await rpc("academy_is_admin", {});
+        if (!permission.ok) return adminRpcError(permission);
+        if ((await permission.json()) !== true) return reply(403, { error: "access" });
+      }
+      const storage = z
+        .string()
+        .min(1)
+        .safeParse(bindings.SUPABASE_SERVICE_ROLE_KEY ?? bindings.ACADEMY_SUPABASE_SERVICE_KEY);
+      const result = await narrate(body.data.text, {
+        upstream,
+        storageKey: storage.success ? storage.data : null,
+        bindings,
+      });
+      if (!result.ok) return reply(result.status, { error: result.error });
+      return new Response(result.audio, {
+        status: 200,
+        headers: {
+          "Content-Type": "audio/mpeg",
+          "Cache-Control": "private, max-age=86400",
+          "X-Content-Type-Options": "nosniff",
+          "X-Robots-Tag": "noindex, nofollow, noarchive",
+        },
+      });
+    }
     if (coach) return await handleCoach(request, { rpc, reply, programId, bindings });
     if (certificates) return await handleCertificates(request, url, { rpc, reply, programId });
 
