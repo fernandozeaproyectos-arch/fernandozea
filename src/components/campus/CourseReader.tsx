@@ -1002,56 +1002,6 @@ export function CourseReader({
                 max={isArchive ? slides.length : slideCount}
               />
             </div>
-            <nav
-              aria-label="Navegación de diapositivas"
-              className={`z-20 grid grid-cols-2 gap-2 border-b border-slate-700 bg-slate-900 px-5 py-2 sm:grid-cols-[auto_minmax(0,1fr)_auto] sm:items-center sm:gap-4 sm:px-10 ${preview ? "" : "sticky top-0"}`}
-            >
-              <Button
-                variant="outline"
-                className="justify-self-start border-slate-500 bg-slate-900 text-white hover:bg-slate-800 hover:text-white"
-                disabled={practiceInProgress || (selected === 0 && slide === 0)}
-                onClick={() => move(-1)}
-              >
-                <ArrowLeft aria-hidden="true" />
-                Anterior
-              </Button>
-              {questionCount > 0 && (
-                <select
-                  aria-label="Ir a una pregunta"
-                  className="col-span-2 row-start-2 w-full min-w-0 rounded-md border border-slate-500 bg-slate-950 px-3 py-2 text-sm text-slate-100 focus-visible:outline-2 focus-visible:outline-sky-300 sm:col-span-1 sm:row-start-1 sm:col-start-2"
-                  value={activeField ? String(slide) : ""}
-                  disabled={practiceInProgress}
-                  onChange={(event) => {
-                    if (!event.currentTarget.value) return;
-                    const position = Number(event.currentTarget.value);
-                    if (questions.some((question) => question.position === position))
-                      choose(selected, position);
-                  }}
-                >
-                  <option value="" disabled>
-                    Ir a una pregunta
-                  </option>
-                  {questions.map(({ position, label }, number) => (
-                    <option key={position} value={position}>
-                      {/^\d+\.\s/.test(label) ? label : `${number + 1}. ${label}`}
-                    </option>
-                  ))}
-                </select>
-              )}
-              <Button
-                className="col-start-2 row-start-1 justify-self-end bg-sky-300 text-slate-950 hover:bg-sky-200 sm:col-start-3"
-                disabled={
-                  practiceInProgress ||
-                  (isArchive
-                    ? readingPosition === slides.length - 1
-                    : selected === course.units.length - 1 && slide === slideCount - 1)
-                }
-                onClick={() => move(1)}
-              >
-                Siguiente
-                <ArrowRight aria-hidden="true" />
-              </Button>
-            </nav>
             {!isPractice && (
               <div
                 className="flex flex-wrap items-center gap-x-4 gap-y-2 border-b border-slate-700 bg-slate-950/80 px-5 py-2 text-xs text-slate-300 sm:px-10"
@@ -1263,6 +1213,56 @@ export function CourseReader({
                 </div>
               </div>
             )}
+            <nav
+              aria-label="Navegación de diapositivas"
+              className={`z-20 grid grid-cols-2 gap-2 border-t border-slate-700 bg-slate-900/95 px-5 py-3 backdrop-blur sm:grid-cols-[auto_minmax(0,1fr)_auto] sm:items-center sm:gap-4 sm:px-10 sticky bottom-0`}
+            >
+              <Button
+                variant="outline"
+                className="justify-self-start border-slate-500 bg-slate-900 text-white hover:bg-slate-800 hover:text-white"
+                disabled={practiceInProgress || (selected === 0 && slide === 0)}
+                onClick={() => move(-1)}
+              >
+                <ArrowLeft aria-hidden="true" />
+                Anterior
+              </Button>
+              {questionCount > 0 && (
+                <select
+                  aria-label="Ir a una pregunta"
+                  className="col-span-2 row-start-2 w-full min-w-0 rounded-md border border-slate-500 bg-slate-950 px-3 py-2 text-sm text-slate-100 focus-visible:outline-2 focus-visible:outline-sky-300 sm:col-span-1 sm:row-start-1 sm:col-start-2"
+                  value={activeField ? String(slide) : ""}
+                  disabled={practiceInProgress}
+                  onChange={(event) => {
+                    if (!event.currentTarget.value) return;
+                    const position = Number(event.currentTarget.value);
+                    if (questions.some((question) => question.position === position))
+                      choose(selected, position);
+                  }}
+                >
+                  <option value="" disabled>
+                    Ir a una pregunta
+                  </option>
+                  {questions.map(({ position, label }, number) => (
+                    <option key={position} value={position}>
+                      {/^\d+\.\s/.test(label) ? label : `${number + 1}. ${label}`}
+                    </option>
+                  ))}
+                </select>
+              )}
+              <Button
+                className="col-start-2 row-start-1 justify-self-end bg-sky-300 text-slate-950 hover:bg-sky-200 sm:col-start-3"
+                disabled={
+                  practiceInProgress ||
+                  (isArchive
+                    ? readingPosition === slides.length - 1
+                    : selected === course.units.length - 1 && slide === slideCount - 1)
+                }
+                onClick={() => move(1)}
+              >
+                Siguiente
+                <ArrowRight aria-hidden="true" />
+              </Button>
+            </nav>
             <footer className="border-t border-slate-700 bg-slate-900 px-5 py-4 sm:px-10">
               {(activeField || activity?.fields?.length) && (
                 <p
