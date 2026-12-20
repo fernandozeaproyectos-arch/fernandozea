@@ -31,6 +31,7 @@ import {
   AudioLines,
   Film,
   X,
+  Menu,
   Volume2,
   LoaderCircle,
   Square,
@@ -156,6 +157,7 @@ export function CourseReader({
     }
   });
   const [mobileIndex, setMobileIndex] = useState(false);
+  const [mobileMenu, setMobileMenu] = useState(false);
   const visitedKey = `campus-visitados:${accountId}:${course.sourceSha256}`;
   // Sections opened in this browser: a light, per-viewer aid to mark progress in the index.
   const [visited, setVisited] = useState<Set<string>>(() => {
@@ -715,26 +717,45 @@ export function CourseReader({
       )}
       <header
         data-campus-masthead
-        className="flex flex-wrap items-center justify-between gap-3 border-b border-border px-4 py-3 sm:gap-4 sm:px-6 sm:py-6 lg:px-10"
+        className="flex flex-wrap items-center justify-between gap-x-3 gap-y-2 border-b border-border px-3 py-2 sm:gap-4 sm:px-6 sm:py-6 lg:px-10"
       >
-        <div className="flex min-w-0 items-center gap-3 sm:gap-4">
+        <div className="flex min-w-0 flex-1 items-center gap-2.5 sm:flex-none sm:gap-4">
           <img
             src={fzLogo.url}
             alt="Fernando Zea"
             width={962}
             height={900}
-            className="h-10 w-auto shrink-0 object-contain sm:h-14"
+            className="h-8 w-auto shrink-0 object-contain sm:h-14"
           />
-          <div className="min-w-0 [overflow-wrap:anywhere]">
-            <p className="font-display text-base font-semibold sm:text-xl">{identity.name}</p>
-            <p className="mt-0.5 text-xs text-muted-foreground sm:mt-1 sm:text-sm">
+          <div className="min-w-0 sm:[overflow-wrap:anywhere]">
+            <p className="truncate font-display text-sm font-semibold sm:whitespace-normal sm:text-xl">
+              {identity.name}
+            </p>
+            <p className="mt-0.5 truncate text-xs text-muted-foreground sm:mt-1 sm:whitespace-normal sm:text-sm">
               {displayName
                 ? `Hola, ${displayName}`
                 : "Academia de Oratoria Fernando Zea · Pensar. Cuestionar. Comunicar."}
             </p>
           </div>
         </div>
-        <div className="grid w-full grid-cols-3 gap-2 sm:flex sm:w-auto sm:flex-wrap sm:items-center sm:gap-3">
+        <Button
+          variant="outline"
+          size="icon"
+          className="size-10 shrink-0 sm:hidden"
+          aria-expanded={mobileMenu}
+          aria-controls="campus-menu"
+          aria-label={mobileMenu ? "Cerrar menú" : "Abrir menú"}
+          onClick={() => setMobileMenu(!mobileMenu)}
+        >
+          {mobileMenu ? <X aria-hidden="true" /> : <Menu aria-hidden="true" />}
+        </Button>
+        <div
+          id="campus-menu"
+          onClick={(event) => {
+            if ((event.target as HTMLElement).closest("button")) setMobileMenu(false);
+          }}
+          className={`${mobileMenu ? "grid" : "hidden"} w-full grid-cols-3 gap-2 pb-1 sm:flex sm:w-auto sm:flex-wrap sm:items-center sm:gap-3 sm:pb-0`}
+        >
           <Button
             variant="outline"
             disabled={practiceInProgress || showLab}
@@ -862,12 +883,12 @@ export function CourseReader({
             />
           </div>
         )}
-        <main className="min-w-0 px-4 py-4 sm:px-6 lg:px-8 lg:py-5 2xl:px-12">
+        <main className="min-w-0 px-2.5 py-3 sm:px-6 sm:py-4 lg:px-8 lg:py-5 2xl:px-12">
           <button
             type="button"
             onClick={() => setMobileIndex(true)}
             disabled={practiceInProgress}
-            className="mb-4 flex w-full items-center gap-3 rounded-xl border border-border bg-secondary/70 px-3 py-2.5 text-left lg:hidden"
+            className="mb-3 flex w-full items-center gap-3 rounded-xl border border-border bg-secondary/70 px-3 py-2 text-left lg:hidden"
           >
             <List aria-hidden="true" className="size-4 shrink-0" />
             <span className="min-w-0 flex-1">
@@ -917,67 +938,69 @@ export function CourseReader({
             }}
           >
             <div
-              className={`relative border-b border-slate-700 bg-slate-900 px-5 py-3 sm:px-10 ${narrator.supported && canNarrate ? "sm:pr-52" : ""}`}
+              className={`relative border-b border-slate-700 bg-slate-900 px-4 py-3 sm:px-10 ${narrator.supported && canNarrate ? "sm:pr-52" : ""}`}
             >
-              {narrator.supported && canNarrate && (
-                <div className="relative mb-2 flex items-center justify-end gap-1.5 sm:absolute sm:right-10 sm:top-3 sm:mb-0">
-                  <Button
-                    variant="outline"
-                    size="sm"
-                    aria-pressed={narrator.speaking}
-                    onClick={() => {
-                      narrator.toggle();
-                      if (!narrationSeen) {
-                        setNarrationSeen(true);
-                        try {
-                          localStorage.setItem("campus-escuchar-visto", "1");
-                        } catch {
-                          // The hint may show again next visit.
+              <div className="mb-1 flex items-center justify-between gap-2">
+                <p className="min-w-0 truncate text-sm font-semibold text-sky-300">
+                  {eyebrow(unit, groups[selected])}
+                </p>
+                {narrator.supported && canNarrate && (
+                  <div className="relative flex shrink-0 items-center justify-end gap-1.5 sm:absolute sm:right-10 sm:top-3">
+                    <Button
+                      variant="outline"
+                      size="sm"
+                      aria-pressed={narrator.speaking}
+                      onClick={() => {
+                        narrator.toggle();
+                        if (!narrationSeen) {
+                          setNarrationSeen(true);
+                          try {
+                            localStorage.setItem("campus-escuchar-visto", "1");
+                          } catch {
+                            // The hint may show again next visit.
+                          }
                         }
-                      }
-                    }}
-                    className={`campus-narrate h-9 rounded-full border-amber-200 bg-amber-300 px-4 font-semibold text-slate-950 shadow-lg shadow-amber-500/20 hover:bg-amber-200 hover:text-slate-950 ${narrator.speaking ? "is-speaking" : ""} ${narrationSeen ? "" : "is-new"}`}
-                  >
-                    {narrator.speaking ? (
-                      narrator.loading ? (
-                        <LoaderCircle aria-hidden="true" className="size-3.5 animate-spin" />
+                      }}
+                      className={`campus-narrate h-8 rounded-full border-amber-200 bg-amber-300 px-3 font-semibold sm:h-9 sm:px-4 text-slate-950 shadow-lg shadow-amber-500/20 hover:bg-amber-200 hover:text-slate-950 ${narrator.speaking ? "is-speaking" : ""} ${narrationSeen ? "" : "is-new"}`}
+                    >
+                      {narrator.speaking ? (
+                        narrator.loading ? (
+                          <LoaderCircle aria-hidden="true" className="size-3.5 animate-spin" />
+                        ) : (
+                          <Square aria-hidden="true" className="size-3.5" />
+                        )
                       ) : (
-                        <Square aria-hidden="true" className="size-3.5" />
-                      )
-                    ) : (
-                      <Volume2 aria-hidden="true" />
+                        <Volume2 aria-hidden="true" />
+                      )}
+                      <span className="campus-eq" aria-hidden="true">
+                        <i />
+                        <i />
+                        <i />
+                        <i />
+                      </span>
+                      {narrator.speaking ? "Detener" : "Escuchar"}
+                    </Button>
+                    <select
+                      aria-label="Velocidad de la narración"
+                      value={String(narrator.speed)}
+                      onChange={(event) => narrator.setSpeed(Number(event.currentTarget.value))}
+                      className="h-8 rounded-full border border-amber-200/60 bg-slate-900 px-2 text-sm sm:h-9 font-semibold text-amber-100 tabular-nums focus-visible:outline-2 focus-visible:outline-sky-300"
+                    >
+                      {narrationSpeeds.map((value) => (
+                        <option key={value} value={value}>
+                          {value}x
+                        </option>
+                      ))}
+                    </select>
+                    {!narrationSeen && (
+                      <span className="campus-new-hint pointer-events-none absolute right-0 top-full z-30 mt-2 hidden w-60 sm:block rounded-xl border border-amber-200/70 bg-slate-950 px-3 py-2 text-left text-xs text-slate-100 shadow-xl">
+                        <b className="text-amber-200">Nuevo:</b> escucha cada diapositiva con voz
+                        natural y elige la velocidad.
+                      </span>
                     )}
-                    <span className="campus-eq" aria-hidden="true">
-                      <i />
-                      <i />
-                      <i />
-                      <i />
-                    </span>
-                    {narrator.speaking ? "Detener" : "Escuchar"}
-                  </Button>
-                  <select
-                    aria-label="Velocidad de la narración"
-                    value={String(narrator.speed)}
-                    onChange={(event) => narrator.setSpeed(Number(event.currentTarget.value))}
-                    className="h-9 rounded-full border border-amber-200/60 bg-slate-900 px-2 text-sm font-semibold text-amber-100 tabular-nums focus-visible:outline-2 focus-visible:outline-sky-300"
-                  >
-                    {narrationSpeeds.map((value) => (
-                      <option key={value} value={value}>
-                        {value}x
-                      </option>
-                    ))}
-                  </select>
-                  {!narrationSeen && (
-                    <span className="campus-new-hint pointer-events-none absolute right-0 top-full z-30 mt-2 hidden w-60 sm:block rounded-xl border border-amber-200/70 bg-slate-950 px-3 py-2 text-left text-xs text-slate-100 shadow-xl">
-                      <b className="text-amber-200">Nuevo:</b> escucha cada diapositiva con voz
-                      natural y elige la velocidad.
-                    </span>
-                  )}
-                </div>
-              )}
-              <p className="mb-1 text-sm font-semibold text-sky-300">
-                {eyebrow(unit, groups[selected])}
-              </p>
+                  </div>
+                )}
+              </div>
               <h1
                 id="course-unit-title"
                 ref={heading}
@@ -1071,7 +1094,7 @@ export function CourseReader({
             ) : (
               <div
                 data-motion-pointer
-                className={`relative isolate flex min-h-[16rem] flex-col justify-start overflow-hidden bg-gradient-to-br ${identity.stage} px-5 py-6 text-base leading-relaxed sm:px-10 sm:py-8 sm:text-lg lg:px-14 2xl:px-20 2xl:py-10`}
+                className={`relative isolate flex min-h-[16rem] flex-col justify-start overflow-hidden bg-gradient-to-br ${identity.stage} px-4 py-5 text-base leading-relaxed sm:px-10 sm:py-8 sm:text-lg lg:px-14 2xl:px-20 2xl:py-10`}
               >
                 <div data-campus-light aria-hidden="true" />
                 <div
@@ -1215,7 +1238,7 @@ export function CourseReader({
             )}
             <nav
               aria-label="Navegación de diapositivas"
-              className={`z-20 grid grid-cols-2 gap-2 border-t border-slate-700 bg-slate-900/95 px-5 py-3 backdrop-blur sm:grid-cols-[auto_minmax(0,1fr)_auto] sm:items-center sm:gap-4 sm:px-10 sticky bottom-0`}
+              className={`z-20 grid grid-cols-2 gap-2 border-t border-slate-700 bg-slate-900/95 px-4 py-2.5 backdrop-blur sm:grid-cols-[auto_minmax(0,1fr)_auto] sm:items-center sm:gap-4 sm:px-10 ${isPractice ? "" : "sticky bottom-0"}`}
             >
               <Button
                 variant="outline"
