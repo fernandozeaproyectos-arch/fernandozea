@@ -20,7 +20,8 @@ Formato de cada clase (clases/clase-NN.md):
     c) Opción
     R: b · Explicación de la respuesta.
 
-Bloques del campus: heading, paragraph, prompt (los mismos que el curso actual).
+Bloques del campus: heading, paragraph, prompt (los mismos que el curso actual). Los párrafos
+conservan **negritas** y *cursivas*; un párrafo entero en negritas se muestra como subtítulo.
 El quiz también se guarda estructurado en `quiz` para el formato interactivo.
 """
 
@@ -42,6 +43,11 @@ REQUIRED_SECTIONS = [
 ]
 LIVE_SECTION = "Para la sesión en vivo"
 LIVE_FOR_ALL = {1, 6, 12}
+
+
+def rich(text: str) -> str:
+    """Conserva **negritas** y *cursivas*: el lector del campus las muestra con énfasis."""
+    return re.sub(r"\s+", " ", text).strip()
 
 
 def plain(text: str) -> str:
@@ -66,7 +72,7 @@ def parse_class(path: Path) -> dict:
 
     def flush() -> None:
         if paragraph:
-            blocks.append({"kind": "paragraph", "text": plain(" ".join(paragraph))})
+            blocks.append({"kind": "paragraph", "text": rich(" ".join(paragraph))})
             paragraph.clear()
 
     for raw in lines[lines.index(title_line) + 1 :]:
@@ -106,7 +112,7 @@ def parse_class(path: Path) -> dict:
             current = None
         elif line.startswith("- "):
             flush()
-            blocks.append({"kind": "paragraph", "text": "• " + plain(line[2:])})
+            blocks.append({"kind": "paragraph", "text": "• " + rich(line[2:])})
         else:
             paragraph.append(line)
     flush()
@@ -155,7 +161,7 @@ def parse_page(path: Path, kind: str) -> dict:
 
     def flush() -> None:
         if paragraph:
-            blocks.append({"kind": "paragraph", "text": plain(" ".join(paragraph))})
+            blocks.append({"kind": "paragraph", "text": rich(" ".join(paragraph))})
             paragraph.clear()
 
     for raw in lines[lines.index(title_line) + 1 :]:
@@ -170,10 +176,10 @@ def parse_page(path: Path, kind: str) -> dict:
             blocks.append({"kind": "prompt", "text": plain(line[2:])})
         elif line.startswith("- "):
             flush()
-            blocks.append({"kind": "paragraph", "text": "• " + plain(line[2:])})
+            blocks.append({"kind": "paragraph", "text": "• " + rich(line[2:])})
         elif re.match(r"\d+\. ", line):
             flush()
-            blocks.append({"kind": "paragraph", "text": plain(line)})
+            blocks.append({"kind": "paragraph", "text": rich(line)})
         else:
             paragraph.append(line)
     flush()

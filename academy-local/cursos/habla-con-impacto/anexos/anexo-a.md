@@ -17,7 +17,7 @@ Preguntas personales y cotidianas. El reto es responder de forma directa, sin ro
 1. ¿Cuál es el mejor consejo que te han dado?
 2. ¿Qué lugar de tu ciudad le recomendarías a alguien que la visita por primera vez?
 3. ¿Qué habilidad te gustaría aprender este año y por qué?
-4. Si pudieras comer un solo platillo durante un mes, ¿cuál sería?
+4. ¿Qué platillo elegirías si solo pudieras comer uno durante un mes?
 5. ¿Qué haces para recuperar energía después de un día pesado?
 6. ¿Qué libro, película o serie le recomendarías a una persona de tu familia?
 7. ¿Cuál es una costumbre de tu infancia que todavía conservas?
@@ -27,7 +27,7 @@ Preguntas personales y cotidianas. El reto es responder de forma directa, sin ro
 11. ¿Qué aplicación de tu teléfono podrías dejar de usar sin problema?
 12. ¿Cuál es el mejor viaje que has hecho, aunque haya sido cerca de casa?
 13. ¿Qué te hace reír con facilidad?
-14. Describe tu día perfecto en tres momentos.
+14. ¿Cómo sería tu día perfecto, contado en tres momentos?
 15. ¿Qué te gustaría que la gente supiera de tu trabajo o de tus estudios?
 16. ¿Qué tradición mexicana le explicarías a una persona de otro país?
 17. ¿Qué pequeño cambio mejoró tu vida diaria?
@@ -59,21 +59,21 @@ Preguntas de opinión. El reto es tomar postura, dar una razón sólida y sosten
 Dilemas, temas abstractos y preguntas incómodas. El reto es reconocer la complejidad sin perder claridad: toma postura, considera el punto de vista contrario y responde a él. Pide a otra persona que te haga una pregunta de seguimiento al terminar.
 
 35. ¿Puede una inteligencia artificial ser creativa? Defiende tu postura.
-36. Si tuvieras que eliminar una materia de la educación básica, ¿cuál sería y qué pondrías en su lugar?
+36. ¿Qué materia eliminarías de la educación básica y qué pondrías en su lugar?
 37. ¿Es justo que un algoritmo decida quién obtiene un crédito o un empleo?
 38. ¿Qué pesa más en el éxito de una persona: el talento, el esfuerzo o las oportunidades?
-39. Una amistad te pide una recomendación laboral, pero no confías en su trabajo. ¿Qué haces?
+39. ¿Qué haces si una amistad te pide una recomendación laboral, pero no confías en su trabajo?
 40. ¿Debería el voto ser obligatorio? Presenta el mejor argumento a favor y el mejor en contra antes de dar tu postura.
 41. ¿Es posible ser una persona honesta todo el tiempo sin lastimar a nadie?
-42. Explica qué es la inflación a una persona de doce años.
+42. ¿Cómo le explicarías qué es la inflación a una persona de doce años?
 43. ¿Qué responsabilidad tenemos con las generaciones que todavía no han nacido?
-44. Si pudieras cambiar una sola regla en tu trabajo o tu escuela, ¿cuál sería y cómo convencerías a quien decide?
+44. ¿Qué regla cambiarías en tu trabajo o tu escuela y cómo convencerías a quien decide?
 45. ¿La privacidad es un derecho que estamos perdiendo o un precio razonable por servicios gratuitos?
 46. ¿Qué significa tener éxito en un país con tanta desigualdad?
 47. ¿Qué deberíamos aprender de las culturas originarias de México para resolver problemas actuales?
-48. Defiende durante 30 segundos una postura con la que no estás de acuerdo y luego explica la tuya.
+48. ¿Puedes defender 30 segundos una postura con la que no estás de acuerdo y luego explicar la tuya?
 49. ¿Qué pregunta te haría la persona más exigente que pudiera entrevistarte? Respóndela.
-50. Te quedan 60 segundos frente a la audiencia más importante de tu vida. ¿Qué les dices?
+50. ¿Qué le dirías a la audiencia más importante de tu vida si solo tuvieras 60 segundos?
 
 ## Cómo evaluar tus respuestas
 

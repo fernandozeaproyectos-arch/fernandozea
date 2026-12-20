@@ -62,7 +62,10 @@ export function courseFields(unit: CourseUnit, index: number): CourseField[] | n
   const profile = unit.id === "intro-2" && [1, 2, 3, 4, 11, 14].includes(index);
   const assessment = unit.id === "intro-3" && [1, 4, 7, 8, 12, 14].includes(index);
   const practice = unit.id === "anexo-b" && block.kind === "paragraph" && index < 12;
-  const preparation = key === "intro-7:6" || (unit.id === "clase-07" && index === 6);
+  // The pageant manual plans a speech with the questions of one paragraph; other courses may
+  // have different text at the same position.
+  const preparation =
+    (key === "intro-7:6" || (unit.id === "clase-07" && index === 6)) && block.text.includes("¿");
   const classPractice = unit.kind === "session" && unit.blocks[index - 1]?.text === "Mi práctica";
   const directQuestion = /^¿|^\d+\. ¿/.test(block.text);
   if (
@@ -78,7 +81,7 @@ export function courseFields(unit: CourseUnit, index: number): CourseField[] | n
   }
 
   const fieldKey = (position: number) => (position === 0 ? key : `${key}:q${position + 1}`);
-  if (unit.id === "clase-05" && classPractice) {
+  if (unit.id === "clase-05" && classPractice && block.text.includes("¿Qué es el éxito?")) {
     return ["una frase", "una historia", "un dato comprobado", "una analogía", "una pregunta"].map(
       (opening, position) => ({
         key: fieldKey(position),
@@ -131,9 +134,20 @@ export function courseFields(unit: CourseUnit, index: number): CourseField[] | n
   ];
 }
 
+export type CourseQuiz = {
+  question: string;
+  options: { letter: string; text: string }[];
+  answer: string;
+  explanation: string;
+};
+
 export type CourseSlide = {
+  /** Reading blocks; on a field or quiz slide, the short lead-in shown above it. */
   blocks: number[];
   field?: CourseField;
+  quiz?: CourseQuiz;
+  /** The short lead-in shown above a field or quiz (a section title, a one-line instruction). */
+  lead?: number[];
 };
 
 function applyEdit(field: CourseField, edit: QuestionEdit): CourseField {
@@ -151,6 +165,40 @@ function applyEdit(field: CourseField, edit: QuestionEdit): CourseField {
 export const startingAssessmentUnit = "intro-3";
 export const finalComparisonStart = 11;
 
+/** Characters of reading that fit comfortably on one slide. */
+const slideBudget = 850;
+/** Short lead-ins (a section title, a one-line instruction) travel with the activity that follows. */
+const leadBudget = 240;
+/** A section this short shares its slide with the section that follows. */
+const shortSection = 420;
+const optionPattern = /^([a-d])\) (.+)$/;
+const answerPattern = /^Respuesta: ([a-d])\)? ?(.*)$/;
+
+/** A paragraph written entirely in bold works as a subheading inside a section. */
+export function isSubheading(text: string) {
+  return /^\*\*[^*]+\*\*$/.test(text.trim());
+}
+
+function quizAt(unit: CourseUnit, index: number): { quiz: CourseQuiz; end: number } | null {
+  if (unit.kind !== "session") return null;
+  const question = unit.blocks[index];
+  if (question?.kind !== "paragraph" || optionPattern.test(question.text)) return null;
+  const options: CourseQuiz["options"] = [];
+  let cursor = index + 1;
+  for (; cursor < unit.blocks.length; cursor++) {
+    const match = optionPattern.exec(unit.blocks[cursor].text);
+    if (!match || unit.blocks[cursor].kind !== "paragraph") break;
+    options.push({ letter: match[1], text: match[2] });
+  }
+  const answer = answerPattern.exec(unit.blocks[cursor]?.text ?? "");
+  if (options.length < 2 || !answer || !options.some(({ letter }) => letter === answer[1]))
+    return null;
+  return {
+    quiz: { question: question.text, options, answer: answer[1], explanation: answer[2].trim() },
+    end: cursor,
+  };
+}
+
 export function courseSlides(
   unit: CourseUnit,
   edits: QuestionEdit[] = [],
@@ -162,13 +210,30 @@ export function courseSlides(
   );
   let reading: number[] = [];
   const hidden = new Set(unit.hiddenReadingBlocks);
+  const length = (blocks: number[]) =>
+    blocks.reduce((total, index) => total + (unit.blocks[index]?.text.length ?? 0), 0);
+  const onlyTitles = (blocks: number[]) =>
+    blocks.every(
+      (index) => unit.blocks[index].kind === "heading" || isSubheading(unit.blocks[index].text),
+    );
   function flushReading() {
     if (!reading.length) return;
     slides.push({ blocks: reading });
     reading = [];
   }
+  /** Reading short enough to introduce the next activity instead of filling a slide alone. */
+  function takeLead() {
+    if (!reading.length || reading.length > 2 || length(reading) > leadBudget) {
+      flushReading();
+      return [];
+    }
+    const lead = reading;
+    reading = [];
+    return lead;
+  }
 
-  for (const [index, block] of unit.blocks.entries()) {
+  for (let index = 0; index < unit.blocks.length; index++) {
+    const block = unit.blocks[index];
     if (
       !showFinalComparison &&
       unit.id === startingAssessmentUnit &&
@@ -176,10 +241,20 @@ export function courseSlides(
       index <= 15
     )
       continue;
+    const quiz = quizAt(unit, index);
+    if (quiz) {
+      const lead = takeLead();
+      const blocks = [...lead];
+      for (let position = index; position <= quiz.end; position++)
+        if (!hidden.has(position)) blocks.push(position);
+      slides.push({ blocks, quiz: quiz.quiz, lead });
+      index = quiz.end;
+      continue;
+    }
     const fields = courseFields(unit, index);
     if (fields) {
       if (!fields.length) continue;
-      flushReading();
+      const visible: CourseField[] = [];
       for (const field of fields) {
         const edit = unitEdits.get(field.key);
         if (edit?.hidden) continue;
@@ -193,8 +268,17 @@ export function courseSlides(
             updated.disabledWhen = undefined;
           }
         }
-        slides.push({ blocks: [], field: updated });
+        visible.push(updated);
       }
+      if (!visible.length) continue;
+      const lead = takeLead();
+      visible.forEach((field, position) =>
+        slides.push({
+          blocks: position === 0 ? lead : [],
+          field,
+          lead: position === 0 ? lead : [],
+        }),
+      );
       continue;
     }
     if (
@@ -204,10 +288,33 @@ export function courseSlides(
       continue;
     }
     if (hidden.has(index)) continue;
-    if (reading.length >= 3 || block.kind === "heading") flushReading();
+    const title = block.kind === "heading";
+    const subtitle = !title && isSubheading(block.text);
+    if (reading.length && !onlyTitles(reading)) {
+      const full = length(reading) + block.text.length > slideBudget;
+      // Short sections (a reflection, three objectives) share a slide with the next one.
+      const crowded = length(reading) > shortSection;
+      if ((title && crowded) || (subtitle && length(reading) > leadBudget) || full) flushReading();
+    }
     reading.push(index);
   }
   flushReading();
+  // A short closing paragraph joins the reading slide before it.
+  const last = slides.at(-1);
+  const previous = slides.at(-2);
+  if (
+    last &&
+    previous &&
+    !last.field &&
+    !last.quiz &&
+    !previous.field &&
+    !previous.quiz &&
+    length(last.blocks) < 160 &&
+    length(previous.blocks) + length(last.blocks) <= slideBudget * 1.3 &&
+    !last.blocks.some((index) => unit.blocks[index].kind === "heading")
+  ) {
+    previous.blocks.push(...slides.pop()!.blocks);
+  }
   for (const edit of unitEdits.values()) {
     if (!edit.hidden && edit.field_key.startsWith("custom:")) {
       slides.push({

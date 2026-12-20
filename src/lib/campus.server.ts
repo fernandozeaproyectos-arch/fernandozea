@@ -929,11 +929,14 @@ export async function handleCampus(request: Request, env: unknown): Promise<Resp
       if ((await permission.json()) !== true) return reply(403, { error: "access" });
     }
 
+    const requestedCourse = studentPreview
+      ? parsePreviewCourse(url.searchParams.get("curso"))
+      : null;
     const { course, replaced } = previewCourse(
       studentPreview
         ? await deps.readCourse(programId)
         : await loadAuthorizedCourse(session.data, programId, deps),
-      studentPreview ? parsePreviewCourse(url.searchParams.get("curso")) : null,
+      requestedCourse,
     );
     let unlockedLessons = Array.from({ length: 12 }, (_, index) => index + 1);
     if (!studentPreview) {
@@ -977,6 +980,8 @@ export async function handleCampus(request: Request, env: unknown): Promise<Resp
     );
     return reply(200, {
       ...course,
+      // The enabled program is the pageant course; prepared courses are only shown in preview.
+      courseSlug: replaced && requestedCourse ? requestedCourse : "certamen-de-belleza",
       units: orderedUnits(
         units.filter(({ id }) => !deleted.has(id)),
         readingEdits.find(

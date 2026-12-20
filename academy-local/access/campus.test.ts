@@ -127,7 +127,12 @@ test("course is read only after verifying identity and the configured program", 
   enrolled = true;
   const authorized = await handleCampus(sessionRequest(), config);
   expect(authorized.status).toBe(200);
-  expect(await authorized.json()).toEqual({ ...course, unlockedLessons: [], questionEdits: [] });
+  expect(await authorized.json()).toEqual({
+    ...course,
+    courseSlug: "certamen-de-belleza",
+    unlockedLessons: [],
+    questionEdits: [],
+  });
   expect(reads).toBe(1);
   enrolled = false;
   expect((await handleCampus(sessionRequest(), config)).status).toBe(403);
@@ -173,7 +178,12 @@ test("account bearer sessions authorize course reads without iframe cookies", as
     config,
   );
   expect(response.status).toBe(200);
-  expect(await response.json()).toEqual({ ...course, unlockedLessons: [], questionEdits: [] });
+  expect(await response.json()).toEqual({
+    ...course,
+    courseSlug: "certamen-de-belleza",
+    unlockedLessons: [],
+    questionEdits: [],
+  });
   expect(reads).toBe(1);
 });
 

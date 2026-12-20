@@ -25,8 +25,13 @@ import { practiceRequest } from "@/lib/campus-practice-client";
 import { rubric, type DrawnQuestion, type PracticeAttempt } from "@/lib/campus-practice";
 import { supabase } from "@/integrations/supabase/client";
 import { CoachPanel } from "./CoachPanel";
+import type { PracticeCategory } from "@/lib/campus-course-identity";
 
-const categories = { certamen: "Certamen de belleza", criterio: "Pensamiento crítico" };
+const categoryLabels: Record<PracticeCategory, string> = {
+  certamen: "Certamen de belleza",
+  criterio: "Pensamiento crítico",
+};
+const defaultCategories: PracticeCategory[] = ["certamen", "criterio"];
 const levels = ["Inicial", "Intermedia", "Avanzada"];
 const limit = maxRecordingSeconds;
 const mimeCandidates = ["video/webm;codecs=vp8,opus", "video/webm", "video/mp4"];
@@ -43,6 +48,7 @@ export function PracticeStudio({
   activity,
   accountId,
   localPractice = false,
+  categories = defaultCategories,
 }: {
   lesson: number;
   preview?: boolean;
@@ -53,8 +59,10 @@ export function PracticeStudio({
   accountId?: string;
   localPractice?: boolean;
   activity?: { id: string; title: string };
+  /** Question-bank categories this course offers; the pageant one belongs to its own course. */
+  categories?: PracticeCategory[];
 }) {
-  const [category, setCategory] = useState<DrawnQuestion["category"]>("certamen");
+  const [category, setCategory] = useState<DrawnQuestion["category"]>(categories[0] ?? "criterio");
   const [difficulty, setDifficulty] = useState(1);
   const [question, setQuestion] = useState<DrawnQuestion>();
   const [history, setHistory] = useState<PracticeAttempt[]>([]);
@@ -753,14 +761,15 @@ export function PracticeStudio({
             Tu turno de hablar
           </h2>
           <p className="max-w-2xl text-slate-200">
-            Elige una categoría y un nivel. Verás una sola pregunta. Graba tu respuesta con cámara y
-            micrófono para completar la clase.
+            {categories.length > 1 ? "Elige una categoría y un nivel." : "Elige un nivel."} Verás
+            una sola pregunta. Graba tu respuesta con cámara y micrófono para completar la clase.
           </p>
-          <fieldset className="space-y-2">
+          <fieldset className="space-y-2" hidden={categories.length < 2}>
             <legend className="mb-2 text-sm font-medium text-cyan-100">Categoría</legend>
             <div className="grid gap-2 sm:grid-cols-2">
-              {(Object.entries(categories) as [DrawnQuestion["category"], string][]).map(
-                ([id, label]) => (
+              {categories
+                .map((id) => [id, categoryLabels[id]] as const)
+                .map(([id, label]) => (
                   <button
                     key={id}
                     type="button"
@@ -770,8 +779,7 @@ export function PracticeStudio({
                   >
                     {label}
                   </button>
-                ),
-              )}
+                ))}
             </div>
           </fieldset>
           <fieldset className="space-y-2">
@@ -801,7 +809,7 @@ export function PracticeStudio({
       ) : (
         <div className="space-y-5 motion-safe:animate-in motion-safe:fade-in motion-safe:slide-in-from-bottom-2">
           <p className="text-sm text-cyan-100">
-            {categories[question.category]} · {levels[question.difficulty - 1]}
+            {categoryLabels[question.category]} · {levels[question.difficulty - 1]}
           </p>
           <h2
             id="practice-title"

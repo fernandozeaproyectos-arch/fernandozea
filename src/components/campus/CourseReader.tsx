@@ -15,19 +15,44 @@ import type { PracticeAttempt } from "@/lib/campus-practice";
 import fzLogo from "@/assets/fz-logo.png.asset.json";
 import { PracticeStudio } from "./PracticeStudio";
 import { useEffect, useMemo, useRef, useState } from "react";
-import { ArrowLeft, ArrowRight, BookOpen, List, LockKeyhole, AudioLines, Film } from "lucide-react";
+import {
+  ArrowLeft,
+  ArrowRight,
+  BookOpen,
+  Check,
+  List,
+  LockKeyhole,
+  AudioLines,
+  Film,
+  X,
+} from "lucide-react";
+import { courseIdentity } from "@/lib/campus-course-identity";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Textarea } from "@/components/ui/textarea";
 import {
   courseSlides,
+  isSubheading,
   finalComparisonStart,
   startingAssessmentUnit,
   preferredNameField,
+  type CourseQuiz,
   type CourseSlide,
 } from "./course-fields";
 import type { Course } from "./types";
+
+/** "CLASE 01 · Título" and "ANEXO A · Título" repeat what the eyebrow above the title already says. */
+function displayTitle(unit: Course["units"][number]) {
+  return unit.title.replace(/^(CLASE\s+\d+|ANEXO\s+[A-Z])\s*·\s*/i, "");
+}
+
+function eyebrow(unit: Course["units"][number], group: string) {
+  if (unit.sessionNumber) return `Clase ${String(unit.sessionNumber).padStart(2, "0")} de 12`;
+  const annex = /^ANEXO\s+([A-Z])/i.exec(unit.title);
+  if (unit.kind === "annex") return annex ? `Anexo ${annex[1].toUpperCase()}` : "Anexo";
+  return group;
+}
 
 function sectionGroup(unit: Course["units"][number]) {
   if (unit.kind === "session") return "Clases";
@@ -56,6 +81,7 @@ export function CourseReader({
   onLogout?: () => void;
 }) {
   const motionRef = usePageMotion<HTMLDivElement>();
+  const identity = courseIdentity(course.courseSlug);
   const navigate = useNavigate();
   const structure = useMemo(
     () => ({
@@ -195,7 +221,6 @@ export function CourseReader({
     (_, index) => groups[index] === "Preparación para el curso",
   );
   const preparationNumbers = new Map(preparation.map(({ id }, index) => [id, index + 1]));
-  const preparationNumber = preparationNumbers.get(unit.id);
   const slides = slidesByUnit[selected];
   const guided = unit.guidedSlides ?? [];
   const guidedCount = guided.length;
@@ -209,6 +234,17 @@ export function CourseReader({
   const currentSlide = slides[readingPosition] ?? { blocks: [] };
   const visibleBlocks = activity || isPractice ? [] : currentSlide.blocks;
   const activeField = activity || isPractice ? undefined : currentSlide.field;
+  const activeQuiz = activity || isPractice ? undefined : currentSlide.quiz;
+  const leadText =
+    activeField || activeQuiz
+      ? (currentSlide.lead ?? []).map((index) => {
+          const text = unit.readingEdits?.[index] ?? unit.blocks[index]?.text ?? "";
+          return text.replace(/\*\*/g, "");
+        })
+      : [];
+  const isCover = unit.id === "intro-1" && !activeField && !activeQuiz && readingPosition === 0;
+  const groupUnits = course.units.filter((_, index) => groups[index] === groups[selected]);
+  const groupPosition = groupUnits.findIndex(({ id }) => id === unit.id) + 1;
   const activeValue = activeField ? answers[activeField.key]?.trim() : undefined;
   const hasAnswer =
     activeValue && (!activeField?.options || activeField.options.includes(activeValue));
@@ -373,7 +409,7 @@ export function CourseReader({
       className="min-h-dvh bg-background text-foreground print:hidden"
     >
       {preview && (
-        <div className="sticky top-0 z-30 space-y-2 border-b border-border bg-card px-6 py-3">
+        <div className="z-30 space-y-2 border-b border-border bg-card px-4 py-3 sm:sticky sm:top-0 sm:px-6">
           <div className="flex flex-wrap items-center justify-between gap-3">
             <div className="flex flex-wrap items-center gap-2 text-sm">
               <strong>Vista de estudiante</strong>
@@ -416,24 +452,26 @@ export function CourseReader({
       )}
       <header
         data-campus-masthead
-        className="flex flex-wrap items-center justify-between gap-4 border-b border-border px-6 py-6 lg:px-10"
+        className="flex flex-wrap items-center justify-between gap-3 border-b border-border px-4 py-3 sm:gap-4 sm:px-6 sm:py-6 lg:px-10"
       >
-        <div className="flex min-w-0 items-center gap-4">
+        <div className="flex min-w-0 items-center gap-3 sm:gap-4">
           <img
             src={fzLogo.url}
             alt="Fernando Zea"
             width={962}
             height={900}
-            className="h-14 w-auto shrink-0 object-contain"
+            className="h-10 w-auto shrink-0 object-contain sm:h-14"
           />
           <div className="min-w-0 [overflow-wrap:anywhere]">
-            <p className="font-display text-xl font-semibold">Academia de Oratoria Fernando Zea</p>
-            <p className="mt-1 text-sm text-muted-foreground">
-              {displayName ? `Hola, ${displayName}` : "Pensar. Cuestionar. Comunicar."}
+            <p className="font-display text-base font-semibold sm:text-xl">{identity.name}</p>
+            <p className="mt-0.5 text-xs text-muted-foreground sm:mt-1 sm:text-sm">
+              {displayName
+                ? `Hola, ${displayName}`
+                : "Academia de Oratoria Fernando Zea · Pensar. Cuestionar. Comunicar."}
             </p>
           </div>
         </div>
-        <div className="flex flex-wrap items-center gap-3">
+        <div className="grid w-full grid-cols-3 gap-2 sm:flex sm:w-auto sm:flex-wrap sm:items-center sm:gap-3">
           <Button
             variant="outline"
             disabled={practiceInProgress || showLab}
@@ -454,7 +492,7 @@ export function CourseReader({
           </Button>
           <Button
             variant={showLab ? "outline" : "default"}
-            className="order-first w-full sm:order-none sm:w-auto"
+            className="order-first col-span-3 w-full sm:order-none sm:w-auto"
             disabled={practiceInProgress}
             aria-pressed={showLab}
             onClick={() => {
@@ -526,7 +564,7 @@ export function CourseReader({
           >
             <p className="mb-5 flex items-center gap-2 px-2 font-display text-lg">
               <BookOpen aria-hidden="true" />
-              Método Fernando Zea
+              {identity.name}
             </p>
 
             <ul className="space-y-1">
@@ -582,11 +620,7 @@ export function CourseReader({
           >
             <div className="border-b border-slate-700 bg-slate-900 px-5 py-4 sm:px-10">
               <p className="mb-2 text-sm font-semibold text-sky-300">
-                {unit.sessionNumber
-                  ? `Clase ${String(unit.sessionNumber).padStart(2, "0")} / 12`
-                  : unit.kind === "annex"
-                    ? "Anexo"
-                    : groups[selected]}
+                {eyebrow(unit, groups[selected])}
               </p>
               <h1
                 id="course-unit-title"
@@ -594,16 +628,16 @@ export function CourseReader({
                 tabIndex={-1}
                 className="scroll-mt-5 break-words font-display text-xl leading-tight tracking-normal outline-none sm:text-2xl"
               >
-                {unit.title}
+                {displayTitle(unit)}
                 {activity && <span className="sr-only">{`. ${activity.title}`}</span>}
               </h1>
               <p className="mt-2 text-sm text-slate-300" aria-live="polite">
-                {preparationNumber
-                  ? `Sección ${preparationNumber} de ${preparation.length}`
-                  : `Sección ${selected + 1} de ${course.units.length}`}
+                {unit.sessionNumber
+                  ? ""
+                  : `${unit.kind === "annex" ? "Anexo" : "Sección"} ${groupPosition} de ${groupUnits.length} · `}
                 {isArchive
-                  ? ` · Material anterior · Diapositiva ${readingPosition + 1} de ${slides.length}`
-                  : ` · Diapositiva ${slide + 1} de ${slideCount}`}
+                  ? `Material anterior · Diapositiva ${readingPosition + 1} de ${slides.length}`
+                  : `Diapositiva ${slide + 1} de ${slideCount}`}
               </p>
               <progress
                 className="campus-stage-progress mt-3 h-1.5 w-full max-w-xs overflow-hidden rounded-full accent-sky-400"
@@ -643,7 +677,7 @@ export function CourseReader({
                   </option>
                   {questions.map(({ position, label }, number) => (
                     <option key={position} value={position}>
-                      {number + 1}. {label}
+                      {/^\d+\.\s/.test(label) ? label : `${number + 1}. ${label}`}
                     </option>
                   ))}
                 </select>
@@ -691,13 +725,14 @@ export function CourseReader({
                 key={unit.sessionNumber}
                 lesson={unit.sessionNumber}
                 preview={preview}
+                categories={identity.practice.map(({ id }) => id)}
                 onDraftChange={setPracticeInProgress}
                 onSubmitted={completeLesson}
               />
             ) : (
               <div
                 data-motion-pointer
-                className="relative isolate flex min-h-[20rem] flex-col justify-center overflow-hidden bg-gradient-to-br from-slate-950 via-slate-950 to-blue-950 px-5 py-8 text-base leading-relaxed sm:px-10 sm:py-12 sm:text-lg"
+                className={`relative isolate flex min-h-[20rem] flex-col justify-center overflow-hidden bg-gradient-to-br ${identity.stage} px-5 py-8 text-base leading-relaxed sm:px-10 sm:py-12 sm:text-lg`}
               >
                 <div data-campus-light aria-hidden="true" />
                 <div
@@ -725,8 +760,17 @@ export function CourseReader({
                         availableReferences={availableReferences}
                       />
                     </>
+                  ) : activeQuiz ? (
+                    <QuizSlide key={`${unit.id}:${slide}`} quiz={activeQuiz} lead={leadText} />
                   ) : activeField ? (
                     <>
+                      {leadText.length > 0 && (
+                        <p
+                          className={`text-sm font-semibold uppercase tracking-[0.08em] ${identity.accent}`}
+                        >
+                          {leadText.join(" · ")}
+                        </p>
+                      )}
                       <p className="text-sm font-medium text-sky-300">
                         Actividad {questionNumber} de {questionCount}
                         {hasAnswer && " · Respondida"}
@@ -747,25 +791,80 @@ export function CourseReader({
                         }
                       />
                     </>
+                  ) : isCover ? (
+                    <div className="space-y-6 py-4 sm:py-8">
+                      <p className="text-sm font-semibold uppercase tracking-[0.18em] text-amber-200">
+                        Academia de Oratoria Fernando Zea
+                      </p>
+                      <h2
+                        className={`text-balance font-display text-4xl font-bold leading-[1.05] sm:text-6xl ${identity.accent}`}
+                      >
+                        {identity.name}
+                      </h2>
+                      <p className="max-w-2xl text-lg text-slate-200 sm:text-2xl">
+                        {identity.tagline}
+                      </p>
+                      <div className="flex flex-wrap gap-2 pt-2 text-sm text-slate-200">
+                        {[
+                          "12 clases",
+                          "Mentoría en vivo o autodidacta",
+                          "Coach Interactivo",
+                          "Diploma con folio verificable",
+                        ].map((item) => (
+                          <span
+                            key={item}
+                            className="rounded-full border border-slate-500/80 bg-slate-900/60 px-3 py-1"
+                          >
+                            {item}
+                          </span>
+                        ))}
+                      </div>
+                      <p className="pt-4 font-display text-lg tracking-wide text-slate-300">
+                        Pensar. Cuestionar. Comunicar.
+                      </p>
+                      <div className="space-y-1 border-t border-slate-700/80 pt-4 text-sm text-slate-400">
+                        {visibleBlocks.map((index) => (
+                          <p key={index}>
+                            <ReadingText
+                              text={unit.readingEdits?.[index] ?? unit.blocks[index].text}
+                            />
+                          </p>
+                        ))}
+                      </div>
+                    </div>
                   ) : (
                     visibleBlocks.map((index) => {
                       const block = unit.blocks[index];
-                      const edited = unit.readingEdits?.[index];
-                      const text =
-                        edited === undefined ? block.text : <ReadingText text={edited} />;
-                      return block.kind === "heading" ? (
-                        <h2
-                          key={index}
-                          className="font-display text-3xl leading-tight text-sky-200 sm:text-4xl whitespace-pre-wrap [overflow-wrap:anywhere]"
-                        >
-                          {text}
-                        </h2>
-                      ) : (
+                      const text = unit.readingEdits?.[index] ?? block.text;
+                      if (block.kind === "heading")
+                        return (
+                          <h2
+                            key={index}
+                            className="font-display text-3xl leading-tight text-sky-200 sm:text-4xl whitespace-pre-wrap [overflow-wrap:anywhere]"
+                          >
+                            <ReadingText text={text} />
+                          </h2>
+                        );
+                      if (isSubheading(text))
+                        return (
+                          <h3
+                            key={index}
+                            className={`pt-2 font-display text-xl font-semibold leading-snug sm:text-2xl ${identity.accent}`}
+                          >
+                            {text.trim().slice(2, -2)}
+                          </h3>
+                        );
+                      const quote = /^[“"].+[”"]$/.test(text.trim());
+                      return (
                         <p
                           key={index}
-                          className="whitespace-pre-wrap [overflow-wrap:anywhere] text-slate-100 sm:text-xl"
+                          className={
+                            quote
+                              ? "border-l-4 border-amber-300/80 pl-5 font-display text-2xl leading-snug text-slate-50 sm:text-3xl"
+                              : "whitespace-pre-wrap [overflow-wrap:anywhere] text-slate-100 sm:text-xl"
+                          }
                         >
-                          {text}
+                          <ReadingText text={text} />
                         </p>
                       );
                     })
@@ -817,7 +916,7 @@ export function CourseReader({
                 </Button>
               )}
               <p className="mt-4 text-xs text-slate-400">
-                © 2026 Fernando Zea. Material de uso personal de participantes.
+                © 2026 Academia de Oratoria Fernando Zea · Material de uso personal.
               </p>
             </footer>
           </article>
@@ -907,5 +1006,83 @@ function SlideResponse({
         />
       )}
     </div>
+  );
+}
+
+function QuizSlide({ quiz, lead }: { quiz: CourseQuiz; lead: string[] }) {
+  const [choice, setChoice] = useState<string>();
+  const correct = choice === quiz.answer;
+  const answer = quiz.options.find(({ letter }) => letter === quiz.answer);
+  return (
+    <fieldset className="space-y-5">
+      <legend className="sr-only">{quiz.question.replace(/\*\*/g, "")}</legend>
+      <p className="text-sm font-semibold uppercase tracking-[0.08em] text-sky-300">
+        {lead.length ? lead.join(" · ") : "Comprueba lo aprendido"}
+      </p>
+      <p
+        aria-hidden="true"
+        className="font-display text-2xl font-bold leading-tight tracking-[-0.02em] [overflow-wrap:anywhere] sm:text-3xl"
+      >
+        <ReadingText text={quiz.question} />
+      </p>
+      <div className="grid gap-2 sm:gap-3">
+        {quiz.options.map(({ letter, text }) => {
+          const chosen = choice === letter;
+          const isAnswer = letter === quiz.answer;
+          const state = !choice
+            ? "border-slate-500 bg-slate-900/70 hover:border-sky-300"
+            : isAnswer
+              ? "border-emerald-300 bg-emerald-300/15"
+              : chosen
+                ? "border-rose-300 bg-rose-300/10"
+                : "border-slate-700 bg-slate-900/40 opacity-70";
+          return (
+            <button
+              key={letter}
+              type="button"
+              disabled={!!choice}
+              aria-pressed={chosen}
+              onClick={() => setChoice(letter)}
+              className={`flex min-h-12 items-start gap-3 rounded-xl border px-4 py-3 text-left text-base text-white transition-colors sm:text-lg ${state}`}
+            >
+              <span className="mt-0.5 flex size-7 shrink-0 items-center justify-center rounded-full border border-current text-sm font-semibold">
+                {choice && isAnswer ? (
+                  <Check size={16} aria-hidden="true" />
+                ) : chosen ? (
+                  <X size={16} aria-hidden="true" />
+                ) : (
+                  letter
+                )}
+              </span>
+              <span>
+                <ReadingText text={text} />
+              </span>
+            </button>
+          );
+        })}
+      </div>
+      {choice && (
+        <div
+          role="status"
+          className={`rounded-xl border px-4 py-4 text-base sm:text-lg ${correct ? "border-emerald-300/60 bg-emerald-300/10" : "border-amber-300/60 bg-amber-300/10"}`}
+        >
+          <p className="font-semibold">
+            {correct ? "¡Correcto!" : `La respuesta es la ${quiz.answer}) ${answer?.text ?? ""}`}
+          </p>
+          {quiz.explanation && (
+            <p className="mt-1 text-slate-200">
+              <ReadingText text={quiz.explanation} />
+            </p>
+          )}
+          <button
+            type="button"
+            onClick={() => setChoice(undefined)}
+            className="mt-3 text-sm text-sky-200 underline underline-offset-4"
+          >
+            Intentar de nuevo
+          </button>
+        </div>
+      )}
+    </fieldset>
   );
 }

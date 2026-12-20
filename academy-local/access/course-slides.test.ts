@@ -51,3 +51,27 @@ test("the initial assessment hides the final comparison until course completion"
   expect(fieldKeys(complete)).toEqual([...fieldKeys(initial), "intro-3:12", "intro-3:14"]);
   expect(complete.flatMap(({ blocks }) => blocks)).toContain(11);
 });
+
+test("prepared classes group by section, keep lead-ins with activities and make the quiz interactive", () => {
+  for (const slug of ["habla-con-impacto", "comunicacion-que-conecta", "el-arte-de-convencer"]) {
+    const prepared = require(`../cursos/${slug}/manual.json`) as {
+      units: (Course["units"][number] & { quiz: unknown[] })[];
+    };
+    for (const unit of prepared.units) {
+      const slides = courseSlides({ ...unit, sourcePages: [] });
+      // Every reading block stays reachable for the reading editor.
+      const shown = new Set(slides.flatMap(({ blocks }) => blocks));
+      unit.blocks.forEach((_, index) => {
+        if (!courseFields(unit, index)?.length) expect(shown.has(index)).toBe(true);
+      });
+      expect(slides.filter(({ quiz }) => quiz)).toHaveLength(unit.quiz.length);
+      // No slide is only a title.
+      for (const { blocks, field, quiz } of slides)
+        if (!field && !quiz)
+          expect(blocks.some((index) => unit.blocks[index].kind !== "heading")).toBe(true);
+      expect(slides.length).toBeLessThanOrEqual(24);
+      // Pageant-only exercises keyed by position never reach other courses.
+      for (const { field } of slides) expect(field?.label ?? "").not.toContain("¿Qué es el éxito?");
+    }
+  }
+});

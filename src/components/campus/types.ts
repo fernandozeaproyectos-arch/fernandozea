@@ -15,6 +15,8 @@ export type CourseUnit = {
 };
 export type Course = {
   title: string;
+  /** Catalog slug of the course; decides its cover, accent color and practice categories. */
+  courseSlug?: string;
   sourceSha256: string;
   sourcePageCount: number;
   units: CourseUnit[];
