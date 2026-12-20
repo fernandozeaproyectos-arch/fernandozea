@@ -8,6 +8,7 @@ import { readParticipantProfile } from "@/lib/academy-profile";
 import { Link } from "@tanstack/react-router";
 import { useAcademyAnswers } from "@/hooks/use-academy-answers";
 import { ManualReader } from "./ManualReader";
+import { StudentCertificates } from "./CertificatePanels";
 import { practiceRequest } from "@/lib/campus-practice-client";
 import type { PracticeAttempt } from "@/lib/campus-practice";
 import fzLogo from "@/assets/fz-logo.png.asset.json";
@@ -444,6 +445,7 @@ export function CourseReader({
       {showProfile && (
         <ParticipantProfile accountId={accountId} preview={preview} onSaved={setSavedProfileName} />
       )}
+      {showProfile && !preview && <StudentCertificates />}
       {!preview && saving === "error" && (
         <div className="mx-auto flex max-w-6xl flex-wrap items-center gap-3 px-4 py-3 sm:px-8">
           <p role="alert" className="text-sm text-amber-200">

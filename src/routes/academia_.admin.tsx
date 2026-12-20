@@ -20,6 +20,7 @@ import {
 import fzLogo from "@/assets/fz-logo.png.asset.json";
 import { ManualReader } from "@/components/campus/ManualReader";
 import { ClassAccess, InstructorStudio } from "@/components/campus/InstructorStudio";
+import { StudentRecord } from "@/components/campus/CertificatePanels";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useEffect, useRef, useState, type FormEvent } from "react";
 import { Button } from "@/components/ui/button";
@@ -230,6 +231,7 @@ function Applicants() {
   const { data, error, refresh } = useAdminData<Applicant[]>("applicants");
   const [filter, setFilter] = useState("all");
   const [manageAccess, setManageAccess] = useState("");
+  const [record, setRecord] = useState("");
   const [reviewStudent, setReviewStudent] = useState("");
   const [pending, setPending] = useState("");
   const [notice, setNotice] = useState("");
@@ -335,6 +337,16 @@ function Applicants() {
                 Gestionar clases
               </Button>
             )}
+            {applicant.status !== "pending" && (
+              <Button
+                variant="outline"
+                aria-expanded={record === applicant.id}
+                disabled={!!pending}
+                onClick={() => setRecord(record === applicant.id ? "" : applicant.id)}
+              >
+                Modalidad y certificado
+              </Button>
+            )}
             {["active", "scheduled"].includes(applicant.status) && (
               <Button
                 variant="outline"
@@ -357,6 +369,9 @@ function Applicants() {
           {reviewStudent === applicant.id && <ApplicantResponses applicant={applicant} />}
           {manageAccess === applicant.id && applicant.status !== "pending" && (
             <ClassAccess student={applicant.id} />
+          )}
+          {record === applicant.id && applicant.status !== "pending" && (
+            <StudentRecord student={applicant.id} name={applicant.full_name} />
           )}
         </article>
       ))}

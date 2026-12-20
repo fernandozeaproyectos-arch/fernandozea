@@ -9,6 +9,8 @@ import {
   youtubeWatch,
 } from "./campus-lab";
 import { practiceAction } from "./campus-practice";
+import { handleCoach } from "./coach.server";
+import { handleCertificates } from "./certificates.server";
 import { canReadManual } from "./manual-access";
 import { courseSlides } from "../components/campus/course-fields";
 import {
@@ -238,9 +240,11 @@ export async function handleCampus(request: Request, env: unknown): Promise<Resp
   const admin = endpoint === "/api/campus/admin";
   const practice = endpoint === "/api/campus/practice";
   const laboratory = endpoint === "/api/campus/lab";
+  const coach = endpoint === "/api/campus/coach";
+  const certificates = endpoint === "/api/campus/certificate";
   const method = request.method;
   const allowed =
-    admin || practice || laboratory
+    admin || practice || laboratory || coach || certificates
       ? ["GET", "POST"]
       : endpoint === "/api/campus/course" || endpoint === "/api/campus/manual"
         ? ["GET"]
@@ -263,7 +267,10 @@ export async function handleCampus(request: Request, env: unknown): Promise<Resp
   const authorization = request.headers.get("authorization");
   const bearer = authorization?.startsWith("Bearer ") ? authorization.slice(7) : undefined;
   const session = tokenSchema.safeParse(bearer ?? cookie);
-  if ((method === "GET" || admin || practice || laboratory) && !session.success)
+  if (
+    (method === "GET" || admin || practice || laboratory || coach || certificates) &&
+    !session.success
+  )
     return reply(401, { error: "session" });
 
   const bindings = { ...process.env, ...(env as Record<string, unknown>) };
@@ -378,6 +385,9 @@ export async function handleCampus(request: Request, env: unknown): Promise<Resp
         headers: { Authorization: `Bearer ${token}`, "Content-Type": "application/json" },
         body: JSON.stringify(args),
       });
+
+    if (coach) return await handleCoach(request, { rpc, reply, programId, bindings });
+    if (certificates) return await handleCertificates(request, url, { rpc, reply, programId });
 
     if (laboratory) {
       const params = { target_program: programId };

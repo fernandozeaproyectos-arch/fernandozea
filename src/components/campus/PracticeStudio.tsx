@@ -24,6 +24,7 @@ import {
 import { practiceRequest } from "@/lib/campus-practice-client";
 import { rubric, type DrawnQuestion, type PracticeAttempt } from "@/lib/campus-practice";
 import { supabase } from "@/integrations/supabase/client";
+import { CoachPanel } from "./CoachPanel";
 
 const categories = { certamen: "Certamen de belleza", criterio: "Pensamiento crítico" };
 const levels = ["Inicial", "Intermedia", "Avanzada"];
@@ -960,6 +961,9 @@ export function PracticeStudio({
             >
               Descargar archivo
             </button>
+          )}
+          {clip && !recording && !preview && (
+            <CoachPanel take={clip.blob} lesson={lesson} prompt={question.prompt} />
           )}
           {preview && (
             <p className="text-sm text-slate-300">

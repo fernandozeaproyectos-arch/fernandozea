@@ -432,12 +432,7 @@ function Academia() {
                     key={row.label}
                     className="grid grid-cols-[minmax(0,1fr)_minmax(0,1fr)_minmax(0,1fr)] hyphens-auto border-b border-border text-[0.8rem] leading-snug last:border-b-0 sm:grid-cols-[minmax(0,1.2fr)_minmax(0,1fr)_minmax(0,1fr)] sm:text-sm"
                   >
-                    <dt className="p-3 font-medium sm:p-4">
-                      {row.label}
-                      {row.label === "Coach Interactivo" && (
-                        <span className="block text-xs font-normal text-gold">Próximamente</span>
-                      )}
-                    </dt>
+                    <dt className="p-3 font-medium sm:p-4">{row.label}</dt>
                     <dd className="p-3 text-muted-foreground sm:p-4">
                       <span className="sr-only">Autodidacta: </span>
                       {row.self}

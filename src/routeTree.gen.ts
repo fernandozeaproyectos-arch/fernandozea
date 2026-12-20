@@ -28,6 +28,8 @@ import { Route as InsightsIndexRouteImport } from './routes/insights.index'
 import { Route as InsightsSlugRouteImport } from './routes/insights.$slug'
 import { Route as ServiciosComunicacionPrRouteImport } from './routes/servicios.comunicacion-pr'
 import { Route as ServiciosMarketingDigitalRouteImport } from './routes/servicios.marketing-digital'
+import { Route as VerificarIndexRouteImport } from './routes/verificar.index'
+import { Route as VerificarFolioRouteImport } from './routes/verificar.$folio'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
@@ -125,6 +127,16 @@ const ServiciosMarketingDigitalRoute =
     path: '/servicios/marketing-digital',
     getParentRoute: () => rootRouteImport,
   } as any)
+const VerificarIndexRoute = VerificarIndexRouteImport.update({
+  id: '/verificar/',
+  path: '/verificar/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const VerificarFolioRoute = VerificarFolioRouteImport.update({
+  id: '/verificar/$folio',
+  path: '/verificar/$folio',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
@@ -145,7 +157,9 @@ export interface FileRoutesByFullPath {
   '/insights/$slug': typeof InsightsSlugRoute
   '/servicios/comunicacion-pr': typeof ServiciosComunicacionPrRoute
   '/servicios/marketing-digital': typeof ServiciosMarketingDigitalRoute
+  '/verificar/$folio': typeof VerificarFolioRoute
   '/insights/': typeof InsightsIndexRoute
+  '/verificar/': typeof VerificarIndexRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
@@ -166,7 +180,9 @@ export interface FileRoutesByTo {
   '/insights/$slug': typeof InsightsSlugRoute
   '/servicios/comunicacion-pr': typeof ServiciosComunicacionPrRoute
   '/servicios/marketing-digital': typeof ServiciosMarketingDigitalRoute
+  '/verificar/$folio': typeof VerificarFolioRoute
   '/insights': typeof InsightsIndexRoute
+  '/verificar': typeof VerificarIndexRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
@@ -188,7 +204,9 @@ export interface FileRoutesById {
   '/insights/$slug': typeof InsightsSlugRoute
   '/servicios/comunicacion-pr': typeof ServiciosComunicacionPrRoute
   '/servicios/marketing-digital': typeof ServiciosMarketingDigitalRoute
+  '/verificar/$folio': typeof VerificarFolioRoute
   '/insights/': typeof InsightsIndexRoute
+  '/verificar/': typeof VerificarIndexRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
@@ -211,7 +229,9 @@ export interface FileRouteTypes {
     | '/insights/$slug'
     | '/servicios/comunicacion-pr'
     | '/servicios/marketing-digital'
+    | '/verificar/$folio'
     | '/insights/'
+    | '/verificar/'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
@@ -232,7 +252,9 @@ export interface FileRouteTypes {
     | '/insights/$slug'
     | '/servicios/comunicacion-pr'
     | '/servicios/marketing-digital'
+    | '/verificar/$folio'
     | '/insights'
+    | '/verificar'
   id:
     | '__root__'
     | '/'
@@ -253,7 +275,9 @@ export interface FileRouteTypes {
     | '/insights/$slug'
     | '/servicios/comunicacion-pr'
     | '/servicios/marketing-digital'
+    | '/verificar/$folio'
     | '/insights/'
+    | '/verificar/'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
@@ -275,7 +299,9 @@ export interface RootRouteChildren {
   InsightsSlugRoute: typeof InsightsSlugRoute
   ServiciosComunicacionPrRoute: typeof ServiciosComunicacionPrRoute
   ServiciosMarketingDigitalRoute: typeof ServiciosMarketingDigitalRoute
+  VerificarFolioRoute: typeof VerificarFolioRoute
   InsightsIndexRoute: typeof InsightsIndexRoute
+  VerificarIndexRoute: typeof VerificarIndexRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -413,6 +439,20 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ServiciosMarketingDigitalRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/verificar/': {
+      id: '/verificar/'
+      path: '/verificar'
+      fullPath: '/verificar/'
+      preLoaderRoute: typeof VerificarIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/verificar/$folio': {
+      id: '/verificar/$folio'
+      path: '/verificar/$folio'
+      fullPath: '/verificar/$folio'
+      preLoaderRoute: typeof VerificarFolioRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
@@ -435,7 +475,9 @@ const rootRouteChildren: RootRouteChildren = {
   InsightsSlugRoute: InsightsSlugRoute,
   ServiciosComunicacionPrRoute: ServiciosComunicacionPrRoute,
   ServiciosMarketingDigitalRoute: ServiciosMarketingDigitalRoute,
+  VerificarFolioRoute: VerificarFolioRoute,
   InsightsIndexRoute: InsightsIndexRoute,
+  VerificarIndexRoute: VerificarIndexRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

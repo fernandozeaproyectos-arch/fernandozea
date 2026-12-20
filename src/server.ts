@@ -61,6 +61,8 @@ export default {
           "/api/campus/admin",
           "/api/campus/practice",
           "/api/campus/lab",
+          "/api/campus/coach",
+          "/api/campus/certificate",
         ].includes(pathname)
       ) {
         return await handleCampus(request, env);

@@ -106,14 +106,12 @@ export const INCLUDED: { title: string; detail: string; soon?: boolean }[] = [
   {
     title: "Coach Interactivo del Método Fernando Zea",
     detail:
-      "Herramienta de práctica que analiza tu ritmo, tus pausas y tus muletillas para que llegues mejor preparado a clase.",
-    soon: true,
+      "Herramienta de práctica que analiza tu ritmo, tus pausas, tus muletillas, tu mensaje y tu estructura para que llegues mejor preparado a clase. Autodidacta: 8 análisis al mes; mentoría: 20.",
   },
   {
     title: "Certificado con folio verificable",
     detail:
-      "Al cumplir los requisitos del curso recibes un certificado con folio que cualquier persona puede verificar en fernandozea.com.",
-    soon: true,
+      "Al cumplir los requisitos del curso recibes un certificado con folio que cualquier persona puede verificar en fernandozea.com/verificar.",
   },
 ];
 
