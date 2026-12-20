@@ -11,7 +11,7 @@ export const academyName = "Academia de Oratoria Fernando Zea";
 export const academyPath = "/academia";
 export const academyImage = siteUrl + "/og-academia.jpg";
 
-type AcademyCourse = {
+export type AcademyCourse = {
   slug: string;
   label: string;
   title: string;
@@ -24,6 +24,12 @@ type AcademyCourse = {
   kind: "course" | "approach" | "program";
   /** For approach pages: the course they belong to. */
   course?: string;
+  /** Approach pages: real situations practiced, so each page answers its own audience. */
+  scenarios?: { title: string; detail: string }[];
+  /** Approach pages: how the parent course's 12 classes are applied to this goal. */
+  adaptation?: { classes: string; title: string; detail: string }[];
+  /** Approach pages: questions specific to this audience. */
+  faq?: { question: string; answer: string }[];
 };
 
 export const HABLA_CON_IMPACTO = "habla-con-impacto";
@@ -209,6 +215,86 @@ export const academyCourses = [
           "Prepara una presentación breve de tu trabajo y una pregunta que abra una conversación con propósito.",
       },
     ],
+    scenarios: [
+      {
+        title: "Presentar una propuesta a un cliente o a la dirección",
+        detail:
+          "Tres minutos: el problema, tu propuesta, el dato que la sostiene y lo que necesitas que decidan.",
+      },
+      {
+        title: "Dirigir una junta que termina en acuerdos",
+        detail:
+          "Abres con el objetivo, moderas las participaciones y cierras con responsables y fechas.",
+      },
+      {
+        title: "Negociar precio, plazos o recursos",
+        detail:
+          "Escuchas el interés detrás de cada objeción y respondes sin ceder por nervios ni por prisa.",
+      },
+      {
+        title: "Comunicar un cambio difícil a tu equipo",
+        detail:
+          "Explicas por qué se decidió, qué cambia, qué no cambia y cómo vas a responder las dudas.",
+      },
+      {
+        title: "Presentarte en un evento o en una mesa de networking",
+        detail:
+          "Una presentación de 30 segundos sobre lo que haces y una pregunta que abra conversación.",
+      },
+      {
+        title: "Exponer por videollamada a clientes o inversionistas",
+        detail:
+          "Mirada a cámara, ritmo y diapositivas que acompañan tu mensaje en lugar de repetirlo.",
+      },
+    ],
+    adaptation: [
+      {
+        classes: "Clase 1",
+        title: "Diagnóstico con un proyecto real",
+        detail:
+          "Grabas la propuesta que hoy presentarías en tu trabajo y defines qué quieres mejorar.",
+      },
+      {
+        classes: "Clases 3 a 6",
+        title: "Mensaje, historias y estructura",
+        detail:
+          "Ordenas tu propuesta con la conclusión primero y conviertes un caso de cliente o de equipo en historia.",
+      },
+      {
+        classes: "Clases 7 y 8",
+        title: "Presencia en sala y en pantalla",
+        detail: "Ajustas postura, mirada, voz y pausas para la sala de juntas y la videollamada.",
+      },
+      {
+        classes: "Clases 9 a 11",
+        title: "Persuasión, objeciones y preguntas",
+        detail:
+          "Simulas las preguntas de un comité, un cliente exigente o un inversionista, y respondes con evidencia.",
+      },
+      {
+        classes: "Clase 12",
+        title: "Propuesta final",
+        detail:
+          "Presentas la versión completa y la comparas con tu diagnóstico de la primera clase.",
+      },
+    ],
+    faq: [
+      {
+        question: "¿Es un curso distinto de Habla con Impacto?",
+        answer:
+          "No. Es el mismo curso, con el mismo precio y las mismas 12 clases; los ejercicios y ejemplos se adaptan a reuniones, propuestas, negociaciones y liderazgo de equipos.",
+      },
+      {
+        question: "¿Puedo practicar con una presentación real de mi trabajo?",
+        answer:
+          "Sí, y es lo más recomendable. Si tu información es confidencial, puedes cambiar nombres y cifras sin perder el valor del ejercicio.",
+      },
+      {
+        question: "¿Lo pueden tomar varias personas de mi empresa?",
+        answer:
+          "Sí. Para empresas, instituciones y grupos diseñamos programas con precios especiales; solicita una propuesta por WhatsApp.",
+      },
+    ],
   },
   {
     slug: "comunicacion-publica",
@@ -243,6 +329,85 @@ export const academyCourses = [
           "Explica decisiones, resultados y próximos pasos en un lenguaje que el público pueda entender.",
       },
     ],
+    scenarios: [
+      {
+        title: "Dar un mensaje en un evento o una rueda de prensa",
+        detail:
+          "Una idea central, tres datos que la sostienen y un cierre que la gente pueda repetir.",
+      },
+      {
+        title: "Responder a medios sobre un tema delicado",
+        detail:
+          "Dices lo que se sabe, lo que todavía no y cuándo darás más información, sin especular.",
+      },
+      {
+        title: "Participar en un debate o una mesa de diálogo",
+        detail:
+          "Escuchas el argumento contrario, lo resumes con justicia y respondes con evidencia.",
+      },
+      {
+        title: "Explicar una decisión o un presupuesto",
+        detail:
+          "Traduces cifras y trámites a consecuencias concretas para las personas que te escuchan.",
+      },
+      {
+        title: "Entrevistas de radio y televisión",
+        detail:
+          "Respuestas breves, en vivo o grabadas, que se entienden aunque las corten en edición.",
+      },
+      {
+        title: "Reuniones con vecinos o grupos inconformes",
+        detail:
+          "Reconoces la preocupación, explicas lo que puedes resolver y acuerdas el siguiente paso.",
+      },
+    ],
+    adaptation: [
+      {
+        classes: "Clase 1",
+        title: "Diagnóstico con un mensaje real",
+        detail:
+          "Grabas una intervención que hayas dado o vayas a dar y defines qué debe recordar el público.",
+      },
+      {
+        classes: "Clases 3 y 4",
+        title: "Evidencia que se puede atribuir",
+        detail:
+          "Separas hechos de opiniones, citas fuentes verificables y usas historias de personas a quienes afecta la decisión.",
+      },
+      {
+        classes: "Clases 5 y 6",
+        title: "Discursos de 3 a 5 minutos",
+        detail: "Estructuras aperturas y cierres que terminan en próximos pasos claros.",
+      },
+      {
+        classes: "Clases 9 a 11",
+        title: "Vocería, debate y medios",
+        detail:
+          "Simulas una rueda de prensa con preguntas difíciles y entrenas tus respuestas frente a la cámara.",
+      },
+      {
+        classes: "Clase 12",
+        title: "Intervención final",
+        detail: "Presentas un mensaje público completo y lo comparas con tu diagnóstico.",
+      },
+    ],
+    faq: [
+      {
+        question: "¿Para quién es este enfoque?",
+        answer:
+          "Para quien habla en nombre de una institución, organización o comunidad: servicio público, organizaciones de la sociedad civil, vocerías de empresas y liderazgos comunitarios.",
+      },
+      {
+        question: "¿El curso toma alguna postura política?",
+        answer:
+          "No. Entrenas cómo argumentar con evidencia y respeto, sea cual sea tu postura; el curso evalúa la claridad y la solidez del mensaje, no la opinión.",
+      },
+      {
+        question: "¿Sirve para preparar una vocería en crisis?",
+        answer:
+          "Entrenas los principios de vocería y simulas preguntas difíciles. Si la crisis ya está ocurriendo, conviene además un acompañamiento de comunicación estratégica como el que ofrece la agencia.",
+      },
+    ],
   },
   {
     slug: "desarrollo-personal",
@@ -251,7 +416,7 @@ export const academyCourses = [
     label: "Desarrollo Personal",
     title: "Oratoria para Desarrollo Personal · Habla con Impacto",
     description:
-      "Gana práctica para expresar tus ideas en conversaciones, entrevistas laborales y presentaciones cotidianas. Doce clases en vivo.",
+      "Gana práctica para expresar tus ideas en conversaciones, entrevistas laborales y presentaciones cotidianas. 12 clases: autodidacta con tres clases en vivo o mentoría en vivo por Zoom o presencial en Guadalajara.",
     audience:
       "Personas que quieren hablar con más seguridad en el trabajo, el estudio o su vida cotidiana, desde su nivel actual.",
     goal: "Practica una intervención que necesites en tu vida diaria y compara dos versiones para identificar un avance en claridad, voz o presencia.",
@@ -274,6 +439,80 @@ export const academyCourses = [
         title: "Presencia y escucha",
         detail:
           "Observa tu ritmo, postura y mirada. Escucha la respuesta de la otra persona antes de ajustar tu mensaje.",
+      },
+    ],
+    scenarios: [
+      {
+        title: "Participar en clase o en una junta",
+        detail: "Levantas la mano y dices tu idea completa, en lugar de quedarte con ella.",
+      },
+      {
+        title: "Una entrevista de trabajo o de beca",
+        detail:
+          "Hablas de tu experiencia con ejemplos concretos y respondes preguntas que no esperabas.",
+      },
+      {
+        title: "Exponer un trabajo o un informe",
+        detail: "Presentas sin leer, con una estructura que te ordena aunque te pongas nervioso.",
+      },
+      {
+        title: "Un brindis o unas palabras en un evento familiar",
+        detail: "Dos minutos con una historia, un agradecimiento y un cierre que emocione.",
+      },
+      {
+        title: "Una videollamada o un video para redes",
+        detail:
+          "Hablas a la cámara con naturalidad, buena luz y un mensaje que se entiende a la primera.",
+      },
+      {
+        title: "Dar una opinión distinta en una conversación",
+        detail: "Dices lo que piensas con calma y respeto, sin quedarte callado ni subir el tono.",
+      },
+    ],
+    adaptation: [
+      {
+        classes: "Clase 1",
+        title: "Diagnóstico de lo que hoy evitas",
+        detail: "Grabas una situación cotidiana que te cuesta y marcas tu punto de partida.",
+      },
+      {
+        classes: "Clase 2",
+        title: "Tu rutina contra los nervios",
+        detail: "Respiración, una primera frase preparada y exposición gradual, a tu ritmo.",
+      },
+      {
+        classes: "Clases 3 a 6",
+        title: "Ideas claras y una historia propia",
+        detail:
+          "Aprendes a decir una idea central con una razón y un ejemplo, y a presentarte con una historia.",
+      },
+      {
+        classes: "Clases 7 y 8",
+        title: "Voz, mirada y pausas",
+        detail: "Cambias las muletillas por pausas y ajustas tu postura y tu voz.",
+      },
+      {
+        classes: "Clases 10 a 12",
+        title: "Improvisar y cerrar el ciclo",
+        detail:
+          "Practicas preguntas de entrevista sin preparación y comparas tu discurso final con el de la primera clase.",
+      },
+    ],
+    faq: [
+      {
+        question: "¿Necesito experiencia previa?",
+        answer:
+          "No. Empiezas desde tu nivel actual con un diagnóstico grabado y cada clase entrena una sola habilidad.",
+      },
+      {
+        question: "¿Me sirve si soy muy tímido?",
+        answer:
+          "Sí. La práctica es gradual y tú eliges con qué situación empezar. Si el miedo a hablar te impide hacer tu vida diaria, te recomendamos acompañarlo con atención psicológica: el curso entrena comunicación, no sustituye una terapia.",
+      },
+      {
+        question: "¿Puedo avanzar a mi ritmo?",
+        answer:
+          "Sí. En la modalidad autodidacta avanzas en el campus a tu ritmo y te conectas en vivo con tu maestro en las clases 1, 6 y 12.",
       },
     ],
   },

@@ -12,6 +12,7 @@ import {
   academyOffers,
   getAcademyCourse,
   HABLA_CON_IMPACTO,
+  type AcademyCourse,
 } from "@/lib/academy-courses";
 import {
   AUTODIDACTA_MXN,
@@ -33,6 +34,7 @@ export const Route = createFileRoute("/academia_/$curso")({
   head: ({ loaderData: course }) => {
     if (!course) return { meta: [{ name: "robots", content: "noindex" }] };
     const path = academyCoursePath(course.slug);
+    const faq = (course as AcademyCourse).faq;
     const seo = publicSeo(path, `${course.title} | Fernando Zea`, course.description);
     return {
       ...seo,
@@ -58,6 +60,19 @@ export const Route = createFileRoute("/academia_/$curso")({
               }
             : academyCourseSchema(course),
         ),
+        ...(faq
+          ? [
+              structuredData({
+                "@type": "FAQPage",
+                "@id": `${siteUrl}${path}#preguntas`,
+                mainEntity: faq.map(({ question, answer }) => ({
+                  "@type": "Question",
+                  name: question,
+                  acceptedAnswer: { "@type": "Answer", text: answer },
+                })),
+              }),
+            ]
+          : []),
         structuredData({
           "@type": "BreadcrumbList",
           itemListElement: [
@@ -94,6 +109,7 @@ export const Route = createFileRoute("/academia_/$curso")({
 
 function AcademyCoursePage() {
   const course = Route.useLoaderData();
+  const { scenarios, adaptation, faq } = course as AcademyCourse;
   // Las páginas de enfoque muestran el plan de estudios del curso al que pertenecen.
   const syllabus = getSyllabus(course.parent?.slug ?? course.slug);
   const continuous = "continuous" in course && course.continuous;
@@ -225,7 +241,69 @@ function AcademyCoursePage() {
         </div>
       </section>
 
-      {syllabus && (
+      {scenarios && (
+        <section
+          aria-labelledby="situaciones-titulo"
+          className="border-t border-border py-14 lg:py-20"
+        >
+          <div className="container-px mx-auto max-w-7xl">
+            <h2 id="situaciones-titulo" className="font-display text-3xl lg:text-4xl">
+              Situaciones que vas a practicar
+            </h2>
+            <ul className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+              {scenarios.map(({ title, detail }) => (
+                <li key={title} className="rounded-md border border-border bg-card p-5">
+                  <h3 className="font-display text-lg leading-snug">{title}</h3>
+                  <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{detail}</p>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
+      )}
+
+      {adaptation && course.parent && (
+        <section
+          id="plan-de-estudios"
+          aria-labelledby="plan-titulo"
+          className="scroll-mt-28 border-t border-border py-14 lg:py-20"
+        >
+          <div className="container-px mx-auto max-w-7xl">
+            <h2 id="plan-titulo" className="font-display text-3xl lg:text-4xl">
+              Cómo se aplica el plan de 12 clases
+            </h2>
+            <p className="mt-4 max-w-3xl leading-relaxed text-muted-foreground">
+              Sigues el plan de estudios de {course.parent.label}; los ejercicios usan situaciones
+              de este enfoque. Las clases 1, 6 y 12 son en vivo en las dos modalidades.
+            </p>
+            <ol className="mt-8 space-y-3">
+              {adaptation.map(({ classes, title, detail }) => (
+                <li
+                  key={classes}
+                  className="grid gap-2 rounded-md border border-border bg-card p-4 sm:grid-cols-[9rem_1fr] sm:p-5"
+                >
+                  <span className="font-display text-lg text-gold">{classes}</span>
+                  <div>
+                    <h3 className="font-display text-lg leading-snug">{title}</h3>
+                    <p className="mt-1 text-sm leading-relaxed text-muted-foreground">{detail}</p>
+                  </div>
+                </li>
+              ))}
+            </ol>
+            <Link
+              to="/academia/$curso"
+              params={{ curso: course.parent.slug }}
+              hash="plan-de-estudios"
+              className="mt-6 inline-flex min-h-11 items-center gap-2 text-gold hover:underline"
+            >
+              Ver el plan de estudios completo de {course.parent.label}
+              <ArrowRight aria-hidden="true" className="size-4 shrink-0" />
+            </Link>
+          </div>
+        </section>
+      )}
+
+      {syllabus && !adaptation && (
         <section
           id="plan-de-estudios"
           aria-labelledby="plan-titulo"
@@ -367,7 +445,28 @@ function AcademyCoursePage() {
         </div>
       </section>
 
-      <section aria-labelledby="otros-cursos-titulo" className="py-14 lg:py-20">
+      {faq && (
+        <section aria-labelledby="preguntas-titulo" className="py-14 lg:py-20">
+          <div className="container-px mx-auto max-w-3xl">
+            <h2 id="preguntas-titulo" className="font-display text-3xl lg:text-4xl">
+              Preguntas frecuentes
+            </h2>
+            <dl className="mt-8 space-y-6">
+              {faq.map(({ question, answer }) => (
+                <div key={question} className="border-t border-border pt-5">
+                  <dt className="font-display text-lg leading-snug">{question}</dt>
+                  <dd className="mt-2 leading-relaxed text-muted-foreground">{answer}</dd>
+                </div>
+              ))}
+            </dl>
+          </div>
+        </section>
+      )}
+
+      <section
+        aria-labelledby="otros-cursos-titulo"
+        className={`py-14 lg:py-20 ${faq ? "border-t border-border" : ""}`}
+      >
         <div className="container-px mx-auto max-w-7xl">
           <h2 id="otros-cursos-titulo" className="font-display text-3xl">
             Explora otros cursos

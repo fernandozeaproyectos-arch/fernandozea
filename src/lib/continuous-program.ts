@@ -1,6 +1,6 @@
 import type { GuidedSlide } from "@/components/campus/types";
 
-export const continuousTitle = "Entrenamiento Continuo de Oratoria · Método de Fernando Zea";
+export const continuousTitle = "Entrenamiento Continuo de Oratoria · Método Fernando Zea";
 export const practiceLevels = ["Inicial", "Intermedio", "Avanzado"] as const;
 
 export type ContinuousSlide = GuidedSlide & { variants?: [GuidedSlide, GuidedSlide, GuidedSlide] };

@@ -11,8 +11,8 @@ export const Route = createFileRoute("/verificar/")({
   head: () =>
     publicSeo(
       "/verificar",
-      "Verificar certificado | Academia Fernando Zea",
-      "Comprueba si un certificado de la Academia Fernando Zea es válido con su folio.",
+      "Verificar certificado | Academia de Oratoria Fernando Zea",
+      "Comprueba si un certificado de la Academia de Oratoria Fernando Zea es válido con su folio.",
     ),
   component: VerifyForm,
 });
@@ -36,7 +36,7 @@ function VerifyForm() {
     <main className="mx-auto max-w-lg space-y-6 px-6 py-12 sm:py-20">
       <Link to="/academia" className="flex items-center gap-3">
         <img src={fzLogo.url} alt="Fernando Zea" width={962} height={900} className="h-12 w-auto" />
-        <span className="font-display text-lg">Academia Fernando Zea</span>
+        <span className="font-display text-lg">Academia de Oratoria Fernando Zea</span>
       </Link>
       <h1 className="font-display text-3xl sm:text-4xl">Verificar un certificado</h1>
       <p className="text-muted-foreground">

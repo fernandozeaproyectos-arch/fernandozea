@@ -1,4 +1,4 @@
-# Academia Fernando Zea · Arquitectura de cursos
+# Academia de Oratoria Fernando Zea · Arquitectura de cursos
 
 **Filosofía del método:** Desarrolla una comunicación auténtica, segura y convincente a través de un
 entrenamiento que transforma tu manera de expresarte. **PENSAR. CUESTIONAR. COMUNICAR.**

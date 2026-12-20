@@ -27,7 +27,7 @@ export const Route = createFileRoute("/verificar/$folio")({
   head: ({ params }) => ({
     meta: [
       {
-        title: `Verificación de certificado ${params.folio.toUpperCase()} | Academia Fernando Zea`,
+        title: `Verificación de certificado ${params.folio.toUpperCase()} | Academia de Oratoria Fernando Zea`,
       },
       { name: "robots", content: "noindex, nofollow" },
     ],
@@ -62,7 +62,7 @@ function Verification() {
               height={900}
               className="h-12 w-auto"
             />
-            <span className="font-display text-lg">Academia Fernando Zea</span>
+            <span className="font-display text-lg">Academia de Oratoria Fernando Zea</span>
           </Link>
           <Button asChild variant="outline">
             <Link to="/verificar">Verificar otro folio</Link>
@@ -90,8 +90,8 @@ function Verification() {
               className="flex items-center gap-2 rounded-xl border border-emerald-400/40 bg-emerald-400/10 p-4 text-sm print:hidden"
             >
               <BadgeCheck aria-hidden="true" className="size-5 shrink-0 text-emerald-300" />
-              {documentTitle[certificate.document_type]} válido, emitido por la Academia Fernando
-              Zea.
+              {documentTitle[certificate.document_type]} válido, emitido por la Academia de Oratoria
+              Fernando Zea.
             </p>
             <CertificateSheet certificate={certificate} />
             <div className="flex flex-wrap gap-3 print:hidden">
@@ -163,7 +163,7 @@ export function CertificateSheet({ certificate }: { certificate: OwnCertificate 
             className="font-display text-[1.4cqw] uppercase tracking-[0.35em]"
             style={{ color: gold }}
           >
-            Academia Fernando Zea
+            Academia de Oratoria Fernando Zea
           </p>
         </div>
         <div className="space-y-[0.8cqw]">
@@ -233,7 +233,7 @@ export function CertificateSheet({ certificate }: { certificate: OwnCertificate 
               )}
             </div>
             <div className="w-full border-t pt-[0.4cqw]" style={{ borderColor: "#14213d" }}>
-              <p className="font-semibold">Director de la Academia Fernando Zea</p>
+              <p className="font-semibold">Director de la Academia de Oratoria Fernando Zea</p>
               <p>Instructor del Método Fernando Zea</p>
             </div>
           </div>
