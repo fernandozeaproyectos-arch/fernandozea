@@ -18,6 +18,7 @@ type Unit = {
 type Source = {
   title: string;
   units: { id: string; title: string; sessionNumber: number; blocks: Block[] }[];
+  annexes?: { id: string; title: string; blocks: Block[] }[];
 };
 
 const sources: Partial<Record<PreviewCourseSlug, Source>> = {
@@ -34,7 +35,8 @@ export function parsePreviewCourse(value: string | null): PreviewCourseSlug | nu
 
 /**
  * The enabled program's introduction, sheets and annexes are the shared trunk of every course;
- * a prepared course replaces only the 12 sessions. Without prepared sessions, the enabled
+ * a prepared course replaces the 12 sessions and any annex it writes for itself (same id, such
+ * as its own 50 practice questions). Without prepared sessions, the enabled
  * program is shown unchanged.
  */
 export function previewCourse<T extends { title: string; sourceSha256: string; units: Unit[] }>(
@@ -51,6 +53,13 @@ export function previewCourse<T extends { title: string; sourceSha256: string; u
     blocks: unit.blocks,
     sessionNumber: unit.sessionNumber,
   }));
+  const ownAnnexes = new Map((source.annexes ?? []).map((annex) => [annex.id, annex]));
+  const annexes: Unit[] = base.units
+    .filter(({ kind }) => kind === "annex")
+    .map((unit) => {
+      const own = ownAnnexes.get(unit.id);
+      return own ? { ...unit, title: own.title, sourcePages: [], blocks: own.blocks } : unit;
+    });
   return {
     replaced: true,
     course: {
@@ -61,7 +70,7 @@ export function previewCourse<T extends { title: string; sourceSha256: string; u
       units: [
         ...base.units.filter(({ kind }) => kind === "introduction"),
         ...sessions,
-        ...base.units.filter(({ kind }) => kind === "annex"),
+        ...annexes,
       ],
     },
   };

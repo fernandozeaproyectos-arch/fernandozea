@@ -4030,5 +4030,286 @@
     }
    ]
   }
+ ],
+ "annexes": [
+  {
+   "id": "anexo-a",
+   "kind": "annex",
+   "title": "ANEXO A · 50 preguntas para practicar",
+   "blocks": [
+    {
+     "kind": "heading",
+     "text": "Cómo usar este banco de preguntas"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Estas preguntas no buscan una respuesta correcta: entrenan tu capacidad de ordenar ideas bajo presión. Los temas son variados a propósito, porque en la vida real casi nunca eliges de qué te van a preguntar."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Elige una pregunta al azar: piensa un número del 1 al 50, pide a alguien que te lo diga o usa un generador de números. No leas la pregunta antes de tiempo. Tienes cinco segundos para pensar y después respondes en voz alta."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Usa la estructura de la clase 10: idea, razón, ejemplo e idea. Responde primero, en una frase; después justifica, ilustra con un caso o un dato y cierra repitiendo tu idea."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Avanza por niveles. Cuando respondas con claridad tres preguntas seguidas de un nivel, pasa al siguiente. Graba al menos una respuesta por semana en el Laboratorio de Oratoria y revisa con el Coach Interactivo tus muletillas y tus pausas."
+    },
+    {
+     "kind": "heading",
+     "text": "Nivel 1 · Básico (30 segundos)"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Preguntas personales y cotidianas. El reto es responder de forma directa, sin rodeos y con un ejemplo concreto."
+    },
+    {
+     "kind": "paragraph",
+     "text": "1. ¿Cuál es el mejor consejo que te han dado?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "2. ¿Qué lugar de tu ciudad le recomendarías a alguien que la visita por primera vez?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "3. ¿Qué habilidad te gustaría aprender este año y por qué?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "4. Si pudieras comer un solo platillo durante un mes, ¿cuál sería?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "5. ¿Qué haces para recuperar energía después de un día pesado?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "6. ¿Qué libro, película o serie le recomendarías a una persona de tu familia?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "7. ¿Cuál es una costumbre de tu infancia que todavía conservas?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "8. ¿Qué objeto de tu casa sería lo primero que rescatarías y por qué?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "9. ¿Prefieres la mañana o la noche para trabajar? Justifica tu respuesta."
+    },
+    {
+     "kind": "paragraph",
+     "text": "10. ¿Qué profesión te habría gustado probar durante una semana?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "11. ¿Qué aplicación de tu teléfono podrías dejar de usar sin problema?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "12. ¿Cuál es el mejor viaje que has hecho, aunque haya sido cerca de casa?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "13. ¿Qué te hace reír con facilidad?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "14. Describe tu día perfecto en tres momentos."
+    },
+    {
+     "kind": "paragraph",
+     "text": "15. ¿Qué te gustaría que la gente supiera de tu trabajo o de tus estudios?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "16. ¿Qué tradición mexicana le explicarías a una persona de otro país?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "17. ¿Qué pequeño cambio mejoró tu vida diaria?"
+    },
+    {
+     "kind": "heading",
+     "text": "Nivel 2 · Intermedio (45 segundos)"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Preguntas de opinión. El reto es tomar postura, dar una razón sólida y sostenerla con un ejemplo o un dato que podrías verificar."
+    },
+    {
+     "kind": "paragraph",
+     "text": "18. ¿Deberían las escuelas enseñar finanzas personales como materia obligatoria?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "19. ¿El trabajo remoto mejora o empeora la colaboración en un equipo?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "20. ¿Qué es más importante en una persona líder: escuchar o decidir rápido?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "21. ¿Vale la pena aprender un idioma si existen traductores automáticos?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "22. ¿Qué cambiarías del transporte en tu ciudad si tuvieras un año y un presupuesto limitado?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "23. ¿Las redes sociales nos acercan o nos alejan de otras personas?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "24. ¿Qué hace que una clase o una capacitación sea memorable?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "25. ¿Es mejor ser especialista en una cosa o saber un poco de muchas?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "26. ¿Debería existir una edad mínima para tener teléfono celular?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "27. ¿Qué invento de los últimos cien años ha cambiado más la vida cotidiana?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "28. ¿Qué responsabilidad tiene una empresa con la comunidad donde opera?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "29. ¿El deporte debería tener el mismo peso que las matemáticas en la escuela?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "30. ¿Qué aprendiste de un error que hoy agradeces?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "31. ¿Qué es más útil para tomar una buena decisión: la experiencia o los datos?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "32. ¿Cómo convencerías a tu colonia de reducir la basura que genera?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "33. ¿Qué tema debería explicarse mejor en las noticias?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "34. ¿Qué haría más atractiva la lectura para las nuevas generaciones?"
+    },
+    {
+     "kind": "heading",
+     "text": "Nivel 3 · Avanzado (60 segundos)"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Dilemas, temas abstractos y preguntas incómodas. El reto es reconocer la complejidad sin perder claridad: toma postura, considera el punto de vista contrario y responde a él. Pide a otra persona que te haga una pregunta de seguimiento al terminar."
+    },
+    {
+     "kind": "paragraph",
+     "text": "35. ¿Puede una inteligencia artificial ser creativa? Defiende tu postura."
+    },
+    {
+     "kind": "paragraph",
+     "text": "36. Si tuvieras que eliminar una materia de la educación básica, ¿cuál sería y qué pondrías en su lugar?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "37. ¿Es justo que un algoritmo decida quién obtiene un crédito o un empleo?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "38. ¿Qué pesa más en el éxito de una persona: el talento, el esfuerzo o las oportunidades?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "39. Una amistad te pide una recomendación laboral, pero no confías en su trabajo. ¿Qué haces?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "40. ¿Debería el voto ser obligatorio? Presenta el mejor argumento a favor y el mejor en contra antes de dar tu postura."
+    },
+    {
+     "kind": "paragraph",
+     "text": "41. ¿Es posible ser una persona honesta todo el tiempo sin lastimar a nadie?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "42. Explica qué es la inflación a una persona de doce años."
+    },
+    {
+     "kind": "paragraph",
+     "text": "43. ¿Qué responsabilidad tenemos con las generaciones que todavía no han nacido?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "44. Si pudieras cambiar una sola regla en tu trabajo o tu escuela, ¿cuál sería y cómo convencerías a quien decide?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "45. ¿La privacidad es un derecho que estamos perdiendo o un precio razonable por servicios gratuitos?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "46. ¿Qué significa tener éxito en un país con tanta desigualdad?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "47. ¿Qué deberíamos aprender de las culturas originarias de México para resolver problemas actuales?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "48. Defiende durante 30 segundos una postura con la que no estás de acuerdo y luego explica la tuya."
+    },
+    {
+     "kind": "paragraph",
+     "text": "49. ¿Qué pregunta te haría la persona más exigente que pudiera entrevistarte? Respóndela."
+    },
+    {
+     "kind": "paragraph",
+     "text": "50. Te quedan 60 segundos frente a la audiencia más importante de tu vida. ¿Qué les dices?"
+    },
+    {
+     "kind": "heading",
+     "text": "Cómo evaluar tus respuestas"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Después de cada respuesta, califícate del 1 al 5 en tres criterios:"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Claridad: ¿se entendió tu idea principal en la primera frase?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Estructura: ¿hubo razón, ejemplo y cierre?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Tiempo: ¿terminaste dentro del límite, sin quedarte corto ni pasarte?"
+    },
+    {
+     "kind": "prompt",
+     "text": "Anota el número de la pregunta que más te costó y qué harías diferente la próxima vez."
+    },
+    {
+     "kind": "prompt",
+     "text": "¿En qué nivel estás hoy y qué necesitas para pasar al siguiente?"
+    }
+   ]
+  }
  ]
 }

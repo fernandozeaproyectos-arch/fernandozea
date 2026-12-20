@@ -30,6 +30,11 @@ test("swaps only the 12 sessions and isolates edits for a prepared course", () =
   const impacto = previewCourse(base, parsePreviewCourse("habla-con-impacto"));
   expect(impacto.replaced).toBe(true);
   expect(impacto.course.units.filter(({ kind }) => kind === "session")).toHaveLength(12);
+  const ownAnnex = impacto.course.units.at(-1);
+  expect(ownAnnex?.id).toBe("anexo-a");
+  expect(ownAnnex?.title).toContain("50 preguntas");
+  expect(ownAnnex?.blocks.map(({ text }) => text).join(" ")).not.toContain("reina");
+  expect(base.units.at(-1)?.blocks[0].text).toBe("anexo-a");
   const { course, replaced } = previewCourse(base, parsePreviewCourse("el-arte-de-convencer"));
   expect(replaced).toBe(true);
   expect(course.title).toBe("El Arte de Convencer");
