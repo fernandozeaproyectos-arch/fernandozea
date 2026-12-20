@@ -738,7 +738,7 @@ export function CourseReader({
             />
           </div>
         )}
-        <main className="min-w-0 px-4 py-6 sm:px-6 lg:px-8 lg:py-8 2xl:px-12">
+        <main className="min-w-0 px-4 py-4 sm:px-6 lg:px-8 lg:py-5 2xl:px-12">
           <button
             type="button"
             onClick={() => setMobileIndex(true)}
@@ -792,8 +792,8 @@ export function CourseReader({
               }
             }}
           >
-            <div className="border-b border-slate-700 bg-slate-900 px-5 py-4 sm:px-10">
-              <p className="mb-2 text-sm font-semibold text-sky-300">
+            <div className="border-b border-slate-700 bg-slate-900 px-5 py-3 sm:px-10">
+              <p className="mb-1 text-sm font-semibold text-sky-300">
                 {eyebrow(unit, groups[selected])}
               </p>
               <h1
@@ -805,7 +805,7 @@ export function CourseReader({
                 {displayTitle(unit)}
                 {activity && <span className="sr-only">{`. ${activity.title}`}</span>}
               </h1>
-              <p className="mt-2 text-sm text-slate-300" aria-live="polite">
+              <p className="mt-1 text-sm text-slate-300" aria-live="polite">
                 {unit.sessionNumber
                   ? ""
                   : `${unit.kind === "annex" ? "Anexo" : "Sección"} ${groupPosition} de ${groupUnits.length} · `}
@@ -814,7 +814,7 @@ export function CourseReader({
                   : `Diapositiva ${slide + 1} de ${slideCount}`}
               </p>
               <progress
-                className="campus-stage-progress mt-3 h-1.5 w-full max-w-xs overflow-hidden rounded-full accent-sky-400"
+                className="campus-stage-progress mt-2 h-1.5 w-full max-w-xs overflow-hidden rounded-full accent-sky-400"
                 aria-label="Progreso de la sección"
                 value={isArchive ? readingPosition + 1 : slide + 1}
                 max={isArchive ? slides.length : slideCount}
@@ -822,7 +822,7 @@ export function CourseReader({
             </div>
             <nav
               aria-label="Navegación de diapositivas"
-              className={`z-20 grid grid-cols-2 gap-2 border-b border-slate-700 bg-slate-900 px-5 py-3 sm:grid-cols-[auto_minmax(0,1fr)_auto] sm:items-center sm:gap-4 sm:px-10 ${preview ? "" : "sticky top-0"}`}
+              className={`z-20 grid grid-cols-2 gap-2 border-b border-slate-700 bg-slate-900 px-5 py-2 sm:grid-cols-[auto_minmax(0,1fr)_auto] sm:items-center sm:gap-4 sm:px-10 ${preview ? "" : "sticky top-0"}`}
             >
               <Button
                 variant="outline"
@@ -906,7 +906,7 @@ export function CourseReader({
             ) : (
               <div
                 data-motion-pointer
-                className={`relative isolate flex min-h-[20rem] flex-col justify-center overflow-hidden bg-gradient-to-br ${identity.stage} px-5 py-8 text-base leading-relaxed sm:px-10 sm:py-12 sm:text-lg lg:px-14 2xl:px-20 2xl:py-16`}
+                className={`relative isolate flex min-h-[16rem] flex-col justify-start overflow-hidden bg-gradient-to-br ${identity.stage} px-5 py-6 text-base leading-relaxed sm:px-10 sm:py-8 sm:text-lg lg:px-14 2xl:px-20 2xl:py-10`}
               >
                 <div data-campus-light aria-hidden="true" />
                 <div
@@ -966,7 +966,7 @@ export function CourseReader({
                       />
                     </>
                   ) : isCover ? (
-                    <div className="space-y-6 py-4 sm:py-8">
+                    <div className="space-y-6">
                       <p className="text-sm font-semibold uppercase tracking-[0.18em] text-amber-200">
                         Academia de Oratoria Fernando Zea
                       </p>
