@@ -210,8 +210,21 @@ export function courseSlides(
   );
   let reading: number[] = [];
   const hidden = new Set(unit.hiddenReadingBlocks);
+  const examplePattern = /^\*\*Ejemplo[^*]*\*\*/;
+  const groupHasExample = (start: number) => {
+    for (let next = start + 1; next < unit.blocks.length; next++) {
+      const item = unit.blocks[next];
+      if (item.kind === "heading" || isSubheading(item.text)) return false;
+      if (examplePattern.test(item.text)) return true;
+    }
+    return false;
+  };
+  // Examples open on demand inside their card, so they take no room on the slide.
   const length = (blocks: number[]) =>
-    blocks.reduce((total, index) => total + (unit.blocks[index]?.text.length ?? 0), 0);
+    blocks.reduce((total, index) => {
+      const text = unit.blocks[index]?.text ?? "";
+      return total + (examplePattern.test(text) ? 0 : text.length);
+    }, 0);
   const onlyTitles = (blocks: number[]) =>
     blocks.every(
       (index) => unit.blocks[index].kind === "heading" || isSubheading(unit.blocks[index].text),
@@ -314,7 +327,13 @@ export function courseSlides(
       const full = length(reading) + block.text.length > slideBudget;
       // Short sections (a reflection, three objectives) share a slide with the next one.
       const crowded = length(reading) > shortSection;
-      if ((title && crowded) || (subtitle && length(reading) > leadBudget) || full) flushReading();
+      // Sections that each carry an example are shown together as explorable cards.
+      const cards =
+        (title || subtitle) &&
+        reading.some((item) => examplePattern.test(unit.blocks[item].text)) &&
+        groupHasExample(index);
+      if (!cards && ((title && crowded) || (subtitle && length(reading) > leadBudget) || full))
+        flushReading();
     }
     reading.push(index);
   }

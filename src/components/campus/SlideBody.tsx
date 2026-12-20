@@ -1,0 +1,421 @@
+import { useEffect, useRef, useState, type CSSProperties, type RefObject } from "react";
+import { ChevronDown } from "lucide-react";
+import { ReadingText } from "./ReadingText";
+import { isSubheading } from "./course-fields";
+
+export type SlideBlock = { index: number; kind: "heading" | "paragraph"; text: string };
+
+type Card = { title?: string; body: string[]; reveal: string[] };
+type Segment =
+  | { type: "block"; block: SlideBlock }
+  | { type: "reveal"; cards: Card[] }
+  | { type: "bullets"; cards: Card[] };
+
+const examplePattern = /^\*\*Ejemplo[^*]*\*\*/;
+const bulletPattern = /^[•·-]\s+/;
+
+function isTitle(block: SlideBlock) {
+  return block.kind === "heading" || isSubheading(block.text);
+}
+
+function titleText(block: SlideBlock) {
+  return block.kind === "heading" ? block.text : block.text.trim().slice(2, -2);
+}
+
+/** "• **Pensar.** Antes de…" or "• Conocimiento: aprender…" → a card with a title. */
+function bulletCard(text: string): Card {
+  const plain = text.replace(bulletPattern, "");
+  const bold = /^\*\*([^*]{1,60}?)[.:]?\*\*[.:]?\s+(.+)$/s.exec(plain);
+  if (bold) return { title: bold[1], body: [bold[2]], reveal: [] };
+  const colon = /^([^:.*]{2,40}):\s+(.+)$/s.exec(plain);
+  if (colon) return { title: colon[1], body: [colon[2]], reveal: [] };
+  return { body: [plain], reveal: [] };
+}
+
+/** Groups a slide's blocks into plain blocks, example cards and bullet cards. */
+export function slideSegments(blocks: SlideBlock[]): Segment[] {
+  const segments: Segment[] = [];
+  let cursor = 0;
+  while (cursor < blocks.length) {
+    // A run of titled sections that each carry an "Ejemplo" becomes explorable cards.
+    const cards: Card[] = [];
+    let end = cursor;
+    let spill: SlideBlock[] = [];
+    while (end < blocks.length && isTitle(blocks[end])) {
+      let next = end + 1;
+      while (next < blocks.length && !isTitle(blocks[next])) next++;
+      const rest = blocks.slice(end + 1, next);
+      const example = rest.findIndex(({ text }) => examplePattern.test(text.trim()));
+      if (example < 1) break;
+      cards.push({
+        title: titleText(blocks[end]),
+        body: rest.slice(0, example).map(({ text }) => text),
+        reveal: rest.slice(example).map(({ text }) => text),
+      });
+      end = next;
+    }
+    if (cards.length >= 2) {
+      // Notes after the last example belong to the slide, not to the last card.
+      const last = cards[cards.length - 1];
+      const extra = last.reveal.findIndex((text, i) => i > 0 && !/^Ojo\b/.test(text));
+      if (extra > 0) {
+        const kept = last.reveal.slice(0, extra);
+        spill = last.reveal
+          .slice(extra)
+          .map((text, i) => ({ index: -1 - i, kind: "paragraph" as const, text }));
+        last.reveal = kept;
+      }
+      segments.push({ type: "reveal", cards });
+      spill.forEach((block) => segments.push({ type: "block", block }));
+      cursor = end;
+      continue;
+    }
+    let run = cursor;
+    while (
+      run < blocks.length &&
+      blocks[run].kind === "paragraph" &&
+      bulletPattern.test(blocks[run].text)
+    )
+      run++;
+    if (run - cursor >= 2) {
+      segments.push({
+        type: "bullets",
+        cards: blocks.slice(cursor, run).map(({ text }) => bulletCard(text)),
+      });
+      cursor = run;
+      continue;
+    }
+    segments.push({ type: "block", block: blocks[cursor] });
+    cursor++;
+  }
+  return segments;
+}
+
+const reveal = (order: number) => ({ "--i": Math.min(order, 12) }) as CSSProperties;
+
+function RevealCard({
+  card,
+  order,
+  explored,
+  onExplore,
+  accent,
+}: {
+  card: Card;
+  order: number;
+  explored: boolean;
+  onExplore: () => void;
+  accent: string;
+}) {
+  const [open, setOpen] = useState(false);
+  const ref = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    const node = ref.current;
+    const show = () => {
+      setOpen(true);
+      onExplore();
+    };
+    node?.addEventListener("campus-narrate", show);
+    return () => node?.removeEventListener("campus-narrate", show);
+  }, [onExplore]);
+  return (
+    <div
+      ref={ref}
+      data-reveal
+      data-say
+      data-card
+      data-open={open || undefined}
+      style={reveal(order)}
+      className="campus-card relative rounded-2xl border border-slate-600/80 bg-slate-900/70 p-4 sm:p-5"
+    >
+      <button
+        type="button"
+        aria-expanded={open}
+        className="block w-full text-left focus-visible:outline-2 focus-visible:outline-sky-300"
+        onClick={() => {
+          setOpen(!open);
+          if (!open) onExplore();
+        }}
+      >
+        <span className="flex items-start justify-between gap-3">
+          <span className={`font-display text-xl font-semibold leading-snug ${accent}`}>
+            {card.title}
+          </span>
+          {explored ? (
+            <span className="mt-1 text-sm font-semibold text-emerald-300" aria-label="Explorado">
+              ✓
+            </span>
+          ) : null}
+        </span>
+        {card.body.map((text, i) => (
+          <span key={i} className="mt-2 block text-base leading-relaxed text-slate-200">
+            <ReadingText text={text} />
+          </span>
+        ))}
+        <span
+          data-no-say
+          className="mt-3 inline-flex items-center gap-1 text-sm font-medium text-sky-300"
+        >
+          {open ? "Ocultar ejemplo" : "Ver ejemplo"}
+          <ChevronDown
+            aria-hidden="true"
+            className={`size-4 transition-transform ${open ? "rotate-180" : ""}`}
+          />
+        </span>
+      </button>
+      {open && (
+        <div className="campus-card-reveal mt-3 space-y-2 border-l-2 border-amber-300/80 pl-3 text-base leading-relaxed text-slate-50">
+          {card.reveal.map((text, i) => (
+            <p key={i} className="[overflow-wrap:anywhere]">
+              <ReadingText text={text} />
+            </p>
+          ))}
+        </div>
+      )}
+    </div>
+  );
+}
+
+export function SlideBody({
+  blocks,
+  accent,
+  explored,
+  onExplore,
+}: {
+  blocks: SlideBlock[];
+  accent: string;
+  /** Card ids already opened on this slide. */
+  explored: Set<number>;
+  onExplore: (card: number) => void;
+}) {
+  let order = 0;
+  let cardId = 0;
+  return (
+    <>
+      {slideSegments(blocks).map((segment, position) => {
+        if (segment.type === "reveal")
+          return (
+            <div
+              key={`r${position}`}
+              className={`grid items-start gap-3 sm:grid-cols-2 lg:grid-cols-3 ${segment.cards.length === 5 ? "2xl:grid-cols-5" : segment.cards.length === 4 ? "2xl:grid-cols-4" : ""}`}
+            >
+              {segment.cards.map((card) => {
+                const id = cardId++;
+                return (
+                  <RevealCard
+                    key={id}
+                    card={card}
+                    order={order++}
+                    explored={explored.has(id)}
+                    onExplore={() => onExplore(id)}
+                    accent={accent}
+                  />
+                );
+              })}
+            </div>
+          );
+        if (segment.type === "bullets")
+          return (
+            <ul
+              key={`b${position}`}
+              className={`grid gap-3 ${segment.cards.length > 3 ? "md:grid-cols-2" : ""} ${segment.cards.length !== 4 && segment.cards.some(({ title }) => title) ? "xl:grid-cols-3" : ""}`}
+            >
+              {segment.cards.map((card, i) => (
+                <li
+                  key={i}
+                  data-reveal
+                  data-say
+                  style={reveal(order++)}
+                  className="campus-card flex gap-3 rounded-2xl border border-slate-700/80 bg-slate-900/55 p-4"
+                >
+                  <span
+                    aria-hidden="true"
+                    className="mt-1 grid size-7 shrink-0 place-items-center rounded-full border border-sky-300/60 text-xs font-semibold text-sky-200"
+                  >
+                    {i + 1}
+                  </span>
+                  <span className="min-w-0 [overflow-wrap:anywhere]">
+                    {card.title && (
+                      <span className={`block font-display text-lg font-semibold ${accent}`}>
+                        {card.title}
+                      </span>
+                    )}
+                    <span className="block text-base leading-relaxed text-slate-100 sm:text-lg">
+                      <ReadingText text={card.body[0]} />
+                    </span>
+                  </span>
+                </li>
+              ))}
+            </ul>
+          );
+        const { block } = segment;
+        const text = block.text;
+        if (block.kind === "heading")
+          return (
+            <h2
+              key={block.index}
+              data-reveal
+              data-say
+              style={reveal(order++)}
+              className="font-display text-3xl leading-tight text-sky-200 sm:text-4xl whitespace-pre-wrap [overflow-wrap:anywhere]"
+            >
+              <ReadingText text={text} />
+            </h2>
+          );
+        if (isSubheading(text))
+          return (
+            <h3
+              key={block.index}
+              data-reveal
+              data-say
+              style={reveal(order++)}
+              className={`pt-2 font-display text-xl font-semibold leading-snug sm:text-2xl ${accent}`}
+            >
+              {text.trim().slice(2, -2)}
+            </h3>
+          );
+        const quote = /^[“"].+[”"]$/.test(text.trim());
+        return (
+          <p
+            key={block.index}
+            data-reveal
+            data-say
+            style={reveal(order++)}
+            className={
+              quote
+                ? "border-l-4 border-amber-300/80 pl-5 font-display text-2xl leading-snug text-slate-50 sm:text-3xl"
+                : "whitespace-pre-wrap [overflow-wrap:anywhere] text-slate-100 sm:text-xl 2xl:text-[1.375rem] 2xl:leading-relaxed"
+            }
+          >
+            <ReadingText text={text} />
+          </p>
+        );
+      })}
+    </>
+  );
+}
+
+/** Ranks the voices the device offers so Spanish neural voices win over robotic ones. */
+export function voiceScore(voice: Pick<SpeechSynthesisVoice, "lang" | "name" | "localService">) {
+  const lang = voice.lang.toLowerCase().replace("_", "-");
+  if (!lang.startsWith("es")) return -1;
+  const name = voice.name.toLowerCase();
+  let score = 0;
+  if (/natural|neural|premium|enhanced|mejorad/.test(name)) score += 60;
+  if (/online/.test(name)) score += 25;
+  if (/google/.test(name)) score += 20;
+  if (/paulina|m[oó]nica|dalia|jorge|sabina|elvira|alvaro|helena|marisol/.test(name)) score += 10;
+  if (!voice.localService) score += 5;
+  if (lang === "es-mx") score += 15;
+  else if (lang === "es-us" || lang === "es-419") score += 10;
+  else if (lang === "es-es") score += 4;
+  if (/compact|espeak|eloquence|grandma|grandpa|reed|rocko|shelley|sandy|flo/.test(name))
+    score -= 40;
+  return score;
+}
+
+/** Splits text into sentence-sized pieces: browsers cut off long utterances. */
+export function speechChunks(text: string) {
+  const clean = text
+    .replace(/[“”«»"*]/g, "")
+    .replace(/\s*·\s*/g, ", ")
+    .replace(/\s+/g, " ")
+    .trim();
+  const parts = clean.match(/[^.!?…]+[.!?…]*/g) ?? [];
+  const chunks: string[] = [];
+  for (const part of parts) {
+    const piece = part.trim();
+    if (!piece) continue;
+    const last = chunks[chunks.length - 1];
+    if (last && last.length + piece.length < 160) chunks[chunks.length - 1] = `${last} ${piece}`;
+    else chunks.push(piece);
+  }
+  return chunks;
+}
+
+function readable(node: HTMLElement) {
+  const copy = node.cloneNode(true) as HTMLElement;
+  copy.querySelectorAll("[data-no-say], [aria-hidden='true']").forEach((item) => item.remove());
+  return copy.textContent ?? "";
+}
+
+async function bestVoice() {
+  const synth = window.speechSynthesis;
+  let voices = synth.getVoices();
+  if (!voices.length)
+    voices = await new Promise<SpeechSynthesisVoice[]>((resolve) => {
+      const done = () => resolve(synth.getVoices());
+      synth.addEventListener("voiceschanged", done, { once: true });
+      setTimeout(done, 1200);
+    });
+  return voices
+    .filter((voice) => voiceScore(voice) >= 0)
+    .sort((a, b) => voiceScore(b) - voiceScore(a))[0];
+}
+
+/** Reads the slide aloud, block by block, highlighting what is being read. */
+export function useNarrator(container: RefObject<HTMLElement | null>, resetKey: string) {
+  const [speaking, setSpeaking] = useState(false);
+  const [supported, setSupported] = useState(false);
+  const run = useRef(0);
+  useEffect(() => setSupported(typeof window !== "undefined" && "speechSynthesis" in window), []);
+  function clear() {
+    container.current
+      ?.querySelectorAll("[data-speaking]")
+      .forEach((node) => node.removeAttribute("data-speaking"));
+  }
+  function stop() {
+    run.current++;
+    try {
+      window.speechSynthesis.cancel();
+    } catch {
+      // Nothing is playing.
+    }
+    clear();
+    setSpeaking(false);
+  }
+  useEffect(() => {
+    if (!speaking) return;
+    stop();
+    // A new slide stops the previous narration.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [resetKey]);
+  useEffect(() => () => stop(), []); // eslint-disable-line react-hooks/exhaustive-deps
+
+  async function start() {
+    const id = ++run.current;
+    setSpeaking(true);
+    const synth = window.speechSynthesis;
+    synth.cancel();
+    const voice = await bestVoice();
+    const nodes = [...(container.current?.querySelectorAll<HTMLElement>("[data-say]") ?? [])];
+    for (const node of nodes) {
+      if (run.current !== id) return;
+      clear();
+      node.dispatchEvent(new Event("campus-narrate"));
+      node.setAttribute("data-speaking", "true");
+      node.scrollIntoView({ block: "nearest", behavior: "smooth" });
+      await new Promise((resolve) => requestAnimationFrame(() => setTimeout(resolve, 60)));
+      for (const chunk of speechChunks(readable(node))) {
+        if (run.current !== id) return;
+        await new Promise<void>((resolve) => {
+          const utterance = new SpeechSynthesisUtterance(chunk);
+          utterance.lang = voice?.lang ?? "es-MX";
+          if (voice) utterance.voice = voice;
+          utterance.rate = 0.98;
+          const timer = setTimeout(resolve, chunk.length * 95 + 4000);
+          utterance.onend = utterance.onerror = () => {
+            clearTimeout(timer);
+            resolve();
+          };
+          synth.speak(utterance);
+        });
+      }
+      await new Promise((resolve) => setTimeout(resolve, 250));
+    }
+    if (run.current === id) {
+      clear();
+      setSpeaking(false);
+    }
+  }
+  return { speaking, supported, toggle: () => (speaking ? stop() : void start()) };
+}

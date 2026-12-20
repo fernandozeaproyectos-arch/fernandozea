@@ -14,6 +14,7 @@ import { practiceRequest } from "@/lib/campus-practice-client";
 import type { PracticeAttempt } from "@/lib/campus-practice";
 import fzLogo from "@/assets/fz-logo.png.asset.json";
 import { PracticeStudio } from "./PracticeStudio";
+import { SlideBody, slideSegments, useNarrator } from "./SlideBody";
 import { useEffect, useMemo, useRef, useState } from "react";
 import {
   ArrowLeft,
@@ -30,6 +31,10 @@ import {
   AudioLines,
   Film,
   X,
+  Volume2,
+  Square,
+  Flame,
+  Trophy,
 } from "lucide-react";
 import { courseIdentity } from "@/lib/campus-course-identity";
 import { INSTRUCTOR } from "@/lib/academy-content";
@@ -46,7 +51,7 @@ import {
   type CourseQuiz,
   type CourseSlide,
 } from "./course-fields";
-import type { Course } from "./types";
+import type { Course, CourseUnit } from "./types";
 
 /** "CLASE 01 · Título" and "ANEXO A · Título" repeat what the eyebrow above the title already says. */
 function displayTitle(unit: Course["units"][number]) {
@@ -211,6 +216,10 @@ export function CourseReader({
 
   function completeLesson(lesson: number) {
     setCompleted((current) => (current.includes(lesson) ? current : [...current, lesson]));
+    celebrate(
+      `¡Clase ${String(lesson).padStart(2, "0")} completada!`,
+      "Entregaste tu práctica. Cada toma te acerca a tu diploma.",
+    );
   }
   const [slide, setSlide] = useState(0);
   const [references, setReferences] = useState<{ unit: number; slide: number }[]>([]);
@@ -261,12 +270,15 @@ export function CourseReader({
         field?.key === `${startingAssessmentUnit}:12` ||
         field?.key === `${startingAssessmentUnit}:14`,
     ) ?? -1;
-  const unit = course.units[selected];
-
-  if (!unit)
-    return (
-      <p className="p-6 text-muted-foreground">El curso todavía no tiene secciones disponibles.</p>
-    );
+  const realUnit = course.units[selected];
+  // Hooks below run on every render; an empty course returns once they are all declared.
+  const unit: CourseUnit = realUnit ?? {
+    id: "",
+    title: "",
+    kind: "introduction",
+    sourcePages: [],
+    blocks: [],
+  };
   const groups = course.units.map(sectionGroup);
   const slides = slidesByUnit[selected];
   const guided = unit.guidedSlides ?? [];
@@ -290,6 +302,84 @@ export function CourseReader({
         })
       : [];
   const isCover = unit.id === "intro-1" && !activeField && !activeQuiz && readingPosition === 0;
+  const exploredKey = `campus-explorado:${accountId}:${course.sourceSha256}`;
+  const [explored, setExplored] = useState<Set<string>>(() => {
+    try {
+      return new Set(JSON.parse(localStorage.getItem(exploredKey) ?? "[]") as string[]);
+    } catch {
+      return new Set();
+    }
+  });
+  const slideKey = `${unit.id}:${isArchive ? readingPosition : slide}`;
+  const slideCardCount = useMemo(
+    () =>
+      slideSegments(
+        visibleBlocks.map((index) => ({
+          index,
+          kind:
+            unit.blocks[index].kind === "heading" ? ("heading" as const) : ("paragraph" as const),
+          text: unit.blocks[index].text,
+        })),
+      ).reduce(
+        (total, segment) => total + (segment.type === "reveal" ? segment.cards.length : 0),
+        0,
+      ),
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+    [slideKey, visibleBlocks.length],
+  );
+  const slideExplored = new Set(
+    [...explored].flatMap((key) =>
+      key.startsWith(`${slideKey}:`) ? [Number(key.slice(slideKey.length + 1))] : [],
+    ),
+  );
+  function exploreCard(card: number) {
+    const key = `${slideKey}:${card}`;
+    setExplored((current) => {
+      if (current.has(key)) return current;
+      const next = new Set(current).add(key);
+      try {
+        localStorage.setItem(exploredKey, JSON.stringify([...next]));
+      } catch {
+        // Exploration marks are a convenience.
+      }
+      const seen = [...next].filter((item) => item.startsWith(`${slideKey}:`)).length;
+      if (slideCardCount > 1 && seen === slideCardCount)
+        setTimeout(
+          () =>
+            celebrate(
+              "Insignia desbloqueada",
+              "Exploraste todos los ejemplos de esta diapositiva.",
+            ),
+          0,
+        );
+      return next;
+    });
+  }
+  const slideRef = useRef<HTMLDivElement>(null);
+  const narrator = useNarrator(slideRef, slideKey);
+  const canNarrate = visibleBlocks.length > 0 && !isCover && !activeField && !activeQuiz;
+  const streakKey = `campus-dias:${accountId}`;
+  const [streak, setStreak] = useState(0);
+  useEffect(() => {
+    const day = (date: Date) =>
+      `${date.getFullYear()}-${String(date.getMonth() + 1).padStart(2, "0")}-${String(date.getDate()).padStart(2, "0")}`;
+    try {
+      const days = new Set(JSON.parse(localStorage.getItem(streakKey) ?? "[]") as string[]);
+      const today = new Date();
+      days.add(day(today));
+      localStorage.setItem(streakKey, JSON.stringify([...days].sort().slice(-60)));
+      let count = 0;
+      for (
+        const cursor = new Date(today);
+        days.has(day(cursor));
+        cursor.setDate(cursor.getDate() - 1)
+      )
+        count++;
+      setStreak(count);
+    } catch {
+      setStreak(1);
+    }
+  }, [streakKey]);
   const groupUnits = course.units.filter((_, index) => groups[index] === groups[selected]);
   const groupPosition = groupUnits.findIndex(({ id }) => id === unit.id) + 1;
   const activeValue = activeField ? answers[activeField.key]?.trim() : undefined;
@@ -416,6 +506,31 @@ export function CourseReader({
   });
   const doneCount = progress.filter(({ status }) => status === "done").length;
   const percent = Math.round((doneCount / Math.max(1, course.units.length)) * 100);
+  const [toast, setToast] = useState<{ title: string; body: string } | null>(null);
+  const toastTimer = useRef<ReturnType<typeof setTimeout>>(undefined);
+  function celebrate(title: string, body: string) {
+    setToast({ title, body });
+    clearTimeout(toastTimer.current);
+    toastTimer.current = setTimeout(() => setToast(null), 4500);
+  }
+  const lastDone = useRef<number | null>(null);
+  useEffect(() => {
+    // Celebrate each quarter of the course, not every page turned.
+    const milestone = Math.floor(percent / 25);
+    if (lastDone.current !== null && milestone > lastDone.current && milestone > 0)
+      celebrate(
+        milestone === 4 ? "¡Terminaste el curso!" : `¡${milestone * 25} % del curso!`,
+        milestone === 4
+          ? "Completaste todas las secciones. Revisa tu diploma en Mi ficha."
+          : "Vas muy bien. Sigue con la siguiente sección.",
+      );
+    lastDone.current = milestone;
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [percent]);
+  if (!realUnit)
+    return (
+      <p className="p-6 text-muted-foreground">El curso todavía no tiene secciones disponibles.</p>
+    );
   const lastSession = course.units.reduce(
     (last, item, index) => (item.kind === "session" ? index : last),
     -1,
@@ -792,7 +907,36 @@ export function CourseReader({
               }
             }}
           >
-            <div className="border-b border-slate-700 bg-slate-900 px-5 py-3 sm:px-10">
+            <div
+              className={`relative border-b border-slate-700 bg-slate-900 px-5 py-3 sm:px-10 ${narrator.supported && canNarrate ? "pr-16 sm:pr-40" : ""}`}
+            >
+              {narrator.supported && canNarrate && (
+                <Button
+                  variant="outline"
+                  size="sm"
+                  aria-pressed={narrator.speaking}
+                  onClick={narrator.toggle}
+                  className={`campus-narrate absolute right-5 top-3 rounded-full border-sky-300/70 bg-slate-900 text-sky-100 hover:bg-slate-800 hover:text-white sm:right-10 ${narrator.speaking ? "is-speaking" : ""}`}
+                >
+                  {narrator.speaking ? (
+                    <Square aria-hidden="true" className="size-3.5" />
+                  ) : (
+                    <Volume2 aria-hidden="true" />
+                  )}
+                  <span className="campus-eq" aria-hidden="true">
+                    <i />
+                    <i />
+                    <i />
+                    <i />
+                  </span>
+                  <span className="hidden sm:inline">
+                    {narrator.speaking ? "Detener" : "Escuchar"}
+                  </span>
+                  <span className="sr-only sm:hidden">
+                    {narrator.speaking ? "Detener narración" : "Escuchar esta diapositiva"}
+                  </span>
+                </Button>
+              )}
               <p className="mb-1 text-sm font-semibold text-sky-300">
                 {eyebrow(unit, groups[selected])}
               </p>
@@ -870,6 +1014,38 @@ export function CourseReader({
                 <ArrowRight aria-hidden="true" />
               </Button>
             </nav>
+            {!isPractice && (
+              <div
+                className="flex flex-wrap items-center gap-x-4 gap-y-2 border-b border-slate-700 bg-slate-950/80 px-5 py-2 text-xs text-slate-300 sm:px-10"
+                aria-live="polite"
+              >
+                <span className="shrink-0">Avance del curso</span>
+                <span className="h-2 min-w-24 flex-1 overflow-hidden rounded-full bg-slate-800">
+                  <span
+                    className="campus-live-bar block h-full rounded-full bg-gradient-to-r from-sky-300 to-amber-300"
+                    style={{ width: `${Math.max(2, percent)}%` }}
+                  />
+                </span>
+                <span className="rounded-full border border-slate-600 px-2.5 py-1 font-semibold text-amber-200 tabular-nums">
+                  {percent} %
+                </span>
+                {streak > 0 && (
+                  <span className="inline-flex items-center gap-1 rounded-full border border-slate-600 px-2.5 py-1">
+                    <Flame aria-hidden="true" className="size-3.5 text-amber-300" />
+                    Racha: <b className="text-amber-200">{streak}</b>
+                    {streak === 1 ? " día" : " días"}
+                  </span>
+                )}
+                {slideCardCount > 0 && (
+                  <span className="rounded-full border border-slate-600 px-2.5 py-1">
+                    Exploraste{" "}
+                    <b className="text-amber-200">
+                      {slideExplored.size} de {slideCardCount}
+                    </b>
+                  </span>
+                )}
+              </div>
+            )}
             {references.length > 0 && (
               <div className="border-b border-slate-700 px-5 py-3 sm:px-10">
                 <Button
@@ -910,6 +1086,7 @@ export function CourseReader({
               >
                 <div data-campus-light aria-hidden="true" />
                 <div
+                  ref={slideRef}
                   key={`${unit.id}:${slide}`}
                   data-campus-slide={direction}
                   className="relative z-10 mx-auto w-full max-w-[76rem] space-y-5 2xl:space-y-6"
@@ -1033,41 +1210,16 @@ export function CourseReader({
                       </div>
                     </div>
                   ) : (
-                    visibleBlocks.map((index) => {
-                      const block = unit.blocks[index];
-                      const text = unit.readingEdits?.[index] ?? block.text;
-                      if (block.kind === "heading")
-                        return (
-                          <h2
-                            key={index}
-                            className="font-display text-3xl leading-tight text-sky-200 sm:text-4xl whitespace-pre-wrap [overflow-wrap:anywhere]"
-                          >
-                            <ReadingText text={text} />
-                          </h2>
-                        );
-                      if (isSubheading(text))
-                        return (
-                          <h3
-                            key={index}
-                            className={`pt-2 font-display text-xl font-semibold leading-snug sm:text-2xl ${identity.accent}`}
-                          >
-                            {text.trim().slice(2, -2)}
-                          </h3>
-                        );
-                      const quote = /^[“"].+[”"]$/.test(text.trim());
-                      return (
-                        <p
-                          key={index}
-                          className={
-                            quote
-                              ? "border-l-4 border-amber-300/80 pl-5 font-display text-2xl leading-snug text-slate-50 sm:text-3xl"
-                              : "whitespace-pre-wrap [overflow-wrap:anywhere] text-slate-100 sm:text-xl 2xl:text-[1.375rem] 2xl:leading-relaxed"
-                          }
-                        >
-                          <ReadingText text={text} />
-                        </p>
-                      );
-                    })
+                    <SlideBody
+                      blocks={visibleBlocks.map((index) => ({
+                        index,
+                        kind: unit.blocks[index].kind === "heading" ? "heading" : "paragraph",
+                        text: unit.readingEdits?.[index] ?? unit.blocks[index].text,
+                      }))}
+                      accent={identity.accent}
+                      explored={slideExplored}
+                      onExplore={exploreCard}
+                    />
                   )}
                 </div>
               </div>
@@ -1119,6 +1271,23 @@ export function CourseReader({
                 © 2026 Academia de Oratoria Fernando Zea · Material de uso personal.
               </p>
             </footer>
+            <div
+              role="status"
+              aria-live="polite"
+              className={`campus-toast fixed bottom-6 left-1/2 z-[70] flex w-[min(28rem,calc(100%-2rem))] items-center gap-3 rounded-2xl border border-amber-300/70 bg-slate-900 px-4 py-3 text-slate-100 shadow-2xl ${toast ? "is-visible" : ""}`}
+            >
+              {toast && (
+                <>
+                  <span className="grid size-11 shrink-0 place-items-center rounded-full bg-gradient-to-br from-amber-200 to-amber-600 text-amber-950">
+                    <Trophy aria-hidden="true" className="size-5" />
+                  </span>
+                  <span className="min-w-0">
+                    <b className="block text-amber-200">{toast.title}</b>
+                    <span className="text-sm text-slate-300">{toast.body}</span>
+                  </span>
+                </>
+              )}
+            </div>
           </article>
         </main>
       </div>
