@@ -692,8 +692,8 @@ export function CourseReader({
           showLab
             ? "hidden"
             : showIndex
-              ? "mx-auto grid max-w-7xl lg:grid-cols-[17rem_minmax(0,1fr)]"
-              : "mx-auto max-w-6xl"
+              ? "mx-auto grid max-w-[120rem] lg:grid-cols-[17rem_minmax(0,1fr)] 2xl:grid-cols-[19rem_minmax(0,1fr)]"
+              : "mx-auto max-w-[100rem]"
         }
       >
         {showIndex && (
@@ -738,7 +738,7 @@ export function CourseReader({
             />
           </div>
         )}
-        <main className="min-w-0 px-4 py-6 sm:px-8 lg:py-10">
+        <main className="min-w-0 px-4 py-6 sm:px-6 lg:px-8 lg:py-8 2xl:px-12">
           <button
             type="button"
             onClick={() => setMobileIndex(true)}
@@ -906,13 +906,13 @@ export function CourseReader({
             ) : (
               <div
                 data-motion-pointer
-                className={`relative isolate flex min-h-[20rem] flex-col justify-center overflow-hidden bg-gradient-to-br ${identity.stage} px-5 py-8 text-base leading-relaxed sm:px-10 sm:py-12 sm:text-lg`}
+                className={`relative isolate flex min-h-[20rem] flex-col justify-center overflow-hidden bg-gradient-to-br ${identity.stage} px-5 py-8 text-base leading-relaxed sm:px-10 sm:py-12 sm:text-lg lg:px-14 2xl:px-20 2xl:py-16`}
               >
                 <div data-campus-light aria-hidden="true" />
                 <div
                   key={`${unit.id}:${slide}`}
                   data-campus-slide={direction}
-                  className="relative z-10 space-y-5"
+                  className="relative z-10 mx-auto w-full max-w-[76rem] space-y-5 2xl:space-y-6"
                 >
                   {activity && unit.sessionNumber ? (
                     <>
@@ -1061,7 +1061,7 @@ export function CourseReader({
                           className={
                             quote
                               ? "border-l-4 border-amber-300/80 pl-5 font-display text-2xl leading-snug text-slate-50 sm:text-3xl"
-                              : "whitespace-pre-wrap [overflow-wrap:anywhere] text-slate-100 sm:text-xl"
+                              : "whitespace-pre-wrap [overflow-wrap:anywhere] text-slate-100 sm:text-xl 2xl:text-[1.375rem] 2xl:leading-relaxed"
                           }
                         >
                           <ReadingText text={text} />
