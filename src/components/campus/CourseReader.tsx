@@ -20,6 +20,11 @@ import {
   ArrowRight,
   BookOpen,
   Check,
+  CheckCircle2,
+  Circle,
+  CircleDot,
+  PanelLeftClose,
+  PanelLeftOpen,
   List,
   LockKeyhole,
   AudioLines,
@@ -136,7 +141,52 @@ export function CourseReader({
     retry,
   } = useAcademyAnswers(accountId, !preview, storageKey, legacyKeys);
   const [drafts, setAnswers] = useState<Record<string, string>>({});
-  const [showIndex, setShowIndex] = useState(false);
+  // The index stays open on wide screens (the student can fold it); on phones it opens as a drawer.
+  const [showIndex, setShowIndex] = useState(() => {
+    try {
+      return localStorage.getItem("campus-indice-oculto") !== "1";
+    } catch {
+      return true;
+    }
+  });
+  const [mobileIndex, setMobileIndex] = useState(false);
+  const visitedKey = `campus-visitados:${accountId}:${course.sourceSha256}`;
+  // Sections opened in this browser: a light, per-viewer aid to mark progress in the index.
+  const [visited, setVisited] = useState<Set<string>>(() => {
+    try {
+      return new Set(JSON.parse(localStorage.getItem(visitedKey) ?? "[]") as string[]);
+    } catch {
+      return new Set();
+    }
+  });
+  const currentUnitId = course.units[selected]?.id;
+  useEffect(() => {
+    if (!currentUnitId) return;
+    setVisited((current) => {
+      if (current.has(currentUnitId)) return current;
+      const next = new Set(current).add(currentUnitId);
+      try {
+        localStorage.setItem(visitedKey, JSON.stringify([...next]));
+      } catch {
+        // Progress marks are a convenience; the course works without them.
+      }
+      return next;
+    });
+  }, [currentUnitId, visitedKey]);
+  function toggleIndex() {
+    if (typeof window !== "undefined" && !window.matchMedia("(min-width: 1024px)").matches) {
+      setMobileIndex(true);
+      return;
+    }
+    setShowIndex((open) => {
+      try {
+        localStorage.setItem("campus-indice-oculto", open ? "1" : "0");
+      } catch {
+        // Without storage the preference lasts for this visit.
+      }
+      return !open;
+    });
+  }
   const [showLab, setShowLab] = useState(false);
   const [labPending, setLabPending] = useState(false);
   const [showProfile, setShowProfile] = useState(false);
@@ -218,10 +268,6 @@ export function CourseReader({
       <p className="p-6 text-muted-foreground">El curso todavía no tiene secciones disponibles.</p>
     );
   const groups = course.units.map(sectionGroup);
-  const preparation = course.units.filter(
-    (_, index) => groups[index] === "Preparación para el curso",
-  );
-  const preparationNumbers = new Map(preparation.map(({ id }, index) => [id, index + 1]));
   const slides = slidesByUnit[selected];
   const guided = unit.guidedSlides ?? [];
   const guidedCount = guided.length;
@@ -328,7 +374,7 @@ export function CourseReader({
   function selectFromIndex(index: number) {
     if (practiceInProgress) return;
     setReferences([]);
-    setShowIndex(false);
+    setMobileIndex(false);
     choose(index);
     if (references.length) remember(index, restorePosition(index));
   }
@@ -355,52 +401,144 @@ export function CourseReader({
           : restorePosition(index),
       );
   }
-  const firstClassOrAnnex = course.units.findIndex(({ kind }) => kind !== "introduction");
-  const classIndex = (
-    <section
-      aria-labelledby="course-index-classes"
-      className="my-3 rounded-lg border border-border p-3 text-sm"
-    >
-      <h2 id="course-index-classes" className="mb-2 font-display text-base">
-        Clases
-      </h2>
-      <p className="font-medium">
-        {course.units.filter(({ sessionNumber }) => sessionNumber !== undefined).length} de 12
-        clases habilitadas
-      </p>
-      <p className="mt-1 text-muted-foreground">{completed.length} prácticas entregadas</p>
-      <div className="mt-2 grid grid-cols-4 gap-1.5">
-        {Array.from({ length: 12 }, (_, index) => {
-          const number = index + 1;
-          const label = String(number).padStart(2, "0");
-          const position = course.units.findIndex((item) => item.sessionNumber === number);
-          return position < 0 ? (
-            <span
-              key={label}
-              aria-label={`Clase ${label} bloqueada`}
-              title={`Clase ${label} bloqueada`}
-              className="flex items-center justify-center gap-1 rounded border border-border py-2 text-muted-foreground"
-            >
-              {label}
-              <LockKeyhole size={12} aria-hidden="true" />
-            </span>
-          ) : (
-            <Button
-              key={label}
-              disabled={practiceInProgress}
-              aria-label={`Ir a clase ${label}${completed.includes(number) ? ", práctica entregada" : ""}`}
-              size="sm"
-              variant="outline"
-              onClick={() => selectFromIndex(position)}
-            >
-              {label}
-              {completed.includes(number) && <span aria-hidden="true"> ✓</span>}
-            </Button>
-          );
-        })}
-      </div>
-    </section>
+  const progress = course.units.map((item, index) => {
+    const keys = slidesByUnit[index].flatMap(({ field }) => (field ? [field.key] : []));
+    const answered = keys.filter((key) => answers[key]?.trim()).length;
+    const practice = item.sessionNumber ? completed.includes(item.sessionNumber) : true;
+    const seen = visited.has(item.id) || index === selected;
+    const done = (keys.length ? answered === keys.length : seen) && practice;
+    return {
+      status: done ? "done" : seen || answered ? "progress" : "pending",
+      answered,
+      total: keys.length,
+      practice: item.sessionNumber ? practice : null,
+    } as const;
+  });
+  const doneCount = progress.filter(({ status }) => status === "done").length;
+  const percent = Math.round((doneCount / Math.max(1, course.units.length)) * 100);
+  const lastSession = course.units.reduce(
+    (last, item, index) => (item.kind === "session" ? index : last),
+    -1,
   );
+  const lockedLessons = Array.from({ length: 12 }, (_, index) => index + 1).filter(
+    (number) => !course.units.some((item) => item.sessionNumber === number),
+  );
+  function indexLabel(item: Course["units"][number]) {
+    if (item.sessionNumber)
+      return `${String(item.sessionNumber).padStart(2, "0")} · ${displayTitle(item)}`;
+    if (item.kind === "annex") return `${eyebrow(item, "")} · ${displayTitle(item)}`;
+    return item.title;
+  }
+
+  function courseIndex(headingId: string) {
+    return (
+      <>
+        <div className="space-y-2 px-2 pb-4">
+          <p
+            id={headingId}
+            className="flex items-center gap-2 font-display text-base leading-tight text-foreground"
+          >
+            <BookOpen aria-hidden="true" className="size-4 shrink-0" />
+            {identity.name}
+          </p>
+          <div className="flex items-baseline justify-between text-xs text-muted-foreground">
+            <span>Avance del curso</span>
+            <span className="font-semibold tabular-nums text-foreground">{percent} %</span>
+          </div>
+          <div
+            className="h-1.5 overflow-hidden rounded-full bg-border"
+            role="progressbar"
+            aria-label="Avance del curso"
+            aria-valuenow={percent}
+            aria-valuemin={0}
+            aria-valuemax={100}
+          >
+            <div
+              className="h-full rounded-full bg-gradient-to-r from-sky-400 to-amber-300 transition-[width]"
+              style={{ width: `${percent}%` }}
+            />
+          </div>
+          <p className="text-xs text-muted-foreground">
+            {doneCount} de {course.units.length} secciones completas · {completed.length} de 12
+            prácticas entregadas
+          </p>
+        </div>
+        <ul className="space-y-0.5">
+          {course.units.map((item, index) => {
+            const state = progress[index];
+            const current = selected === index;
+            const Icon =
+              state.status === "done"
+                ? CheckCircle2
+                : state.status === "progress"
+                  ? CircleDot
+                  : Circle;
+            return (
+              <li key={item.id}>
+                {groups[index - 1] !== groups[index] && (
+                  <p className="px-2 pb-1 pt-4 text-[11px] font-semibold uppercase tracking-[0.08em] text-muted-foreground">
+                    {groups[index]}
+                  </p>
+                )}
+                <button
+                  type="button"
+                  aria-current={current ? "step" : undefined}
+                  disabled={practiceInProgress}
+                  onClick={() => selectFromIndex(index)}
+                  className={`flex w-full items-start gap-2 rounded-md border-l-2 px-2 py-1.5 text-left text-[13px] font-normal leading-snug transition-colors disabled:opacity-60 ${
+                    current
+                      ? "border-sky-300 bg-accent text-foreground"
+                      : "border-transparent text-muted-foreground hover:bg-accent/60 hover:text-foreground"
+                  }`}
+                >
+                  <Icon
+                    aria-hidden="true"
+                    className={`mt-0.5 size-3.5 shrink-0 ${
+                      state.status === "done"
+                        ? "text-emerald-400"
+                        : state.status === "progress"
+                          ? "text-amber-300"
+                          : "text-muted-foreground/60"
+                    }`}
+                  />
+                  <span className="min-w-0 flex-1">{indexLabel(item)}</span>
+                  {(state.total > 0 || state.practice !== null) && (
+                    <span className="shrink-0 pt-px text-[11px] tabular-nums text-muted-foreground">
+                      {state.total > 0 && `${state.answered}/${state.total}`}
+                      {state.practice && <span className="sr-only">, práctica entregada</span>}
+                      {state.practice !== null && (
+                        <AudioLines
+                          aria-hidden="true"
+                          className={`ml-1 inline size-3 ${state.practice ? "text-emerald-400" : "opacity-40"}`}
+                        />
+                      )}
+                    </span>
+                  )}
+                  <span className="sr-only">
+                    {state.status === "done"
+                      ? ", completa"
+                      : state.status === "progress"
+                        ? ", en curso"
+                        : ", pendiente"}
+                  </span>
+                </button>
+                {index === lastSession &&
+                  lockedLessons.map((number) => (
+                    <p
+                      key={number}
+                      className="flex items-center gap-2 px-2 py-1.5 text-[13px] text-muted-foreground/60"
+                    >
+                      <LockKeyhole aria-hidden="true" className="size-3.5 shrink-0" />
+                      {String(number).padStart(2, "0")} · Se habilita más adelante
+                    </p>
+                  ))}
+              </li>
+            );
+          })}
+        </ul>
+      </>
+    );
+  }
 
   return (
     <div
@@ -484,12 +622,14 @@ export function CourseReader({
           <Button
             variant="outline"
             disabled={practiceInProgress || showLab}
-            aria-expanded={showIndex}
             aria-controls="course-index"
-            onClick={() => setShowIndex(!showIndex)}
+            onClick={toggleIndex}
           >
             <List aria-hidden="true" />
-            {showIndex ? "Ocultar índice" : "Índice del curso"}
+            <span className="lg:hidden">Índice</span>
+            <span className="hidden lg:inline">
+              {showIndex ? "Ocultar índice" : "Índice del curso"}
+            </span>
           </Button>
           <Button
             variant={showLab ? "outline" : "default"}
@@ -559,41 +699,74 @@ export function CourseReader({
         {showIndex && (
           <nav
             id="course-index"
-            aria-label="Índice del curso"
-            tabIndex={0}
-            className={`course-index-scroll max-h-[58dvh] min-w-0 self-start overflow-y-auto overscroll-contain border-b border-border bg-secondary px-4 py-6 focus-visible:outline-2 focus-visible:outline-inset focus-visible:outline-sky-300 lg:sticky lg:overflow-y-scroll lg:border-r lg:border-b-0 ${preview ? "lg:top-16 lg:max-h-[calc(100dvh-4rem)]" : "lg:top-0 lg:max-h-dvh"}`}
+            aria-labelledby="course-index-title"
+            className={`course-index-scroll hidden min-w-0 self-start overflow-y-auto overscroll-contain border-r border-border bg-secondary/70 px-3 py-6 lg:sticky lg:block ${preview ? "lg:top-16 lg:max-h-[calc(100dvh-4rem)]" : "lg:top-0 lg:max-h-dvh"}`}
           >
-            <p className="mb-5 flex items-center gap-2 px-2 font-display text-lg">
-              <BookOpen aria-hidden="true" />
-              {identity.name}
-            </p>
-
-            <ul className="space-y-1">
-              {course.units.map((item, index) => (
-                <li key={item.id}>
-                  {index === firstClassOrAnnex && classIndex}
-                  {groups[index - 1] !== groups[index] && (
-                    <p className="px-2 pb-2 pt-4 text-xs font-medium uppercase text-muted-foreground">
-                      {item.kind === "session" ? "Temario disponible" : groups[index]}
-                    </p>
-                  )}
-                  <Button
-                    variant={selected === index ? "secondary" : "ghost"}
-                    aria-current={selected === index ? "step" : undefined}
-                    disabled={practiceInProgress}
-                    onClick={() => selectFromIndex(index)}
-                    className={`h-auto min-h-10 w-full justify-start whitespace-normal px-3 py-2 text-left text-sm leading-relaxed ${selected === index ? "border border-border bg-accent text-foreground" : "text-muted-foreground"}`}
-                  >
-                    {preparationNumbers.has(item.id) && `${preparationNumbers.get(item.id)}. `}
-                    {item.title}
-                  </Button>
-                </li>
-              ))}
-            </ul>
-            {firstClassOrAnnex < 0 && classIndex}
+            <div className="flex justify-end">
+              <Button
+                variant="ghost"
+                size="sm"
+                className="h-8 text-xs text-muted-foreground"
+                onClick={toggleIndex}
+              >
+                <PanelLeftClose aria-hidden="true" /> Ocultar
+              </Button>
+            </div>
+            {courseIndex("course-index-title")}
           </nav>
         )}
+        {mobileIndex && (
+          <div
+            className="fixed inset-0 z-50 flex lg:hidden"
+            role="dialog"
+            aria-modal="true"
+            aria-labelledby="course-index-mobile-title"
+          >
+            <nav className="h-full w-[86vw] max-w-sm overflow-y-auto overscroll-contain border-r border-border bg-secondary px-3 py-5 shadow-2xl">
+              <div className="flex justify-end">
+                <Button variant="ghost" size="sm" onClick={() => setMobileIndex(false)}>
+                  <X aria-hidden="true" /> Cerrar
+                </Button>
+              </div>
+              {courseIndex("course-index-mobile-title")}
+            </nav>
+            <button
+              type="button"
+              aria-label="Cerrar índice"
+              className="flex-1 bg-black/60"
+              onClick={() => setMobileIndex(false)}
+            />
+          </div>
+        )}
         <main className="min-w-0 px-4 py-6 sm:px-8 lg:py-10">
+          <button
+            type="button"
+            onClick={() => setMobileIndex(true)}
+            disabled={practiceInProgress}
+            className="mb-4 flex w-full items-center gap-3 rounded-xl border border-border bg-secondary/70 px-3 py-2.5 text-left lg:hidden"
+          >
+            <List aria-hidden="true" className="size-4 shrink-0" />
+            <span className="min-w-0 flex-1">
+              <span className="block truncate text-sm font-medium">{indexLabel(unit)}</span>
+              <span className="mt-1 block h-1 overflow-hidden rounded-full bg-border">
+                <span
+                  className="block h-full rounded-full bg-gradient-to-r from-sky-400 to-amber-300"
+                  style={{ width: `${percent}%` }}
+                />
+              </span>
+            </span>
+            <span className="shrink-0 text-xs tabular-nums text-muted-foreground">{percent} %</span>
+          </button>
+          {!showIndex && (
+            <Button
+              variant="outline"
+              size="sm"
+              className="mb-4 hidden lg:inline-flex"
+              onClick={toggleIndex}
+            >
+              <PanelLeftOpen aria-hidden="true" /> Mostrar índice · {percent} %
+            </Button>
+          )}
           {resumeIndex >= 0 && !unit.sessionNumber && !references.length && (
             <Button variant="outline" className="mb-4" onClick={() => selectFromIndex(resumeIndex)}>
               Retomar clase {String(course.units[resumeIndex].sessionNumber).padStart(2, "0")}
