@@ -4327,13 +4327,21 @@
     {
      "kind": "paragraph",
      "text": "Atención especial: evita “como pueden ver”; da contexto a nombres y cifras."
+    },
+    {
+     "kind": "heading",
+     "text": "Televisión"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Postura, mirada, gestos, vestuario y mensajes concisos."
     }
    ]
   },
   {
    "id": "intro-7",
    "kind": "introduction",
-   "title": "Más canales y mi diagnóstico",
+   "title": "Atención especial: cuida tus expresiones faciales y las frases que puedan sacarse de contexto.",
    "blocks": [
     {
      "kind": "heading",
@@ -4361,7 +4369,7 @@
     },
     {
      "kind": "paragraph",
-     "text": "Antes de comunicar: ¿a quién me dirijo? ¿Qué necesita saber? ¿Qué quiero que comprenda, sienta o haga? ¿Cuánto tiempo tengo? ¿Qué tono, palabras, ritmo y lenguaje corporal requiere este canal?"
+     "text": "Antes de comunicar: ¿A quién me dirijo? ¿Qué necesita saber? ¿Qué quiero que comprenda, sienta o haga? ¿Cuánto tiempo tengo? ¿Qué tono, palabras, ritmo y lenguaje corporal requiere este canal?"
     },
     {
      "kind": "heading",

@@ -1,4 +1,4 @@
-# Más canales y mi diagnóstico
+# Atención especial: cuida tus expresiones faciales y las frases que puedan sacarse de contexto.
 
 ## Transmisión en vivo
 
@@ -12,7 +12,7 @@ Gancho inicial, una sola idea, lenguaje directo, subtítulos y cierre.
 
 Atención especial: no confundas velocidad con claridad; evita promesas engañosas.
 
-Antes de comunicar: ¿a quién me dirijo? ¿Qué necesita saber? ¿Qué quiero que comprenda, sienta o haga? ¿Cuánto tiempo tengo? ¿Qué tono, palabras, ritmo y lenguaje corporal requiere este canal?
+Antes de comunicar: ¿A quién me dirijo? ¿Qué necesita saber? ¿Qué quiero que comprenda, sienta o haga? ¿Cuánto tiempo tengo? ¿Qué tono, palabras, ritmo y lenguaje corporal requiere este canal?
 
 ## Mi diagnóstico de comunicación
 

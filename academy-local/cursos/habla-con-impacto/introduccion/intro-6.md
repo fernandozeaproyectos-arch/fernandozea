@@ -53,3 +53,7 @@ Atención especial: apaga tu vista propia cuando no la necesites y verifica comp
 Voz, ritmo, pronunciación y descripciones que se entiendan sin imagen.
 
 Atención especial: evita “como pueden ver”; da contexto a nombres y cifras.
+
+## Televisión
+
+Postura, mirada, gestos, vestuario y mensajes concisos.
