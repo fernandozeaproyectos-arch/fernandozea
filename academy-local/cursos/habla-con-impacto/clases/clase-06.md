@@ -79,7 +79,7 @@ Mientras lo ves, observa:
 
 4. **Respiración 4-6 (1 min)** antes de grabar.
 
-5. **Graba el Reto 1 (60 s).** En el Estudio de Práctica. Si te pasas de tiempo, no repitas: el exceso también es información. **Esta grabación es tu entrega de la clase.**
+5. **Graba el Reto 1 (60 s).** En el Estudio de Práctica. Si te pasas de tiempo, no repitas: el exceso también es información. **Este ejercicio es tu entrega: ensáyalo aquí y entrégalo al final de la clase, en «Tu entrega».**
 
 6. **Coach Interactivo.** Analiza la toma y compárala con el reporte de tu diagnóstico de la clase 1: ritmo, pausas, muletillas, mensaje central y estructura.
 
@@ -160,6 +160,6 @@ Esta sesión es **en vivo para las dos modalidades** (autodidacta y mentoría), 
 
 **En esta clase se observa especialmente:** un cierre memorable y tu avance frente al diagnóstico de la clase 1.
 
-**Cómo entregarla:** cuando termines el paso 5 del entrenamiento, presiona **Ir a la práctica oral**. Ahí verás esta consigna; graba con la cámara del campus o sube tu video y presiona **Entregar grabación**. Puedes ensayar las veces que quieras, pero solo entregas una toma.
+**Cómo entregarla:** presiona **Siguiente** para abrir la práctica oral. Ahí verás esta consigna; graba con la cámara del campus o sube tu video y presiona **Entregar grabación**. Puedes ensayar las veces que quieras, pero solo entregas una toma.
 
 **Cómo se revisa:** el Coach Interactivo puede darte un reporte al instante. Tu instructora o instructor revisa tu entrega con la rúbrica del curso y te envía un informe de evaluación, que también sirve de base para la sesión en vivo. Entregar la práctica de cada clase es requisito para tu diploma.

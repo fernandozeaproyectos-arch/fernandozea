@@ -73,7 +73,7 @@ Mientras lo ves, observa:
 
 4. **Elige el orden (3 min).** Tiempo, estructura o importancia. Escribe cuál elegiste y por qué.
 
-5. **Graba la versión de 60 segundos.** La conclusión debe estar en la primera frase. Usa al menos una señal de ruta y cierra con una recapitulación de una frase y una petición concreta. **Esta grabación es tu entrega de la clase.**
+5. **Graba la versión de 60 segundos.** La conclusión debe estar en la primera frase. Usa al menos una señal de ruta y cierra con una recapitulación de una frase y una petición concreta. **Este ejercicio es tu entrega: ensáyalo aquí y entrégalo al final de la clase, en «Tu entrega».**
 
 6. **Observa la grabación.** ¿En qué segundo dijiste tu conclusión? ¿Cuántas ideas de apoyo diste? ¿Alguien que solo escuche los primeros diez segundos sabría qué propones?
 
@@ -156,6 +156,6 @@ R: a · Al hablar, la audiencia no puede volver atrás. Las señales de ruta le 
 
 **En esta clase se observa especialmente:** conclusión primero y pocas ideas de apoyo bien agrupadas.
 
-**Cómo entregarla:** cuando termines el paso 5 del entrenamiento, presiona **Ir a la práctica oral**. Ahí verás esta consigna; graba con la cámara del campus o sube tu video y presiona **Entregar grabación**. Puedes ensayar las veces que quieras, pero solo entregas una toma.
+**Cómo entregarla:** presiona **Siguiente** para abrir la práctica oral. Ahí verás esta consigna; graba con la cámara del campus o sube tu video y presiona **Entregar grabación**. Puedes ensayar las veces que quieras, pero solo entregas una toma.
 
 **Cómo se revisa:** el Coach Interactivo puede darte un reporte al instante. Tu instructora o instructor revisa tu entrega con la rúbrica del curso y te envía un informe de evaluación, que también sirve de base para la sesión en vivo. Entregar la práctica de cada clase es requisito para tu diploma.

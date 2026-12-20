@@ -79,7 +79,7 @@ Mientras lo ves, observa:
 
 4. **Une historia y dato (5 min).** Busca un dato verificable que muestre que tu historia representa algo más grande.
 
-5. **Reto de 90 segundos.** Graba en el Estudio de Práctica: historia (45 s), dato (20 s) y mensaje con propuesta (25 s). **Esta grabación es tu entrega de la clase.**
+5. **Reto de 90 segundos.** Graba en el Estudio de Práctica: historia (45 s), dato (20 s) y mensaje con propuesta (25 s). **Este ejercicio es tu entrega: ensáyalo aquí y entrégalo al final de la clase, en «Tu entrega».**
 
 6. **Coach Interactivo.** Revisa si el reporte identifica tu mensaje central y qué dice sobre la estructura. Si el Coach no encontró el mensaje, tu historia quizá se quedó sin conclusión.
 
@@ -158,6 +158,6 @@ Sesión para la **mentoría en vivo** (Zoom 60 min o presencial 75 min). Si estu
 
 **En esta clase se observa especialmente:** historia con personaje, conflicto, decisión y aprendizaje, unida a un dato.
 
-**Cómo entregarla:** cuando termines el paso 5 del entrenamiento, presiona **Ir a la práctica oral**. Ahí verás esta consigna; graba con la cámara del campus o sube tu video y presiona **Entregar grabación**. Puedes ensayar las veces que quieras, pero solo entregas una toma.
+**Cómo entregarla:** presiona **Siguiente** para abrir la práctica oral. Ahí verás esta consigna; graba con la cámara del campus o sube tu video y presiona **Entregar grabación**. Puedes ensayar las veces que quieras, pero solo entregas una toma.
 
 **Cómo se revisa:** el Coach Interactivo puede darte un reporte al instante. Tu instructora o instructor revisa tu entrega con la rúbrica del curso y te envía un informe de evaluación, que también sirve de base para la sesión en vivo. Entregar la práctica de cada clase es requisito para tu diploma.

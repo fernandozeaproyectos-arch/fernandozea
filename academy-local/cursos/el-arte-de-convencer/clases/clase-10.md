@@ -82,7 +82,7 @@ Mientras lo ves, observa:
 2. **Limpieza (10 min).** Subraya en tu texto atenuantes, justificaciones, quejas y absolutos. Para cada uno decide: ¿lo quito, lo cambio por una cifra o lo conservo porque expresa una duda real?
 3. **“Porque” (5 min).** Revisa tus peticiones. Agrega una razón real y concreta a cada una.
 4. **Tu frase que se recuerda (10 min).** Escribe diez versiones de la idea central de tu próximo discurso usando antítesis, tríada o quiasmo. Elige una. Prueba: ¿la repetiría alguien que la oyó una vez? ¿Es verdadera sin matices escondidos?
-5. **Grabación (5 min).** Graba el párrafo original y el reescrito. Revisa ambos con el **Coach Interactivo** y compara muletillas y ritmo. Observa también: ¿las figuras suenan naturales o recitadas? **Esta grabación es tu entrega de la clase.**
+5. **Grabación (5 min).** Graba el párrafo original y el reescrito. Revisa ambos con el **Coach Interactivo** y compara muletillas y ritmo. Observa también: ¿las figuras suenan naturales o recitadas? **Este ejercicio es tu entrega: ensáyalo aquí y entrégalo al final de la clase, en «Tu entrega».**
 
 ## Mi práctica
 
@@ -150,6 +150,6 @@ R: c · Es precisa: afirma con firmeza lo que se sabe, sin absolutos falsos ni a
 
 **En esta clase se observa especialmente:** que las figuras suenen naturales y no recitadas.
 
-**Cómo entregarla:** cuando termines el paso 5 del entrenamiento, presiona **Ir a la práctica oral**. Ahí verás esta consigna; graba con la cámara del campus o sube tu video y presiona **Entregar grabación**. Puedes ensayar las veces que quieras, pero solo entregas una toma.
+**Cómo entregarla:** presiona **Siguiente** para abrir la práctica oral. Ahí verás esta consigna; graba con la cámara del campus o sube tu video y presiona **Entregar grabación**. Puedes ensayar las veces que quieras, pero solo entregas una toma.
 
 **Cómo se revisa:** el Coach Interactivo puede darte un reporte al instante. Tu instructora o instructor revisa tu entrega con la rúbrica del curso y te envía un informe de evaluación, que también sirve de base para la sesión en vivo. Entregar la práctica de cada clase es requisito para tu diploma.

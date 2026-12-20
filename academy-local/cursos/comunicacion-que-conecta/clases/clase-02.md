@@ -70,7 +70,7 @@ Mientras lo ves, observa:
 
 3. **Reescribe un mensaje (5 min).** Elige un mensaje que hayas enviado y que generó confusión. Reescríbelo con contexto, petición y tono explícitos.
 
-4. **Graba un mensaje de voz de 1 minuto (cronómetro).** Transmite el mismo contenido hablado, como si lo dejaras en un audio. Escúchalo: ¿el tono ayuda o confunde? Si quieres un análisis de claridad y ritmo, súbelo al Coach Interactivo. **Esta grabación es tu entrega de la clase.**
+4. **Graba un mensaje de voz de 1 minuto (cronómetro).** Transmite el mismo contenido hablado, como si lo dejaras en un audio. Escúchalo: ¿el tono ayuda o confunde? Si quieres un análisis de claridad y ritmo, súbelo al Coach Interactivo. **Este ejercicio es tu entrega: ensáyalo aquí y entrégalo al final de la clase, en «Tu entrega».**
 
 5. **Diseña una regla personal (3 min).** Por ejemplo: “Si un tema lleva tres mensajes sin resolverse, propongo una llamada”. Escríbela y aplícala durante la semana siguiente.
 
@@ -146,6 +146,6 @@ Esta es una **sesión de mentoría** (Zoom 60 min o presencial en Guadalajara 75
 
 **En esta clase se observa especialmente:** que el mensaje llegue claro y el tono ayude en lugar de confundir.
 
-**Cómo entregarla:** cuando termines el paso 4 del entrenamiento, presiona **Ir a la práctica oral**. Ahí verás esta consigna; graba con la cámara del campus o sube tu video y presiona **Entregar grabación**. Puedes ensayar las veces que quieras, pero solo entregas una toma.
+**Cómo entregarla:** presiona **Siguiente** para abrir la práctica oral. Ahí verás esta consigna; graba con la cámara del campus o sube tu video y presiona **Entregar grabación**. Puedes ensayar las veces que quieras, pero solo entregas una toma.
 
 **Cómo se revisa:** el Coach Interactivo puede darte un reporte al instante. Tu instructora o instructor revisa tu entrega con la rúbrica del curso y te envía un informe de evaluación, que también sirve de base para la sesión en vivo. Entregar la práctica de cada clase es requisito para tu diploma.

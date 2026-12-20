@@ -85,7 +85,7 @@ Mientras lo ves, observa:
 2. **Elige el tema (5 min).** Escribe tu tema y, para cada registro, una frase con el objetivo: “Quiero que mi público sienta / entienda / decida…”.
 3. **Guiones (30 min).** Escribe los tres guiones en tarjetas, no en texto corrido. Usa las listas de cada registro como comprobación.
 4. **Ensayo (20 min).** Ensaya cada registro en voz alta con cronómetro. Cada uno dura entre 2 y 3 minutos.
-5. **Grabación final (15 min).** **Graba los tres registros** en una misma sesión, de pie y con la cámara a la altura de los ojos. **Esta grabación es tu entrega de la clase.**
+5. **Grabación final (15 min).** **Graba los tres registros** en una misma sesión, de pie y con la cámara a la altura de los ojos. **Este ejercicio es tu entrega: ensáyalo aquí y entrégalo al final de la clase, en «Tu entrega».**
 6. **Coach Interactivo.** Sube las cuatro grabaciones (diagnóstico nuevo y tres registros) al **Coach Interactivo** y compara ritmo, pausas y muletillas con tu diagnóstico de la clase 1.
 7. **Rúbrica (15 min).** Califica cada registro del 1 al 5 en los siete criterios del curso: claridad de la conclusión, calidad de la evidencia, adaptación a la audiencia, historia que sostiene la idea, respuesta a la objeción principal, llamada a la acción concreta e integridad. Pon tu diagnóstico inicial y el nuevo lado a lado.
 8. **Plan para seguir (10 min).** Define tres hábitos con fecha y frecuencia. Por ejemplo: revisión semanal del banco de historias; una propuesta escrita con Monroe cada mes; una grabación mensual comparada con la anterior. Escribe una meta de práctica para los próximos 90 días.
@@ -161,6 +161,6 @@ R: b · La práctica espaciada y deliberada produce mejor retención y mejora qu
 
 **En esta clase se observa especialmente:** la integración del curso y tu avance frente al diagnóstico.
 
-**Cómo entregarla:** cuando termines el paso 5 del entrenamiento, presiona **Ir a la práctica oral**. Ahí verás esta consigna; graba con la cámara del campus o sube tu video y presiona **Entregar grabación**. Puedes ensayar las veces que quieras, pero solo entregas una toma.
+**Cómo entregarla:** presiona **Siguiente** para abrir la práctica oral. Ahí verás esta consigna; graba con la cámara del campus o sube tu video y presiona **Entregar grabación**. Puedes ensayar las veces que quieras, pero solo entregas una toma.
 
 **Cómo se revisa:** el Coach Interactivo puede darte un reporte al instante. Tu instructora o instructor revisa tu entrega con la rúbrica del curso y te envía un informe de evaluación, que también sirve de base para la sesión en vivo. Entregar la práctica de cada clase es requisito para tu diploma.

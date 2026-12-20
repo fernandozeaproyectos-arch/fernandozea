@@ -86,7 +86,7 @@ Mientras lo ves, observa:
 1. **Inventario (10 min).** Dos recuerdos por cada fuente, sin filtrar.
 2. **Selección e índice (15 min).** Elige 10 y llena la ficha completa de cada una. Revisa que cada mensaje sea una frase completa.
 3. **Mapa de huecos (5 min).** Anota tres mensajes que usas seguido en tu trabajo y que todavía no tienen historia. Esa es tu lista de búsqueda para la semana.
-4. **Tres duraciones (15 min).** Elige una historia. Cuéntala en voz alta con cronómetro en 30 s, 2 min y 5 min. **Graba las tres.** **Esta grabación es tu entrega de la clase.**
+4. **Tres duraciones (15 min).** Elige una historia. Cuéntala en voz alta con cronómetro en 30 s, 2 min y 5 min. **Graba las tres.** **Este ejercicio es tu entrega: ensáyalo aquí y entrégalo al final de la clase, en «Tu entrega».**
 5. **Versión vertical (5 min).** Graba con el teléfono en vertical la versión de 30 s, empezando por el momento de mayor tensión.
 6. **Revisión.** Sube la versión de 2 minutos al **Coach Interactivo** para revisar ritmo y muletillas. Observa: ¿el mensaje es el mismo en las tres versiones?
 7. **Hábito.** Define tu intención de implementación: “Cuando _____, anotaré _____ en _____”. Agenda tu revisión semanal de 15 minutos.
@@ -156,6 +156,6 @@ R: c · La historia debe pasar la prueba de la luz de la clase 1: contarla de fo
 
 **En esta clase se observa especialmente:** estructura de la historia y el mensaje que demuestra.
 
-**Cómo entregarla:** cuando termines el paso 4 del entrenamiento, presiona **Ir a la práctica oral**. Ahí verás esta consigna; graba con la cámara del campus o sube tu video y presiona **Entregar grabación**. Puedes ensayar las veces que quieras, pero solo entregas una toma.
+**Cómo entregarla:** presiona **Siguiente** para abrir la práctica oral. Ahí verás esta consigna; graba con la cámara del campus o sube tu video y presiona **Entregar grabación**. Puedes ensayar las veces que quieras, pero solo entregas una toma.
 
 **Cómo se revisa:** el Coach Interactivo puede darte un reporte al instante. Tu instructora o instructor revisa tu entrega con la rúbrica del curso y te envía un informe de evaluación, que también sirve de base para la sesión en vivo. Entregar la práctica de cada clase es requisito para tu diploma.

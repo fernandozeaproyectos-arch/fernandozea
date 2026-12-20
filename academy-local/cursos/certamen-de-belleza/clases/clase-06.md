@@ -70,7 +70,7 @@ Mientras lo ves, observa:
 
 5. **Juego del Anexo B (5 min).** Practica uno de los juegos de agilidad mental de tu Anexo B.
 
-6. **Graba tu avance (60 s).** En el Estudio de Práctica, categoría de criterio, responde una pregunta al azar. Compárala con tu diagnóstico de la clase 1. **Esta grabación es tu entrega de la clase.**
+6. **Graba tu avance (60 s).** En el Estudio de Práctica, categoría de criterio, responde una pregunta al azar. Compárala con tu diagnóstico de la clase 1. **Este ejercicio es tu entrega: ensáyalo aquí y entrégalo al final de la clase, en «Tu entrega».**
 
 7. **Coach Interactivo.** Revisa ritmo, pausas y muletillas, y anota tu avance.
 
@@ -150,6 +150,6 @@ Esta sesión es **en vivo para las dos modalidades** (autodidacta y mentoría), 
 
 **En esta clase se observa especialmente:** organizar tu respuesta en segundos y tu avance frente a la clase 1.
 
-**Cómo entregarla:** cuando termines el paso 6 del entrenamiento, presiona **Ir a la práctica oral**. Ahí verás esta consigna; graba con la cámara del campus o sube tu video y presiona **Entregar grabación**. Puedes ensayar las veces que quieras, pero solo entregas una toma.
+**Cómo entregarla:** presiona **Siguiente** para abrir la práctica oral. Ahí verás esta consigna; graba con la cámara del campus o sube tu video y presiona **Entregar grabación**. Puedes ensayar las veces que quieras, pero solo entregas una toma.
 
 **Cómo se revisa:** el Coach Interactivo puede darte un reporte al instante. Tu instructora o instructor revisa tu entrega con la rúbrica del curso y te envía un informe de evaluación, que también sirve de base para la sesión en vivo. Entregar la práctica de cada clase es requisito para tu diploma.

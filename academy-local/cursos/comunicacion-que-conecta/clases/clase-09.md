@@ -104,7 +104,7 @@ Total aproximado: 40 minutos.
    cada uno. Marca qué información te falta.
 3. **Guion de apertura (5 min).** Redacta tu primera frase describiendo la diferencia de visiones e
    invitando a conversar. Léela en voz alta hasta que suene natural.
-4. **Ensayo grabado (10 min).** Pide a alguien de confianza que interprete a la otra persona, o **Esta grabación es tu entrega de la clase.**
+4. **Ensayo grabado (10 min).** Pide a alguien de confianza que interprete a la otra persona, o **Este ejercicio es tu entrega: ensáyalo aquí y entrégalo al final de la clase, en «Tu entrega».**
    graba las dos voces tú mismo. Practica los cuatro tiempos en cinco minutos como máximo. Sube la
    grabación al **Coach Interactivo** y revisa: ¿preguntaste más de lo que afirmaste?, ¿cerraste con
    un acuerdo concreto?
@@ -193,6 +193,6 @@ conducta e impacto para ti mismo sobre tu ensayo.
 
 **En esta clase se observa especialmente:** abrir sin culpar, preguntar más de lo que afirmas y cerrar con un acuerdo.
 
-**Cómo entregarla:** cuando termines el paso 4 del entrenamiento, presiona **Ir a la práctica oral**. Ahí verás esta consigna; graba con la cámara del campus o sube tu video y presiona **Entregar grabación**. Puedes ensayar las veces que quieras, pero solo entregas una toma.
+**Cómo entregarla:** presiona **Siguiente** para abrir la práctica oral. Ahí verás esta consigna; graba con la cámara del campus o sube tu video y presiona **Entregar grabación**. Puedes ensayar las veces que quieras, pero solo entregas una toma.
 
 **Cómo se revisa:** el Coach Interactivo puede darte un reporte al instante. Tu instructora o instructor revisa tu entrega con la rúbrica del curso y te envía un informe de evaluación, que también sirve de base para la sesión en vivo. Entregar la práctica de cada clase es requisito para tu diploma.

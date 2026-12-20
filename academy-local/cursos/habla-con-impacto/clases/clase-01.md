@@ -22,9 +22,15 @@ Este curso sigue el **Método Fernando Zea**, que tiene tres etapas:
 - **Cuestionar.** Revisas tus ideas con honestidad: qué sabes, qué supones, de dónde sale cada dato y qué podría pensar alguien que no está de acuerdo.
 - **Comunicar.** Entrenas con grabación, cronómetro y retroalimentación concreta hasta que tu voz, tu cuerpo y tu mensaje digan lo mismo.
 
-**Cómo se estudia este curso**
+**Cómo se estudia cada clase**
 
-Cada clase sigue el mismo recorrido: una reflexión, objetivos que puedes comprobar, la idea clave, lo que dice la investigación, un ejemplo, un entrenamiento guiado, preguntas que se guardan en tu campus y un breve quiz. Al final eliges una fortaleza y una mejora. Esa repetición es intencional: te permite concentrarte en practicar, no en descifrar el formato.
+Todas las clases siguen el mismo recorrido, en este orden:
+
+- **Aprende:** reflexión, objetivos, idea clave, evidencia, ejemplo y un caso real.
+- **Entrena:** ejercicios con cronómetro; ensaya en voz alta las veces que necesites.
+- **Reflexiona:** respondes preguntas que se guardan en tu campus.
+- **Comprueba:** repasas lo que te llevas y respondes un quiz de tres preguntas.
+- **Entrega:** al final, en **Tu entrega**, grabas la práctica de la clase. El Coach Interactivo te da un reporte al instante y tu instructora o instructor te envía un informe de evaluación.
 
 Tienes cuatro herramientas en el campus:
 
@@ -73,7 +79,7 @@ Este es tu **diagnóstico de punto de partida**. No prepares un discurso perfect
 
 1. **Elige un tema (3 min).** Responde en voz alta: “¿Quién soy y qué quiero lograr al comunicar mejor?”. Anota solo tres palabras clave.
 
-2. **Graba en el Estudio de Práctica (60 s con cronómetro).** Colócate a la altura de los ojos, con luz de frente y la cámara a un brazo de distancia. Habla como si le explicaras tu respuesta a una persona que te importa. **Esta grabación es tu entrega de la clase.**
+2. **Graba en el Estudio de Práctica (60 s con cronómetro).** Colócate a la altura de los ojos, con luz de frente y la cámara a un brazo de distancia. Habla como si le explicaras tu respuesta a una persona que te importa. **Este ejercicio es tu entrega: ensáyalo aquí y entrégalo al final de la clase, en «Tu entrega».**
 
 3. **Mira la toma completa una vez, sin detenerla (2 min).** Solo observa. Es normal que te incomode tu voz: casi a todas las personas les pasa.
 
@@ -166,6 +172,6 @@ Esta sesión es **en vivo para las dos modalidades** (autodidacta y mentoría), 
 
 **En esta clase se observa especialmente:** tu forma natural de hablar hoy: claridad, voz y mirada.
 
-**Cómo entregarla:** cuando termines el paso 2 del entrenamiento, presiona **Ir a la práctica oral**. Ahí verás esta consigna; graba con la cámara del campus y presiona **Entregar grabación**. Puedes ensayar las veces que quieras, pero solo entregas una toma.
+**Cómo entregarla:** presiona **Siguiente** para abrir la práctica oral. Ahí verás esta consigna; graba con la cámara del campus y presiona **Entregar grabación**. Puedes ensayar las veces que quieras, pero solo entregas una toma.
 
 **Cómo se revisa:** el Coach Interactivo puede darte un reporte al instante. Tu instructora o instructor revisa tu entrega con la rúbrica del curso y te envía un informe de evaluación, que también sirve de base para la sesión en vivo. Entregar la práctica de cada clase es requisito para tu diploma.

@@ -36,6 +36,16 @@ Hace más de 2,300 años, Aristóteles describió en su *Retórica* tres medios 
 
 Un mensaje persuasivo equilibra los tres. Solo lógica suena frío y no mueve a nadie. Solo emoción convence hoy y se desmorona mañana. Solo credibilidad (“confía en mí”) pide fe en lugar de ofrecer razones.
 
+**Cómo se estudia cada clase**
+
+Todas las clases siguen el mismo recorrido, en este orden:
+
+- **Aprende:** reflexión, objetivos, idea clave, evidencia, ejemplo y un caso real.
+- **Entrena:** ejercicios con cronómetro; ensaya en voz alta las veces que necesites.
+- **Reflexiona:** respondes preguntas que se guardan en tu campus.
+- **Comprueba:** repasas lo que te llevas y respondes un quiz de tres preguntas.
+- **Entrega:** al final, en **Tu entrega**, grabas la práctica de la clase. El Coach Interactivo te da un reporte al instante y tu instructora o instructor te envía un informe de evaluación.
+
 ## Lo que dice la evidencia
 
 - **Bok (1978):** la filósofa Sissela Bok propuso una *prueba de publicidad* para evaluar el engaño: preguntarse si una acción podría justificarse abiertamente ante el público razonable que la recibe. La prueba de la luz de este curso es una versión práctica de esa idea, aplicada a cada mensaje que preparas.
@@ -73,7 +83,7 @@ Este es tu **diagnóstico de punto de partida**. No buscas que salga perfecto; b
 
 2. **Prepara sin guion (10 min).** Anota solo tres cosas: tu conclusión, una razón y algo que tu audiencia gane. No escribas el texto completo.
 
-3. **Graba (90 s con cronómetro).** Imagina a la persona real que quieres convencer y háblale a ella. Si te pasas del tiempo, no repitas: el exceso también es información. **Esta grabación es tu entrega de la clase.**
+3. **Graba (90 s con cronómetro).** Imagina a la persona real que quieres convencer y háblale a ella. Si te pasas del tiempo, no repitas: el exceso también es información. **Este ejercicio es tu entrega: ensáyalo aquí y entrégalo al final de la clase, en «Tu entrega».**
 
 4. **Observa (10 min).** Mira la grabación una vez completa. Después responde: ¿en qué segundo quedó clara tu conclusión? ¿Usaste credibilidad, emoción y lógica, o solo una? ¿Pediste algo concreto al final?
 
@@ -165,6 +175,6 @@ Esta sesión es **en vivo para las dos modalidades** (autodidacta y mentoría), 
 
 **En esta clase se observa especialmente:** en qué segundo queda clara tu conclusión y si pides algo concreto.
 
-**Cómo entregarla:** cuando termines el paso 3 del entrenamiento, presiona **Ir a la práctica oral**. Ahí verás esta consigna; graba con la cámara del campus y presiona **Entregar grabación**. Puedes ensayar las veces que quieras, pero solo entregas una toma.
+**Cómo entregarla:** presiona **Siguiente** para abrir la práctica oral. Ahí verás esta consigna; graba con la cámara del campus y presiona **Entregar grabación**. Puedes ensayar las veces que quieras, pero solo entregas una toma.
 
 **Cómo se revisa:** el Coach Interactivo puede darte un reporte al instante. Tu instructora o instructor revisa tu entrega con la rúbrica del curso y te envía un informe de evaluación, que también sirve de base para la sesión en vivo. Entregar la práctica de cada clase es requisito para tu diploma.

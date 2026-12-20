@@ -107,7 +107,7 @@ Cronómetro a la mano. Total aproximado: 35 minutos.
    es universal y no una estrategia?, ¿la petición es concreta y admite un no?
 3. **Tu situación real (8 min).** Elige una molestia actual que no hayas expresado. Escribe tu
    mensaje de cuatro pasos y léelo en voz alta tres veces, hasta que suene natural y no a fórmula.
-4. **Grabación (5 min).** Grábate diciendo el mensaje como si la persona estuviera frente a ti **Esta grabación es tu entrega de la clase.**
+4. **Grabación (5 min).** Grábate diciendo el mensaje como si la persona estuviera frente a ti **Este ejercicio es tu entrega: ensáyalo aquí y entrégalo al final de la clase, en «Tu entrega».**
    (máximo 60 segundos). Observa: ¿tu tono acompaña o contradice las palabras? Sube la grabación al
    **Coach Interactivo** para revisar ritmo, muletillas y congruencia del tono.
 5. **Recibir una crítica (5 min).** Imagina que te dicen: “Contigo no se puede hablar”. Escribe una
@@ -191,6 +191,6 @@ del curso y guarda tu calificación para ver tu avance hacia el proyecto final.
 
 **En esta clase se observa especialmente:** describir sin juzgar y pedir algo concreto.
 
-**Cómo entregarla:** cuando termines el paso 4 del entrenamiento, presiona **Ir a la práctica oral**. Ahí verás esta consigna; graba con la cámara del campus o sube tu video y presiona **Entregar grabación**. Puedes ensayar las veces que quieras, pero solo entregas una toma.
+**Cómo entregarla:** presiona **Siguiente** para abrir la práctica oral. Ahí verás esta consigna; graba con la cámara del campus o sube tu video y presiona **Entregar grabación**. Puedes ensayar las veces que quieras, pero solo entregas una toma.
 
 **Cómo se revisa:** el Coach Interactivo puede darte un reporte al instante. Tu instructora o instructor revisa tu entrega con la rúbrica del curso y te envía un informe de evaluación, que también sirve de base para la sesión en vivo. Entregar la práctica de cada clase es requisito para tu diploma.

@@ -83,7 +83,7 @@ Mientras lo ves, observa:
 ## Entrenamiento
 
 1. **Simulacro de reunión (10 min).** Con dos o tres personas, en persona o por videollamada, elige una decisión real y pequeña. Prepara propósito y agenda en una tarjeta. Dirige con cronómetro. Debe terminar con decisión, responsables y fecha. **Graba la reunión.**
-2. **Versión más fuerte (10 min).** Elige un tema en el que no estés de acuerdo con alguien. Escribe su postura en su mejor versión, tan bien que esa persona la firmaría. Después, escribe tu respuesta. **Esta grabación es tu entrega de la clase.**
+2. **Versión más fuerte (10 min).** Elige un tema en el que no estés de acuerdo con alguien. Escribe su postura en su mejor versión, tan bien que esa persona la firmaría. Después, escribe tu respuesta. **Este ejercicio es tu entrega: ensáyalo aquí y entrégalo al final de la clase, en «Tu entrega».**
 3. **Interrupciones (10 min).** Pide a alguien que te interrumpa tres veces mientras explicas una idea de 2 minutos y que te haga una pregunta hostil. Aplica pausa, reconoce, puente y regresa.
 4. **Revisión.** Analiza las grabaciones con el **Coach Interactivo**. Observa: ¿la reunión cumplió su propósito en el tiempo? ¿Contestaste antes de hacer el puente? ¿En línea, miraste la cámara en la idea clave?
 
@@ -155,6 +155,6 @@ R: b · Pausar, reconocer y contestar primero mantiene la credibilidad; el puent
 
 **En esta clase se observa especialmente:** representar con justicia la otra postura y responder sin atacar.
 
-**Cómo entregarla:** cuando termines el paso 2 del entrenamiento, presiona **Ir a la práctica oral**. Ahí verás esta consigna; graba con la cámara del campus o sube tu video y presiona **Entregar grabación**. Puedes ensayar las veces que quieras, pero solo entregas una toma.
+**Cómo entregarla:** presiona **Siguiente** para abrir la práctica oral. Ahí verás esta consigna; graba con la cámara del campus o sube tu video y presiona **Entregar grabación**. Puedes ensayar las veces que quieras, pero solo entregas una toma.
 
 **Cómo se revisa:** el Coach Interactivo puede darte un reporte al instante. Tu instructora o instructor revisa tu entrega con la rúbrica del curso y te envía un informe de evaluación, que también sirve de base para la sesión en vivo. Entregar la práctica de cada clase es requisito para tu diploma.

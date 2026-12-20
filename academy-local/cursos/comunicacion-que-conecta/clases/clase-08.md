@@ -114,7 +114,7 @@ Total aproximado: 35 minutos.
    límite me van a dejar de querer”). Busca evidencia a favor y en contra. Escribe una creencia
    alternativa realista, no un eslogan positivo: “Algunas personas pueden molestarse al principio;
    las relaciones sanas aguantan un límite dicho con respeto”.
-5. **Grabación (5 min).** Grábate respondiendo a una provocación que alguien te lee en voz alta (o **Esta grabación es tu entrega de la clase.**
+5. **Grabación (5 min).** Grábate respondiendo a una provocación que alguien te lee en voz alta (o **Este ejercicio es tu entrega: ensáyalo aquí y entrégalo al final de la clase, en «Tu entrega».**
    que tú grabas antes): primero pausa y exhalación, después la frase puente y tu respuesta. Sube el
    video al **Coach Interactivo** y observa si tu ritmo y tu tono reflejan calma o prisa.
 
@@ -198,6 +198,6 @@ tu bitácora lo que aprendiste.
 
 **En esta clase se observa especialmente:** que tu ritmo y tu tono reflejen calma y no prisa.
 
-**Cómo entregarla:** cuando termines el paso 5 del entrenamiento, presiona **Ir a la práctica oral**. Ahí verás esta consigna; graba con la cámara del campus o sube tu video y presiona **Entregar grabación**. Puedes ensayar las veces que quieras, pero solo entregas una toma.
+**Cómo entregarla:** presiona **Siguiente** para abrir la práctica oral. Ahí verás esta consigna; graba con la cámara del campus o sube tu video y presiona **Entregar grabación**. Puedes ensayar las veces que quieras, pero solo entregas una toma.
 
 **Cómo se revisa:** el Coach Interactivo puede darte un reporte al instante. Tu instructora o instructor revisa tu entrega con la rúbrica del curso y te envía un informe de evaluación, que también sirve de base para la sesión en vivo. Entregar la práctica de cada clase es requisito para tu diploma.

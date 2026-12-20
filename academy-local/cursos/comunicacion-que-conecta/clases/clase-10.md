@@ -110,7 +110,7 @@ Total aproximado: 35 minutos.
 4. **Una vulnerabilidad pertinente (5 min).** Escribe un “no lo sé”, “me equivoqué” o “esto me
    importa” que podrías decir esta semana en un contexto adecuado. Revisa: ¿es pertinente?, ¿es para
    esta persona?, ¿tiene propósito?
-5. **Grabación (8 min).** Graba dos minutos contando un error que cometiste al comunicarte y lo que **Esta grabación es tu entrega de la clase.**
+5. **Grabación (8 min).** Graba dos minutos contando un error que cometiste al comunicarte y lo que **Este ejercicio es tu entrega: ensáyalo aquí y entrégalo al final de la clase, en «Tu entrega».**
    aprendiste, con tono sereno y sin justificarte. Sube el video al **Coach Interactivo** para revisar
    si tu voz y tu ritmo transmiten seguridad o disculpa.
 
@@ -196,6 +196,6 @@ escalón o subes al siguiente.
 
 **En esta clase se observa especialmente:** seguridad y vulnerabilidad pertinente, sin disculpas excesivas.
 
-**Cómo entregarla:** cuando termines el paso 5 del entrenamiento, presiona **Ir a la práctica oral**. Ahí verás esta consigna; graba con la cámara del campus o sube tu video y presiona **Entregar grabación**. Puedes ensayar las veces que quieras, pero solo entregas una toma.
+**Cómo entregarla:** presiona **Siguiente** para abrir la práctica oral. Ahí verás esta consigna; graba con la cámara del campus o sube tu video y presiona **Entregar grabación**. Puedes ensayar las veces que quieras, pero solo entregas una toma.
 
 **Cómo se revisa:** el Coach Interactivo puede darte un reporte al instante. Tu instructora o instructor revisa tu entrega con la rúbrica del curso y te envía un informe de evaluación, que también sirve de base para la sesión en vivo. Entregar la práctica de cada clase es requisito para tu diploma.

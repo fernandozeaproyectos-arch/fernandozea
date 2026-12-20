@@ -78,7 +78,7 @@ Mientras lo ves, observa:
 
 4. **Tu frase comodín (5 min).** Escribe una o dos frases significativas, propias y verdaderas, que puedas usar cuando sean pertinentes.
 
-5. **Graba tu mejor versión (45 s).** En el Estudio de Práctica, categoría de criterio, graba la versión que mejor se adapta a tu personalidad. **Esta grabación es tu entrega de la clase.**
+5. **Graba tu mejor versión (45 s).** En el Estudio de Práctica, categoría de criterio, graba la versión que mejor se adapta a tu personalidad. **Este ejercicio es tu entrega: ensáyalo aquí y entrégalo al final de la clase, en «Tu entrega».**
 
 6. **Coach Interactivo.** Revisa si tu respuesta llega al punto en los primeros segundos.
 
@@ -158,6 +158,6 @@ Sesión para la **mentoría en vivo** (Zoom 60 min o presencial 75 min). Si estu
 
 **En esta clase se observa especialmente:** responder primero y sostener tu idea con un recurso de impacto.
 
-**Cómo entregarla:** cuando termines el paso 5 del entrenamiento, presiona **Ir a la práctica oral**. Ahí verás esta consigna; graba con la cámara del campus o sube tu video y presiona **Entregar grabación**. Puedes ensayar las veces que quieras, pero solo entregas una toma.
+**Cómo entregarla:** presiona **Siguiente** para abrir la práctica oral. Ahí verás esta consigna; graba con la cámara del campus o sube tu video y presiona **Entregar grabación**. Puedes ensayar las veces que quieras, pero solo entregas una toma.
 
 **Cómo se revisa:** el Coach Interactivo puede darte un reporte al instante. Tu instructora o instructor revisa tu entrega con la rúbrica del curso y te envía un informe de evaluación, que también sirve de base para la sesión en vivo. Entregar la práctica de cada clase es requisito para tu diploma.

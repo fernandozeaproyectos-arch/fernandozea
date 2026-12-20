@@ -79,7 +79,7 @@ Mientras lo ves, observa:
 
 6. **Revisa tu propio mensaje (5 min).** Toma el argumento de tu objetivo de persuasión. ¿Usas alguna palabra cargada, algún falso dilema o alguna generalización? Corrígelo.
 
-7. **Graba tu análisis (90 s).** Explica qué intenta provocar el mensaje y cómo lo detectaste. Usa el Coach Interactivo para revisar si tu explicación es clara y ordenada. **Esta grabación es tu entrega de la clase.**
+7. **Graba tu análisis (90 s).** Explica qué intenta provocar el mensaje y cómo lo detectaste. Usa el Coach Interactivo para revisar si tu explicación es clara y ordenada. **Este ejercicio es tu entrega: ensáyalo aquí y entrégalo al final de la clase, en «Tu entrega».**
 
 ## Mi práctica
 
@@ -156,6 +156,6 @@ R: b · Una falacia invalida el razonamiento, no necesariamente la conclusión. 
 
 **En esta clase se observa especialmente:** un análisis claro, ordenado y sin descalificar.
 
-**Cómo entregarla:** cuando termines el paso 7 del entrenamiento, presiona **Ir a la práctica oral**. Ahí verás esta consigna; graba con la cámara del campus o sube tu video y presiona **Entregar grabación**. Puedes ensayar las veces que quieras, pero solo entregas una toma.
+**Cómo entregarla:** presiona **Siguiente** para abrir la práctica oral. Ahí verás esta consigna; graba con la cámara del campus o sube tu video y presiona **Entregar grabación**. Puedes ensayar las veces que quieras, pero solo entregas una toma.
 
 **Cómo se revisa:** el Coach Interactivo puede darte un reporte al instante. Tu instructora o instructor revisa tu entrega con la rúbrica del curso y te envía un informe de evaluación, que también sirve de base para la sesión en vivo. Entregar la práctica de cada clase es requisito para tu diploma.

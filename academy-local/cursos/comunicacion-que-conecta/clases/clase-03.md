@@ -76,7 +76,7 @@ Mientras lo ves, observa:
 
 3. **Escalera de inferencias (10 min).** Elige una situación real reciente que te haya molestado. Escribe cada peldaño: ¿qué vio exactamente una cámara? ¿Qué datos elegiste? ¿Qué significado agregaste? ¿Qué supusiste? ¿Qué concluiste? ¿Qué hiciste? Marca el primer peldaño donde dejaste de describir y empezaste a interpretar.
 
-4. **Baja la escalera en voz alta (2 min con cronómetro, grabado).** Graba cómo le dirías esa situación a la persona usando dato, interpretación y pregunta. Analízalo con el Coach Interactivo y revisa si tu tono suena a pregunta genuina o a acusación disfrazada. **Esta grabación es tu entrega de la clase.**
+4. **Baja la escalera en voz alta (2 min con cronómetro, grabado).** Graba cómo le dirías esa situación a la persona usando dato, interpretación y pregunta. Analízalo con el Coach Interactivo y revisa si tu tono suena a pregunta genuina o a acusación disfrazada. **Este ejercicio es tu entrega: ensáyalo aquí y entrégalo al final de la clase, en «Tu entrega».**
 
 5. **Prueba de comprobación (durante la semana).** En tres conversaciones reales, después de pedir algo, pide a la otra persona que resuma lo que entendió. Anota cuántas veces el resumen coincidió con lo que tenías en mente.
 
@@ -150,6 +150,6 @@ Esta es una **sesión de mentoría** (Zoom 60 min o presencial en Guadalajara 75
 
 **En esta clase se observa especialmente:** separar dato e interpretación y preguntar sin acusar.
 
-**Cómo entregarla:** cuando termines el paso 4 del entrenamiento, presiona **Ir a la práctica oral**. Ahí verás esta consigna; graba con la cámara del campus o sube tu video y presiona **Entregar grabación**. Puedes ensayar las veces que quieras, pero solo entregas una toma.
+**Cómo entregarla:** presiona **Siguiente** para abrir la práctica oral. Ahí verás esta consigna; graba con la cámara del campus o sube tu video y presiona **Entregar grabación**. Puedes ensayar las veces que quieras, pero solo entregas una toma.
 
 **Cómo se revisa:** el Coach Interactivo puede darte un reporte al instante. Tu instructora o instructor revisa tu entrega con la rúbrica del curso y te envía un informe de evaluación, que también sirve de base para la sesión en vivo. Entregar la práctica de cada clase es requisito para tu diploma.
