@@ -32,6 +32,10 @@ import {
   Film,
   X,
   Menu,
+  ClipboardList,
+  Compass,
+  GraduationCap,
+  FolderOpen,
   Volume2,
   LoaderCircle,
   Square,
@@ -66,6 +70,37 @@ function eyebrow(unit: Course["units"][number], group: string) {
   if (unit.kind === "annex") return annex ? `Anexo ${annex[1].toUpperCase()}` : "Anexo";
   return group;
 }
+
+/** Each part of the index has its own color and icon so the sections read apart at a glance. */
+const sectionStyles: Record<
+  string,
+  { icon: typeof BookOpen; text: string; border: string; header: string }
+> = {
+  "Introducción y fichas": {
+    icon: ClipboardList,
+    text: "text-sky-300",
+    border: "border-sky-400/25",
+    header: "bg-sky-400/10",
+  },
+  "Preparación para el curso": {
+    icon: Compass,
+    text: "text-violet-300",
+    border: "border-violet-400/25",
+    header: "bg-violet-400/10",
+  },
+  Clases: {
+    icon: GraduationCap,
+    text: "text-amber-300",
+    border: "border-amber-300/25",
+    header: "bg-amber-300/10",
+  },
+  Anexos: {
+    icon: FolderOpen,
+    text: "text-emerald-300",
+    border: "border-emerald-400/25",
+    header: "bg-emerald-400/10",
+  },
+};
 
 function sectionGroup(unit: Course["units"][number]) {
   if (unit.kind === "session") return "Clases";
@@ -516,6 +551,15 @@ export function CourseReader({
     } as const;
   });
   const doneCount = progress.filter(({ status }) => status === "done").length;
+  const indexSections = course.units.reduce<{ name: string; indexes: number[] }[]>(
+    (sections, _unit, index) => {
+      const last = sections[sections.length - 1];
+      if (last?.name === groups[index]) last.indexes.push(index);
+      else sections.push({ name: groups[index], indexes: [index] });
+      return sections;
+    },
+    [],
+  );
   const percent = Math.round((doneCount / Math.max(1, course.units.length)) * 100);
   const [toast, setToast] = useState<{ title: string; body: string } | null>(null);
   const toastTimer = useRef<ReturnType<typeof setTimeout>>(undefined);
@@ -589,79 +633,108 @@ export function CourseReader({
             prácticas entregadas
           </p>
         </div>
-        <ul className="space-y-0.5">
-          {course.units.map((item, index) => {
-            const state = progress[index];
-            const current = selected === index;
-            const Icon =
-              state.status === "done"
-                ? CheckCircle2
-                : state.status === "progress"
-                  ? CircleDot
-                  : Circle;
+        <div className="space-y-3">
+          {indexSections.map((section) => {
+            const style = sectionStyles[section.name] ?? sectionStyles.Clases;
+            const done = section.indexes.filter(
+              (index) => progress[index].status === "done",
+            ).length;
+            const SectionIcon = style.icon;
             return (
-              <li key={item.id}>
-                {groups[index - 1] !== groups[index] && (
-                  <p className="px-2 pb-1 pt-4 text-[11px] font-semibold uppercase tracking-[0.08em] text-muted-foreground">
-                    {groups[index]}
-                  </p>
-                )}
-                <button
-                  type="button"
-                  aria-current={current ? "step" : undefined}
-                  disabled={practiceInProgress}
-                  onClick={() => selectFromIndex(index)}
-                  className={`flex w-full items-start gap-2 rounded-md border-l-2 px-2 py-1.5 text-left text-[13px] font-normal leading-snug transition-colors disabled:opacity-60 ${
-                    current
-                      ? "border-sky-300 bg-accent text-foreground"
-                      : "border-transparent text-muted-foreground hover:bg-accent/60 hover:text-foreground"
-                  }`}
+              <section
+                key={section.name}
+                aria-label={section.name}
+                className={`overflow-hidden rounded-xl border bg-background/40 ${style.border}`}
+              >
+                <div
+                  className={`flex items-center gap-2 border-b px-2.5 py-2 ${style.border} ${style.header}`}
                 >
-                  <Icon
-                    aria-hidden="true"
-                    className={`mt-0.5 size-3.5 shrink-0 ${
-                      state.status === "done"
-                        ? "text-emerald-400"
-                        : state.status === "progress"
-                          ? "text-amber-300"
-                          : "text-muted-foreground/60"
-                    }`}
-                  />
-                  <span className="min-w-0 flex-1">{indexLabel(item)}</span>
-                  {(state.total > 0 || state.practice !== null) && (
-                    <span className="shrink-0 pt-px text-[11px] tabular-nums text-muted-foreground">
-                      {state.total > 0 && `${state.answered}/${state.total}`}
-                      {state.practice && <span className="sr-only">, práctica entregada</span>}
-                      {state.practice !== null && (
-                        <AudioLines
-                          aria-hidden="true"
-                          className={`ml-1 inline size-3 ${state.practice ? "text-emerald-400" : "opacity-40"}`}
-                        />
-                      )}
-                    </span>
-                  )}
-                  <span className="sr-only">
-                    {state.status === "done"
-                      ? ", completa"
-                      : state.status === "progress"
-                        ? ", en curso"
-                        : ", pendiente"}
+                  <SectionIcon aria-hidden="true" className={`size-3.5 shrink-0 ${style.text}`} />
+                  <p
+                    className={`min-w-0 flex-1 text-[11px] font-semibold uppercase tracking-[0.08em] ${style.text}`}
+                  >
+                    {section.name}
+                  </p>
+                  <span className="shrink-0 text-[11px] tabular-nums text-muted-foreground">
+                    {done}/{section.indexes.length}
                   </span>
-                </button>
-                {index === lastSession &&
-                  lockedLessons.map((number) => (
-                    <p
-                      key={number}
-                      className="flex items-center gap-2 px-2 py-1.5 text-[13px] text-muted-foreground/60"
-                    >
-                      <LockKeyhole aria-hidden="true" className="size-3.5 shrink-0" />
-                      {String(number).padStart(2, "0")} · Se habilita más adelante
-                    </p>
-                  ))}
-              </li>
+                </div>
+                <ul className="space-y-0.5 p-1">
+                  {section.indexes.map((index) => {
+                    const item = course.units[index];
+
+                    const state = progress[index];
+                    const current = selected === index;
+                    const Icon =
+                      state.status === "done"
+                        ? CheckCircle2
+                        : state.status === "progress"
+                          ? CircleDot
+                          : Circle;
+                    return (
+                      <li key={item.id}>
+                        <button
+                          type="button"
+                          aria-current={current ? "step" : undefined}
+                          disabled={practiceInProgress}
+                          onClick={() => selectFromIndex(index)}
+                          className={`flex w-full items-start gap-2 rounded-md border-l-2 px-2 py-1.5 text-left text-[13px] font-normal leading-snug transition-colors disabled:opacity-60 ${
+                            current
+                              ? "border-sky-300 bg-accent text-foreground"
+                              : "border-transparent text-muted-foreground hover:bg-accent/60 hover:text-foreground"
+                          }`}
+                        >
+                          <Icon
+                            aria-hidden="true"
+                            className={`mt-0.5 size-3.5 shrink-0 ${
+                              state.status === "done"
+                                ? "text-emerald-400"
+                                : state.status === "progress"
+                                  ? "text-amber-300"
+                                  : "text-muted-foreground/60"
+                            }`}
+                          />
+                          <span className="min-w-0 flex-1">{indexLabel(item)}</span>
+                          {(state.total > 0 || state.practice !== null) && (
+                            <span className="shrink-0 pt-px text-[11px] tabular-nums text-muted-foreground">
+                              {state.total > 0 && `${state.answered}/${state.total}`}
+                              {state.practice && (
+                                <span className="sr-only">, práctica entregada</span>
+                              )}
+                              {state.practice !== null && (
+                                <AudioLines
+                                  aria-hidden="true"
+                                  className={`ml-1 inline size-3 ${state.practice ? "text-emerald-400" : "opacity-40"}`}
+                                />
+                              )}
+                            </span>
+                          )}
+                          <span className="sr-only">
+                            {state.status === "done"
+                              ? ", completa"
+                              : state.status === "progress"
+                                ? ", en curso"
+                                : ", pendiente"}
+                          </span>
+                        </button>
+                        {index === lastSession &&
+                          lockedLessons.map((number) => (
+                            <p
+                              key={number}
+                              className="flex items-center gap-2 px-2 py-1.5 text-[13px] text-muted-foreground/60"
+                            >
+                              <LockKeyhole aria-hidden="true" className="size-3.5 shrink-0" />
+                              {String(number).padStart(2, "0")} · Se habilita más adelante
+                            </p>
+                          ))}
+                      </li>
+                    );
+                  })}
+                </ul>
+              </section>
             );
           })}
-        </ul>
+        </div>
       </>
     );
   }
