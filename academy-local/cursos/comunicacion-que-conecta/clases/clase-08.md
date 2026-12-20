@@ -122,6 +122,14 @@ Total aproximado: 35 minutos.
 ? ¿Cuál es la creencia que más te limita al comunicarte y cómo la reescribiste?
 ? ¿En cuál de los cuatro momentos de regulación te conviene intervenir más a menudo y por qué?
 
+## Lo que te llevas de esta clase
+
+- **Las emociones se regulan, no se apagan.** Puedes influir en cuándo aparecen, cuánto duran y cómo las expresas.
+- **Nombrar con precisión ayuda a regular.** No es lo mismo enojo que frustración, ni miedo que preocupación.
+- **Una pausa cambia la respuesta.** Respirar y reinterpretar antes de hablar evita decir lo que luego lamentas.
+- **Lo que practicaste:** tu vocabulario emocional, la respiración de regulación y la reescritura de una creencia que te limita.
+- **En la siguiente clase:** prepararás una conversación difícil y aprenderás a dar retroalimentación.
+
 ## Comprueba lo aprendido
 
 P: Antes de pedir un aumento sientes el corazón acelerado. ¿Qué te conviene decirte según la evidencia?

@@ -82,6 +82,14 @@ Mientras lo ves, observa:
 ? Si tu público supiera exactamente qué principios usaste, ¿seguiría confiando en ti?
 ? ¿Qué pregunta te harás la próxima vez que sientas prisa para decidir?
 
+## Lo que te llevas de esta clase
+
+- **La mente usa atajos.** Reciprocidad, autoridad, prueba social y los demás principios influyen sobre todo cuando hay prisa.
+- **El anclaje y el miedo a perder también influyen.** El primer número que escuchamos y el marco de pérdida cambian decisiones.
+- **La línea ética es la transparencia.** Usa la prueba de la luz: si no necesitas ocultar cómo influyes, es honesto.
+- **Lo que practicaste:** auditar mensajes reales, aplicar la prueba de la luz y rediseñar uno de tus mensajes.
+- **En la siguiente clase:** usarás estructuras que mueven a la acción.
+
 ## Comprueba lo aprendido
 
 P: Tu curso tiene cupo ilimitado, pero un colega te sugiere poner “últimos 5 lugares” para acelerar las inscripciones. ¿Qué haces?

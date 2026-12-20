@@ -109,6 +109,14 @@ Total aproximado: 40 minutos, más la consulta a tres personas durante la semana
 ? ¿Qué fortaleza de tu FODA te permite aprovechar mejor una oportunidad actual?
 ? Escribe tu presentación de 30 segundos.
 
+## Lo que te llevas de esta clase
+
+- **Tu reputación es la suma de tus conversaciones.** Es lo que la gente espera de ti antes de que hables.
+- **La marca personal es coherencia.** Lo que dices, lo que haces y lo que muestras tienen que coincidir.
+- **Te juzgan por calidez y competencia.** Presentarte bien es mostrar las dos.
+- **Lo que practicaste:** comparar tus tres palabras con las de otras personas, tu FODA personal, tu auditoría digital y tus presentaciones.
+- **En la siguiente clase:** cerrarás el curso con la conversación que transforma.
+
 ## Comprueba lo aprendido
 
 P: Tu perfil profesional dice que eres “empático y colaborativo”, pero en los grupos de trabajo respondes con mensajes secos y tardíos. ¿Qué pasa con tu reputación?

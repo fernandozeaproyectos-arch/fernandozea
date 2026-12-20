@@ -118,6 +118,14 @@ Cronómetro a la mano. Total aproximado: 35 minutos.
 ? Escribe tu mensaje completo de hecho, emoción, necesidad y petición para la situación real que elegiste.
 ? ¿Qué falso sentimiento usas a menudo (“siento que me ignoran”, “siento que me atacan”) y qué emoción real hay detrás?
 
+## Lo que te llevas de esta clase
+
+- **Un juicio provoca defensa.** Describir lo que observaste, en lugar de calificar a la persona, abre la conversación.
+- **Un reproche se transforma en cuatro partes.** Hecho, emoción, necesidad y petición concreta.
+- **Detrás de una crítica hay una necesidad.** Escucharla te permite responder sin contraatacar.
+- **Lo que practicaste:** detectar evaluaciones, transformar seis reproches y aplicarlo a una situación real grabada.
+- **En la siguiente clase:** trabajarás con las emociones que aparecen en una conversación tensa.
+
 ## Comprueba lo aprendido
 
 P: Quieres hablar con un colega que interrumpe en las juntas. ¿Qué frase es una observación?

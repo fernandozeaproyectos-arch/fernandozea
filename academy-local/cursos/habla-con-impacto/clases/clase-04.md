@@ -87,6 +87,14 @@ Mientras lo ves, observa:
 ? Escribe tu historia en cuatro líneas: personaje, conflicto, decisión y aprendizaje.
 ? ¿Qué dato verificable acompaña tu historia y de qué fuente lo obtuviste?
 
+## Lo que te llevas de esta clase
+
+- **Se convence por tres caminos.** Credibilidad, emoción y lógica: un buen discurso equilibra los tres.
+- **Una historia tiene estructura.** Personaje, conflicto, decisión y aprendizaje; sin conflicto no hay historia.
+- **Historia y dato se refuerzan.** La historia conecta y el dato con fuente sostiene; juntos convencen más que por separado.
+- **Lo que practicaste:** armaste tu banco de historias y presentaste en 90 segundos una historia unida a un dato verificable.
+- **En la siguiente clase:** aprenderás a abrir con fuerza y a ordenar tus ideas con una estructura clara.
+
 ## Comprueba lo aprendido
 
 P: Tu presentación tiene cifras correctas, pero el público la escucha sin interés. ¿Qué te conviene agregar?

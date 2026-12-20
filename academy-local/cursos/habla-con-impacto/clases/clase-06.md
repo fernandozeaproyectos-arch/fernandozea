@@ -89,6 +89,14 @@ Mientras lo ves, observa:
 ? Compara tu Reto 1 con tu diagnóstico: ¿qué cifra del Coach Interactivo cambió más?
 ? ¿Qué criterio de la rúbrica mejoró desde la clase 1 y cuál sigue siendo tu prioridad?
 
+## Lo que te llevas de esta clase
+
+- **El final pesa tanto como el inicio.** Un cierre que se apaga desperdicia todo lo que construiste.
+- **Hay tres cierres que funcionan.** Resumen memorable, llamada a la acción concreta y regreso al inicio.
+- **Tu avance ya se puede medir.** Comparar el Reto 1 con tu diagnóstico te muestra qué cambió y qué sigue.
+- **Lo que practicaste:** tres tipos de cierre y el Reto 1 “Preséntate con impacto”, grabado y evaluado con la rúbrica.
+- **En la siguiente clase:** trabajarás la mirada, los gestos y el uso del espacio.
+
 ## Comprueba lo aprendido
 
 P: Terminaste tu presentación y abriste una ronda de preguntas. La última pregunta fue difícil y tu respuesta no quedó del todo clara. ¿Qué haces?

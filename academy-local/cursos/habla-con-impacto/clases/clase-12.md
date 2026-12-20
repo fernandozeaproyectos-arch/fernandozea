@@ -100,6 +100,14 @@ Mientras lo ves, observa:
 ? Escribe tu intención de implementación para tu práctica semanal: “Si es ___, entonces haré ___ en ___”.
 ? Nombra tres oportunidades reales para hablar en público en los próximos seis meses.
 
+## Lo que te llevas de esta clase
+
+- **Todo se integra en un discurso.** Apertura, mensaje, estructura, historia, dato, objeción, cierre, voz y cuerpo trabajan juntos.
+- **Tu progreso es visible.** Comparar tu proyecto final con tu diagnóstico de la clase 1 muestra lo que ya entrenaste.
+- **La oratoria se mantiene con práctica.** Un plan concreto, con fechas y metas, sostiene lo que lograste.
+- **Lo que practicaste:** tu proyecto final de cinco minutos, la comparación con tu diagnóstico y tu plan de doce meses.
+- **Lo que sigue:** el Club de Oratoria es el espacio para seguir practicando cada mes con retroalimentación.
+
 ## Comprueba lo aprendido
 
 P: ¿Qué forma de práctica produce un aprendizaje más duradero según la investigación sobre la práctica espaciada?

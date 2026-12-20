@@ -98,6 +98,14 @@ Saca el promedio de cada grupo: 1 a 3 (pasivo), 4 a 6 (agresivo), 7 y 8 (pasivo-
 
 ? En la rúbrica de tu reto, ¿qué criterio salió más bajo y qué harás diferente en la siguiente versión?
 
+## Lo que te llevas de esta clase
+
+- **La asertividad está entre callar e imponerte.** Expresas lo que piensas y necesitas de forma honesta, sin pasar por encima de nadie.
+- **Los estilos son formas de responder, no tipos de personas.** Todos somos pasivos, agresivos o asertivos según la situación.
+- **Pedir, decir que no y discrepar se entrenan.** Con frases propias, firmes y respetuosas.
+- **Lo que practicaste:** tus tres frases asertivas y el reto integrador: la conversación que habías postergado, grabada y evaluada.
+- **En la siguiente clase:** aprenderás a decir lo difícil sin herir.
+
 ## Comprueba lo aprendido
 
 P: Un colega te pide por cuarta vez que hagas su parte del reporte. Ya le dijiste que no y vuelve a insistir con nuevos argumentos. ¿Qué respuesta es asertiva?

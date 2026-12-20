@@ -119,6 +119,14 @@ Total aproximado: 35 minutos.
 ? ¿En qué situación el perfeccionismo te ha dejado fuera de una conversación importante?
 ? ¿Qué vulnerabilidad pertinente podrías mostrar esta semana y con quién?
 
+## Lo que te llevas de esta clase
+
+- **La seguridad llega después de actuar.** Se construye hablando en situaciones cada vez más exigentes, no esperando sentirla.
+- **Tu diálogo interno se puede reescribir.** Un lenguaje firme y compasivo sostiene mejor que la autocrítica.
+- **La vulnerabilidad acerca si es pertinente.** Compartir algo personal funciona cuando corresponde al contexto.
+- **Lo que practicaste:** tu escalera de conversaciones con fecha, la reescritura de tu diálogo interno y una grabación.
+- **En la siguiente clase:** trabajarás tu marca personal y tu reputación.
+
 ## Comprueba lo aprendido
 
 P: Te da pánico hablar en público y decides empezar por dar la conferencia principal del congreso de tu empresa. ¿Qué opinas?

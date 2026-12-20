@@ -43,6 +43,10 @@ Cada clase lleva a la persona por las tres etapas.
 ## Entrenamiento
 ## Mi práctica
 ? Pregunta de reflexión (mínimo 3)
+## Lo que te llevas de esta clase
+- **Idea clave en negritas.** Una frase que la explica (3 ideas).
+- **Lo que practicaste:** los ejercicios y grabaciones de la clase.
+- **En la siguiente clase:** un adelanto (en la clase 12, **Lo que sigue:**).
 ## Comprueba lo aprendido
 P: Pregunta
 a) …

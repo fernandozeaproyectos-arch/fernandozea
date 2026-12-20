@@ -70,6 +70,14 @@ Mientras lo ves, observa:
 
 ? ¿Qué vas a responder la próxima vez que alguien cite el 7-38-55 como una regla general?
 
+## Lo que te llevas de esta clase
+
+- **La clave es la congruencia.** Cuando palabras, tono y cuerpo no coinciden, la otra persona suele creerle a la forma.
+- **El 7-38-55 es un mito mal citado.** Mehrabian estudió sentimientos expresados con palabras sueltas, no toda la comunicación.
+- **Distancia, mirada y postura dependen del contexto.** Lo adecuado cambia según la relación, la situación y la cultura.
+- **Lo que practicaste:** decir una misma frase con cuatro intenciones y comprobar si otra persona las reconoce.
+- **En la siguiente clase:** aprenderás a escuchar para comprender, no para responder.
+
 ## Comprueba lo aprendido
 
 P: En una capacitación, el instructor afirma que “solo el 7 % de lo que dices importa; lo demás es cuerpo y tono”. ¿Qué es lo más correcto?

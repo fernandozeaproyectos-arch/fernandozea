@@ -86,6 +86,14 @@ Mientras lo ves, observa:
 ? ¿Cuándo has aceptado un mensaje porque confirmaba lo que ya pensabas, sin revisar sus razones?
 ? ¿Qué pregunta harás la próxima vez que alguien te ponga frente a un “o esto o aquello”?
 
+## Lo que te llevas de esta clase
+
+- **Cuestionar es pensar con libertad.** Revisas los mensajes ajenos y los tuyos con la misma lupa.
+- **Las falacias parecen razonamientos válidos.** Atacar a la persona, el hombre de paja o el falso dilema se reconocen con práctica.
+- **Las palabras también encuadran.** Un mismo hecho puede presentarse para provocar reacciones distintas.
+- **Lo que practicaste:** analizar un mensaje real, detectar sus falacias y su encuadre, y reescribirlo de forma neutral.
+- **En la siguiente clase:** usarás historias para convencer.
+
 ## Comprueba lo aprendido
 
 P: En una junta, alguien responde a tu propuesta: “Claro, como tú no tienes hijos, no entiendes lo que es trabajar con horarios fijos”. ¿Qué tipo de falacia es y cómo respondes?

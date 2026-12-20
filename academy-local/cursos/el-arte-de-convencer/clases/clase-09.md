@@ -89,6 +89,14 @@ Mientras lo ves, observa:
 ? ¿Qué objeción temes más y qué evidencia necesitas conseguir para responderla?
 ? ¿Tu acción final es algo que la audiencia puede hacer esta semana?
 
+## Lo que te llevas de esta clase
+
+- **Claro no es lo mismo que convincente.** Para que la gente actúe, la estructura debe llevarla a decidir.
+- **La secuencia de Monroe mueve a la acción.** Atención, necesidad, solución, visualización y acción.
+- **Las objeciones se responden sin defensa.** Un método de cuatro pasos te ayuda a escuchar, reconocer y responder.
+- **Lo que practicaste:** tu propuesta de tres minutos con Monroe, un simulacro de objeciones y la estructura PREP.
+- **En la siguiente clase:** harás que tus ideas se recuerden.
+
 ## Comprueba lo aprendido
 
 P: Tienes 3 minutos frente a un comité que no conoce el problema que quieres resolver. Empiezas a explicar tu solución desde el primer minuto. ¿Qué es lo más probable?

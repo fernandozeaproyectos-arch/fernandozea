@@ -88,6 +88,14 @@ Mientras lo ves, observa:
 
 ? Cuando pediste a alguien que resumiera lo que entendió, ¿qué diferencia encontraste con lo que tú querías decir?
 
+## Lo que te llevas de esta clase
+
+- **Los malentendidos nacen de hábitos normales.** Ambigüedad, abstracción y suposiciones confunden aunque nadie lo quiera.
+- **Separa lo que viste de lo que concluiste.** Bajar la escalera de inferencias evita discutir por interpretaciones.
+- **Una petición clara dice quién, qué y para cuándo.** Y se comprueba pidiendo a la otra persona que la resuma.
+- **Lo que practicaste:** cazar mensajes vagos, reescribirlos con precisión y bajar la escalera de inferencias en voz alta.
+- **En la siguiente clase:** descubrirás lo que comunica tu cuerpo, sin mitos.
+
 ## Comprueba lo aprendido
 
 P: Un compañero llega tarde a dos juntas seguidas y piensas: “No le importa este proyecto”. ¿Qué conviene hacer antes de hablar con él?

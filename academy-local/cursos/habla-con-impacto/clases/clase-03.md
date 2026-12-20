@@ -84,6 +84,14 @@ Mientras lo ves, observa:
 ? ¿Qué dato verificaste, en qué fuentes y qué descubriste al hacerlo?
 ? ¿En qué tema dominas tanto la información que podrías estar explicándolo peor de lo que crees?
 
+## Lo que te llevas de esta clase
+
+- **Tema no es mensaje.** El mensaje dice qué quieres que tu audiencia piense, sienta o haga, y cabe en una frase.
+- **Separa hechos, opiniones e inferencias.** Distinguirlos te protege de afirmar lo que solo supones.
+- **Un dato se verifica antes de usarlo.** Busca al menos dos fuentes independientes y cita autor y año.
+- **Lo que practicaste:** escribiste tu mensaje central, lo dijiste en 30 segundos, clasificaste afirmaciones y verificaste un dato.
+- **En la siguiente clase:** unirás emoción, razón e historias para que tu mensaje se recuerde.
+
 ## Comprueba lo aprendido
 
 P: “Las ventas bajaron porque subimos el precio”. ¿Qué tipo de afirmación es?

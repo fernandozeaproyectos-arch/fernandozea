@@ -94,6 +94,14 @@ Mientras lo ves, observa:
 ? Compara tus palabras por minuto con tu diagnóstico: ¿estás dentro del rango de 110 a 170?
 ? ¿Dónde hiciste tus tres pausas intencionales en el Reto 2 y cómo se sintió?
 
+## Lo que te llevas de esta clase
+
+- **Tu voz tiene cuatro controles.** Volumen, ritmo, énfasis y entonación se ajustan según el espacio y cada idea.
+- **La pausa es tu mejor recurso.** Sustituir una muletilla por un silencio breve te hace sonar más seguro y más claro.
+- **El ritmo se mide.** Entre 110 y 170 palabras por minuto es una referencia útil para presentar.
+- **Lo que practicaste:** calentamiento vocal, lectura con marcas y el Reto 2 “Lo que me importa”, medido con el Coach Interactivo.
+- **En la siguiente clase:** aprenderás a construir credibilidad y a persuadir paso a paso.
+
 ## Comprueba lo aprendido
 
 P: El Coach Interactivo te indica que hablaste a 190 palabras por minuto. ¿Qué te conviene practicar?

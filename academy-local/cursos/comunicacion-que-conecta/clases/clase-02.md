@@ -82,6 +82,14 @@ Mientras lo ves, observa:
 
 ? ¿Cuál será tu regla personal para elegir canal y cómo sabrás si la cumpliste?
 
+## Lo que te llevas de esta clase
+
+- **Comunicar es lograr un efecto.** No basta con decir algo: tiene que llegar y producir lo que buscabas.
+- **El ruido está en todas partes.** Canal, contexto, emociones y suposiciones interfieren entre lo que dices y lo que se entiende.
+- **Cada mensaje tiene su canal.** Hay cosas que se escriben, otras que se llaman y otras que solo se dicen en persona.
+- **Lo que practicaste:** una auditoría de tus conversaciones de una semana, la reescritura de un mensaje y una regla personal de canal.
+- **En la siguiente clase:** aprenderás a ser claro y a comprobar que te entendieron.
+
 ## Comprueba lo aprendido
 
 P: Tienes que decirle a un cliente que su pedido llegará con una semana de retraso y sabes que está molesto por un problema anterior. ¿Qué canal conviene más?

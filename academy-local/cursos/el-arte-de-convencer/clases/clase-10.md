@@ -88,6 +88,14 @@ Mientras lo ves, observa:
 ? ¿Tu frase que se recuerda dice algo verdadero o solo algo bonito?
 ? ¿En qué antítesis tuya podrían quedar fuera opciones intermedias que tu público merece conocer?
 
+## Lo que te llevas de esta clase
+
+- **El público olvida casi todo.** Tu trabajo es decidir qué se lleva.
+- **Las figuras retóricas son recipientes.** Anáfora, antítesis y las demás ayudan a recordar una idea verdadera.
+- **Lo concreto convence más que lo abstracto.** Una imagen clara y un “porque” explícito hacen tu razón visible.
+- **Lo que practicaste:** reescribir con figuras, limpiar hábitos que restan credibilidad y crear tu frase que se recuerda.
+- **En la siguiente clase:** llevarás la persuasión a reuniones, debates y conversaciones del día a día.
+
 ## Comprueba lo aprendido
 
 P: Pides a tu equipo quedarse dos horas extra el viernes y das como razón: “porque necesitamos quedarnos”. Nadie acepta. ¿Qué explica la evidencia?

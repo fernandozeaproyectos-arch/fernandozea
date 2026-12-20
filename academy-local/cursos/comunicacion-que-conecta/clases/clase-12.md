@@ -117,6 +117,14 @@ Total aproximado: 60 minutos, en uno o dos días.
 ? ¿Cuáles son tus tres hábitos semanales, con día y situación concreta?
 ? ¿Qué conversación real tendrás en los próximos 30 días aplicando lo que practicaste hoy?
 
+## Lo que te llevas de esta clase
+
+- **Todas las herramientas se integran.** Claridad, escucha, firmeza, lenguaje sin juicio y regulación funcionan juntas en una conversación real.
+- **Tu avance tiene evidencia.** Comparar tu mapa final y tu diagnóstico de la clase 1 muestra lo que cambió.
+- **La práctica semanal sostiene lo que lograste.** Un plan concreto convierte lo aprendido en hábito.
+- **Lo que practicaste:** la simulación de una conversación difícil, tu mensaje de tres minutos y tu plan de práctica.
+- **Lo que sigue:** el Club de Oratoria es el espacio para seguir practicando cada mes con retroalimentación.
+
 ## Comprueba lo aprendido
 
 P: En tu simulación final, la otra persona sube el tono y te acusa de exagerar. ¿Qué respuesta integra mejor el curso?

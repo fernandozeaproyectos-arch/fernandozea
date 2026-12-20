@@ -95,6 +95,14 @@ Mientras lo ves, observa:
 ? Al recortar tu historia a 30 segundos, ¿qué detalle te costó más quitar y la historia lo necesitaba de verdad?
 ? ¿Qué mensaje importante de tu trabajo todavía no tiene una historia que lo pruebe?
 
+## Lo que te llevas de esta clase
+
+- **Las historias no faltan; falta un sistema.** Un banco de historias te da material cuando lo necesitas.
+- **Cada historia se indexa por lo que demuestra.** Así encuentras la adecuada para cada mensaje.
+- **Una historia, tres duraciones.** Saber contarla en 30 segundos, 2 minutos y 5 minutos te prepara para cualquier situación.
+- **Lo que practicaste:** tu inventario de historias, tu índice por mensaje y una historia contada en tres duraciones y en video vertical.
+- **En la siguiente clase:** conocerás la psicología de la influencia y dónde está su límite ético.
+
 ## Comprueba lo aprendido
 
 P: Tienes 40 historias anotadas por fecha y mañana debes hablar sobre la importancia de escuchar a los clientes. ¿Qué cambio te habría ahorrado más tiempo?

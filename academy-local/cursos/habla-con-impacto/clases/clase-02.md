@@ -80,6 +80,14 @@ Mientras lo ves, observa:
 ? ¿Cuál es el primer escalón de tu escalera de exposición y cuándo lo vas a practicar?
 ? Según tu ficha, ¿qué es lo que más le importa a tu audiencia y cómo cambia eso tu mensaje?
 
+## Lo que te llevas de esta clase
+
+- **Los nervios son energía.** Reinterpretarlos como preparación (“mi cuerpo se está activando”) te ayuda más que intentar calmarte.
+- **La confianza se construye por escalones.** Exponerte poco a poco a situaciones reales reduce el miedo mejor que evitarlas.
+- **El público no ve todo lo que sientes.** Tendemos a creer que nuestros nervios se notan mucho más de lo que realmente se notan.
+- **Lo que practicaste:** la respiración 4-6, tu escalera de exposición y la ficha de audiencia, y grabaste un mensaje adaptado.
+- **En la siguiente clase:** convertirás un tema en un mensaje claro y aprenderás a verificar lo que dices.
+
 ## Comprueba lo aprendido
 
 P: Minutos antes de presentar sientes el corazón acelerado. Según la investigación, ¿qué te conviene decirte?

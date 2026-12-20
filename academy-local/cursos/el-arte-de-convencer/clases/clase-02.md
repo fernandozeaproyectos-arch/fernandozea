@@ -79,6 +79,14 @@ Mientras lo ves, observa:
 ? ¿Cuál de tus suposiciones sobre la audiencia podría estar equivocada y cómo lo comprobarías?
 ? ¿Qué objeción te incomoda más y por qué crees que te cuesta responderla?
 
+## Lo que te llevas de esta clase
+
+- **Se persuade desde la audiencia.** La pregunta clave es qué gana la otra persona en su vida concreta.
+- **Hay dos rutas para decidir.** Con tiempo e interés se analizan los argumentos; con prisa o poco interés pesan más las señales.
+- **Las objeciones se anticipan.** Preparar una respuesta honesta a las tres más probables te da seguridad.
+- **Lo que practicaste:** el mapa de empatía de tu audiencia real, la ruta que usará y tus tres objeciones principales.
+- **En la siguiente clase:** ordenarás tu mensaje para que se entienda desde la primera frase.
+
 ## Comprueba lo aprendido
 
 P: Vas a proponer a tu equipo un cambio que modificará su horario de trabajo. ¿Qué tipo de mensaje tiene más probabilidad de funcionar?

@@ -78,6 +78,14 @@ Mientras lo ves, observa:
 
 ? ¿Con qué persona te cuesta más validar sin sentir que le estás dando la razón, y qué frase podrías usar?
 
+## Lo que te llevas de esta clase
+
+- **Escuchar es un esfuerzo activo.** Primero entiendes lo que la otra persona quiere decir; después decides qué responder.
+- **Parafrasear comprueba que entendiste.** Si la otra persona confirma tu resumen, la conversación avanza.
+- **Validar no es dar la razón.** Puedes reconocer una emoción sin estar de acuerdo con la conclusión.
+- **Lo que practicaste:** un ejercicio de escucha de tres minutos en pareja, preguntas abiertas y una validación al día.
+- **En la siguiente clase:** aprenderás a ser firme sin dejar de ser respetuoso.
+
 ## Comprueba lo aprendido
 
 P: Un colaborador te dice: “Siento que mis ideas nunca se toman en cuenta en las juntas”. ¿Cuál respuesta muestra escucha activa?

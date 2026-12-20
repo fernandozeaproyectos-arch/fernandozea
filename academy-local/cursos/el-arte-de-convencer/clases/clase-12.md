@@ -94,6 +94,14 @@ Mientras lo ves, observa:
 ? ¿En cuál de los tres registros te sentiste más tú y en cuál tuviste que salir de tu zona cómoda?
 ? ¿Qué herramienta del curso usarás esta misma semana en una situación real y con quién?
 
+## Lo que te llevas de esta clase
+
+- **Persuadir es elegir.** Un mismo tema se presenta distinto para inspirar, para enseñar o para proponer.
+- **Tu avance tiene evidencia.** Comparar tu diagnóstico de 90 segundos con tu desempeño final muestra lo que ganaste.
+- **La persuasión se mantiene con práctica.** Un plan personal sostiene lo aprendido después del curso.
+- **Lo que practicaste:** tres grabaciones del mismo tema en tres registros y tu plan para seguir creciendo.
+- **Lo que sigue:** el Club de Oratoria es el espacio para seguir practicando cada mes con retroalimentación.
+
 ## Comprueba lo aprendido
 
 P: Tu propuesta final emociona mucho, pero al terminar la dirección pregunta: “¿Y qué necesitas de nosotros?”. ¿Qué faltó?

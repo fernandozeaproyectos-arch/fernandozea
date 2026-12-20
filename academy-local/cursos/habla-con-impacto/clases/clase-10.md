@@ -102,6 +102,14 @@ Mientras lo ves, observa:
 ? Si usaste un asistente de inteligencia artificial, ¿qué te ayudó y qué dato tuviste que verificar o descartar?
 ? ¿Qué pregunta al azar te costó más y qué estructura te habría ayudado?
 
+## Lo que te llevas de esta clase
+
+- **Escribe para pensar, ensaya para hablar.** El guion ordena tus ideas; el mapa de palabras clave te libera de leer.
+- **Ensayar es recordar en voz alta.** Practicar de pie, con cronómetro y recuperando de memoria fija mejor que releer.
+- **La IA ayuda a preparar, no habla por ti.** Úsala con criterio, verifica sus datos y conserva tu voz.
+- **Lo que practicaste:** tu mapa de palabras clave, respuestas a temas al azar y el Reto 3 “Convénceme”.
+- **En la siguiente clase:** responderás preguntas difíciles y hablarás frente a cámara.
+
 ## Comprueba lo aprendido
 
 P: Un asistente de inteligencia artificial te da una estadística perfecta para tu discurso, pero sin fuente. ¿Qué haces?

@@ -95,6 +95,14 @@ Guarda la grabación y tus calificaciones: son tu punto de comparación para la 
 ? Recuerda una ocasión en la que alguien intentó convencerte. ¿Habría pasado la prueba de la luz? ¿Por qué?
 ? ¿Cuál fue tu calificación más baja en la rúbrica y qué te gustaría que cambiara al terminar el curso?
 
+## Lo que te llevas de esta clase
+
+- **Todos persuadimos todos los días.** La pregunta no es si convences, sino cómo lo haces.
+- **Persuadir no es manipular.** La prueba de la luz: si te sentirías en paz con que tu audiencia supiera exactamente lo que hiciste y por qué, estás persuadiendo.
+- **Se convence por tres caminos.** Credibilidad, emoción y lógica, en equilibrio.
+- **Lo que practicaste:** grabaste un diagnóstico de 90 segundos sin guion y lo calificaste con la rúbrica de persuasión.
+- **En la siguiente clase:** conocerás a fondo a la persona o al grupo que quieres convencer.
+
 ## Comprueba lo aprendido
 
 P: Un vendedor te dice que “solo quedan dos lugares” para un taller, aunque sabe que hay veinte disponibles. ¿Cómo se clasifica según la prueba de la luz?

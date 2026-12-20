@@ -91,6 +91,14 @@ Mientras lo ves, observa:
 ? Escribe la estructura de tu presentación: propósito y tres ideas principales.
 ? ¿Cómo empiezas normalmente tus presentaciones y qué vas a cambiar?
 
+## Lo que te llevas de esta clase
+
+- **Los primeros 30 segundos deciden la atención.** Abre con una frase, una historia, un dato, una analogía o una pregunta.
+- **La estructura depende del propósito.** No se ordena igual un discurso para informar, para proponer o para inspirar.
+- **Menos es más.** Tres ideas principales como máximo, unidas con frases puente.
+- **Lo que practicaste:** cinco aperturas distintas, elegiste la mejor y grabaste un discurso de dos minutos con estructura.
+- **En la siguiente clase:** diseñarás cierres memorables y presentarás tu primer reto integrador.
+
 ## Comprueba lo aprendido
 
 P: Vas a proponer un cambio a la dirección de tu empresa. ¿Qué estructura te conviene?

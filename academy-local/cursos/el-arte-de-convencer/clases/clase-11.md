@@ -91,6 +91,14 @@ Mientras lo ves, observa:
 ? ¿Tus reuniones terminan con decisiones, responsables y fechas? ¿Qué elemento falta más seguido?
 ? ¿Qué pregunta hostil temes más y cuál sería tu puente honesto?
 
+## Lo que te llevas de esta clase
+
+- **La influencia diaria ocurre en conversaciones.** El objetivo es avanzar sin romper relaciones.
+- **Debate contra la versión más fuerte.** Exponer bien la postura contraria antes de responder te da credibilidad.
+- **Una reunión útil termina en decisiones.** Propósito, agenda, decisiones, responsables y seguimiento.
+- **Lo que practicaste:** un simulacro de reunión, la versión más fuerte de la postura contraria y el manejo de interrupciones.
+- **En la siguiente clase:** presentarás tu proyecto final en tres registros.
+
 ## Comprueba lo aprendido
 
 P: En una discusión sobre trabajo remoto, tu colega dice que reduce la colaboración. Respondes: “Entonces, según tú, la gente en casa no hace nada”. ¿Qué hiciste?

@@ -120,6 +120,14 @@ Total aproximado: 40 minutos.
 ? Escribe tu retroalimentación de mejora completa con situación, conducta, impacto y petición.
 ? Cuando recibes una crítica, ¿qué te dispara más: que te parezca falsa, quién la dice o lo que dice de ti?
 
+## Lo que te llevas de esta clase
+
+- **Toda conversación difícil son tres conversaciones.** Qué pasó, qué se siente y qué está en juego para cada persona.
+- **La retroalimentación útil es concreta.** Situación, conducta e impacto, y termina con un acuerdo.
+- **Pedir retroalimentación también se entrena.** Escuchar sin defenderte de inmediato te da información valiosa.
+- **Lo que practicaste:** el mapa de tu conversación real, tu guion de apertura y un ensayo grabado.
+- **En la siguiente clase:** construirás una confianza auténtica con práctica real.
+
 ## Comprueba lo aprendido
 
 P: Vas a hablar con tu socio porque sientes que trabajas más que él. ¿Cuál es la mejor apertura?

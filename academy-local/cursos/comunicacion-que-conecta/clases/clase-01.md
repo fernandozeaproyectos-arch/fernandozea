@@ -89,6 +89,14 @@ Mientras lo ves, observa:
 
 ? Escribe tus tres metas con la fórmula: en tal situación, voy a hacer tal conducta, y lo sabré porque…
 
+## Lo que te llevas de esta clase
+
+- **Comunicar es lo que pasa entre dos personas.** La confianza y la reputación se construyen o se rompen en las conversaciones de todos los días.
+- **El método se aplica en cada conversación.** Pensar qué necesitas tú y qué necesita la otra persona, cuestionar lo que supones y comunicar con intención.
+- **Tu mapa de ocho competencias es tu punto de partida.** Elegir dos focos te permite entrenar con dirección.
+- **Lo que practicaste:** calificaste tus ocho competencias, grabaste un diagnóstico de dos minutos y escribiste tres metas observables.
+- **En la siguiente clase:** entenderás cómo viaja un mensaje y por qué se pierde en el camino.
+
 ## Comprueba lo aprendido
 
 P: Una persona se califica con 9 en escucha, pero no recuerda ninguna conversación en la que alguien le haya dicho que se sintió comprendido. ¿Qué le conviene hacer?

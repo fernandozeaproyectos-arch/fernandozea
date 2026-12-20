@@ -94,6 +94,14 @@ Mientras lo ves, observa:
 ? ¿Qué objeción de tu compañero te hizo cambiar algo y qué cambiaste?
 ? ¿Cuándo has aceptado una afirmación solo por quién la dijo, sin preguntar cómo lo sabía?
 
+## Lo que te llevas de esta clase
+
+- **Un argumento sólido tiene seis piezas.** El modelo de Toulmin muestra qué afirmas, con qué lo pruebas y qué lo conecta.
+- **No todos los argumentos resisten igual.** En cadena, basta un eslabón débil para que caiga; los convergentes se sostienen entre sí.
+- **Las fuentes se revisan.** Cuatro preguntas te ayudan a detectar una falsa autoridad.
+- **Lo que practicaste:** construir tu argumento completo, revisar tus fuentes y someterlo a una prueba de estrés.
+- **En la siguiente clase:** aprenderás a detectar falacias y trampas del lenguaje.
+
 ## Comprueba lo aprendido
 
 P: Presentas datos correctos y verificables, pero tu jefe sigue sin aceptar tu propuesta. ¿Dónde está probablemente el desacuerdo?

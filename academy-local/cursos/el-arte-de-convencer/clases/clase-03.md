@@ -84,6 +84,14 @@ Mientras lo ves, observa:
 ? ¿Qué criterio de orden elegiste y cómo se lo hiciste notar a tu audiencia?
 ? ¿En qué situación de tu vida sueles empezar por el contexto en vez de por la conclusión?
 
+## Lo que te llevas de esta clase
+
+- **Conclusión primero.** Mientras tu audiencia no sabe a dónde vas, no sabe qué hacer con tus datos.
+- **Piensa en pirámide.** Una conclusión arriba y pocas ideas de apoyo agrupadas debajo.
+- **El orden tiene un criterio.** Tiempo, estructura o importancia, dicho de forma explícita con señales de ruta.
+- **Lo que practicaste:** convertir un mensaje desordenado en pirámide y grabarlo en 60 segundos con la conclusión al inicio.
+- **En la siguiente clase:** comprobarás que tus argumentos resisten preguntas difíciles.
+
 ## Comprueba lo aprendido
 
 P: Tienes cinco minutos con un director para proponer un proyecto. ¿Cómo empiezas?

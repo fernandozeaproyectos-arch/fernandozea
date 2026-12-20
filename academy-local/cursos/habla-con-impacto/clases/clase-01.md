@@ -95,6 +95,14 @@ Guarda tu toma, tu reporte y tus calificaciones: volverás a ellos en las clases
 ? Escribe tus tres metas observables para la clase 12.
 ? ¿Qué cifra del reporte del Coach Interactivo quieres mejorar y a cuánto te gustaría llegar?
 
+## Lo que te llevas de esta clase
+
+- **Hablar bien se entrena.** La oratoria es un conjunto de habilidades concretas que puedes observar, practicar y mejorar.
+- **El método tiene tres etapas.** Pensar qué quieres lograr, cuestionar lo que sabes y supones, y comunicar con práctica y retroalimentación.
+- **Mejoras con metas observables.** “Presentar dos minutos sin leer” se entrena y se comprueba; “tener más seguridad”, no.
+- **Lo que practicaste:** grabaste tu diagnóstico de 60 segundos, lo calificaste con la rúbrica y escribiste tres metas.
+- **En la siguiente clase:** aprenderás a usar los nervios a tu favor y a conocer a tu audiencia antes de hablar.
+
 ## Comprueba lo aprendido
 
 P: Te das cuenta de que en tu diagnóstico hablaste muy rápido y casi no hiciste pausas. ¿Qué es lo más útil hacer ahora?

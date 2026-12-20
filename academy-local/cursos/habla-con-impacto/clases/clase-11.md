@@ -101,6 +101,14 @@ Mientras lo ves, observa:
 ? Al revisar tu video, ¿miraste al lente o a la pantalla? ¿Qué ajustarás?
 ? ¿Qué gancho usaste en los primeros tres segundos y por qué crees que detendría a alguien?
 
+## Lo que te llevas de esta clase
+
+- **Las preguntas difíciles se preparan.** Escucha completa, reconoce, responde directo y vuelve a tu mensaje.
+- **La cámara es una persona.** Mira al lente, cuida la luz y el encuadre, y habla como en una conversación.
+- **En video, el mensaje va primero.** En 45 segundos solo cabe una idea, dicha desde el inicio.
+- **Lo que practicaste:** tus cinco preguntas temidas, el simulador de preguntas y un video vertical de 45 segundos.
+- **En la siguiente clase:** presentarás tu proyecto final y diseñarás tu plan de práctica para el año.
+
 ## Comprueba lo aprendido
 
 P: Te hacen una pregunta cuya respuesta no conoces. ¿Qué es lo más profesional?

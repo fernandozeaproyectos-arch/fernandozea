@@ -86,6 +86,14 @@ Este es tu **reto integrador**: reúne audiencia, pirámide, argumento, revisió
 ? ¿Qué detalle concreto hace que la audiencia vea la escena?
 ? ¿En qué criterio de la rúbrica mejoraste más respecto a tu diagnóstico de la clase 1?
 
+## Lo que te llevas de esta clase
+
+- **Una historia es un argumento.** Muestra en un caso concreto lo que tus datos dicen en general.
+- **Una buena historia tiene seis piezas.** Personaje, deseo, obstáculo, punto de giro, cambio y mensaje.
+- **Historia, evidencia y acción van juntas.** Una historia sin datos puede engañar; unida a una evidencia y a una petición concreta, convence.
+- **Lo que practicaste:** el reto integrador: un discurso de dos minutos con historia, evidencia y llamada a la acción.
+- **En la siguiente clase:** construirás tu propio banco de historias.
+
 ## Comprueba lo aprendido
 
 P: Quieres convencer a tu municipio de instalar un semáforo y tienes la historia de un accidente grave en ese cruce. ¿Cómo la usas con integridad?

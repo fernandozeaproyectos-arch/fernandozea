@@ -93,6 +93,14 @@ Mientras lo ves, observa:
 ? Escribe la objeción principal de tu audiencia y tu respuesta.
 ? ¿Hubo algo en tu discurso que no podrías explicar abiertamente a tu audiencia? ¿Qué cambiaste?
 
+## Lo que te llevas de esta clase
+
+- **La credibilidad tiene tres fuentes.** Competencia, integridad y buena voluntad hacia tu audiencia.
+- **Persuadir tiene una secuencia.** Atención, necesidad, solución, visualización y acción ordenan un discurso que mueve a actuar.
+- **Nombrar la objeción te fortalece.** Responder la duda principal de tu audiencia aumenta tu credibilidad.
+- **Lo que practicaste:** tu inventario de credibilidad y un discurso persuasivo de tres minutos que responde una objeción.
+- **En la siguiente clase:** pasarás del guion a un mapa de palabras clave y practicarás la improvisación.
+
 ## Comprueba lo aprendido
 
 P: Tu propuesta tiene un costo alto que la audiencia seguramente notará. ¿Qué te conviene hacer?

@@ -82,6 +82,14 @@ Mientras lo ves, observa:
 ? ¿Qué gesto que distrae vas a sustituir y con qué gesto útil?
 ? ¿Cómo vas a organizar tu mirada y tus desplazamientos en tu próxima presentación real?
 
+## Lo que te llevas de esta clase
+
+- **El cuerpo debe acompañar, no contradecir.** No se trata de poses: se trata de congruencia con lo que dices.
+- **Una idea, una persona.** Sostén la mirada con alguien hasta terminar una idea y luego cambia de zona.
+- **Cada gesto y cada paso tienen intención.** Los gestos que ilustran ayudan a entender; los que se repiten distraen.
+- **Lo que practicaste:** el ejercicio de mirada, gestos con propósito y un video de cuerpo completo revisado con la rúbrica.
+- **En la siguiente clase:** entrenarás tu voz, tus pausas y la reducción de muletillas.
+
 ## Comprueba lo aprendido
 
 P: Alguien te dice que “el 93 % de la comunicación es no verbal”. ¿Qué respondes?
