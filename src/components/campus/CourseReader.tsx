@@ -828,12 +828,12 @@ export function CourseReader({
                         className="flex flex-col gap-4 rounded-2xl border border-slate-700/80 bg-slate-900/60 p-4 sm:flex-row sm:items-center sm:p-5"
                       >
                         <img
-                          src="/academia-retrato-fernando-zea.webp"
+                          src="/academia-instructor-campus.webp"
                           alt={`${INSTRUCTOR.name}, instructor del curso`}
-                          width={1122}
-                          height={1402}
+                          width={480}
+                          height={600}
                           loading="lazy"
-                          className="h-24 w-20 shrink-0 rounded-xl object-cover object-top"
+                          className="h-28 w-[5.6rem] shrink-0 rounded-xl object-cover object-top"
                         />
                         <div className="min-w-0 space-y-1">
                           <p className="text-xs font-semibold uppercase tracking-[0.14em] text-amber-200">
