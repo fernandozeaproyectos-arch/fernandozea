@@ -10,7 +10,7 @@ type Rpc = (name: string, args: Record<string, unknown>) => Promise<Response>;
 type Reply = (status: number, body: unknown) => Response;
 
 const defaultEndpoint = "https://ai.gateway.lovable.dev/v1/chat/completions";
-const defaultModel = "google/gemini-2.5-flash";
+const defaultModel = "google/gemini-3.8-flash";
 
 const instructions = `Eres el Coach Interactivo del Método Fernando Zea, una herramienta de práctica de oratoria
 ("Pensar. Cuestionar. Comunicar."). Recibes el audio de una práctica oral en español de una persona

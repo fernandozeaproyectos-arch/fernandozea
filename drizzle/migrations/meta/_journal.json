@@ -50,6 +50,20 @@
       "when": 1795068000000,
       "tag": "0006_academy_native_video",
       "breakpoints": true
+    },
+    {
+      "idx": 7,
+      "version": "7",
+      "when": 1795071600000,
+      "tag": "0007_academy_reading_edits",
+      "breakpoints": true
+    },
+    {
+      "idx": 8,
+      "version": "7",
+      "when": 1795075200000,
+      "tag": "0008_academy_coach_certificates",
+      "breakpoints": true
     }
   ]
 }
