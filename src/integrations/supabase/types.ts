@@ -22,6 +22,7 @@ export type Database = {
           user_id: string
           value: string
         }
+        ComputedFields: never
         Insert: {
           field_key: string
           unit_id: string
@@ -52,6 +53,7 @@ export type Database = {
           program_id: string
           student_id: string
         }
+        ComputedFields: never
         Insert: {
           lesson: number
           program_id: string
@@ -82,6 +84,7 @@ export type Database = {
           status: Database["public"]["Enums"]["academy_enrollment_status"]
           student_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           ends_at?: string | null
@@ -123,6 +126,7 @@ export type Database = {
           enrollment_id: string
           instructor_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           enrollment_id: string
@@ -150,6 +154,142 @@ export type Database = {
           },
         ]
       }
+      academy_lab_activity: {
+        Row: {
+          favorite: boolean
+          program_id: string
+          reflection: string
+          student_id: string
+          video_id: string
+          viewed_at: string | null
+        }
+        ComputedFields: never
+        Insert: {
+          favorite?: boolean
+          program_id: string
+          reflection?: string
+          student_id: string
+          video_id: string
+          viewed_at?: string | null
+        }
+        Update: {
+          favorite?: boolean
+          program_id?: string
+          reflection?: string
+          student_id?: string
+          video_id?: string
+          viewed_at?: string | null
+        }
+        Relationships: [
+          {
+            foreignKeyName: "academy_lab_activity_program_id_video_id_fkey"
+            columns: ["program_id", "video_id"]
+            isOneToOne: false
+            referencedRelation: "academy_lab_videos"
+            referencedColumns: ["program_id", "id"]
+          },
+          {
+            foreignKeyName: "academy_lab_activity_student_id_fkey"
+            columns: ["student_id"]
+            isOneToOne: false
+            referencedRelation: "academy_profiles"
+            referencedColumns: ["user_id"]
+          },
+        ]
+      }
+      academy_lab_categories: {
+        Row: {
+          id: string
+          name: string
+          program_id: string
+          sort_order: number
+        }
+        ComputedFields: never
+        Insert: {
+          id?: string
+          name: string
+          program_id: string
+          sort_order?: number
+        }
+        Update: {
+          id?: string
+          name?: string
+          program_id?: string
+          sort_order?: number
+        }
+        Relationships: [
+          {
+            foreignKeyName: "academy_lab_categories_program_id_fkey"
+            columns: ["program_id"]
+            isOneToOne: false
+            referencedRelation: "academy_programs"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
+      academy_lab_videos: {
+        Row: {
+          category_ids: string[]
+          classification: string
+          description: string
+          end_seconds: number | null
+          featured: boolean
+          id: string
+          observation: string
+          program_id: string
+          published: boolean
+          question: string
+          sort_order: number
+          start_seconds: number | null
+          thumbnail: string
+          title: string
+          youtube_id: string
+        }
+        ComputedFields: never
+        Insert: {
+          category_ids?: string[]
+          classification?: string
+          description?: string
+          end_seconds?: number | null
+          featured?: boolean
+          id?: string
+          observation?: string
+          program_id: string
+          published?: boolean
+          question?: string
+          sort_order?: number
+          start_seconds?: number | null
+          thumbnail?: string
+          title: string
+          youtube_id: string
+        }
+        Update: {
+          category_ids?: string[]
+          classification?: string
+          description?: string
+          end_seconds?: number | null
+          featured?: boolean
+          id?: string
+          observation?: string
+          program_id?: string
+          published?: boolean
+          question?: string
+          sort_order?: number
+          start_seconds?: number | null
+          thumbnail?: string
+          title?: string
+          youtube_id?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "academy_lab_videos_program_id_fkey"
+            columns: ["program_id"]
+            isOneToOne: false
+            referencedRelation: "academy_programs"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
       academy_practice_attempts: {
         Row: {
           duration_seconds: number | null
@@ -163,6 +303,7 @@ export type Database = {
           student_id: string
           submitted_at: string | null
         }
+        ComputedFields: never
         Insert: {
           duration_seconds?: number | null
           feedback?: string | null
@@ -219,6 +360,7 @@ export type Database = {
           lesson: number
           prompt: string
         }
+        ComputedFields: never
         Insert: {
           category: string
           difficulty: number
@@ -242,6 +384,7 @@ export type Database = {
           preferred_name: string | null
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           full_name: string
@@ -264,6 +407,7 @@ export type Database = {
           slug: string
           title: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           enabled?: boolean
@@ -290,6 +434,7 @@ export type Database = {
           source_version: string
           unit_id: string
         }
+        ComputedFields: never
         Insert: {
           field_key: string
           hidden?: boolean
@@ -326,6 +471,7 @@ export type Database = {
           source_version: string
           unit_id: string
         }
+        ComputedFields: never
         Insert: {
           block_index: number
           body: string
@@ -356,6 +502,7 @@ export type Database = {
           role: Database["public"]["Enums"]["academy_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           role: Database["public"]["Enums"]["academy_role"]
@@ -399,6 +546,16 @@ export type Database = {
           id: string
           registered_at: string
           status: string
+        }[]
+      }
+      academy_admin_lab_review: {
+        Args: { target_program: string; target_student: string }
+        Returns: {
+          favorite: boolean
+          reflection: string
+          title: string
+          video_id: string
+          viewed_at: string
         }[]
       }
       academy_admin_lessons: {
@@ -449,8 +606,27 @@ export type Database = {
         Args: { target_user: string }
         Returns: boolean
       }
-      academy_has_active_access: { Args: never; Returns: boolean }
-      academy_is_admin: { Args: never; Returns: boolean }
+      academy_has_active_access: {
+        Args: Record<PropertyKey, never>
+        Returns: boolean
+      }
+      academy_is_admin: { Args: Record<PropertyKey, never>; Returns: boolean }
+      academy_lab_catalog: {
+        Args: { admin_view?: boolean; target_program: string }
+        Returns: Json
+      }
+      academy_lab_instructor: {
+        Args: Record<PropertyKey, never>
+        Returns: boolean
+      }
+      academy_lab_student: {
+        Args: { target_program: string }
+        Returns: boolean
+      }
+      academy_lab_write: {
+        Args: { payload: Json; target_program: string }
+        Returns: Json
+      }
       academy_my_lessons: {
         Args: { target_program: string }
         Returns: number[]
