@@ -8,7 +8,7 @@ Elige tu nivel y presiona **Dame una pregunta**: la ruleta elige una situación 
 
 Usa lo que aprendiste en el curso: describe hechos observables, nombra lo que sientes o lo que te importa, haz una petición concreta y escucha la respuesta. Si practicas en pareja o en grupo, alguien toma el papel de la otra persona y responde con naturalidad.
 
-Avanza por niveles. Cuando resuelvas con claridad tres situaciones seguidas de un nivel, pasa al siguiente. El botón **Grabarme** abre la grabadora ahí mismo para escuchar tu toma. Además, sube al menos una respuesta por semana al Laboratorio de Oratoria para que el Coach Interactivo revise tu ritmo, tus pausas y tus muletillas.
+Avanza por niveles. Cuando resuelvas con claridad tres situaciones seguidas de un nivel, pasa al siguiente. El botón **Grabarme** abre la grabadora ahí mismo para escuchar tu toma. Además, una vez por semana responde una pregunta en la **Práctica libre** de la diapositiva de entrega de cualquier clase: ahí el Coach Interactivo revisa tu ritmo, tus pausas y tus muletillas.
 
 ## Nivel 1 · Cotidiano (30 segundos)
 

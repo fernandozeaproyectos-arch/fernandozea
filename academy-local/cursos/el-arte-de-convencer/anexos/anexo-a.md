@@ -10,7 +10,7 @@ Usa la arquitectura del curso: tesis en una frase, razones con evidencia verific
 
 Cuando te toque una postura con la que no estás de acuerdo, defiéndela con honestidad intelectual: buscar el mejor argumento del otro lado es uno de los ejercicios más valiosos del curso.
 
-Avanza por niveles. Cuando resuelvas con claridad tres retos seguidos de un nivel, pasa al siguiente. El botón **Grabarme** abre la grabadora ahí mismo para escuchar tu toma. Además, sube al menos un reto por semana al Laboratorio de Oratoria para que el Coach Interactivo revise tu estructura, tu ritmo y tus muletillas.
+Avanza por niveles. Cuando resuelvas con claridad tres retos seguidos de un nivel, pasa al siguiente. El botón **Grabarme** abre la grabadora ahí mismo para escuchar tu toma. Además, una vez por semana responde un reto en la **Práctica libre** de la diapositiva de entrega de cualquier clase: ahí el Coach Interactivo revisa tu estructura, tu ritmo y tus muletillas.
 
 ## Nivel 1 · Convénceme (30 segundos)
 

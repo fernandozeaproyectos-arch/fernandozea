@@ -8,7 +8,7 @@ Elige tu nivel y presiona **Dame una pregunta**: la ruleta la elige al azar y no
 
 Usa la estructura de la clase 10: idea, razón, ejemplo e idea. Responde primero, en una frase; después justifica, ilustra con un caso o un dato y cierra repitiendo tu idea.
 
-Avanza por niveles. Cuando respondas con claridad tres preguntas seguidas de un nivel, pasa al siguiente. El botón **Grabarme** abre la grabadora ahí mismo para escuchar tu toma. Además, sube al menos una respuesta por semana al Laboratorio de Oratoria para que el Coach Interactivo revise tus muletillas y tus pausas.
+Avanza por niveles. Cuando respondas con claridad tres preguntas seguidas de un nivel, pasa al siguiente. El botón **Grabarme** abre la grabadora ahí mismo para escuchar tu toma. Además, una vez por semana responde una pregunta en la **Práctica libre** de la diapositiva de entrega de cualquier clase: ahí el Coach Interactivo revisa tus muletillas y tus pausas.
 
 ## Nivel 1 · Básico (30 segundos)
 

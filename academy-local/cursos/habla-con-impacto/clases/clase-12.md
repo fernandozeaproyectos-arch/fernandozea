@@ -47,7 +47,7 @@ El Estudio de Práctica y el Coach Interactivo analizan tomas de hasta tres minu
 La oratoria se parece a un deporte: si dejas de practicar, pierdes nivel. Tu plan para los próximos doce meses debe tener:
 
 1. **Una meta medible** a tres meses, por ejemplo: “reducir mis muletillas a menos de dos por minuto”.
-2. **Una práctica semanal pequeña:** una toma de dos minutos en el Laboratorio de Oratoria o una respuesta a una pregunta al azar.
+2. **Una práctica semanal pequeña:** una toma de dos minutos en la Práctica libre del campus o una respuesta en la ruleta de preguntas del Anexo A.
 3. **Una revisión mensual:** analiza una toma con el Coach Interactivo y compara con el mes anterior.
 4. **Oportunidades reales:** identifica tres espacios en los próximos seis meses donde puedas hablar en público (una junta, una clase, un evento de tu comunidad).
 5. **Una comunidad:** practicar con otras personas acelera la mejora. El Club de Oratoria del Método Fernando Zea es un espacio para seguir entrenando con retroalimentación.
@@ -68,7 +68,7 @@ Una persona que en su diagnóstico habló a 185 palabras por minuto, con siete m
 
 En el fragmento de tres minutos analizado por el Coach Interactivo, habla a 145 palabras por minuto, con dos muletillas por minuto y cinco pausas intencionales. Su mensaje cabe en una frase: “Un programa de mentoría reduce la rotación de personal nuevo”. Abre con una pregunta, cuenta un caso real con permiso de la persona involucrada, responde la objeción del costo y cierra pidiendo aprobar un piloto de tres meses.
 
-Su plan de por vida: “Si es lunes a las 8:00, entonces grabaré una toma de dos minutos en el Laboratorio de Oratoria desde mi escritorio”. Meta a tres meses: mantener menos de dos muletillas por minuto en juntas reales.
+Su plan de por vida: “Si es lunes a las 8:00, entonces grabaré una toma de dos minutos en la Práctica libre del campus desde mi escritorio”. Meta a tres meses: mantener menos de dos muletillas por minuto en juntas reales.
 
 ## Caso para analizar
 

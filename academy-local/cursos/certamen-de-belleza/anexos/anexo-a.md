@@ -8,7 +8,7 @@ Elige una categoría y presiona **Dame una pregunta**: la ruleta la elige al aza
 
 Responde la pregunta concreta en tu primera frase, justifica con una razón, ofrece un ejemplo o un dato verificable cuando corresponda y cierra regresando a tu idea. No memorices respuestas completas: memoriza tus ideas, tus historias y tus datos.
 
-Practica respuestas de 30, 45 y 60 segundos según la categoría. El botón **Grabarme** abre la grabadora ahí mismo para escuchar tu toma. Además, sube al menos una respuesta por semana al Laboratorio de Oratoria para que el Coach Interactivo revise tus muletillas, tus pausas y tu ritmo.
+Practica respuestas de 30, 45 y 60 segundos según la categoría. El botón **Grabarme** abre la grabadora ahí mismo para escuchar tu toma. Además, una vez por semana responde una pregunta en la **Práctica libre** de la diapositiva de entrega de cualquier clase: ahí el Coach Interactivo revisa tus muletillas, tus pausas y tu ritmo.
 
 ## Identidad y desarrollo personal (30 segundos)
 
