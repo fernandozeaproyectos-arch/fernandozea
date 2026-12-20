@@ -10,6 +10,8 @@
 - Comparar tu diagnóstico de la clase 1 con tu simulación final usando la rúbrica del curso.
 - Diseñar un plan de entrenamiento de 30 días hasta tu certamen y un hábito para después.
 
+**Tiempo estimado:** estudio 15 min · entrenamiento 55 min · entrega 5 min.
+
 ## La idea clave
 
 **La simulación final integra todo el curso**
@@ -58,7 +60,7 @@ Mientras lo ves, observa:
 
 1. **Prepara tu simulación (20 min).** Revisa tu ficha, tus temas, tus mensajes clave y tus frases de cierre. Prepara palabras clave, no guiones.
 
-2. **Graba tu presentación (45 s).** En el Estudio de Práctica, categoría de certamen, con la misma pregunta de tu diagnóstico de la clase 1.
+2. **Graba tu presentación (45 s).** En el Estudio de Práctica, categoría de certamen, con la misma pregunta de tu diagnóstico de la clase 1. **Esta grabación es tu entrega de la clase.**
 
 3. **Entrevista simulada (5 min).** Pide a alguien que haga de jurado con tus preguntas probables y dos repreguntas. Grábala si es posible.
 
@@ -138,3 +140,15 @@ Esta sesión es **en vivo para las dos modalidades** (autodidacta y mentoría), 
 3. **Retroalimentación final:** se reconoce el avance principal de cada participante y se define su prioridad para el certamen.
 
 4. **Cierre y diploma:** se revisan los criterios para obtener el diploma con folio verificable y cada participante comparte su compromiso de práctica.
+
+## Tu entrega
+
+**Consigna:** Simulación final: tu presentación de 45 segundos con la misma pregunta de tu diagnóstico de la clase 1.
+
+**Duración:** de 40 a 50 segundos.
+
+**En esta clase se observa especialmente:** tu avance frente al diagnóstico en todos los criterios.
+
+**Cómo entregarla:** cuando termines el paso 2 del entrenamiento, presiona **Ir a la práctica oral**. Ahí verás esta consigna; graba con la cámara del campus o sube tu video y presiona **Entregar grabación**. Puedes ensayar las veces que quieras, pero solo entregas una toma.
+
+**Cómo se revisa:** el Coach Interactivo puede darte un reporte al instante. Tu instructora o instructor revisa tu entrega con la rúbrica del curso y te envía un informe de evaluación, que también sirve de base para la sesión en vivo. Entregar la práctica de cada clase es requisito para tu diploma.

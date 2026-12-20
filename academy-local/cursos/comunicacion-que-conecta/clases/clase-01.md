@@ -10,6 +10,8 @@
 - Calificar tus 8 competencias de comunicación en tu mapa personal y elegir las dos que vas a entrenar primero.
 - Grabar un diagnóstico de 2 minutos y escribir tres metas en términos que cualquier persona pueda observar.
 
+**Tiempo estimado:** estudio 15 min · entrenamiento 40 min · entrega 5 min.
+
 ## La idea clave
 
 Este curso no trata de hablar frente a un auditorio, sino de lo que pasa entre dos personas: cuando pides algo en el trabajo, cuando tu familia no entiende lo que quisiste decir o cuando callas para evitar un conflicto. Ahí se construyen o se rompen la confianza y la reputación.
@@ -71,7 +73,7 @@ Mientras lo ves, observa:
 
 3. **Prepara tu diagnóstico (5 min).** Anota cuatro ideas, no un guion: quién eres; una relación concreta en la que quieres comunicarte mejor (trabajo, familia, pareja, clientes) y por qué; una fortaleza que ya tienes al comunicarte; una mejora que quieres lograr.
 
-4. **Graba tu diagnóstico (2 min con cronómetro).** De frente a la cámara, a la altura de tus ojos, con luz de frente. No repitas la toma: la primera es la que más dice de tu punto de partida.
+4. **Graba tu diagnóstico (2 min con cronómetro).** De frente a la cámara, a la altura de tus ojos, con luz de frente. No repitas la toma: la primera es la que más dice de tu punto de partida. **Esta grabación es tu entrega de la clase.**
 
 5. **Observa con tres miradas (10 min).** Mira la grabación tres veces: una sin sonido (¿qué dice tu cuerpo?), una solo escuchando (¿tu voz es congruente con lo que dices?) y una completa (¿se entiende qué quieres lograr?). Anota lo que observas, no lo que sientes sobre ti.
 
@@ -142,3 +144,15 @@ Esta sesión es **en vivo para las dos modalidades**: si estudias en autodidacta
 **Qué preparar:** tu mapa de comunicación calificado, tu video de diagnóstico y tus tres metas escritas.
 
 **Cómo se trabaja:** en el inicio, el instructor presenta el método Pensar. Cuestionar. Comunicar., la rúbrica de conversación del curso y cómo usar el campus y el Coach Interactivo. Después, cada persona presenta en un minuto parte de su diagnóstico: la relación que quiere mejorar y su meta principal. El instructor y el grupo devuelven una observación concreta y una pregunta que ayude a afinar la meta. En la versión presencial se suma un breve ejercicio en parejas. Al cierre te llevas tu meta ajustada y la tarea de la clase 2.
+
+## Tu entrega
+
+**Consigna:** Diagnóstico: preséntate, cuenta en qué relación concreta quieres comunicarte mejor, una fortaleza que ya tienes y una mejora que buscas.
+
+**Duración:** de 1 min 40 s a 2 min 10 s.
+
+**En esta clase se observa especialmente:** tu punto de partida en claridad, voz y congruencia.
+
+**Cómo entregarla:** cuando termines el paso 4 del entrenamiento, presiona **Ir a la práctica oral**. Ahí verás esta consigna; graba con la cámara del campus y presiona **Entregar grabación**. Puedes ensayar las veces que quieras, pero solo entregas una toma.
+
+**Cómo se revisa:** el Coach Interactivo puede darte un reporte al instante. Tu instructora o instructor revisa tu entrega con la rúbrica del curso y te envía un informe de evaluación, que también sirve de base para la sesión en vivo. Entregar la práctica de cada clase es requisito para tu diploma.

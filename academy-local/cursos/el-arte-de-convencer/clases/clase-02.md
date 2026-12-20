@@ -10,6 +10,8 @@
 - Distinguir si tu audiencia va a procesar tu mensaje por la ruta central o por la periférica y ajustar tu evidencia.
 - Anticipar las tres objeciones más probables y preparar una respuesta honesta para cada una.
 
+**Tiempo estimado:** estudio 15 min · entrenamiento 45 min · entrega 5 min.
+
 ## La idea clave
 
 El error más común al persuadir es preparar el mensaje desde lo que **tú** quieres decir. La pregunta del método es otra: **¿qué gana mi audiencia?** No en abstracto, sino en su vida concreta: tiempo, dinero, tranquilidad, reconocimiento, seguridad, sentido.
@@ -70,7 +72,7 @@ Mientras lo ves, observa:
 
 5. **Lista tus 3 objeciones principales (10 min).** Escríbelas como las diría tu audiencia, con sus palabras. Junto a cada una, escribe una respuesta honesta en una o dos frases. Si alguna objeción no tiene respuesta, reconócelo: quizá debas ajustar tu propuesta.
 
-6. **Graba (60 s).** Explica tu propuesta empezando por lo que gana tu audiencia y respondiendo a la objeción más fuerte. Observa: ¿mencionaste lo que gana la otra persona antes de los 20 segundos? ¿La objeción se escuchó como respeto o como defensa?
+6. **Graba (60 s).** Explica tu propuesta empezando por lo que gana tu audiencia y respondiendo a la objeción más fuerte. Observa: ¿mencionaste lo que gana la otra persona antes de los 20 segundos? ¿La objeción se escuchó como respeto o como defensa? **Esta grabación es tu entrega de la clase.**
 
 ## Mi práctica
 
@@ -138,3 +140,15 @@ R: b · Cuestionar tu propia idea es parte del método. Ocultar el costo no pasa
 3. **Cierre con el instructor:** retroalimentación sobre la ruta elegida y la evidencia que conviene preparar para la clase 3.
 
 **Autodidacta:** haz el mismo ejercicio por tu cuenta. Pide a alguien de confianza que te lance tus tres objeciones sin avisarte el orden, graba tus respuestas y autoevalúate con los criterios de la rúbrica “adaptación a la audiencia” y “respuesta a la objeción principal”.
+
+## Tu entrega
+
+**Consigna:** Explica tu propuesta empezando por lo que gana tu audiencia y respondiendo a la objeción más fuerte.
+
+**Duración:** de 50 a 70 segundos.
+
+**En esta clase se observa especialmente:** nombrar lo que gana la audiencia antes de los 20 segundos.
+
+**Cómo entregarla:** cuando termines el paso 6 del entrenamiento, presiona **Ir a la práctica oral**. Ahí verás esta consigna; graba con la cámara del campus o sube tu video y presiona **Entregar grabación**. Puedes ensayar las veces que quieras, pero solo entregas una toma.
+
+**Cómo se revisa:** el Coach Interactivo puede darte un reporte al instante. Tu instructora o instructor revisa tu entrega con la rúbrica del curso y te envía un informe de evaluación, que también sirve de base para la sesión en vivo. Entregar la práctica de cada clase es requisito para tu diploma.

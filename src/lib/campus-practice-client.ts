@@ -26,6 +26,11 @@ export async function practiceRequest<T>(
       "La entrega guiada no está disponible por ahora. Guarda tu toma o usa la práctica oral de la clase.",
     );
   }
+  if (action?.action === "assignment" && response.status === 503) {
+    throw new Error(
+      "No se pudo registrar tu entrega en este momento. Guarda una copia de tu toma y vuelve a intentarlo en unos minutos.",
+    );
+  }
   if (response.status === 400)
     throw new Error("No se pudo completar la acción. Verifica los datos e intenta otra vez.");
   if (!response.ok) throw new Error("El servicio no está disponible. Intenta de nuevo.");

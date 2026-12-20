@@ -10,6 +10,8 @@
 - Presentar el Reto 1 “Preséntate con impacto” en 60 segundos con apertura, mensaje y cierre.
 - Comparar tu reto con tu diagnóstico de la clase 1 e identificar tu avance concreto.
 
+**Tiempo estimado:** estudio 15 min · entrenamiento 40 min · entrega 5 min.
+
 ## La idea clave
 
 **El final pesa más de lo que crees**
@@ -77,7 +79,7 @@ Mientras lo ves, observa:
 
 4. **Respiración 4-6 (1 min)** antes de grabar.
 
-5. **Graba el Reto 1 (60 s).** En el Estudio de Práctica. Si te pasas de tiempo, no repitas: el exceso también es información.
+5. **Graba el Reto 1 (60 s).** En el Estudio de Práctica. Si te pasas de tiempo, no repitas: el exceso también es información. **Esta grabación es tu entrega de la clase.**
 
 6. **Coach Interactivo.** Analiza la toma y compárala con el reporte de tu diagnóstico de la clase 1: ritmo, pausas, muletillas, mensaje central y estructura.
 
@@ -149,3 +151,15 @@ Esta sesión es **en vivo para las dos modalidades** (autodidacta y mentoría), 
 3. **Comparación de avance:** el instructor señala el cambio más visible desde la clase 1 y la prioridad para la segunda mitad del curso.
 
 4. **Plan para las clases 7 a 12:** cada persona elige el aspecto que más trabajará en voz, cuerpo y persuasión.
+
+## Tu entrega
+
+**Consigna:** Reto 1 «Preséntate con impacto»: apertura, mensaje y cierre en 60 segundos.
+
+**Duración:** de 50 a 70 segundos.
+
+**En esta clase se observa especialmente:** un cierre memorable y tu avance frente al diagnóstico de la clase 1.
+
+**Cómo entregarla:** cuando termines el paso 5 del entrenamiento, presiona **Ir a la práctica oral**. Ahí verás esta consigna; graba con la cámara del campus o sube tu video y presiona **Entregar grabación**. Puedes ensayar las veces que quieras, pero solo entregas una toma.
+
+**Cómo se revisa:** el Coach Interactivo puede darte un reporte al instante. Tu instructora o instructor revisa tu entrega con la rúbrica del curso y te envía un informe de evaluación, que también sirve de base para la sesión en vivo. Entregar la práctica de cada clase es requisito para tu diploma.

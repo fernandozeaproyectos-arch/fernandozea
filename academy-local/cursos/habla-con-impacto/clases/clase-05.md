@@ -10,6 +10,8 @@
 - Elegir la estructura adecuada para un propósito: informar, proponer o inspirar.
 - Ordenar un discurso de tres minutos en un máximo de tres ideas principales.
 
+**Tiempo estimado:** estudio 15 min · entrenamiento 40 min · entrega 5 min.
+
 ## La idea clave
 
 **Los primeros 30 segundos**
@@ -81,7 +83,7 @@ Mientras lo ves, observa:
 
 4. **Frase puente (2 min).** Escribe la frase que conecta tu apertura con tu estructura.
 
-5. **Graba (2 min).** En el Estudio de Práctica, presenta apertura, frase puente y las tres ideas, sin cierre todavía.
+5. **Graba (2 min).** En el Estudio de Práctica, presenta apertura, frase puente y las tres ideas, sin cierre todavía. **Esta grabación es tu entrega de la clase.**
 
 6. **Coach Interactivo.** Revisa la calificación de **apertura** y de **desarrollo**. Si el Coach no reconoce tu estructura, probablemente tus transiciones no son claras.
 
@@ -152,3 +154,15 @@ Sesión para la **mentoría en vivo** (Zoom 60 min o presencial 75 min). Si estu
 3. **Presentación:** cada participante presenta su estructura en dos minutos.
 
 4. **Retroalimentación** sobre claridad del recorrido y fuerza de la apertura.
+
+## Tu entrega
+
+**Consigna:** Presenta tu apertura, una frase puente y tus tres ideas principales, todavía sin cierre.
+
+**Duración:** de 1 min 40 s a 2 min 10 s.
+
+**En esta clase se observa especialmente:** una apertura que capte la atención y una estructura de máximo tres ideas.
+
+**Cómo entregarla:** cuando termines el paso 5 del entrenamiento, presiona **Ir a la práctica oral**. Ahí verás esta consigna; graba con la cámara del campus o sube tu video y presiona **Entregar grabación**. Puedes ensayar las veces que quieras, pero solo entregas una toma.
+
+**Cómo se revisa:** el Coach Interactivo puede darte un reporte al instante. Tu instructora o instructor revisa tu entrega con la rúbrica del curso y te envía un informe de evaluación, que también sirve de base para la sesión en vivo. Entregar la práctica de cada clase es requisito para tu diploma.

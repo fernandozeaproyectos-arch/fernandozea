@@ -1114,6 +1114,7 @@ export function CourseReader({
                 lesson={unit.sessionNumber}
                 preview={preview}
                 categories={identity.practice.map(({ id }) => id)}
+                assignment={unit.assignment}
                 onDraftChange={setPracticeInProgress}
                 onSubmitted={completeLesson}
               />

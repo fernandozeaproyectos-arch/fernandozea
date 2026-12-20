@@ -720,7 +720,12 @@ test("the context, speech activity and diagnosis precede class one and retain an
   expect(response.status).toBe(200);
   const { units } = await response.json();
   const first = units.findIndex(({ id }: { id: string }) => id === "intro-6");
-  const [resources, context, activity, diagnosis, firstClass] = units.slice(first, first + 5);
+  const [resources, context, activity, diagnosis, diploma, firstClass] = units.slice(
+    first,
+    first + 6,
+  );
+  // The course adds its diploma page right after the program's own introduction.
+  expect(diploma.id).toBe("intro-8");
   expect(resources.blocks.map(({ text }: { text: string }) => text)).not.toContain("Televisión");
   expect(context.blocks.map(({ text }: { text: string }) => text)).toEqual(
     expect.arrayContaining([
@@ -977,4 +982,54 @@ test("the pageant program serves its rewritten classes and keeps earlier class e
     0: "Ficha editada",
   });
   expect(served.units.some(({ id }: { id: string }) => id === "anexo-b")).toBe(true);
+  expect(served.units.find(({ id }: { id: string }) => id === "intro-8")?.title).toBe(
+    "Cómo obtienes tu diploma",
+  );
+  expect(first.assignment?.prompt).toContain("jurado");
+});
+
+test("a class assignment becomes the student's practice attempt for that class", async () => {
+  const student = "6a7d2f1e-9f43-4c51-9a21-2b0c9a5d1e11";
+  const attemptId = "1f0e2d3c-4b5a-4968-8776-655443322110";
+  const calls: { path: string; body?: unknown; prefer?: string | null }[] = [];
+  globalThis.fetch = mock(async (input: string, init: RequestInit = {}) => {
+    const url = new URL(input);
+    const body = init.body ? JSON.parse(String(init.body)) : undefined;
+    calls.push({ path: url.pathname, body, prefer: new Headers(init.headers).get("prefer") });
+    if (url.pathname.endsWith("/academy_my_lessons")) return Response.json([1, 2, 3]);
+    if (url.pathname === "/auth/v1/user") return Response.json({ id: student });
+    if (url.pathname.endsWith("/academy_practice_questions"))
+      return Response.json([{ id: 77, category: "criterio", difficulty: 1 }]);
+    if (url.pathname.endsWith("/academy_practice_attempts") && init.method === "POST")
+      return new Response(null, { status: 201 });
+    if (url.pathname.endsWith("/academy_practice_attempts"))
+      return Response.json([{ id: attemptId, submitted_at: null }]);
+    throw new Error(`unexpected ${url.pathname}`);
+  }) as unknown as typeof fetch;
+  const request = (lesson: number) =>
+    handleCampus(
+      new Request(`${origin}/api/campus/practice`, {
+        method: "POST",
+        headers: { origin, "content-type": "application/json", Authorization: `Bearer ${token}` },
+        body: JSON.stringify({ action: "assignment", lesson }),
+      }),
+      config,
+    );
+  const response = await request(2);
+  expect(response.status).toBe(200);
+  const attempt = await response.json();
+  expect(attempt.id).toBe(attemptId);
+  expect(attempt.prompt).toStartWith("Entrega de la clase 02 · ");
+  const question = calls.find(({ path }) => path.endsWith("/academy_practice_questions"));
+  expect(question?.body).toMatchObject({ lesson: 2, category: "criterio", difficulty: 1 });
+  expect(question?.prefer).toContain("merge-duplicates");
+  const created = calls.find(
+    ({ path, body }) => path.endsWith("/academy_practice_attempts") && body !== undefined,
+  );
+  expect(created?.body).toEqual({ program_id: program, student_id: student, question_id: 77 });
+  expect(created?.prefer).toContain("ignore-duplicates");
+  // A class the student has not unlocked is refused before anything is written.
+  calls.length = 0;
+  expect((await request(9)).status).toBe(403);
+  expect(calls.some(({ path }) => path.includes("academy_practice_"))).toBe(false);
 });

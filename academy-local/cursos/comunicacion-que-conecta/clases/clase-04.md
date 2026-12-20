@@ -10,6 +10,8 @@
 - Ajustar tu distancia, tu mirada y tu postura al contexto y a la cultura de la otra persona.
 - Decir una misma frase con cuatro intenciones distintas usando solo la voz y el rostro, y verificar que se reconozcan.
 
+**Tiempo estimado:** estudio 15 min · entrenamiento 30 min · entrega 5 min.
+
 ## La idea clave
 
 En una conversación no solo hablan tus palabras. Hablan tu tono, tu ritmo, tu mirada, tu postura, tus manos y la distancia a la que te colocas. La clave de esta clase es la **congruencia**: que lo que dices y cómo lo dices vayan en la misma dirección. Cuando no coinciden, la otra persona se confunde y suele creerle más a la forma que al contenido.
@@ -56,7 +58,7 @@ Mientras lo ves, observa:
 
 3. **Prueba de reconocimiento (5 min).** Muestra tus cuatro versiones a una persona de confianza y pídele que identifique cada intención. Si confunde dos, regrésate a practicar esas. Analiza las versiones con el Coach Interactivo para revisar volumen, ritmo y pausas.
 
-4. **Congruencia en una conversación real (2 min con cronómetro).** Graba cómo le contarías a alguien una noticia que te alegra de verdad y luego una que te preocupa. Revisa si tu voz y tu cuerpo cambian con el contenido o se quedan iguales.
+4. **Congruencia en una conversación real (2 min con cronómetro).** Graba cómo le contarías a alguien una noticia que te alegra de verdad y luego una que te preocupa. Revisa si tu voz y tu cuerpo cambian con el contenido o se quedan iguales. **Esta grabación es tu entrega de la clase.**
 
 5. **Observación de distancia (durante la semana).** En tres conversaciones, observa a qué distancia te colocas y cómo reacciona la otra persona. Anota si retrocede, se acerca o se gira.
 
@@ -121,3 +123,15 @@ R: b · Hall (1966) mostró que las distancias de conversación varían entre cu
 Esta es una **sesión de mentoría** (Zoom 60 min o presencial en Guadalajara 75 min) con aula invertida. En tríos, **quien habla** dice la frase con una intención secreta; **quien responde** adivina la intención y contesta en consecuencia; **quien observa** anota con la rúbrica de conversación si el tono y el cuerpo fueron congruentes. En la modalidad presencial se agrega el ejercicio de distancia en parejas: una persona se acerca lentamente mientras conversan y la otra dice “alto” cuando se siente cómoda; luego comparan distancias y lo comentan. En Zoom, el ejercicio equivalente se hace con la distancia a la cámara y el encuadre. El instructor cierra con correcciones individuales y la tarea de la clase 5.
 
 **Si estudias en autodidacta:** graba tus cuatro intenciones, pide a una persona de confianza que las identifique y autoevalúate con la rúbrica de conversación en el criterio de tono y cuerpo congruentes.
+
+## Tu entrega
+
+**Consigna:** Cuenta una noticia que te alegra de verdad y luego una que te preocupa, como si hablaras con alguien cercano.
+
+**Duración:** de 1 min 30 s a 2 min.
+
+**En esta clase se observa especialmente:** que tu voz, tu rostro y tu cuerpo cambien con el contenido.
+
+**Cómo entregarla:** cuando termines el paso 4 del entrenamiento, presiona **Ir a la práctica oral**. Ahí verás esta consigna; graba con la cámara del campus o sube tu video y presiona **Entregar grabación**. Puedes ensayar las veces que quieras, pero solo entregas una toma.
+
+**Cómo se revisa:** el Coach Interactivo puede darte un reporte al instante. Tu instructora o instructor revisa tu entrega con la rúbrica del curso y te envía un informe de evaluación, que también sirve de base para la sesión en vivo. Entregar la práctica de cada clase es requisito para tu diploma.

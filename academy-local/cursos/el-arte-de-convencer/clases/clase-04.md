@@ -10,6 +10,8 @@
 - Distinguir entre argumentos en cadena y argumentos convergentes, y saber cuál es más frágil.
 - Evaluar una fuente con cuatro preguntas y detectar una falsa autoridad.
 
+**Tiempo estimado:** estudio 15 min · entrenamiento 45 min · entrega 5 min.
+
 ## La idea clave
 
 Ya ordenaste tu mensaje. Ahora revisarás si **resiste** cuando alguien pregunta: “¿y eso cómo lo sabes?” o “¿y eso qué tiene que ver?”.
@@ -85,7 +87,7 @@ Mientras lo ves, observa:
 
 5. **Prueba de estrés con un compañero (10 min).** Presenta tu argumento en dos minutos. Tu compañero tiene una sola misión: atacar la garantía y el dato más débil. Tú respondes sin defenderte de más: reconoce lo que sea cierto y ajusta el calificador si hace falta.
 
-6. **Graba tu versión final (90 s).** Observa si se escuchan la garantía y el calificador, o si quedaron implícitos. Analiza la grabación con el Coach Interactivo para revisar la claridad del razonamiento.
+6. **Graba tu versión final (90 s).** Observa si se escuchan la garantía y el calificador, o si quedaron implícitos. Analiza la grabación con el Coach Interactivo para revisar la claridad del razonamiento. **Esta grabación es tu entrega de la clase.**
 
 ## Mi práctica
 
@@ -154,3 +156,15 @@ R: b · Las cadenas son tan fuertes como su eslabón más débil. Las razones co
 3. **Versión final:** cada persona presenta su argumento corregido y recibe retroalimentación sobre la calidad de la evidencia.
 
 **Autodidacta:** haz el mismo ejercicio por tu cuenta. Pide a alguien que cuestione tu garantía o escribe tú las tres preguntas más incómodas que te podrían hacer y respóndelas en una grabación. Autoevalúate con el criterio “calidad de la evidencia” de la rúbrica.
+
+## Tu entrega
+
+**Consigna:** Tu argumento completo con las seis piezas de Toulmin, en voz alta.
+
+**Duración:** de 1 min 20 s a 1 min 40 s.
+
+**En esta clase se observa especialmente:** que se escuchen la garantía y el calificador, no solo la afirmación.
+
+**Cómo entregarla:** cuando termines el paso 6 del entrenamiento, presiona **Ir a la práctica oral**. Ahí verás esta consigna; graba con la cámara del campus o sube tu video y presiona **Entregar grabación**. Puedes ensayar las veces que quieras, pero solo entregas una toma.
+
+**Cómo se revisa:** el Coach Interactivo puede darte un reporte al instante. Tu instructora o instructor revisa tu entrega con la rúbrica del curso y te envía un informe de evaluación, que también sirve de base para la sesión en vivo. Entregar la práctica de cada clase es requisito para tu diploma.

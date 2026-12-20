@@ -10,6 +10,8 @@
 - Comparar tu diagnóstico de 90 segundos de la clase 1 con tu desempeño final usando la rúbrica de persuasión.
 - Diseñar un plan personal de práctica para seguir creciendo después del curso.
 
+**Tiempo estimado:** estudio 15 min · entrenamiento 105 min · entrega 5 min.
+
 ## La idea clave
 
 Durante once clases construiste herramientas. El proyecto final no te pide una nueva: te pide **elegir** cuáles usar según lo que quieres lograr.
@@ -83,7 +85,7 @@ Mientras lo ves, observa:
 2. **Elige el tema (5 min).** Escribe tu tema y, para cada registro, una frase con el objetivo: “Quiero que mi público sienta / entienda / decida…”.
 3. **Guiones (30 min).** Escribe los tres guiones en tarjetas, no en texto corrido. Usa las listas de cada registro como comprobación.
 4. **Ensayo (20 min).** Ensaya cada registro en voz alta con cronómetro. Cada uno dura entre 2 y 3 minutos.
-5. **Grabación final (15 min).** **Graba los tres registros** en una misma sesión, de pie y con la cámara a la altura de los ojos.
+5. **Grabación final (15 min).** **Graba los tres registros** en una misma sesión, de pie y con la cámara a la altura de los ojos. **Esta grabación es tu entrega de la clase.**
 6. **Coach Interactivo.** Sube las cuatro grabaciones (diagnóstico nuevo y tres registros) al **Coach Interactivo** y compara ritmo, pausas y muletillas con tu diagnóstico de la clase 1.
 7. **Rúbrica (15 min).** Califica cada registro del 1 al 5 en los siete criterios del curso: claridad de la conclusión, calidad de la evidencia, adaptación a la audiencia, historia que sostiene la idea, respuesta a la objeción principal, llamada a la acción concreta e integridad. Pon tu diagnóstico inicial y el nuevo lado a lado.
 8. **Plan para seguir (10 min).** Define tres hábitos con fecha y frecuencia. Por ejemplo: revisión semanal del banco de historias; una propuesta escrita con Monroe cada mes; una grabación mensual comparada con la anterior. Escribe una meta de práctica para los próximos 90 días.
@@ -150,3 +152,15 @@ R: b · La práctica espaciada y deliberada produce mejor retención y mejora qu
 **Cómo se trabaja:** cada persona presenta en vivo uno de sus tres registros, elegido al azar por Fernando Zea o un instructor del método, para comprobar que dominas los tres y no solo el favorito. Después recibes una evaluación con la rúbrica de persuasión, que se compara con tu autoevaluación y con tu diagnóstico inicial. Cada participante comparte un cambio concreto respecto a su diagnóstico y su plan de 90 días.
 
 **Siguiente paso (opcional):** la habilidad se mantiene con práctica frecuente frente a personas reales. Para seguir practicando, la academia ofrece el **Entrenamiento Continuo**, que se practica en el formato del **Club de Oratoria**: sesiones mensuales con improvisación, discursos preparados y evaluación con rúbrica. Es una opción para seguir; tu plan personal funciona también por tu cuenta.
+
+## Tu entrega
+
+**Consigna:** Registro proponer: presenta tu propuesta final sobre el tema que elegiste, con evidencia y una acción concreta.
+
+**Duración:** de 2 min a 3 min.
+
+**En esta clase se observa especialmente:** la integración del curso y tu avance frente al diagnóstico.
+
+**Cómo entregarla:** cuando termines el paso 5 del entrenamiento, presiona **Ir a la práctica oral**. Ahí verás esta consigna; graba con la cámara del campus o sube tu video y presiona **Entregar grabación**. Puedes ensayar las veces que quieras, pero solo entregas una toma.
+
+**Cómo se revisa:** el Coach Interactivo puede darte un reporte al instante. Tu instructora o instructor revisa tu entrega con la rúbrica del curso y te envía un informe de evaluación, que también sirve de base para la sesión en vivo. Entregar la práctica de cada clase es requisito para tu diploma.

@@ -10,6 +10,8 @@
 - Ordenar tus ideas de apoyo con un criterio lógico explícito (tiempo, estructura o importancia).
 - Entregar una versión de 60 segundos con la conclusión en la primera frase, señales de ruta y un cierre que recapitula.
 
+**Tiempo estimado:** estudio 15 min · entrenamiento 30 min · entrega 5 min.
+
 ## La idea clave
 
 Cuando quieres convencer, tu primer impulso suele ser contar el camino: el contexto, los antecedentes, lo que pasó, lo que pensaste y, al final, lo que propones. Así piensas tú, pero no así escucha tu audiencia. Mientras no conoce tu conclusión, no sabe qué hacer con los datos que le das: no sabe si son importantes, ni para qué sirven.
@@ -71,7 +73,7 @@ Mientras lo ves, observa:
 
 4. **Elige el orden (3 min).** Tiempo, estructura o importancia. Escribe cuál elegiste y por qué.
 
-5. **Graba la versión de 60 segundos.** La conclusión debe estar en la primera frase. Usa al menos una señal de ruta y cierra con una recapitulación de una frase y una petición concreta.
+5. **Graba la versión de 60 segundos.** La conclusión debe estar en la primera frase. Usa al menos una señal de ruta y cierra con una recapitulación de una frase y una petición concreta. **Esta grabación es tu entrega de la clase.**
 
 6. **Observa la grabación.** ¿En qué segundo dijiste tu conclusión? ¿Cuántas ideas de apoyo diste? ¿Alguien que solo escuche los primeros diez segundos sabría qué propones?
 
@@ -145,3 +147,15 @@ R: a · Al hablar, la audiencia no puede volver atrás. Las señales de ruta le 
 3. **Presentaciones de 60 segundos:** cada persona presenta su versión con conclusión primero y recibe retroalimentación sobre agrupación, señales de ruta y cierre.
 
 **Autodidacta:** haz el mismo ejercicio por tu cuenta. Pide a alguien que escuche solo tus primeros diez segundos y te diga qué propones. Después graba la versión completa y autoevalúate con los criterios “claridad de la conclusión” y “llamada a la acción concreta” de la rúbrica.
+
+## Tu entrega
+
+**Consigna:** Tu mensaje en pirámide: conclusión en la primera frase, señales de ruta, recapitulación y una petición concreta.
+
+**Duración:** de 50 a 70 segundos.
+
+**En esta clase se observa especialmente:** conclusión primero y pocas ideas de apoyo bien agrupadas.
+
+**Cómo entregarla:** cuando termines el paso 5 del entrenamiento, presiona **Ir a la práctica oral**. Ahí verás esta consigna; graba con la cámara del campus o sube tu video y presiona **Entregar grabación**. Puedes ensayar las veces que quieras, pero solo entregas una toma.
+
+**Cómo se revisa:** el Coach Interactivo puede darte un reporte al instante. Tu instructora o instructor revisa tu entrega con la rúbrica del curso y te envía un informe de evaluación, que también sirve de base para la sesión en vivo. Entregar la práctica de cada clase es requisito para tu diploma.

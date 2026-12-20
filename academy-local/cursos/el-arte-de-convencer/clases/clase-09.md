@@ -10,6 +10,8 @@
 - Elegir entre secuencia de Monroe, problema–solución–beneficio y PREP según el tiempo y la situación.
 - Responder objeciones con un método de cuatro pasos sin ponerte a la defensiva.
 
+**Tiempo estimado:** estudio 15 min · entrenamiento 55 min · entrega 5 min.
+
 ## La idea clave
 
 En la clase 3 ordenaste ideas para que se entiendan. Hoy usas estructuras para que la gente **actúe**. Muchas presentaciones claras terminan con un “muy interesante” y nada cambia.
@@ -77,7 +79,7 @@ Mientras lo ves, observa:
 
 1. **Propuesta de valor (5 min).** Escribe tu frase con la fórmula. Léela en voz alta: ¿la entendería alguien ajeno a tu área?
 2. **Guion con Monroe (15 min).** Elige una propuesta real. Escribe una o dos frases para cada paso. Incluye el costo de no actuar con una cifra verificable y una historia breve de tu banco en la atención o la visualización.
-3. **Ensayo cronometrado (10 min).** Di tu propuesta en 3 minutos. Si te pasas, recorta la satisfacción, no la necesidad ni la acción. **Graba la versión final.**
+3. **Ensayo cronometrado (10 min).** Di tu propuesta en 3 minutos. Si te pasas, recorta la satisfacción, no la necesidad ni la acción. **Graba la versión final.** **Esta grabación es tu entrega de la clase.**
 4. **Banco de objeciones (5 min).** Escribe las cinco objeciones más probables de tu audiencia.
 5. **Simulacro de objeciones (10 min).** Pide a alguien que te lance tus objeciones al azar, o léelas tú de tarjetas boca abajo. Responde cada una con los cuatro pasos en menos de un minuto.
 6. **PREP (5 min).** Responde con PREP tres preguntas cortas: “¿Por qué ahora?”, “¿Cuánto cuesta?”, “¿Qué pasa si falla?”.
@@ -139,3 +141,15 @@ R: c · Reconocer y aclarar antes de responder te permite conocer la objeción r
 **Mentoría (Zoom 60 min o presencial 75 min, aula invertida).** Trae tu propuesta de 3 minutos ensayada y tus cinco objeciones escritas. En tríos: una persona presenta, otra hace de comité y lanza dos objeciones del banco del presentador más una sorpresa, y la tercera evalúa con la rúbrica del curso los criterios “respuesta a la objeción principal” y “llamada a la acción concreta”. Se rotan los papeles. El instructor cierra con una ronda rápida de PREP: preguntas al azar, 45 segundos por respuesta.
 
 **Autodidacta.** Graba tu propuesta y el simulacro de objeciones con tarjetas al azar. Revísalas con el Coach Interactivo y autoevalúate con la rúbrica en “respuesta a la objeción principal” y “llamada a la acción concreta”.
+
+## Tu entrega
+
+**Consigna:** Tu propuesta con la secuencia de Monroe: de la atención a una acción concreta con fecha.
+
+**Duración:** de 2 min 30 s a 3 min.
+
+**En esta clase se observa especialmente:** que la necesidad se sienta antes de la solución.
+
+**Cómo entregarla:** cuando termines el paso 3 del entrenamiento, presiona **Ir a la práctica oral**. Ahí verás esta consigna; graba con la cámara del campus o sube tu video y presiona **Entregar grabación**. Puedes ensayar las veces que quieras, pero solo entregas una toma.
+
+**Cómo se revisa:** el Coach Interactivo puede darte un reporte al instante. Tu instructora o instructor revisa tu entrega con la rúbrica del curso y te envía un informe de evaluación, que también sirve de base para la sesión en vivo. Entregar la práctica de cada clase es requisito para tu diploma.

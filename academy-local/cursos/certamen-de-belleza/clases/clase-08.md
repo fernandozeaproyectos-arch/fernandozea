@@ -10,6 +10,8 @@
 - Usar mirada, manos, sonrisa y postura de forma congruente con lo que dices.
 - Presentarte de pie y sentada manteniendo la misma presencia.
 
+**Tiempo estimado:** estudio 15 min · entrenamiento 30 min · entrega 5 min.
+
 ## La idea clave
 
 **Congruencia, no poses**
@@ -67,7 +69,7 @@ Mientras lo ves, observa:
 
 4. **Sonrisa contextual (3 min).** Di dos frases: una sobre algo que te alegra y otra sobre una causa difícil. Observa si tu expresión cambia con el contenido.
 
-5. **De pie y sentada (5 min).** Graba en el Estudio de Práctica, categoría de certamen, la misma presentación de 45 segundos de pie y sentada.
+5. **De pie y sentada (5 min).** Graba en el Estudio de Práctica, categoría de certamen, la misma presentación de 45 segundos de pie y sentada. **Esta grabación es tu entrega de la clase.**
 
 6. **Coach Interactivo y rúbrica.** Analiza la toma de pie y califica del 1 al 5 tu mirada, manos, sonrisa y postura.
 
@@ -139,3 +141,15 @@ Sesión para la **mentoría en vivo** (Zoom 60 min o presencial 75 min). Si estu
 3. **Entrada, presentación y salida:** se practica el recorrido completo en el escenario o frente a la cámara.
 
 4. **Retroalimentación** sobre un gesto que ayuda y uno que conviene sustituir.
+
+## Tu entrega
+
+**Consigna:** Tu presentación de 45 segundos de pie, cuidando mirada, manos, sonrisa y postura.
+
+**Duración:** de 40 a 50 segundos.
+
+**En esta clase se observa especialmente:** congruencia entre lo que dices y lo que expresa tu cuerpo.
+
+**Cómo entregarla:** cuando termines el paso 5 del entrenamiento, presiona **Ir a la práctica oral**. Ahí verás esta consigna; graba con la cámara del campus o sube tu video y presiona **Entregar grabación**. Puedes ensayar las veces que quieras, pero solo entregas una toma.
+
+**Cómo se revisa:** el Coach Interactivo puede darte un reporte al instante. Tu instructora o instructor revisa tu entrega con la rúbrica del curso y te envía un informe de evaluación, que también sirve de base para la sesión en vivo. Entregar la práctica de cada clase es requisito para tu diploma.

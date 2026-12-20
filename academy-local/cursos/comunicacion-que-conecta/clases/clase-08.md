@@ -10,6 +10,8 @@
 - Aplicar una pausa de regulación (respiración y reinterpretación) antes de responder.
 - Detectar una creencia que te limita y reescribirla con evidencia.
 
+**Tiempo estimado:** estudio 15 min · entrenamiento 40 min · entrega 5 min.
+
 ## La idea clave
 
 En la clase 7 aprendiste a decir lo que sientes sin acusar. Pero a veces la emoción llega antes que
@@ -112,7 +114,7 @@ Total aproximado: 35 minutos.
    límite me van a dejar de querer”). Busca evidencia a favor y en contra. Escribe una creencia
    alternativa realista, no un eslogan positivo: “Algunas personas pueden molestarse al principio;
    las relaciones sanas aguantan un límite dicho con respeto”.
-5. **Grabación (5 min).** Grábate respondiendo a una provocación que alguien te lee en voz alta (o
+5. **Grabación (5 min).** Grábate respondiendo a una provocación que alguien te lee en voz alta (o **Esta grabación es tu entrega de la clase.**
    que tú grabas antes): primero pausa y exhalación, después la frase puente y tu respuesta. Sube el
    video al **Coach Interactivo** y observa si tu ritmo y tu tono reflejan calma o prisa.
 
@@ -187,3 +189,15 @@ Aula invertida: la sesión es para practicar bajo presión controlada.
 **Autodidacta.** Pide a alguien de confianza que te lea tres provocaciones distintas y grábate
 respondiendo con pausa, nombre de la emoción y frase puente. Autoevalúate con la rúbrica y anota en
 tu bitácora lo que aprendiste.
+
+## Tu entrega
+
+**Consigna:** Responde a una provocación: pausa y exhalación, una frase puente y tu respuesta serena.
+
+**Duración:** de 40 a 90 segundos.
+
+**En esta clase se observa especialmente:** que tu ritmo y tu tono reflejen calma y no prisa.
+
+**Cómo entregarla:** cuando termines el paso 5 del entrenamiento, presiona **Ir a la práctica oral**. Ahí verás esta consigna; graba con la cámara del campus o sube tu video y presiona **Entregar grabación**. Puedes ensayar las veces que quieras, pero solo entregas una toma.
+
+**Cómo se revisa:** el Coach Interactivo puede darte un reporte al instante. Tu instructora o instructor revisa tu entrega con la rúbrica del curso y te envía un informe de evaluación, que también sirve de base para la sesión en vivo. Entregar la práctica de cada clase es requisito para tu diploma.

@@ -7,6 +7,8 @@
 ## Lo que vas a lograr
 
 - Preparar una conversación difícil distinguiendo lo que pasó, lo que se siente y lo que está en
+
+**Tiempo estimado:** estudio 15 min · entrenamiento 45 min · entrega 5 min.
   juego para cada identidad.
 - Dar retroalimentación con la estructura situación, conducta e impacto, y cerrar con un acuerdo.
 - Pedir y recibir retroalimentación sin defenderte de inmediato.
@@ -102,7 +104,7 @@ Total aproximado: 40 minutos.
    cada uno. Marca qué información te falta.
 3. **Guion de apertura (5 min).** Redacta tu primera frase describiendo la diferencia de visiones e
    invitando a conversar. Léela en voz alta hasta que suene natural.
-4. **Ensayo grabado (10 min).** Pide a alguien de confianza que interprete a la otra persona, o
+4. **Ensayo grabado (10 min).** Pide a alguien de confianza que interprete a la otra persona, o **Esta grabación es tu entrega de la clase.**
    graba las dos voces tú mismo. Practica los cuatro tiempos en cinco minutos como máximo. Sube la
    grabación al **Coach Interactivo** y revisa: ¿preguntaste más de lo que afirmaste?, ¿cerraste con
    un acuerdo concreto?
@@ -182,3 +184,15 @@ final.
 **Autodidacta.** Ensaya tu conversación grabada con una persona de confianza o en voz alta frente a
 la cámara. Autoevalúate con la rúbrica completa y escribe una retroalimentación de situación,
 conducta e impacto para ti mismo sobre tu ensayo.
+
+## Tu entrega
+
+**Consigna:** Ensayo de tu conversación difícil: apertura y los primeros tiempos, hasta proponer un acuerdo.
+
+**Duración:** de 2 min a 3 min.
+
+**En esta clase se observa especialmente:** abrir sin culpar, preguntar más de lo que afirmas y cerrar con un acuerdo.
+
+**Cómo entregarla:** cuando termines el paso 4 del entrenamiento, presiona **Ir a la práctica oral**. Ahí verás esta consigna; graba con la cámara del campus o sube tu video y presiona **Entregar grabación**. Puedes ensayar las veces que quieras, pero solo entregas una toma.
+
+**Cómo se revisa:** el Coach Interactivo puede darte un reporte al instante. Tu instructora o instructor revisa tu entrega con la rúbrica del curso y te envía un informe de evaluación, que también sirve de base para la sesión en vivo. Entregar la práctica de cada clase es requisito para tu diploma.

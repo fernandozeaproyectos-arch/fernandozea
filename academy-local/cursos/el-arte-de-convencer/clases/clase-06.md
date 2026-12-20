@@ -10,6 +10,8 @@
 - Construir una historia breve con personaje, deseo, obstáculo, punto de giro, cambio y mensaje, al servicio de un argumento.
 - Presentar el reto integrador: un discurso de 2 minutos que defiende una idea con una historia, una evidencia y una llamada a la acción concreta.
 
+**Tiempo estimado:** estudio 15 min · entrenamiento 40 min · entrega 5 min.
+
 ## La idea clave
 
 La narrativa (*storytelling*) no es un adorno: es una forma de argumentar que muestra en un caso concreto lo que tus datos dicen en general.
@@ -73,7 +75,7 @@ Este es tu **reto integrador**: reúne audiencia, pirámide, argumento, revisió
 
 5. **Escribe tu llamada a la acción (3 min).** Concreta, posible y con fecha o primer paso: qué, quién y cuándo.
 
-6. **Ensaya y graba (2 min con cronómetro).** Estructura sugerida: conclusión breve, historia, evidencia, respuesta a la objeción principal y llamada a la acción. Graba en una sola toma.
+6. **Ensaya y graba (2 min con cronómetro).** Estructura sugerida: conclusión breve, historia, evidencia, respuesta a la objeción principal y llamada a la acción. Graba en una sola toma. **Esta grabación es tu entrega de la clase.**
 
 7. **Coach Interactivo.** Analiza tu grabación con el Coach Interactivo para revisar estructura, claridad del mensaje y cierre.
 
@@ -146,3 +148,15 @@ Esta sesión es **en vivo para las dos modalidades** (autodidacta y mentoría), 
 3. **Comparación:** cada persona identifica su mayor avance frente al diagnóstico de la clase 1.
 
 4. **Plan para la segunda mitad:** cada quien define el criterio de la rúbrica que trabajará con prioridad en las clases 7 a 12.
+
+## Tu entrega
+
+**Consigna:** Reto integrador: defiende tu idea con una historia, una evidencia y una llamada a la acción concreta.
+
+**Duración:** de 1 min 40 s a 2 min 10 s.
+
+**En esta clase se observa especialmente:** historia al servicio del argumento y una acción con fecha.
+
+**Cómo entregarla:** cuando termines el paso 6 del entrenamiento, presiona **Ir a la práctica oral**. Ahí verás esta consigna; graba con la cámara del campus o sube tu video y presiona **Entregar grabación**. Puedes ensayar las veces que quieras, pero solo entregas una toma.
+
+**Cómo se revisa:** el Coach Interactivo puede darte un reporte al instante. Tu instructora o instructor revisa tu entrega con la rúbrica del curso y te envía un informe de evaluación, que también sirve de base para la sesión en vivo. Entregar la práctica de cada clase es requisito para tu diploma.

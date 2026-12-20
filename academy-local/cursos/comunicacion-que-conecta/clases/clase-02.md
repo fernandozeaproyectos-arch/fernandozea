@@ -10,6 +10,8 @@
 - Elegir el canal adecuado para cada tipo de mensaje y justificar cuándo conviene llamar, escribir o hablar en persona.
 - Auditar una semana de tus conversaciones y detectar un hábito que te cuesta claridad o relaciones.
 
+**Tiempo estimado:** estudio 15 min · entrenamiento 35 min · entrega 5 min.
+
 ## La idea clave
 
 Solemos pensar que comunicar es decir algo. En realidad, comunicar es lograr que algo llegue y produzca un efecto. Entre lo que quieres decir y lo que la otra persona entiende hay un camino lleno de obstáculos, y conocerlo te ayuda a prevenir malentendidos.
@@ -68,7 +70,7 @@ Mientras lo ves, observa:
 
 3. **Reescribe un mensaje (5 min).** Elige un mensaje que hayas enviado y que generó confusión. Reescríbelo con contexto, petición y tono explícitos.
 
-4. **Graba un mensaje de voz de 1 minuto (cronómetro).** Transmite el mismo contenido hablado, como si lo dejaras en un audio. Escúchalo: ¿el tono ayuda o confunde? Si quieres un análisis de claridad y ritmo, súbelo al Coach Interactivo.
+4. **Graba un mensaje de voz de 1 minuto (cronómetro).** Transmite el mismo contenido hablado, como si lo dejaras en un audio. Escúchalo: ¿el tono ayuda o confunde? Si quieres un análisis de claridad y ritmo, súbelo al Coach Interactivo. **Esta grabación es tu entrega de la clase.**
 
 5. **Diseña una regla personal (3 min).** Por ejemplo: “Si un tema lleva tres mensajes sin resolverse, propongo una llamada”. Escríbela y aplícala durante la semana siguiente.
 
@@ -135,3 +137,15 @@ R: b · Cada persona interpreta desde su experiencia. Quien comunica es responsa
 Esta es una **sesión de mentoría** (Zoom 60 min o presencial en Guadalajara 75 min) con aula invertida: llegas con la clase estudiada y tu auditoría iniciada. En tríos se rotan tres roles: **quien habla** presenta un malentendido real de su auditoría y el mensaje reescrito; **quien responde** reacciona como lo haría la otra persona; **quien observa** usa la rúbrica de conversación y señala el ruido y el canal. Después se repite la conversación en el canal mejor elegido. El instructor cierra con correcciones y la tarea de la clase 3.
 
 **Si estudias en autodidacta:** haz la misma práctica por tu cuenta. Elige un malentendido de tu auditoría, graba el mensaje original leído en voz alta y luego tu versión mejorada, y autoevalúate con la rúbrica de conversación: claridad de la petición, tono, respeto y siguiente paso.
+
+## Tu entrega
+
+**Consigna:** Transmite en voz alta el mensaje que reescribiste esta semana, como si lo dejaras en un audio a esa persona.
+
+**Duración:** de 50 a 70 segundos.
+
+**En esta clase se observa especialmente:** que el mensaje llegue claro y el tono ayude en lugar de confundir.
+
+**Cómo entregarla:** cuando termines el paso 4 del entrenamiento, presiona **Ir a la práctica oral**. Ahí verás esta consigna; graba con la cámara del campus o sube tu video y presiona **Entregar grabación**. Puedes ensayar las veces que quieras, pero solo entregas una toma.
+
+**Cómo se revisa:** el Coach Interactivo puede darte un reporte al instante. Tu instructora o instructor revisa tu entrega con la rúbrica del curso y te envía un informe de evaluación, que también sirve de base para la sesión en vivo. Entregar la práctica de cada clase es requisito para tu diploma.

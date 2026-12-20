@@ -12,6 +12,14 @@ export type CourseUnit = {
   answerSource?: { unitId: string; offset: number };
   sessionNumber?: number;
   guidedSlides?: GuidedSlide[];
+  /** The oral practice the student hands in for this class (see "Tu entrega"). */
+  assignment?: ClassAssignment;
+};
+export type ClassAssignment = {
+  prompt: string;
+  minSeconds: number;
+  maxSeconds: number;
+  focus: string;
 };
 export type Course = {
   title: string;

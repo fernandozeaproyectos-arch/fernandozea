@@ -10,6 +10,8 @@
 - Reducir tus muletillas sustituyéndolas por pausas con intención.
 - Presentar el Reto 2 “Lo que me importa” en dos minutos y medirlo con el Coach Interactivo.
 
+**Tiempo estimado:** estudio 15 min · entrenamiento 45 min · entrega 5 min.
+
 ## La idea clave
 
 **Tu voz es un instrumento que se entrena**
@@ -82,7 +84,7 @@ Mientras lo ves, observa:
 
 4. **Prepara el Reto 2 (10 min).** Escribe solo tus palabras clave y las transiciones entre ideas.
 
-5. **Graba el Reto 2 (2 min).** En el Estudio de Práctica.
+5. **Graba el Reto 2 (2 min).** En el Estudio de Práctica. **Esta grabación es tu entrega de la clase.**
 
 6. **Coach Interactivo.** Revisa palabras por minuto, número de pausas, pausas largas y muletillas. Compara con tu diagnóstico de la clase 1 y con el Reto 1.
 
@@ -154,3 +156,15 @@ Sesión para la **mentoría en vivo** (Zoom 60 min o presencial 75 min). Si estu
 3. **Repetición inmediata:** el instructor elige el fragmento con más muletillas y la persona lo repite con pausas.
 
 4. **Retroalimentación** sobre volumen, énfasis y ritmo.
+
+## Tu entrega
+
+**Consigna:** Reto 2 «Lo que me importa»: explica en dos minutos algo que te importa de verdad.
+
+**Duración:** de 1 min 40 s a 2 min 10 s.
+
+**En esta clase se observa especialmente:** volumen, ritmo, énfasis y pausas en lugar de muletillas.
+
+**Cómo entregarla:** cuando termines el paso 5 del entrenamiento, presiona **Ir a la práctica oral**. Ahí verás esta consigna; graba con la cámara del campus o sube tu video y presiona **Entregar grabación**. Puedes ensayar las veces que quieras, pero solo entregas una toma.
+
+**Cómo se revisa:** el Coach Interactivo puede darte un reporte al instante. Tu instructora o instructor revisa tu entrega con la rúbrica del curso y te envía un informe de evaluación, que también sirve de base para la sesión en vivo. Entregar la práctica de cada clase es requisito para tu diploma.

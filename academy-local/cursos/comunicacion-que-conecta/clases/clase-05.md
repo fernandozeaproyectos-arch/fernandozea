@@ -10,6 +10,8 @@
 - Hacer preguntas abiertas que amplíen la conversación en lugar de dirigirla.
 - Validar la emoción de alguien sin necesidad de darle la razón, e identificar la necesidad detrás de sus palabras.
 
+**Tiempo estimado:** estudio 15 min · entrenamiento 20 min · entrega 5 min.
+
 ## La idea clave
 
 La mayoría de las personas escucha para responder. Mientras el otro habla, preparamos el argumento, el consejo o la anécdota propia. Escuchar para comprender es otra cosa: tu primer objetivo es entender lo que la otra persona quiere decir, y solo después, decidir qué responder.
@@ -128,3 +130,15 @@ R: b · Chartrand y Bargh (1999) estudiaron una imitación tan sutil que nadie l
 Esta es una **sesión de mentoría** (Zoom 60 min o presencial en Guadalajara 75 min) con aula invertida. En tríos con roles rotativos, **quien habla** cuenta durante 3 minutos una situación real que le preocupa; **quien responde** solo puede parafrasear, preguntar abierto y validar; **quien observa** usa la rúbrica de conversación, sobre todo el criterio de escucha y paráfrasis, y cuenta interrupciones y preguntas. Al final, quien habló dice en qué momento se sintió más comprendido. El instructor da retroalimentación y deja la tarea de la clase 6: preparar el reto integrador.
 
 **Si estudias en autodidacta:** haz el ejercicio de 3 minutos con una persona de confianza, graba el audio con su permiso y autoevalúate con la rúbrica de conversación. Usa el conteo de interrupciones, paráfrasis y preguntas como tu evidencia.
+
+## Tu entrega
+
+**Consigna:** Escucha activa: resume con tus palabras lo que te contó alguien esta semana, valida su emoción y termina con una pregunta abierta.
+
+**Duración:** de 1 min a 2 min.
+
+**En esta clase se observa especialmente:** parafrasear con precisión y validar sin dar consejos.
+
+**Cómo entregarla:** después del ejercicio de escucha de esta clase, presiona **Ir a la práctica oral**. Ahí verás esta consigna; graba con la cámara del campus o sube tu video y presiona **Entregar grabación**. Puedes ensayar las veces que quieras, pero solo entregas una toma.
+
+**Cómo se revisa:** el Coach Interactivo puede darte un reporte al instante. Tu instructora o instructor revisa tu entrega con la rúbrica del curso y te envía un informe de evaluación, que también sirve de base para la sesión en vivo. Entregar la práctica de cada clase es requisito para tu diploma.

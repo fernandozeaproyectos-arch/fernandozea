@@ -7,6 +7,8 @@
 ## Lo que vas a lograr
 
 - Conducir una conversación difícil simulada aplicando las herramientas del curso y evaluarla con la
+
+**Tiempo estimado:** estudio 15 min · entrenamiento 65 min · entrega 5 min.
   rúbrica.
 - Comparar tu mapa de 8 competencias y tu diagnóstico de la clase 1 con tu desempeño actual.
 - Diseñar un plan semanal de práctica para sostener tus avances en la vida diaria.
@@ -99,7 +101,7 @@ Total aproximado: 60 minutos, en uno o dos días.
 3. **Autoevaluación con la rúbrica (10 min).** Califica de 1 a 5: claridad de la petición, escucha y
    paráfrasis, tono y cuerpo congruentes, manejo de la emoción, respeto por la otra persona, acuerdo o
    siguiente paso. Anota el minuto exacto de un acierto y de una mejora.
-4. **Graba tu mensaje de 3 minutos (8 min).** Con cronómetro. Sube ambas grabaciones al **Coach
+4. **Graba tu mensaje de 3 minutos (8 min).** Con cronómetro. Sube ambas grabaciones al **Coach **Esta grabación es tu entrega de la clase.**
    Interactivo** para revisar ritmo, pausas, muletillas y claridad, y compara su análisis con el de
    tu diagnóstico.
 5. **Mapa final y comparación (7 min).** Califica de nuevo las 8 competencias. Después pon lado a lado
@@ -182,3 +184,15 @@ recibe la confirmación de su evaluación para el certificado.
 en el **Entrenamiento Continuo**, cuyas clases se practican en el formato del **Club de Oratoria**:
 sesiones periódicas con retos mensuales, roles rotativos y retroalimentación con rúbrica. Es la
 manera más sencilla de convertir tu plan de hábitos en práctica constante.
+
+## Tu entrega
+
+**Consigna:** Tu mensaje final de tres minutos: lo que cambió en tu forma de comunicarte y lo que vas a sostener.
+
+**Duración:** de 2 min 30 s a 3 min.
+
+**En esta clase se observa especialmente:** la integración del curso y tu avance frente al diagnóstico.
+
+**Cómo entregarla:** cuando termines el paso 4 del entrenamiento, presiona **Ir a la práctica oral**. Ahí verás esta consigna; graba con la cámara del campus o sube tu video y presiona **Entregar grabación**. Puedes ensayar las veces que quieras, pero solo entregas una toma.
+
+**Cómo se revisa:** el Coach Interactivo puede darte un reporte al instante. Tu instructora o instructor revisa tu entrega con la rúbrica del curso y te envía un informe de evaluación, que también sirve de base para la sesión en vivo. Entregar la práctica de cada clase es requisito para tu diploma.

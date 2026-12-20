@@ -10,6 +10,8 @@
 - Hablar frente a una cámara con naturalidad: mirada al lente, encuadre, luz y ritmo.
 - Grabar un video vertical de 30 segundos con un mensaje claro para tus redes.
 
+**Tiempo estimado:** estudio 15 min · entrenamiento 35 min · entrega 5 min.
+
 ## La idea clave
 
 **Presencia es atención, no tamaño**
@@ -70,7 +72,7 @@ Mientras lo ves o lo lees, observa:
 
 4. **Simulación de televisión (3 min).** Pide a alguien que te haga una pregunta y responde en 20 segundos mirando a esa persona.
 
-5. **Video vertical de 30 segundos.** En el Estudio de Práctica, categoría de certamen: idea principal en los primeros tres segundos, una sola idea y cierre con invitación.
+5. **Video vertical de 30 segundos.** En el Estudio de Práctica, categoría de certamen: idea principal en los primeros tres segundos, una sola idea y cierre con invitación. **Esta grabación es tu entrega de la clase.**
 
 6. **Coach Interactivo.** Revisa ritmo y claridad del video vertical.
 
@@ -141,3 +143,15 @@ Sesión para la **mentoría en vivo** (Zoom 60 min o presencial 75 min). Si estu
 3. **Revisión de videos:** el grupo comenta qué se entiende en los primeros tres segundos de cada video.
 
 4. **Retroalimentación** sobre presencia, adaptación al formato y claridad.
+
+## Tu entrega
+
+**Consigna:** Video vertical sobre tu causa: la idea principal en los primeros tres segundos, una sola idea y una invitación al final.
+
+**Duración:** de 25 a 35 segundos.
+
+**En esta clase se observa especialmente:** presencia frente a la cámara y un mensaje claro desde el inicio.
+
+**Cómo entregarla:** cuando termines el paso 5 del entrenamiento, presiona **Ir a la práctica oral**. Ahí verás esta consigna; graba con la cámara del campus o sube tu video y presiona **Entregar grabación**. Puedes ensayar las veces que quieras, pero solo entregas una toma.
+
+**Cómo se revisa:** el Coach Interactivo puede darte un reporte al instante. Tu instructora o instructor revisa tu entrega con la rúbrica del curso y te envía un informe de evaluación, que también sirve de base para la sesión en vivo. Entregar la práctica de cada clase es requisito para tu diploma.

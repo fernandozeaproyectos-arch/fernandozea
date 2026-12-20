@@ -10,6 +10,8 @@
 - Responder temas al azar en 15 y en 45 segundos manteniendo una idea central.
 - Presentar en vivo tu avance a mitad del curso y compararlo con tu diagnóstico.
 
+**Tiempo estimado:** estudio 15 min · entrenamiento 35 min · entrega 5 min.
+
 ## La idea clave
 
 **Memorizar no es prepararse**
@@ -68,7 +70,7 @@ Mientras lo ves, observa:
 
 5. **Juego del Anexo B (5 min).** Practica uno de los juegos de agilidad mental de tu Anexo B.
 
-6. **Graba tu avance (60 s).** En el Estudio de Práctica, categoría de criterio, responde una pregunta al azar. Compárala con tu diagnóstico de la clase 1.
+6. **Graba tu avance (60 s).** En el Estudio de Práctica, categoría de criterio, responde una pregunta al azar. Compárala con tu diagnóstico de la clase 1. **Esta grabación es tu entrega de la clase.**
 
 7. **Coach Interactivo.** Revisa ritmo, pausas y muletillas, y anota tu avance.
 
@@ -139,3 +141,15 @@ Esta sesión es **en vivo para las dos modalidades** (autodidacta y mentoría), 
 3. **Retroalimentación de mitad de curso:** una fortaleza consolidada y una prioridad para las siguientes seis clases.
 
 4. **Compromiso:** cada participante ajusta sus metas para la simulación final.
+
+## Tu entrega
+
+**Consigna:** Responde una pregunta del Anexo A que no hayas visto antes, con una de las tres estructuras rápidas.
+
+**Duración:** de 45 a 60 segundos.
+
+**En esta clase se observa especialmente:** organizar tu respuesta en segundos y tu avance frente a la clase 1.
+
+**Cómo entregarla:** cuando termines el paso 6 del entrenamiento, presiona **Ir a la práctica oral**. Ahí verás esta consigna; graba con la cámara del campus o sube tu video y presiona **Entregar grabación**. Puedes ensayar las veces que quieras, pero solo entregas una toma.
+
+**Cómo se revisa:** el Coach Interactivo puede darte un reporte al instante. Tu instructora o instructor revisa tu entrega con la rúbrica del curso y te envía un informe de evaluación, que también sirve de base para la sesión en vivo. Entregar la práctica de cada clase es requisito para tu diploma.

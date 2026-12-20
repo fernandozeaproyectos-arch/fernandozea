@@ -10,6 +10,8 @@
 - Construir un discurso persuasivo con los cinco pasos de la secuencia de Monroe.
 - Responder la objeción principal de tu audiencia dentro de tu propio discurso.
 
+**Tiempo estimado:** estudio 15 min · entrenamiento 50 min · entrega 5 min.
+
 ## La idea clave
 
 **La credibilidad se construye antes, durante y después**
@@ -83,7 +85,7 @@ Mientras lo ves, observa:
 
 4. **Revisión ética (3 min).** Lee tu discurso y responde: ¿podría explicar abiertamente todo lo que hice para convencer?
 
-5. **Graba (3 min).** En el Estudio de Práctica, presenta tu discurso persuasivo completo.
+5. **Graba (3 min).** En el Estudio de Práctica, presenta tu discurso persuasivo completo. **Esta grabación es tu entrega de la clase.**
 
 6. **Coach Interactivo.** Revisa la estructura (apertura, desarrollo y cierre) y el mensaje central. Verifica que tu llamada a la acción sea clara.
 
@@ -154,3 +156,15 @@ Sesión para la **mentoría en vivo** (Zoom 60 min o presencial 75 min). Si estu
 3. **Revisión ética en grupo:** ¿algún argumento exageró o escondió información?
 
 4. **Retroalimentación** sobre credibilidad, estructura y llamada a la acción.
+
+## Tu entrega
+
+**Consigna:** Presenta tu discurso persuasivo completo con la secuencia de Monroe y responde dentro de él la objeción principal.
+
+**Duración:** de 2 min 30 s a 3 min.
+
+**En esta clase se observa especialmente:** credibilidad, la secuencia completa y la objeción respondida.
+
+**Cómo entregarla:** cuando termines el paso 5 del entrenamiento, presiona **Ir a la práctica oral**. Ahí verás esta consigna; graba con la cámara del campus o sube tu video y presiona **Entregar grabación**. Puedes ensayar las veces que quieras, pero solo entregas una toma.
+
+**Cómo se revisa:** el Coach Interactivo puede darte un reporte al instante. Tu instructora o instructor revisa tu entrega con la rúbrica del curso y te envía un informe de evaluación, que también sirve de base para la sesión en vivo. Entregar la práctica de cada clase es requisito para tu diploma.

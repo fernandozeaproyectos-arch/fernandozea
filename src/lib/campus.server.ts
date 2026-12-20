@@ -1,6 +1,11 @@
 import { continuousCourse } from "../../academy-local/course/continuous";
 import { guidedSessions } from "../../academy-local/course/guided-sessions";
-import { liveCourse, parsePreviewCourse, previewCourse } from "./campus-preview-courses.server";
+import {
+  liveAssignment,
+  liveCourse,
+  parsePreviewCourse,
+  previewCourse,
+} from "./campus-preview-courses.server";
 import {
   labAction,
   labCatalogSchema,
@@ -648,6 +653,90 @@ export async function handleCampus(request: Request, env: unknown): Promise<Resp
             }),
           });
           return result.ok ? reply(200, (await result.json())[0] ?? null) : adminRpcError(result);
+        }
+        case "assignment": {
+          // The class assignment comes from the course on the server, never from the browser.
+          const assignment = liveAssignment(payload.lesson);
+          if (!assignment) return reply(400, { error: "assignment" });
+          const lessons = await rpc("academy_my_lessons", params);
+          if (!lessons.ok) return adminRpcError(lessons);
+          const unlocked = z.array(z.number().int()).safeParse(await lessons.json());
+          if (!unlocked.success || !unlocked.data.includes(payload.lesson))
+            return reply(403, { error: "access" });
+          const identity = await upstream("/auth/v1/user", publicKey, {
+            headers: { Authorization: `Bearer ${session.data}` },
+          });
+          if (!identity.ok) return adminRpcError(identity);
+          const student = z.object({ id: z.string().uuid() }).parse(await identity.json()).id;
+          const key = z
+            .string()
+            .min(1)
+            .safeParse(bindings.SUPABASE_SERVICE_ROLE_KEY ?? bindings.ACADEMY_SUPABASE_SERVICE_KEY);
+          if (!key.success) return reply(503, { error: "assignment-unavailable" });
+          const service = {
+            ...(key.data.startsWith("sb_") ? {} : { Authorization: `Bearer ${key.data}` }),
+            "Content-Type": "application/json",
+          };
+          const prompt = `Entrega de la clase ${String(payload.lesson).padStart(2, "0")} · ${assignment.prompt}`;
+          const question = await upstream(
+            "/rest/v1/academy_practice_questions?on_conflict=prompt&select=id,prompt,category,difficulty",
+            key.data,
+            {
+              method: "POST",
+              headers: { ...service, Prefer: "resolution=merge-duplicates,return=representation" },
+              body: JSON.stringify({
+                lesson: payload.lesson,
+                category: "criterio",
+                difficulty: 1,
+                prompt,
+              }),
+            },
+          );
+          if (!question.ok) {
+            console.error("campus assignment question", question.status, await question.text());
+            return reply(503, { error: "assignment-unavailable" });
+          }
+          const [row] = z
+            .array(z.object({ id: z.number(), category: z.string(), difficulty: z.number() }))
+            .parse(await question.json());
+          const created = await upstream(
+            "/rest/v1/academy_practice_attempts?on_conflict=student_id,question_id",
+            key.data,
+            {
+              method: "POST",
+              headers: { ...service, Prefer: "resolution=ignore-duplicates,return=minimal" },
+              body: JSON.stringify({
+                program_id: programId,
+                student_id: student,
+                question_id: row.id,
+              }),
+            },
+          );
+          if (!created.ok) {
+            console.error("campus assignment attempt", created.status, await created.text());
+            return reply(503, { error: "assignment-unavailable" });
+          }
+          const query = new URLSearchParams({
+            select: "id,submitted_at",
+            program_id: `eq.${programId}`,
+            student_id: `eq.${student}`,
+            question_id: `eq.${row.id}`,
+          });
+          const attempt = await upstream(`/rest/v1/academy_practice_attempts?${query}`, key.data, {
+            headers: service,
+          });
+          if (!attempt.ok) return reply(503, { error: "assignment-unavailable" });
+          const [found] = z
+            .array(z.object({ id: z.string().uuid(), submitted_at: z.string().nullable() }))
+            .parse(await attempt.json());
+          if (!found) return reply(503, { error: "assignment-unavailable" });
+          return reply(200, {
+            id: found.id,
+            prompt,
+            category: row.category,
+            difficulty: row.difficulty,
+            submitted_at: found.submitted_at,
+          });
         }
         case "submit": {
           const result = await rpc("academy_practice_submit", {

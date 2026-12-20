@@ -128,6 +128,7 @@ def parse_class(path: Path) -> dict:
         letters = "abcd"[: len(q["options"])]
         if q["answer"] not in letters:
             raise ValueError(f"{path}: respuesta inválida {q['answer']!r}")
+    assignment = parse_assignment(path)
     return {
         "id": f"clase-{number:02d}",
         "kind": "session",
@@ -136,6 +137,39 @@ def parse_class(path: Path) -> dict:
         "liveForAll": number in LIVE_FOR_ALL,
         "blocks": blocks,
         "quiz": quiz,
+        "assignment": assignment,
+    }
+
+
+def parse_assignment(path: Path) -> dict:
+    """La sección '## Tu entrega' define la práctica oral que la persona entrega en esa clase."""
+    text = path.read_text(encoding="utf-8")
+    section = re.search(r"^## Tu entrega\n(.*?)(?=^## |\Z)", text, re.S | re.M)
+    if not section:
+        raise ValueError(f"{path}: falta '## Tu entrega'")
+    body = section.group(1)
+    prompt = re.search(r"\*\*Consigna:\*\* (.+)", body)
+    duration = re.search(r"\*\*Duración:\*\* de (.+?) a (.+?)\.\n", body)
+    focus = re.search(r"\*\*En esta clase se observa especialmente:\*\* (.+?)\.\n", body)
+    if not prompt or not duration or not focus:
+        raise ValueError(f"{path}: 'Tu entrega' necesita consigna, duración y foco")
+
+    def seconds(value: str) -> int:
+        total = 0
+        for amount, unit in re.findall(r"(\d+) (segundos|min|s)\b", value):
+            total += int(amount) * (60 if unit == "min" else 1)
+        if not total:
+            raise ValueError(f"{path}: duración inválida {value!r}")
+        return total
+
+    low, high = seconds(duration.group(1) + (" segundos" if duration.group(1).isdigit() else "")), seconds(duration.group(2))
+    if not 1 <= low <= high <= 180:
+        raise ValueError(f"{path}: la entrega debe durar como máximo 3 minutos")
+    return {
+        "prompt": plain(prompt.group(1).strip()),
+        "minSeconds": low,
+        "maxSeconds": high,
+        "focus": plain(focus.group(1).strip()),
     }
 
 

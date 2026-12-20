@@ -10,6 +10,8 @@
 - Responder la pregunta exacta con un método de cuatro pasos y sostener repreguntas.
 - Responder con honestidad cuando no sabes algo, sin perder seguridad.
 
+**Tiempo estimado:** estudio 15 min · entrenamiento 40 min · entrega 5 min.
+
 ## La idea clave
 
 **La entrevista privada es una conversación, no un examen oral**
@@ -74,7 +76,7 @@ Mientras lo ves, observa:
 
 4. **Respuesta honesta (3 min).** Pide una pregunta sobre un tema que no conozcas y responde reconociendo lo que no sabes.
 
-5. **Graba tu respuesta clave (60 s).** En el Estudio de Práctica, categoría de criterio, responde “¿Por qué deberíamos elegirte a ti?”.
+5. **Graba tu respuesta clave (60 s).** En el Estudio de Práctica, categoría de criterio, responde “¿Por qué deberíamos elegirte a ti?”. **Esta grabación es tu entrega de la clase.**
 
 6. **Coach Interactivo.** Revisa si respondiste en la primera frase y si cerraste sin alargarte.
 
@@ -145,3 +147,15 @@ Sesión para la **mentoría en vivo** (Zoom 60 min o presencial 75 min). Si estu
 3. **Pregunta sin respuesta:** se practica responder con honestidad a un tema desconocido.
 
 4. **Retroalimentación** con la rúbrica: ¿respondió la pregunta exacta?, ¿sostuvo la repregunta?, ¿cerró con claridad?
+
+## Tu entrega
+
+**Consigna:** Responde «¿Por qué deberíamos elegirte a ti?» con el método de cuatro pasos.
+
+**Duración:** de 45 a 60 segundos.
+
+**En esta clase se observa especialmente:** responder directo, sostener con un ejemplo y cerrar sin alargarte.
+
+**Cómo entregarla:** cuando termines el paso 5 del entrenamiento, presiona **Ir a la práctica oral**. Ahí verás esta consigna; graba con la cámara del campus o sube tu video y presiona **Entregar grabación**. Puedes ensayar las veces que quieras, pero solo entregas una toma.
+
+**Cómo se revisa:** el Coach Interactivo puede darte un reporte al instante. Tu instructora o instructor revisa tu entrega con la rúbrica del curso y te envía un informe de evaluación, que también sirve de base para la sesión en vivo. Entregar la práctica de cada clase es requisito para tu diploma.

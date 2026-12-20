@@ -10,6 +10,8 @@
 - Medir tu progreso comparando tu proyecto final con tu diagnóstico de la clase 1.
 - Diseñar un plan personal de práctica para los próximos doce meses.
 
+**Tiempo estimado:** estudio 15 min · entrenamiento 90 min · entrega 5 min.
+
 ## La idea clave
 
 **El proyecto final**
@@ -88,7 +90,7 @@ Mientras lo ves, observa:
 
 3. **Ensayo completo (15 min).** Presenta tu discurso de cinco minutos al menos tres veces, de pie y con cronómetro.
 
-4. **Graba tu fragmento (3 min).** En el Estudio de Práctica, graba tres minutos de tu proyecto final.
+4. **Graba tu fragmento (3 min).** En el Estudio de Práctica, graba tres minutos de tu proyecto final. **Esta grabación es tu entrega de la clase.**
 
 5. **Coach Interactivo.** Analiza el fragmento y compara los seis indicadores con tu diagnóstico.
 
@@ -162,3 +164,15 @@ Esta sesión es **en vivo para las dos modalidades** (Zoom 60 min o presencial 7
 4. **Compromiso público:** cada participante lee en voz alta su intención de implementación.
 
 5. **Cierre del curso** y retroalimentación final del instructor.
+
+## Tu entrega
+
+**Consigna:** Presenta tres minutos de tu proyecto final: apertura, mensaje central, historia o dato, objeción y cierre.
+
+**Duración:** de 2 min 30 s a 3 min.
+
+**En esta clase se observa especialmente:** la integración de todo el curso y tu avance frente al diagnóstico.
+
+**Cómo entregarla:** cuando termines el paso 4 del entrenamiento, presiona **Ir a la práctica oral**. Ahí verás esta consigna; graba con la cámara del campus o sube tu video y presiona **Entregar grabación**. Puedes ensayar las veces que quieras, pero solo entregas una toma.
+
+**Cómo se revisa:** el Coach Interactivo puede darte un reporte al instante. Tu instructora o instructor revisa tu entrega con la rúbrica del curso y te envía un informe de evaluación, que también sirve de base para la sesión en vivo. Entregar la práctica de cada clase es requisito para tu diploma.

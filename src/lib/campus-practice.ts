@@ -16,6 +16,10 @@ export const practiceAction = z.discriminatedUnion("action", [
     take: z.number().int().min(0).max(3),
   }),
   z.object({
+    action: z.literal("assignment"),
+    lesson,
+  }),
+  z.object({
     action: z.literal("submit"),
     attempt: z.string().uuid(),
     seconds: z.number().int().min(1).max(180),

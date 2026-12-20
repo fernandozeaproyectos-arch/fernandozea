@@ -10,6 +10,8 @@
 - Distinguir hechos, opiniones e inferencias en un texto o discurso.
 - Verificar un dato con al menos dos fuentes independientes antes de usarlo.
 
+**Tiempo estimado:** estudio 15 min · entrenamiento 45 min · entrega 5 min.
+
 ## La idea clave
 
 **Tema no es mensaje**
@@ -73,7 +75,7 @@ Mientras lo ves, observa:
 
 4. **Verifica (15 min).** Elige el dato más importante y búscalo con lectura lateral en al menos dos fuentes independientes. Anota fuente, fecha y autor.
 
-5. **Graba (60 s).** En el Estudio de Práctica, presenta tu mensaje central y tu dato verificado, mencionando la fuente.
+5. **Graba (60 s).** En el Estudio de Práctica, presenta tu mensaje central y tu dato verificado, mencionando la fuente. **Esta grabación es tu entrega de la clase.**
 
 6. **Coach Interactivo.** Revisa en el reporte la sección de **mensaje central**. ¿El Coach entendió la misma idea que tú querías transmitir?
 
@@ -145,3 +147,15 @@ Sesión para la **mentoría en vivo** (Zoom 60 min o presencial 75 min). Si estu
 3. **Verificación en vivo:** se revisa un dato elegido por el grupo con lectura lateral.
 
 4. **Retroalimentación** sobre claridad y solidez del mensaje.
+
+## Tu entrega
+
+**Consigna:** Presenta tu mensaje central en una frase y sostenlo con un dato verificado, mencionando la fuente y el año.
+
+**Duración:** de 50 a 70 segundos.
+
+**En esta clase se observa especialmente:** un mensaje que quepa en una frase y un dato citado con su fuente.
+
+**Cómo entregarla:** cuando termines el paso 5 del entrenamiento, presiona **Ir a la práctica oral**. Ahí verás esta consigna; graba con la cámara del campus o sube tu video y presiona **Entregar grabación**. Puedes ensayar las veces que quieras, pero solo entregas una toma.
+
+**Cómo se revisa:** el Coach Interactivo puede darte un reporte al instante. Tu instructora o instructor revisa tu entrega con la rúbrica del curso y te envía un informe de evaluación, que también sirve de base para la sesión en vivo. Entregar la práctica de cada clase es requisito para tu diploma.

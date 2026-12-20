@@ -10,6 +10,8 @@
 - Grabar un diagnóstico de 60 segundos y calificarlo con la rúbrica del curso.
 - Definir tres metas observables que podrás comparar en la clase 12.
 
+**Tiempo estimado:** estudio 15 min · entrenamiento 20 min · entrega 5 min.
+
 ## La idea clave
 
 Hablar en público no es un talento reservado para unas cuantas personas. Es un conjunto de habilidades concretas que se pueden observar, practicar y mejorar: ordenar una idea, elegir un ejemplo, sostener la mirada, hacer una pausa, responder una pregunta difícil. Cuando separas la oratoria en piezas, deja de ser un “don” y se convierte en un entrenamiento.
@@ -71,7 +73,7 @@ Este es tu **diagnóstico de punto de partida**. No prepares un discurso perfect
 
 1. **Elige un tema (3 min).** Responde en voz alta: “¿Quién soy y qué quiero lograr al comunicar mejor?”. Anota solo tres palabras clave.
 
-2. **Graba en el Estudio de Práctica (60 s con cronómetro).** Colócate a la altura de los ojos, con luz de frente y la cámara a un brazo de distancia. Habla como si le explicaras tu respuesta a una persona que te importa.
+2. **Graba en el Estudio de Práctica (60 s con cronómetro).** Colócate a la altura de los ojos, con luz de frente y la cámara a un brazo de distancia. Habla como si le explicaras tu respuesta a una persona que te importa. **Esta grabación es tu entrega de la clase.**
 
 3. **Mira la toma completa una vez, sin detenerla (2 min).** Solo observa. Es normal que te incomode tu voz: casi a todas las personas les pasa.
 
@@ -155,3 +157,15 @@ Esta sesión es **en vivo para las dos modalidades** (autodidacta y mentoría), 
 3. **Retroalimentación:** el instructor señala una fortaleza y una prioridad de mejora por persona, con base en la rúbrica.
 
 4. **Compromiso:** cada quien confirma sus metas y la primera práctica de la semana.
+
+## Tu entrega
+
+**Consigna:** Preséntate y responde: ¿en qué situaciones de tu vida quieres hablar mejor y por qué? Es tu diagnóstico de punto de partida.
+
+**Duración:** de 50 a 70 segundos.
+
+**En esta clase se observa especialmente:** tu forma natural de hablar hoy: claridad, voz y mirada.
+
+**Cómo entregarla:** cuando termines el paso 2 del entrenamiento, presiona **Ir a la práctica oral**. Ahí verás esta consigna; graba con la cámara del campus y presiona **Entregar grabación**. Puedes ensayar las veces que quieras, pero solo entregas una toma.
+
+**Cómo se revisa:** el Coach Interactivo puede darte un reporte al instante. Tu instructora o instructor revisa tu entrega con la rúbrica del curso y te envía un informe de evaluación, que también sirve de base para la sesión en vivo. Entregar la práctica de cada clase es requisito para tu diploma.

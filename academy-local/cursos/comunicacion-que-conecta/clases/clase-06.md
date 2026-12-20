@@ -10,6 +10,8 @@
 - Pedir, decir que no y expresar un desacuerdo con frases firmes y respetuosas.
 - Grabar y evaluar con la rúbrica del curso tu reto integrador: la conversación que has estado postergando.
 
+**Tiempo estimado:** estudio 15 min · entrenamiento 30 min · entrega 5 min.
+
 ## La idea clave
 
 Robert Alberti y Michael Emmons (1970) definieron la asertividad como defender tus derechos y expresar lo que piensas y sientes de forma honesta y directa, sin violar los derechos de los demás. Es la frontera entre abandonarte para no molestar e imponerte sin importar el otro.
@@ -82,7 +84,7 @@ Saca el promedio de cada grupo: 1 a 3 (pasivo), 4 a 6 (agresivo), 7 y 8 (pasivo-
 
 2. **Tres frases propias (10 min).** Escribe una petición, un no y un desacuerdo para situaciones reales de tu vida, con la estructura de esta clase.
 
-3. **Reto integrador: la conversación que has postergado (2 a 3 min, grabado).** Elige una conversación real que llevas tiempo evitando. Prepárala con lo visto: qué necesitas y qué efecto buscas, una petición clara, voz y cuerpo congruentes, paráfrasis y validación, y firmeza respetuosa. Grábala como simulación con una persona que haga el papel del otro o, si practicas a solas, interpretando ambos papeles y cambiando de silla en cada turno.
+3. **Reto integrador: la conversación que has postergado (2 a 3 min, grabado).** Elige una conversación real que llevas tiempo evitando. Prepárala con lo visto: qué necesitas y qué efecto buscas, una petición clara, voz y cuerpo congruentes, paráfrasis y validación, y firmeza respetuosa. Grábala como simulación con una persona que haga el papel del otro o, si practicas a solas, interpretando ambos papeles y cambiando de silla en cada turno. **Esta grabación es tu entrega de la clase.**
 
 4. **Evalúa con la rúbrica (10 min).** Califica del 1 al 5 cada criterio: claridad de la petición, escucha y paráfrasis, tono y cuerpo congruentes, manejo de la emoción, respeto por la otra persona, y acuerdo o siguiente paso. El máximo es 30.
 
@@ -151,3 +153,15 @@ Esta sesión es **en vivo para las dos modalidades**: si estudias en autodidacta
 **Qué preparar:** tu reto grabado y tu autoevaluación con la rúbrica.
 
 **Cómo se trabaja:** en tríos, cada persona presenta su reto en vivo o reproduce un fragmento. **Quien habla** sostiene la conversación postergada; **quien responde** interpreta a la otra persona con resistencias realistas; **quien observa** califica con la rúbrica de conversación. El instructor da a cada persona una fortaleza concreta y una mejora prioritaria. En la versión presencial se repite la conversación con la corrección. Al cierre recibes la evaluación de tu reto, que cuenta para el certificado, y la tarea de la clase 7.
+
+## Tu entrega
+
+**Consigna:** Reto integrador: la conversación que has postergado, con tu petición clara, firme y respetuosa.
+
+**Duración:** de 2 min a 3 min.
+
+**En esta clase se observa especialmente:** una petición clara, tono congruente y respeto por la otra persona.
+
+**Cómo entregarla:** cuando termines el paso 3 del entrenamiento, presiona **Ir a la práctica oral**. Ahí verás esta consigna; graba con la cámara del campus o sube tu video y presiona **Entregar grabación**. Puedes ensayar las veces que quieras, pero solo entregas una toma.
+
+**Cómo se revisa:** el Coach Interactivo puede darte un reporte al instante. Tu instructora o instructor revisa tu entrega con la rúbrica del curso y te envía un informe de evaluación, que también sirve de base para la sesión en vivo. Entregar la práctica de cada clase es requisito para tu diploma.

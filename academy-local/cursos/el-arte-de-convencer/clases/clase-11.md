@@ -10,6 +10,8 @@
 - Dirigir una reunión breve que termine con una decisión, responsables y fecha de seguimiento.
 - Manejar interrupciones y preguntas hostiles, en persona y en línea, sin perder tu mensaje ni la relación.
 
+**Tiempo estimado:** estudio 15 min · entrenamiento 35 min · entrega 5 min.
+
 ## La idea clave
 
 La mayor parte de la influencia ocurre en una junta, una videollamada o una sobremesa. Ahí el objetivo no es lucirse: es avanzar sin romper relaciones.
@@ -81,7 +83,7 @@ Mientras lo ves, observa:
 ## Entrenamiento
 
 1. **Simulacro de reunión (10 min).** Con dos o tres personas, en persona o por videollamada, elige una decisión real y pequeña. Prepara propósito y agenda en una tarjeta. Dirige con cronómetro. Debe terminar con decisión, responsables y fecha. **Graba la reunión.**
-2. **Versión más fuerte (10 min).** Elige un tema en el que no estés de acuerdo con alguien. Escribe su postura en su mejor versión, tan bien que esa persona la firmaría. Después, escribe tu respuesta.
+2. **Versión más fuerte (10 min).** Elige un tema en el que no estés de acuerdo con alguien. Escribe su postura en su mejor versión, tan bien que esa persona la firmaría. Después, escribe tu respuesta. **Esta grabación es tu entrega de la clase.**
 3. **Interrupciones (10 min).** Pide a alguien que te interrumpa tres veces mientras explicas una idea de 2 minutos y que te haga una pregunta hostil. Aplica pausa, reconoce, puente y regresa.
 4. **Revisión.** Analiza las grabaciones con el **Coach Interactivo**. Observa: ¿la reunión cumplió su propósito en el tiempo? ¿Contestaste antes de hacer el puente? ¿En línea, miraste la cámara en la idea clave?
 
@@ -144,3 +146,15 @@ R: b · Pausar, reconocer y contestar primero mantiene la credibilidad; el puent
 **Mentoría (Zoom 60 min o presencial 75 min, aula invertida).** Trae tu agenda de una reunión real y la versión más fuerte de una postura contraria. En tríos se hace un simulacro de reunión de 10 minutos con una decisión: una persona dirige, otra interrumpe y lanza una pregunta hostil, y la tercera observa con una lista: propósito, decisión, responsables, fecha, manejo de la interrupción. Se rotan los papeles. Después, ronda de debate en parejas: antes de responder, cada persona debe reformular la postura contraria hasta que la otra diga “sí, eso pienso”. En Zoom se practica además la mirada a cámara y la pregunta directa.
 
 **Autodidacta.** Dirige una reunión real o simulada, grábala y revísala con el Coach Interactivo; haz por escrito la versión más fuerte. Autoevalúate con la rúbrica del curso en “adaptación a la audiencia” y “respuesta a la objeción principal”.
+
+## Tu entrega
+
+**Consigna:** Expón la versión más fuerte de la postura contraria a la tuya y después responde con tu argumento.
+
+**Duración:** de 1 min 30 s a 2 min 30 s.
+
+**En esta clase se observa especialmente:** representar con justicia la otra postura y responder sin atacar.
+
+**Cómo entregarla:** cuando termines el paso 2 del entrenamiento, presiona **Ir a la práctica oral**. Ahí verás esta consigna; graba con la cámara del campus o sube tu video y presiona **Entregar grabación**. Puedes ensayar las veces que quieras, pero solo entregas una toma.
+
+**Cómo se revisa:** el Coach Interactivo puede darte un reporte al instante. Tu instructora o instructor revisa tu entrega con la rúbrica del curso y te envía un informe de evaluación, que también sirve de base para la sesión en vivo. Entregar la práctica de cada clase es requisito para tu diploma.

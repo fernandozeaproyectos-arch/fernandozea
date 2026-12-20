@@ -10,6 +10,8 @@
 - Articular con claridad con una rutina breve de calentamiento, sin forzar mandíbula ni garganta.
 - Marcar pausas y palabras clave en un texto y leerlo con intención.
 
+**Tiempo estimado:** estudio 15 min · entrenamiento 35 min · entrega 5 min.
+
 ## La idea clave
 
 **Tu voz también habla de ti**
@@ -67,7 +69,7 @@ Mientras lo ves, observa:
 
 3. **Lectura con marcas (10 min).** Escribe un párrafo de tu presentación. Marca con una barra (/) las pausas y subraya las palabras clave. Léelo en voz alta respetando tus marcas.
 
-4. **Un texto, tres versiones (10 min).** Graba en el Estudio de Práctica el mismo párrafo en tres versiones: conversación, radio y auditorio. Ajusta volumen, ritmo y duración de las pausas.
+4. **Un texto, tres versiones (10 min).** Graba en el Estudio de Práctica el mismo párrafo en tres versiones: conversación, radio y auditorio. Ajusta volumen, ritmo y duración de las pausas. **Esta grabación es tu entrega de la clase.**
 
 5. **Prueba de radio (2 min).** Escucha la versión de radio sin ver la imagen. ¿Se entiende cada palabra? ¿Se escucha la sonrisa?
 
@@ -140,3 +142,15 @@ Sesión para la **mentoría en vivo** (Zoom 60 min o presencial 75 min). Si estu
 3. **Simulación de radio:** respuestas de 30 segundos con la cámara apagada, solo con la voz.
 
 4. **Retroalimentación** sobre volumen, ritmo y énfasis, con un ejercicio concreto para la semana.
+
+## Tu entrega
+
+**Consigna:** Lee tu párrafo con marcas en la versión de auditorio: volumen, ritmo lento y pausas en tus palabras clave.
+
+**Duración:** de 40 a 70 segundos.
+
+**En esta clase se observa especialmente:** volumen, articulación, énfasis y ritmo.
+
+**Cómo entregarla:** cuando termines el paso 4 del entrenamiento, presiona **Ir a la práctica oral**. Ahí verás esta consigna; graba con la cámara del campus o sube tu video y presiona **Entregar grabación**. Puedes ensayar las veces que quieras, pero solo entregas una toma.
+
+**Cómo se revisa:** el Coach Interactivo puede darte un reporte al instante. Tu instructora o instructor revisa tu entrega con la rúbrica del curso y te envía un informe de evaluación, que también sirve de base para la sesión en vivo. Entregar la práctica de cada clase es requisito para tu diploma.

@@ -10,6 +10,8 @@
 - Construir una respuesta pertinente, respetuosa y memorable con uno de los cinco recursos.
 - Cerrar sin frases vacías, con una idea que el jurado pueda repetir.
 
+**Tiempo estimado:** estudio 15 min · entrenamiento 35 min · entrega 5 min.
+
 ## La idea clave
 
 **La pregunta final concentra todo el curso**
@@ -76,7 +78,7 @@ Mientras lo ves, observa:
 
 5. **Tu cierre (5 min).** Escribe tres frases de cierre posibles, breves y verdaderas, que puedas adaptar a distintas preguntas.
 
-6. **Graba tu pregunta final (45 s).** En el Estudio de Práctica, categoría de certamen, responde una pregunta al azar como si estuvieras en el escenario.
+6. **Graba tu pregunta final (45 s).** En el Estudio de Práctica, categoría de certamen, responde una pregunta al azar como si estuvieras en el escenario. **Esta grabación es tu entrega de la clase.**
 
 7. **Coach Interactivo.** Revisa ritmo, pausas y si tu cierre llegó antes del tiempo límite.
 
@@ -147,3 +149,15 @@ Sesión para la **mentoría en vivo** (Zoom 60 min o presencial 75 min). Si estu
 3. **Frases vacías:** el grupo señala con respeto las frases que no aportan y propone alternativas.
 
 4. **Retroalimentación** con la rúbrica: pertinencia, idea central, recurso, respeto y cierre.
+
+## Tu entrega
+
+**Consigna:** Pregunta final: responde una pregunta al azar del Anexo A como si estuvieras en el escenario.
+
+**Duración:** de 35 a 45 segundos.
+
+**En esta clase se observa especialmente:** una idea central, un recurso de impacto y un cierre antes del tiempo.
+
+**Cómo entregarla:** cuando termines el paso 6 del entrenamiento, presiona **Ir a la práctica oral**. Ahí verás esta consigna; graba con la cámara del campus o sube tu video y presiona **Entregar grabación**. Puedes ensayar las veces que quieras, pero solo entregas una toma.
+
+**Cómo se revisa:** el Coach Interactivo puede darte un reporte al instante. Tu instructora o instructor revisa tu entrega con la rúbrica del curso y te envía un informe de evaluación, que también sirve de base para la sesión en vivo. Entregar la práctica de cada clase es requisito para tu diploma.

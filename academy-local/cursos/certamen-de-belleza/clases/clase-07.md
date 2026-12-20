@@ -10,6 +10,8 @@
 - Aplicar cinco preguntas socráticas a una creencia propia y reconocer dos sesgos frecuentes.
 - Debatir un tema exponiendo primero la mejor versión de la postura contraria.
 
+**Tiempo estimado:** estudio 15 min · entrenamiento 40 min · entrega 5 min.
+
 ## La idea clave
 
 **El jurado evalúa criterio, no solo fluidez**
@@ -77,7 +79,7 @@ Mientras lo ves, observa:
 
 4. **Busca el sesgo (5 min).** ¿Buscaste solo información que te daba la razón? Encuentra un argumento serio en contra.
 
-5. **Debate guiado (10 min).** Graba en el Estudio de Práctica, categoría de criterio, una respuesta de 60 segundos: primero la mejor versión de la postura contraria, después tu postura con su razón y su ejemplo.
+5. **Debate guiado (10 min).** Graba en el Estudio de Práctica, categoría de criterio, una respuesta de 60 segundos: primero la mejor versión de la postura contraria, después tu postura con su razón y su ejemplo. **Esta grabación es tu entrega de la clase.**
 
 6. **Coach Interactivo.** Revisa la claridad de tu postura y tus pausas.
 
@@ -148,3 +150,15 @@ Sesión para la **mentoría en vivo** (Zoom 60 min o presencial 75 min). Si estu
 3. **Repreguntas:** el grupo hace preguntas de seguimiento con respeto, como lo haría un jurado.
 
 4. **Retroalimentación** sobre criterio, respeto y claridad de la postura.
+
+## Tu entrega
+
+**Consigna:** Debate guiado: expón la mejor versión de la postura contraria y después tu postura con su razón y su ejemplo.
+
+**Duración:** de 50 a 70 segundos.
+
+**En esta clase se observa especialmente:** criterio, respeto y una postura clara.
+
+**Cómo entregarla:** cuando termines el paso 5 del entrenamiento, presiona **Ir a la práctica oral**. Ahí verás esta consigna; graba con la cámara del campus o sube tu video y presiona **Entregar grabación**. Puedes ensayar las veces que quieras, pero solo entregas una toma.
+
+**Cómo se revisa:** el Coach Interactivo puede darte un reporte al instante. Tu instructora o instructor revisa tu entrega con la rúbrica del curso y te envía un informe de evaluación, que también sirve de base para la sesión en vivo. Entregar la práctica de cada clase es requisito para tu diploma.

@@ -10,6 +10,8 @@
 - Construir un banco de 10 historias indexadas por el mensaje que cada una demuestra.
 - Contar una misma historia en tres duraciones (30 segundos, 2 minutos y 5 minutos) y adaptarla a video vertical.
 
+**Tiempo estimado:** estudio 15 min · entrenamiento 55 min · entrega 5 min.
+
 ## La idea clave
 
 En la clase 6 aprendiste la anatomía de una historia que convence. El problema aparece después: cuando necesitas una historia, tu mente se queda en blanco. No es falta de historias; es falta de **sistema**.
@@ -84,7 +86,7 @@ Mientras lo ves, observa:
 1. **Inventario (10 min).** Dos recuerdos por cada fuente, sin filtrar.
 2. **Selección e índice (15 min).** Elige 10 y llena la ficha completa de cada una. Revisa que cada mensaje sea una frase completa.
 3. **Mapa de huecos (5 min).** Anota tres mensajes que usas seguido en tu trabajo y que todavía no tienen historia. Esa es tu lista de búsqueda para la semana.
-4. **Tres duraciones (15 min).** Elige una historia. Cuéntala en voz alta con cronómetro en 30 s, 2 min y 5 min. **Graba las tres.**
+4. **Tres duraciones (15 min).** Elige una historia. Cuéntala en voz alta con cronómetro en 30 s, 2 min y 5 min. **Graba las tres.** **Esta grabación es tu entrega de la clase.**
 5. **Versión vertical (5 min).** Graba con el teléfono en vertical la versión de 30 s, empezando por el momento de mayor tensión.
 6. **Revisión.** Sube la versión de 2 minutos al **Coach Interactivo** para revisar ritmo y muletillas. Observa: ¿el mensaje es el mismo en las tres versiones?
 7. **Hábito.** Define tu intención de implementación: “Cuando _____, anotaré _____ en _____”. Agenda tu revisión semanal de 15 minutos.
@@ -145,3 +147,15 @@ R: c · La historia debe pasar la prueba de la luz de la clase 1: contarla de fo
 **Mentoría (Zoom 60 min o presencial 75 min, aula invertida).** Llega con tus 10 fichas y la grabación de las tres versiones. En tríos, cada persona cuenta una historia de su banco en 30 segundos; los otros dos dicen qué mensaje escucharon. Si no coincide con la ficha, se ajusta la historia. Después, el instructor pide al azar un mensaje (“la paciencia paga”, “los datos sin contexto engañan”) y cada quien busca en su banco la historia que lo prueba y la cuenta en 2 minutos. Cierre: ronda de versiones verticales con retroalimentación sobre el gancho.
 
 **Autodidacta.** Elige tres mensajes al azar de una lista, busca en tu banco y cuenta cada historia con cronómetro. Grábate y autoevalúate con la rúbrica del curso en los criterios “historia que sostiene la idea” y “claridad de la conclusión”.
+
+## Tu entrega
+
+**Consigna:** Cuenta una historia de tu banco en su versión de dos minutos, empezando por el momento de mayor tensión.
+
+**Duración:** de 1 min 40 s a 2 min 10 s.
+
+**En esta clase se observa especialmente:** estructura de la historia y el mensaje que demuestra.
+
+**Cómo entregarla:** cuando termines el paso 4 del entrenamiento, presiona **Ir a la práctica oral**. Ahí verás esta consigna; graba con la cámara del campus o sube tu video y presiona **Entregar grabación**. Puedes ensayar las veces que quieras, pero solo entregas una toma.
+
+**Cómo se revisa:** el Coach Interactivo puede darte un reporte al instante. Tu instructora o instructor revisa tu entrega con la rúbrica del curso y te envía un informe de evaluación, que también sirve de base para la sesión en vivo. Entregar la práctica de cada clase es requisito para tu diploma.

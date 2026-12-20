@@ -10,6 +10,8 @@
 - Recorrer la escalera de inferencias en una situación real para separar lo que observaste de lo que concluiste.
 - Formular peticiones claras con quién, qué y para cuándo, y comprobar la comprensión pidiendo un resumen.
 
+**Tiempo estimado:** estudio 15 min · entrenamiento 40 min · entrega 5 min.
+
 ## La idea clave
 
 Casi nadie se levanta con la intención de ser confuso. Los malentendidos nacen de tres hábitos normales del cerebro.
@@ -74,7 +76,7 @@ Mientras lo ves, observa:
 
 3. **Escalera de inferencias (10 min).** Elige una situación real reciente que te haya molestado. Escribe cada peldaño: ¿qué vio exactamente una cámara? ¿Qué datos elegiste? ¿Qué significado agregaste? ¿Qué supusiste? ¿Qué concluiste? ¿Qué hiciste? Marca el primer peldaño donde dejaste de describir y empezaste a interpretar.
 
-4. **Baja la escalera en voz alta (2 min con cronómetro, grabado).** Graba cómo le dirías esa situación a la persona usando dato, interpretación y pregunta. Analízalo con el Coach Interactivo y revisa si tu tono suena a pregunta genuina o a acusación disfrazada.
+4. **Baja la escalera en voz alta (2 min con cronómetro, grabado).** Graba cómo le dirías esa situación a la persona usando dato, interpretación y pregunta. Analízalo con el Coach Interactivo y revisa si tu tono suena a pregunta genuina o a acusación disfrazada. **Esta grabación es tu entrega de la clase.**
 
 5. **Prueba de comprobación (durante la semana).** En tres conversaciones reales, después de pedir algo, pide a la otra persona que resuma lo que entendió. Anota cuántas veces el resumen coincidió con lo que tenías en mente.
 
@@ -139,3 +141,15 @@ R: c · Se dirige a una persona concreta y dice qué y para cuándo. Las otras d
 Esta es una **sesión de mentoría** (Zoom 60 min o presencial en Guadalajara 75 min) con aula invertida: la teoría ya la estudiaste y la sesión es para practicar. En tríos con roles rotativos, **quien habla** lee uno de sus mensajes vagos y luego su versión reescrita; **quien responde** intenta cumplir la petición y dice qué dudas le quedan; **quien observa** usa la rúbrica de conversación, en especial la claridad de la petición y el acuerdo final. En una segunda ronda, cada persona baja en voz alta su escalera de inferencias ante quien responde. El instructor corrige en plenaria y deja la tarea de la clase 4.
 
 **Si estudias en autodidacta:** haz el mismo ejercicio por tu cuenta. Graba tu mensaje vago y tu versión clara, y luego tu escalera de inferencias dicha en voz alta. Autoevalúate con la rúbrica de conversación y pide a una persona de confianza que te resuma lo que entendió de tu petición.
+
+## Tu entrega
+
+**Consigna:** Baja la escalera de inferencias: dile a la persona lo que observaste, tu interpretación como hipótesis y una pregunta genuina.
+
+**Duración:** de 1 min 30 s a 2 min.
+
+**En esta clase se observa especialmente:** separar dato e interpretación y preguntar sin acusar.
+
+**Cómo entregarla:** cuando termines el paso 4 del entrenamiento, presiona **Ir a la práctica oral**. Ahí verás esta consigna; graba con la cámara del campus o sube tu video y presiona **Entregar grabación**. Puedes ensayar las veces que quieras, pero solo entregas una toma.
+
+**Cómo se revisa:** el Coach Interactivo puede darte un reporte al instante. Tu instructora o instructor revisa tu entrega con la rúbrica del curso y te envía un informe de evaluación, que también sirve de base para la sesión en vivo. Entregar la práctica de cada clase es requisito para tu diploma.

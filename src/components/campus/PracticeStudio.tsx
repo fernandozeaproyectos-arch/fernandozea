@@ -11,7 +11,7 @@ import {
   Timer,
   Upload,
 } from "lucide-react";
-import type { GuidedRecording } from "./types";
+import type { ClassAssignment, GuidedRecording } from "./types";
 import { Button } from "@/components/ui/button";
 import {
   clock,
@@ -38,6 +38,18 @@ const mimeCandidates = ["video/webm;codecs=vp8,opus", "video/webm", "video/mp4"]
 
 type Clip = { blob: Blob; seconds: number; url: string };
 
+/** "50 a 70 segundos" or "1 min 40 s a 2 min 10 s". */
+function span(low: number, high: number) {
+  if (high <= 90) return `${low} a ${high} segundos`;
+  const part = (value: number) => {
+    const minutes = Math.floor(value / 60);
+    const rest = value % 60;
+    if (!minutes) return `${rest} s`;
+    return rest ? `${minutes} min ${rest} s` : `${minutes} min`;
+  };
+  return `${part(low)} a ${part(high)}`;
+}
+
 export function PracticeStudio({
   lesson,
   preview = false,
@@ -49,6 +61,7 @@ export function PracticeStudio({
   accountId,
   localPractice = false,
   categories = defaultCategories,
+  assignment,
 }: {
   lesson: number;
   preview?: boolean;
@@ -61,10 +74,15 @@ export function PracticeStudio({
   activity?: { id: string; title: string };
   /** Question-bank categories this course offers; the pageant one belongs to its own course. */
   categories?: PracticeCategory[];
+  /** This class's assignment: the recording the student hands in for the class. */
+  assignment?: ClassAssignment;
 }) {
   const [category, setCategory] = useState<DrawnQuestion["category"]>(categories[0] ?? "criterio");
   const [difficulty, setDifficulty] = useState(1);
   const [question, setQuestion] = useState<DrawnQuestion>();
+  const [freePractice, setFreePractice] = useState(false);
+  const lessonLabel = String(lesson).padStart(2, "0");
+  const assignmentId = "entrega";
   const [history, setHistory] = useState<PracticeAttempt[]>([]);
   const [take, setTake] = useState(0);
   const [clips, setClips] = useState<Record<number, Clip>>({});
@@ -471,7 +489,9 @@ export function PracticeStudio({
               activity: activity.id,
               take,
             })
-          : question;
+          : question?.id === assignmentId
+            ? await practiceRequest<DrawnQuestion | null>({ action: "assignment", lesson })
+            : question;
       if (!attempt) throw new Error("No se pudo iniciar la entrega. Intenta de nuevo.");
       if (!attempt.submitted_at) {
         const { error } = await supabase.storage
@@ -516,7 +536,9 @@ export function PracticeStudio({
       setMessage(
         attempt.submitted_at
           ? "Ya habías entregado esta actividad. Conserva el nuevo video como toma de práctica."
-          : "Grabación entregada. Tu instructor podrá revisarla desde su panel.",
+          : question?.id === assignmentId
+            ? "Entrega recibida. Tu instructora o instructor la revisará y te enviará tu informe de evaluación."
+            : "Grabación entregada. Tu instructor podrá revisarla desde su panel.",
       );
     } catch (error) {
       setMessage(error instanceof Error ? error.message : "No se pudo entregar el video.");
@@ -755,10 +777,80 @@ export function PracticeStudio({
           }}
         />
       )}
-      {!question ? (
+      {!question && assignment && !freePractice ? (
         <div className="space-y-5 motion-safe:animate-in motion-safe:fade-in">
+          <p className="text-sm font-semibold uppercase tracking-[0.12em] text-cyan-100">
+            Tu entrega de la clase {lessonLabel}
+          </p>
+          <h2
+            id="practice-title"
+            className="text-balance font-display text-3xl leading-snug sm:text-4xl"
+          >
+            {assignment.prompt}
+          </h2>
+          <dl className="grid gap-3 text-sm sm:grid-cols-2">
+            <div className="rounded-xl border border-slate-600 bg-slate-950/70 p-3">
+              <dt className="text-cyan-100">Duración</dt>
+              <dd className="mt-1 text-white">
+                {span(assignment.minSeconds, assignment.maxSeconds)}
+              </dd>
+            </div>
+            <div className="rounded-xl border border-slate-600 bg-slate-950/70 p-3">
+              <dt className="text-cyan-100">Se observa especialmente</dt>
+              <dd className="mt-1 text-white">{assignment.focus}</dd>
+            </div>
+          </dl>
+          <p className="max-w-2xl text-sm text-slate-300">
+            Graba tu respuesta y entrégala. El Coach Interactivo puede darte un reporte al instante;
+            tu instructora o instructor la revisa con la rúbrica del curso y te envía tu informe de
+            evaluación. Esta entrega cuenta para tu diploma.
+          </p>
+          {history.some(
+            (item) =>
+              item.submitted_at && item.prompt.startsWith(`Entrega de la clase ${lessonLabel}`),
+          ) ? (
+            <p className="flex items-center gap-2 rounded-xl border border-emerald-300/50 bg-emerald-300/10 p-3 text-sm text-emerald-100">
+              <CheckCircle2 size={18} /> Ya entregaste la práctica de esta clase. Puedes seguir
+              practicando con preguntas al azar.
+            </p>
+          ) : (
+            <Button
+              className="bg-cyan-200 text-slate-950 hover:bg-cyan-100"
+              disabled={busy || (!preview && !ready)}
+              onClick={() => {
+                setQuestion({
+                  id: assignmentId,
+                  prompt: assignment.prompt,
+                  category: categories[0] ?? "criterio",
+                  difficulty: 1,
+                });
+                setSeconds(0);
+              }}
+            >
+              <Camera /> Empezar mi entrega <ArrowRight />
+            </Button>
+          )}
+          <button
+            type="button"
+            className="block text-sm text-cyan-100 underline underline-offset-4"
+            onClick={() => setFreePractice(true)}
+          >
+            Práctica libre (opcional): responder una pregunta al azar
+          </button>
+        </div>
+      ) : !question ? (
+        <div className="space-y-5 motion-safe:animate-in motion-safe:fade-in">
+          {assignment && (
+            <button
+              type="button"
+              className="text-sm text-cyan-100 underline underline-offset-4"
+              onClick={() => setFreePractice(false)}
+            >
+              ← Volver a tu entrega de la clase {lessonLabel}
+            </button>
+          )}
           <h2 id="practice-title" className="font-display text-3xl sm:text-5xl">
-            Tu turno de hablar
+            {assignment ? "Práctica libre" : "Tu turno de hablar"}
           </h2>
           <p className="max-w-2xl text-slate-200">
             {categories.length > 1 ? "Elige una categoría y un nivel." : "Elige un nivel."} Verás
@@ -809,7 +901,9 @@ export function PracticeStudio({
       ) : (
         <div className="space-y-5 motion-safe:animate-in motion-safe:fade-in motion-safe:slide-in-from-bottom-2">
           <p className="text-sm text-cyan-100">
-            {categoryLabels[question.category]} · {levels[question.difficulty - 1]}
+            {question.id === assignmentId && assignment
+              ? `Tu entrega de la clase ${lessonLabel} · ${span(assignment.minSeconds, assignment.maxSeconds)}`
+              : `${categoryLabels[question.category]} · ${levels[question.difficulty - 1]}`}
           </p>
           <h2
             id="practice-title"
@@ -829,7 +923,11 @@ export function PracticeStudio({
               {clock(seconds)}
             </time>
             <span className="text-sm text-slate-200">
-              {recording ? "Grabando" : "Objetivo: 60–90 segundos"}
+              {recording
+                ? "Grabando"
+                : question.id === assignmentId && assignment
+                  ? `Objetivo: ${span(assignment.minSeconds, assignment.maxSeconds)}`
+                  : "Objetivo: 60–90 segundos"}
             </span>
           </div>
           {recording && (
@@ -955,7 +1053,7 @@ export function PracticeStudio({
                     setQuestion(undefined);
                   }}
                 >
-                  Elegir otra pregunta
+                  {question.id === assignmentId ? "Volver a la consigna" : "Elegir otra pregunta"}
                 </Button>
               </>
             )}

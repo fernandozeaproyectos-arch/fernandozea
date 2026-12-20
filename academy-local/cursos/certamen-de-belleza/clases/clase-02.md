@@ -10,6 +10,8 @@
 - Diseñar una escalera de exposición gradual con cinco situaciones reales previas a tu certamen.
 - Presentarte en tres versiones (15, 30 y 45 segundos) y corregir una conducta concreta entre una y otra.
 
+**Tiempo estimado:** estudio 15 min · entrenamiento 30 min · entrega 5 min.
+
 ## La idea clave
 
 **Los nervios son energía, no una señal de que no estás lista**
@@ -65,7 +67,7 @@ Mientras lo ves, observa:
 
 4. **Escalera de exposición (10 min).** Escribe cinco situaciones antes de tu certamen, de la más sencilla a la más exigente (por ejemplo: presentarte frente al espejo, ante tu familia, en un video para redes, frente a una amiga que hace de jurado, ante un grupo). Pon fecha a la primera.
 
-5. **Presentación en tres versiones (5 min).** Graba en el Estudio de Práctica, categoría de certamen, tu presentación en 15, 30 y 45 segundos. Entre una y otra corrige una sola conducta: la mirada, el ritmo o las manos.
+5. **Presentación en tres versiones (5 min).** Graba en el Estudio de Práctica, categoría de certamen, tu presentación en 15, 30 y 45 segundos. Entre una y otra corrige una sola conducta: la mirada, el ritmo o las manos. **Esta grabación es tu entrega de la clase.**
 
 6. **Coach Interactivo.** Analiza la versión de 45 segundos y compara tu ritmo y tus muletillas con tu diagnóstico de la clase 1.
 
@@ -137,3 +139,15 @@ Sesión para la **mentoría en vivo** (Zoom 60 min o presencial 75 min). Si estu
 3. **Entrada al escenario:** cada participante practica caminar, detenerse, mirar al jurado y decir su primera frase.
 
 4. **Retroalimentación** centrada en una conducta visible que mejoró y la siguiente que entrenará.
+
+## Tu entrega
+
+**Consigna:** Tu presentación de 45 segundos aplicando la corrección que elegiste entre tus versiones de 15 y 30 segundos.
+
+**Duración:** de 40 a 50 segundos.
+
+**En esta clase se observa especialmente:** una postura estable y una conducta concreta corregida.
+
+**Cómo entregarla:** cuando termines el paso 5 del entrenamiento, presiona **Ir a la práctica oral**. Ahí verás esta consigna; graba con la cámara del campus o sube tu video y presiona **Entregar grabación**. Puedes ensayar las veces que quieras, pero solo entregas una toma.
+
+**Cómo se revisa:** el Coach Interactivo puede darte un reporte al instante. Tu instructora o instructor revisa tu entrega con la rúbrica del curso y te envía un informe de evaluación, que también sirve de base para la sesión en vivo. Entregar la práctica de cada clase es requisito para tu diploma.

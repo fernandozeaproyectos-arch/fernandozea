@@ -10,6 +10,8 @@
 - Elaborar un FODA personal y una auditoría de tu presencia digital con acciones concretas.
 - Presentarte en 30 segundos y en 2 minutos con calidez y competencia.
 
+**Tiempo estimado:** estudio 15 min · entrenamiento 45 min · entrega 5 min.
+
 ## La idea clave
 
 Cada conversación que has practicado en este curso deja una huella. La suma de esas huellas es tu
@@ -98,7 +100,7 @@ Total aproximado: 40 minutos, más la consulta a tres personas durante la semana
 5. **Auditoría digital (10 min).** Busca tu nombre en un buscador y revisa tus perfiles. Califica de
    1 a 5: fotografía actual y profesional, descripción clara, publicaciones coherentes con tus tres
    palabras. Define tres cambios concretos.
-6. **Tus presentaciones (10 min).** Escribe tu versión de 30 segundos y la de 2 minutos. Grábalas con
+6. **Tus presentaciones (10 min).** Escribe tu versión de 30 segundos y la de 2 minutos. Grábalas con **Esta grabación es tu entrega de la clase.**
    cronómetro y súbelas al **Coach Interactivo**: revisa duración, muletillas y si tu tono transmite
    calidez además de competencia.
 
@@ -169,3 +171,15 @@ que recibiste y tus dos presentaciones escritas.
 **Autodidacta.** Practica tus presentaciones con una persona de confianza y pídele sus tres
 palabras al terminar. Autoevalúate con la rúbrica y ajusta tu versión de 30 segundos hasta que suene
 natural.
+
+## Tu entrega
+
+**Consigna:** Tu presentación de dos minutos: quién eres, qué aportas y cómo quieres que te recuerden.
+
+**Duración:** de 1 min 40 s a 2 min 10 s.
+
+**En esta clase se observa especialmente:** calidez y competencia, coherentes con tus tres palabras.
+
+**Cómo entregarla:** cuando termines el paso 6 del entrenamiento, presiona **Ir a la práctica oral**. Ahí verás esta consigna; graba con la cámara del campus o sube tu video y presiona **Entregar grabación**. Puedes ensayar las veces que quieras, pero solo entregas una toma.
+
+**Cómo se revisa:** el Coach Interactivo puede darte un reporte al instante. Tu instructora o instructor revisa tu entrega con la rúbrica del curso y te envía un informe de evaluación, que también sirve de base para la sesión en vivo. Entregar la práctica de cada clase es requisito para tu diploma.

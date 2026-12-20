@@ -10,6 +10,8 @@
 - Identificar el encuadre y las palabras cargadas de un mensaje, y reescribirlo de forma neutral.
 - Analizar un anuncio o discurso real con los patrones de retórica de esta clase y explicar qué intenta provocar.
 
+**Tiempo estimado:** estudio 15 min · entrenamiento 50 min · entrega 5 min.
+
 ## La idea clave
 
 Esta es la clase del **Cuestionar**: revisar con lupa los mensajes ajenos y los tuyos, no para ganar discusiones, sino para pensar con libertad y no usar sin darte cuenta lo que criticas.
@@ -77,7 +79,7 @@ Mientras lo ves, observa:
 
 6. **Revisa tu propio mensaje (5 min).** Toma el argumento de tu objetivo de persuasión. ¿Usas alguna palabra cargada, algún falso dilema o alguna generalización? Corrígelo.
 
-7. **Graba tu análisis (90 s).** Explica qué intenta provocar el mensaje y cómo lo detectaste. Usa el Coach Interactivo para revisar si tu explicación es clara y ordenada.
+7. **Graba tu análisis (90 s).** Explica qué intenta provocar el mensaje y cómo lo detectaste. Usa el Coach Interactivo para revisar si tu explicación es clara y ordenada. **Esta grabación es tu entrega de la clase.**
 
 ## Mi práctica
 
@@ -145,3 +147,15 @@ R: b · Una falacia invalida el razonamiento, no necesariamente la conclusión. 
 3. **Revisión del propio mensaje:** cada persona lee su argumento del curso y el grupo señala cualquier encuadre o palabra cargada que no pase la prueba de la luz.
 
 **Autodidacta:** haz el mismo ejercicio por tu cuenta con dos mensajes distintos, uno de publicidad y uno político. Graba tu análisis y autoevalúate con el criterio “integridad” de la rúbrica aplicado a tu propio mensaje.
+
+## Tu entrega
+
+**Consigna:** Explica qué intenta provocar el mensaje que analizaste, qué falacias o encuadres usa y cómo lo detectaste.
+
+**Duración:** de 1 min 20 s a 1 min 40 s.
+
+**En esta clase se observa especialmente:** un análisis claro, ordenado y sin descalificar.
+
+**Cómo entregarla:** cuando termines el paso 7 del entrenamiento, presiona **Ir a la práctica oral**. Ahí verás esta consigna; graba con la cámara del campus o sube tu video y presiona **Entregar grabación**. Puedes ensayar las veces que quieras, pero solo entregas una toma.
+
+**Cómo se revisa:** el Coach Interactivo puede darte un reporte al instante. Tu instructora o instructor revisa tu entrega con la rúbrica del curso y te envía un informe de evaluación, que también sirve de base para la sesión en vivo. Entregar la práctica de cada clase es requisito para tu diploma.

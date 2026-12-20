@@ -10,6 +10,8 @@
 - Diseñar una escalera de exposición gradual con cinco situaciones reales.
 - Completar una ficha de audiencia y adaptar un mensaje a lo que esa audiencia necesita.
 
+**Tiempo estimado:** estudio 15 min · entrenamiento 30 min · entrega 5 min.
+
 ## La idea clave
 
 **Los nervios son energía sin dirección**
@@ -70,7 +72,7 @@ Mientras lo ves, observa:
 
 4. **Ficha de audiencia (10 min).** Piensa en una presentación real que tengas pronto y responde: ¿quiénes son?, ¿qué saben?, ¿qué les preocupa?, ¿qué esperan de ti?, ¿qué los desconectaría?
 
-5. **Graba (90 s).** En el Estudio de Práctica, explica tu tema a esa audiencia. Haz la respiración 4-6 justo antes de grabar.
+5. **Graba (90 s).** En el Estudio de Práctica, explica tu tema a esa audiencia. Haz la respiración 4-6 justo antes de grabar. **Esta grabación es tu entrega de la clase.**
 
 6. **Coach Interactivo.** Compara el reporte con tu línea base de la clase 1. ¿Cambió tu ritmo? ¿Hiciste más pausas?
 
@@ -142,3 +144,15 @@ Sesión para la **mentoría en vivo** (Zoom 60 min o presencial 75 min). Si estu
 3. **Cambio de audiencia:** el instructor asigna una audiencia distinta (la dirección, un grupo de estudiantes, clientes) y cada persona adapta el mismo mensaje.
 
 4. **Retroalimentación** centrada en qué cambió cuando el foco pasó de ti a la audiencia.
+
+## Tu entrega
+
+**Consigna:** Explica tu tema a la audiencia de tu ficha, como si estuviera frente a ti. Haz la respiración 4-6 justo antes de grabar.
+
+**Duración:** de 1 min 15 s a 1 min 40 s.
+
+**En esta clase se observa especialmente:** que el mensaje se adapte a la audiencia y que los nervios no aceleren tu ritmo.
+
+**Cómo entregarla:** cuando termines el paso 5 del entrenamiento, presiona **Ir a la práctica oral**. Ahí verás esta consigna; graba con la cámara del campus o sube tu video y presiona **Entregar grabación**. Puedes ensayar las veces que quieras, pero solo entregas una toma.
+
+**Cómo se revisa:** el Coach Interactivo puede darte un reporte al instante. Tu instructora o instructor revisa tu entrega con la rúbrica del curso y te envía un informe de evaluación, que también sirve de base para la sesión en vivo. Entregar la práctica de cada clase es requisito para tu diploma.

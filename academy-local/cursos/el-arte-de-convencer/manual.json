@@ -34,6 +34,10 @@
      "text": "• Grabar un diagnóstico de 90 segundos y calificarlo con la rúbrica de persuasión del curso."
     },
     {
+     "kind": "paragraph",
+     "text": "**Tiempo estimado:** estudio 15 min · entrenamiento 30 min · entrega 5 min."
+    },
+    {
      "kind": "heading",
      "text": "La idea clave"
     },
@@ -171,7 +175,7 @@
     },
     {
      "kind": "paragraph",
-     "text": "3. **Graba (90 s con cronómetro).** Imagina a la persona real que quieres convencer y háblale a ella. Si te pasas del tiempo, no repitas: el exceso también es información."
+     "text": "3. **Graba (90 s con cronómetro).** Imagina a la persona real que quieres convencer y háblale a ella. Si te pasas del tiempo, no repitas: el exceso también es información. **Esta grabación es tu entrega de la clase.**"
     },
     {
      "kind": "paragraph",
@@ -392,6 +396,30 @@
     {
      "kind": "paragraph",
      "text": "4. **Compromiso:** cada quien define el objetivo de persuasión real que trabajará durante el curso."
+    },
+    {
+     "kind": "heading",
+     "text": "Tu entrega"
+    },
+    {
+     "kind": "paragraph",
+     "text": "**Consigna:** Diagnóstico: convence a la persona real que tienes en mente de la idea que elegiste, con tu conclusión, una razón y lo que ella gana."
+    },
+    {
+     "kind": "paragraph",
+     "text": "**Duración:** de 1 min 20 s a 1 min 40 s."
+    },
+    {
+     "kind": "paragraph",
+     "text": "**En esta clase se observa especialmente:** en qué segundo queda clara tu conclusión y si pides algo concreto."
+    },
+    {
+     "kind": "paragraph",
+     "text": "**Cómo entregarla:** cuando termines el paso 3 del entrenamiento, presiona **Ir a la práctica oral**. Ahí verás esta consigna; graba con la cámara del campus y presiona **Entregar grabación**. Puedes ensayar las veces que quieras, pero solo entregas una toma."
+    },
+    {
+     "kind": "paragraph",
+     "text": "**Cómo se revisa:** el Coach Interactivo puede darte un reporte al instante. Tu instructora o instructor revisa tu entrega con la rúbrica del curso y te envía un informe de evaluación, que también sirve de base para la sesión en vivo. Entregar la práctica de cada clase es requisito para tu diploma."
     }
    ],
    "quiz": [
@@ -425,7 +453,13 @@
      "answer": "b",
      "explanation": "Un riesgo real bien explicado persuade y pasa la prueba de la luz; exagerarlo destruye tu credibilidad cuando alguien lo verifica."
     }
-   ]
+   ],
+   "assignment": {
+    "prompt": "Diagnóstico: convence a la persona real que tienes en mente de la idea que elegiste, con tu conclusión, una razón y lo que ella gana.",
+    "minSeconds": 80,
+    "maxSeconds": 100,
+    "focus": "en qué segundo queda clara tu conclusión y si pides algo concreto"
+   }
   },
   {
    "id": "clase-02",
@@ -457,6 +491,10 @@
     {
      "kind": "paragraph",
      "text": "• Anticipar las tres objeciones más probables y preparar una respuesta honesta para cada una."
+    },
+    {
+     "kind": "paragraph",
+     "text": "**Tiempo estimado:** estudio 15 min · entrenamiento 45 min · entrega 5 min."
     },
     {
      "kind": "heading",
@@ -596,7 +634,7 @@
     },
     {
      "kind": "paragraph",
-     "text": "6. **Graba (60 s).** Explica tu propuesta empezando por lo que gana tu audiencia y respondiendo a la objeción más fuerte. Observa: ¿mencionaste lo que gana la otra persona antes de los 20 segundos? ¿La objeción se escuchó como respeto o como defensa?"
+     "text": "6. **Graba (60 s).** Explica tu propuesta empezando por lo que gana tu audiencia y respondiendo a la objeción más fuerte. Observa: ¿mencionaste lo que gana la otra persona antes de los 20 segundos? ¿La objeción se escuchó como respeto o como defensa? **Esta grabación es tu entrega de la clase.**"
     },
     {
      "kind": "heading",
@@ -773,6 +811,30 @@
     {
      "kind": "paragraph",
      "text": "**Autodidacta:** haz el mismo ejercicio por tu cuenta. Pide a alguien de confianza que te lance tus tres objeciones sin avisarte el orden, graba tus respuestas y autoevalúate con los criterios de la rúbrica “adaptación a la audiencia” y “respuesta a la objeción principal”."
+    },
+    {
+     "kind": "heading",
+     "text": "Tu entrega"
+    },
+    {
+     "kind": "paragraph",
+     "text": "**Consigna:** Explica tu propuesta empezando por lo que gana tu audiencia y respondiendo a la objeción más fuerte."
+    },
+    {
+     "kind": "paragraph",
+     "text": "**Duración:** de 50 a 70 segundos."
+    },
+    {
+     "kind": "paragraph",
+     "text": "**En esta clase se observa especialmente:** nombrar lo que gana la audiencia antes de los 20 segundos."
+    },
+    {
+     "kind": "paragraph",
+     "text": "**Cómo entregarla:** cuando termines el paso 6 del entrenamiento, presiona **Ir a la práctica oral**. Ahí verás esta consigna; graba con la cámara del campus o sube tu video y presiona **Entregar grabación**. Puedes ensayar las veces que quieras, pero solo entregas una toma."
+    },
+    {
+     "kind": "paragraph",
+     "text": "**Cómo se revisa:** el Coach Interactivo puede darte un reporte al instante. Tu instructora o instructor revisa tu entrega con la rúbrica del curso y te envía un informe de evaluación, que también sirve de base para la sesión en vivo. Entregar la práctica de cada clase es requisito para tu diploma."
     }
    ],
    "quiz": [
@@ -806,7 +868,13 @@
      "answer": "b",
      "explanation": "Cuestionar tu propia idea es parte del método. Ocultar el costo no pasaría la prueba de la luz."
     }
-   ]
+   ],
+   "assignment": {
+    "prompt": "Explica tu propuesta empezando por lo que gana tu audiencia y respondiendo a la objeción más fuerte.",
+    "minSeconds": 50,
+    "maxSeconds": 70,
+    "focus": "nombrar lo que gana la audiencia antes de los 20 segundos"
+   }
   },
   {
    "id": "clase-03",
@@ -838,6 +906,10 @@
     {
      "kind": "paragraph",
      "text": "• Entregar una versión de 60 segundos con la conclusión en la primera frase, señales de ruta y un cierre que recapitula."
+    },
+    {
+     "kind": "paragraph",
+     "text": "**Tiempo estimado:** estudio 15 min · entrenamiento 30 min · entrega 5 min."
     },
     {
      "kind": "heading",
@@ -977,7 +1049,7 @@
     },
     {
      "kind": "paragraph",
-     "text": "5. **Graba la versión de 60 segundos.** La conclusión debe estar en la primera frase. Usa al menos una señal de ruta y cierra con una recapitulación de una frase y una petición concreta."
+     "text": "5. **Graba la versión de 60 segundos.** La conclusión debe estar en la primera frase. Usa al menos una señal de ruta y cierra con una recapitulación de una frase y una petición concreta. **Esta grabación es tu entrega de la clase.**"
     },
     {
      "kind": "paragraph",
@@ -1170,6 +1242,30 @@
     {
      "kind": "paragraph",
      "text": "**Autodidacta:** haz el mismo ejercicio por tu cuenta. Pide a alguien que escuche solo tus primeros diez segundos y te diga qué propones. Después graba la versión completa y autoevalúate con los criterios “claridad de la conclusión” y “llamada a la acción concreta” de la rúbrica."
+    },
+    {
+     "kind": "heading",
+     "text": "Tu entrega"
+    },
+    {
+     "kind": "paragraph",
+     "text": "**Consigna:** Tu mensaje en pirámide: conclusión en la primera frase, señales de ruta, recapitulación y una petición concreta."
+    },
+    {
+     "kind": "paragraph",
+     "text": "**Duración:** de 50 a 70 segundos."
+    },
+    {
+     "kind": "paragraph",
+     "text": "**En esta clase se observa especialmente:** conclusión primero y pocas ideas de apoyo bien agrupadas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "**Cómo entregarla:** cuando termines el paso 5 del entrenamiento, presiona **Ir a la práctica oral**. Ahí verás esta consigna; graba con la cámara del campus o sube tu video y presiona **Entregar grabación**. Puedes ensayar las veces que quieras, pero solo entregas una toma."
+    },
+    {
+     "kind": "paragraph",
+     "text": "**Cómo se revisa:** el Coach Interactivo puede darte un reporte al instante. Tu instructora o instructor revisa tu entrega con la rúbrica del curso y te envía un informe de evaluación, que también sirve de base para la sesión en vivo. Entregar la práctica de cada clase es requisito para tu diploma."
     }
    ],
    "quiz": [
@@ -1203,7 +1299,13 @@
      "answer": "a",
      "explanation": "Al hablar, la audiencia no puede volver atrás. Las señales de ruta le muestran dónde está y le devuelven el mapa."
     }
-   ]
+   ],
+   "assignment": {
+    "prompt": "Tu mensaje en pirámide: conclusión en la primera frase, señales de ruta, recapitulación y una petición concreta.",
+    "minSeconds": 50,
+    "maxSeconds": 70,
+    "focus": "conclusión primero y pocas ideas de apoyo bien agrupadas"
+   }
   },
   {
    "id": "clase-04",
@@ -1235,6 +1337,10 @@
     {
      "kind": "paragraph",
      "text": "• Evaluar una fuente con cuatro preguntas y detectar una falsa autoridad."
+    },
+    {
+     "kind": "paragraph",
+     "text": "**Tiempo estimado:** estudio 15 min · entrenamiento 45 min · entrega 5 min."
     },
     {
      "kind": "heading",
@@ -1414,7 +1520,7 @@
     },
     {
      "kind": "paragraph",
-     "text": "6. **Graba tu versión final (90 s).** Observa si se escuchan la garantía y el calificador, o si quedaron implícitos. Analiza la grabación con el Coach Interactivo para revisar la claridad del razonamiento."
+     "text": "6. **Graba tu versión final (90 s).** Observa si se escuchan la garantía y el calificador, o si quedaron implícitos. Analiza la grabación con el Coach Interactivo para revisar la claridad del razonamiento. **Esta grabación es tu entrega de la clase.**"
     },
     {
      "kind": "heading",
@@ -1595,6 +1701,30 @@
     {
      "kind": "paragraph",
      "text": "**Autodidacta:** haz el mismo ejercicio por tu cuenta. Pide a alguien que cuestione tu garantía o escribe tú las tres preguntas más incómodas que te podrían hacer y respóndelas en una grabación. Autoevalúate con el criterio “calidad de la evidencia” de la rúbrica."
+    },
+    {
+     "kind": "heading",
+     "text": "Tu entrega"
+    },
+    {
+     "kind": "paragraph",
+     "text": "**Consigna:** Tu argumento completo con las seis piezas de Toulmin, en voz alta."
+    },
+    {
+     "kind": "paragraph",
+     "text": "**Duración:** de 1 min 20 s a 1 min 40 s."
+    },
+    {
+     "kind": "paragraph",
+     "text": "**En esta clase se observa especialmente:** que se escuchen la garantía y el calificador, no solo la afirmación."
+    },
+    {
+     "kind": "paragraph",
+     "text": "**Cómo entregarla:** cuando termines el paso 6 del entrenamiento, presiona **Ir a la práctica oral**. Ahí verás esta consigna; graba con la cámara del campus o sube tu video y presiona **Entregar grabación**. Puedes ensayar las veces que quieras, pero solo entregas una toma."
+    },
+    {
+     "kind": "paragraph",
+     "text": "**Cómo se revisa:** el Coach Interactivo puede darte un reporte al instante. Tu instructora o instructor revisa tu entrega con la rúbrica del curso y te envía un informe de evaluación, que también sirve de base para la sesión en vivo. Entregar la práctica de cada clase es requisito para tu diploma."
     }
    ],
    "quiz": [
@@ -1628,7 +1758,13 @@
      "answer": "b",
      "explanation": "Las cadenas son tan fuertes como su eslabón más débil. Las razones convergentes hacen que tu conclusión resista aunque una falle."
     }
-   ]
+   ],
+   "assignment": {
+    "prompt": "Tu argumento completo con las seis piezas de Toulmin, en voz alta.",
+    "minSeconds": 80,
+    "maxSeconds": 100,
+    "focus": "que se escuchen la garantía y el calificador, no solo la afirmación"
+   }
   },
   {
    "id": "clase-05",
@@ -1660,6 +1796,10 @@
     {
      "kind": "paragraph",
      "text": "• Analizar un anuncio o discurso real con los patrones de retórica de esta clase y explicar qué intenta provocar."
+    },
+    {
+     "kind": "paragraph",
+     "text": "**Tiempo estimado:** estudio 15 min · entrenamiento 50 min · entrega 5 min."
     },
     {
      "kind": "heading",
@@ -1819,7 +1959,7 @@
     },
     {
      "kind": "paragraph",
-     "text": "7. **Graba tu análisis (90 s).** Explica qué intenta provocar el mensaje y cómo lo detectaste. Usa el Coach Interactivo para revisar si tu explicación es clara y ordenada."
+     "text": "7. **Graba tu análisis (90 s).** Explica qué intenta provocar el mensaje y cómo lo detectaste. Usa el Coach Interactivo para revisar si tu explicación es clara y ordenada. **Esta grabación es tu entrega de la clase.**"
     },
     {
      "kind": "heading",
@@ -1996,6 +2136,30 @@
     {
      "kind": "paragraph",
      "text": "**Autodidacta:** haz el mismo ejercicio por tu cuenta con dos mensajes distintos, uno de publicidad y uno político. Graba tu análisis y autoevalúate con el criterio “integridad” de la rúbrica aplicado a tu propio mensaje."
+    },
+    {
+     "kind": "heading",
+     "text": "Tu entrega"
+    },
+    {
+     "kind": "paragraph",
+     "text": "**Consigna:** Explica qué intenta provocar el mensaje que analizaste, qué falacias o encuadres usa y cómo lo detectaste."
+    },
+    {
+     "kind": "paragraph",
+     "text": "**Duración:** de 1 min 20 s a 1 min 40 s."
+    },
+    {
+     "kind": "paragraph",
+     "text": "**En esta clase se observa especialmente:** un análisis claro, ordenado y sin descalificar."
+    },
+    {
+     "kind": "paragraph",
+     "text": "**Cómo entregarla:** cuando termines el paso 7 del entrenamiento, presiona **Ir a la práctica oral**. Ahí verás esta consigna; graba con la cámara del campus o sube tu video y presiona **Entregar grabación**. Puedes ensayar las veces que quieras, pero solo entregas una toma."
+    },
+    {
+     "kind": "paragraph",
+     "text": "**Cómo se revisa:** el Coach Interactivo puede darte un reporte al instante. Tu instructora o instructor revisa tu entrega con la rúbrica del curso y te envía un informe de evaluación, que también sirve de base para la sesión en vivo. Entregar la práctica de cada clase es requisito para tu diploma."
     }
    ],
    "quiz": [
@@ -2029,7 +2193,13 @@
      "answer": "b",
      "explanation": "Una falacia invalida el razonamiento, no necesariamente la conclusión. Pide mejores razones en lugar de descartar la idea."
     }
-   ]
+   ],
+   "assignment": {
+    "prompt": "Explica qué intenta provocar el mensaje que analizaste, qué falacias o encuadres usa y cómo lo detectaste.",
+    "minSeconds": 80,
+    "maxSeconds": 100,
+    "focus": "un análisis claro, ordenado y sin descalificar"
+   }
   },
   {
    "id": "clase-06",
@@ -2061,6 +2231,10 @@
     {
      "kind": "paragraph",
      "text": "• Presentar el reto integrador: un discurso de 2 minutos que defiende una idea con una historia, una evidencia y una llamada a la acción concreta."
+    },
+    {
+     "kind": "paragraph",
+     "text": "**Tiempo estimado:** estudio 15 min · entrenamiento 40 min · entrega 5 min."
     },
     {
      "kind": "heading",
@@ -2208,7 +2382,7 @@
     },
     {
      "kind": "paragraph",
-     "text": "6. **Ensaya y graba (2 min con cronómetro).** Estructura sugerida: conclusión breve, historia, evidencia, respuesta a la objeción principal y llamada a la acción. Graba en una sola toma."
+     "text": "6. **Ensaya y graba (2 min con cronómetro).** Estructura sugerida: conclusión breve, historia, evidencia, respuesta a la objeción principal y llamada a la acción. Graba en una sola toma. **Esta grabación es tu entrega de la clase.**"
     },
     {
      "kind": "paragraph",
@@ -2397,6 +2571,30 @@
     {
      "kind": "paragraph",
      "text": "4. **Plan para la segunda mitad:** cada quien define el criterio de la rúbrica que trabajará con prioridad en las clases 7 a 12."
+    },
+    {
+     "kind": "heading",
+     "text": "Tu entrega"
+    },
+    {
+     "kind": "paragraph",
+     "text": "**Consigna:** Reto integrador: defiende tu idea con una historia, una evidencia y una llamada a la acción concreta."
+    },
+    {
+     "kind": "paragraph",
+     "text": "**Duración:** de 1 min 40 s a 2 min 10 s."
+    },
+    {
+     "kind": "paragraph",
+     "text": "**En esta clase se observa especialmente:** historia al servicio del argumento y una acción con fecha."
+    },
+    {
+     "kind": "paragraph",
+     "text": "**Cómo entregarla:** cuando termines el paso 6 del entrenamiento, presiona **Ir a la práctica oral**. Ahí verás esta consigna; graba con la cámara del campus o sube tu video y presiona **Entregar grabación**. Puedes ensayar las veces que quieras, pero solo entregas una toma."
+    },
+    {
+     "kind": "paragraph",
+     "text": "**Cómo se revisa:** el Coach Interactivo puede darte un reporte al instante. Tu instructora o instructor revisa tu entrega con la rúbrica del curso y te envía un informe de evaluación, que también sirve de base para la sesión en vivo. Entregar la práctica de cada clase es requisito para tu diploma."
     }
    ],
    "quiz": [
@@ -2430,7 +2628,13 @@
      "answer": "b",
      "explanation": "Demasiados números pueden enfriar el efecto de la historia; ninguno deja el caso sin respaldo. Una cifra bien conectada integra emoción y lógica."
     }
-   ]
+   ],
+   "assignment": {
+    "prompt": "Reto integrador: defiende tu idea con una historia, una evidencia y una llamada a la acción concreta.",
+    "minSeconds": 100,
+    "maxSeconds": 130,
+    "focus": "historia al servicio del argumento y una acción con fecha"
+   }
   },
   {
    "id": "clase-07",
@@ -2462,6 +2666,10 @@
     {
      "kind": "paragraph",
      "text": "• Contar una misma historia en tres duraciones (30 segundos, 2 minutos y 5 minutos) y adaptarla a video vertical."
+    },
+    {
+     "kind": "paragraph",
+     "text": "**Tiempo estimado:** estudio 15 min · entrenamiento 55 min · entrega 5 min."
     },
     {
      "kind": "heading",
@@ -2657,7 +2865,7 @@
     },
     {
      "kind": "paragraph",
-     "text": "4. **Tres duraciones (15 min).** Elige una historia. Cuéntala en voz alta con cronómetro en 30 s, 2 min y 5 min. **Graba las tres.**"
+     "text": "4. **Tres duraciones (15 min).** Elige una historia. Cuéntala en voz alta con cronómetro en 30 s, 2 min y 5 min. **Graba las tres.** **Esta grabación es tu entrega de la clase.**"
     },
     {
      "kind": "paragraph",
@@ -2826,6 +3034,30 @@
     {
      "kind": "paragraph",
      "text": "**Autodidacta.** Elige tres mensajes al azar de una lista, busca en tu banco y cuenta cada historia con cronómetro. Grábate y autoevalúate con la rúbrica del curso en los criterios “historia que sostiene la idea” y “claridad de la conclusión”."
+    },
+    {
+     "kind": "heading",
+     "text": "Tu entrega"
+    },
+    {
+     "kind": "paragraph",
+     "text": "**Consigna:** Cuenta una historia de tu banco en su versión de dos minutos, empezando por el momento de mayor tensión."
+    },
+    {
+     "kind": "paragraph",
+     "text": "**Duración:** de 1 min 40 s a 2 min 10 s."
+    },
+    {
+     "kind": "paragraph",
+     "text": "**En esta clase se observa especialmente:** estructura de la historia y el mensaje que demuestra."
+    },
+    {
+     "kind": "paragraph",
+     "text": "**Cómo entregarla:** cuando termines el paso 4 del entrenamiento, presiona **Ir a la práctica oral**. Ahí verás esta consigna; graba con la cámara del campus o sube tu video y presiona **Entregar grabación**. Puedes ensayar las veces que quieras, pero solo entregas una toma."
+    },
+    {
+     "kind": "paragraph",
+     "text": "**Cómo se revisa:** el Coach Interactivo puede darte un reporte al instante. Tu instructora o instructor revisa tu entrega con la rúbrica del curso y te envía un informe de evaluación, que también sirve de base para la sesión en vivo. Entregar la práctica de cada clase es requisito para tu diploma."
     }
    ],
    "quiz": [
@@ -2859,7 +3091,13 @@
      "answer": "c",
      "explanation": "La historia debe pasar la prueba de la luz de la clase 1: contarla de forma honesta, sin apropiarte de vivencias ajenas ni exponer a nadie."
     }
-   ]
+   ],
+   "assignment": {
+    "prompt": "Cuenta una historia de tu banco en su versión de dos minutos, empezando por el momento de mayor tensión.",
+    "minSeconds": 100,
+    "maxSeconds": 130,
+    "focus": "estructura de la historia y el mensaje que demuestra"
+   }
   },
   {
    "id": "clase-08",
@@ -2891,6 +3129,10 @@
     {
      "kind": "paragraph",
      "text": "• Rediseñar uno de tus mensajes para que use la psicología de la influencia de forma transparente y defenderte cuando la usen contigo."
+    },
+    {
+     "kind": "paragraph",
+     "text": "**Tiempo estimado:** estudio 15 min · entrenamiento 55 min · entrega 5 min."
     },
     {
      "kind": "heading",
@@ -3054,7 +3296,7 @@
     },
     {
      "kind": "paragraph",
-     "text": "5. **Grabación (5 min).** Graba tu propuesta en 90 segundos. Revísala con el **Coach Interactivo** y observa: ¿suena a invitación o a presión? ¿Hay alguna afirmación que no podrías comprobar si te la pidieran?"
+     "text": "5. **Grabación (5 min).** Graba tu propuesta en 90 segundos. Revísala con el **Coach Interactivo** y observa: ¿suena a invitación o a presión? ¿Hay alguna afirmación que no podrías comprobar si te la pidieran? **Esta grabación es tu entrega de la clase.**"
     },
     {
      "kind": "heading",
@@ -3219,6 +3461,30 @@
     {
      "kind": "paragraph",
      "text": "**Autodidacta.** Audita dos anuncios, rediseña tu mensaje y grábalo. Pregunta a alguien de confianza si sintió invitación o presión. Autoevalúate con la rúbrica del curso en “integridad” y “calidad de la evidencia”."
+    },
+    {
+     "kind": "heading",
+     "text": "Tu entrega"
+    },
+    {
+     "kind": "paragraph",
+     "text": "**Consigna:** Tu propuesta con la influencia usada de forma transparente: que suene a invitación, no a presión."
+    },
+    {
+     "kind": "paragraph",
+     "text": "**Duración:** de 1 min 20 s a 1 min 40 s."
+    },
+    {
+     "kind": "paragraph",
+     "text": "**En esta clase se observa especialmente:** influencia ética y afirmaciones que puedas comprobar."
+    },
+    {
+     "kind": "paragraph",
+     "text": "**Cómo entregarla:** cuando termines el paso 5 del entrenamiento, presiona **Ir a la práctica oral**. Ahí verás esta consigna; graba con la cámara del campus o sube tu video y presiona **Entregar grabación**. Puedes ensayar las veces que quieras, pero solo entregas una toma."
+    },
+    {
+     "kind": "paragraph",
+     "text": "**Cómo se revisa:** el Coach Interactivo puede darte un reporte al instante. Tu instructora o instructor revisa tu entrega con la rúbrica del curso y te envía un informe de evaluación, que también sirve de base para la sesión en vivo. Entregar la práctica de cada clase es requisito para tu diploma."
     }
    ],
    "quiz": [
@@ -3252,7 +3518,13 @@
      "answer": "c",
      "explanation": "La evidencia de este tipo de efectos es débil y, además, una influencia oculta contradice la ética del curso."
     }
-   ]
+   ],
+   "assignment": {
+    "prompt": "Tu propuesta con la influencia usada de forma transparente: que suene a invitación, no a presión.",
+    "minSeconds": 80,
+    "maxSeconds": 100,
+    "focus": "influencia ética y afirmaciones que puedas comprobar"
+   }
   },
   {
    "id": "clase-09",
@@ -3284,6 +3556,10 @@
     {
      "kind": "paragraph",
      "text": "• Responder objeciones con un método de cuatro pasos sin ponerte a la defensiva."
+    },
+    {
+     "kind": "paragraph",
+     "text": "**Tiempo estimado:** estudio 15 min · entrenamiento 55 min · entrega 5 min."
     },
     {
      "kind": "heading",
@@ -3439,7 +3715,7 @@
     },
     {
      "kind": "paragraph",
-     "text": "3. **Ensayo cronometrado (10 min).** Di tu propuesta en 3 minutos. Si te pasas, recorta la satisfacción, no la necesidad ni la acción. **Graba la versión final.**"
+     "text": "3. **Ensayo cronometrado (10 min).** Di tu propuesta en 3 minutos. Si te pasas, recorta la satisfacción, no la necesidad ni la acción. **Graba la versión final.** **Esta grabación es tu entrega de la clase.**"
     },
     {
      "kind": "paragraph",
@@ -3612,6 +3888,30 @@
     {
      "kind": "paragraph",
      "text": "**Autodidacta.** Graba tu propuesta y el simulacro de objeciones con tarjetas al azar. Revísalas con el Coach Interactivo y autoevalúate con la rúbrica en “respuesta a la objeción principal” y “llamada a la acción concreta”."
+    },
+    {
+     "kind": "heading",
+     "text": "Tu entrega"
+    },
+    {
+     "kind": "paragraph",
+     "text": "**Consigna:** Tu propuesta con la secuencia de Monroe: de la atención a una acción concreta con fecha."
+    },
+    {
+     "kind": "paragraph",
+     "text": "**Duración:** de 2 min 30 s a 3 min."
+    },
+    {
+     "kind": "paragraph",
+     "text": "**En esta clase se observa especialmente:** que la necesidad se sienta antes de la solución."
+    },
+    {
+     "kind": "paragraph",
+     "text": "**Cómo entregarla:** cuando termines el paso 3 del entrenamiento, presiona **Ir a la práctica oral**. Ahí verás esta consigna; graba con la cámara del campus o sube tu video y presiona **Entregar grabación**. Puedes ensayar las veces que quieras, pero solo entregas una toma."
+    },
+    {
+     "kind": "paragraph",
+     "text": "**Cómo se revisa:** el Coach Interactivo puede darte un reporte al instante. Tu instructora o instructor revisa tu entrega con la rúbrica del curso y te envía un informe de evaluación, que también sirve de base para la sesión en vivo. Entregar la práctica de cada clase es requisito para tu diploma."
     }
    ],
    "quiz": [
@@ -3645,7 +3945,13 @@
      "answer": "c",
      "explanation": "Reconocer y aclarar antes de responder te permite conocer la objeción real y contestarla con evidencia, en lugar de discutir a ciegas."
     }
-   ]
+   ],
+   "assignment": {
+    "prompt": "Tu propuesta con la secuencia de Monroe: de la atención a una acción concreta con fecha.",
+    "minSeconds": 150,
+    "maxSeconds": 180,
+    "focus": "que la necesidad se sienta antes de la solución"
+   }
   },
   {
    "id": "clase-10",
@@ -3677,6 +3983,10 @@
     {
      "kind": "paragraph",
      "text": "• Eliminar hábitos que restan credibilidad y escribir tu “frase que se recuerda”."
+    },
+    {
+     "kind": "paragraph",
+     "text": "**Tiempo estimado:** estudio 15 min · entrenamiento 50 min · entrega 5 min."
     },
     {
      "kind": "heading",
@@ -3856,7 +4166,7 @@
     },
     {
      "kind": "paragraph",
-     "text": "5. **Grabación (5 min).** Graba el párrafo original y el reescrito. Revisa ambos con el **Coach Interactivo** y compara muletillas y ritmo. Observa también: ¿las figuras suenan naturales o recitadas?"
+     "text": "5. **Grabación (5 min).** Graba el párrafo original y el reescrito. Revisa ambos con el **Coach Interactivo** y compara muletillas y ritmo. Observa también: ¿las figuras suenan naturales o recitadas? **Esta grabación es tu entrega de la clase.**"
     },
     {
      "kind": "heading",
@@ -4017,6 +4327,30 @@
     {
      "kind": "paragraph",
      "text": "**Autodidacta.** Haz la reescritura y la limpieza, graba ambas versiones y prueba tu frase con tres personas: al día siguiente, pregúntales si la recuerdan. Autoevalúate con la rúbrica del curso en “claridad de la conclusión” e “integridad”."
+    },
+    {
+     "kind": "heading",
+     "text": "Tu entrega"
+    },
+    {
+     "kind": "paragraph",
+     "text": "**Consigna:** Tu párrafo reescrito con figuras retóricas, imágenes concretas, un «porque» explícito y tu frase que se recuerda."
+    },
+    {
+     "kind": "paragraph",
+     "text": "**Duración:** de 50 a 90 segundos."
+    },
+    {
+     "kind": "paragraph",
+     "text": "**En esta clase se observa especialmente:** que las figuras suenen naturales y no recitadas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "**Cómo entregarla:** cuando termines el paso 5 del entrenamiento, presiona **Ir a la práctica oral**. Ahí verás esta consigna; graba con la cámara del campus o sube tu video y presiona **Entregar grabación**. Puedes ensayar las veces que quieras, pero solo entregas una toma."
+    },
+    {
+     "kind": "paragraph",
+     "text": "**Cómo se revisa:** el Coach Interactivo puede darte un reporte al instante. Tu instructora o instructor revisa tu entrega con la rúbrica del curso y te envía un informe de evaluación, que también sirve de base para la sesión en vivo. Entregar la práctica de cada clase es requisito para tu diploma."
     }
    ],
    "quiz": [
@@ -4050,7 +4384,13 @@
      "answer": "c",
      "explanation": "Es precisa: afirma con firmeza lo que se sabe, sin absolutos falsos ni atenuantes que diluyen el mensaje."
     }
-   ]
+   ],
+   "assignment": {
+    "prompt": "Tu párrafo reescrito con figuras retóricas, imágenes concretas, un «porque» explícito y tu frase que se recuerda.",
+    "minSeconds": 50,
+    "maxSeconds": 90,
+    "focus": "que las figuras suenen naturales y no recitadas"
+   }
   },
   {
    "id": "clase-11",
@@ -4082,6 +4422,10 @@
     {
      "kind": "paragraph",
      "text": "• Manejar interrupciones y preguntas hostiles, en persona y en línea, sin perder tu mensaje ni la relación."
+    },
+    {
+     "kind": "paragraph",
+     "text": "**Tiempo estimado:** estudio 15 min · entrenamiento 35 min · entrega 5 min."
     },
     {
      "kind": "heading",
@@ -4261,7 +4605,7 @@
     },
     {
      "kind": "paragraph",
-     "text": "2. **Versión más fuerte (10 min).** Elige un tema en el que no estés de acuerdo con alguien. Escribe su postura en su mejor versión, tan bien que esa persona la firmaría. Después, escribe tu respuesta."
+     "text": "2. **Versión más fuerte (10 min).** Elige un tema en el que no estés de acuerdo con alguien. Escribe su postura en su mejor versión, tan bien que esa persona la firmaría. Después, escribe tu respuesta. **Esta grabación es tu entrega de la clase.**"
     },
     {
      "kind": "paragraph",
@@ -4438,6 +4782,30 @@
     {
      "kind": "paragraph",
      "text": "**Autodidacta.** Dirige una reunión real o simulada, grábala y revísala con el Coach Interactivo; haz por escrito la versión más fuerte. Autoevalúate con la rúbrica del curso en “adaptación a la audiencia” y “respuesta a la objeción principal”."
+    },
+    {
+     "kind": "heading",
+     "text": "Tu entrega"
+    },
+    {
+     "kind": "paragraph",
+     "text": "**Consigna:** Expón la versión más fuerte de la postura contraria a la tuya y después responde con tu argumento."
+    },
+    {
+     "kind": "paragraph",
+     "text": "**Duración:** de 1 min 30 s a 2 min 30 s."
+    },
+    {
+     "kind": "paragraph",
+     "text": "**En esta clase se observa especialmente:** representar con justicia la otra postura y responder sin atacar."
+    },
+    {
+     "kind": "paragraph",
+     "text": "**Cómo entregarla:** cuando termines el paso 2 del entrenamiento, presiona **Ir a la práctica oral**. Ahí verás esta consigna; graba con la cámara del campus o sube tu video y presiona **Entregar grabación**. Puedes ensayar las veces que quieras, pero solo entregas una toma."
+    },
+    {
+     "kind": "paragraph",
+     "text": "**Cómo se revisa:** el Coach Interactivo puede darte un reporte al instante. Tu instructora o instructor revisa tu entrega con la rúbrica del curso y te envía un informe de evaluación, que también sirve de base para la sesión en vivo. Entregar la práctica de cada clase es requisito para tu diploma."
     }
    ],
    "quiz": [
@@ -4471,7 +4839,13 @@
      "answer": "b",
      "explanation": "Pausar, reconocer y contestar primero mantiene la credibilidad; el puente al mensaje funciona solo después de responder."
     }
-   ]
+   ],
+   "assignment": {
+    "prompt": "Expón la versión más fuerte de la postura contraria a la tuya y después responde con tu argumento.",
+    "minSeconds": 90,
+    "maxSeconds": 150,
+    "focus": "representar con justicia la otra postura y responder sin atacar"
+   }
   },
   {
    "id": "clase-12",
@@ -4503,6 +4877,10 @@
     {
      "kind": "paragraph",
      "text": "• Diseñar un plan personal de práctica para seguir creciendo después del curso."
+    },
+    {
+     "kind": "paragraph",
+     "text": "**Tiempo estimado:** estudio 15 min · entrenamiento 105 min · entrega 5 min."
     },
     {
      "kind": "heading",
@@ -4694,7 +5072,7 @@
     },
     {
      "kind": "paragraph",
-     "text": "5. **Grabación final (15 min).** **Graba los tres registros** en una misma sesión, de pie y con la cámara a la altura de los ojos."
+     "text": "5. **Grabación final (15 min).** **Graba los tres registros** en una misma sesión, de pie y con la cámara a la altura de los ojos. **Esta grabación es tu entrega de la clase.**"
     },
     {
      "kind": "paragraph",
@@ -4879,6 +5257,30 @@
     {
      "kind": "paragraph",
      "text": "**Siguiente paso (opcional):** la habilidad se mantiene con práctica frecuente frente a personas reales. Para seguir practicando, la academia ofrece el **Entrenamiento Continuo**, que se practica en el formato del **Club de Oratoria**: sesiones mensuales con improvisación, discursos preparados y evaluación con rúbrica. Es una opción para seguir; tu plan personal funciona también por tu cuenta."
+    },
+    {
+     "kind": "heading",
+     "text": "Tu entrega"
+    },
+    {
+     "kind": "paragraph",
+     "text": "**Consigna:** Registro proponer: presenta tu propuesta final sobre el tema que elegiste, con evidencia y una acción concreta."
+    },
+    {
+     "kind": "paragraph",
+     "text": "**Duración:** de 2 min a 3 min."
+    },
+    {
+     "kind": "paragraph",
+     "text": "**En esta clase se observa especialmente:** la integración del curso y tu avance frente al diagnóstico."
+    },
+    {
+     "kind": "paragraph",
+     "text": "**Cómo entregarla:** cuando termines el paso 5 del entrenamiento, presiona **Ir a la práctica oral**. Ahí verás esta consigna; graba con la cámara del campus o sube tu video y presiona **Entregar grabación**. Puedes ensayar las veces que quieras, pero solo entregas una toma."
+    },
+    {
+     "kind": "paragraph",
+     "text": "**Cómo se revisa:** el Coach Interactivo puede darte un reporte al instante. Tu instructora o instructor revisa tu entrega con la rúbrica del curso y te envía un informe de evaluación, que también sirve de base para la sesión en vivo. Entregar la práctica de cada clase es requisito para tu diploma."
     }
    ],
    "quiz": [
@@ -4912,7 +5314,13 @@
      "answer": "b",
      "explanation": "La práctica espaciada y deliberada produce mejor retención y mejora que concentrarla en un solo bloque."
     }
-   ]
+   ],
+   "assignment": {
+    "prompt": "Registro proponer: presenta tu propuesta final sobre el tema que elegiste, con evidencia y una acción concreta.",
+    "minSeconds": 120,
+    "maxSeconds": 180,
+    "focus": "la integración del curso y tu avance frente al diagnóstico"
+   }
   }
  ],
  "introduction": [
@@ -5441,6 +5849,14 @@
     {
      "kind": "paragraph",
      "text": "La recibes si completaste al menos 9 prácticas orales y presentaste tu proyecto final, pero no alcanzaste todos los requisitos del diploma. Puedes volver a presentar tu proyecto final una vez, dentro de los 30 días siguientes, para obtener el diploma."
+    },
+    {
+     "kind": "paragraph",
+     "text": "**Cómo se revisan tus prácticas**"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Cada clase termina con **Tu entrega**: una grabación breve con una consigna, una duración y lo que se observa especialmente. La entregas en **Ir a la práctica oral**. El Coach Interactivo puede darte un reporte al instante, y tu instructora o instructor revisa cada entrega con la rúbrica y te envía un informe de evaluación. Ese informe también sirve de base para la sesión en vivo, para trabajar justo lo que necesitas."
     },
     {
      "kind": "paragraph",

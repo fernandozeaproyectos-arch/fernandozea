@@ -10,6 +10,8 @@
 - Distinguir cuándo un principio se usa con honestidad y cuándo se convierte en manipulación.
 - Rediseñar uno de tus mensajes para que use la psicología de la influencia de forma transparente y defenderte cuando la usen contigo.
 
+**Tiempo estimado:** estudio 15 min · entrenamiento 55 min · entrega 5 min.
+
 ## La idea clave
 
 Para ahorrar energía, la mente usa atajos: si mucha gente lo hace, probablemente está bien; si lo dice un experto, probablemente es cierto. En la clase 2 viste que, con poca motivación o poco tiempo, el público toma la ruta periférica: decide más por estas señales que por los argumentos. Hoy aprendes cuáles son y dónde está la línea.
@@ -74,7 +76,7 @@ Mientras lo ves, observa:
 2. **Prueba de la luz (10 min).** Para cada uno, escribe: ¿es verdadero?, ¿es verificable?, ¿lo podrían explicar en voz alta sin perder al cliente?
 3. **Tu mensaje (15 min).** Toma una propuesta tuya y reescríbela con al menos tres principios que puedas usar con verdad.
 4. **Ganancia y pérdida (5 min).** Escribe el beneficio principal en dos encuadres. Elige el más honesto para tu audiencia, no el más presionante.
-5. **Grabación (5 min).** Graba tu propuesta en 90 segundos. Revísala con el **Coach Interactivo** y observa: ¿suena a invitación o a presión? ¿Hay alguna afirmación que no podrías comprobar si te la pidieran?
+5. **Grabación (5 min).** Graba tu propuesta en 90 segundos. Revísala con el **Coach Interactivo** y observa: ¿suena a invitación o a presión? ¿Hay alguna afirmación que no podrías comprobar si te la pidieran? **Esta grabación es tu entrega de la clase.**
 
 ## Mi práctica
 
@@ -134,3 +136,15 @@ R: c · La evidencia de este tipo de efectos es débil y, además, una influenci
 **Mentoría (Zoom 60 min o presencial 75 min, aula invertida).** Trae tu auditoría y tu mensaje rediseñado. En parejas, cada persona presenta su propuesta en 90 segundos y la otra identifica los principios usados y aplica la prueba de la luz en voz alta. Después, juego de roles en tríos: uno vende usando presión fabricada, otro practica las tres preguntas de defensa y el tercero observa. Se rotan los papeles. Cierre: cada quien lee su versión final y el instructor da retroalimentación sobre integridad y adaptación a la audiencia.
 
 **Autodidacta.** Audita dos anuncios, rediseña tu mensaje y grábalo. Pregunta a alguien de confianza si sintió invitación o presión. Autoevalúate con la rúbrica del curso en “integridad” y “calidad de la evidencia”.
+
+## Tu entrega
+
+**Consigna:** Tu propuesta con la influencia usada de forma transparente: que suene a invitación, no a presión.
+
+**Duración:** de 1 min 20 s a 1 min 40 s.
+
+**En esta clase se observa especialmente:** influencia ética y afirmaciones que puedas comprobar.
+
+**Cómo entregarla:** cuando termines el paso 5 del entrenamiento, presiona **Ir a la práctica oral**. Ahí verás esta consigna; graba con la cámara del campus o sube tu video y presiona **Entregar grabación**. Puedes ensayar las veces que quieras, pero solo entregas una toma.
+
+**Cómo se revisa:** el Coach Interactivo puede darte un reporte al instante. Tu instructora o instructor revisa tu entrega con la rúbrica del curso y te envía un informe de evaluación, que también sirve de base para la sesión en vivo. Entregar la práctica de cada clase es requisito para tu diploma.

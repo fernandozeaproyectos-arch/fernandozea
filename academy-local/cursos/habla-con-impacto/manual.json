@@ -34,6 +34,10 @@
      "text": "• Definir tres metas observables que podrás comparar en la clase 12."
     },
     {
+     "kind": "paragraph",
+     "text": "**Tiempo estimado:** estudio 15 min · entrenamiento 20 min · entrega 5 min."
+    },
+    {
      "kind": "heading",
      "text": "La idea clave"
     },
@@ -175,7 +179,7 @@
     },
     {
      "kind": "paragraph",
-     "text": "2. **Graba en el Estudio de Práctica (60 s con cronómetro).** Colócate a la altura de los ojos, con luz de frente y la cámara a un brazo de distancia. Habla como si le explicaras tu respuesta a una persona que te importa."
+     "text": "2. **Graba en el Estudio de Práctica (60 s con cronómetro).** Colócate a la altura de los ojos, con luz de frente y la cámara a un brazo de distancia. Habla como si le explicaras tu respuesta a una persona que te importa. **Esta grabación es tu entrega de la clase.**"
     },
     {
      "kind": "paragraph",
@@ -396,6 +400,30 @@
     {
      "kind": "paragraph",
      "text": "4. **Compromiso:** cada quien confirma sus metas y la primera práctica de la semana."
+    },
+    {
+     "kind": "heading",
+     "text": "Tu entrega"
+    },
+    {
+     "kind": "paragraph",
+     "text": "**Consigna:** Preséntate y responde: ¿en qué situaciones de tu vida quieres hablar mejor y por qué? Es tu diagnóstico de punto de partida."
+    },
+    {
+     "kind": "paragraph",
+     "text": "**Duración:** de 50 a 70 segundos."
+    },
+    {
+     "kind": "paragraph",
+     "text": "**En esta clase se observa especialmente:** tu forma natural de hablar hoy: claridad, voz y mirada."
+    },
+    {
+     "kind": "paragraph",
+     "text": "**Cómo entregarla:** cuando termines el paso 2 del entrenamiento, presiona **Ir a la práctica oral**. Ahí verás esta consigna; graba con la cámara del campus y presiona **Entregar grabación**. Puedes ensayar las veces que quieras, pero solo entregas una toma."
+    },
+    {
+     "kind": "paragraph",
+     "text": "**Cómo se revisa:** el Coach Interactivo puede darte un reporte al instante. Tu instructora o instructor revisa tu entrega con la rúbrica del curso y te envía un informe de evaluación, que también sirve de base para la sesión en vivo. Entregar la práctica de cada clase es requisito para tu diploma."
     }
    ],
    "quiz": [
@@ -429,7 +457,13 @@
      "answer": "b",
      "explanation": "La mejora viene de ejercicios con intención y retroalimentación, no solo de la cantidad de horas."
     }
-   ]
+   ],
+   "assignment": {
+    "prompt": "Preséntate y responde: ¿en qué situaciones de tu vida quieres hablar mejor y por qué? Es tu diagnóstico de punto de partida.",
+    "minSeconds": 50,
+    "maxSeconds": 70,
+    "focus": "tu forma natural de hablar hoy: claridad, voz y mirada"
+   }
   },
   {
    "id": "clase-02",
@@ -461,6 +495,10 @@
     {
      "kind": "paragraph",
      "text": "• Completar una ficha de audiencia y adaptar un mensaje a lo que esa audiencia necesita."
+    },
+    {
+     "kind": "paragraph",
+     "text": "**Tiempo estimado:** estudio 15 min · entrenamiento 30 min · entrega 5 min."
     },
     {
      "kind": "heading",
@@ -600,7 +638,7 @@
     },
     {
      "kind": "paragraph",
-     "text": "5. **Graba (90 s).** En el Estudio de Práctica, explica tu tema a esa audiencia. Haz la respiración 4-6 justo antes de grabar."
+     "text": "5. **Graba (90 s).** En el Estudio de Práctica, explica tu tema a esa audiencia. Haz la respiración 4-6 justo antes de grabar. **Esta grabación es tu entrega de la clase.**"
     },
     {
      "kind": "paragraph",
@@ -789,6 +827,30 @@
     {
      "kind": "paragraph",
      "text": "4. **Retroalimentación** centrada en qué cambió cuando el foco pasó de ti a la audiencia."
+    },
+    {
+     "kind": "heading",
+     "text": "Tu entrega"
+    },
+    {
+     "kind": "paragraph",
+     "text": "**Consigna:** Explica tu tema a la audiencia de tu ficha, como si estuviera frente a ti. Haz la respiración 4-6 justo antes de grabar."
+    },
+    {
+     "kind": "paragraph",
+     "text": "**Duración:** de 1 min 15 s a 1 min 40 s."
+    },
+    {
+     "kind": "paragraph",
+     "text": "**En esta clase se observa especialmente:** que el mensaje se adapte a la audiencia y que los nervios no aceleren tu ritmo."
+    },
+    {
+     "kind": "paragraph",
+     "text": "**Cómo entregarla:** cuando termines el paso 5 del entrenamiento, presiona **Ir a la práctica oral**. Ahí verás esta consigna; graba con la cámara del campus o sube tu video y presiona **Entregar grabación**. Puedes ensayar las veces que quieras, pero solo entregas una toma."
+    },
+    {
+     "kind": "paragraph",
+     "text": "**Cómo se revisa:** el Coach Interactivo puede darte un reporte al instante. Tu instructora o instructor revisa tu entrega con la rúbrica del curso y te envía un informe de evaluación, que también sirve de base para la sesión en vivo. Entregar la práctica de cada clase es requisito para tu diploma."
     }
    ],
    "quiz": [
@@ -822,7 +884,13 @@
      "answer": "a",
      "explanation": "Adaptar el mensaje depende de lo que la audiencia ya sabe y de lo que le importa."
     }
-   ]
+   ],
+   "assignment": {
+    "prompt": "Explica tu tema a la audiencia de tu ficha, como si estuviera frente a ti. Haz la respiración 4-6 justo antes de grabar.",
+    "minSeconds": 75,
+    "maxSeconds": 100,
+    "focus": "que el mensaje se adapte a la audiencia y que los nervios no aceleren tu ritmo"
+   }
   },
   {
    "id": "clase-03",
@@ -854,6 +922,10 @@
     {
      "kind": "paragraph",
      "text": "• Verificar un dato con al menos dos fuentes independientes antes de usarlo."
+    },
+    {
+     "kind": "paragraph",
+     "text": "**Tiempo estimado:** estudio 15 min · entrenamiento 45 min · entrega 5 min."
     },
     {
      "kind": "heading",
@@ -997,7 +1069,7 @@
     },
     {
      "kind": "paragraph",
-     "text": "5. **Graba (60 s).** En el Estudio de Práctica, presenta tu mensaje central y tu dato verificado, mencionando la fuente."
+     "text": "5. **Graba (60 s).** En el Estudio de Práctica, presenta tu mensaje central y tu dato verificado, mencionando la fuente. **Esta grabación es tu entrega de la clase.**"
     },
     {
      "kind": "paragraph",
@@ -1186,6 +1258,30 @@
     {
      "kind": "paragraph",
      "text": "4. **Retroalimentación** sobre claridad y solidez del mensaje."
+    },
+    {
+     "kind": "heading",
+     "text": "Tu entrega"
+    },
+    {
+     "kind": "paragraph",
+     "text": "**Consigna:** Presenta tu mensaje central en una frase y sostenlo con un dato verificado, mencionando la fuente y el año."
+    },
+    {
+     "kind": "paragraph",
+     "text": "**Duración:** de 50 a 70 segundos."
+    },
+    {
+     "kind": "paragraph",
+     "text": "**En esta clase se observa especialmente:** un mensaje que quepa en una frase y un dato citado con su fuente."
+    },
+    {
+     "kind": "paragraph",
+     "text": "**Cómo entregarla:** cuando termines el paso 5 del entrenamiento, presiona **Ir a la práctica oral**. Ahí verás esta consigna; graba con la cámara del campus o sube tu video y presiona **Entregar grabación**. Puedes ensayar las veces que quieras, pero solo entregas una toma."
+    },
+    {
+     "kind": "paragraph",
+     "text": "**Cómo se revisa:** el Coach Interactivo puede darte un reporte al instante. Tu instructora o instructor revisa tu entrega con la rúbrica del curso y te envía un informe de evaluación, que también sirve de base para la sesión en vivo. Entregar la práctica de cada clase es requisito para tu diploma."
     }
    ],
    "quiz": [
@@ -1219,7 +1315,13 @@
      "answer": "a",
      "explanation": "Cuando dominamos un tema, olvidamos cómo se ve desde fuera y omitimos pasos que para nosotros son obvios."
     }
-   ]
+   ],
+   "assignment": {
+    "prompt": "Presenta tu mensaje central en una frase y sostenlo con un dato verificado, mencionando la fuente y el año.",
+    "minSeconds": 50,
+    "maxSeconds": 70,
+    "focus": "un mensaje que quepa en una frase y un dato citado con su fuente"
+   }
   },
   {
    "id": "clase-04",
@@ -1251,6 +1353,10 @@
     {
      "kind": "paragraph",
      "text": "• Unir una historia con un dato verificable para sostener un mismo mensaje en 90 segundos."
+    },
+    {
+     "kind": "paragraph",
+     "text": "**Tiempo estimado:** estudio 15 min · entrenamiento 40 min · entrega 5 min."
     },
     {
      "kind": "heading",
@@ -1406,7 +1512,7 @@
     },
     {
      "kind": "paragraph",
-     "text": "5. **Reto de 90 segundos.** Graba en el Estudio de Práctica: historia (45 s), dato (20 s) y mensaje con propuesta (25 s)."
+     "text": "5. **Reto de 90 segundos.** Graba en el Estudio de Práctica: historia (45 s), dato (20 s) y mensaje con propuesta (25 s). **Esta grabación es tu entrega de la clase.**"
     },
     {
      "kind": "paragraph",
@@ -1587,6 +1693,30 @@
     {
      "kind": "paragraph",
      "text": "4. **Retroalimentación** individual con la rúbrica del curso."
+    },
+    {
+     "kind": "heading",
+     "text": "Tu entrega"
+    },
+    {
+     "kind": "paragraph",
+     "text": "**Consigna:** Reto de 90 segundos: una historia (45 s), un dato verificable (20 s) y tu mensaje con una propuesta (25 s)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "**Duración:** de 1 min 20 s a 1 min 40 s."
+    },
+    {
+     "kind": "paragraph",
+     "text": "**En esta clase se observa especialmente:** historia con personaje, conflicto, decisión y aprendizaje, unida a un dato."
+    },
+    {
+     "kind": "paragraph",
+     "text": "**Cómo entregarla:** cuando termines el paso 5 del entrenamiento, presiona **Ir a la práctica oral**. Ahí verás esta consigna; graba con la cámara del campus o sube tu video y presiona **Entregar grabación**. Puedes ensayar las veces que quieras, pero solo entregas una toma."
+    },
+    {
+     "kind": "paragraph",
+     "text": "**Cómo se revisa:** el Coach Interactivo puede darte un reporte al instante. Tu instructora o instructor revisa tu entrega con la rúbrica del curso y te envía un informe de evaluación, que también sirve de base para la sesión en vivo. Entregar la práctica de cada clase es requisito para tu diploma."
     }
    ],
    "quiz": [
@@ -1620,7 +1750,13 @@
      "answer": "b",
      "explanation": "Las personas con daño en áreas emocionales razonaban, pero no lograban decidir en su vida diaria."
     }
-   ]
+   ],
+   "assignment": {
+    "prompt": "Reto de 90 segundos: una historia (45 s), un dato verificable (20 s) y tu mensaje con una propuesta (25 s).",
+    "minSeconds": 80,
+    "maxSeconds": 100,
+    "focus": "historia con personaje, conflicto, decisión y aprendizaje, unida a un dato"
+   }
   },
   {
    "id": "clase-05",
@@ -1652,6 +1788,10 @@
     {
      "kind": "paragraph",
      "text": "• Ordenar un discurso de tres minutos en un máximo de tres ideas principales."
+    },
+    {
+     "kind": "paragraph",
+     "text": "**Tiempo estimado:** estudio 15 min · entrenamiento 40 min · entrega 5 min."
     },
     {
      "kind": "heading",
@@ -1819,7 +1959,7 @@
     },
     {
      "kind": "paragraph",
-     "text": "5. **Graba (2 min).** En el Estudio de Práctica, presenta apertura, frase puente y las tres ideas, sin cierre todavía."
+     "text": "5. **Graba (2 min).** En el Estudio de Práctica, presenta apertura, frase puente y las tres ideas, sin cierre todavía. **Esta grabación es tu entrega de la clase.**"
     },
     {
      "kind": "paragraph",
@@ -2004,6 +2144,30 @@
     {
      "kind": "paragraph",
      "text": "4. **Retroalimentación** sobre claridad del recorrido y fuerza de la apertura."
+    },
+    {
+     "kind": "heading",
+     "text": "Tu entrega"
+    },
+    {
+     "kind": "paragraph",
+     "text": "**Consigna:** Presenta tu apertura, una frase puente y tus tres ideas principales, todavía sin cierre."
+    },
+    {
+     "kind": "paragraph",
+     "text": "**Duración:** de 1 min 40 s a 2 min 10 s."
+    },
+    {
+     "kind": "paragraph",
+     "text": "**En esta clase se observa especialmente:** una apertura que capte la atención y una estructura de máximo tres ideas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "**Cómo entregarla:** cuando termines el paso 5 del entrenamiento, presiona **Ir a la práctica oral**. Ahí verás esta consigna; graba con la cámara del campus o sube tu video y presiona **Entregar grabación**. Puedes ensayar las veces que quieras, pero solo entregas una toma."
+    },
+    {
+     "kind": "paragraph",
+     "text": "**Cómo se revisa:** el Coach Interactivo puede darte un reporte al instante. Tu instructora o instructor revisa tu entrega con la rúbrica del curso y te envía un informe de evaluación, que también sirve de base para la sesión en vivo. Entregar la práctica de cada clase es requisito para tu diploma."
     }
    ],
    "quiz": [
@@ -2037,7 +2201,13 @@
      "answer": "b",
      "explanation": "El mapa ayuda a la audiencia a seguir tu recorrido sin esfuerzo."
     }
-   ]
+   ],
+   "assignment": {
+    "prompt": "Presenta tu apertura, una frase puente y tus tres ideas principales, todavía sin cierre.",
+    "minSeconds": 100,
+    "maxSeconds": 130,
+    "focus": "una apertura que capte la atención y una estructura de máximo tres ideas"
+   }
   },
   {
    "id": "clase-06",
@@ -2069,6 +2239,10 @@
     {
      "kind": "paragraph",
      "text": "• Comparar tu reto con tu diagnóstico de la clase 1 e identificar tu avance concreto."
+    },
+    {
+     "kind": "paragraph",
+     "text": "**Tiempo estimado:** estudio 15 min · entrenamiento 40 min · entrega 5 min."
     },
     {
      "kind": "heading",
@@ -2228,7 +2402,7 @@
     },
     {
      "kind": "paragraph",
-     "text": "5. **Graba el Reto 1 (60 s).** En el Estudio de Práctica. Si te pasas de tiempo, no repitas: el exceso también es información."
+     "text": "5. **Graba el Reto 1 (60 s).** En el Estudio de Práctica. Si te pasas de tiempo, no repitas: el exceso también es información. **Esta grabación es tu entrega de la clase.**"
     },
     {
      "kind": "paragraph",
@@ -2413,6 +2587,30 @@
     {
      "kind": "paragraph",
      "text": "4. **Plan para las clases 7 a 12:** cada persona elige el aspecto que más trabajará en voz, cuerpo y persuasión."
+    },
+    {
+     "kind": "heading",
+     "text": "Tu entrega"
+    },
+    {
+     "kind": "paragraph",
+     "text": "**Consigna:** Reto 1 «Preséntate con impacto»: apertura, mensaje y cierre en 60 segundos."
+    },
+    {
+     "kind": "paragraph",
+     "text": "**Duración:** de 50 a 70 segundos."
+    },
+    {
+     "kind": "paragraph",
+     "text": "**En esta clase se observa especialmente:** un cierre memorable y tu avance frente al diagnóstico de la clase 1."
+    },
+    {
+     "kind": "paragraph",
+     "text": "**Cómo entregarla:** cuando termines el paso 5 del entrenamiento, presiona **Ir a la práctica oral**. Ahí verás esta consigna; graba con la cámara del campus o sube tu video y presiona **Entregar grabación**. Puedes ensayar las veces que quieras, pero solo entregas una toma."
+    },
+    {
+     "kind": "paragraph",
+     "text": "**Cómo se revisa:** el Coach Interactivo puede darte un reporte al instante. Tu instructora o instructor revisa tu entrega con la rúbrica del curso y te envía un informe de evaluación, que también sirve de base para la sesión en vivo. Entregar la práctica de cada clase es requisito para tu diploma."
     }
    ],
    "quiz": [
@@ -2446,7 +2644,13 @@
      "answer": "b",
      "explanation": "La experiencia se recuerda por su punto más intenso y por su final, no por el promedio."
     }
-   ]
+   ],
+   "assignment": {
+    "prompt": "Reto 1 «Preséntate con impacto»: apertura, mensaje y cierre en 60 segundos.",
+    "minSeconds": 50,
+    "maxSeconds": 70,
+    "focus": "un cierre memorable y tu avance frente al diagnóstico de la clase 1"
+   }
   },
   {
    "id": "clase-07",
@@ -2478,6 +2682,10 @@
     {
      "kind": "paragraph",
      "text": "• Planear tu posición y tus desplazamientos para que tengan intención."
+    },
+    {
+     "kind": "paragraph",
+     "text": "**Tiempo estimado:** estudio 15 min · entrenamiento 45 min · entrega 5 min."
     },
     {
      "kind": "heading",
@@ -2617,7 +2825,7 @@
     },
     {
      "kind": "paragraph",
-     "text": "4. **Graba en video de cuerpo completo (2 min).** En el Estudio de Práctica, coloca la cámara a unos dos metros para que se vea tu cuerpo. Presenta tu estructura con apertura y cierre."
+     "text": "4. **Graba en video de cuerpo completo (2 min).** En el Estudio de Práctica, coloca la cámara a unos dos metros para que se vea tu cuerpo. Presenta tu estructura con apertura y cierre. **Esta grabación es tu entrega de la clase.**"
     },
     {
      "kind": "paragraph",
@@ -2806,6 +3014,30 @@
     {
      "kind": "paragraph",
      "text": "4. **En Zoom:** práctica de mirada al lente y encuadre; en presencial: uso del espacio y desplazamientos."
+    },
+    {
+     "kind": "heading",
+     "text": "Tu entrega"
+    },
+    {
+     "kind": "paragraph",
+     "text": "**Consigna:** Presenta tu estructura con apertura y cierre en video de cuerpo completo, con la cámara a unos dos metros."
+    },
+    {
+     "kind": "paragraph",
+     "text": "**Duración:** de 1 min 40 s a 2 min 10 s."
+    },
+    {
+     "kind": "paragraph",
+     "text": "**En esta clase se observa especialmente:** mirada por persona, gestos con propósito y desplazamientos con intención."
+    },
+    {
+     "kind": "paragraph",
+     "text": "**Cómo entregarla:** cuando termines el paso 4 del entrenamiento, presiona **Ir a la práctica oral**. Ahí verás esta consigna; graba con la cámara del campus o sube tu video y presiona **Entregar grabación**. Puedes ensayar las veces que quieras, pero solo entregas una toma."
+    },
+    {
+     "kind": "paragraph",
+     "text": "**Cómo se revisa:** el Coach Interactivo puede darte un reporte al instante. Tu instructora o instructor revisa tu entrega con la rúbrica del curso y te envía un informe de evaluación, que también sirve de base para la sesión en vivo. Entregar la práctica de cada clase es requisito para tu diploma."
     }
    ],
    "quiz": [
@@ -2839,7 +3071,13 @@
      "answer": "a",
      "explanation": "Los gestos que distraen se sustituyen con gestos que acompañan el mensaje, no se esconden."
     }
-   ]
+   ],
+   "assignment": {
+    "prompt": "Presenta tu estructura con apertura y cierre en video de cuerpo completo, con la cámara a unos dos metros.",
+    "minSeconds": 100,
+    "maxSeconds": 130,
+    "focus": "mirada por persona, gestos con propósito y desplazamientos con intención"
+   }
   },
   {
    "id": "clase-08",
@@ -2871,6 +3109,10 @@
     {
      "kind": "paragraph",
      "text": "• Presentar el Reto 2 “Lo que me importa” en dos minutos y medirlo con el Coach Interactivo."
+    },
+    {
+     "kind": "paragraph",
+     "text": "**Tiempo estimado:** estudio 15 min · entrenamiento 45 min · entrega 5 min."
     },
     {
      "kind": "heading",
@@ -3042,7 +3284,7 @@
     },
     {
      "kind": "paragraph",
-     "text": "5. **Graba el Reto 2 (2 min).** En el Estudio de Práctica."
+     "text": "5. **Graba el Reto 2 (2 min).** En el Estudio de Práctica. **Esta grabación es tu entrega de la clase.**"
     },
     {
      "kind": "paragraph",
@@ -3227,6 +3469,30 @@
     {
      "kind": "paragraph",
      "text": "4. **Retroalimentación** sobre volumen, énfasis y ritmo."
+    },
+    {
+     "kind": "heading",
+     "text": "Tu entrega"
+    },
+    {
+     "kind": "paragraph",
+     "text": "**Consigna:** Reto 2 «Lo que me importa»: explica en dos minutos algo que te importa de verdad."
+    },
+    {
+     "kind": "paragraph",
+     "text": "**Duración:** de 1 min 40 s a 2 min 10 s."
+    },
+    {
+     "kind": "paragraph",
+     "text": "**En esta clase se observa especialmente:** volumen, ritmo, énfasis y pausas en lugar de muletillas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "**Cómo entregarla:** cuando termines el paso 5 del entrenamiento, presiona **Ir a la práctica oral**. Ahí verás esta consigna; graba con la cámara del campus o sube tu video y presiona **Entregar grabación**. Puedes ensayar las veces que quieras, pero solo entregas una toma."
+    },
+    {
+     "kind": "paragraph",
+     "text": "**Cómo se revisa:** el Coach Interactivo puede darte un reporte al instante. Tu instructora o instructor revisa tu entrega con la rúbrica del curso y te envía un informe de evaluación, que también sirve de base para la sesión en vivo. Entregar la práctica de cada clase es requisito para tu diploma."
     }
    ],
    "quiz": [
@@ -3260,7 +3526,13 @@
      "answer": "b",
      "explanation": "Las pausas son parte normal de la planeación del habla; usarlas con intención mejora la claridad."
     }
-   ]
+   ],
+   "assignment": {
+    "prompt": "Reto 2 «Lo que me importa»: explica en dos minutos algo que te importa de verdad.",
+    "minSeconds": 100,
+    "maxSeconds": 130,
+    "focus": "volumen, ritmo, énfasis y pausas en lugar de muletillas"
+   }
   },
   {
    "id": "clase-09",
@@ -3292,6 +3564,10 @@
     {
      "kind": "paragraph",
      "text": "• Responder la objeción principal de tu audiencia dentro de tu propio discurso."
+    },
+    {
+     "kind": "paragraph",
+     "text": "**Tiempo estimado:** estudio 15 min · entrenamiento 50 min · entrega 5 min."
     },
     {
      "kind": "heading",
@@ -3451,7 +3727,7 @@
     },
     {
      "kind": "paragraph",
-     "text": "5. **Graba (3 min).** En el Estudio de Práctica, presenta tu discurso persuasivo completo."
+     "text": "5. **Graba (3 min).** En el Estudio de Práctica, presenta tu discurso persuasivo completo. **Esta grabación es tu entrega de la clase.**"
     },
     {
      "kind": "paragraph",
@@ -3636,6 +3912,30 @@
     {
      "kind": "paragraph",
      "text": "4. **Retroalimentación** sobre credibilidad, estructura y llamada a la acción."
+    },
+    {
+     "kind": "heading",
+     "text": "Tu entrega"
+    },
+    {
+     "kind": "paragraph",
+     "text": "**Consigna:** Presenta tu discurso persuasivo completo con la secuencia de Monroe y responde dentro de él la objeción principal."
+    },
+    {
+     "kind": "paragraph",
+     "text": "**Duración:** de 2 min 30 s a 3 min."
+    },
+    {
+     "kind": "paragraph",
+     "text": "**En esta clase se observa especialmente:** credibilidad, la secuencia completa y la objeción respondida."
+    },
+    {
+     "kind": "paragraph",
+     "text": "**Cómo entregarla:** cuando termines el paso 5 del entrenamiento, presiona **Ir a la práctica oral**. Ahí verás esta consigna; graba con la cámara del campus o sube tu video y presiona **Entregar grabación**. Puedes ensayar las veces que quieras, pero solo entregas una toma."
+    },
+    {
+     "kind": "paragraph",
+     "text": "**Cómo se revisa:** el Coach Interactivo puede darte un reporte al instante. Tu instructora o instructor revisa tu entrega con la rúbrica del curso y te envía un informe de evaluación, que también sirve de base para la sesión en vivo. Entregar la práctica de cada clase es requisito para tu diploma."
     }
    ],
    "quiz": [
@@ -3669,7 +3969,13 @@
      "answer": "c",
      "explanation": "La visualización ayuda a la audiencia a imaginar el resultado, positivo o negativo, antes de pedirle actuar."
     }
-   ]
+   ],
+   "assignment": {
+    "prompt": "Presenta tu discurso persuasivo completo con la secuencia de Monroe y responde dentro de él la objeción principal.",
+    "minSeconds": 150,
+    "maxSeconds": 180,
+    "focus": "credibilidad, la secuencia completa y la objeción respondida"
+   }
   },
   {
    "id": "clase-10",
@@ -3701,6 +4007,10 @@
     {
      "kind": "paragraph",
      "text": "• Responder temas al azar con una estructura de 60 segundos y presentar el Reto 3 “Convénceme”."
+    },
+    {
+     "kind": "paragraph",
+     "text": "**Tiempo estimado:** estudio 15 min · entrenamiento 55 min · entrega 5 min."
     },
     {
      "kind": "heading",
@@ -3900,7 +4210,7 @@
     },
     {
      "kind": "paragraph",
-     "text": "5. **Graba el Reto 3 (3 min).** En el Estudio de Práctica, solo con tu mapa."
+     "text": "5. **Graba el Reto 3 (3 min).** En el Estudio de Práctica, solo con tu mapa. **Esta grabación es tu entrega de la clase.**"
     },
     {
      "kind": "paragraph",
@@ -4081,6 +4391,30 @@
     {
      "kind": "paragraph",
      "text": "4. **Retroalimentación** sobre naturalidad, estructura y uso del mapa."
+    },
+    {
+     "kind": "heading",
+     "text": "Tu entrega"
+    },
+    {
+     "kind": "paragraph",
+     "text": "**Consigna:** Reto 3 «Convénceme»: presenta tu discurso solo con tu mapa de palabras clave, sin leer."
+    },
+    {
+     "kind": "paragraph",
+     "text": "**Duración:** de 2 min 30 s a 3 min."
+    },
+    {
+     "kind": "paragraph",
+     "text": "**En esta clase se observa especialmente:** hablar sin leer, con estructura clara y mensaje central."
+    },
+    {
+     "kind": "paragraph",
+     "text": "**Cómo entregarla:** cuando termines el paso 5 del entrenamiento, presiona **Ir a la práctica oral**. Ahí verás esta consigna; graba con la cámara del campus o sube tu video y presiona **Entregar grabación**. Puedes ensayar las veces que quieras, pero solo entregas una toma."
+    },
+    {
+     "kind": "paragraph",
+     "text": "**Cómo se revisa:** el Coach Interactivo puede darte un reporte al instante. Tu instructora o instructor revisa tu entrega con la rúbrica del curso y te envía un informe de evaluación, que también sirve de base para la sesión en vivo. Entregar la práctica de cada clase es requisito para tu diploma."
     }
    ],
    "quiz": [
@@ -4114,7 +4448,13 @@
      "answer": "b",
      "explanation": "Una estructura breve te permite ordenar lo que sí sabes y conectarlo con la pregunta."
     }
-   ]
+   ],
+   "assignment": {
+    "prompt": "Reto 3 «Convénceme»: presenta tu discurso solo con tu mapa de palabras clave, sin leer.",
+    "minSeconds": 150,
+    "maxSeconds": 180,
+    "focus": "hablar sin leer, con estructura clara y mensaje central"
+   }
   },
   {
    "id": "clase-11",
@@ -4146,6 +4486,10 @@
     {
      "kind": "paragraph",
      "text": "• Grabar un video vertical de 45 segundos con un mensaje claro para redes sociales o medios."
+    },
+    {
+     "kind": "paragraph",
+     "text": "**Tiempo estimado:** estudio 15 min · entrenamiento 35 min · entrega 5 min."
     },
     {
      "kind": "heading",
@@ -4349,7 +4693,7 @@
     },
     {
      "kind": "paragraph",
-     "text": "6. **Graba una respuesta difícil (1 min).** En el Estudio de Práctica, responde tu pregunta más temida con los cuatro pasos."
+     "text": "6. **Graba una respuesta difícil (1 min).** En el Estudio de Práctica, responde tu pregunta más temida con los cuatro pasos. **Esta grabación es tu entrega de la clase.**"
     },
     {
      "kind": "heading",
@@ -4526,6 +4870,30 @@
     {
      "kind": "paragraph",
      "text": "4. **Retroalimentación** sobre honestidad de las respuestas, calma y presencia en cámara."
+    },
+    {
+     "kind": "heading",
+     "text": "Tu entrega"
+    },
+    {
+     "kind": "paragraph",
+     "text": "**Consigna:** Responde tu pregunta más temida con los cuatro pasos: escucha, reconoce, responde directo y vuelve a tu mensaje."
+    },
+    {
+     "kind": "paragraph",
+     "text": "**Duración:** de 50 a 70 segundos."
+    },
+    {
+     "kind": "paragraph",
+     "text": "**En esta clase se observa especialmente:** responder la pregunta exacta y volver a tu mensaje sin sonar evasivo."
+    },
+    {
+     "kind": "paragraph",
+     "text": "**Cómo entregarla:** cuando termines el paso 6 del entrenamiento, presiona **Ir a la práctica oral**. Ahí verás esta consigna; graba con la cámara del campus o sube tu video y presiona **Entregar grabación**. Puedes ensayar las veces que quieras, pero solo entregas una toma."
+    },
+    {
+     "kind": "paragraph",
+     "text": "**Cómo se revisa:** el Coach Interactivo puede darte un reporte al instante. Tu instructora o instructor revisa tu entrega con la rúbrica del curso y te envía un informe de evaluación, que también sirve de base para la sesión en vivo. Entregar la práctica de cada clase es requisito para tu diploma."
     }
    ],
    "quiz": [
@@ -4559,7 +4927,13 @@
      "answer": "b",
      "explanation": "Primero se escucha y se reconoce la preocupación; después se responde de forma directa y al final se conecta con el mensaje."
     }
-   ]
+   ],
+   "assignment": {
+    "prompt": "Responde tu pregunta más temida con los cuatro pasos: escucha, reconoce, responde directo y vuelve a tu mensaje.",
+    "minSeconds": 50,
+    "maxSeconds": 70,
+    "focus": "responder la pregunta exacta y volver a tu mensaje sin sonar evasivo"
+   }
   },
   {
    "id": "clase-12",
@@ -4591,6 +4965,10 @@
     {
      "kind": "paragraph",
      "text": "• Diseñar un plan personal de práctica para los próximos doce meses."
+    },
+    {
+     "kind": "paragraph",
+     "text": "**Tiempo estimado:** estudio 15 min · entrenamiento 90 min · entrega 5 min."
     },
     {
      "kind": "heading",
@@ -4790,7 +5168,7 @@
     },
     {
      "kind": "paragraph",
-     "text": "4. **Graba tu fragmento (3 min).** En el Estudio de Práctica, graba tres minutos de tu proyecto final."
+     "text": "4. **Graba tu fragmento (3 min).** En el Estudio de Práctica, graba tres minutos de tu proyecto final. **Esta grabación es tu entrega de la clase.**"
     },
     {
      "kind": "paragraph",
@@ -4979,6 +5357,30 @@
     {
      "kind": "paragraph",
      "text": "5. **Cierre del curso** y retroalimentación final del instructor."
+    },
+    {
+     "kind": "heading",
+     "text": "Tu entrega"
+    },
+    {
+     "kind": "paragraph",
+     "text": "**Consigna:** Presenta tres minutos de tu proyecto final: apertura, mensaje central, historia o dato, objeción y cierre."
+    },
+    {
+     "kind": "paragraph",
+     "text": "**Duración:** de 2 min 30 s a 3 min."
+    },
+    {
+     "kind": "paragraph",
+     "text": "**En esta clase se observa especialmente:** la integración de todo el curso y tu avance frente al diagnóstico."
+    },
+    {
+     "kind": "paragraph",
+     "text": "**Cómo entregarla:** cuando termines el paso 4 del entrenamiento, presiona **Ir a la práctica oral**. Ahí verás esta consigna; graba con la cámara del campus o sube tu video y presiona **Entregar grabación**. Puedes ensayar las veces que quieras, pero solo entregas una toma."
+    },
+    {
+     "kind": "paragraph",
+     "text": "**Cómo se revisa:** el Coach Interactivo puede darte un reporte al instante. Tu instructora o instructor revisa tu entrega con la rúbrica del curso y te envía un informe de evaluación, que también sirve de base para la sesión en vivo. Entregar la práctica de cada clase es requisito para tu diploma."
     }
    ],
    "quiz": [
@@ -5012,7 +5414,13 @@
      "answer": "b",
      "explanation": "Comparar en las mismas condiciones y con los mismos indicadores permite ver tu progreso real."
     }
-   ]
+   ],
+   "assignment": {
+    "prompt": "Presenta tres minutos de tu proyecto final: apertura, mensaje central, historia o dato, objeción y cierre.",
+    "minSeconds": 150,
+    "maxSeconds": 180,
+    "focus": "la integración de todo el curso y tu avance frente al diagnóstico"
+   }
   }
  ],
  "introduction": [
@@ -5541,6 +5949,14 @@
     {
      "kind": "paragraph",
      "text": "La recibes si completaste al menos 9 prácticas orales y presentaste tu proyecto final, pero no alcanzaste todos los requisitos del diploma. Puedes volver a presentar tu proyecto final una vez, dentro de los 30 días siguientes, para obtener el diploma."
+    },
+    {
+     "kind": "paragraph",
+     "text": "**Cómo se revisan tus prácticas**"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Cada clase termina con **Tu entrega**: una grabación breve con una consigna, una duración y lo que se observa especialmente. La entregas en **Ir a la práctica oral**. El Coach Interactivo puede darte un reporte al instante, y tu instructora o instructor revisa cada entrega con la rúbrica y te envía un informe de evaluación. Ese informe también sirve de base para la sesión en vivo, para trabajar justo lo que necesitas."
     },
     {
      "kind": "paragraph",

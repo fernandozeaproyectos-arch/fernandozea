@@ -10,6 +10,8 @@
 - Hablar frente a una cámara o en una videollamada con presencia y naturalidad.
 - Grabar un video vertical de 45 segundos con un mensaje claro para redes sociales o medios.
 
+**Tiempo estimado:** estudio 15 min · entrenamiento 35 min · entrega 5 min.
+
 ## La idea clave
 
 **Las preguntas también se preparan**
@@ -93,7 +95,7 @@ Mientras lo ves, observa:
 
 5. **Coach Interactivo.** Revisa el mensaje central, la apertura y las muletillas. Verifica que tu gancho funcione en los primeros tres segundos.
 
-6. **Graba una respuesta difícil (1 min).** En el Estudio de Práctica, responde tu pregunta más temida con los cuatro pasos.
+6. **Graba una respuesta difícil (1 min).** En el Estudio de Práctica, responde tu pregunta más temida con los cuatro pasos. **Esta grabación es tu entrega de la clase.**
 
 ## Mi práctica
 
@@ -161,3 +163,15 @@ Sesión para la **mentoría en vivo** (Zoom 60 min o presencial 75 min). Si estu
 3. **Revisión de videos:** el grupo ve los videos verticales y vota qué gancho detiene mejor la atención.
 
 4. **Retroalimentación** sobre honestidad de las respuestas, calma y presencia en cámara.
+
+## Tu entrega
+
+**Consigna:** Responde tu pregunta más temida con los cuatro pasos: escucha, reconoce, responde directo y vuelve a tu mensaje.
+
+**Duración:** de 50 a 70 segundos.
+
+**En esta clase se observa especialmente:** responder la pregunta exacta y volver a tu mensaje sin sonar evasivo.
+
+**Cómo entregarla:** cuando termines el paso 6 del entrenamiento, presiona **Ir a la práctica oral**. Ahí verás esta consigna; graba con la cámara del campus o sube tu video y presiona **Entregar grabación**. Puedes ensayar las veces que quieras, pero solo entregas una toma.
+
+**Cómo se revisa:** el Coach Interactivo puede darte un reporte al instante. Tu instructora o instructor revisa tu entrega con la rúbrica del curso y te envía un informe de evaluación, que también sirve de base para la sesión en vivo. Entregar la práctica de cada clase es requisito para tu diploma.

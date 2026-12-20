@@ -10,6 +10,8 @@
 - Sustituir una muletilla por una pausa de dos segundos con intención.
 - Escuchar la pregunta completa y parafrasearla antes de responder.
 
+**Tiempo estimado:** estudio 15 min · entrenamiento 25 min · entrega 5 min.
+
 ## La idea clave
 
 **Una muletilla es un hábito, no un defecto**
@@ -60,7 +62,7 @@ Mientras lo ves, observa:
 
 3. **Pausa de dos segundos (5 min).** Responde tres preguntas del Anexo A. Antes de empezar y entre cada idea, haz una pausa de dos segundos con la mirada sostenida.
 
-4. **Segunda toma (2 min).** Graba otra vez la misma pregunta del paso 1 en el Estudio de Práctica y vuelve a contar.
+4. **Segunda toma (2 min).** Graba otra vez la misma pregunta del paso 1 en el Estudio de Práctica y vuelve a contar. **Esta grabación es tu entrega de la clase.**
 
 5. **Escucha y parafrasea (5 min).** Con una amiga, un familiar o en voz alta con una pregunta leída: escucha la pregunta completa, haz una pausa, parafraséala en una frase y luego responde.
 
@@ -133,3 +135,15 @@ Sesión para la **mentoría en vivo** (Zoom 60 min o presencial 75 min). Si estu
 3. **Escucha en parejas:** una persona pregunta y la otra parafrasea antes de responder.
 
 4. **Retroalimentación** con la diferencia entre la primera y la segunda ronda.
+
+## Tu entrega
+
+**Consigna:** Responde «¿Qué te motivó a participar en este certamen?» sustituyendo tus muletillas por pausas.
+
+**Duración:** de 40 a 60 segundos.
+
+**En esta clase se observa especialmente:** menos muletillas que en tu primera toma y pausas con la mirada sostenida.
+
+**Cómo entregarla:** cuando termines el paso 4 del entrenamiento, presiona **Ir a la práctica oral**. Ahí verás esta consigna; graba con la cámara del campus o sube tu video y presiona **Entregar grabación**. Puedes ensayar las veces que quieras, pero solo entregas una toma.
+
+**Cómo se revisa:** el Coach Interactivo puede darte un reporte al instante. Tu instructora o instructor revisa tu entrega con la rúbrica del curso y te envía un informe de evaluación, que también sirve de base para la sesión en vivo. Entregar la práctica de cada clase es requisito para tu diploma.

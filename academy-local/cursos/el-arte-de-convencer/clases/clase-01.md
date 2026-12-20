@@ -10,6 +10,8 @@
 - Identificar credibilidad, emoción y lógica en un mensaje propio o ajeno.
 - Grabar un diagnóstico de 90 segundos y calificarlo con la rúbrica de persuasión del curso.
 
+**Tiempo estimado:** estudio 15 min · entrenamiento 30 min · entrega 5 min.
+
 ## La idea clave
 
 Todos los días intentas convencer a alguien: a tu equipo de probar una forma nueva de trabajar, a tu familia de cambiar un hábito, a un cliente de confiar en tu propuesta. La pregunta no es si persuades, sino **cómo** lo haces. Este curso aplica el método de la academia a la persuasión:
@@ -71,7 +73,7 @@ Este es tu **diagnóstico de punto de partida**. No buscas que salga perfecto; b
 
 2. **Prepara sin guion (10 min).** Anota solo tres cosas: tu conclusión, una razón y algo que tu audiencia gane. No escribas el texto completo.
 
-3. **Graba (90 s con cronómetro).** Imagina a la persona real que quieres convencer y háblale a ella. Si te pasas del tiempo, no repitas: el exceso también es información.
+3. **Graba (90 s con cronómetro).** Imagina a la persona real que quieres convencer y háblale a ella. Si te pasas del tiempo, no repitas: el exceso también es información. **Esta grabación es tu entrega de la clase.**
 
 4. **Observa (10 min).** Mira la grabación una vez completa. Después responde: ¿en qué segundo quedó clara tu conclusión? ¿Usaste credibilidad, emoción y lógica, o solo una? ¿Pediste algo concreto al final?
 
@@ -154,3 +156,15 @@ Esta sesión es **en vivo para las dos modalidades** (autodidacta y mentoría), 
 3. **Retroalimentación:** el instructor señala una fortaleza y una mejora prioritaria por persona, con base en la rúbrica.
 
 4. **Compromiso:** cada quien define el objetivo de persuasión real que trabajará durante el curso.
+
+## Tu entrega
+
+**Consigna:** Diagnóstico: convence a la persona real que tienes en mente de la idea que elegiste, con tu conclusión, una razón y lo que ella gana.
+
+**Duración:** de 1 min 20 s a 1 min 40 s.
+
+**En esta clase se observa especialmente:** en qué segundo queda clara tu conclusión y si pides algo concreto.
+
+**Cómo entregarla:** cuando termines el paso 3 del entrenamiento, presiona **Ir a la práctica oral**. Ahí verás esta consigna; graba con la cámara del campus y presiona **Entregar grabación**. Puedes ensayar las veces que quieras, pero solo entregas una toma.
+
+**Cómo se revisa:** el Coach Interactivo puede darte un reporte al instante. Tu instructora o instructor revisa tu entrega con la rúbrica del curso y te envía un informe de evaluación, que también sirve de base para la sesión en vivo. Entregar la práctica de cada clase es requisito para tu diploma.

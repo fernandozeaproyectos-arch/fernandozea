@@ -10,6 +10,8 @@
 - Convertir un reproche en un mensaje de cuatro partes: hecho, emoción, necesidad y petición.
 - Recibir una crítica escuchando la necesidad que hay detrás, sin contraatacar.
 
+**Tiempo estimado:** estudio 15 min · entrenamiento 40 min · entrega 5 min.
+
 ## La idea clave
 
 En la clase 6 practicaste la firmeza: pedir y decir que no sin pasividad ni agresión. Ahora vas a
@@ -105,7 +107,7 @@ Cronómetro a la mano. Total aproximado: 35 minutos.
    es universal y no una estrategia?, ¿la petición es concreta y admite un no?
 3. **Tu situación real (8 min).** Elige una molestia actual que no hayas expresado. Escribe tu
    mensaje de cuatro pasos y léelo en voz alta tres veces, hasta que suene natural y no a fórmula.
-4. **Grabación (5 min).** Grábate diciendo el mensaje como si la persona estuviera frente a ti
+4. **Grabación (5 min).** Grábate diciendo el mensaje como si la persona estuviera frente a ti **Esta grabación es tu entrega de la clase.**
    (máximo 60 segundos). Observa: ¿tu tono acompaña o contradice las palabras? Sube la grabación al
    **Coach Interactivo** para revisar ritmo, muletillas y congruencia del tono.
 5. **Recibir una crítica (5 min).** Imagina que te dicen: “Contigo no se puede hablar”. Escribe una
@@ -180,3 +182,15 @@ mensaje real escrito. Aula invertida: no repasamos teoría, practicamos.
 **Autodidacta.** Haz el mismo ejercicio con una persona de confianza que interprete a tu
 interlocutor, o grábate respondiendo a una crítica leída en voz alta. Autoevalúate con la rúbrica
 del curso y guarda tu calificación para ver tu avance hacia el proyecto final.
+
+## Tu entrega
+
+**Consigna:** Di tu mensaje de cuatro partes (hecho, emoción, necesidad y petición) como si la persona estuviera frente a ti.
+
+**Duración:** de 40 a 70 segundos.
+
+**En esta clase se observa especialmente:** describir sin juzgar y pedir algo concreto.
+
+**Cómo entregarla:** cuando termines el paso 4 del entrenamiento, presiona **Ir a la práctica oral**. Ahí verás esta consigna; graba con la cámara del campus o sube tu video y presiona **Entregar grabación**. Puedes ensayar las veces que quieras, pero solo entregas una toma.
+
+**Cómo se revisa:** el Coach Interactivo puede darte un reporte al instante. Tu instructora o instructor revisa tu entrega con la rúbrica del curso y te envía un informe de evaluación, que también sirve de base para la sesión en vivo. Entregar la práctica de cada clase es requisito para tu diploma.

@@ -15,6 +15,10 @@ Lo recibes cuando cumples los cuatro requisitos:
 
 La recibes si completaste al menos 9 prácticas orales y presentaste tu proyecto final, pero no alcanzaste todos los requisitos del diploma. Puedes volver a presentar tu proyecto final una vez, dentro de los 30 días siguientes, para obtener el diploma.
 
+**Cómo se revisan tus prácticas**
+
+Cada clase termina con **Tu entrega**: una grabación breve con una consigna, una duración y lo que se observa especialmente. La entregas en **Ir a la práctica oral**. El Coach Interactivo puede darte un reporte al instante, y tu instructora o instructor revisa cada entrega con la rúbrica y te envía un informe de evaluación. Ese informe también sirve de base para la sesión en vivo, para trabajar justo lo que necesitas.
+
 **La rúbrica del proyecto final**
 
 Tu instructor califica del 1 al 5 los mismos cinco criterios que usas en cada práctica oral:

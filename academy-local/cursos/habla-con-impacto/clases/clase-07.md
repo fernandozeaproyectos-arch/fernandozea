@@ -10,6 +10,8 @@
 - Usar gestos que acompañen tu mensaje y eliminar los que distraen.
 - Planear tu posición y tus desplazamientos para que tengan intención.
 
+**Tiempo estimado:** estudio 15 min · entrenamiento 45 min · entrega 5 min.
+
 ## La idea clave
 
 **Congruencia, no poses**
@@ -70,7 +72,7 @@ Mientras lo ves, observa:
 
 3. **Gestos con propósito (10 min).** Toma tu estructura de la clase 5. Marca en el texto dónde vas a enumerar, dónde vas a comparar y dónde vas a invitar a la acción. Ensaya con esos gestos.
 
-4. **Graba en video de cuerpo completo (2 min).** En el Estudio de Práctica, coloca la cámara a unos dos metros para que se vea tu cuerpo. Presenta tu estructura con apertura y cierre.
+4. **Graba en video de cuerpo completo (2 min).** En el Estudio de Práctica, coloca la cámara a unos dos metros para que se vea tu cuerpo. Presenta tu estructura con apertura y cierre. **Esta grabación es tu entrega de la clase.**
 
 5. **Revisa con la rúbrica corporal (10 min).** Mira la toma sin sonido y califica de 1 a 5: base estable, manos visibles, gestos que ilustran, ausencia de gestos que distraen y mirada sostenida.
 
@@ -143,3 +145,15 @@ Sesión para la **mentoría en vivo** (Zoom 60 min o presencial 75 min). Si estu
 3. **Ajuste en vivo:** el instructor propone un cambio de posición, mirada o gesto y la persona repite el fragmento.
 
 4. **En Zoom:** práctica de mirada al lente y encuadre; en presencial: uso del espacio y desplazamientos.
+
+## Tu entrega
+
+**Consigna:** Presenta tu estructura con apertura y cierre en video de cuerpo completo, con la cámara a unos dos metros.
+
+**Duración:** de 1 min 40 s a 2 min 10 s.
+
+**En esta clase se observa especialmente:** mirada por persona, gestos con propósito y desplazamientos con intención.
+
+**Cómo entregarla:** cuando termines el paso 4 del entrenamiento, presiona **Ir a la práctica oral**. Ahí verás esta consigna; graba con la cámara del campus o sube tu video y presiona **Entregar grabación**. Puedes ensayar las veces que quieras, pero solo entregas una toma.
+
+**Cómo se revisa:** el Coach Interactivo puede darte un reporte al instante. Tu instructora o instructor revisa tu entrega con la rúbrica del curso y te envía un informe de evaluación, que también sirve de base para la sesión en vivo. Entregar la práctica de cada clase es requisito para tu diploma.

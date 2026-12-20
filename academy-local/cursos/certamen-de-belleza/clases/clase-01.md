@@ -10,6 +10,8 @@
 - Grabar una presentación diagnóstica de 45 segundos y calificarla con la rúbrica del curso.
 - Definir tres metas observables para tu certamen que compararás en la clase 12.
 
+**Tiempo estimado:** estudio 15 min · entrenamiento 20 min · entrega 5 min.
+
 ## La idea clave
 
 **Un certamen también se gana hablando**
@@ -64,7 +66,7 @@ Este es tu **diagnóstico de punto de partida**. No prepares un discurso perfect
 
 1. **Calienta la voz (2 min).** Di las vocales A-E-I-O-U alargando cada una, sin forzar mandíbula ni garganta. Luego repite tres veces, despacio y después más rápido: “Tres tristes tigres tragan trigo en un trigal”.
 2. **Prepara tu presentación (3 min).** Responde tres preguntas: ¿quién soy?, ¿qué me importa?, ¿qué quiero aportar con este certamen? Escribe solo tres palabras clave, no un guion.
-3. **Graba en el Estudio de Práctica (45 s con cronómetro).** Elige la categoría de certamen. De pie, con luz de frente y la cámara a la altura de tus ojos.
+3. **Graba en el Estudio de Práctica (45 s con cronómetro).** Elige la categoría de certamen. De pie, con luz de frente y la cámara a la altura de tus ojos. **Esta grabación es tu entrega de la clase.**
 4. **Mira la toma completa una vez, sin detenerla (2 min).** Solo observa.
 5. **Analiza con el Coach Interactivo.** Autoriza el análisis y revisa tu ritmo, tus pausas y tus muletillas.
 6. **Califícate con la rúbrica (1 a 5)** en cada criterio:
@@ -144,3 +146,15 @@ Esta sesión es **en vivo para las dos modalidades** (autodidacta y mentoría), 
 3. **Retroalimentación:** se señala una fortaleza y una prioridad de mejora por persona, con base en la rúbrica.
 
 4. **Compromiso:** cada participante confirma sus metas y su primera práctica de la semana.
+
+## Tu entrega
+
+**Consigna:** Preséntate como si estuvieras frente al jurado: quién eres, qué te importa y qué quieres aportar con este certamen.
+
+**Duración:** de 40 a 50 segundos.
+
+**En esta clase se observa especialmente:** tu punto de partida en claridad, mirada, sonrisa, voz y postura.
+
+**Cómo entregarla:** cuando termines el paso 3 del entrenamiento, presiona **Ir a la práctica oral**. Ahí verás esta consigna; graba con la cámara del campus y presiona **Entregar grabación**. Puedes ensayar las veces que quieras, pero solo entregas una toma.
+
+**Cómo se revisa:** el Coach Interactivo puede darte un reporte al instante. Tu instructora o instructor revisa tu entrega con la rúbrica del curso y te envía un informe de evaluación, que también sirve de base para la sesión en vivo. Entregar la práctica de cada clase es requisito para tu diploma.

@@ -10,6 +10,8 @@
 - Reescribir tu diálogo interno crítico con un lenguaje firme y compasivo.
 - Distinguir una vulnerabilidad que acerca de una exposición que no corresponde al contexto.
 
+**Tiempo estimado:** estudio 15 min · entrenamiento 40 min · entrega 5 min.
+
 ## La idea clave
 
 Muchas personas creen que primero necesitan sentirse seguras para después hablar. Funciona al revés:
@@ -108,7 +110,7 @@ Total aproximado: 35 minutos.
 4. **Una vulnerabilidad pertinente (5 min).** Escribe un “no lo sé”, “me equivoqué” o “esto me
    importa” que podrías decir esta semana en un contexto adecuado. Revisa: ¿es pertinente?, ¿es para
    esta persona?, ¿tiene propósito?
-5. **Grabación (8 min).** Graba dos minutos contando un error que cometiste al comunicarte y lo que
+5. **Grabación (8 min).** Graba dos minutos contando un error que cometiste al comunicarte y lo que **Esta grabación es tu entrega de la clase.**
    aprendiste, con tono sereno y sin justificarte. Sube el video al **Coach Interactivo** para revisar
    si tu voz y tu ritmo transmiten seguridad o disculpa.
 
@@ -185,3 +187,15 @@ reescrito. La sesión es un espacio seguro para subir un escalón acompañado.
 **Autodidacta.** Practica tu primer escalón con una persona de confianza o grábate simulándolo.
 Autoevalúate con la rúbrica, anota tu nivel de incomodidad antes y después y decide si repites el
 escalón o subes al siguiente.
+
+## Tu entrega
+
+**Consigna:** Cuenta un error que cometiste al comunicarte y lo que aprendiste, con tono sereno y sin justificarte.
+
+**Duración:** de 1 min 40 s a 2 min 10 s.
+
+**En esta clase se observa especialmente:** seguridad y vulnerabilidad pertinente, sin disculpas excesivas.
+
+**Cómo entregarla:** cuando termines el paso 5 del entrenamiento, presiona **Ir a la práctica oral**. Ahí verás esta consigna; graba con la cámara del campus o sube tu video y presiona **Entregar grabación**. Puedes ensayar las veces que quieras, pero solo entregas una toma.
+
+**Cómo se revisa:** el Coach Interactivo puede darte un reporte al instante. Tu instructora o instructor revisa tu entrega con la rúbrica del curso y te envía un informe de evaluación, que también sirve de base para la sesión en vivo. Entregar la práctica de cada clase es requisito para tu diploma.

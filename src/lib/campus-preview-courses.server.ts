@@ -15,10 +15,18 @@ type Unit = {
   sourcePages: number[];
   blocks: Block[];
   sessionNumber?: number;
+  assignment?: Assignment;
 };
+type Assignment = { prompt: string; minSeconds: number; maxSeconds: number; focus: string };
 type Source = {
   title: string;
-  units: { id: string; title: string; sessionNumber: number; blocks: Block[] }[];
+  units: {
+    id: string;
+    title: string;
+    sessionNumber: number;
+    blocks: Block[];
+    assignment?: Assignment;
+  }[];
   introduction?: { id: string; title: string; blocks: Block[] }[];
   annexes?: { id: string; title: string; blocks: Block[] }[];
 };
@@ -54,6 +62,7 @@ export function previewCourse<T extends { title: string; sourceSha256: string; u
     sourcePages: [],
     blocks: unit.blocks,
     sessionNumber: unit.sessionNumber,
+    assignment: unit.assignment,
   }));
   const ownAnnexes = new Map((source.annexes ?? []).map((annex) => [annex.id, annex]));
   const annexes: Unit[] = base.units
@@ -115,14 +124,31 @@ export function liveCourse<T extends { title: string; sourceSha256: string; unit
     sourcePages: [],
     blocks: unit.blocks,
     sessionNumber: unit.sessionNumber,
+    assignment: unit.assignment,
     editUnit: `v2/${unit.id}`,
   }));
+  // Pages the course adds after the program's own introduction (how the diploma is earned).
+  const added = (source.introduction ?? [])
+    .filter((page) => !base.units.some(({ id }) => id === page.id))
+    .map((page) => ({
+      id: page.id,
+      kind: "introduction" as const,
+      title: page.title,
+      sourcePages: [],
+      blocks: page.blocks,
+    }));
   return {
     ...base,
     units: [
       ...base.units.filter(({ kind }) => kind === "introduction"),
+      ...added,
       ...sessions,
       ...base.units.filter(({ kind }) => kind === "annex"),
     ],
   };
+}
+
+/** The class assignment of the enabled program (Certámenes de Belleza), checked on the server. */
+export function liveAssignment(lesson: number): Assignment | undefined {
+  return (certamen as Source).units.find((unit) => unit.sessionNumber === lesson)?.assignment;
 }
