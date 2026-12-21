@@ -155,5 +155,8 @@ test("gym list items with an arrow hide the answer until the student reveals it"
     expect(challenge.chips[0]).not.toContain("→");
     expect(challenge.answer?.length).toBeGreaterThan(5);
     expect(data.games.some((item) => item.title === "Abre con un objeto")).toBe(true);
+    const gesture = data.games.find((item) => item.title === "Gesto con intención");
+    expect(gesture?.list).toBe("gestos");
+    expect(drawChallenge(gesture!, data.banks, 0, () => 0).answer).toBeTruthy();
   }
 });

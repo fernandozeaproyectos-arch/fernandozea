@@ -99,6 +99,16 @@ Tiempo: 30 segundos
 
 Reto extra: vuelve a mencionar el objeto en tu cierre para que la apertura y el final se respondan.
 
+## Juego · Gesto con intención
+
+Aparece una frase. Dila en voz alta acompañándola con el gesto que mejor la refuerce: palmas, planos, dedos, mano en el pecho, el tiempo en el espacio. Después presiona **Ver respuesta** para ver una sugerencia y compárala con lo que hiciste. Hay más de una buena opción: lo importante es que el gesto tenga intención.
+
+Material: lista Gestos
+
+Tiempo: 15 segundos
+
+Reto extra: repite la frase sin gestos y nota qué se pierde.
+
 ## Banco · Palabras
 
 Fácil: presupuesto, horario, capacitación, cliente, proveedor, junta, entrega, oficina, equipo, meta, reporte, vacaciones, uniforme, inventario, calidad
@@ -227,3 +237,26 @@ Avanzado: transformación digital, inteligencia artificial en el trabajo, cultur
 - Un cuaderno en blanco
 - Unos zapatos desgastados
 - Un cronómetro
+
+## Banco · Gestos
+
+- Tengo tres razones para proponerlo. → Levanta un dedo por cada razón, a la altura del pecho y de frente a la audiencia.
+- Hace diez años empezamos; hoy estamos aquí; y mañana llegaremos más lejos. → Pasado a tu derecha, presente al centro, futuro a tu izquierda: la audiencia lo verá de izquierda a derecha.
+- Soñamos con algo más grande que nosotros. → Plano alto: manos que suben por encima de los hombros, con las palmas abiertas.
+- Eso ya no lo vamos a permitir. → Plano bajo: la mano baja con firmeza, con la palma hacia abajo, como quien descarta algo.
+- Lo pensé durante semanas. → Lleva la mano a la sien o a la frente, un momento, y vuelve a tu posición base.
+- Esto lo siento de verdad. → Mano abierta sobre el pecho, sin prisa, y una pausa antes de continuar.
+- Les quiero proponer una idea. → Palmas abiertas hacia arriba, como quien ofrece algo.
+- Calma: tenemos tiempo para resolverlo. → Palmas hacia abajo, con un movimiento lento, de arriba hacia abajo.
+- Todos ustedes son parte de esto. → Un gesto amplio con la mano abierta que recorra a toda la audiencia, de un lado al otro.
+- Me gustaría escuchar tu opinión. → Mano abierta con la palma hacia arriba hacia la persona, nunca el dedo índice.
+- Al principio era así de pequeño… y creció hasta esto. → Dibuja primero un tamaño pequeño entre tus dedos y después abre los brazos.
+- Por un lado está el costo; por el otro, el beneficio. → Una mano a cada lado, como dos platos de una balanza.
+- Las ventas subieron mes con mes. → La mano sube en escalones, de izquierda a derecha desde el punto de vista de la audiencia.
+- Este es el punto más importante. → Quédate quieto, pies plantados, mira al centro y acompaña con una mano firme en el plano medio.
+- Juntos llegamos más lejos. → Las dos manos se acercan y se entrelazan frente a ti.
+- Les voy a contar algo que no le he contado a nadie. → Da un paso hacia la audiencia, baja un poco la voz y reduce el gesto.
+- No es una idea; es una decisión. → Primera parte con la mano abierta que se aparta; segunda, con la palma hacia abajo, firme.
+- Hay dos caminos. → Dos manos que se separan, una hacia cada lado, y mira hacia cada una al nombrarlas.
+- Gracias por estar aquí. → Mano en el pecho y una ligera inclinación de cabeza.
+- Esta es la meta. → Señala con la mano abierta hacia adelante y arriba, como quien muestra un horizonte.
