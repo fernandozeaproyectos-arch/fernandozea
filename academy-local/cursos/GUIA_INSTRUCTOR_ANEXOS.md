@@ -4,7 +4,7 @@ Los anexos son el gimnasio del curso: ahí el alumnado practica entre sesiones. 
 
 En el menú del campus, los anexos aparecen agrupados por uso, con la Bitácora marcada como «Empieza aquí»:
 
-- **Entrena cada día:** C · Bitácora, J · Dicción y trabalenguas, B · Gimnasio, A · Ruleta e I · Teleprompter.
+- **Entrena cada día:** C · Bitácora, K · Voz con presencia, J · Dicción y trabalenguas, B · Gimnasio, A · Ruleta e I · Teleprompter.
 - **Tus bancos:** D · Mi banco de datos, E · Mi banco de frases y F · Mi banco de historias.
 - **Prepara una presentación:** G · Planificador de discurso.
 - **Consulta:** H · Fichas de consulta.
@@ -289,3 +289,35 @@ Regla general para cualquier anexo:
 - **Exagerar en el discurso real:** la exageración es para entrenar; en el escenario, la dicción debe sonar natural.
 
 **En grupo grande o en Zoom:** el calentamiento y la primera vuelta se hacen en coro con el micrófono apagado; escuchas a dos o tres personas en la vuelta rápida.
+
+## Anexo K · Voz con presencia
+
+**Para qué sirve:** entender cómo funciona la voz y entrenar respiración, soporte, proyección, resonancia, modulación y pausas, con una rutina diaria de 10 minutos, un reto voluntario de 21 días y una autoevaluación que muestra la evolución.
+
+**Cuándo presentarlo:** en la clase de voz (respiración, volumen y ritmo). Pide la autoevaluación inicial y el video de 60 segundos en esa misma semana, para que sirvan como punto de partida.
+
+**Paso a paso en la sesión (15 minutos):**
+
+1. Proyecta el anexo y lee el «Paso a paso».
+2. Abre «Aprende» y lee en voz alta «Antes de empezar»: ningún ejercicio debe doler, y se detienen si hay mareo, dolor o tensión.
+3. Muestra el esquema «Tu voz, en tres partes» y alterna «Inhalas» y «Exhalas y hablas». Aclara el mito: el diafragma no produce la voz; la voz nace en las cuerdas vocales.
+4. Haz con todo el grupo «Reconoce tu respiración» (2 minutos), con una mano en el abdomen y otra en las costillas. Observa quién sube los hombros y corrígelo con calma.
+5. Haz «Domina la salida del aire» con el temporizador: que cada persona cuente sus segundos de «sssss» parejo. Recuerda que la meta es la regularidad, no durar más.
+6. Pide a una persona voluntaria «Una voz, cinco intenciones» y que el grupo adivine cada intención.
+7. Abre «Rutina diaria», muestra la rutina guiada, el botón «Guardar mi práctica de hoy» y el reto de 21 días.
+8. Abre «Autoevaluación» y explica que la primera evaluación y el video de 60 segundos son su línea base.
+
+**Tarea para casa:** la autoevaluación inicial y el video de 60 segundos esa semana; la rutina de 10 minutos al menos cinco días; quien quiera, acepta el reto de 21 días.
+
+**Qué revisar en la siguiente sesión:** pregunta cuántos días guardaron su rutina y qué ejercicio les costó más. Pide a dos personas una frase proyectada a 15 metros sin gritar.
+
+**Errores frecuentes y cómo corregirlos:**
+
+- **Inflar el pecho y subir los hombros al inhalar:** que repitan «Respiración horizontal» en casa para sentir la respiración baja.
+- **Querer durar más en el «sssss» hasta quedarse sin aire:** la meta es un sonido parejo, no un récord.
+- **Proyectar gritando:** pide menos volumen y más intención; si el lugar es grande, micrófono.
+- **Calificarse con 10 en todo o con 1 en todo:** pide honestidad y que comparen con su video, no con su ánimo del día.
+
+**Cuidado de la voz:** si alguien refiere dolor al hablar, ronquera de más de dos semanas o pérdida de voz frecuente, no lo trates en clase: recomiéndale consultar a un otorrinolaringólogo o a un profesional de la voz. El anexo es educativo y no sustituye una valoración profesional.
+
+**En grupo grande o en Zoom:** los ejercicios de respiración y murmullo se hacen en coro con el micrófono apagado; escuchas a dos o tres personas en la proyección y en las cinco intenciones.

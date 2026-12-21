@@ -22,6 +22,7 @@ import { PracticeStudio } from "./PracticeStudio";
 import { ReadingText } from "./ReadingText";
 import { TeleprompterTool } from "./Teleprompter";
 import { DictionTool } from "./Diction";
+import { VoiceTool } from "./Voice";
 import type { CourseUnit } from "./types";
 import {
   annexSections,
@@ -55,6 +56,7 @@ type ToolProps = {
   preview: boolean;
   accountId: string;
   onDraftChange: (locked: boolean) => void;
+  onOpenUnit?: (id: string) => void;
 };
 
 const card = "rounded-2xl border border-slate-600/80 bg-slate-950/70 p-4 sm:p-6";
@@ -108,6 +110,24 @@ function AnnexTool({ kind, ...props }: ToolProps & { kind: AnnexToolKind }) {
           <RecordToggle
             id={`${props.unit.id}-diccion`}
             goal={[10, 60]}
+            preview={props.preview}
+            accountId={props.accountId}
+            onDraftChange={props.onDraftChange}
+          />
+        }
+      />
+    );
+  if (kind === "voz")
+    return (
+      <VoiceTool
+        unit={props.unit}
+        answers={props.answers}
+        onAnswer={props.onAnswer}
+        onOpenUnit={props.onOpenUnit}
+        recorder={
+          <RecordToggle
+            id={`${props.unit.id}-video`}
+            goal={[50, 70]}
             preview={props.preview}
             accountId={props.accountId}
             onDraftChange={props.onDraftChange}

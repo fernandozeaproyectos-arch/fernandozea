@@ -14,7 +14,8 @@ export type AnnexToolKind =
   | "historias"
   | "planificador"
   | "teleprompter"
-  | "diccion";
+  | "diccion"
+  | "voz";
 
 const toolByAnnex: Record<string, AnnexToolKind> = {
   "anexo-a": "ruleta",
@@ -26,6 +27,7 @@ const toolByAnnex: Record<string, AnnexToolKind> = {
   "anexo-g": "planificador",
   "anexo-i": "teleprompter",
   "anexo-j": "diccion",
+  "anexo-k": "voz",
 };
 
 export type AnnexSection = { title: string; paragraphs: string[]; prompts: string[] };
@@ -46,6 +48,7 @@ export function annexToolKind(unit: CourseUnit | undefined): AnnexToolKind | und
     planificador: parts.some(({ title }) => /^Mapa de audiencia/i.test(title)),
     teleprompter: teleprompter(parts).levels.some(({ scripts }) => scripts.length > 0),
     diccion: diction(parts).sounds.length > 0,
+    voz: voiceGuide(parts).exercises.length > 0,
   };
   return ready[kind] ? kind : undefined;
 }
@@ -671,4 +674,100 @@ export function twisterTiming(text: string, rate: number) {
       const pause = /[.;:?!»]$/.test(word) ? 0.5 : /,$/.test(word) ? 0.3 : 0;
       return { word, seconds: syllables(word) / rate + pause };
     });
+}
+
+/* ----------------------------- Anexo K · Voz con presencia ----------------------------- */
+
+export type VoiceExercise = {
+  id: string;
+  name: string;
+  goal: string;
+  minutes: number;
+  steps: string[];
+  example: string;
+  mistakes: string[];
+  method: string;
+  check: string;
+  goTo?: string;
+  demo?: string;
+};
+export type VoiceTopic = { name: string; paragraphs: string[] };
+export type VoiceRoutineStep = { name: string; minutes: number; text: string };
+
+const slug = (text: string) =>
+  text
+    .toLowerCase()
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-|-$/g, "");
+
+export function voiceGuide(parts: AnnexSection[]) {
+  const topics = (prefix: RegExp): VoiceTopic[] =>
+    parts
+      .filter(({ title }) => prefix.test(title))
+      .map((part) => ({
+        name: part.title.replace(prefix, "").trim(),
+        paragraphs: part.paragraphs,
+      }));
+  const exercises: VoiceExercise[] = parts
+    .filter(({ title }) => /^Ejercicio · /.test(title))
+    .map((part) => {
+      const name = part.title.replace(/^Ejercicio · /, "").trim();
+      const demo = field(part, "Demostración");
+      return {
+        id: slug(name),
+        name,
+        goal: sentence(field(part, "Objetivo")),
+        minutes: Number(field(part, "Duración")?.match(/\d+/)?.[0] ?? 2),
+        steps: part.paragraphs
+          .filter((text) => /^\d+\.\s/.test(text))
+          .map((text) => text.replace(/^\d+\.\s*/, "")),
+        example: field(part, "Ejemplo") ?? "",
+        mistakes: part.paragraphs.filter(isBullet).map((item) => bullet(item)),
+        method: field(part, "Método Fernando Zea") ?? "",
+        check: sentence(field(part, "Lo haces bien si")),
+        goTo: field(part, "Ir a")?.trim() || undefined,
+        demo: demo && /^https?:\/\//.test(demo.trim()) ? demo.trim() : undefined,
+      };
+    })
+    .filter(({ steps }) => steps.length > 0);
+  const routinePart = find(parts, /^Rutina · /);
+  const routine: VoiceRoutineStep[] = (routinePart?.paragraphs ?? [])
+    .filter(isBullet)
+    .flatMap((item) => {
+      const match = plain(bullet(item)).match(/^(.+?)\s*\((\d+)\s*min\):\s*(.+)$/);
+      return match
+        ? [{ name: match[1].trim(), minutes: Number(match[2]), text: sentence(match[3].trim()) }]
+        : [];
+    });
+  const challengePart = find(parts, /^Reto de \d+ días/i);
+  const evaluation = find(parts, /^Autoevaluación/i);
+  const known =
+    /^(Concepto|Ejercicio|Situación|En tu día|Rutina) · |^Reto de|^Autoevaluación|^Antes de empezar/;
+  return {
+    intro: parts.find(({ title }) => !title)?.paragraphs ?? [],
+    safety: (find(parts, /^Antes de empezar/i)?.paragraphs ?? []).filter(isBullet).map(bullet),
+    concepts: topics(/^Concepto · /),
+    exercises,
+    situations: topics(/^Situación · /),
+    daily: topics(/^En tu día · /),
+    routine,
+    routineTitle: routinePart?.title.replace(/^Rutina · /, "").trim() ?? "",
+    challenge: {
+      days: Number(challengePart?.title.match(/\d+/)?.[0] ?? 21),
+      paragraphs: challengePart?.paragraphs ?? [],
+    },
+    aspects: (evaluation?.paragraphs ?? []).filter(isBullet).map((item) => plain(bullet(item))),
+    evaluationTip: (evaluation?.paragraphs ?? []).filter((text) => !isBullet(text)),
+    guide: parts.filter(({ title }) => title && !known.test(title)),
+  };
+}
+
+/** The average of a set of 1–10 scores, to one decimal. */
+export function scoreAverage(scores: Record<string, number>) {
+  const values = Object.values(scores).filter((value) => Number.isFinite(value));
+  return values.length
+    ? Math.round((values.reduce((sum, value) => sum + value, 0) / values.length) * 10) / 10
+    : 0;
 }

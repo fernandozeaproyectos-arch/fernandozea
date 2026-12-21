@@ -43,6 +43,7 @@ test("swaps only the 12 sessions and isolates edits for a prepared course", () =
     "anexo-h",
     "anexo-i",
     "anexo-j",
+    "anexo-k",
   ]);
   const ownAnnex = annexes[0];
   expect(ownAnnex?.title).toContain("50 preguntas");
@@ -58,7 +59,7 @@ test("swaps only the 12 sessions and isolates edits for a prepared course", () =
   expect(course.title).toBe("El Arte de Convencer");
   expect(course.sourceSha256).toBe("preview-el-arte-de-convencer");
   expect(course.units[0].id).toBe("intro-1");
-  expect(course.units.at(-1)?.id).toBe("anexo-j");
+  expect(course.units.at(-1)?.id).toBe("anexo-k");
   const sessions = course.units.filter(({ kind }) => kind === "session");
   expect(sessions.map(({ sessionNumber }) => sessionNumber)).toEqual([
     1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12,

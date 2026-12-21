@@ -63,7 +63,7 @@ test("written session guides have the instructor's sections", () => {
 });
 
 test("the guide explains how to present, assign and review every annex", () => {
-  const letters = "ABCDEFGHIJ".split("");
+  const letters = "ABCDEFGHIJK".split("");
   for (const guide of Object.values(guides)) {
     const titles = guide.annexes.map(({ title }) => title);
     for (const letter of letters)

@@ -22,6 +22,8 @@ import {
   diction,
   promptTokens,
   ROUNDS,
+  scoreAverage,
+  voiceGuide,
   syllables,
   twisterTiming,
   scriptSeconds,
@@ -50,6 +52,7 @@ for (const [name, course] of Object.entries(courses))
       "anexo-h",
       "anexo-i",
       "anexo-j",
+      "anexo-k",
     ]);
     // Anexo H (fichas de consulta) is reading, so it keeps its slides.
     expect(units.map(annexToolKind)).toEqual([
@@ -63,6 +66,7 @@ for (const [name, course] of Object.entries(courses))
       undefined,
       "teleprompter",
       "diccion",
+      "voz",
     ]);
     const [a, b, c, d, e, f, g] = units.map(annexSections);
     expect(storyBank(f).structure).toHaveLength(3);
@@ -277,5 +281,33 @@ test("every course starts with a self-introduction as its first recording", () =
     ).units.find(({ sessionNumber }) => sessionNumber === 1);
     expect(first?.assignment.prompt).toMatch(/^Autopresentación/);
     expect(first?.assignment.prompt).toMatch(/presént/);
+  }
+});
+
+test("voice annex: safety first, nine concepts, ten complete exercises, routine of ten minutes", () => {
+  for (const manual of Object.values(courses)) {
+    const unit = (manual as { annexes: { id: string }[] }).annexes.find(
+      (annex) => annex.id === "anexo-k",
+    );
+    const data = voiceGuide(annexSections(unit as never));
+    expect(data.safety.some((item) => /dolor, mareo/.test(item))).toBe(true);
+    expect(data.safety.some((item) => /no sustituye una valoración profesional/.test(item))).toBe(
+      true,
+    );
+    expect(data.concepts).toHaveLength(9);
+    expect(data.exercises).toHaveLength(10);
+    for (const exercise of data.exercises) {
+      expect(exercise.goal && exercise.example && exercise.method && exercise.check).toBeTruthy();
+      expect(exercise.steps.length).toBeGreaterThanOrEqual(4);
+      expect(exercise.mistakes.length).toBeGreaterThanOrEqual(2);
+      expect(exercise.minutes).toBeGreaterThan(0);
+      expect(exercise.demo).toBeUndefined();
+    }
+    expect(data.exercises.find(({ goTo }) => goTo)?.goTo).toBe("anexo-j");
+    expect(data.situations).toHaveLength(8);
+    expect(data.routine.map(({ minutes }) => minutes)).toEqual([2, 2, 2, 2, 2]);
+    expect(data.challenge.days).toBe(21);
+    expect(data.aspects).toHaveLength(8);
+    expect(scoreAverage({ a: 4, b: 7 })).toBe(5.5);
   }
 });

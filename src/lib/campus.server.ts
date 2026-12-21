@@ -104,6 +104,7 @@ const introductionOrder = [
 ];
 export const annexOrder = [
   "anexo-c",
+  "anexo-k",
   "anexo-j",
   "anexo-b",
   "anexo-a",
@@ -266,13 +267,27 @@ function orderedUnits<T extends { id: string; kind?: string }>(
   );
 }
 
+/** Annex groups: daily training, personal banks, preparing a talk, reference. */
+const annexParts: Record<string, number> = {
+  "anexo-c": 0,
+  "anexo-k": 0,
+  "anexo-j": 0,
+  "anexo-b": 0,
+  "anexo-a": 0,
+  "anexo-i": 0,
+  "anexo-d": 1,
+  "anexo-e": 1,
+  "anexo-f": 1,
+  "anexo-g": 2,
+  "anexo-h": 3,
+};
+
 /** The part of the student index a section belongs to, in reading order. */
 function indexPart(unit: { id: string; kind?: string }) {
   if (unit.kind === "session") return 10;
   if (unit.kind === "annex") {
-    const position = annexOrder.indexOf(unit.id);
-    if (position < 0) return 30;
-    return 20 + (position < 5 ? 0 : position < 8 ? 1 : position < 9 ? 2 : 3);
+    const part = annexParts[unit.id];
+    return part === undefined ? 30 : 20 + part;
   }
   if (["intro-2", "intro-3", "intro-4", "intro-7-diagnostico"].includes(unit.id)) return 1;
   if (["intro-6", "intro-6-contexto", "intro-7"].includes(unit.id)) return 2;

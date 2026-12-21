@@ -122,6 +122,7 @@ function sectionGroup(unit: Course["units"][number]) {
 /** Annexes are grouped by how they are used; the training log is where practice starts. */
 const annexGroups: Record<string, string> = {
   "anexo-c": "Entrena cada día",
+  "anexo-k": "Entrena cada día",
   "anexo-j": "Entrena cada día",
   "anexo-b": "Entrena cada día",
   "anexo-a": "Entrena cada día",
@@ -1271,6 +1272,10 @@ export function CourseReader({
                     preview={preview}
                     accountId={accountId}
                     onDraftChange={setPracticeInProgress}
+                    onOpenUnit={(id) => {
+                      const target = course.units.findIndex((item) => item.id === id);
+                      if (target >= 0) choose(target);
+                    }}
                   />
                 </div>
               </div>

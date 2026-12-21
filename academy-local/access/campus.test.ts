@@ -1006,6 +1006,7 @@ test("the pageant program serves its rewritten classes and keeps earlier class e
   // daily training first (starting with the log), then the banks, the planner and reference.
   expect(annexes.map(({ id }: { id: string }) => id)).toEqual([
     "anexo-c",
+    "anexo-k",
     "anexo-j",
     "anexo-b",
     "anexo-a",
@@ -1016,7 +1017,7 @@ test("the pageant program serves its rewritten classes and keeps earlier class e
     "anexo-g",
     "anexo-h",
   ]);
-  expect(annexes[2].title).toBe("ANEXO B · Gimnasio de agilidad mental");
+  expect(annexes[3].title).toBe("ANEXO B · Gimnasio de agilidad mental");
   expect(annexes.every(({ editUnit }: { editUnit?: string }) => !editUnit)).toBe(true);
   expect(served.units.find(({ id }: { id: string }) => id === "intro-8")?.title).toBe(
     "Cómo funciona el curso y tu diploma",
