@@ -103,6 +103,16 @@ Tiempo: 10 segundos
 
 Reto extra: usa la forma correcta en una frase nueva sobre tu tema.
 
+## Juego · Del casual al profesional
+
+Aparece una frase en registro casual, con muletillas, préstamos del inglés o intensificadores. Dila en voz alta en registro profesional, con la misma idea y bajando el tono al final de cada afirmación. Después presiona **Ver respuesta** y compara.
+
+Material: lista Registro profesional
+
+Tiempo: 15 segundos
+
+Reto extra: grábate y revisa que ninguna afirmación termine con el tono hacia arriba.
+
 ## Juego · Abre con un objeto
 
 Recibes un objeto. Imagina que lo sacas del bolsillo o lo muestras en silencio al empezar tu presentación. Abre con él, conéctalo con tu mensaje y termina con tu idea principal en una frase. Un objeto inesperado despierta la curiosidad antes de que digas la primera palabra.
@@ -219,6 +229,21 @@ Avanzado: paradoja, sesgo, ética, incertidumbre, polarización, autonomía, leg
 - Tenemos que hablar.
 - Así fue como pasó.
 - Es la última oportunidad.
+
+## Banco · Registro profesional
+
+- O sea, tipo, el proyecto está súper padre, literal. → El proyecto tiene un gran potencial.
+- Estuvo full cansado el día, so me fui temprano. → Fue un día agotador, así que me retiré temprano.
+- Nooo, la experiencia fue increíbleee, ¿sabes? → La experiencia me marcó profundamente.
+- Es que, bueno, nada, creo que me gustaría tipo ayudar a la gente. → Quiero ayudar a las personas, y ya empecé con un programa de lectura.
+- Fue demasiado random, pero me encantó muchísimo. → Fue inesperado y lo disfruté.
+- O sea, la neta, la contaminación está horrible, güey. → La contaminación es uno de los problemas más graves de mi ciudad.
+- Me súper interesa el tema, like, demasiado. → Este tema me interesa de verdad.
+- Tipo, mi meta es, o sea, crecer como persona. → Mi meta es crecer como persona y como profesional.
+- Estuvo cool, la gente súper linda, todo perfecto. → El ambiente fue cálido y la organización, impecable.
+- Literal, me cambió la vida, o sea, en serio. → Esa experiencia cambió mi manera de ver las cosas.
+- Hice un short trip y fue como muy inspirador. → Hice un viaje corto que me inspiró mucho.
+- Bueno, nada, eso es lo que pienso, ¿no? → Esa es mi postura.
 
 ## Banco · Español correcto
 

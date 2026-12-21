@@ -1,6 +1,6 @@
 # Anexo H · Fichas de consulta
 
-Ocho fichas breves para situaciones que aparecen en cualquier curso y en cualquier escenario: memorizar sin sonar a memoria, manejar interrupciones y audiencias difíciles, prepararte si eres introvertido, conducir reuniones que sirven, hablar un español impecable, cuidar tu imagen, el micrófono y el lugar, y usar tu lenguaje corporal con intención según la situación. Consúltalas cuando las necesites.
+Nueve fichas breves para situaciones que aparecen en cualquier curso y en cualquier escenario: memorizar sin sonar a memoria, manejar interrupciones y audiencias difíciles, prepararte si eres introvertido, conducir reuniones que sirven, hablar un español impecable, cuidar tu imagen, el micrófono y el lugar, usar tu lenguaje corporal con intención según la situación, y ajustar tu acento y tu registro sin perder tu naturalidad. Consúltalas cuando las necesites.
 
 ## Ficha 1 · Memorizar sin sonar a memoria
 
@@ -165,3 +165,38 @@ El mismo gesto no funciona igual en todos los espacios. Ajusta el tamaño y la e
 - **«Dos minutos de postura de poder cambian tus hormonas.»** Los estudios más grandes no lograron reproducir ese efecto. Lo que sí ayuda antes de hablar es respirar con calma, moverte para soltar la tensión y repasar tu primera frase.
 
 **Fuentes:** DePaulo, B. M., Lindsay, J. J., Malone, B. E., Muhlenbruck, L., Charlton, K. y Cooper, H. (2003). Cues to deception. *Psychological Bulletin, 129*(1), 74–118. · Ranehill, E., Dreber, A., Johannesson, M., Leiberg, S., Sul, S. y Weber, R. A. (2015). Assessing the robustness of power posing. *Psychological Science, 26*(5), 653–656. · Fauville, G., Queiroz, A. C. M., Luo, M., Hancock, J. y Bailenson, J. N. (2022). Impression formation from video conference screenshots: The role of gaze, camera distance, and angle. *Technology, Mind, and Behavior, 3*(1), 133–143.
+
+## Ficha 9 · Acento y registro: suena como tú, en versión profesional
+
+Todas las personas hablamos con algún acento, y ningún acento es mejor que otro. Lo que sí ocurre es que ciertos rasgos de estilo llaman más la atención que el mensaje, o hacen que el público te asigne un estereotipo antes de escuchar tus ideas. El objetivo de esta ficha no es borrar de dónde vienes ni sonar como otra persona: es ampliar tu repertorio para que hables en registro cotidiano con tus amistades y en registro profesional cuando la situación lo pide.
+
+**Qué conviene ajustar y qué no hace falta**
+
+- **Se ajusta con entrenamiento:** la entonación al final de las frases, el alargamiento de vocales, las muletillas de estilo y los préstamos innecesarios del inglés.
+- **No hace falta ajustar:** la pronunciación propia de tu región o tus palabras locales, siempre que se entiendan con claridad.
+
+**El estilo «fresa»**
+
+En México se llama «fresa» a un estilo de habla que el público asocia con jóvenes de nivel socioeconómico alto. Una investigación de la Universidad de Nuevo México (Martínez Gómez, 2018) encontró que se percibe ligado al inglés por el vocabulario, la pronunciación y la entonación, y que una subida de tono marcada al final de las afirmaciones basta para que alguien suene «fresa». Los rasgos que más lo delatan son:
+
+- **Afirmar como si preguntaras:** el tono sube al final de una frase que no es pregunta («Estudio Derecho↗»). Transmite duda o búsqueda de aprobación. En registro profesional, la afirmación baja al final («Estudio Derecho↘»).
+- **Alargar vocales y sílabas:** «nooo», «increíbleee», «súper bien». Alarga solo la palabra que de verdad quieres destacar, y con intención.
+- **Muletillas de estilo:** «o sea», «tipo», «literal», «bueno, nada», «¿sabes?», «güey». Sustitúyelas por una pausa.
+- **Préstamos del inglés sin necesidad:** «so», «like», «random», «cool», «full». Usa la palabra en español; reserva el inglés para términos técnicos sin equivalente.
+- **Intensificadores en serie:** «súper», «demasiado», «-ísimo» en cada frase. Si todo es «increíble», nada lo es; usa datos o ejemplos para mostrar la intensidad.
+- **Voz que se apaga al final:** la última sílaba se arrastra o se vuelve un murmullo áspero. Mantén el aire y el volumen hasta la última palabra.
+
+**Cómo se entrena: un rasgo a la vez**
+
+1. **Escúchate.** Grábate dos minutos contando tu día con naturalidad. Transcribe la grabación y marca cada rasgo de la lista. El Coach Interactivo te ayuda a contar las muletillas.
+2. **Empieza por la entonación final.** Es el rasgo que más cambia la percepción. Lee diez afirmaciones en voz alta bajando el tono en la última sílaba; dibuja una flecha descendente al final de cada frase en tu guion.
+3. **Sustituye, no solo elimines.** Ten preparada una alternativa para cada muletilla y cada préstamo (practica con el juego «Del casual al profesional» del Anexo B).
+4. **Aprende por imitación.** Elige a una persona cuya forma de hablar te parezca clara y creíble (quien conduce un noticiero o una persona que da conferencias). Reproduce frase por frase, inmediatamente después de escucharla, cuidando el ritmo y la entonación.
+5. **Practica el cambio de registro.** Di la misma idea dos veces: como se la contarías a tu mejor amistad y como se la dirías a un jurado o a la dirección de tu empresa. Cambiar a voluntad es la señal de que ya dominas los dos registros.
+6. **Pide una seña.** Acuerda con alguien de confianza una seña discreta cada vez que se te escape un rasgo en una conversación real.
+
+**Ritmo realista:** dedica una o dos semanas a cada rasgo. Los cambios de entonación se notan en pocas semanas de práctica diaria; querer cambiarlo todo a la vez suele producir una voz forzada.
+
+**Importante:** el cambio no debe sonar actuado. La meta es claridad y credibilidad sin perder tu naturalidad. En una conversación informal, tu forma habitual de hablar sigue siendo tuya.
+
+**Fuentes:** Martínez Gómez, R. (2018). *Fresa style in Mexico: Sociolinguistic stereotypes and the variability of social meanings* [Tesis doctoral, University of New Mexico]. UNM Digital Repository. · Real Academia Española (2018). *Libro de estilo de la lengua española según la norma panhispánica*. Espasa.

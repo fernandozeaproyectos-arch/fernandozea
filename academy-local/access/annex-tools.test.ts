@@ -158,5 +158,10 @@ test("gym list items with an arrow hide the answer until the student reveals it"
     const gesture = data.games.find((item) => item.title === "Gesto con intención");
     expect(gesture?.list).toBe("gestos");
     expect(drawChallenge(gesture!, data.banks, 0, () => 0).answer).toBeTruthy();
+    const register = data.games.find((item) => item.title === "Del casual al profesional");
+    expect(register?.list).toBe("registro profesional");
+    const casual = drawChallenge(register!, data.banks, 0, () => 0);
+    expect(casual.chips[0]).not.toContain("→");
+    expect(casual.answer).toBeTruthy();
   }
 });
