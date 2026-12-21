@@ -4,6 +4,13 @@
 - Confirma asistencia de ambas modalidades y define el orden de presentación.
 - Prepara la rúbrica común para calificar en vivo.
 
+## Contenido clave que debes dominar
+
+- **El cierre es uno de los dos momentos que más se recuerdan,** junto con la apertura.
+- **Tres tipos de cierre:** resumen memorable, llamada a la acción (concreta, posible y con fecha) y regreso al inicio.
+- **Tres reglas:** anunciarlo sin rodeos («Para cerrar…»), no agregar información nueva y terminar con una frase preparada y una pausa.
+- **Reto 1 «Preséntate con impacto»:** 60 segundos con apertura, mensaje y cierre, comparado con el diagnóstico.
+
 ## Para abrir
 
 «Hoy presentan su primer reto y lo comparamos con su punto de partida. No compiten con nadie más.»
@@ -16,11 +23,19 @@
 - **45 a 55 ·** Comparación con la clase 1: el cambio más visible y la prioridad para la segunda mitad.
 - **55 a 60 ·** Plan para las clases 7 a 12 y recordatorio del diploma.
 
+## Si el grupo es grande
+
+Con más de 10 personas, divide en dos salas con una persona de apoyo que conozca la rúbrica, o programa dos sesiones. No recortes el reto.
+
 ## Qué proyectar
 
 - El cronómetro.
 - La rúbrica común al evaluar.
 - La diapositiva de los tres tipos de cierre.
+
+## Materiales listos
+
+- **Hoja rápida para el grupo:** «Lo que recuerdo de su cierre es ___». Pide que la escriban en el chat o en papel después de cada reto.
 
 ## Preguntas para el grupo
 

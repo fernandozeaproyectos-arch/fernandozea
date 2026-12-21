@@ -3,6 +3,14 @@
 - Revisa las fichas: rol, sector y presentaciones que enfrenta cada participante.
 - Prepara tu propio mensaje de dos minutos «como en una junta» para modelar.
 
+## Contenido clave que debes dominar
+
+- **Liderar, en este curso, es lograr que otras personas entiendan, decidan y actúen;** no hace falta un cargo.
+- **Malos hábitos frecuentes:** empezar por los antecedentes, leer las diapositivas, alargar la reunión, responder lo que no se preguntó.
+- **Comunicación ejecutiva:** propósito claro (qué decisión o acuerdo buscas), conclusión primero y petición concreta.
+- **Proyecto real:** cada participante trabaja todo el curso con un proyecto y una presentación importante de los próximos meses.
+- **Confidencialidad:** pueden cambiar cifras y nombres sin perder el valor del ejercicio.
+
 ## Para abrir
 
 «En el trabajo, cómo comunicamos una idea decide si esa idea avanza. Hoy medimos desde dónde empezamos.»
@@ -15,11 +23,20 @@
 - **45 a 55 ·** Una fortaleza y una prioridad por persona.
 - **55 a 60 ·** Cada quien define su proyecto real y su presentación importante. Diploma.
 
+## Si el grupo es grande
+
+Con más de 8 personas, los diagnósticos de dos minutos se hacen en tríos (una presenta, una hace de directivo y una observa con la rúbrica); en plenaria presentan tres voluntarios.
+
 ## Qué proyectar
 
 - El recorrido de las 12 clases.
 - El cronómetro.
 - La rúbrica.
+
+## Materiales listos
+
+- **Mensaje modelo de dos minutos** (prepara el tuyo): recomendación en una frase · tres razones · riesgo y cómo se maneja · petición con fecha.
+- **Ejemplos de proyecto real:** propuesta de mejora de un proceso · presupuesto para el siguiente trimestre · reporte de resultados a dirección · cambio de proveedor.
 
 ## Preguntas para el grupo
 

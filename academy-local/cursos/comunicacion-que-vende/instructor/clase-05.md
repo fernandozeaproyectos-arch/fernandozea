@@ -2,6 +2,13 @@
 
 - Selecciona anuncios y mensajes de venta reales, con tácticas honestas y engañosas.
 
+## Contenido clave que debes dominar
+
+- **Los principios de la influencia no son el problema;** lo es usarlos con información falsa.
+- **Seis principios con su versión honesta y tramposa:** reciprocidad (dar valor real frente a un regalo para generar culpa), escasez (cupo real frente a «últimos lugares» eternos), autoridad, prueba social, simpatía y compromiso.
+- **La prueba de la luz** decide si un mensaje es honesto.
+- **Recordar la libertad de decidir** («tú decides») aumenta la confianza y no reduce las ventas.
+
 ## Para abrir
 
 «Las técnicas de influencia funcionan. Por eso mismo hay que usarlas con verdad.»
@@ -14,10 +21,18 @@
 - **40 a 55 ·** Tres participantes presentan su oferta con dos principios honestos.
 - **55 a 60 ·** Retroalimentación y tarea.
 
+## Si el grupo es grande
+
+El detector de trampas se hace en plenaria; el antes y después, en tríos con más de 8 personas; las presentaciones con ética, tres voluntarios en plenaria.
+
 ## Qué proyectar
 
 - Los anuncios reales.
 - La prueba de la luz.
+
+## Materiales listos
+
+- **Cómo elegir los anuncios:** uno con cuenta regresiva, uno con precio «tachado», uno con testimonios excepcionales y uno honesto con fecha y cupo reales. Búscalos la semana de la sesión.
 
 ## Preguntas para el grupo
 

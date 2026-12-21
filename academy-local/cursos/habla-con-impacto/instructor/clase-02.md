@@ -3,6 +3,13 @@
 - Revisa las escaleras de exposición y las fichas de audiencia entregadas.
 - Prepara tres audiencias distintas para el cambio de audiencia: la dirección, estudiantes y clientes.
 
+## Contenido clave que debes dominar
+
+- **Los nervios son energía sin dirección:** el problema no es la activación, sino lo que nos decimos sobre ella.
+- **Tres momentos:** antes (preparación, primera frase ensayada, rutina corporal), durante (respiración lenta, mirada amable, permiso para pausar) y después (revisar qué funcionó).
+- **Exposición gradual:** la confianza se construye con cargas que aumentan poco a poco; escalera de cinco situaciones reales.
+- **Ficha de audiencia:** quién escucha, qué sabe, qué necesita y qué espera. El foco pasa de uno a la audiencia.
+
 ## Para abrir
 
 «Los nervios no desaparecen: se convierten en energía cuando dejamos de pensar en nosotros y pensamos en la audiencia.»
@@ -15,10 +22,20 @@
 - **35 a 50 ·** Cambio de audiencia: cada persona adapta el mismo mensaje a una audiencia asignada.
 - **50 a 60 ·** Retroalimentación: qué cambió cuando el foco pasó a la audiencia. Tarea.
 
+## Si el grupo es grande
+
+Las rondas de 30, 60 y 90 segundos pasan a tríos con más de 8 personas; el cambio de audiencia se hace en plenaria con cuatro voluntarios.
+
 ## Qué proyectar
 
 - La rutina de respiración.
 - La ficha de audiencia.
+
+## Materiales listos
+
+- **Rutina de respiración:** inhalar en 4, sostener en 2, exhalar en 6, tres veces.
+- **Temas para las rondas, de menos a más personal:** mi ciudad · mi trabajo o mis estudios · algo que aprendí este año · una decisión difícil que tomé.
+- **Audiencias para el cambio:** la dirección de una empresa · estudiantes de secundaria · clientes que dudan · vecinos de tu colonia.
 
 ## Preguntas para el grupo
 

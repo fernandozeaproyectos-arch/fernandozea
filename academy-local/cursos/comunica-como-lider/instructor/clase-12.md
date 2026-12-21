@@ -4,6 +4,13 @@
 - Confirma asistencia de ambas modalidades y el orden.
 - Prepara preguntas de comité y la rúbrica completa; ten la información del diploma.
 
+## Contenido clave que debes dominar
+
+- **El proyecto final integra el curso:** conclusión primero, adaptación a quien decide, datos traducidos, diapositivas de afirmación y evidencia, riesgo nombrado, presencia en línea, cierre con acuerdos, pitch y respuestas con los cuatro pasos.
+- **Cinco minutos más preguntas** ante un comité simulado.
+- **Comparación con el diagnóstico** con la rúbrica completa.
+- **Plan de liderazgo de 90 días** con una primera prueba real.
+
 ## Para abrir
 
 «Hoy presentan como líderes ante un comité. Lo comparamos con su primer día.»
@@ -16,11 +23,19 @@
 - **53 a 58 ·** Plan de 90 días: cada persona comparte su primera prueba real.
 - **58 a 60 ·** Cierre, diploma y Entrenamiento Continuo.
 
+## Si el grupo es grande
+
+Con más de 8 personas, divide en dos salas con una persona de apoyo que conozca la rúbrica, o programa dos sesiones. Las preguntas pueden reducirse a dos minutos; la presentación no se recorta.
+
 ## Qué proyectar
 
 - El cronómetro.
 - La rúbrica.
 - Al cierre, los requisitos del diploma.
+
+## Materiales listos
+
+- **Primera prueba real de ejemplo:** «Presentar el presupuesto del primer trimestre a dirección el 15 de enero con la conclusión primero y una sola diapositiva de datos.»
 
 ## Preguntas para el grupo
 

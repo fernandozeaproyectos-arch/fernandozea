@@ -78,6 +78,69 @@
    ]
   },
   {
+   "title": "Según el tamaño del grupo",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Los minuto a minuto están calculados para grupos de **6 a 8 personas**. Ajusta así:"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "**Hasta 5 personas:** cada participante pasa dos veces; la segunda, aplicando la retroalimentación.",
+      "**De 6 a 8:** sigue el minuto a minuto tal como está.",
+      "**De 9 a 12:** las rondas individuales frente al grupo pasan a **tríos o parejas en salas** con el mismo tiempo por persona; en plenaria solo presentan tres o cuatro voluntarios. Tú rotas entre las salas.",
+      "**Más de 12:** divide en dos grupos con una persona de apoyo que conozca la rúbrica, o programa dos sesiones.",
+      "**Regla para recortar:** nunca recortes la práctica ni el cierre con tarea. Recorta primero las dudas (contesta las pendientes por escrito en el campus) y después la plenaria.",
+      "**Tiempo por persona:** suma lo que dura su intervención más un minuto de retroalimentación. Si el total supera el bloque de práctica, divide en salas."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Logística en Zoom",
+   "blocks": [
+    {
+     "type": "ul",
+     "items": [
+      "Activa las **salas para grupos pequeños** y asigna las salas antes de la sesión para no perder tiempo.",
+      "Antes de abrir las salas, escribe en el chat los papeles y los tiempos de la práctica: quién habla, quién responde, quién observa y cuántos minutos tiene cada ronda.",
+      "Usa el **mensaje a todas las salas** para avisar cuándo cambiar de papel.",
+      "Pide cámara encendida durante la práctica; quien no pueda, participa con audio y lo dice al inicio.",
+      "Comparte solo la ventana del campus y activa «compartir sonido» cuando uses el Modo escenario.",
+      "Graba la sesión solo con el permiso de todas las personas y avisa dónde quedará la grabación."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Logística en presencial",
+   "blocks": [
+    {
+     "type": "ul",
+     "items": [
+      "Acomoda las sillas en semicírculo y deja un espacio libre al frente que sirva de escenario.",
+      "Marca en el piso el punto de entrada y el punto donde la persona se detiene a hablar.",
+      "Ten a la vista un reloj o el cronómetro proyectado, agua y un micrófono si el espacio lo requiere.",
+      "Para los tríos, separa los grupos en distintas zonas del salón para que no se oigan entre sí."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Si alguien llega sin preparar la tarea",
+   "blocks": [
+    {
+     "type": "ul",
+     "items": [
+      "No lo excluyas: dale el papel de **observador** en la primera ronda, con la rúbrica en la mano.",
+      "En la segunda ronda, que intente la práctica con material de la ruleta o del gimnasio.",
+      "Al cierre, recuérdale con discreción que la entrega es requisito para el diploma."
+     ]
+    }
+   ]
+  },
+  {
    "title": "Antes de cada sesión",
    "blocks": [
     {
@@ -128,6 +191,60 @@
     {
      "type": "p",
      "text": "Referencia para calificar: **1** el criterio no aparece · **2** aparece por momentos · **3** se cumple con fallas visibles · **4** se cumple bien con un detalle por pulir · **5** se cumple con naturalidad y sería un buen ejemplo para el grupo."
+    }
+   ]
+  },
+  {
+   "title": "Cómo calificar igual que los demás instructores",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Ejemplos de lo que separa un 2 de un 4 en cada criterio:"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "**Claridad de idea.** **2:** al terminar no puedes decir la idea en una frase, o hay tres ideas compitiendo. **4:** la idea se entiende y la puedes repetir, pero aparece tarde o se dice con una frase larga.",
+      "**Estructura.** **2:** empieza sin apertura, salta entre ideas y termina con «y bueno, eso es todo». **4:** apertura, desarrollo y cierre se reconocen; falta una transición o el cierre no retoma la idea.",
+      "**Escucha y pertinencia.** **2:** responde algo distinto a lo que se preguntó o habla igual a cualquier audiencia. **4:** responde la pregunta exacta y se adapta, con un desvío breve.",
+      "**Voz y pausas.** **2:** volumen bajo o ritmo acelerado que dificulta entender; más de una muletilla cada diez segundos. **4:** se escucha bien, hay pausas con intención y alguna muletilla ocasional.",
+      "**Presencia y autenticidad.** **2:** mira al piso o a sus notas la mayor parte del tiempo, o el cuerpo contradice lo que dice. **4:** mira a su audiencia y gesticula con intención; algún gesto nervioso aislado."
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Reglas para no desviarse:"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Califica lo que se ve y se oye en la toma, no el esfuerzo ni lo que sabes de la persona.",
+      "Si dudas entre dos números, elige el más bajo y explica en el informe qué falta para el siguiente.",
+      "Un 5 es poco frecuente: resérvalo para lo que mostrarías al grupo como ejemplo.",
+      "Una vez al mes, califiquen entre instructores la misma toma y comparen. Si difieren por más de un punto en un criterio, acuerden el criterio."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Plantilla del informe de evaluación",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Cada entrega se acompaña de un informe breve. Úsalo con esta estructura y escribe en segunda persona, con calidez y precisión:"
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Lo que hiciste bien:** una fortaleza concreta, con el momento en que ocurrió. *«En el segundo 15, tu pausa antes de la cifra le dio peso.»*",
+      "**Tu prioridad para la siguiente clase:** una sola mejora, observable. *«Di tu idea principal en la primera frase.»*",
+      "**Un ejercicio para la semana:** qué hacer, cuántas veces y cómo medirlo. *«Graba tres respuestas de la ruleta empezando por tu postura; cuenta en qué segundo la dices.»*",
+      "**Tu avance:** compara con la entrega anterior o con el diagnóstico cuando haya una mejora visible."
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Extensión ideal: de 80 a 150 palabras. Evita adjetivos sin evidencia («muy bien», «excelente») y nunca compares con otras personas del grupo."
     }
    ]
   },
@@ -193,6 +310,21 @@
      ]
     },
     {
+     "title": "Contenido clave que debes dominar",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**Vender bien es ayudar a otra persona a tomar una buena decisión;** a veces la buena decisión es comprar y a veces no.",
+        "**Presión frente a confianza:** urgencia inventada, descuentos «solo por hoy» que se repiten y promesas imposibles, frente a información honesta, libertad de decidir y seguimiento.",
+        "**La prueba de la luz:** ¿te sentirías en paz si tu cliente supiera exactamente lo que hiciste y por qué?",
+        "**Producto o evento del curso** y una meta comercial realista para trabajar todas las clases.",
+        "**Los criterios del curso:** enfoque en el cliente, propuesta de valor clara, evidencia honesta, escucha y preguntas, manejo de objeciones, cierre con siguiente paso e integridad."
+       ]
+      }
+     ]
+    },
+    {
      "title": "Para abrir",
      "blocks": [
       {
@@ -217,6 +349,15 @@
      ]
     },
     {
+     "title": "Si el grupo es grande",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Con más de 8 personas, los diagnósticos se hacen en tríos (una presenta su oferta, una hace de cliente y una observa con la rúbrica); en plenaria presentan tres voluntarios."
+      }
+     ]
+    },
+    {
      "title": "Qué proyectar",
      "blocks": [
       {
@@ -224,6 +365,18 @@
        "items": [
         "La prueba de la luz.",
         "La rúbrica con los criterios del curso."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Materiales listos",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**Oferta modelo de dos minutos** (prepara la tuya): situación del cliente · problema · propuesta en una frase · una prueba · siguiente paso con libertad de decidir.",
+        "**Meta realista frente a irreal:** «Vender 100 cursos este mes» → «Tener 20 conversaciones con posibles clientes este mes»."
        ]
       }
      ]
@@ -348,6 +501,21 @@
      ]
     },
     {
+     "title": "Contenido clave que debes dominar",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**Quien vende de forma sostenida** tiene una forma sana de interpretar el rechazo y hábitos pequeños que repite aunque no tenga ganas.",
+        "**El rechazo es parte del trabajo.**",
+        "**Tres preguntas para interpretar un «no»:** ¿es permanente o temporal? ¿Es sobre mí o sobre la situación? ¿Qué puedo aprender?",
+        "**Metas de actividad, no solo de resultado:** conversaciones, seguimientos e invitaciones que dependen de uno.",
+        "**Autoeficacia:** la confianza crece con pequeñas acciones cumplidas."
+       ]
+      }
+     ]
+    },
+    {
      "title": "Para abrir",
      "blocks": [
       {
@@ -372,6 +540,15 @@
      ]
     },
     {
+     "title": "Si el grupo es grande",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "La ronda de rechazos funciona en tríos con cualquier tamaño (una ofrece, una dice que no y una observa); en plenaria, el compromiso semanal se dice en una ronda rápida de una frase por persona."
+      }
+     ]
+    },
+    {
      "title": "Qué proyectar",
      "blocks": [
       {
@@ -379,6 +556,18 @@
        "items": [
         "Ejemplos de metas de resultado frente a metas de actividad.",
         "La bitácora del Anexo C."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Materiales listos",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**«No» realistas:** «No me interesa» · «Ahorita no tengo dinero» · «Ya tengo a alguien» · «Mándame información» · «Déjame pensarlo».",
+        "**Respuesta tranquila modelo:** «Gracias por decírmelo. ¿Puedo preguntarte qué no encajó? Si cambia algo, aquí estoy.»"
        ]
       }
      ]
@@ -500,6 +689,20 @@
      ]
     },
     {
+     "title": "Contenido clave que debes dominar",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**El error más común es hablar demasiado pronto** de lo que se ofrece.",
+        "**Cuatro tipos de preguntas:** situación (con moderación), problema, impacto (qué significa y cuánto cuesta) y resultado deseado (que el cliente diga qué quiere lograr).",
+        "**Escuchar y resumir:** parafrasear entre pregunta y pregunta; al final, resumir lo entendido.",
+        "**Cliente ideal:** para quién es lo que ofrezco y para quién no."
+       ]
+      }
+     ]
+    },
+    {
      "title": "Para abrir",
      "blocks": [
       {
@@ -523,6 +726,15 @@
      ]
     },
     {
+     "title": "Si el grupo es grande",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Las parejas funcionan con cualquier tamaño; la retroalimentación en plenaria se limita a tres parejas y a los patrones de preguntas que abrieron o cerraron la conversación."
+      }
+     ]
+    },
+    {
      "title": "Qué proyectar",
      "blocks": [
       {
@@ -530,6 +742,18 @@
        "items": [
         "Los cuatro tipos de preguntas con ejemplos.",
         "Nada durante la práctica."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Materiales listos",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**Casos de cliente para las parejas:** dueña de una cafetería que quiere más clientes entre semana · gerente de recursos humanos con alta rotación · emprendedor que no sabe cómo presentar su proyecto · persona que quiere bajar de peso y ya intentó tres dietas. Cada caso con una necesidad, una objeción oculta y un presupuesto.",
+        "**Preguntas de ejemplo:** «¿Cómo lo resuelven hoy?» · «¿Qué es lo que más les cuesta?» · «¿Qué pasa cuando eso ocurre?» · «¿Cómo se vería resuelto?»."
        ]
       }
      ]
@@ -651,6 +875,20 @@
      ]
     },
     {
+     "title": "Contenido clave que debes dominar",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**La pregunta que todo cliente se hace:** «¿y esto qué tiene que ver conmigo?».",
+        "**Tres niveles:** característica (lo que tiene), beneficio (lo que le da) y trabajo por resolver (el avance que busca en su vida o su trabajo).",
+        "**Propuesta de valor en una frase:** para quién es, qué resultado ofrece y cómo.",
+        "**Pruebas honestas:** resultados medidos, casos autorizados, demostraciones y garantías reales; el resultado típico, no solo el mejor."
+       ]
+      }
+     ]
+    },
+    {
      "title": "Para abrir",
      "blocks": [
       {
@@ -675,6 +913,15 @@
      ]
     },
     {
+     "title": "Si el grupo es grande",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "El evento simulado funciona con cualquier tamaño (en Zoom, salas de dos que rotan cada dos minutos); la votación y el ajuste se hacen en plenaria con cinco voluntarios."
+      }
+     ]
+    },
+    {
      "title": "Qué proyectar",
      "blocks": [
       {
@@ -682,6 +929,18 @@
        "items": [
         "La fórmula de la propuesta de valor.",
         "Ejemplos de pruebas honestas."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Materiales listos",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**Ejemplo de los tres niveles:** «El taller dura ocho horas e incluye un manual» (característica) → «Sales con un discurso listo» (beneficio) → «Dejar de sentir pánico antes de presentar ante tu jefe» (trabajo por resolver).",
+        "**Juego de calentamiento:** «Característica a beneficio» del gimnasio (Anexo B)."
        ]
       }
      ]
@@ -803,6 +1062,20 @@
      ]
     },
     {
+     "title": "Contenido clave que debes dominar",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**Los principios de la influencia no son el problema;** lo es usarlos con información falsa.",
+        "**Seis principios con su versión honesta y tramposa:** reciprocidad (dar valor real frente a un regalo para generar culpa), escasez (cupo real frente a «últimos lugares» eternos), autoridad, prueba social, simpatía y compromiso.",
+        "**La prueba de la luz** decide si un mensaje es honesto.",
+        "**Recordar la libertad de decidir** («tú decides») aumenta la confianza y no reduce las ventas."
+       ]
+      }
+     ]
+    },
+    {
      "title": "Para abrir",
      "blocks": [
       {
@@ -827,6 +1100,15 @@
      ]
     },
     {
+     "title": "Si el grupo es grande",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "El detector de trampas se hace en plenaria; el antes y después, en tríos con más de 8 personas; las presentaciones con ética, tres voluntarios en plenaria."
+      }
+     ]
+    },
+    {
      "title": "Qué proyectar",
      "blocks": [
       {
@@ -834,6 +1116,17 @@
        "items": [
         "Los anuncios reales.",
         "La prueba de la luz."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Materiales listos",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**Cómo elegir los anuncios:** uno con cuenta regresiva, uno con precio «tachado», uno con testimonios excepcionales y uno honesto con fecha y cupo reales. Búscalos la semana de la sesión."
        ]
       }
      ]
@@ -957,6 +1250,19 @@
      ]
     },
     {
+     "title": "Contenido clave que debes dominar",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**Estructura del reto (cuatro minutos):** conexión y situación del cliente (40 s), problema e impacto (40 s), propuesta de valor (40 s), prueba (40 s), objeción anticipada (30 s) y cierre con siguiente paso y libertad de decidir (30 s).",
+        "**La objeción que más preocupa** se nombra antes de que el cliente la diga.",
+        "**Evaluación con los siete criterios del curso** y comparación con el diagnóstico."
+       ]
+      }
+     ]
+    },
+    {
      "title": "Para abrir",
      "blocks": [
       {
@@ -980,6 +1286,15 @@
      ]
     },
     {
+     "title": "Si el grupo es grande",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Con más de 8 personas, divide en dos salas con una persona de apoyo que conozca la rúbrica, o programa dos sesiones. No recortes los cuatro minutos."
+      }
+     ]
+    },
+    {
      "title": "Qué proyectar",
      "blocks": [
       {
@@ -987,6 +1302,17 @@
        "items": [
         "El cronómetro.",
         "La rúbrica con los criterios del curso."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Materiales listos",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**Objeciones para el grupo como clientes:** «Está caro» · «Lo tengo que consultar» · «No sé si funcione para mi caso» · «Ya lo intenté y no funcionó»."
        ]
       }
      ]
@@ -1104,6 +1430,20 @@
      ]
     },
     {
+     "title": "Contenido clave que debes dominar",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**Las objeciones son información:** «está caro» puede significar que no ve el valor, que no tiene el presupuesto ahora, que compara con otra opción o que necesita justificarlo ante alguien.",
+        "**Cuatro pasos:** escucha sin interrumpir ni defenderte, reconoce y pregunta, responde a la preocupación real con información honesta y verifica.",
+        "**Cierre sin presión:** una pregunta que propone un siguiente paso concreto y respeta la libertad de decidir.",
+        "**Seguimiento:** acordar cuándo y cómo se retoma la conversación."
+       ]
+      }
+     ]
+    },
+    {
      "title": "Para abrir",
      "blocks": [
       {
@@ -1127,6 +1467,15 @@
      ]
     },
     {
+     "title": "Si el grupo es grande",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "La ruleta de objeciones se hace en tríos con la ruleta compartida; tú rotas y haces las pausas de repetición en cada sala. El cierre en vivo, en plenaria con cinco voluntarios."
+      }
+     ]
+    },
+    {
      "title": "Qué proyectar",
      "blocks": [
       {
@@ -1134,6 +1483,18 @@
        "items": [
         "La ruleta del Anexo A en el nivel de objeciones.",
         "Los cuatro pasos."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Materiales listos",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**Ruleta del Anexo A, nivel 2 (objeciones).**",
+        "**Preguntas de cierre que respetan la libertad:** «¿Te gustaría empezar?» · «¿Qué te haría falta para decidir?» · «¿Agendamos una sesión de prueba el jueves?»."
        ]
       }
      ]
@@ -1255,6 +1616,21 @@
      ]
     },
     {
+     "title": "Contenido clave que debes dominar",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**La confianza se construye antes del primer contacto:** redes, videos y lo que otros dicen.",
+        "**Las personas correctas** valen más que muchos seguidores.",
+        "**Marca personal en tres elementos:** para quién eres, qué problema resuelves y qué te distingue.",
+        "**Contenido útil antes que promocional;** cuatro tipos: enseña, responde, muestra e invita.",
+        "**Video corto:** el mensaje en los primeros segundos, una idea y una invitación."
+       ]
+      }
+     ]
+    },
+    {
      "title": "Para abrir",
      "blocks": [
       {
@@ -1279,6 +1655,15 @@
      ]
     },
     {
+     "title": "Si el grupo es grande",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "La revisión de perfiles se hace en salas con más de 8 personas; el festival de videos se limita a seis videos en plenaria y el resto se comenta por escrito en el campus."
+      }
+     ]
+    },
+    {
      "title": "Qué proyectar",
      "blocks": [
       {
@@ -1286,6 +1671,18 @@
        "items": [
         "Los perfiles y videos de cada participante, por turno.",
         "Los cuatro tipos de contenido: enseña, responde, muestra e invita."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Materiales listos",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**Prueba de los diez segundos para perfiles:** «¿Para quién es esta persona y qué resuelve?».",
+        "**Ganchos de ejemplo:** «Tres errores que cometes al…» · «Esto le pasó a una clienta la semana pasada…» · «Si te pasa esto, no estás solo…»."
        ]
       }
      ]
@@ -1407,6 +1804,21 @@
      ]
     },
     {
+     "title": "Contenido clave que debes dominar",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**Llenar un evento depende de cuidar cada paso del recorrido:** descubrir, registrarse, confirmar y llegar.",
+        "**Entre el registro y el evento se pierde la mayor parte de la asistencia.**",
+        "**Invitación personal:** nombre, por qué pensaste en esa persona, qué se llevará y una pregunta fácil.",
+        "**Recordatorios** con fecha, hora, lugar y algo que preparar.",
+        "**Transparencia:** si habrá una oferta en el evento, se dice desde la invitación."
+       ]
+      }
+     ]
+    },
+    {
      "title": "Para abrir",
      "blocks": [
       {
@@ -1431,6 +1843,15 @@
      ]
     },
     {
+     "title": "Si el grupo es grande",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "La revisión de recorridos se hace en tríos con más de 8 personas; las invitaciones y los anuncios de 60 segundos, en plenaria con cinco voluntarios cada uno."
+      }
+     ]
+    },
+    {
      "title": "Qué proyectar",
      "blocks": [
       {
@@ -1438,6 +1859,18 @@
        "items": [
         "El recorrido del asistente.",
         "El juego «Invitación relámpago» del gimnasio como calentamiento."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Materiales listos",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**Invitación personal modelo:** «Hola, Ana. Pensé en ti porque me contaste que quieres presentar mejor en tu trabajo. El jueves doy un taller gratuito de una hora sobre cómo abrir una presentación. Te vas con tu apertura lista. ¿Te guardo un lugar?»",
+        "**Juego de calentamiento:** «Invitación relámpago» del gimnasio (Anexo B)."
        ]
       }
      ]
@@ -1559,6 +1992,20 @@
      ]
     },
     {
+     "title": "Contenido clave que debes dominar",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**Lo que se recuerda de una experiencia:** sus momentos más intensos y cómo terminó (pico y final).",
+        "**Diseño con intención:** apertura que conecte (no con el currículum), un momento cumbre y un cierre memorable.",
+        "**Aprendizaje que se queda:** práctica activa y práctica de recuerdo, no solo escuchar.",
+        "**Las recomendaciones de clientes satisfechos** son la forma más honesta de vender el siguiente evento."
+       ]
+      }
+     ]
+    },
+    {
      "title": "Para abrir",
      "blocks": [
       {
@@ -1582,6 +2029,15 @@
      ]
     },
     {
+     "title": "Si el grupo es grande",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Con más de 6 personas, los microtalleres se hacen en salas de tres o cuatro (cinco minutos cada uno); en plenaria, cada sala comparte el momento que más recuerda."
+      }
+     ]
+    },
+    {
      "title": "Qué proyectar",
      "blocks": [
       {
@@ -1589,6 +2045,17 @@
        "items": [
         "El esquema del pico y el final.",
         "El cronómetro."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Materiales listos",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**Prácticas activas de un minuto para sugerir:** escribir una idea y compartirla con la pareja · resolver un caso breve · responder una pregunta sin ver las notas · hacer el ejercicio en vivo."
        ]
       }
      ]
@@ -1710,6 +2177,20 @@
      ]
     },
     {
+     "title": "Contenido clave que debes dominar",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**Vender desde el escenario:** enseñar de verdad, presentar la oferta con claridad y dejar decidir.",
+        "**Estructura:** conectar (10 %), enseñar de verdad (60 %), mostrar el siguiente nivel (10 %), presentar la oferta (15 %) y responder dudas y cerrar (5 %).",
+        "**Oferta transparente:** qué es, qué incluye, para quién es y para quién no, precio real y condiciones, garantía y cómo inscribirse.",
+        "**Señales de alerta:** precios de referencia inflados, cuentas regresivas falsas, «ahora o nunca», testimonios excepcionales como típicos y promesas de resultados o ingresos."
+       ]
+      }
+     ]
+    },
+    {
      "title": "Para abrir",
      "blocks": [
       {
@@ -1734,6 +2215,15 @@
      ]
     },
     {
+     "title": "Si el grupo es grande",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Las ofertas en vivo se hacen en tríos con más de 8 personas; el detector de señales de alerta y el ajuste, en plenaria."
+      }
+     ]
+    },
+    {
      "title": "Qué proyectar",
      "blocks": [
       {
@@ -1741,6 +2231,17 @@
        "items": [
         "Los fragmentos de ofertas.",
         "La estructura de la oferta transparente y las señales de alerta."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Materiales listos",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**Cómo elegir los fragmentos:** busca transmisiones o anuncios de cursos con cuenta regresiva, precio tachado y testimonios extraordinarios, y uno honesto para contrastar. Usa solo fragmentos breves y sin exponer a personas concretas."
        ]
       }
      ]
@@ -1864,6 +2365,20 @@
      ]
     },
     {
+     "title": "Contenido clave que debes dominar",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**El proyecto final integra el curso:** conexión con la situación del cliente, problema e impacto, propuesta de valor, prueba honesta, objeción anticipada y oferta con cierre.",
+        "**Cinco minutos más ronda de objeciones** con el grupo como clientes.",
+        "**Comparación con el diagnóstico** con la rúbrica completa.",
+        "**Plan comercial de 90 días** con metas semanales de actividad, contenido, un evento al mes y revisión semanal."
+       ]
+      }
+     ]
+    },
+    {
      "title": "Para abrir",
      "blocks": [
       {
@@ -1888,6 +2403,15 @@
      ]
     },
     {
+     "title": "Si el grupo es grande",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Con más de 8 personas, divide en dos salas con una persona de apoyo que conozca la rúbrica, o programa dos sesiones. Las objeciones pueden reducirse a dos minutos; la presentación no se recorta."
+      }
+     ]
+    },
+    {
      "title": "Qué proyectar",
      "blocks": [
       {
@@ -1896,6 +2420,17 @@
         "El cronómetro.",
         "La rúbrica.",
         "Al cierre, los requisitos del diploma."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Materiales listos",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**Plan de 90 días de ejemplo:** diez conversaciones por semana · dos contenidos útiles por semana · un taller gratuito al mes · revisión cada domingo en la bitácora."
        ]
       }
      ]

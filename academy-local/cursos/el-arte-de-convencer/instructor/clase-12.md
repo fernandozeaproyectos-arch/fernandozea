@@ -2,18 +2,28 @@
 
 - Ten el diagnóstico de 90 segundos de cada participante.
 - Confirma asistencia de ambas modalidades y el orden.
-- Prepara la rúbrica de persuasión y la información del diploma.
+- Prepara una forma de elegir el registro al azar (dado, papelitos o sorteo en pantalla) y la rúbrica de persuasión.
+
+## Contenido clave que debes dominar
+
+- **Un tema en tres registros:** **inspirar** (valores, historia, emoción honesta y llamada al compromiso), **enseñar** (conclusión primero, tres ideas, pocos datos con fuente, ejemplos y preguntas) y **proponer** (problema con evidencia y costo de no actuar, propuesta de valor en una frase, evidencia más fuerte, objeción respondida y petición concreta).
+- **El registro se elige al azar** para comprobar que la persona domina los tres, no solo su favorito.
+- **La evaluación** se compara con la autoevaluación y con el diagnóstico inicial.
 
 ## Para abrir
 
-«Hoy presentan un mismo tema de tres maneras: para inspirar, para enseñar y para proponer.»
+«Hoy comprobamos que pueden elegir cómo convencer según lo que quieren lograr.»
 
 ## Minuto a minuto
 
 - **0 a 5 ·** Bienvenida y orden.
-- **5 a 45 ·** Cada persona presenta en vivo uno de sus tres registros (los tres están grabados) y responde una pregunta.
-- **45 a 55 ·** Evaluación con la rúbrica y comparación con el diagnóstico.
-- **55 a 60 ·** Planes de práctica, diploma y Entrenamiento Continuo.
+- **5 a 45 ·** Cada persona presenta en vivo uno de sus tres registros, elegido al azar por ti. Evalúas con la rúbrica y comparas con su autoevaluación.
+- **45 a 55 ·** Cada participante comparte un cambio concreto respecto a su diagnóstico y su plan de 90 días.
+- **55 a 60 ·** Cierre, requisitos del diploma y Entrenamiento Continuo como opción.
+
+## Si el grupo es grande
+
+Con más de 10 personas, divide en dos salas con una persona de apoyo que evalúe con la rúbrica, o programa dos sesiones. Cada presentación dura de 2 a 3 minutos y no se recorta.
 
 ## Qué proyectar
 
@@ -21,9 +31,13 @@
 - La rúbrica de persuasión.
 - Al cierre, los requisitos del diploma.
 
+## Materiales listos
+
+- **Sorteo:** 1 o 2 = inspirar, 3 o 4 = enseñar, 5 o 6 = proponer, con un dado o un sorteo en pantalla.
+
 ## Preguntas para el grupo
 
-- ¿Qué cambió entre inspirar, enseñar y proponer?
+- ¿Qué cambió entre inspirar, enseñar y proponer en el mismo tema?
 - ¿Qué avance ven desde su diagnóstico?
 - ¿A quién van a convencer este mes y de qué?
 

@@ -4,6 +4,13 @@
 - Confirma asistencia de ambas modalidades y el orden de presentación.
 - Prepara la rúbrica común para la evaluación final y la información del diploma.
 
+## Contenido clave que debes dominar
+
+- **El proyecto final integra el curso:** apertura, mensaje central, tres ideas, historia y dato con fuente, objeción respondida, cierre con llamada a la acción, voz y cuerpo trabajados y presentación sin leer.
+- **Tres minutos de preguntas** con el método de cuatro pasos.
+- **Medir el progreso** comparando con el diagnóstico en los mismos indicadores.
+- **Plan de práctica de doce meses** con intenciones de implementación («si es ___, entonces ___»).
+
 ## Para abrir
 
 «Hoy presentan lo mejor de lo que construyeron. Lo vamos a comparar con su primer día.»
@@ -16,10 +23,18 @@
 - **52 a 57 ·** Compromiso público: cada persona lee su intención de implementación.
 - **57 a 60 ·** Cierre del curso, diploma y Entrenamiento Continuo.
 
+## Si el grupo es grande
+
+Con más de 8 personas, divide en dos salas con una persona de apoyo que conozca la rúbrica, o programa dos sesiones. Las preguntas pueden reducirse a dos minutos; el discurso no se recorta.
+
 ## Qué proyectar
 
 - El cronómetro durante los proyectos.
 - Al cierre, los requisitos del diploma y el Club de Oratoria.
+
+## Materiales listos
+
+- **Intención de implementación de ejemplo:** «Si es lunes a las 8:00, entonces grabo una respuesta de la ruleta antes de abrir el correo.»
 
 ## Preguntas para el grupo
 

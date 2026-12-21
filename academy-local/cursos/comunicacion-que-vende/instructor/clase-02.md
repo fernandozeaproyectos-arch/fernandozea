@@ -3,6 +3,14 @@
 - Prepara «no» realistas para cada tipo de producto del grupo.
 - Revisa los hábitos comerciales entregados.
 
+## Contenido clave que debes dominar
+
+- **Quien vende de forma sostenida** tiene una forma sana de interpretar el rechazo y hábitos pequeños que repite aunque no tenga ganas.
+- **El rechazo es parte del trabajo.**
+- **Tres preguntas para interpretar un «no»:** ¿es permanente o temporal? ¿Es sobre mí o sobre la situación? ¿Qué puedo aprender?
+- **Metas de actividad, no solo de resultado:** conversaciones, seguimientos e invitaciones que dependen de uno.
+- **Autoeficacia:** la confianza crece con pequeñas acciones cumplidas.
+
 ## Para abrir
 
 «Quien vende escucha muchos no. La diferencia está en qué hace con cada uno.»
@@ -15,10 +23,19 @@
 - **45 a 55 ·** Compromiso semanal en voz alta.
 - **55 a 60 ·** Tarea.
 
+## Si el grupo es grande
+
+La ronda de rechazos funciona en tríos con cualquier tamaño (una ofrece, una dice que no y una observa); en plenaria, el compromiso semanal se dice en una ronda rápida de una frase por persona.
+
 ## Qué proyectar
 
 - Ejemplos de metas de resultado frente a metas de actividad.
 - La bitácora del Anexo C.
+
+## Materiales listos
+
+- **«No» realistas:** «No me interesa» · «Ahorita no tengo dinero» · «Ya tengo a alguien» · «Mándame información» · «Déjame pensarlo».
+- **Respuesta tranquila modelo:** «Gracias por decírmelo. ¿Puedo preguntarte qué no encajó? Si cambia algo, aquí estoy.»
 
 ## Preguntas para el grupo
 

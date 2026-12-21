@@ -3,6 +3,13 @@
 - Pide que cada persona prepare una mala noticia o un cambio real (con nombres y datos cambiados).
 - Prepara la hoja de observación de los seis pasos.
 
+## Contenido clave que debes dominar
+
+- **Seis pasos para una mala noticia:** preparar el momento, preguntar qué sabe la otra persona, anunciar que viene algo difícil, decirla con claridad en una o dos frases, atender la reacción y acordar lo que sigue.
+- **Todo cambio responde cuatro preguntas:** por qué, qué cambia, qué no cambia y qué sigue; se repite por más de un medio.
+- **Retroalimentación sobre conductas, no sobre personas:** situación, conducta, impacto y siguiente paso.
+- **Sin rodeos ni promesas** que no dependen de uno.
+
 ## Para abrir
 
 «Las malas noticias no se suavizan con rodeos: se cuidan con claridad, respeto y un plan.»
@@ -14,10 +21,19 @@
 - **35 a 52 ·** Anuncio de cambio: tres participantes anuncian un cambio al grupo y reciben preguntas como su equipo.
 - **52 a 60 ·** Retroalimentación y tarea.
 
+## Si el grupo es grande
+
+Las parejas con observador funcionan con cualquier tamaño; el anuncio de cambio se hace en plenaria con tres voluntarios.
+
 ## Qué proyectar
 
 - Los seis pasos.
 - Nada durante los ejercicios en parejas.
+
+## Materiales listos
+
+- **Malas noticias para practicar** por si alguien no trae: el proyecto se cancela · no habrá aumento este año · se retrasa una entrega importante · el puesto que esperaba no será para esa persona.
+- **Reacciones para quien responde:** enojo («¿Y me lo dices hasta ahora?») · silencio · negociación («¿Y si…?») · culpa a otros.
 
 ## Preguntas para el grupo
 

@@ -3,6 +3,14 @@
 - En presencial, prepara el espacio para desplazarse; en Zoom, pide cámara a la altura de los ojos.
 - Ten la Ficha 7 del Anexo H (lenguaje corporal) como referencia.
 
+## Contenido clave que debes dominar
+
+- **Congruencia, no poses:** que el cuerpo no contradiga lo que se dice.
+- **Mirada: una idea, una persona,** recorriendo zonas; en videollamada, mirar al lente con la ventana de las personas justo debajo de la cámara.
+- **Base estable:** pies a la anchura de los hombros; gestos que acompañan y posición neutra cuando no se usan las manos.
+- **Desplazamientos con intención:** caminar en las transiciones, detenerse en las ideas.
+- **Apóyate en las Fichas 7 y 8 del Anexo H** (lenguaje corporal y el cuerpo según la situación).
+
 ## Para abrir
 
 «El cuerpo habla antes que la boca. Hoy hacemos que diga lo mismo.»
@@ -15,10 +23,19 @@
 - **45 a 55 ·** Ajuste en vivo: un cambio de posición, mirada o gesto y se repite el fragmento.
 - **55 a 60 ·** Retroalimentación y tarea.
 
+## Si el grupo es grande
+
+Las presentaciones con observación silenciosa pasan a tríos con más de 8 personas; el ajuste en vivo lo haces en plenaria con tres voluntarios.
+
 ## Qué proyectar
 
 - La Ficha 7 del Anexo H.
 - El juego «Gesto con intención» del gimnasio como calentamiento.
+
+## Materiales listos
+
+- **Calentamiento corporal:** rodar hombros · estirar brazos · plantar los pies y balancearse hasta encontrar el centro · tres respiraciones con los hombros quietos.
+- **Juego de calentamiento:** «Gesto con intención» del gimnasio (Anexo B).
 
 ## Preguntas para el grupo
 

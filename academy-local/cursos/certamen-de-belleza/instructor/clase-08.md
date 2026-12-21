@@ -3,6 +3,14 @@
 - Selecciona fragmentos de video sin sonido (pueden ser entregas, con permiso) para la lectura corporal.
 - Si es presencial, prepara una silla y una mesa para practicar la presentación sentada.
 
+## Contenido clave que debes dominar
+
+- **Congruencia, no poses:** que el cuerpo no contradiga lo que se dice.
+- **Mirada:** una idea, una persona; incluir a todo el panel. En escenario, zonas izquierda, centro y derecha.
+- **Manos con propósito:** señalan, cuentan, muestran tamaños; distrae el gesto repetido sin intención. Posición neutra a la altura de la cintura o a los lados.
+- **Sonrisa contextual:** acompaña lo que se dice; un tema serio no se responde sonriendo.
+- **De pie y sentada:** la misma presencia; sentada, espalda erguida y manos visibles.
+
 ## Para abrir
 
 «El jurado las ve antes de escucharlas. Hoy vamos a cuidar que el cuerpo diga lo mismo que las palabras.»
@@ -15,11 +23,20 @@
 - **40 a 52 ·** Entrada, presentación y salida completas, de pie y sentada.
 - **52 a 60 ·** Retroalimentación: un gesto que ayuda y uno que conviene sustituir.
 
+## Si el grupo es grande
+
+El panel de jurado se arma en salas de cuatro (tres de jurado y una que responde) con más de 8 participantes; la entrada, presentación y salida completas se hacen en plenaria, en orden.
+
 ## Qué proyectar
 
 - Los fragmentos sin sonido.
 - La Ficha 7 del Anexo H (lenguaje corporal con intención) como referencia.
 - El juego «Gesto con intención» del gimnasio si sobra tiempo.
+
+## Materiales listos
+
+- **Fragmentos sin sonido:** usa entregas de clases anteriores, con permiso, o grábate a ti con un gesto que distraiga y otro que ayude.
+- **Lista de gestos que distraen:** tocar el cabello · acomodar la ropa · frotar las manos · balancearse · mirar al techo al pensar.
 
 ## Preguntas para el grupo
 

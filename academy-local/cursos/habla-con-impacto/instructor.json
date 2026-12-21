@@ -82,6 +82,69 @@
    ]
   },
   {
+   "title": "Según el tamaño del grupo",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Los minuto a minuto están calculados para grupos de **6 a 8 personas**. Ajusta así:"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "**Hasta 5 personas:** cada participante pasa dos veces; la segunda, aplicando la retroalimentación.",
+      "**De 6 a 8:** sigue el minuto a minuto tal como está.",
+      "**De 9 a 12:** las rondas individuales frente al grupo pasan a **tríos o parejas en salas** con el mismo tiempo por persona; en plenaria solo presentan tres o cuatro voluntarios. Tú rotas entre las salas.",
+      "**Más de 12:** divide en dos grupos con una persona de apoyo que conozca la rúbrica, o programa dos sesiones.",
+      "**Regla para recortar:** nunca recortes la práctica ni el cierre con tarea. Recorta primero las dudas (contesta las pendientes por escrito en el campus) y después la plenaria.",
+      "**Tiempo por persona:** suma lo que dura su intervención más un minuto de retroalimentación. Si el total supera el bloque de práctica, divide en salas."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Logística en Zoom",
+   "blocks": [
+    {
+     "type": "ul",
+     "items": [
+      "Activa las **salas para grupos pequeños** y asigna las salas antes de la sesión para no perder tiempo.",
+      "Antes de abrir las salas, escribe en el chat los papeles y los tiempos de la práctica: quién habla, quién responde, quién observa y cuántos minutos tiene cada ronda.",
+      "Usa el **mensaje a todas las salas** para avisar cuándo cambiar de papel.",
+      "Pide cámara encendida durante la práctica; quien no pueda, participa con audio y lo dice al inicio.",
+      "Comparte solo la ventana del campus y activa «compartir sonido» cuando uses el Modo escenario.",
+      "Graba la sesión solo con el permiso de todas las personas y avisa dónde quedará la grabación."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Logística en presencial",
+   "blocks": [
+    {
+     "type": "ul",
+     "items": [
+      "Acomoda las sillas en semicírculo y deja un espacio libre al frente que sirva de escenario.",
+      "Marca en el piso el punto de entrada y el punto donde la persona se detiene a hablar.",
+      "Ten a la vista un reloj o el cronómetro proyectado, agua y un micrófono si el espacio lo requiere.",
+      "Para los tríos, separa los grupos en distintas zonas del salón para que no se oigan entre sí."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Si alguien llega sin preparar la tarea",
+   "blocks": [
+    {
+     "type": "ul",
+     "items": [
+      "No lo excluyas: dale el papel de **observador** en la primera ronda, con la rúbrica en la mano.",
+      "En la segunda ronda, que intente la práctica con material de la ruleta o del gimnasio.",
+      "Al cierre, recuérdale con discreción que la entrega es requisito para el diploma."
+     ]
+    }
+   ]
+  },
+  {
    "title": "Antes de cada sesión",
    "blocks": [
     {
@@ -132,6 +195,60 @@
     {
      "type": "p",
      "text": "Referencia para calificar: **1** el criterio no aparece · **2** aparece por momentos · **3** se cumple con fallas visibles · **4** se cumple bien con un detalle por pulir · **5** se cumple con naturalidad y sería un buen ejemplo para el grupo."
+    }
+   ]
+  },
+  {
+   "title": "Cómo calificar igual que los demás instructores",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Ejemplos de lo que separa un 2 de un 4 en cada criterio:"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "**Claridad de idea.** **2:** al terminar no puedes decir la idea en una frase, o hay tres ideas compitiendo. **4:** la idea se entiende y la puedes repetir, pero aparece tarde o se dice con una frase larga.",
+      "**Estructura.** **2:** empieza sin apertura, salta entre ideas y termina con «y bueno, eso es todo». **4:** apertura, desarrollo y cierre se reconocen; falta una transición o el cierre no retoma la idea.",
+      "**Escucha y pertinencia.** **2:** responde algo distinto a lo que se preguntó o habla igual a cualquier audiencia. **4:** responde la pregunta exacta y se adapta, con un desvío breve.",
+      "**Voz y pausas.** **2:** volumen bajo o ritmo acelerado que dificulta entender; más de una muletilla cada diez segundos. **4:** se escucha bien, hay pausas con intención y alguna muletilla ocasional.",
+      "**Presencia y autenticidad.** **2:** mira al piso o a sus notas la mayor parte del tiempo, o el cuerpo contradice lo que dice. **4:** mira a su audiencia y gesticula con intención; algún gesto nervioso aislado."
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Reglas para no desviarse:"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Califica lo que se ve y se oye en la toma, no el esfuerzo ni lo que sabes de la persona.",
+      "Si dudas entre dos números, elige el más bajo y explica en el informe qué falta para el siguiente.",
+      "Un 5 es poco frecuente: resérvalo para lo que mostrarías al grupo como ejemplo.",
+      "Una vez al mes, califiquen entre instructores la misma toma y comparen. Si difieren por más de un punto en un criterio, acuerden el criterio."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Plantilla del informe de evaluación",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Cada entrega se acompaña de un informe breve. Úsalo con esta estructura y escribe en segunda persona, con calidez y precisión:"
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Lo que hiciste bien:** una fortaleza concreta, con el momento en que ocurrió. *«En el segundo 15, tu pausa antes de la cifra le dio peso.»*",
+      "**Tu prioridad para la siguiente clase:** una sola mejora, observable. *«Di tu idea principal en la primera frase.»*",
+      "**Un ejercicio para la semana:** qué hacer, cuántas veces y cómo medirlo. *«Graba tres respuestas de la ruleta empezando por tu postura; cuenta en qué segundo la dices.»*",
+      "**Tu avance:** compara con la entrega anterior o con el diagnóstico cuando haya una mejora visible."
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Extensión ideal: de 80 a 150 palabras. Evita adjetivos sin evidencia («muy bien», «excelente») y nunca compares con otras personas del grupo."
     }
    ]
   },
@@ -198,6 +315,20 @@
      ]
     },
     {
+     "title": "Contenido clave que debes dominar",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**Hablar en público es un conjunto de habilidades que se entrenan,** no un don: ordenar una idea, elegir un ejemplo, sostener la mirada, hacer una pausa, responder una pregunta difícil.",
+        "**Método:** Pensar (qué quiero lograr y con quién), Cuestionar (qué sé, qué supongo, de dónde sale cada dato) y Comunicar (grabación, cronómetro y retroalimentación hasta que voz, cuerpo y mensaje digan lo mismo).",
+        "**Cómo se estudia cada clase en el campus:** aprender, entrenar, grabar la entrega y comprobar lo aprendido.",
+        "**Rúbrica común** de cinco criterios y tres metas observables que se comparan en la clase 12."
+       ]
+      }
+     ]
+    },
+    {
      "title": "Para abrir",
      "blocks": [
       {
@@ -222,6 +353,15 @@
      ]
     },
     {
+     "title": "Si el grupo es grande",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Con más de 8 personas, los diagnósticos de 60 segundos se hacen en tríos (una presenta, una hace de público y una observa con la rúbrica); en plenaria presentan tres voluntarios. Tú rotas entre las salas."
+      }
+     ]
+    },
+    {
      "title": "Qué proyectar",
      "blocks": [
       {
@@ -229,6 +369,18 @@
        "items": [
         "La diapositiva de las tres etapas del método.",
         "El cronómetro durante las presentaciones."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Materiales listos",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**Presentación modelo de 60 segundos** (prepara la tuya): quién soy en una frase · algo que solo yo puedo contar · para qué quiero hablar mejor · una frase de cierre.",
+        "**Metas vagas y afinadas:** «Perder el miedo» → «Hablar dos minutos sin leer» · «Hablar mejor» → «Menos de cinco muletillas por minuto»."
        ]
       }
      ]
@@ -353,6 +505,20 @@
      ]
     },
     {
+     "title": "Contenido clave que debes dominar",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**Los nervios son energía sin dirección:** el problema no es la activación, sino lo que nos decimos sobre ella.",
+        "**Tres momentos:** antes (preparación, primera frase ensayada, rutina corporal), durante (respiración lenta, mirada amable, permiso para pausar) y después (revisar qué funcionó).",
+        "**Exposición gradual:** la confianza se construye con cargas que aumentan poco a poco; escalera de cinco situaciones reales.",
+        "**Ficha de audiencia:** quién escucha, qué sabe, qué necesita y qué espera. El foco pasa de uno a la audiencia."
+       ]
+      }
+     ]
+    },
+    {
      "title": "Para abrir",
      "blocks": [
       {
@@ -377,6 +543,15 @@
      ]
     },
     {
+     "title": "Si el grupo es grande",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Las rondas de 30, 60 y 90 segundos pasan a tríos con más de 8 personas; el cambio de audiencia se hace en plenaria con cuatro voluntarios."
+      }
+     ]
+    },
+    {
      "title": "Qué proyectar",
      "blocks": [
       {
@@ -384,6 +559,19 @@
        "items": [
         "La rutina de respiración.",
         "La ficha de audiencia."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Materiales listos",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**Rutina de respiración:** inhalar en 4, sostener en 2, exhalar en 6, tres veces.",
+        "**Temas para las rondas, de menos a más personal:** mi ciudad · mi trabajo o mis estudios · algo que aprendí este año · una decisión difícil que tomé.",
+        "**Audiencias para el cambio:** la dirección de una empresa · estudiantes de secundaria · clientes que dudan · vecinos de tu colonia."
        ]
       }
      ]
@@ -508,6 +696,21 @@
      ]
     },
     {
+     "title": "Contenido clave que debes dominar",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**Tema no es mensaje:** el mensaje dice qué quieres que la audiencia piense, sienta o haga.",
+        "**Fórmula:** para [audiencia], quiero que [piense, sienta o haga] [algo concreto], porque [la razón más importante]. Después, una frase que cualquiera pueda repetir (menos de 25 palabras).",
+        "**Prueba del elevador:** 30 segundos con la persona más importante de tu audiencia.",
+        "**Cuestionar antes de hablar:** ¿es un hecho, una opinión o una inferencia? ¿De dónde sale este dato? ¿Qué diría alguien que no está de acuerdo?",
+        "**Lectura lateral:** verificar un dato saliendo de la página y buscando quién la respalda; al menos dos fuentes independientes."
+       ]
+      }
+     ]
+    },
+    {
      "title": "Para abrir",
      "blocks": [
       {
@@ -532,6 +735,15 @@
      ]
     },
     {
+     "title": "Si el grupo es grande",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "La ronda de elevador pasa a tríos con más de 8 personas; el detector de afirmaciones y la verificación se hacen en plenaria."
+      }
+     ]
+    },
+    {
      "title": "Qué proyectar",
      "blocks": [
       {
@@ -539,6 +751,18 @@
        "items": [
         "Los fragmentos de discurso, uno por uno.",
         "El navegador para la verificación en vivo."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Materiales listos",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**Afirmaciones para clasificar:** «Las ventas bajaron 12 % en marzo» (hecho) · «Este es el peor gobierno de la historia» (opinión) · «Como bajaron las ventas, el equipo no se esforzó» (inferencia) · «Los jóvenes ya no leen» (afirmación que conviene verificar).",
+        "**Dato para verificar en vivo:** elige una cifra viral de la semana sobre salud, dinero o tecnología y comprueba quién la publicó y qué dicen otras dos fuentes."
        ]
       }
      ]
@@ -663,6 +887,20 @@
      ]
     },
     {
+     "title": "Contenido clave que debes dominar",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**Tres caminos de Aristóteles:** credibilidad (competencia, honestidad y buena voluntad), emoción (conectar con lo que a la gente le importa) y lógica (razones y evidencia).",
+        "**Equilibrio:** solo lógica suena frío; solo emoción se cae cuando alguien revisa los datos; solo credibilidad pide fe.",
+        "**La historia une los tres caminos** con cuatro piezas: personaje, conflicto, decisión y aprendizaje.",
+        "**Historia más dato:** la historia conecta y el dato verificable demuestra que no es un caso aislado."
+       ]
+      }
+     ]
+    },
+    {
      "title": "Para abrir",
      "blocks": [
       {
@@ -687,6 +925,15 @@
      ]
     },
     {
+     "title": "Si el grupo es grande",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Las historias de 90 segundos se cuentan en tríos con más de 8 personas; en plenaria, tres historias con ajuste en vivo."
+      }
+     ]
+    },
+    {
      "title": "Qué proyectar",
      "blocks": [
       {
@@ -694,6 +941,18 @@
        "items": [
         "La diapositiva de la estructura de la historia.",
         "Opcional: el Anexo F (Mi banco de historias)."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Materiales listos",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**Fragmentos para clasificar:** usa extractos breves de discursos públicos donde predomine uno de los tres caminos; por ejemplo, la apertura de un discurso de graduación (emoción), un informe con cifras (lógica) y una presentación que empieza con la trayectoria de quien habla (credibilidad).",
+        "**Historia modelo:** prepara una propia de 90 segundos con personaje, conflicto, decisión y aprendizaje."
        ]
       }
      ]
@@ -818,6 +1077,21 @@
      ]
     },
     {
+     "title": "Contenido clave que debes dominar",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**Los primeros 30 segundos deciden la atención:** una buena apertura capta la atención y anuncia por qué importa el tema.",
+        "**Cinco recursos de apertura:** frase con fuerza, historia breve, dato verificable y sorprendente, analogía y pregunta.",
+        "**Puente:** una frase que conecta la apertura con el recorrido.",
+        "**Estructuras según el propósito:** informar, proponer o inspirar.",
+        "**Máximo tres ideas principales** en un discurso de tres minutos."
+       ]
+      }
+     ]
+    },
+    {
      "title": "Para abrir",
      "blocks": [
       {
@@ -842,6 +1116,15 @@
      ]
     },
     {
+     "title": "Si el grupo es grande",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "La ronda de aperturas pasa a tríos con más de 8 personas y cada trío elige la mejor para presentarla en plenaria; la estructura en vivo se presenta en las mismas salas."
+      }
+     ]
+    },
+    {
      "title": "Qué proyectar",
      "blocks": [
       {
@@ -850,6 +1133,18 @@
         "La diapositiva de los cinco tipos de apertura.",
         "Las estructuras para informar, proponer e inspirar.",
         "El cronómetro."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Materiales listos",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**Temas al azar para la estructura en vivo:** el trabajo desde casa · aprender un idioma · el ahorro · el uso del celular en la mesa · el voluntariado · la puntualidad.",
+        "**Apertura débil para mejorar en grupo:** «Bueno, este, buenas tardes, gracias por estar aquí, hoy les voy a hablar de…»."
        ]
       }
      ]
@@ -975,6 +1270,20 @@
      ]
     },
     {
+     "title": "Contenido clave que debes dominar",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**El cierre es uno de los dos momentos que más se recuerdan,** junto con la apertura.",
+        "**Tres tipos de cierre:** resumen memorable, llamada a la acción (concreta, posible y con fecha) y regreso al inicio.",
+        "**Tres reglas:** anunciarlo sin rodeos («Para cerrar…»), no agregar información nueva y terminar con una frase preparada y una pausa.",
+        "**Reto 1 «Preséntate con impacto»:** 60 segundos con apertura, mensaje y cierre, comparado con el diagnóstico."
+       ]
+      }
+     ]
+    },
+    {
      "title": "Para abrir",
      "blocks": [
       {
@@ -999,6 +1308,15 @@
      ]
     },
     {
+     "title": "Si el grupo es grande",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Con más de 10 personas, divide en dos salas con una persona de apoyo que conozca la rúbrica, o programa dos sesiones. No recortes el reto."
+      }
+     ]
+    },
+    {
      "title": "Qué proyectar",
      "blocks": [
       {
@@ -1007,6 +1325,17 @@
         "El cronómetro.",
         "La rúbrica común al evaluar.",
         "La diapositiva de los tres tipos de cierre."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Materiales listos",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**Hoja rápida para el grupo:** «Lo que recuerdo de su cierre es ___». Pide que la escriban en el chat o en papel después de cada reto."
        ]
       }
      ]
@@ -1131,6 +1460,21 @@
      ]
     },
     {
+     "title": "Contenido clave que debes dominar",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**Congruencia, no poses:** que el cuerpo no contradiga lo que se dice.",
+        "**Mirada: una idea, una persona,** recorriendo zonas; en videollamada, mirar al lente con la ventana de las personas justo debajo de la cámara.",
+        "**Base estable:** pies a la anchura de los hombros; gestos que acompañan y posición neutra cuando no se usan las manos.",
+        "**Desplazamientos con intención:** caminar en las transiciones, detenerse en las ideas.",
+        "**Apóyate en las Fichas 7 y 8 del Anexo H** (lenguaje corporal y el cuerpo según la situación)."
+       ]
+      }
+     ]
+    },
+    {
      "title": "Para abrir",
      "blocks": [
       {
@@ -1155,6 +1499,15 @@
      ]
     },
     {
+     "title": "Si el grupo es grande",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Las presentaciones con observación silenciosa pasan a tríos con más de 8 personas; el ajuste en vivo lo haces en plenaria con tres voluntarios."
+      }
+     ]
+    },
+    {
      "title": "Qué proyectar",
      "blocks": [
       {
@@ -1162,6 +1515,18 @@
        "items": [
         "La Ficha 7 del Anexo H.",
         "El juego «Gesto con intención» del gimnasio como calentamiento."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Materiales listos",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**Calentamiento corporal:** rodar hombros · estirar brazos · plantar los pies y balancearse hasta encontrar el centro · tres respiraciones con los hombros quietos.",
+        "**Juego de calentamiento:** «Gesto con intención» del gimnasio (Anexo B)."
        ]
       }
      ]
@@ -1286,6 +1651,20 @@
      ]
     },
     {
+     "title": "Contenido clave que debes dominar",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**Cuatro controles de la voz:** volumen (desde la respiración), ritmo (110 a 170 palabras por minuto, la referencia del Coach Interactivo), énfasis y entonación.",
+        "**Tres usos de la pausa:** antes de una idea importante, después de una idea importante y en lugar de una muletilla.",
+        "**Muletillas:** detectar, elegir una y sustituir con pausa.",
+        "**Reto 2 «Lo que me importa»:** dos minutos medidos con el Coach Interactivo."
+       ]
+      }
+     ]
+    },
+    {
      "title": "Para abrir",
      "blocks": [
       {
@@ -1309,6 +1688,15 @@
      ]
     },
     {
+     "title": "Si el grupo es grande",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "El contador de muletillas funciona en tríos con cualquier tamaño (una presenta, una cuenta muletillas, una marca pausas); en plenaria, la repetición inmediata con tres voluntarios."
+      }
+     ]
+    },
+    {
      "title": "Qué proyectar",
      "blocks": [
       {
@@ -1316,6 +1704,18 @@
        "items": [
         "El trabalenguas del día del Anexo C.",
         "Una tabla con el conteo de muletillas antes y después."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Materiales listos",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**Trabalenguas:** usa el del día en el Anexo C.",
+        "**Tabla de conteo:** nombre · muletillas en el reto · muletillas en la repetición · pausas logradas."
        ]
       }
      ]
@@ -1440,6 +1840,20 @@
      ]
     },
     {
+     "title": "Contenido clave que debes dominar",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**Tres fuentes de credibilidad:** competencia (¿sabe?), integridad (¿es honesta?) y buena voluntad (¿le importo?). Se construye antes, durante y después.",
+        "**Secuencia de Monroe:** atención, necesidad, satisfacción, visualización y acción.",
+        "**La objeción principal** se nombra y se responde dentro del discurso.",
+        "**Revisión ética:** nada exagerado ni escondido; prueba de la luz."
+       ]
+      }
+     ]
+    },
+    {
      "title": "Para abrir",
      "blocks": [
       {
@@ -1464,6 +1878,15 @@
      ]
     },
     {
+     "title": "Si el grupo es grande",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Con más de 8 personas, las presentaciones persuasivas y el abogado del diablo se hacen en tríos; la revisión ética se hace en plenaria con dos casos."
+      }
+     ]
+    },
+    {
      "title": "Qué proyectar",
      "blocks": [
       {
@@ -1471,6 +1894,17 @@
        "items": [
         "La secuencia de Monroe en cinco pasos.",
         "Las tres fuentes de credibilidad."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Materiales listos",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**Objeciones para el abogado del diablo:** «¿Cuánto cuesta y quién lo paga?» · «Ya lo intentamos y no funcionó» · «No es el momento» · «¿Qué pasa si sale mal?»."
        ]
       }
      ]
@@ -1595,6 +2029,21 @@
      ]
     },
     {
+     "title": "Contenido clave que debes dominar",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**Del guion al mapa:** guion completo para pensar, mapa de palabras clave para hablar y ensayo en voz alta con palabras ligeramente distintas cada vez.",
+        "**Ensayar de verdad:** en voz alta y de pie, con cronómetro, recuperando sin ver las notas y visualizando el lugar.",
+        "**Uso ético de la inteligencia artificial:** sirve para preparar (ideas, estructura, preguntas difíciles), no para delegar la voz ni para inventar datos.",
+        "**Improvisar con estructura:** idea, razón, ejemplo e idea.",
+        "**Reto 3 «Convénceme»:** solo con el mapa."
+       ]
+      }
+     ]
+    },
+    {
      "title": "Para abrir",
      "blocks": [
       {
@@ -1619,6 +2068,15 @@
      ]
     },
     {
+     "title": "Si el grupo es grande",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "La rueda de improvisación se hace en salas con la ruleta compartida; el Reto 3 en tríos con más de 8 personas, y en plenaria la pregunta sorpresa a tres voluntarios."
+      }
+     ]
+    },
+    {
      "title": "Qué proyectar",
      "blocks": [
       {
@@ -1626,6 +2084,18 @@
        "items": [
         "Un ejemplo de mapa de palabras clave.",
         "La ruleta o el gimnasio para la improvisación."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Materiales listos",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**Temas de improvisación:** usa la ruleta del Anexo A.",
+        "**Ejemplo de mapa de palabras clave:** «Agua → 3 cambios → regadera → lavadora → fuga → piloto en casa → reto»."
        ]
       }
      ]
@@ -1750,6 +2220,21 @@
      ]
     },
     {
+     "title": "Contenido clave que debes dominar",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**Las preguntas también se preparan:** las cinco que menos le gustaría recibir.",
+        "**Cuatro pasos:** escucha completa (pausa de uno o dos segundos), reconoce la preocupación, responde directo en la primera frase y puentea al mensaje.",
+        "**Pregunta hostil:** bajar volumen y ritmo, responder al fondo y no repetir las palabras agresivas.",
+        "**Premisa falsa:** corregirla con respeto antes de responder.",
+        "**Cámara y video vertical:** mirada al lente, encuadre y el mensaje en los primeros segundos."
+       ]
+      }
+     ]
+    },
+    {
      "title": "Para abrir",
      "blocks": [
       {
@@ -1774,6 +2259,15 @@
      ]
     },
     {
+     "title": "Si el grupo es grande",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "La conferencia de prensa se hace en salas de cuatro con más de 8 personas (una presenta y tres preguntan); la pregunta hostil, en plenaria con tres voluntarios; la revisión de videos, cuatro videos."
+      }
+     ]
+    },
+    {
      "title": "Qué proyectar",
      "blocks": [
       {
@@ -1781,6 +2275,18 @@
        "items": [
         "El método de cuatro pasos para preguntas difíciles.",
         "Los videos verticales."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Materiales listos",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**Preguntas difíciles:** «¿Y por qué deberíamos creerte?» · «Eso suena caro, ¿quién lo paga?» · «¿No es eso lo mismo que propusieron hace años y fracasó?»",
+        "**Pregunta con premisa falsa:** «Como todos sabemos que esto no funciona, ¿por qué insistes?»."
        ]
       }
      ]
@@ -1906,6 +2412,20 @@
      ]
     },
     {
+     "title": "Contenido clave que debes dominar",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**El proyecto final integra el curso:** apertura, mensaje central, tres ideas, historia y dato con fuente, objeción respondida, cierre con llamada a la acción, voz y cuerpo trabajados y presentación sin leer.",
+        "**Tres minutos de preguntas** con el método de cuatro pasos.",
+        "**Medir el progreso** comparando con el diagnóstico en los mismos indicadores.",
+        "**Plan de práctica de doce meses** con intenciones de implementación («si es ___, entonces ___»)."
+       ]
+      }
+     ]
+    },
+    {
      "title": "Para abrir",
      "blocks": [
       {
@@ -1930,6 +2450,15 @@
      ]
     },
     {
+     "title": "Si el grupo es grande",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Con más de 8 personas, divide en dos salas con una persona de apoyo que conozca la rúbrica, o programa dos sesiones. Las preguntas pueden reducirse a dos minutos; el discurso no se recorta."
+      }
+     ]
+    },
+    {
      "title": "Qué proyectar",
      "blocks": [
       {
@@ -1937,6 +2466,17 @@
        "items": [
         "El cronómetro durante los proyectos.",
         "Al cierre, los requisitos del diploma y el Club de Oratoria."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Materiales listos",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**Intención de implementación de ejemplo:** «Si es lunes a las 8:00, entonces grabo una respuesta de la ruleta antes de abrir el correo.»"
        ]
       }
      ]

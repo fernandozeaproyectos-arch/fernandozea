@@ -4,6 +4,14 @@
 - Ten listo el cronómetro de 45 segundos y la rúbrica común a la vista.
 - Prepara tu propia presentación de 45 segundos para modelarla al inicio.
 
+## Contenido clave que debes dominar
+
+- **Un certamen también se gana hablando:** el jurado escucha en la entrevista, la presentación, la pregunta final, los medios y las redes, y busca a alguien que piensa con claridad y sabe quién es.
+- **Método:** Pensar (qué quiero que el jurado recuerde de mí y por qué es verdad), Cuestionar (qué sé, qué supongo, qué pensaría quien no está de acuerdo) y Comunicar (grabación, cronómetro y retroalimentación).
+- **La primera impresión ocurre en segundos:** se prepara con postura estable, mirada que se detiene en las personas, sonrisa que acompaña y una primera frase que ya se domina.
+- **Rúbrica común:** claridad de idea, estructura, escucha y pertinencia, voz y pausas, presencia y autenticidad.
+- **Tres metas observables** que se comparan en la clase 12.
+
 ## Para abrir
 
 «Hoy no venimos a hacerlo perfecto; venimos a ver desde dónde empezamos. Lo que grabemos hoy es su punto de partida, y en la clase 12 lo vamos a comparar.»
@@ -16,11 +24,20 @@
 - **45 a 55 ·** Una fortaleza y una prioridad por persona, con la rúbrica.
 - **55 a 60 ·** Metas, primera práctica de la semana y requisitos del diploma.
 
+## Si el grupo es grande
+
+Con más de 8 participantes, las presentaciones de 45 segundos se hacen en tríos (una presenta, una hace de jurado y una observa con la rúbrica) y en plenaria presentan tres voluntarias. Tú rotas entre las salas.
+
 ## Qué proyectar
 
 - La diapositiva de las tres etapas del método.
 - El cronómetro de 45 segundos durante las presentaciones.
 - La rúbrica común al dar retroalimentación.
+
+## Materiales listos
+
+- **Presentación modelo de 45 segundos** (escribe la tuya con esta estructura): quién soy en una frase · qué me importa y por qué · qué quiero aportar · una frase de cierre.
+- **Metas vagas y afinadas:** «Tener más seguridad» → «Responder sin decir “este” más de dos veces en 45 segundos» · «Hablar mejor» → «Decir mi postura en la primera frase».
 
 ## Preguntas para el grupo
 

@@ -15,7 +15,17 @@ const guides = { certamen, impacto, conecta, convencer, lider, vende } as Record
 test("every course guide carries what the instructor needs from each class", () => {
   for (const guide of Object.values(guides)) {
     expect(guide.sessions).toHaveLength(12);
-    expect(guide.common.map(({ title }) => title)).toContain("Cómo dar retroalimentación");
+    const common = guide.common.map(({ title }) => title);
+    for (const title of [
+      "Cómo dar retroalimentación",
+      "Según el tamaño del grupo",
+      "Logística en Zoom",
+      "Logística en presencial",
+      "Si alguien llega sin preparar la tarea",
+      "Cómo calificar igual que los demás instructores",
+      "Plantilla del informe de evaluación",
+    ])
+      expect(common).toContain(title);
     for (const session of guide.sessions) {
       expect(session.goals.length).toBeGreaterThanOrEqual(3);
       expect(session.quiz.length).toBeGreaterThanOrEqual(3);
@@ -33,9 +43,12 @@ test("written session guides have the instructor's sections", () => {
       const titles = session.guide.map(({ title }) => title);
       for (const required of [
         "Antes de la sesión",
+        "Contenido clave que debes dominar",
         "Para abrir",
         "Minuto a minuto",
+        "Si el grupo es grande",
         "Qué proyectar",
+        "Materiales listos",
         "Preguntas para el grupo",
         "Errores típicos y cómo corregirlos",
         "Para cerrar",

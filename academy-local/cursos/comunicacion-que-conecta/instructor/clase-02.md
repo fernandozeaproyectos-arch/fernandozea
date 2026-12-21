@@ -1,7 +1,15 @@
 ## Antes de la sesión
 
-- Prepara tres situaciones para decidir el canal adecuado (mensaje, llamada, en persona).
-- Revisa las auditorías de una semana de conversaciones.
+- Revisa las auditorías iniciadas y elige un malentendido típico como ejemplo, con permiso.
+- Escribe en el chat o en el pizarrón los tres papeles de los tríos.
+
+## Contenido clave que debes dominar
+
+- **Comunicar es lograr que algo llegue y produzca un efecto,** no solo decirlo.
+- **Shannon y Weaver:** fuente, canal, receptor y **ruido** (físico, psicológico y semántico).
+- **Lasswell:** ¿quién dice qué, a quién, por qué canal y con qué efecto? La pregunta olvidada es la del efecto.
+- **Schramm, campo de experiencia:** cada persona interpreta desde lo que ha vivido; el mensaje se entiende en la parte compartida.
+- **Elegir el canal:** lo delicado, lo complejo o lo emocional, mejor en voz y con tiempo; lo informativo y lo que requiere registro, por escrito.
 
 ## Para abrir
 
@@ -9,29 +17,36 @@
 
 ## Minuto a minuto
 
-- **0 a 5 ·** Propósito: emisor, mensaje, canal, ruido y efecto.
-- **5 a 15 ·** Dudas y la idea clave: elegir el canal según el mensaje.
-- **15 a 45 ·** Tríos: cada persona reconstruye una conversación real que salió mal y el trío identifica dónde estuvo el ruido; después la ensaya por el canal adecuado.
-- **45 a 55 ·** Plenaria: el hábito que cada quien detectó en su auditoría.
-- **55 a 60 ·** Cierre y tarea.
+- **0 a 5 ·** Inicio y propósito.
+- **5 a 15 ·** Dudas sobre ruido, canal y campo de experiencia.
+- **15 a 50 ·** Tríos con roles rotativos: **quien habla** presenta un malentendido real de su auditoría y el mensaje reescrito; **quien responde** reacciona como lo haría la otra persona; **quien observa** usa la rúbrica y señala el ruido y el canal. Después se repite la conversación en el canal mejor elegido. *(35 min en Zoom, 50 en presencial.)*
+- **50 a 60 ·** Correcciones en plenaria y tarea de la clase 3.
+
+## Si el grupo es grande
+
+Los tríos funcionan con cualquier tamaño de grupo. Con más de 12 personas, rota entre salas y en plenaria escucha solo dos o tres casos; responde las demás dudas por escrito en el campus.
 
 ## Qué proyectar
 
-- El esquema del proceso de comunicación.
-- La tabla de canales: cuándo escribir, llamar o hablar en persona.
+- El esquema de fuente, canal, ruido y receptor.
+- Las cinco preguntas de Lasswell.
+
+## Materiales listos
+
+- **Malentendidos de ejemplo** por si alguien no trae uno: un «ok» seco por mensaje que se leyó como enojo · un correo con copia al jefe que se sintió como acusación · una nota de voz de cinco minutos que nadie escuchó completa.
 
 ## Preguntas para el grupo
 
-- ¿Qué mensaje mandaron por escrito que debió ser una llamada?
-- ¿Cuál fue el ruido en esa conversación: el lugar, la emoción, la prisa?
-- ¿Qué hábito les cuesta claridad o relaciones?
+- ¿Qué ruido hubo: físico, psicológico o semántico?
+- ¿Qué efecto querían y qué efecto lograron?
+- ¿Por qué canal debió ir ese mensaje?
 
 ## Errores típicos y cómo corregirlos
 
-- **Resolver temas delicados por mensaje.** Lo delicado, mejor en voz y con tiempo.
-- **Culpar al otro del malentendido.** Analizar primero la parte propia del proceso.
-- **Auditorías sin conclusión.** Pedir un solo hábito concreto para cambiar.
+- **Resolver temas delicados por mensaje.** Lo delicado, en voz y con tiempo.
+- **Culpar al otro del malentendido.** Revisar primero la parte propia del proceso.
+- **Auditorías sin conclusión.** Un solo hábito concreto para cambiar.
 
 ## Para cerrar
 
-«Esta semana elijan el canal antes de cada conversación importante y entreguen su práctica.»
+«Terminen su auditoría y elijan el canal antes de cada conversación importante. Entreguen su práctica.»

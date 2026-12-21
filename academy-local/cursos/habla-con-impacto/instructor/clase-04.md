@@ -3,6 +3,13 @@
 - Elige fragmentos de discursos donde predomine credibilidad, emoción o lógica.
 - Prepara una historia propia de 90 segundos para modelar la estructura.
 
+## Contenido clave que debes dominar
+
+- **Tres caminos de Aristóteles:** credibilidad (competencia, honestidad y buena voluntad), emoción (conectar con lo que a la gente le importa) y lógica (razones y evidencia).
+- **Equilibrio:** solo lógica suena frío; solo emoción se cae cuando alguien revisa los datos; solo credibilidad pide fe.
+- **La historia une los tres caminos** con cuatro piezas: personaje, conflicto, decisión y aprendizaje.
+- **Historia más dato:** la historia conecta y el dato verificable demuestra que no es un caso aislado.
+
 ## Para abrir
 
 «Los datos convencen a la cabeza; las historias hacen que la cabeza quiera escuchar. Hoy unimos las dos.»
@@ -15,10 +22,19 @@
 - **45 a 52 ·** Ajuste en vivo: recortar detalles y conectar la historia con el mensaje.
 - **52 a 60 ·** Retroalimentación con la rúbrica y tarea.
 
+## Si el grupo es grande
+
+Las historias de 90 segundos se cuentan en tríos con más de 8 personas; en plenaria, tres historias con ajuste en vivo.
+
 ## Qué proyectar
 
 - La diapositiva de la estructura de la historia.
 - Opcional: el Anexo F (Mi banco de historias).
+
+## Materiales listos
+
+- **Fragmentos para clasificar:** usa extractos breves de discursos públicos donde predomine uno de los tres caminos; por ejemplo, la apertura de un discurso de graduación (emoción), un informe con cifras (lógica) y una presentación que empieza con la trayectoria de quien habla (credibilidad).
+- **Historia modelo:** prepara una propia de 90 segundos con personaje, conflicto, decisión y aprendizaje.
 
 ## Preguntas para el grupo
 

@@ -4,6 +4,13 @@
 - Confirma asistencia de ambas modalidades y el orden.
 - Prepara objeciones para cada presentación, la rúbrica completa y la información del diploma.
 
+## Contenido clave que debes dominar
+
+- **El proyecto final integra el curso:** conexión con la situación del cliente, problema e impacto, propuesta de valor, prueba honesta, objeción anticipada y oferta con cierre.
+- **Cinco minutos más ronda de objeciones** con el grupo como clientes.
+- **Comparación con el diagnóstico** con la rúbrica completa.
+- **Plan comercial de 90 días** con metas semanales de actividad, contenido, un evento al mes y revisión semanal.
+
 ## Para abrir
 
 «Hoy presentan su venta final. Somos sus clientes y vamos a objetar con cariño y con exigencia.»
@@ -16,11 +23,19 @@
 - **53 a 58 ·** Plan de 90 días: primera meta de actividad de cada persona.
 - **58 a 60 ·** Cierre, diploma y Entrenamiento Continuo.
 
+## Si el grupo es grande
+
+Con más de 8 personas, divide en dos salas con una persona de apoyo que conozca la rúbrica, o programa dos sesiones. Las objeciones pueden reducirse a dos minutos; la presentación no se recorta.
+
 ## Qué proyectar
 
 - El cronómetro.
 - La rúbrica.
 - Al cierre, los requisitos del diploma.
+
+## Materiales listos
+
+- **Plan de 90 días de ejemplo:** diez conversaciones por semana · dos contenidos útiles por semana · un taller gratuito al mes · revisión cada domingo en la bitácora.
 
 ## Preguntas para el grupo
 

@@ -2,6 +2,13 @@
 
 - Organiza los turnos de microtaller de cinco minutos (en grupos grandes, salas).
 
+## Contenido clave que debes dominar
+
+- **Lo que se recuerda de una experiencia:** sus momentos más intensos y cómo terminó (pico y final).
+- **Diseño con intención:** apertura que conecte (no con el currículum), un momento cumbre y un cierre memorable.
+- **Aprendizaje que se queda:** práctica activa y práctica de recuerdo, no solo escuchar.
+- **Las recomendaciones de clientes satisfechos** son la forma más honesta de vender el siguiente evento.
+
 ## Para abrir
 
 «La gente no recuerda todo un taller: recuerda su mejor momento y cómo terminó.»
@@ -13,10 +20,18 @@
 - **45 a 53 ·** El grupo dice qué momento recuerda de cada microtaller y si el final fue memorable.
 - **53 a 60 ·** Ajuste del diseño y tarea.
 
+## Si el grupo es grande
+
+Con más de 6 personas, los microtalleres se hacen en salas de tres o cuatro (cinco minutos cada uno); en plenaria, cada sala comparte el momento que más recuerda.
+
 ## Qué proyectar
 
 - El esquema del pico y el final.
 - El cronómetro.
+
+## Materiales listos
+
+- **Prácticas activas de un minuto para sugerir:** escribir una idea y compartirla con la pareja · resolver un caso breve · responder una pregunta sin ver las notas · hacer el ejercicio en vivo.
 
 ## Preguntas para el grupo
 

@@ -3,6 +3,14 @@
 - Revisa las fichas: qué vende cada participante y a quién.
 - Prepara tu propia oferta de dos minutos para modelar.
 
+## Contenido clave que debes dominar
+
+- **Vender bien es ayudar a otra persona a tomar una buena decisión;** a veces la buena decisión es comprar y a veces no.
+- **Presión frente a confianza:** urgencia inventada, descuentos «solo por hoy» que se repiten y promesas imposibles, frente a información honesta, libertad de decidir y seguimiento.
+- **La prueba de la luz:** ¿te sentirías en paz si tu cliente supiera exactamente lo que hiciste y por qué?
+- **Producto o evento del curso** y una meta comercial realista para trabajar todas las clases.
+- **Los criterios del curso:** enfoque en el cliente, propuesta de valor clara, evidencia honesta, escucha y preguntas, manejo de objeciones, cierre con siguiente paso e integridad.
+
 ## Para abrir
 
 «Vender no es convencer a alguien de algo que no necesita: es ayudarle a decidir. Hoy vemos desde dónde empezamos.»
@@ -15,10 +23,19 @@
 - **45 a 55 ·** Una fortaleza y una prioridad por persona.
 - **55 a 60 ·** Producto o evento del curso, meta comercial realista y diploma.
 
+## Si el grupo es grande
+
+Con más de 8 personas, los diagnósticos se hacen en tríos (una presenta su oferta, una hace de cliente y una observa con la rúbrica); en plenaria presentan tres voluntarios.
+
 ## Qué proyectar
 
 - La prueba de la luz.
 - La rúbrica con los criterios del curso.
+
+## Materiales listos
+
+- **Oferta modelo de dos minutos** (prepara la tuya): situación del cliente · problema · propuesta en una frase · una prueba · siguiente paso con libertad de decidir.
+- **Meta realista frente a irreal:** «Vender 100 cursos este mes» → «Tener 20 conversaciones con posibles clientes este mes».
 
 ## Preguntas para el grupo
 

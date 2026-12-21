@@ -82,6 +82,69 @@
    ]
   },
   {
+   "title": "Según el tamaño del grupo",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Los minuto a minuto están calculados para grupos de **6 a 8 personas**. Ajusta así:"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "**Hasta 5 personas:** cada participante pasa dos veces; la segunda, aplicando la retroalimentación.",
+      "**De 6 a 8:** sigue el minuto a minuto tal como está.",
+      "**De 9 a 12:** las rondas individuales frente al grupo pasan a **tríos o parejas en salas** con el mismo tiempo por persona; en plenaria solo presentan tres o cuatro voluntarios. Tú rotas entre las salas.",
+      "**Más de 12:** divide en dos grupos con una persona de apoyo que conozca la rúbrica, o programa dos sesiones.",
+      "**Regla para recortar:** nunca recortes la práctica ni el cierre con tarea. Recorta primero las dudas (contesta las pendientes por escrito en el campus) y después la plenaria.",
+      "**Tiempo por persona:** suma lo que dura su intervención más un minuto de retroalimentación. Si el total supera el bloque de práctica, divide en salas."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Logística en Zoom",
+   "blocks": [
+    {
+     "type": "ul",
+     "items": [
+      "Activa las **salas para grupos pequeños** y asigna las salas antes de la sesión para no perder tiempo.",
+      "Antes de abrir las salas, escribe en el chat los papeles y los tiempos de la práctica: quién habla, quién responde, quién observa y cuántos minutos tiene cada ronda.",
+      "Usa el **mensaje a todas las salas** para avisar cuándo cambiar de papel.",
+      "Pide cámara encendida durante la práctica; quien no pueda, participa con audio y lo dice al inicio.",
+      "Comparte solo la ventana del campus y activa «compartir sonido» cuando uses el Modo escenario.",
+      "Graba la sesión solo con el permiso de todas las personas y avisa dónde quedará la grabación."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Logística en presencial",
+   "blocks": [
+    {
+     "type": "ul",
+     "items": [
+      "Acomoda las sillas en semicírculo y deja un espacio libre al frente que sirva de escenario.",
+      "Marca en el piso el punto de entrada y el punto donde la persona se detiene a hablar.",
+      "Ten a la vista un reloj o el cronómetro proyectado, agua y un micrófono si el espacio lo requiere.",
+      "Para los tríos, separa los grupos en distintas zonas del salón para que no se oigan entre sí."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Si alguien llega sin preparar la tarea",
+   "blocks": [
+    {
+     "type": "ul",
+     "items": [
+      "No lo excluyas: dale el papel de **observador** en la primera ronda, con la rúbrica en la mano.",
+      "En la segunda ronda, que intente la práctica con material de la ruleta o del gimnasio.",
+      "Al cierre, recuérdale con discreción que la entrega es requisito para el diploma."
+     ]
+    }
+   ]
+  },
+  {
    "title": "Antes de cada sesión",
    "blocks": [
     {
@@ -132,6 +195,60 @@
     {
      "type": "p",
      "text": "Referencia para calificar: **1** el criterio no aparece · **2** aparece por momentos · **3** se cumple con fallas visibles · **4** se cumple bien con un detalle por pulir · **5** se cumple con naturalidad y sería un buen ejemplo para el grupo."
+    }
+   ]
+  },
+  {
+   "title": "Cómo calificar igual que los demás instructores",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Ejemplos de lo que separa un 2 de un 4 en cada criterio:"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "**Claridad de idea.** **2:** al terminar no puedes decir la idea en una frase, o hay tres ideas compitiendo. **4:** la idea se entiende y la puedes repetir, pero aparece tarde o se dice con una frase larga.",
+      "**Estructura.** **2:** empieza sin apertura, salta entre ideas y termina con «y bueno, eso es todo». **4:** apertura, desarrollo y cierre se reconocen; falta una transición o el cierre no retoma la idea.",
+      "**Escucha y pertinencia.** **2:** responde algo distinto a lo que se preguntó o habla igual a cualquier audiencia. **4:** responde la pregunta exacta y se adapta, con un desvío breve.",
+      "**Voz y pausas.** **2:** volumen bajo o ritmo acelerado que dificulta entender; más de una muletilla cada diez segundos. **4:** se escucha bien, hay pausas con intención y alguna muletilla ocasional.",
+      "**Presencia y autenticidad.** **2:** mira al piso o a sus notas la mayor parte del tiempo, o el cuerpo contradice lo que dice. **4:** mira a su audiencia y gesticula con intención; algún gesto nervioso aislado."
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Reglas para no desviarse:"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Califica lo que se ve y se oye en la toma, no el esfuerzo ni lo que sabes de la persona.",
+      "Si dudas entre dos números, elige el más bajo y explica en el informe qué falta para el siguiente.",
+      "Un 5 es poco frecuente: resérvalo para lo que mostrarías al grupo como ejemplo.",
+      "Una vez al mes, califiquen entre instructores la misma toma y comparen. Si difieren por más de un punto en un criterio, acuerden el criterio."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Plantilla del informe de evaluación",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Cada entrega se acompaña de un informe breve. Úsalo con esta estructura y escribe en segunda persona, con calidez y precisión:"
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Lo que hiciste bien:** una fortaleza concreta, con el momento en que ocurrió. *«En el segundo 15, tu pausa antes de la cifra le dio peso.»*",
+      "**Tu prioridad para la siguiente clase:** una sola mejora, observable. *«Di tu idea principal en la primera frase.»*",
+      "**Un ejercicio para la semana:** qué hacer, cuántas veces y cómo medirlo. *«Graba tres respuestas de la ruleta empezando por tu postura; cuenta en qué segundo la dices.»*",
+      "**Tu avance:** compara con la entrega anterior o con el diagnóstico cuando haya una mejora visible."
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Extensión ideal: de 80 a 150 palabras. Evita adjetivos sin evidencia («muy bien», «excelente») y nunca compares con otras personas del grupo."
     }
    ]
   },
@@ -197,6 +314,21 @@
      ]
     },
     {
+     "title": "Contenido clave que debes dominar",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**Liderar, en este curso, es lograr que otras personas entiendan, decidan y actúen;** no hace falta un cargo.",
+        "**Malos hábitos frecuentes:** empezar por los antecedentes, leer las diapositivas, alargar la reunión, responder lo que no se preguntó.",
+        "**Comunicación ejecutiva:** propósito claro (qué decisión o acuerdo buscas), conclusión primero y petición concreta.",
+        "**Proyecto real:** cada participante trabaja todo el curso con un proyecto y una presentación importante de los próximos meses.",
+        "**Confidencialidad:** pueden cambiar cifras y nombres sin perder el valor del ejercicio."
+       ]
+      }
+     ]
+    },
+    {
      "title": "Para abrir",
      "blocks": [
       {
@@ -221,6 +353,15 @@
      ]
     },
     {
+     "title": "Si el grupo es grande",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Con más de 8 personas, los diagnósticos de dos minutos se hacen en tríos (una presenta, una hace de directivo y una observa con la rúbrica); en plenaria presentan tres voluntarios."
+      }
+     ]
+    },
+    {
      "title": "Qué proyectar",
      "blocks": [
       {
@@ -229,6 +370,18 @@
         "El recorrido de las 12 clases.",
         "El cronómetro.",
         "La rúbrica."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Materiales listos",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**Mensaje modelo de dos minutos** (prepara el tuyo): recomendación en una frase · tres razones · riesgo y cómo se maneja · petición con fecha.",
+        "**Ejemplos de proyecto real:** propuesta de mejora de un proceso · presupuesto para el siguiente trimestre · reporte de resultados a dirección · cambio de proveedor."
        ]
       }
      ]
@@ -352,6 +505,20 @@
      ]
     },
     {
+     "title": "Contenido clave que debes dominar",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**Conclusión primero:** el orden cronológico obliga a esperar hasta el final para saber para qué se habla.",
+        "**La pirámide de Minto:** en la cima una sola idea; debajo, de dos a cuatro razones agrupadas que responden «¿por qué?» o «¿cómo?»; en la base, el detalle, listo pero solo si lo piden.",
+        "**Prueba de los 15 segundos:** idea principal y petición.",
+        "**Responder en el pasillo:** conclusión y una razón en 30 segundos; el detalle, si lo piden."
+       ]
+      }
+     ]
+    },
+    {
      "title": "Para abrir",
      "blocks": [
       {
@@ -376,6 +543,15 @@
      ]
     },
     {
+     "title": "Si el grupo es grande",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "La prueba de los 15 segundos y el pasillo en vivo se hacen en tríos con más de 8 personas (tú das las preguntas de pasillo por el chat); la reorganización en parejas funciona igual con cualquier tamaño."
+      }
+     ]
+    },
+    {
      "title": "Qué proyectar",
      "blocks": [
       {
@@ -383,6 +559,17 @@
        "items": [
         "La pirámide del mensaje.",
         "El cronómetro de 15 y 30 segundos."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Materiales listos",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**Preguntas de pasillo:** «¿Cómo va tu proyecto?» · «¿Qué necesitas de mí?» · «¿Para cuándo estará?» · «¿Por qué tanto retraso?» · «¿Cuánto nos va a costar?»."
        ]
       }
      ]
@@ -504,6 +691,20 @@
      ]
     },
     {
+     "title": "Contenido clave que debes dominar",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**La conclusión no cambia según la audiencia;** cambian el énfasis, el detalle, los ejemplos y las preguntas que se anticipan.",
+        "**Tres papeles:** quien decide (resultado, costo, riesgo y cómo se ve su área), quien influye (su opinión pesa) y quien ejecuta (viabilidad, esfuerzo y si se le tomó en cuenta).",
+        "**Una presentación que ignora a quien ejecuta** se aprueba y luego fracasa.",
+        "**Tecnicismos:** traducir la jerga del área al impacto en el negocio."
+       ]
+      }
+     ]
+    },
+    {
      "title": "Para abrir",
      "blocks": [
       {
@@ -528,6 +729,15 @@
      ]
     },
     {
+     "title": "Si el grupo es grande",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "El juego de papeles se hace en salas de cuatro (una presenta y tres interpretan los papeles) con más de 8 personas; el detector de tecnicismos y el ajuste, en las mismas salas."
+      }
+     ]
+    },
+    {
      "title": "Qué proyectar",
      "blocks": [
       {
@@ -535,6 +745,17 @@
        "items": [
         "El mapa de la audiencia.",
         "El Anexo G (Planificador de discurso), sección del mapa de audiencia."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Materiales listos",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**Preguntas típicas por papel:** quien decide: «¿Cuánto cuesta y qué riesgo tiene?» · quien influye: «¿Cómo afecta a mi área?» · quien ejecuta: «¿Con qué recursos y en qué plazo?»."
        ]
       }
      ]
@@ -657,6 +878,20 @@
      ]
     },
     {
+     "title": "Contenido clave que debes dominar",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**Regla de tres pasos para cada dato:** el dato con su fuente, lo que significa en palabras de la audiencia y lo que implica para la decisión.",
+        "**Cinco formas de traducir un número:** proporción («uno de cada diez»), comparación con algo conocido, escala humana («12 pedidos al día»), antes y después, y redondeo honesto.",
+        "**Una gráfica, un mensaje:** el título dice la conclusión y se resalta el dato clave.",
+        "**Honestidad:** ejes y comparaciones que no exageran."
+       ]
+      }
+     ]
+    },
+    {
      "title": "Para abrir",
      "blocks": [
       {
@@ -681,6 +916,15 @@
      ]
     },
     {
+     "title": "Si el grupo es grande",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "La galería de gráficas se hace en salas con más de 8 personas; el traductor en vivo, en plenaria con cifras que compartes por el chat."
+      }
+     ]
+    },
+    {
      "title": "Qué proyectar",
      "blocks": [
       {
@@ -688,6 +932,17 @@
        "items": [
         "Las gráficas antes y después.",
         "Las cifras para traducir."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Materiales listos",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**Cifras para traducir en vivo:** «El 9.7 % de los clientes no renovó» · «Gastamos 4,380 horas al año en reportes» · «El costo subió de 1.2 a 1.5 millones» · «48.6 % de las quejas son por entregas». Puedes usar también cifras de reportes públicos recientes."
        ]
       }
      ]
@@ -810,6 +1065,21 @@
      ]
     },
     {
+     "title": "Contenido clave que debes dominar",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**Primero el mensaje, después las diapositivas.**",
+        "**Pregunta clave:** ¿esto ayuda a que entiendan o solo me ayuda a mí a no olvidar? Si es lo segundo, va en las notas.",
+        "**Formato de afirmación y evidencia:** el título es una afirmación completa y debajo va la evidencia visual.",
+        "**Cuatro principios del aprendizaje multimedia:** coherencia (quitar lo que no aporta), señalización (resaltar lo importante), redundancia (no leer el mismo texto que se proyecta) y segmentación (una idea por diapositiva).",
+        "**Documento de respaldo** para el detalle, separado de lo que se proyecta."
+       ]
+      }
+     ]
+    },
+    {
      "title": "Para abrir",
      "blocks": [
       {
@@ -834,6 +1104,15 @@
      ]
     },
     {
+     "title": "Si el grupo es grande",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "La prueba de los títulos y la clínica se hacen en salas con más de 8 personas; las presentaciones sin leer, en tríos, y en plenaria tres voluntarios."
+      }
+     ]
+    },
+    {
      "title": "Qué proyectar",
      "blocks": [
       {
@@ -841,6 +1120,17 @@
        "items": [
         "Las diapositivas de cada participante, por turno.",
         "Un ejemplo de títulos que cuentan la historia completa."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Materiales listos",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**Títulos genéricos para convertir en afirmaciones:** «Resultados del trimestre» → «Las ventas crecieron 8 % gracias a los clientes recurrentes» · «Propuesta» → «Automatizar la conciliación ahorra dos días al mes»."
        ]
       }
      ]
@@ -964,6 +1254,20 @@
      ]
     },
     {
+     "title": "Contenido clave que debes dominar",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**Estructura del reto (cuatro minutos):** conclusión y petición (30 s), contexto en tres frases: situación, complicación y pregunta (20 s), tres razones o hallazgos con datos traducidos (2 min), riesgo y cómo se maneja (40 s) y cierre con decisión, responsable y fecha (30 s).",
+        "**Nombrar el riesgo da credibilidad;** que lo descubra el comité la quita.",
+        "**Dos preguntas del comité** después de cada presentación.",
+        "**Evaluación con los siete criterios del curso** y comparación con el diagnóstico."
+       ]
+      }
+     ]
+    },
+    {
      "title": "Para abrir",
      "blocks": [
       {
@@ -987,6 +1291,15 @@
      ]
     },
     {
+     "title": "Si el grupo es grande",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Con más de 8 personas, divide en dos salas con una persona de apoyo que conozca la rúbrica, o programa dos sesiones. No recortes los cuatro minutos."
+      }
+     ]
+    },
+    {
      "title": "Qué proyectar",
      "blocks": [
       {
@@ -994,6 +1307,17 @@
        "items": [
         "El cronómetro.",
         "La rúbrica con los criterios del curso."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Materiales listos",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**Preguntas de comité:** «¿Qué pasa si no lo hacemos?» · «¿Por qué ahora?» · «¿Qué necesitas exactamente de nosotros?» · «¿Cómo vamos a saber que funcionó?»."
        ]
       }
      ]
@@ -1112,6 +1436,20 @@
      ]
     },
     {
+     "title": "Contenido clave que debes dominar",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**Presentar en línea es otra disciplina,** con reglas propias.",
+        "**Espacio técnico:** audio primero, cámara a la altura de los ojos, luz de frente y encuadre de cabeza y hombros.",
+        "**Mirada a la cámara** en las frases importantes e interacción cada pocos minutos.",
+        "**Tres reglas híbridas:** dar la palabra primero a una persona conectada, repetir las preguntas de la sala y compartir los materiales en pantalla, no solo en el proyector."
+       ]
+      }
+     ]
+    },
+    {
      "title": "Para abrir",
      "blocks": [
       {
@@ -1136,6 +1474,15 @@
      ]
     },
     {
+     "title": "Si el grupo es grande",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "La revisión de espacios se hace en plenaria con observaciones rápidas; las presentaciones con interacción, en tríos con más de 8 personas; la simulación híbrida, en plenaria con dos voluntarios."
+      }
+     ]
+    },
+    {
      "title": "Qué proyectar",
      "blocks": [
       {
@@ -1143,6 +1490,17 @@
        "items": [
         "La Ficha 8 del Anexo H (videollamada).",
         "Las tres reglas híbridas."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Materiales listos",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**Interacciones que funcionan en línea:** una encuesta de una pregunta · «escriban en el chat una palabra que…» · pregunta directa por nombre · pedir que levanten la mano virtual."
        ]
       }
      ]
@@ -1265,6 +1623,21 @@
      ]
     },
     {
+     "title": "Contenido clave que debes dominar",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**¿Necesitamos reunirnos?** Solo para decidir, resolver o alinear; para informar, un mensaje escrito suele bastar.",
+        "**Agenda en preguntas,** con tiempo y responsable por pregunta.",
+        "**Papeles:** quien conduce, quien registra acuerdos y quien cuida el tiempo.",
+        "**Que hablen todas las voces:** rondas y opiniones por escrito antes de discutir.",
+        "**Cierre:** decisiones, responsables y fechas, leídos en voz alta y enviados el mismo día."
+       ]
+      }
+     ]
+    },
+    {
      "title": "Para abrir",
      "blocks": [
       {
@@ -1288,6 +1661,15 @@
      ]
     },
     {
+     "title": "Si el grupo es grande",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Las reuniones relámpago se hacen en salas de cinco (una conduce, dos son equipo y dos observan) con más de 8 personas; rotan dos veces."
+      }
+     ]
+    },
+    {
      "title": "Qué proyectar",
      "blocks": [
       {
@@ -1295,6 +1677,18 @@
        "items": [
         "La Ficha 4 del Anexo H (reuniones que sirven).",
         "El cronómetro de diez minutos."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Materiales listos",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**Preguntas reales para reuniones relámpago** por si alguien no trae: ¿Cambiamos el horario de la junta semanal? · ¿Qué proveedor elegimos? · ¿Cómo repartimos las vacaciones de diciembre? · ¿Qué indicador dejamos de reportar?",
+        "**Hoja del observador:** quién habla y cuánto · ¿se cumplió el propósito? · ¿se respetó el tiempo? · ¿quedaron acuerdos con responsable y fecha?"
        ]
       }
      ]
@@ -1416,6 +1810,20 @@
      ]
     },
     {
+     "title": "Contenido clave que debes dominar",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**Un pitch es una presentación breve para conseguir algo concreto:** una reunión más larga, apoyo, recursos o una aprobación.",
+        "**Cinco piezas en 60 segundos:** problema (10 s), propuesta en una frase (10 s), prueba (15 s), beneficio para quien escucha (10 s) y petición pequeña y concreta (10 s).",
+        "**Este curso trabaja el pitch de ideas y proyectos dentro del trabajo;** vender a clientes se ve en Comunicación que Vende.",
+        "**Versión de cinco minutos** para convocatorias o comités."
+       ]
+      }
+     ]
+    },
+    {
      "title": "Para abrir",
      "blocks": [
       {
@@ -1440,6 +1848,15 @@
      ]
     },
     {
+     "title": "Si el grupo es grande",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "El elevador se hace en tríos con más de 8 personas; la versión larga, en plenaria con tres voluntarios; la mejora en vivo, de nuevo en tríos."
+      }
+     ]
+    },
+    {
      "title": "Qué proyectar",
      "blocks": [
       {
@@ -1448,6 +1865,18 @@
         "La estructura del pitch.",
         "El cronómetro de 60 segundos.",
         "El juego «Pitch de 60 segundos» del gimnasio como calentamiento."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Materiales listos",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**Pitch modelo:** «Cada mes perdemos dos días del equipo conciliando facturas a mano. Propongo automatizar la conciliación con la herramienta que ya pagamos. Lo probé un mes con una cuenta y bajó a dos horas. Son dos días al mes para cobranza. Te pido 30 minutos la próxima semana para mostrártelo.»",
+        "**Juego de calentamiento:** «Pitch de 60 segundos» del gimnasio (Anexo B)."
        ]
       }
      ]
@@ -1569,6 +1998,20 @@
      ]
     },
     {
+     "title": "Contenido clave que debes dominar",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**La sesión de preguntas es donde más se juega la credibilidad.**",
+        "**Matriz de objeciones:** objeción probable, quién la haría, lo que tiene de cierto y la respuesta en dos frases con un dato.",
+        "**Cuatro pasos:** escucha completa, confirma la pregunta («si entiendo bien…»), responde con la conclusión primero y verifica («¿responde eso a tu pregunta?»).",
+        "**Si no sabe:** decirlo y comprometerse a enviar la respuesta con fecha."
+       ]
+      }
+     ]
+    },
+    {
      "title": "Para abrir",
      "blocks": [
       {
@@ -1592,6 +2035,15 @@
      ]
     },
     {
+     "title": "Si el grupo es grande",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "La silla caliente se hace en salas de cuatro con más de 8 personas (una presenta, tres preguntan); tú rotas y haces las pausas de repetición en cada sala."
+      }
+     ]
+    },
+    {
      "title": "Qué proyectar",
      "blocks": [
       {
@@ -1599,6 +2051,17 @@
        "items": [
         "Los cuatro pasos para responder.",
         "La Ficha 2 del Anexo H (preguntas hostiles)."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Materiales listos",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**Preguntas difíciles:** «¿Y si no funciona, quién asume el costo?» · «Eso ya se intentó en 2019» · «¿Por qué deberíamos confiar en estas cifras?» · «¿No sería mejor esperar al siguiente año?» · una pregunta con premisa falsa sobre el proyecto."
        ]
       }
      ]
@@ -1721,6 +2184,20 @@
      ]
     },
     {
+     "title": "Contenido clave que debes dominar",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**Seis pasos para una mala noticia:** preparar el momento, preguntar qué sabe la otra persona, anunciar que viene algo difícil, decirla con claridad en una o dos frases, atender la reacción y acordar lo que sigue.",
+        "**Todo cambio responde cuatro preguntas:** por qué, qué cambia, qué no cambia y qué sigue; se repite por más de un medio.",
+        "**Retroalimentación sobre conductas, no sobre personas:** situación, conducta, impacto y siguiente paso.",
+        "**Sin rodeos ni promesas** que no dependen de uno."
+       ]
+      }
+     ]
+    },
+    {
      "title": "Para abrir",
      "blocks": [
       {
@@ -1744,6 +2221,15 @@
      ]
     },
     {
+     "title": "Si el grupo es grande",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Las parejas con observador funcionan con cualquier tamaño; el anuncio de cambio se hace en plenaria con tres voluntarios."
+      }
+     ]
+    },
+    {
      "title": "Qué proyectar",
      "blocks": [
       {
@@ -1751,6 +2237,18 @@
        "items": [
         "Los seis pasos.",
         "Nada durante los ejercicios en parejas."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Materiales listos",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**Malas noticias para practicar** por si alguien no trae: el proyecto se cancela · no habrá aumento este año · se retrasa una entrega importante · el puesto que esperaba no será para esa persona.",
+        "**Reacciones para quien responde:** enojo («¿Y me lo dices hasta ahora?») · silencio · negociación («¿Y si…?») · culpa a otros."
        ]
       }
      ]
@@ -1874,6 +2372,20 @@
      ]
     },
     {
+     "title": "Contenido clave que debes dominar",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**El proyecto final integra el curso:** conclusión primero, adaptación a quien decide, datos traducidos, diapositivas de afirmación y evidencia, riesgo nombrado, presencia en línea, cierre con acuerdos, pitch y respuestas con los cuatro pasos.",
+        "**Cinco minutos más preguntas** ante un comité simulado.",
+        "**Comparación con el diagnóstico** con la rúbrica completa.",
+        "**Plan de liderazgo de 90 días** con una primera prueba real."
+       ]
+      }
+     ]
+    },
+    {
      "title": "Para abrir",
      "blocks": [
       {
@@ -1898,6 +2410,15 @@
      ]
     },
     {
+     "title": "Si el grupo es grande",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Con más de 8 personas, divide en dos salas con una persona de apoyo que conozca la rúbrica, o programa dos sesiones. Las preguntas pueden reducirse a dos minutos; la presentación no se recorta."
+      }
+     ]
+    },
+    {
      "title": "Qué proyectar",
      "blocks": [
       {
@@ -1906,6 +2427,17 @@
         "El cronómetro.",
         "La rúbrica.",
         "Al cierre, los requisitos del diploma."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Materiales listos",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**Primera prueba real de ejemplo:** «Presentar el presupuesto del primer trimestre a dirección el 15 de enero con la conclusión primero y una sola diapositiva de datos.»"
        ]
       }
      ]

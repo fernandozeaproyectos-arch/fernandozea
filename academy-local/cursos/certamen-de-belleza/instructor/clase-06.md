@@ -4,6 +4,13 @@
 - Prepara preguntas sorpresa del Anexo A, nivel 2 y 3.
 - Esta sesión es para ambas modalidades: confirma la asistencia y organiza el orden de participación.
 
+## Contenido clave que debes dominar
+
+- **Memorizar no es prepararse:** se preparan estructuras e ideas, no textos.
+- **Tres estructuras rápidas:** respuesta, razón y ejemplo · antes, ahora y después · qué pasa, por qué importa y qué propongo.
+- **Cuando no sabe la respuesta:** reconoce lo que no sabe, comparte el principio con el que lo analizaría y conecta con algo que sí conoce.
+- **Mitad del curso:** se compara con el diagnóstico de la clase 1, no con otras participantes.
+
 ## Para abrir
 
 «Hoy es la mitad del camino. No se comparen con nadie más: compárense con su clase 1.»
@@ -16,10 +23,19 @@
 - **45 a 55 ·** Retroalimentación de mitad de curso: una fortaleza consolidada y una prioridad para las clases 7 a 12.
 - **55 a 60 ·** Ajuste de metas para la simulación final y recordatorio del diploma.
 
+## Si el grupo es grande
+
+Con más de 10 participantes, divide en dos salas con una persona de apoyo que conozca la rúbrica para las presentaciones de avance; las preguntas al azar se hacen en las mismas salas con la ruleta compartida.
+
 ## Qué proyectar
 
 - El cronómetro y la ruleta del Anexo A en nivel 2 o 3.
 - Opcional: el Modo escenario durante la ronda de preguntas al azar.
+
+## Materiales listos
+
+- **Preguntas sorpresa:** ¿Qué ley cambiarías mañana? · ¿Las redes sociales unen o separan? · ¿Qué le dirías a una niña que quiere ser como tú? · ¿Qué es más importante, la belleza o la inteligencia? · ¿Qué harías si no ganas?
+- **Salida honesta de ejemplo:** «No conozco a fondo esa ley, pero cualquier decisión así la evaluaría pensando primero en quienes más afecta…».
 
 ## Preguntas para el grupo
 

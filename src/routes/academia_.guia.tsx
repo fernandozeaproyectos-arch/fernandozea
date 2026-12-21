@@ -94,7 +94,7 @@ function Sections({ sections }: { sections: GuideSection[] }) {
         <Card
           key={section.title}
           title={section.title}
-          tone={/minuto a minuto|para abrir/i.test(section.title) ? "accent" : undefined}
+          tone={/minuto a minuto|para abrir|contenido clave/i.test(section.title) ? "accent" : undefined}
         >
           <Blocks blocks={section.blocks} />
         </Card>

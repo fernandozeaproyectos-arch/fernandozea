@@ -4,6 +4,13 @@
 - Prepara tu propia presentación de 60 segundos para modelarla.
 - Ten el cronómetro y la rúbrica común a la vista.
 
+## Contenido clave que debes dominar
+
+- **Hablar en público es un conjunto de habilidades que se entrenan,** no un don: ordenar una idea, elegir un ejemplo, sostener la mirada, hacer una pausa, responder una pregunta difícil.
+- **Método:** Pensar (qué quiero lograr y con quién), Cuestionar (qué sé, qué supongo, de dónde sale cada dato) y Comunicar (grabación, cronómetro y retroalimentación hasta que voz, cuerpo y mensaje digan lo mismo).
+- **Cómo se estudia cada clase en el campus:** aprender, entrenar, grabar la entrega y comprobar lo aprendido.
+- **Rúbrica común** de cinco criterios y tres metas observables que se comparan en la clase 12.
+
 ## Para abrir
 
 «Lo que grabemos hoy no es un examen: es su punto de partida. En la clase 12 lo van a ver otra vez y van a medir su avance.»
@@ -16,10 +23,19 @@
 - **45 a 55 ·** Una fortaleza y una prioridad por persona.
 - **55 a 60 ·** Metas, primera práctica de la semana y requisitos del diploma.
 
+## Si el grupo es grande
+
+Con más de 8 personas, los diagnósticos de 60 segundos se hacen en tríos (una presenta, una hace de público y una observa con la rúbrica); en plenaria presentan tres voluntarios. Tú rotas entre las salas.
+
 ## Qué proyectar
 
 - La diapositiva de las tres etapas del método.
 - El cronómetro durante las presentaciones.
+
+## Materiales listos
+
+- **Presentación modelo de 60 segundos** (prepara la tuya): quién soy en una frase · algo que solo yo puedo contar · para qué quiero hablar mejor · una frase de cierre.
+- **Metas vagas y afinadas:** «Perder el miedo» → «Hablar dos minutos sin leer» · «Hablar mejor» → «Menos de cinco muletillas por minuto».
 
 ## Preguntas para el grupo
 

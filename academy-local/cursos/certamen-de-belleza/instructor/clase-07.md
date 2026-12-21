@@ -3,6 +3,14 @@
 - Prepara diez frases para clasificar como hecho, opinión o creencia, de temas de actualidad.
 - Elige tres temas de debate respetuosos y relevantes para certámenes.
 
+## Contenido clave que debes dominar
+
+- **El jurado evalúa criterio, no solo fluidez.**
+- **Hecho** (se puede comprobar), **opinión** (una valoración propia) y **creencia heredada** (aprendida y nunca revisada).
+- **Cinco preguntas socráticas:** ¿qué afirmo exactamente? ¿Por qué lo creo? ¿Cómo lo sé? ¿Qué diría quien piensa distinto? ¿Qué me haría cambiar de opinión?
+- **Dos sesgos:** confirmación (buscar lo que confirma lo que pienso) y exceso de confianza (creer saber más de lo que sé).
+- **Debate:** exponer primero la mejor versión de la postura contraria.
+
 ## Para abrir
 
 «Una reina con criterio no repite lo que oyó: sabe por qué piensa lo que piensa y escucha a quien piensa distinto.»
@@ -15,10 +23,19 @@
 - **40 a 50 ·** Repreguntas del grupo, como lo haría un jurado, siempre con respeto.
 - **50 a 60 ·** Retroalimentación sobre criterio, respeto y claridad.
 
+## Si el grupo es grande
+
+El debate en parejas funciona con cualquier tamaño de grupo; las repreguntas en plenaria se limitan a tres parejas voluntarias.
+
 ## Qué proyectar
 
 - La diapositiva de las cinco preguntas socráticas.
 - Las frases para clasificar, una por una.
+
+## Materiales listos
+
+- **Frases para clasificar:** «El agua cubre la mayor parte del planeta» (hecho) · «Las mujeres son más intuitivas» (creencia heredada) · «La educación pública debería ser la prioridad del gobierno» (opinión) · «Los jóvenes no leen» (creencia que conviene comprobar) · «Este año subió la inflación» (hecho que se verifica con una fuente).
+- **Temas de debate respetuosos:** uniformes escolares · horario de verano · trabajo desde casa · redes sociales para menores de 13 años.
 
 ## Preguntas para el grupo
 
