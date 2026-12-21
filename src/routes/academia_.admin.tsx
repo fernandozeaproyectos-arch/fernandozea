@@ -129,21 +129,23 @@ function Admin() {
           height={900}
           className="h-16 w-auto object-contain"
         />
-        <Button asChild variant="outline">
-          <Link to="/academia/campus" search={{ preview: true }}>
-            Ver como estudiante
-          </Link>
-        </Button>
-        <Button asChild variant="outline">
-          <Link
-            to="/academia/guia"
-            search={{ curso: "certamen-de-belleza", clase: 0 }}
-            target="_blank"
-            rel="noopener"
-          >
-            Guía del instructor
-          </Link>
-        </Button>
+        <div className="flex flex-wrap gap-3">
+          <Button asChild variant="outline">
+            <Link to="/academia/campus" search={{ preview: true }}>
+              Ver como estudiante
+            </Link>
+          </Button>
+          <Button asChild variant="outline">
+            <Link
+              to="/academia/guia"
+              search={{ curso: "certamen-de-belleza", clase: 0 }}
+              target="_blank"
+              rel="noopener"
+            >
+              Guía del instructor
+            </Link>
+          </Button>
+        </div>
         <h1 data-campus-title className="font-display text-3xl sm:text-4xl">Administración del campus</h1>
       </header>
       <ManualReader kind="instructor" />

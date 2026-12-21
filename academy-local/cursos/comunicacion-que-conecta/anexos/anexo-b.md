@@ -109,7 +109,7 @@ Reto extra: vuelve a mencionar el objeto en tu cierre para que la apertura y el 
 
 ## Juego · Gesto con intención
 
-Aparece una frase. Dila en voz alta acompañándola con el gesto que mejor la refuerce: palmas, planos, dedos, mano en el pecho, el tiempo en el espacio. Después presiona **Ver respuesta** para ver una sugerencia y compárala con lo que hiciste. Hay más de una buena opción: lo importante es que el gesto tenga intención.
+Aparece una frase. Dila en voz alta acompañándola con el gesto que mejor la refuerce: palmas, planos, dedos, mano en el pecho, el tiempo en el espacio. Después presiona **Ver sugerencia** y compárala con lo que hiciste. Hay más de una buena opción: lo importante es que el gesto tenga intención.
 
 Material: lista Gestos
 

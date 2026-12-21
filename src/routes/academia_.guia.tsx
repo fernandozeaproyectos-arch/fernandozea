@@ -34,10 +34,12 @@ function Inline({ text }: { text: string }) {
   return (
     <>
       {text
-        .split(/(\*\*[^*]+\*\*)/g)
+        .split(/(\*\*[^*]+\*\*|\*[^*\s][^*]*\*)/g)
         .map((part, index) =>
           part.startsWith("**") && part.endsWith("**") ? (
             <strong key={index}>{part.slice(2, -2)}</strong>
+          ) : part.length > 2 && part.startsWith("*") && part.endsWith("*") ? (
+            <em key={index}>{part.slice(1, -1)}</em>
           ) : (
             <span key={index}>{part}</span>
           ),
@@ -79,7 +81,7 @@ function Card({ title, children, tone }: { title: string; children: ReactNode; t
     <section
       className={`break-inside-avoid rounded-xl border p-5 sm:p-6 ${
         tone === "accent" ? "border-gold/50 bg-gold/5" : "border-border bg-card"
-      }`}
+      } print:border-neutral-300 print:bg-white print:text-black`}
     >
       <h2 className="mb-3 font-display text-xl">{title}</h2>
       {children}
@@ -94,7 +96,9 @@ function Sections({ sections }: { sections: GuideSection[] }) {
         <Card
           key={section.title}
           title={section.title}
-          tone={/minuto a minuto|para abrir|contenido clave/i.test(section.title) ? "accent" : undefined}
+          tone={
+            /minuto a minuto|para abrir|contenido clave/i.test(section.title) ? "accent" : undefined
+          }
         >
           <Blocks blocks={section.blocks} />
         </Card>
@@ -139,7 +143,10 @@ function InstructorGuidePage() {
   const label = previewCourseOptions.find(({ slug }) => slug === curso)?.label ?? "";
 
   return (
-    <main className="mx-auto max-w-4xl space-y-6 px-4 py-8 print:max-w-none print:px-0 print:py-0">
+    <main className="mx-auto max-w-4xl space-y-6 px-4 py-8 print:max-w-none print:px-0 print:py-0 print:text-black">
+      <style>
+        {"@media print { html, body { background: #fff !important; color: #000 !important; } }"}
+      </style>
       <header className="space-y-4">
         <p className="text-sm uppercase tracking-widest text-muted-foreground">
           Privado · Solo para instructores

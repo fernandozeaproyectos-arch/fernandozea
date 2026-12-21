@@ -6,8 +6,7 @@
 
 ## Lo que vas a lograr
 
-- Conducir una conversación difícil simulada aplicando las herramientas del curso y evaluarla con la
-  rúbrica.
+- Conducir una conversación difícil simulada aplicando las herramientas del curso y evaluarla con la rúbrica.
 - Comparar tu mapa de 8 competencias y tu diagnóstico de la clase 1 con tu desempeño actual.
 - Diseñar un plan semanal de práctica para sostener tus avances en la vida diaria.
 
@@ -50,17 +49,9 @@ tu proyecto.
 
 ## Lo que dice la evidencia
 
-- **Ericsson, Krampe y Tesch-Römer (1993)** mostraron que la mejora sostenida depende de la práctica
-  deliberada: objetivos concretos, retroalimentación y repetición enfocada. El proyecto final y tu
-  plan siguen esa lógica.
-- **Kruger y Dunning (1999)**, que viste en la clase 1, explican por qué comparamos tu autopercepción
-  con la grabación y con la rúbrica aplicada por otras personas: sin referencias externas, nos
-  calificamos mal.
-- **Mito desmentido:** “Un hábito se forma en 21 días”. **Lally et al. (2010)**, en el *European Journal of
-  Social Psychology*, siguieron a personas que adoptaban una conducta nueva: el tiempo hasta que se
-  volvía automática tuvo una mediana de 66 días, con enormes diferencias entre personas (de 18 a 254
-  días). Además, saltarse un día aislado no arruinó el proceso. Conclusión práctica: planea meses, no
-  semanas, y no abandones por un tropiezo.
+- **Ericsson, Krampe y Tesch-Römer (1993)** mostraron que la mejora sostenida depende de la práctica deliberada: objetivos concretos, retroalimentación y repetición enfocada. El proyecto final y tu plan siguen esa lógica.
+- **Kruger y Dunning (1999)**, que viste en la clase 1, explican por qué comparamos tu autopercepción con la grabación y con la rúbrica aplicada por otras personas: sin referencias externas, nos calificamos mal.
+- **Mito desmentido:** “Un hábito se forma en 21 días”. **Lally et al. (2010)**, en el *European Journal of Social Psychology*, siguieron a personas que adoptaban una conducta nueva: el tiempo hasta que se volvía automática tuvo una mediana de 66 días, con enormes diferencias entre personas (de 18 a 254 días). Además, saltarse un día aislado no arruinó el proceso. Conclusión práctica: planea meses, no semanas, y no abandones por un tropiezo.
 
 ## Ejemplo
 
@@ -93,24 +84,12 @@ Mientras lo ves, observa:
 
 Total aproximado: 60 minutos, en uno o dos días.
 
-1. **Elige y prepara (15 min).** Define la conversación, tu objetivo concreto y el mapa de las tres
-   conversaciones. Escribe tu frase de apertura y tu mensaje de hecho, emoción, necesidad y petición.
-   Dale a tu pareja de práctica una ficha breve: quién es, qué piensa y cómo suele reaccionar.
-2. **Graba la simulación (10 min).** Una sola toma de 6 a 8 minutos, de cuerpo medio y con buen
-   audio. Si te equivocas, sigue: también se evalúa cómo te recuperas.
-3. **Autoevaluación con la rúbrica (10 min).** Califica de 1 a 5: claridad de la petición, escucha y
-   paráfrasis, tono y cuerpo congruentes, manejo de la emoción, respeto por la otra persona, acuerdo o
-   siguiente paso. Anota el minuto exacto de un acierto y de una mejora.
-4. **Graba tu mensaje de 3 minutos (8 min).** Con cronómetro. Sube ambas grabaciones al **Coach **Este ejercicio es tu entrega: grábalo y entrégalo en la siguiente diapositiva.**
-   Interactivo** para revisar ritmo, pausas, muletillas y claridad, y compara su análisis con el de
-   tu diagnóstico.
-5. **Mapa final y comparación (7 min).** Califica de nuevo las 8 competencias. Después pon lado a lado
-   el mapa de la clase 1 y el de hoy, y mira tu diagnóstico. Escribe tres diferencias observables.
-6. **Plan de práctica de por vida (10 min).** Elige tres hábitos semanales pequeños y concretos, con
-   día y situación. Ejemplos: parafrasear antes de opinar en la junta de los lunes; una
-   retroalimentación de reconocimiento con situación, conducta e impacto cada viernes; cinco minutos
-   de respiración antes de una conversación tensa; revisar cada domingo qué conversación pospuse y
-   ponerle fecha.
+1. **Elige y prepara (15 min).** Define la conversación, tu objetivo concreto y el mapa de las tres conversaciones. Escribe tu frase de apertura y tu mensaje de hecho, emoción, necesidad y petición. Dale a tu pareja de práctica una ficha breve: quién es, qué piensa y cómo suele reaccionar.
+2. **Graba la simulación (10 min).** Una sola toma de 6 a 8 minutos, de cuerpo medio y con buen audio. Si te equivocas, sigue: también se evalúa cómo te recuperas.
+3. **Autoevaluación con la rúbrica (10 min).** Califica de 1 a 5: claridad de la petición, escucha y paráfrasis, tono y cuerpo congruentes, manejo de la emoción, respeto por la otra persona, acuerdo o siguiente paso. Anota el minuto exacto de un acierto y de una mejora.
+4. **Graba tu mensaje de 3 minutos (8 min).** Con cronómetro. Sube ambas grabaciones al **Coach Interactivo** para revisar ritmo, pausas, muletillas y claridad, y compara su análisis con el de tu diagnóstico. **Este ejercicio es tu entrega: grábalo y entrégalo en la siguiente diapositiva.**
+5. **Mapa final y comparación (7 min).** Califica de nuevo las 8 competencias. Después pon lado a lado el mapa de la clase 1 y el de hoy, y mira tu diagnóstico. Escribe tres diferencias observables.
+6. **Plan de práctica de por vida (10 min).** Elige tres hábitos semanales pequeños y concretos, con día y situación. Ejemplos: parafrasear antes de opinar en la junta de los lunes; una retroalimentación de reconocimiento con situación, conducta e impacto cada viernes; cinco minutos de respiración antes de una conversación tensa; revisar cada domingo qué conversación pospuse y ponerle fecha.
 
 ## Mi práctica
 

@@ -88,14 +88,7 @@ Este es tu **diagnóstico de punto de partida**. No buscas que salga perfecto; b
 
 5. **Coach Interactivo.** Analiza la grabación con el Coach Interactivo para revisar ritmo, pausas y muletillas. Úsalo como una segunda mirada, no como un juez definitivo.
 
-6. **Califícate con la rúbrica del curso (1 a 5)** en cada criterio:
-   - Conclusión primero: la decisión o idea principal aparece en los primeros 30 segundos.
-   - Adaptación a quien decide: hablas de lo que le importa a esa persona, no solo de tu trabajo.
-   - Evidencia clara: tus datos se entienden y se pueden verificar.
-   - Estructura y tiempo: pocas ideas, bien ordenadas, dentro del tiempo.
-   - Presencia: voz, mirada y pausas que transmiten seguridad.
-   - Manejo de preguntas: anticipas las objeciones probables.
-   - Petición concreta: terminas con una decisión o una acción, responsable y fecha.
+6. **Califícate con la rúbrica del curso (1 a 5)** en cada criterio: - Conclusión primero: la decisión o idea principal aparece en los primeros 30 segundos. - Adaptación a quien decide: hablas de lo que le importa a esa persona, no solo de tu trabajo. - Evidencia clara: tus datos se entienden y se pueden verificar. - Estructura y tiempo: pocas ideas, bien ordenadas, dentro del tiempo. - Presencia: voz, mirada y pausas que transmiten seguridad. - Manejo de preguntas: anticipas las objeciones probables. - Petición concreta: terminas con una decisión o una acción, responsable y fecha.
 
 Guarda tu grabación y tus calificaciones: son tu punto de comparación para la clase 12.
 

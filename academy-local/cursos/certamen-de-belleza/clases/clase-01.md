@@ -79,12 +79,7 @@ Este es tu **diagnóstico de punto de partida**. No prepares un discurso perfect
 3. **Graba en el Estudio de Práctica (45 s con cronómetro).** Elige la categoría de certamen. De pie, con luz de frente y la cámara a la altura de tus ojos. **Este ejercicio es tu entrega: grábalo y entrégalo en la siguiente diapositiva.**
 4. **Mira la toma completa una vez, sin detenerla (2 min).** Solo observa.
 5. **Analiza con el Coach Interactivo.** Autoriza el análisis y revisa tu ritmo, tus pausas y tus muletillas.
-6. **Califícate con la rúbrica (1 a 5)** en cada criterio:
-   - Claridad: ¿se entiende quién eres y qué te importa?
-   - Mirada: ¿se detiene en la cámara o se escapa?
-   - Sonrisa y expresión: ¿acompañan lo que dices?
-   - Voz y ritmo: volumen, velocidad y pausas.
-   - Postura: ¿estable y abierta, o con balanceos?
+6. **Califícate con la rúbrica (1 a 5)** en cada criterio: - Claridad: ¿se entiende quién eres y qué te importa? - Mirada: ¿se detiene en la cámara o se escapa? - Sonrisa y expresión: ¿acompañan lo que dices? - Voz y ritmo: volumen, velocidad y pausas. - Postura: ¿estable y abierta, o con balanceos?
 7. **Escribe tres metas observables (5 min)** con número, tiempo o conducta que se pueda ver.
 
 Guarda tu toma, tu reporte y tus calificaciones: vas a compararlos en la clase 12.

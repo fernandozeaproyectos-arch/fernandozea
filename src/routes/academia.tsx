@@ -780,7 +780,7 @@ function Academia() {
               hablas cada semana frente a un grupo real, recibes retroalimentación y mides tu avance
               mes con mes. Cada mensualidad incluye cuatro clases en vivo: sesión temática, dos
               sesiones de práctica con improvisación y discursos preparados, y una sesión de
-              evaluación. Al cierre de cada semestre, el Torneo de Oratoria del Club.
+              evaluación. Al cierre de cada semestre se celebra el Torneo de Oratoria del Club.
             </p>
             <p className="mt-3 max-w-2xl leading-relaxed text-muted-foreground">
               Abierto a cualquier persona, hayas tomado o no un curso con nosotros. Sin contratos:

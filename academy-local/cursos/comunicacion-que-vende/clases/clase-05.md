@@ -18,24 +18,12 @@ Los cursos de ventas suelen enseñar “técnicas de persuasión” como si fuer
 
 **Seis principios de la influencia, con su versión honesta y su versión tramposa:**
 
-- **Reciprocidad:** tendemos a corresponder a quien nos dio algo primero.
-  - Honesta: das valor real antes de vender (una clase útil, un diagnóstico gratuito, una guía).
-  - Tramposa: un “regalo” sin valor diseñado solo para generar culpa.
-- **Escasez:** valoramos más lo que es limitado.
-  - Honesta: el cupo real del taller, la fecha real de cierre de inscripciones.
-  - Tramposa: “últimos lugares” que nunca se acaban, cuentas regresivas que se reinician.
-- **Autoridad:** confiamos en quien sabe.
-  - Honesta: tu formación, tu experiencia y tus resultados verificables.
-  - Tramposa: títulos inflados, fotos con personas famosas que no te conocen, “experto internacional” sin respaldo.
-- **Prueba social:** miramos lo que hacen otros parecidos a nosotros.
-  - Honesta: testimonios reales y autorizados, número real de clientes.
-  - Tramposa: reseñas inventadas, cifras infladas, testimonios con resultados excepcionales presentados como típicos.
-- **Compromiso y coherencia:** queremos actuar de acuerdo con lo que ya dijimos o hicimos.
-  - Honesta: pequeños pasos que el cliente elige libremente (una sesión de prueba, un diagnóstico).
-  - Tramposa: hacer que el cliente diga “sí” a preguntas obvias para presionarlo después.
-- **Simpatía:** preferimos decir que sí a quien nos cae bien y se parece a nosotros.
-  - Honesta: interés genuino, puntos en común reales.
-  - Tramposa: halagos calculados, fingir intereses que no tienes.
+- **Reciprocidad:** tendemos a corresponder a quien nos dio algo primero. - Honesta: das valor real antes de vender (una clase útil, un diagnóstico gratuito, una guía). - Tramposa: un “regalo” sin valor diseñado solo para generar culpa.
+- **Escasez:** valoramos más lo que es limitado. - Honesta: el cupo real del taller, la fecha real de cierre de inscripciones. - Tramposa: “últimos lugares” que nunca se acaban, cuentas regresivas que se reinician.
+- **Autoridad:** confiamos en quien sabe. - Honesta: tu formación, tu experiencia y tus resultados verificables. - Tramposa: títulos inflados, fotos con personas famosas que no te conocen, “experto internacional” sin respaldo.
+- **Prueba social:** miramos lo que hacen otros parecidos a nosotros. - Honesta: testimonios reales y autorizados, número real de clientes. - Tramposa: reseñas inventadas, cifras infladas, testimonios con resultados excepcionales presentados como típicos.
+- **Compromiso y coherencia:** queremos actuar de acuerdo con lo que ya dijimos o hicimos. - Honesta: pequeños pasos que el cliente elige libremente (una sesión de prueba, un diagnóstico). - Tramposa: hacer que el cliente diga “sí” a preguntas obvias para presionarlo después.
+- **Simpatía:** preferimos decir que sí a quien nos cae bien y se parece a nosotros. - Honesta: interés genuino, puntos en común reales. - Tramposa: halagos calculados, fingir intereses que no tienes.
 
 **La prueba de la luz aplicada a cada principio.** Antes de usar cualquiera, pregúntate: *¿funcionaría igual si el cliente supiera exactamente lo que estoy haciendo?* La escasez real funciona aunque el cliente sepa que hay 20 lugares; la escasez falsa solo funciona si no lo sabe.
 

@@ -23,18 +23,10 @@ mensajes son cortantes), la gente cree a la conducta, no al discurso.
 
 Trabajaremos en cuatro frentes:
 
-1. **Claridad de lo que quieres proyectar.** Tres palabras que te gustaría que otros usaran para
-   describirte. No adjetivos genéricos (“profesional”, “responsable”), sino rasgos que te distingan
-   y que puedas demostrar con conductas.
-2. **FODA personal.** Tus **fortalezas** y **debilidades** (internas) y las **oportunidades** y
-   **amenazas** (externas) de tu entorno. El valor del FODA está en cruzarlo: ¿qué fortaleza te
-   permite aprovechar qué oportunidad?, ¿qué debilidad te expone a qué amenaza?
-3. **Presencia digital.** Hoy, antes de conocerte, muchas personas te buscan en internet. Revisa qué
-   encuentran: fotografía, descripción, publicaciones, comentarios antiguos. No se trata de fingir
-   una vida perfecta, sino de que lo que aparece sea coherente con lo que ofreces.
-4. **Relaciones con interés genuino.** Construir una red de contactos no es repartir tarjetas; es
-   interesarte de verdad por las personas, recordar lo que te contaron, aportar algo sin pedir nada a
-   cambio y dar seguimiento. Aquí se aplica todo lo que aprendiste de escucha (clase 5).
+1. **Claridad de lo que quieres proyectar.** Tres palabras que te gustaría que otros usaran para describirte. No adjetivos genéricos (“profesional”, “responsable”), sino rasgos que te distingan y que puedas demostrar con conductas.
+2. **FODA personal.** Tus **fortalezas** y **debilidades** (internas) y las **oportunidades** y **amenazas** (externas) de tu entorno. El valor del FODA está en cruzarlo: ¿qué fortaleza te permite aprovechar qué oportunidad?, ¿qué debilidad te expone a qué amenaza?
+3. **Presencia digital.** Hoy, antes de conocerte, muchas personas te buscan en internet. Revisa qué encuentran: fotografía, descripción, publicaciones, comentarios antiguos. No se trata de fingir una vida perfecta, sino de que lo que aparece sea coherente con lo que ofreces.
+4. **Relaciones con interés genuino.** Construir una red de contactos no es repartir tarjetas; es interesarte de verdad por las personas, recordar lo que te contaron, aportar algo sin pedir nada a cambio y dar seguimiento. Aquí se aplica todo lo que aprendiste de escucha (clase 5).
 
 Y una herramienta concreta: **presentarte**. Una versión de **30 segundos** (quién eres, qué haces
 y para quién, y una pregunta o puente para continuar la conversación) y una versión de **2 minutos**
@@ -42,19 +34,9 @@ y para quién, y una pregunta o puente para continuar la conversación) y una ve
 
 ## Lo que dice la evidencia
 
-- **Fiske, Cuddy y Glick (2007)**, en *Trends in Cognitive Sciences*, mostraron que juzgamos a los
-  demás en dos dimensiones universales: **calidez** (¿tiene buenas intenciones hacia mí?) y
-  **competencia** (¿es capaz de cumplirlas?). La calidez se evalúa primero y pesa mucho en cómo
-  reaccionamos.
-- **Willis y Todorov (2006)**, en *Psychological Science*, encontraron que formamos juicios
-  sobre rasgos como la confiabilidad a partir de una exposición de una décima de segundo a un rostro.
-  Las primeras impresiones son rápidas; por eso conviene que tu presencia sea coherente desde el
-  primer contacto. Pero una impresión rápida no es una sentencia: la conducta repetida la confirma o
-  la corrige.
-- **Mito desmentido:** “Para causar buena impresión, lo único que importa es demostrar lo competente que eres”.
-  La investigación de calidez y competencia indica que una persona percibida como muy competente pero
-  fría tiende a despertar respeto mezclado con envidia y desconfianza. En una presentación profesional, mostrar
-  interés por la otra persona no es un adorno: es la mitad del mensaje.
+- **Fiske, Cuddy y Glick (2007)**, en *Trends in Cognitive Sciences*, mostraron que juzgamos a los demás en dos dimensiones universales: **calidez** (¿tiene buenas intenciones hacia mí?) y **competencia** (¿es capaz de cumplirlas?). La calidez se evalúa primero y pesa mucho en cómo reaccionamos.
+- **Willis y Todorov (2006)**, en *Psychological Science*, encontraron que formamos juicios sobre rasgos como la confiabilidad a partir de una exposición de una décima de segundo a un rostro. Las primeras impresiones son rápidas; por eso conviene que tu presencia sea coherente desde el primer contacto. Pero una impresión rápida no es una sentencia: la conducta repetida la confirma o la corrige.
+- **Mito desmentido:** “Para causar buena impresión, lo único que importa es demostrar lo competente que eres”. La investigación de calidez y competencia indica que una persona percibida como muy competente pero fría tiende a despertar respeto mezclado con envidia y desconfianza. En una presentación profesional, mostrar interés por la otra persona no es un adorno: es la mitad del mensaje.
 
 ## Ejemplo
 
@@ -87,22 +69,12 @@ Mientras lo ves, observa:
 
 Total aproximado: 40 minutos, más la consulta a tres personas durante la semana.
 
-1. **Tus tres palabras (5 min).** Escribe las tres palabras con las que te gustaría que te
-   describieran. Para cada una, anota una conducta observable que la demuestre.
-2. **Tres personas, tres palabras (durante la semana).** Pide a tres personas de contextos distintos
-   (trabajo, familia, amistad) que te describan con tres palabras. Pídelo por escrito y aclara que
-   buscas honestidad. Agradece sin discutir.
-3. **Comparación (5 min).** Coloca lado a lado tus palabras y las recibidas. ¿Qué coincide?, ¿qué te
-   sorprende?, ¿qué conducta tuya explica la diferencia?
-4. **FODA personal (10 min).** Completa los cuatro cuadrantes con al menos tres elementos cada uno.
-   Después escribe dos cruces: una fortaleza que aproveche una oportunidad y una acción que proteja
-   una debilidad frente a una amenaza.
-5. **Auditoría digital (10 min).** Busca tu nombre en un buscador y revisa tus perfiles. Califica de
-   1 a 5: fotografía actual y profesional, descripción clara, publicaciones coherentes con tus tres
-   palabras. Define tres cambios concretos.
-6. **Tus presentaciones (10 min).** Escribe tu versión de 30 segundos y la de 2 minutos. Grábalas con **Este ejercicio es tu entrega: grábalo y entrégalo en la siguiente diapositiva.**
-   cronómetro y súbelas al **Coach Interactivo**: revisa duración, muletillas y si tu tono transmite
-   calidez además de competencia.
+1. **Tus tres palabras (5 min).** Escribe las tres palabras con las que te gustaría que te describieran. Para cada una, anota una conducta observable que la demuestre.
+2. **Tres personas, tres palabras (durante la semana).** Pide a tres personas de contextos distintos (trabajo, familia, amistad) que te describan con tres palabras. Pídelo por escrito y aclara que buscas honestidad. Agradece sin discutir.
+3. **Comparación (5 min).** Coloca lado a lado tus palabras y las recibidas. ¿Qué coincide?, ¿qué te sorprende?, ¿qué conducta tuya explica la diferencia?
+4. **FODA personal (10 min).** Completa los cuatro cuadrantes con al menos tres elementos cada uno. Después escribe dos cruces: una fortaleza que aproveche una oportunidad y una acción que proteja una debilidad frente a una amenaza.
+5. **Auditoría digital (10 min).** Busca tu nombre en un buscador y revisa tus perfiles. Califica de 1 a 5: fotografía actual y profesional, descripción clara, publicaciones coherentes con tus tres palabras. Define tres cambios concretos.
+6. **Tus presentaciones (10 min).** Escribe tu versión de 30 segundos y la de 2 minutos. Grábalas con **Este ejercicio es tu entrega: grábalo y entrégalo en la siguiente diapositiva.** cronómetro y súbelas al **Coach Interactivo**: revisa duración, muletillas y si tu tono transmite calidez además de competencia.
 
 ## Mi práctica
 
@@ -161,11 +133,7 @@ R: b · Las relaciones se construyen con interés genuino, escucha y reciprocida
 que recibiste y tus dos presentaciones escritas.
 
 - Inicio (5 min) y dudas sobre coherencia, calidez y competencia (10 min).
-- Práctica en tríos (35 min en Zoom, 50 en presencial). Simulamos un evento profesional. **Quien
-  habla** se presenta en 30 segundos y, si le piden más, en 2 minutos; **quien responde** actúa como
-  un contacto real que hace preguntas de seguimiento; **quien observa** usa la rúbrica (claridad,
-  escucha y paráfrasis, tono y cuerpo congruentes, siguiente paso) y anota las tres palabras con las
-  que describiría a quien habló. Al final se comparan con las palabras deseadas. Rotan los roles.
+- Práctica en tríos (35 min en Zoom, 50 en presencial). Simulamos un evento profesional. **Quien habla** se presenta en 30 segundos y, si le piden más, en 2 minutos; **quien responde** actúa como un contacto real que hace preguntas de seguimiento; **quien observa** usa la rúbrica (claridad, escucha y paráfrasis, tono y cuerpo congruentes, siguiente paso) y anota las tres palabras con las que describiría a quien habló. Al final se comparan con las palabras deseadas. Rotan los roles.
 - Cierre y tarea (10 min): aplicar los tres cambios de la auditoría digital.
 
 **Autodidacta.** Practica tus presentaciones con una persona de confianza y pídele sus tres

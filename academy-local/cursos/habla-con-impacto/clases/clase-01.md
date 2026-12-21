@@ -85,12 +85,7 @@ Este es tu **diagnóstico de punto de partida**. No prepares un discurso perfect
 
 4. **Analiza con el Coach Interactivo.** Autoriza el análisis de esta toma. Anota tu ritmo (palabras por minuto), tus pausas y tus muletillas. Ese reporte es tu **línea base**.
 
-5. **Califícate con la rúbrica (1 a 5)** en cada criterio:
-   - Claridad: ¿se entiende tu idea principal en una frase?
-   - Estructura: ¿hay inicio, desarrollo y cierre?
-   - Voz: volumen, ritmo y pausas.
-   - Cuerpo y mirada: postura, gestos y contacto con la cámara.
-   - Conexión: ¿suena a ti hablando con alguien, o a alguien recitando?
+5. **Califícate con la rúbrica (1 a 5)** en cada criterio: - Claridad: ¿se entiende tu idea principal en una frase? - Estructura: ¿hay inicio, desarrollo y cierre? - Voz: volumen, ritmo y pausas. - Cuerpo y mirada: postura, gestos y contacto con la cámara. - Conexión: ¿suena a ti hablando con alguien, o a alguien recitando?
 
 6. **Escribe tres metas observables (5 min)** con la forma: “En la clase 12 quiero ___, y lo voy a comprobar con ___”.
 

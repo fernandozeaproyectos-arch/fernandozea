@@ -23,22 +23,10 @@ defensa provoca otro juicio y la conversación se convierte en un juicio sin jue
 La alternativa que trabajaremos tiene cuatro pasos. Los vamos a llamar **hecho, emoción, necesidad y
 petición**:
 
-1. **Hecho (observación).** Lo que una cámara habría grabado: concreto, sin adjetivos ni
-   generalizaciones. “Ayer llegaste a las 9:40 y la junta era a las 9:00” es un hecho. “Siempre llegas
-   tarde” es una evaluación.
-2. **Emoción.** Lo que sientes, nombrado con precisión: preocupación, frustración, cansancio, tristeza,
-   inquietud. Cuidado con los **falsos sentimientos**: “siento que me ignoras”, “siento que me manipulas” o
-   “siento que no te importa” no describen lo que ocurre dentro de ti, sino lo que crees que la otra
-   persona te hizo. Son interpretaciones disfrazadas de emoción. Detrás de “siento que me ignoras” puede
-   haber tristeza, soledad o enojo; nombra eso.
-3. **Necesidad.** Lo que es valioso para ti y está en juego: respeto por tu tiempo, cooperación,
-   descanso, confianza, claridad. Distingue la necesidad de la **estrategia**. “Necesito que me
-   llames todos los días” es una estrategia; la necesidad puede ser cercanía o tranquilidad, y quizá
-   haya otras formas de atenderla.
-4. **Petición.** Una acción concreta, positiva (lo que sí quieres) y realizable ahora: “¿Podrías
-   avisarme por mensaje si vas a llegar más de diez minutos tarde?”. La diferencia entre **petición y
-   exigencia** no está en las palabras, sino en lo que pasa si la otra persona dice que no. Si
-   respondes con castigo o culpa, era una exigencia.
+1. **Hecho (observación).** Lo que una cámara habría grabado: concreto, sin adjetivos ni generalizaciones. “Ayer llegaste a las 9:40 y la junta era a las 9:00” es un hecho. “Siempre llegas tarde” es una evaluación.
+2. **Emoción.** Lo que sientes, nombrado con precisión: preocupación, frustración, cansancio, tristeza, inquietud. Cuidado con los **falsos sentimientos**: “siento que me ignoras”, “siento que me manipulas” o “siento que no te importa” no describen lo que ocurre dentro de ti, sino lo que crees que la otra persona te hizo. Son interpretaciones disfrazadas de emoción. Detrás de “siento que me ignoras” puede haber tristeza, soledad o enojo; nombra eso.
+3. **Necesidad.** Lo que es valioso para ti y está en juego: respeto por tu tiempo, cooperación, descanso, confianza, claridad. Distingue la necesidad de la **estrategia**. “Necesito que me llames todos los días” es una estrategia; la necesidad puede ser cercanía o tranquilidad, y quizá haya otras formas de atenderla.
+4. **Petición.** Una acción concreta, positiva (lo que sí quieres) y realizable ahora: “¿Podrías avisarme por mensaje si vas a llegar más de diez minutos tarde?”. La diferencia entre **petición y exigencia** no está en las palabras, sino en lo que pasa si la otra persona dice que no. Si respondes con castigo o culpa, era una exigencia.
 
 No es un guion rígido: es una manera de **pensar** qué ocurrió, **cuestionar** el juicio que traes y
 **comunicar** lo que necesitas para que la otra persona pueda colaborar.
@@ -49,18 +37,9 @@ me está pidiendo? Responder a la necesidad, y no al tono, suele bajar la tensi�
 
 ## Lo que dice la evidencia
 
-- **Rosenberg (2015)**, *Nonviolent Communication: A Language of Life* (3.ª ed.), propone los cuatro
-  componentes que adaptamos aquí: observación, sentimiento, necesidad y petición, así como la
-  distinción entre petición y exigencia y entre sentimientos y palabras que expresan interpretación.
-  Es un modelo práctico con amplia difusión en mediación, educación y salud; la investigación
-  controlada sobre sus efectos todavía es limitada, por eso lo enseñamos como herramienta y no como
-  fórmula garantizada.
-- La distinción entre hecho e inferencia conecta con la **escalera de inferencias** (Argyris, 1990)
-  que viste en la clase 3: un reproche suele ser una conclusión en lo alto de la escalera.
-- **Mito desmentido:** “Ser honesto es decir todo lo que pienso, tal como lo pienso”. La honestidad no exige
-  juicios ni etiquetas. Puedes ser completamente sincero sobre lo que observas, sientes y necesitas
-  sin calificar a la otra persona. Lo que hiere no es la verdad, sino la evaluación presentada como
-  verdad.
+- **Rosenberg (2015)**, *Nonviolent Communication: A Language of Life* (3.ª ed.), propone los cuatro componentes que adaptamos aquí: observación, sentimiento, necesidad y petición, así como la distinción entre petición y exigencia y entre sentimientos y palabras que expresan interpretación. Es un modelo práctico con amplia difusión en mediación, educación y salud; la investigación controlada sobre sus efectos todavía es limitada, por eso lo enseñamos como herramienta y no como fórmula garantizada.
+- La distinción entre hecho e inferencia conecta con la **escalera de inferencias** (Argyris, 1990) que viste en la clase 3: un reproche suele ser una conclusión en lo alto de la escalera.
+- **Mito desmentido:** “Ser honesto es decir todo lo que pienso, tal como lo pienso”. La honestidad no exige juicios ni etiquetas. Puedes ser completamente sincero sobre lo que observas, sientes y necesitas sin calificar a la otra persona. Lo que hiere no es la verdad, sino la evaluación presentada como verdad.
 
 ## Ejemplo
 
@@ -92,27 +71,11 @@ Mientras lo ves, observa:
 
 Cronómetro a la mano. Total aproximado: 35 minutos.
 
-1. **Detector de evaluaciones (5 min).** Escribe cinco frases que hayas dicho o pensado esta semana
-   sobre alguien. Subraya cada palabra que sea juicio: “siempre”, “nunca”, “flojo”, “grosero”,
-   “exagerado”. Reescribe cada frase como lo que habría grabado una cámara.
-2. **Seis reproches transformados (12 min, 2 min cada uno).** Convierte estos reproches en mensajes
-   de hecho, emoción, necesidad y petición:
-   - En el trabajo: “Otra vez me mandas todo a última hora”.
-   - En pareja: “Estás pegado al celular, no te importo”.
-   - Con un hijo adolescente: “Eres un irresponsable, tu cuarto es un desastre”.
-   - Con un amigo: “Solo me buscas cuando necesitas algo”.
-   - Con un cliente: “Ustedes nunca pagan a tiempo”.
-   - Con un compañero de equipo: “Te luces con mi trabajo en las juntas”.
-   Revisa cada uno: ¿el hecho es observable?, ¿la emoción es tuya y no una acusación?, ¿la necesidad
-   es universal y no una estrategia?, ¿la petición es concreta y admite un no?
-3. **Tu situación real (8 min).** Elige una molestia actual que no hayas expresado. Escribe tu
-   mensaje de cuatro pasos y léelo en voz alta tres veces, hasta que suene natural y no a fórmula.
-4. **Grabación (5 min).** Grábate diciendo el mensaje como si la persona estuviera frente a ti **Este ejercicio es tu entrega: grábalo y entrégalo en la siguiente diapositiva.**
-   (máximo 60 segundos). Observa: ¿tu tono acompaña o contradice las palabras? Sube la grabación al
-   **Coach Interactivo** para revisar ritmo, muletillas y congruencia del tono.
-5. **Recibir una crítica (5 min).** Imagina que te dicen: “Contigo no se puede hablar”. Escribe una
-   respuesta que adivine el hecho, la emoción y la necesidad de la otra persona: “¿Te refieres a lo de
-   ayer en la junta? ¿Sentiste frustración porque necesitabas que te dejara terminar?”.
+1. **Detector de evaluaciones (5 min).** Escribe cinco frases que hayas dicho o pensado esta semana sobre alguien. Subraya cada palabra que sea juicio: “siempre”, “nunca”, “flojo”, “grosero”, “exagerado”. Reescribe cada frase como lo que habría grabado una cámara.
+2. **Seis reproches transformados (12 min, 2 min cada uno).** Convierte estos reproches en mensajes de hecho, emoción, necesidad y petición: - En el trabajo: “Otra vez me mandas todo a última hora”. - En pareja: “Estás pegado al celular, no te importo”. - Con un hijo adolescente: “Eres un irresponsable, tu cuarto es un desastre”. - Con un amigo: “Solo me buscas cuando necesitas algo”. - Con un cliente: “Ustedes nunca pagan a tiempo”. - Con un compañero de equipo: “Te luces con mi trabajo en las juntas”. Revisa cada uno: ¿el hecho es observable?, ¿la emoción es tuya y no una acusación?, ¿la necesidad es universal y no una estrategia?, ¿la petición es concreta y admite un no?
+3. **Tu situación real (8 min).** Elige una molestia actual que no hayas expresado. Escribe tu mensaje de cuatro pasos y léelo en voz alta tres veces, hasta que suene natural y no a fórmula.
+4. **Grabación (5 min).** Grábate diciendo el mensaje como si la persona estuviera frente a ti **Este ejercicio es tu entrega: grábalo y entrégalo en la siguiente diapositiva.** (máximo 60 segundos). Observa: ¿tu tono acompaña o contradice las palabras? Sube la grabación al **Coach Interactivo** para revisar ritmo, muletillas y congruencia del tono.
+5. **Recibir una crítica (5 min).** Imagina que te dicen: “Contigo no se puede hablar”. Escribe una respuesta que adivine el hecho, la emoción y la necesidad de la otra persona: “¿Te refieres a lo de ayer en la junta? ¿Sentiste frustración porque necesitabas que te dejara terminar?”.
 
 ## Mi práctica
 
@@ -169,14 +132,8 @@ R: b · La diferencia entre petición y exigencia se ve en la reacción ante el 
 **Mentoría (Zoom 60 min o presencial en Guadalajara 75 min).** Llega con tus seis reproches transformados y tu
 mensaje real escrito. Aula invertida: no repasamos teoría, practicamos.
 
-- Inicio (5 min) y dudas sobre falsos sentimientos y la diferencia entre necesidad y estrategia
-  (10 min).
-- Práctica en tríos (35 min en Zoom, 50 en presencial). Roles que rotan: **quien habla** dice su
-  mensaje de cuatro pasos; **quien responde** reacciona como lo haría la persona real, incluso con
-  una crítica dura; **quien observa** usa la rúbrica (claridad de la petición, tono y cuerpo
-  congruentes, respeto por la otra persona) y anota una frase exacta que funcionó y una que sonó a
-  juicio. En una segunda ronda, quien habla practica recibir la crítica traduciéndola a hecho,
-  emoción y necesidad.
+- Inicio (5 min) y dudas sobre falsos sentimientos y la diferencia entre necesidad y estrategia (10 min).
+- Práctica en tríos (35 min en Zoom, 50 en presencial). Roles que rotan: **quien habla** dice su mensaje de cuatro pasos; **quien responde** reacciona como lo haría la persona real, incluso con una crítica dura; **quien observa** usa la rúbrica (claridad de la petición, tono y cuerpo congruentes, respeto por la otra persona) y anota una frase exacta que funcionó y una que sonó a juicio. En una segunda ronda, quien habla practica recibir la crítica traduciéndola a hecho, emoción y necesidad.
 - Cierre y tarea (10 min): cada persona se compromete a decir su mensaje real esta semana.
 
 **Autodidacta.** Haz el mismo ejercicio con una persona de confianza que interprete a tu

@@ -32,8 +32,26 @@ function bulletCard(text: string): Card {
   return { body: [plain], reveal: [] };
 }
 
+/**
+ * The official manual's PDF extraction left an icon-font bullet (a private-use character) inside
+ * one paragraph ("  Conocimiento: …  Pensamiento crítico: …"). Each piece is shown as a bullet.
+ */
+const iconBullet = /\s*[\uE000-\uF8FF]\s*/;
+function expandIconBullets(blocks: SlideBlock[]): SlideBlock[] {
+  return blocks.flatMap((block) =>
+    block.kind === "paragraph" && iconBullet.test(block.text)
+      ? block.text
+          .split(iconBullet)
+          .map((part) => part.trim())
+          .filter(Boolean)
+          .map((part) => ({ ...block, text: `• ${part}` }))
+      : [block],
+  );
+}
+
 /** Groups a slide's blocks into plain blocks, example cards and bullet cards. */
-export function slideSegments(blocks: SlideBlock[]): Segment[] {
+export function slideSegments(input: SlideBlock[]): Segment[] {
+  const blocks = expandIconBullets(input);
   const segments: Segment[] = [];
   let cursor = 0;
   while (cursor < blocks.length) {

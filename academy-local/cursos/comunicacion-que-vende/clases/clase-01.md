@@ -80,14 +80,7 @@ Este es tu **diagnóstico de punto de partida**. No buscas que salga perfecto; b
 
 5. **Coach Interactivo.** Analiza la grabación con el Coach Interactivo para revisar ritmo, pausas y muletillas.
 
-6. **Califícate con la rúbrica del curso (1 a 5)** en cada criterio:
-   - Enfoque en el cliente: hablas de su situación y de lo que gana, no solo de tu producto.
-   - Propuesta de valor clara: se entiende en una frase qué ofreces y para quién.
-   - Evidencia honesta: pruebas reales, sin exagerar.
-   - Escucha y preguntas: entiendes antes de proponer.
-   - Manejo de objeciones: respondes dudas sin presionar.
-   - Cierre con siguiente paso: pides algo concreto y respetas la respuesta.
-   - Integridad: nada que no puedas explicar abiertamente.
+6. **Califícate con la rúbrica del curso (1 a 5)** en cada criterio: - Enfoque en el cliente: hablas de su situación y de lo que gana, no solo de tu producto. - Propuesta de valor clara: se entiende en una frase qué ofreces y para quién. - Evidencia honesta: pruebas reales, sin exagerar. - Escucha y preguntas: entiendes antes de proponer. - Manejo de objeciones: respondes dudas sin presionar. - Cierre con siguiente paso: pides algo concreto y respetas la respuesta. - Integridad: nada que no puedas explicar abiertamente.
 
 Guarda tu grabación y tus calificaciones: son tu punto de comparación para la clase 12.
 

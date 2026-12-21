@@ -199,35 +199,7 @@
     },
     {
      "kind": "paragraph",
-     "text": "6. **Califícate con la rúbrica del curso (1 a 5)** en cada criterio:"
-    },
-    {
-     "kind": "paragraph",
-     "text": "• Enfoque en el cliente: hablas de su situación y de lo que gana, no solo de tu producto."
-    },
-    {
-     "kind": "paragraph",
-     "text": "• Propuesta de valor clara: se entiende en una frase qué ofreces y para quién."
-    },
-    {
-     "kind": "paragraph",
-     "text": "• Evidencia honesta: pruebas reales, sin exagerar."
-    },
-    {
-     "kind": "paragraph",
-     "text": "• Escucha y preguntas: entiendes antes de proponer."
-    },
-    {
-     "kind": "paragraph",
-     "text": "• Manejo de objeciones: respondes dudas sin presionar."
-    },
-    {
-     "kind": "paragraph",
-     "text": "• Cierre con siguiente paso: pides algo concreto y respetas la respuesta."
-    },
-    {
-     "kind": "paragraph",
-     "text": "• Integridad: nada que no puedas explicar abiertamente."
+     "text": "6. **Califícate con la rúbrica del curso (1 a 5)** en cada criterio: - Enfoque en el cliente: hablas de su situación y de lo que gana, no solo de tu producto. - Propuesta de valor clara: se entiende en una frase qué ofreces y para quién. - Evidencia honesta: pruebas reales, sin exagerar. - Escucha y preguntas: entiendes antes de proponer. - Manejo de objeciones: respondes dudas sin presionar. - Cierre con siguiente paso: pides algo concreto y respetas la respuesta. - Integridad: nada que no puedas explicar abiertamente."
     },
     {
      "kind": "paragraph",
@@ -1743,75 +1715,27 @@
     },
     {
      "kind": "paragraph",
-     "text": "• **Reciprocidad:** tendemos a corresponder a quien nos dio algo primero."
+     "text": "• **Reciprocidad:** tendemos a corresponder a quien nos dio algo primero. - Honesta: das valor real antes de vender (una clase útil, un diagnóstico gratuito, una guía). - Tramposa: un “regalo” sin valor diseñado solo para generar culpa."
     },
     {
      "kind": "paragraph",
-     "text": "• Honesta: das valor real antes de vender (una clase útil, un diagnóstico gratuito, una guía)."
+     "text": "• **Escasez:** valoramos más lo que es limitado. - Honesta: el cupo real del taller, la fecha real de cierre de inscripciones. - Tramposa: “últimos lugares” que nunca se acaban, cuentas regresivas que se reinician."
     },
     {
      "kind": "paragraph",
-     "text": "• Tramposa: un “regalo” sin valor diseñado solo para generar culpa."
+     "text": "• **Autoridad:** confiamos en quien sabe. - Honesta: tu formación, tu experiencia y tus resultados verificables. - Tramposa: títulos inflados, fotos con personas famosas que no te conocen, “experto internacional” sin respaldo."
     },
     {
      "kind": "paragraph",
-     "text": "• **Escasez:** valoramos más lo que es limitado."
+     "text": "• **Prueba social:** miramos lo que hacen otros parecidos a nosotros. - Honesta: testimonios reales y autorizados, número real de clientes. - Tramposa: reseñas inventadas, cifras infladas, testimonios con resultados excepcionales presentados como típicos."
     },
     {
      "kind": "paragraph",
-     "text": "• Honesta: el cupo real del taller, la fecha real de cierre de inscripciones."
+     "text": "• **Compromiso y coherencia:** queremos actuar de acuerdo con lo que ya dijimos o hicimos. - Honesta: pequeños pasos que el cliente elige libremente (una sesión de prueba, un diagnóstico). - Tramposa: hacer que el cliente diga “sí” a preguntas obvias para presionarlo después."
     },
     {
      "kind": "paragraph",
-     "text": "• Tramposa: “últimos lugares” que nunca se acaban, cuentas regresivas que se reinician."
-    },
-    {
-     "kind": "paragraph",
-     "text": "• **Autoridad:** confiamos en quien sabe."
-    },
-    {
-     "kind": "paragraph",
-     "text": "• Honesta: tu formación, tu experiencia y tus resultados verificables."
-    },
-    {
-     "kind": "paragraph",
-     "text": "• Tramposa: títulos inflados, fotos con personas famosas que no te conocen, “experto internacional” sin respaldo."
-    },
-    {
-     "kind": "paragraph",
-     "text": "• **Prueba social:** miramos lo que hacen otros parecidos a nosotros."
-    },
-    {
-     "kind": "paragraph",
-     "text": "• Honesta: testimonios reales y autorizados, número real de clientes."
-    },
-    {
-     "kind": "paragraph",
-     "text": "• Tramposa: reseñas inventadas, cifras infladas, testimonios con resultados excepcionales presentados como típicos."
-    },
-    {
-     "kind": "paragraph",
-     "text": "• **Compromiso y coherencia:** queremos actuar de acuerdo con lo que ya dijimos o hicimos."
-    },
-    {
-     "kind": "paragraph",
-     "text": "• Honesta: pequeños pasos que el cliente elige libremente (una sesión de prueba, un diagnóstico)."
-    },
-    {
-     "kind": "paragraph",
-     "text": "• Tramposa: hacer que el cliente diga “sí” a preguntas obvias para presionarlo después."
-    },
-    {
-     "kind": "paragraph",
-     "text": "• **Simpatía:** preferimos decir que sí a quien nos cae bien y se parece a nosotros."
-    },
-    {
-     "kind": "paragraph",
-     "text": "• Honesta: interés genuino, puntos en común reales."
-    },
-    {
-     "kind": "paragraph",
-     "text": "• Tramposa: halagos calculados, fingir intereses que no tienes."
+     "text": "• **Simpatía:** preferimos decir que sí a quien nos cae bien y se parece a nosotros. - Honesta: interés genuino, puntos en común reales. - Tramposa: halagos calculados, fingir intereses que no tienes."
     },
     {
      "kind": "paragraph",
@@ -6268,7 +6192,7 @@
     },
     {
      "kind": "paragraph",
-     "text": "Aparece una frase. Dila en voz alta acompañándola con el gesto que mejor la refuerce: palmas, planos, dedos, mano en el pecho, el tiempo en el espacio. Después presiona **Ver respuesta** para ver una sugerencia y compárala con lo que hiciste. Hay más de una buena opción: lo importante es que el gesto tenga intención."
+     "text": "Aparece una frase. Dila en voz alta acompañándola con el gesto que mejor la refuerce: palmas, planos, dedos, mano en el pecho, el tiempo en el espacio. Después presiona **Ver sugerencia** y compárala con lo que hiciste. Hay más de una buena opción: lo importante es que el gesto tenga intención."
     },
     {
      "kind": "paragraph",

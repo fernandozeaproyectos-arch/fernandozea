@@ -787,12 +787,14 @@ function AgilityGym({ unit, preview, accountId, onDraftChange }: ToolProps) {
               {challenge.answer &&
                 (revealed ? (
                   <p className="campus-rise rounded-xl border border-emerald-300/50 bg-emerald-500/10 px-4 py-3 text-lg text-emerald-100">
-                    <b className="text-emerald-200">Respuesta: </b>
+                    <b className="text-emerald-200">
+                      {game.list === "gestos" ? "Sugerencia: " : "Respuesta: "}
+                    </b>
                     {challenge.answer}
                   </p>
                 ) : (
                   <Button type="button" variant="outline" onClick={() => setRevealed(true)}>
-                    Ver respuesta
+                    {game.list === "gestos" ? "Ver sugerencia" : "Ver respuesta"}
                   </Button>
                 ))}
               {challenge.twists && twist >= 0 && (

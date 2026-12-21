@@ -89,14 +89,7 @@ Este es tu **diagnóstico de punto de partida**. No buscas que salga perfecto; b
 
 5. **Coach Interactivo.** Sube la grabación al Coach Interactivo para un análisis de claridad y estructura. Úsalo como una segunda mirada, no como un juez definitivo.
 
-6. **Califícate con la rúbrica (1 a 5)** en cada criterio:
-   - Claridad de la conclusión.
-   - Calidad de la evidencia.
-   - Adaptación a la audiencia.
-   - Historia que sostiene la idea.
-   - Respuesta a la objeción principal.
-   - Llamada a la acción concreta.
-   - Integridad: nada que no puedas explicar abiertamente.
+6. **Califícate con la rúbrica (1 a 5)** en cada criterio: - Claridad de la conclusión. - Calidad de la evidencia. - Adaptación a la audiencia. - Historia que sostiene la idea. - Respuesta a la objeción principal. - Llamada a la acción concreta. - Integridad: nada que no puedas explicar abiertamente.
 
 Guarda la grabación y tus calificaciones: son tu punto de comparación para la clase 12.
 
