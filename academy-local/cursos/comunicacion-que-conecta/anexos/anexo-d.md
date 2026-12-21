@@ -1,4 +1,4 @@
-# Anexo D · Mis fuentes y datos
+# Anexo D · Mi banco de datos
 
 Un dato bien elegido hace que la audiencia levante la mirada: convierte una opinión en algo que se puede comprobar. En una conversación importante (una negociación, una propuesta a tu jefa o jefe, una reunión de padres de familia), un dato confiable evita discusiones de «yo creo» contra «tú crees». Aquí aprendes a encontrar datos confiables, a comprobarlos y a decirlos en voz alta, y guardas los tuyos para usarlos en tus discursos y presentaciones.
 

@@ -2,6 +2,15 @@
 
 Los anexos son el gimnasio del curso: ahí el alumnado practica entre sesiones. Tu trabajo es presentarlos en vivo una vez, dejar una tarea concreta con cada uno y revisar después lo que hicieron. Esta sección te dice, anexo por anexo, qué decir, qué mostrar, qué pedir y qué revisar.
 
+En el menú del campus, los anexos aparecen agrupados por uso, con la Bitácora marcada como «Empieza aquí»:
+
+- **Entrena cada día:** C · Bitácora, J · Dicción y trabalenguas, B · Gimnasio, A · Ruleta e I · Teleprompter.
+- **Tus bancos:** D · Mi banco de datos, E · Mi banco de frases y F · Mi banco de historias.
+- **Prepara una presentación:** G · Planificador de discurso.
+- **Consulta:** H · Fichas de consulta.
+
+Aquí se explican en orden alfabético para que los encuentres rápido.
+
 Regla general para cualquier anexo:
 
 1. **Presenta un anexo a la vez, nunca todos juntos.** Cada uno se presenta en la clase donde se usa por primera vez (abajo se indica cuándo).
@@ -20,7 +29,7 @@ Regla general para cualquier anexo:
 **Paso a paso en la sesión (8 minutos):**
 
 1. Proyecta el anexo y lee el «Paso a paso».
-2. Recuerda en una frase la estructura de respuesta del curso (está en «Cómo usar» del propio anexo).
+2. Recuerda en una frase la estructura de respuesta del curso (está en «Antes de empezar» del propio anexo).
 3. Elige el primer nivel (en La Voz de una Reina, la primera categoría), presiona «Dame una pregunta» y respóndela tú en voz alta, como modelo. Respeta el tiempo.
 4. Pide una persona voluntaria. Presiona otra vez «Dame una pregunta» y deja que responda con el cronómetro a la vista.
 5. Da retroalimentación como indica la guía común: pregunta primero «¿qué notaste tú?», y después una fortaleza concreta y una sola prioridad.
@@ -92,7 +101,7 @@ Regla general para cualquier anexo:
 
 **En grupo grande o en Zoom:** haz la respiración y la articulación con todo el grupo al mismo tiempo; deja el resto para casa.
 
-## Anexo D · Mis fuentes y datos
+## Anexo D · Mi banco de datos
 
 **Para qué sirve:** enseña a encontrar, comprobar y decir datos sin inventar ni exagerar. Es el recurso que más credibilidad da.
 

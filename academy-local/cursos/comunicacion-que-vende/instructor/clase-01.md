@@ -1,5 +1,6 @@
 ## Antes de la sesión
 
+- **La primera grabación del curso es la autopresentación** (en la entrega de esta clase). Es la línea base de cada participante: guárdala, anota en tu registro dos fortalezas y una prioridad por persona, y tenla a la mano para compararla en la clase 12.
 - Revisa las fichas: qué vende cada participante y a quién.
 - Prepara tu propia oferta de dos minutos para modelar.
 

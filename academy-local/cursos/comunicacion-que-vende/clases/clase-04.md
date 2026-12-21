@@ -36,7 +36,7 @@ Ejemplo: “Ayudo a dueños de restaurantes que pierden clientes por las reseña
 - **¿Es verdadera?** Promete solo lo que puedes cumplir y demostrar.
 - **¿Es diferente?** ¿Por qué tú y no otra opción, incluida la opción de no hacer nada?
 
-**La prueba que acompaña.** Una propuesta de valor sin evidencia es una promesa. Acompáñala con una prueba concreta y verificable: un resultado medido, un caso real con autorización, una garantía clara o una demostración. Guarda tus pruebas en **Mis fuentes y datos** (Anexo D).
+**La prueba que acompaña.** Una propuesta de valor sin evidencia es una promesa. Acompáñala con una prueba concreta y verificable: un resultado medido, un caso real con autorización, una garantía clara o una demostración. Guarda tus pruebas en **Mi banco de datos** (Anexo D).
 
 **Testimonios honestos.** Un testimonio solo es válido si es real, de una persona que lo autorizó, y representa un resultado típico o se aclara que no lo es. Inventar o exagerar testimonios no solo daña tu reputación: en muchos países es publicidad engañosa.
 

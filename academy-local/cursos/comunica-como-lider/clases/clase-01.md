@@ -8,7 +8,7 @@
 
 - Explicar qué distingue una comunicación ejecutiva de una explicación cualquiera: propósito, conclusión y decisión.
 - Identificar cómo te perciben hoy en dos dimensiones, calidez y competencia, y cuál necesitas reforzar.
-- Grabar un diagnóstico de dos minutos sobre un proyecto real y calificarlo con la rúbrica del curso.
+- Grabar tu autopresentación y un diagnóstico sobre un proyecto real, y calificarlos con la rúbrica del curso.
 
 **Tiempo estimado:** estudio 15 min · entrenamiento 35 min · entrega 5 min.
 
@@ -42,7 +42,7 @@ Todas las clases siguen el mismo recorrido, en este orden:
 - **Comprueba:** repasas lo que te llevas y respondes un quiz de tres preguntas.
 - **Graba y entrega:** cuando un paso del entrenamiento te pide grabar, la diapositiva siguiente abre la grabadora para que lo hagas en ese momento. Una de esas grabaciones es tu entrega de la clase: el Coach Interactivo te da un reporte al instante y tu instructora o instructor te envía un informe de evaluación.
 
-**Herramientas que usarás todo el curso.** En los anexos tienes el **Planificador de discurso** (audiencia, estructura con tiempos y lista del día de la presentación), **Mis fuentes y datos**, **Mi banco de historias** y **Mi banco de frases**. Úsalos desde hoy con tu proyecto real.
+**Herramientas que usarás todo el curso.** En los anexos tienes el **Planificador de discurso** (audiencia, estructura con tiempos y lista del día de la presentación), **Mi banco de datos**, **Mi banco de historias** y **Mi banco de frases**. Úsalos desde hoy con tu proyecto real.
 
 ## Lo que dice la evidencia
 
@@ -80,9 +80,9 @@ Este es tu **diagnóstico de punto de partida**. No buscas que salga perfecto; b
 
 1. **Elige tu proyecto real (5 min).** Un proyecto, una propuesta o un problema de tu trabajo actual que tengas que presentar a alguien con poder de decisión: tu jefa o jefe, un comité, un cliente interno, tu socio. Escribe en una frase: “Necesito que ___ decida ___”.
 
-2. **Prepara sin guion (10 min).** Anota solo cuatro cosas: la decisión que buscas, la razón principal, un dato que la respalde y el siguiente paso. No escribas el texto completo.
+2. **Prepara sin guion (10 min).** Anota tu autopresentación en una frase (tu nombre, tu puesto y qué te trajo al curso) y cuatro cosas de tu proyecto: la decisión que buscas, la razón principal, un dato que la respalde y el siguiente paso. No escribas el texto completo.
 
-3. **Graba (2 min con cronómetro).** De pie o sentado como en una junta real, habla a la cámara como si fuera esa persona. Si te pasas del tiempo, no repitas: el exceso también es información. **Este ejercicio es tu entrega: grábalo y entrégalo en la siguiente diapositiva.**
+3. **Graba (2 min con cronómetro).** Empieza con tu autopresentación en unos 20 segundos. Después, de pie o con postura de junta real, habla a la cámara como si fuera esa persona. Si te pasas del tiempo, no repitas: el exceso también es información. **Este ejercicio es tu entrega: grábalo y entrégalo en la siguiente diapositiva.**
 
 4. **Observa (10 min).** Mira la grabación completa. Responde: ¿en qué segundo quedó clara la decisión que pides? ¿Cuánto tiempo hablaste de antecedentes? ¿Terminaste con un siguiente paso concreto?
 
@@ -104,7 +104,7 @@ Guarda tu grabación y tus calificaciones: son tu punto de comparación para la 
 - **Liderar es lograr que otros entiendan, decidan y actúen.** No necesitas un cargo para comunicar como líder.
 - **La comunicación ejecutiva tiene propósito, empieza por la conclusión y termina en una decisión.** Primero lo que importa; el detalle, cuando lo pidan.
 - **Te perciben por calidez y por competencia.** Preparación visible y respeto por el tiempo de los demás.
-- **Lo que practicaste:** grabaste un diagnóstico de dos minutos sobre un proyecto real y lo calificaste con la rúbrica del curso.
+- **Lo que practicaste:** grabaste tu autopresentación y un diagnóstico sobre un proyecto real, y los calificaste con la rúbrica del curso.
 - **En la siguiente clase:** aprenderás a ordenar cualquier mensaje de trabajo con la conclusión primero.
 
 ## Comprueba lo aprendido
@@ -162,7 +162,7 @@ Esta sesión es **en vivo para las dos modalidades** (autodidacta y mentoría), 
 
 ## Tu entrega
 
-**Consigna:** Diagnóstico: presenta tu proyecto real a la persona que decide, con la decisión que buscas, la razón principal, un dato y el siguiente paso.
+**Consigna:** Autopresentación y diagnóstico: preséntate en unos 20 segundos (tu nombre, tu puesto y qué te trajo al curso) y después presenta tu proyecto real a la persona que decide, con la decisión que buscas, la razón principal, un dato y el siguiente paso.
 
 **Duración:** de 1 min 40 s a 2 min 10 s.
 

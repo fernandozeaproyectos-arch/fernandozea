@@ -11,7 +11,7 @@
 7. **Repite con dos retos más.** Cuando resuelvas con claridad tres seguidos, sube de nivel.
 8. **Una vez por semana, presiona «Grabarme»** y escucha tu respuesta: ¿se entendió tu idea en la primera frase?
 
-## Cómo usar este banco de retos
+## Antes de empezar
 
 Cada reto te pide convencer a alguien, defender una postura o desarmar un argumento. Los temas son variados a propósito: quien persuade bien no depende de que el tema le resulte cómodo.
 

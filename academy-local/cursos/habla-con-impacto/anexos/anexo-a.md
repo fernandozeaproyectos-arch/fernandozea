@@ -11,7 +11,7 @@
 7. **Repite con dos preguntas más.** Cuando respondas con claridad tres seguidas, sube de nivel.
 8. **Una vez por semana, presiona «Grabarme»** y escucha tu respuesta: ¿se entendió tu idea en la primera frase?
 
-## Cómo usar este banco de preguntas
+## Antes de empezar
 
 Estas preguntas no buscan una respuesta correcta: entrenan tu capacidad de ordenar ideas bajo presión. Los temas son variados a propósito, porque en la vida real casi nunca eliges de qué te van a preguntar.
 

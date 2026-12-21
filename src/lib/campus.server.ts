@@ -83,7 +83,58 @@ type ProjectedUnit = z.infer<typeof courseSchema>["units"][number] & {
   editUnit?: string;
 };
 
-function splitIntroductionSections(units: z.infer<typeof courseSchema>["units"]): ProjectedUnit[] {
+/**
+ * Default reading order: a welcome to read first, the participant's starting point to fill in
+ * before class 2, and the base tools to consult; annexes by how they are used (daily training,
+ * personal banks, preparing a talk, reference). An order saved by an administrator still wins.
+ */
+const introductionOrder = [
+  "intro-1",
+  "intro-5",
+  "intro-8",
+  "intro-5-filosofia",
+  "intro-5-principios",
+  "intro-2",
+  "intro-3",
+  "intro-4",
+  "intro-7-diagnostico",
+  "intro-6",
+  "intro-6-contexto",
+  "intro-7",
+];
+export const annexOrder = [
+  "anexo-c",
+  "anexo-j",
+  "anexo-b",
+  "anexo-a",
+  "anexo-i",
+  "anexo-d",
+  "anexo-e",
+  "anexo-f",
+  "anexo-g",
+  "anexo-h",
+];
+
+function defaultOrder<T extends { id: string; kind: string }>(units: T[]): T[] {
+  const rank = (unit: T, position: number) => {
+    const list = unit.kind === "introduction" ? introductionOrder : annexOrder;
+    const known = list.indexOf(unit.id);
+    const kind = unit.kind === "introduction" ? 0 : unit.kind === "session" ? 1 : 2;
+    return [kind, known === -1 ? list.length : known, position] as const;
+  };
+  return units
+    .map((unit, position) => ({ unit, key: rank(unit, position) }))
+    .sort((a, b) => a.key[0] - b.key[0] || a.key[1] - b.key[1] || a.key[2] - b.key[2])
+    .map(({ unit }) => unit);
+}
+
+export function splitIntroductionSections(
+  units: z.infer<typeof courseSchema>["units"],
+): ProjectedUnit[] {
+  return defaultOrder(splitSections(units));
+}
+
+function splitSections(units: z.infer<typeof courseSchema>["units"]): ProjectedUnit[] {
   const sections = units.flatMap((unit) => {
     // Rewritten classes keep their reading edits under their own key (see liveCourse).
     const editUnit = (unit as { editUnit?: string }).editUnit;
@@ -139,7 +190,7 @@ function splitIntroductionSections(units: z.infer<typeof courseSchema>["units"])
     return [
       {
         ...unit,
-        title: "Actividad: prepara tu discurso",
+        title: "Antes de comunicar: prepara tu mensaje",
         blocks: unit.blocks.slice(6, 7),
         blockOffset: 6,
         answerSource: { unitId: unit.id, offset: 6 },

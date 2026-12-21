@@ -1,6 +1,6 @@
 # Anexo B · Gimnasio de agilidad mental
 
-Al vender, las preguntas y las objeciones llegan cuando menos las esperas. Aquí entrenas a responder con calma, honestidad y claridad en pocos segundos. Elige un juego y la dificultad, y presiona **Empezar cronómetro**: el gimnasio te da el material y te marca el tiempo.
+Al vender, las preguntas y las objeciones llegan cuando menos las esperas. Aquí entrenas a responder con calma, honestidad y claridad en pocos segundos.
 
 ## Paso a paso
 
@@ -12,13 +12,6 @@ Al vender, las preguntas y las objeciones llegan cuando menos las esperas. Aquí
 6. **En los juegos con respuesta** («¿Cómo se dice?», «Del casual al profesional», «Gesto con intención»), di primero tu versión y después presiona «Ver respuesta» para comparar.
 7. **Presiona «Otro reto»** y repite. Haz de tres a cinco retos al día.
 8. **Una vez por semana, presiona «Grabarme»** o activa el **Modo escenario** para practicar con murmullo de sala y aplausos.
-
-## Cómo entrenar aquí
-
-- Haz de tres a cinco retos al día, en voz alta, como si el cliente estuviera frente a ti.
-- Empieza en Fácil. Cuando resuelvas tres retos seguidos sin presionar ni titubear, sube de dificultad.
-- Si te bloqueas, vuelve a la pregunta: ¿qué necesita esta persona para poder decidir?
-- Usa **Grabarme** una vez por semana y escucha si suenas a conversación o a discurso.
 
 ## Juego · Véndelo en 30 segundos
 

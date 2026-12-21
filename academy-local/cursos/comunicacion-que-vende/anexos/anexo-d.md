@@ -1,4 +1,4 @@
-# Anexo D · Mis fuentes y datos
+# Anexo D · Mi banco de datos
 
 Un dato bien elegido hace que la audiencia levante la mirada: convierte una opinión en algo que se puede comprobar. Al vender, un dato verificable convierte una promesa en una prueba. Aquí aprendes a encontrar datos confiables, a comprobarlos y a decirlos en voz alta, y guardas tus pruebas: datos de tu mercado, resultados medidos de tus clientes y testimonios autorizados.
 

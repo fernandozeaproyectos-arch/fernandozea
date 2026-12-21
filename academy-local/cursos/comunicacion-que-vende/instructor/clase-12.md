@@ -1,5 +1,6 @@
 ## Antes de la sesión
 
+- **Pon lado a lado la autopresentación de la clase 1 y el proyecto final** de cada participante y califica ambas con la misma rúbrica antes de la sesión. Lleva anotada una diferencia observable por persona («en la clase 1 dijiste "este" nueve veces; hoy, dos»).
 - Ten el diagnóstico de cada participante.
 - Confirma asistencia de ambas modalidades y el orden.
 - Prepara objeciones para cada presentación, la rúbrica completa y la información del diploma.

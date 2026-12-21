@@ -161,7 +161,7 @@ Esta sesión es **en vivo para las dos modalidades** (autodidacta y mentoría), 
 
 ## Tu entrega
 
-**Consigna:** Preséntate y responde: ¿en qué situaciones de tu vida quieres hablar mejor y por qué? Es tu diagnóstico de punto de partida.
+**Consigna:** Autopresentación: preséntate (tu nombre, a qué te dedicas y qué te trajo al curso) y responde: ¿en qué situaciones de tu vida quieres hablar mejor y por qué? Es tu punto de partida.
 
 **Duración:** de 50 a 70 segundos.
 

@@ -73,7 +73,7 @@ Mientras lo ves, observa:
 
 ## Entrenamiento
 
-1. **Elige tres datos (5 min).** De tu proyecto real, escoge los tres datos más importantes para tu propuesta. Guárdalos con su fuente en **Mis fuentes y datos** de los anexos.
+1. **Elige tres datos (5 min).** De tu proyecto real, escoge los tres datos más importantes para tu propuesta. Guárdalos con su fuente en **Mi banco de datos** de los anexos.
 
 2. **Traduce cada uno (10 min con cronómetro).** Para cada dato, escribe una traducción usando una de las cinco formas: proporción, comparación, escala humana, antes y después o redondeo honesto.
 

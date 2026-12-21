@@ -1,4 +1,4 @@
-# Anexo D · Mis fuentes y datos
+# Anexo D · Mi banco de datos
 
 En la persuasión ética, la evidencia es lo que separa un argumento de una simple opinión: un dato bien elegido y bien citado hace que tu propuesta resista las preguntas difíciles. Aquí aprendes a encontrar datos confiables, a comprobarlos y a decirlos en voz alta, y guardas los tuyos para usarlos en tus discursos y presentaciones.
 

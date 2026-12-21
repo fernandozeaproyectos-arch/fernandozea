@@ -78,13 +78,19 @@ const sectionStyles: Record<
   string,
   { icon: typeof BookOpen; text: string; border: string; header: string }
 > = {
-  "Introducción y fichas": {
-    icon: ClipboardList,
+  Bienvenida: {
+    icon: BookOpen,
     text: "text-sky-300",
     border: "border-sky-400/25",
     header: "bg-sky-400/10",
   },
-  "Preparación para el curso": {
+  "Tu punto de partida": {
+    icon: ClipboardList,
+    text: "text-rose-300",
+    border: "border-rose-400/25",
+    header: "bg-rose-400/10",
+  },
+  "Herramientas base": {
     icon: Compass,
     text: "text-violet-300",
     border: "border-violet-400/25",
@@ -107,10 +113,25 @@ const sectionStyles: Record<
 function sectionGroup(unit: Course["units"][number]) {
   if (unit.kind === "session") return "Clases";
   if (unit.kind === "annex") return "Anexos";
-  return ["intro-1", "intro-2", "intro-3"].includes(unit.id)
-    ? "Introducción y fichas"
-    : "Preparación para el curso";
+  if (["intro-2", "intro-3", "intro-4", "intro-7-diagnostico"].includes(unit.id))
+    return "Tu punto de partida";
+  if (["intro-6", "intro-6-contexto", "intro-7"].includes(unit.id)) return "Herramientas base";
+  return "Bienvenida";
 }
+
+/** Annexes are grouped by how they are used; the training log is where practice starts. */
+const annexGroups: Record<string, string> = {
+  "anexo-c": "Entrena cada día",
+  "anexo-j": "Entrena cada día",
+  "anexo-b": "Entrena cada día",
+  "anexo-a": "Entrena cada día",
+  "anexo-i": "Entrena cada día",
+  "anexo-d": "Tus bancos",
+  "anexo-e": "Tus bancos",
+  "anexo-f": "Tus bancos",
+  "anexo-g": "Prepara una presentación",
+  "anexo-h": "Consulta",
+};
 
 // The campus server supplies course data after checking the current enrollment.
 export function CourseReader({
@@ -667,8 +688,12 @@ export function CourseReader({
                   </span>
                 </div>
                 <ul className="space-y-0.5 p-1">
-                  {section.indexes.map((index) => {
+                  {section.indexes.map((index, position) => {
                     const item = course.units[index];
+                    const annexGroup = item.kind === "annex" ? annexGroups[item.id] : undefined;
+                    const previous = course.units[section.indexes[position - 1]];
+                    const newGroup =
+                      !!annexGroup && (!previous || annexGroups[previous.id] !== annexGroup);
 
                     const state = progress[index];
                     const current = selected === index;
@@ -680,6 +705,11 @@ export function CourseReader({
                           : Circle;
                     return (
                       <li key={item.id}>
+                        {newGroup && (
+                          <p className="px-2 pb-0.5 pt-2 text-[11px] font-semibold text-emerald-200/80">
+                            {annexGroup}
+                          </p>
+                        )}
                         <button
                           type="button"
                           aria-current={current ? "step" : undefined}
@@ -701,7 +731,14 @@ export function CourseReader({
                                   : "text-muted-foreground/60"
                             }`}
                           />
-                          <span className="min-w-0 flex-1">{indexLabel(item)}</span>
+                          <span className="min-w-0 flex-1">
+                            {indexLabel(item)}
+                            {item.id === "anexo-c" && (
+                              <span className="ml-1.5 inline-block rounded-full bg-emerald-400/15 px-1.5 text-[10px] font-semibold uppercase tracking-wide text-emerald-300">
+                                Empieza aquí
+                              </span>
+                            )}
+                          </span>
                           {(state.total > 0 || state.practice !== null) && (
                             <span className="shrink-0 pt-px text-[11px] tabular-nums text-muted-foreground">
                               {state.total > 0 && `${state.answered}/${state.total}`}
@@ -787,11 +824,11 @@ export function CourseReader({
             </Button>
           </div>
           <p className="text-xs text-muted-foreground">
-            Recorrido del estudiante: {structure.introduction} secciones de introducción y fichas →{" "}
-            {structure.sessions} clases (la 1, la 6 y la 12 en vivo en las dos modalidades) →{" "}
-            {structure.annexes} anexos · Además: Videoteca de Oratoria, Estudio de Práctica con
-            Coach Interactivo y Mi ficha con diplomas. Simulación con todas las clases abiertas; los
-            cambios son temporales.
+            Recorrido del estudiante: {structure.introduction} secciones de introducción
+            (bienvenida, punto de partida y herramientas base) → {structure.sessions} clases (la 1,
+            la 6 y la 12 en vivo en las dos modalidades) → {structure.annexes} anexos · Además:
+            Videoteca de Oratoria, Estudio de Práctica con Coach Interactivo y Mi ficha con
+            diplomas. Simulación con todas las clases abiertas; los cambios son temporales.
           </p>
         </div>
       )}

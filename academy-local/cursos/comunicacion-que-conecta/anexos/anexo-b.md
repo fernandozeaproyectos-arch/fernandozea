@@ -1,6 +1,6 @@
 # Anexo B · Gimnasio de agilidad mental
 
-Aquí entrenas lo que pasa en una conversación real: escuchar, nombrar lo que sientes, pedir, poner límites y responder sin atacar, todo en pocos segundos. Elige un juego y la dificultad, y presiona **Empezar cronómetro**: el gimnasio te da la situación o las palabras y te marca el tiempo.
+Aquí entrenas lo que pasa en una conversación real: escuchar, nombrar lo que sientes, pedir, poner límites y responder sin atacar, todo en pocos segundos.
 
 ## Paso a paso
 
@@ -12,13 +12,6 @@ Aquí entrenas lo que pasa en una conversación real: escuchar, nombrar lo que s
 6. **En los juegos con respuesta** («¿Cómo se dice?», «Del casual al profesional», «Gesto con intención»), di primero tu versión y después presiona «Ver respuesta» para comparar.
 7. **Presiona «Otro reto»** y repite. Haz de tres a cinco retos al día.
 8. **Una vez por semana, presiona «Grabarme»** o activa el **Modo escenario** para practicar con murmullo de sala y aplausos.
-
-## Cómo entrenar aquí
-
-- Haz de tres a cinco retos al día, en voz alta, como si la otra persona estuviera frente a ti.
-- Si practicas en pareja, una persona lee el reto y la otra responde; después cambien de papel.
-- Empieza en Fácil. Cuando resuelvas tres retos seguidos con calma y claridad, sube de dificultad.
-- Usa **Grabarme** una vez por semana y escucha tu tono: ¿suenas firme y respetuoso a la vez?
 
 ## Juego · Ponle nombre
 

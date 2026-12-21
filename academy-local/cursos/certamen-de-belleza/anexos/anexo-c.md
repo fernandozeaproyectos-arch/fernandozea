@@ -12,12 +12,6 @@ Tu bitácora es tu diario de práctica. Hablar bien se entrena como un deporte: 
 6. **Lee lo que anotaste en «lo que voy a mejorar»** antes de tu siguiente práctica: ese es tu objetivo del día.
 7. **Meta del curso:** al menos tres prácticas por semana. Sube un escalón de la «Escalera de práctica en la vida diaria» cada semana.
 
-## Cómo se usa, en dos pasos
-
-- **Paso 1 · Practica.** Presiona **Empezar rutina** y sigue los cinco pasos: cada uno trae su instrucción, su material y su cronómetro. También puedes practicar por tu cuenta (la entrega de una clase, la ruleta del Anexo A o el gimnasio del Anexo B).
-- **Paso 2 · Anota.** Al terminar, llena el registro: fecha, qué practicaste, cuántos minutos, cómo te sentiste, lo que te salió bien y lo que vas a mejorar la próxima vez.
-- **La meta:** al menos tres prácticas por semana hasta el certamen. Lo que anotas en «lo que voy a mejorar» es tu objetivo para la siguiente práctica.
-
 ## Rutina guiada de 15 minutos
 
 1. **Respiración (2 min).** De pie, con la postura de pasarela y los hombros sueltos, respira con el abdomen: inhala en cuatro tiempos, sostén cuatro y exhala en seis. Así entras tranquila al escenario. [respiración]

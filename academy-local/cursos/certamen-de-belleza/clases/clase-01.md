@@ -164,7 +164,7 @@ Esta sesión es **en vivo para las dos modalidades** (autodidacta y mentoría), 
 
 ## Tu entrega
 
-**Consigna:** Preséntate como si estuvieras frente al jurado: quién eres, qué te importa y qué quieres aportar con este certamen.
+**Consigna:** Autopresentación: preséntate como si estuvieras frente al jurado: quién eres, qué te importa y qué quieres aportar con este certamen.
 
 **Duración:** de 40 a 50 segundos.
 

@@ -8,7 +8,7 @@
 
 - Explicar la diferencia entre vender con presión y vender con confianza, usando la prueba de la luz.
 - Identificar en qué etapa de una venta pierdes más oportunidades: atraer, conversar, proponer o cerrar.
-- Grabar un diagnóstico de dos minutos presentando tu producto, servicio o evento, y calificarlo con la rúbrica del curso.
+- Grabar tu autopresentación y un diagnóstico de venta de tu producto, servicio o evento, y calificarlos con la rúbrica del curso.
 
 **Tiempo estimado:** estudio 15 min · entrenamiento 35 min · entrega 5 min.
 
@@ -72,9 +72,9 @@ Este es tu **diagnóstico de punto de partida**. No buscas que salga perfecto; b
 
 1. **Elige lo que vendes (5 min).** Un producto, un servicio, un taller, una conferencia o una oportunidad de negocio real. Escribe en una frase: “Ofrezco ___ a ___ para ___”.
 
-2. **Prepara sin guion (10 min).** Anota solo cuatro cosas: para quién es, qué problema resuelve, una prueba de que funciona y qué le pedirás al final.
+2. **Prepara sin guion (10 min).** Anota tu autopresentación en una frase (tu nombre, qué vendes y qué te trajo al curso) y cuatro cosas de tu oferta: para quién es, qué problema resuelve, una prueba de que funciona y qué le pedirás al final.
 
-3. **Graba tu presentación de venta (2 min con cronómetro).** Imagina a un cliente ideal frente a ti y preséntale lo que ofreces. Si te pasas del tiempo, no repitas: el exceso también es información. **Este ejercicio es tu entrega: grábalo y entrégalo en la siguiente diapositiva.**
+3. **Graba tu autopresentación y tu presentación de venta (2 min con cronómetro).** Preséntate en unos 20 segundos. Después imagina a un cliente ideal frente a ti y preséntale lo que ofreces. Si te pasas del tiempo, no repitas: el exceso también es información. **Este ejercicio es tu entrega: grábalo y entrégalo en la siguiente diapositiva.**
 
 4. **Observa (10 min).** Mira la grabación. Responde: ¿hablaste más de ti o del cliente? ¿Mencionaste una prueba concreta? ¿Pediste algo al final? ¿Pasarías la prueba de la luz?
 
@@ -96,7 +96,7 @@ Guarda tu grabación y tus calificaciones: son tu punto de comparación para la 
 - **Vender es ayudar a decidir.** A veces la buena decisión es comprarte; a veces no.
 - **Presión o confianza: la prueba de la luz.** Si te sentirías en paz con que el cliente supiera todo lo que hiciste, vendes con confianza.
 - **Toda venta tiene cuatro etapas.** Atraer, conversar, proponer y cerrar.
-- **Lo que practicaste:** grabaste tu presentación de venta de dos minutos y la calificaste con la rúbrica del curso.
+- **Lo que practicaste:** grabaste tu autopresentación y tu presentación de venta, y las calificaste con la rúbrica del curso.
 - **En la siguiente clase:** trabajarás la mentalidad y los hábitos que sostienen a quien vende, incluido el manejo del rechazo.
 
 ## Comprueba lo aprendido
@@ -154,7 +154,7 @@ Esta sesión es **en vivo para las dos modalidades** (autodidacta y mentoría), 
 
 ## Tu entrega
 
-**Consigna:** Diagnóstico: presenta lo que vendes a tu cliente ideal, con para quién es, qué problema resuelve, una prueba de que funciona y lo que le pides al final.
+**Consigna:** Autopresentación y diagnóstico: preséntate en unos 20 segundos (tu nombre, qué vendes y qué te trajo al curso) y después presenta lo que vendes a tu cliente ideal, con para quién es, qué problema resuelve, una prueba de que funciona y lo que le pides al final.
 
 **Duración:** de 1 min 40 s a 2 min 10 s.
 

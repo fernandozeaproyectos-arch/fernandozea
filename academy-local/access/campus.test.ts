@@ -704,7 +704,7 @@ test("introductory sections are separate in both catalogs and keep existing read
   expect(update.status).toBe(200);
 });
 
-test("the context, speech activity and diagnosis precede class one and retain answer keys", async () => {
+test("the introduction reads welcome, starting point and base tools, and retains answer keys", async () => {
   globalThis.fetch = mock(async (input: string) => {
     const path = new URL(input).pathname;
     if (path.endsWith("/academy_is_admin")) return Response.json(true);
@@ -720,23 +720,37 @@ test("the context, speech activity and diagnosis precede class one and retain an
   );
   expect(response.status).toBe(200);
   const { units } = await response.json();
-  const first = units.findIndex(({ id }: { id: string }) => id === "intro-6");
-  const [resources, context, activity, diagnosis, diploma, firstClass] = units.slice(
-    first,
-    first + 6,
-  );
-  // The course adds its diploma page right after the program's own introduction.
-  expect(diploma.id).toBe("intro-8");
+  const intro = units.filter(({ kind }: { kind: string }) => kind === "introduction");
+  expect(intro.map(({ id }: { id: string }) => id)).toEqual([
+    "intro-1",
+    "intro-5",
+    "intro-8",
+    "intro-5-filosofia",
+    "intro-5-principios",
+    "intro-2",
+    "intro-3",
+    "intro-4",
+    "intro-7-diagnostico",
+    "intro-6",
+    "intro-6-contexto",
+    "intro-7",
+  ]);
+  expect(units[intro.length].sessionNumber).toBe(1);
+  const byId = (id: string) => units.find((unit: { id: string }) => unit.id === id);
+  expect(byId("intro-1").title).toBe("La Voz de una Reina");
+  expect(byId("intro-5").title).toBe("Bienvenida");
+  expect(byId("intro-3").title).toBe("Mi autoevaluación inicial");
+  const [resources, context, activity, diagnosis] = [
+    "intro-6",
+    "intro-6-contexto",
+    "intro-7",
+    "intro-7-diagnostico",
+  ].map(byId);
+  expect(activity.title).toBe("Antes de comunicar: prepara tu mensaje");
   expect(resources.blocks.map(({ text }: { text: string }) => text)).not.toContain("Televisión");
   expect(context.blocks.map(({ text }: { text: string }) => text)).toEqual(
-    expect.arrayContaining([
-      "Televisión",
-      "Atención especial: Cuida expresiones faciales y frases que puedan sacarse de contexto.",
-      "Transmisión en vivo",
-      "Reel grabado",
-    ]),
+    expect.arrayContaining(["Televisión", "Transmisión en vivo", "Reel grabado"]),
   );
-  expect(firstClass.sessionNumber).toBe(1);
   const fields = (unit: typeof activity) =>
     courseSlides(unit).flatMap(({ field }) => (field ? [field] : []));
   expect(fields(activity).map(({ key }) => key)).toEqual([
@@ -983,23 +997,24 @@ test("the pageant program serves its rewritten classes and keeps earlier class e
     0: "Ficha editada",
   });
   const annexes = served.units.filter(({ kind }: { kind: string }) => kind === "annex");
-  // The course's own annexes (tools) replace the program's, and its phrase bank is added.
+  // The course's own annexes (tools) replace the program's, in the order they are used:
+  // daily training first (starting with the log), then the banks, the planner and reference.
   expect(annexes.map(({ id }: { id: string }) => id)).toEqual([
-    "anexo-a",
-    "anexo-b",
     "anexo-c",
+    "anexo-j",
+    "anexo-b",
+    "anexo-a",
+    "anexo-i",
     "anexo-d",
     "anexo-e",
     "anexo-f",
     "anexo-g",
     "anexo-h",
-    "anexo-i",
-    "anexo-j",
   ]);
-  expect(annexes[1].title).toBe("ANEXO B · Gimnasio de agilidad mental");
+  expect(annexes[2].title).toBe("ANEXO B · Gimnasio de agilidad mental");
   expect(annexes.every(({ editUnit }: { editUnit?: string }) => !editUnit)).toBe(true);
   expect(served.units.find(({ id }: { id: string }) => id === "intro-8")?.title).toBe(
-    "Cómo obtienes tu diploma",
+    "Cómo funciona el curso y tu diploma",
   );
   expect(first.assignment?.prompt).toContain("jurado");
 });

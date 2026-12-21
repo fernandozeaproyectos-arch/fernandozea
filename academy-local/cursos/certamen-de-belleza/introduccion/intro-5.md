@@ -1,10 +1,4 @@
-# Este manual es tu espacio de entrenamiento
-
-Este manual de trabajo es un material original de la Academia de Oratoria Fernando Zea para acompañarte durante las 12 clases y después de ellas. No fue creado solo para leerse: úsalo, cuestiónalo, responde, escribe y vuelve a practicar. Tus respuestas se guardan en tu campus.
-
-Subraya o marca las frases y los ejercicios que tengan especial significado para ti, así como los temas en los que necesitas entrenar más. Tus anotaciones son parte del aprendizaje.
-
-© 2026 Academia de Oratoria Fernando Zea. Todos los derechos reservados. Material para uso personal de quienes participan en el curso. Se agradece no divulgarlo, reproducirlo, distribuirlo ni utilizarlo para impartir cursos sin autorización escrita, salvo los usos permitidos por la ley. Las técnicas generales y las fuentes externas conservan su atribución correspondiente.
+# Bienvenida
 
 ## Por qué existe este curso
 
@@ -13,6 +7,14 @@ En un certamen, la corona no se decide solo en la pasarela. Se decide también e
 Muchas participantes se preparan memorizando respuestas. Funciona hasta que el jurado cambia la pregunta o los nervios borran una frase. Este curso te entrena de otra manera: con estructuras que te permiten pensar en segundos, con práctica frecuente frente a la cámara y con retroalimentación concreta sobre lo que el jurado ve y escucha.
 
 Las mejores universidades del mundo enseñan comunicación con esa misma lógica: teoría breve respaldada por investigación, práctica deliberada, grabación y revisión, y una evaluación final que demuestra lo aprendido. Aquí sumamos herramientas pensadas para ti: el Estudio de Práctica para grabarte, el Coach Interactivo para medir tu ritmo, tus pausas y tus muletillas, el Modo escenario para practicar con aplausos y distracciones, y la Videoteca de Oratoria para aprender de discursos reales analizados.
+
+## Cómo usar este manual
+
+Este manual de trabajo es un material original de la Academia de Oratoria Fernando Zea para acompañarte durante las 12 clases y después de ellas. No fue creado solo para leerse: úsalo, cuestiónalo, responde, escribe y vuelve a practicar. Tus respuestas se guardan en tu campus.
+
+Subraya o marca las frases y los ejercicios que tengan especial significado para ti, así como los temas en los que necesitas entrenar más. Tus anotaciones son parte del aprendizaje.
+
+© 2026 Academia de Oratoria Fernando Zea. Todos los derechos reservados. Material para uso personal de quienes participan en el curso. Se agradece no divulgarlo, reproducirlo, distribuirlo ni utilizarlo para impartir cursos sin autorización escrita, salvo los usos permitidos por la ley. Las técnicas generales y las fuentes externas conservan su atribución correspondiente.
 
 ## Una invitación personal
 

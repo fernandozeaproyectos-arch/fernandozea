@@ -31,7 +31,7 @@
     },
     {
      "kind": "paragraph",
-     "text": "• Grabar un diagnóstico de 90 segundos y calificarlo con la rúbrica de persuasión del curso."
+     "text": "• Grabar tu autopresentación y un diagnóstico de persuasión, y calificarlos con la rúbrica del curso."
     },
     {
      "kind": "paragraph",
@@ -199,11 +199,11 @@
     },
     {
      "kind": "paragraph",
-     "text": "2. **Prepara sin guion (10 min).** Anota solo tres cosas: tu conclusión, una razón y algo que tu audiencia gane. No escribas el texto completo."
+     "text": "2. **Prepara sin guion (10 min).** Anota solo cuatro cosas: tu autopresentación en una frase (tu nombre, a qué te dedicas y qué te trajo al curso), tu conclusión, una razón y algo que tu audiencia gane. No escribas el texto completo."
     },
     {
      "kind": "paragraph",
-     "text": "3. **Graba (90 s con cronómetro).** Imagina a la persona real que quieres convencer y háblale a ella. Si te pasas del tiempo, no repitas: el exceso también es información. **Este ejercicio es tu entrega: grábalo y entrégalo en la siguiente diapositiva.**"
+     "text": "3. **Graba (1 min 45 s con cronómetro).** Empieza con tu autopresentación en unos 20 segundos. Después imagina a la persona real que quieres convencer y háblale a ella. Si te pasas del tiempo, no repitas: el exceso también es información. **Este ejercicio es tu entrega: grábalo y entrégalo en la siguiente diapositiva.**"
     },
     {
      "kind": "paragraph",
@@ -259,7 +259,7 @@
     },
     {
      "kind": "paragraph",
-     "text": "• **Lo que practicaste:** grabaste un diagnóstico de 90 segundos sin guion y lo calificaste con la rúbrica de persuasión."
+     "text": "• **Lo que practicaste:** grabaste tu autopresentación y un diagnóstico de persuasión sin guion, y los calificaste con la rúbrica del curso."
     },
     {
      "kind": "paragraph",
@@ -375,7 +375,7 @@
     },
     {
      "kind": "paragraph",
-     "text": "**Qué preparar:** tu grabación de 90 segundos, tu autoevaluación con la rúbrica y tu frase “Quiero convencer a ___ de ___”."
+     "text": "**Qué preparar:** tu grabación de la autopresentación y el diagnóstico, tu autoevaluación con la rúbrica y tu frase “Quiero convencer a ___ de ___”."
     },
     {
      "kind": "paragraph",
@@ -387,7 +387,7 @@
     },
     {
      "kind": "paragraph",
-     "text": "2. **Diagnósticos en vivo:** cada participante presenta su mensaje de 90 segundos. El grupo identifica la conclusión, el camino de persuasión más fuerte y si el mensaje pasa la prueba de la luz."
+     "text": "2. **Diagnósticos en vivo:** cada participante se presenta en 20 segundos y expone su mensaje de 90 segundos. El grupo identifica la conclusión, el camino de persuasión más fuerte y si el mensaje pasa la prueba de la luz."
     },
     {
      "kind": "paragraph",
@@ -403,11 +403,11 @@
     },
     {
      "kind": "paragraph",
-     "text": "**Consigna:** Diagnóstico: convence a la persona real que tienes en mente de la idea que elegiste, con tu conclusión, una razón y lo que ella gana."
+     "text": "**Consigna:** Autopresentación y diagnóstico: preséntate en unos 20 segundos (tu nombre, a qué te dedicas y qué te trajo al curso) y después convence a la persona real que tienes en mente de la idea que elegiste, con tu conclusión, una razón y lo que ella gana."
     },
     {
      "kind": "paragraph",
-     "text": "**Duración:** de 1 min 20 s a 1 min 40 s."
+     "text": "**Duración:** de 1 min 30 s a 2 min."
     },
     {
      "kind": "paragraph",
@@ -455,9 +455,9 @@
     }
    ],
    "assignment": {
-    "prompt": "Diagnóstico: convence a la persona real que tienes en mente de la idea que elegiste, con tu conclusión, una razón y lo que ella gana.",
-    "minSeconds": 80,
-    "maxSeconds": 100,
+    "prompt": "Autopresentación y diagnóstico: preséntate en unos 20 segundos (tu nombre, a qué te dedicas y qué te trajo al curso) y después convence a la persona real que tienes en mente de la idea que elegiste, con tu conclusión, una razón y lo que ella gana.",
+    "minSeconds": 90,
+    "maxSeconds": 120,
     "focus": "en qué segundo queda clara tu conclusión y si pides algo concreto"
    }
   },
@@ -4872,7 +4872,7 @@
     },
     {
      "kind": "paragraph",
-     "text": "• Comparar tu diagnóstico de 90 segundos de la clase 1 con tu desempeño final usando la rúbrica de persuasión."
+     "text": "• Comparar tu autopresentación y diagnóstico de la clase 1 con tu desempeño final usando la rúbrica de persuasión."
     },
     {
      "kind": "paragraph",
@@ -4976,7 +4976,7 @@
     },
     {
      "kind": "paragraph",
-     "text": "**La comparación con tu punto de partida.** Antes de presentar, repetirás el diagnóstico de 90 segundos de la clase 1 con las mismas instrucciones. No para medir si “ya lo haces bien”, sino para ver qué cambió y qué sigue."
+     "text": "**La comparación con tu punto de partida.** Antes de presentar, repetirás la autopresentación y el diagnóstico de la clase 1 con las mismas instrucciones. No para medir si “ya lo haces bien”, sino para ver qué cambió y qué sigue."
     },
     {
      "kind": "heading",
@@ -5056,7 +5056,7 @@
     },
     {
      "kind": "paragraph",
-     "text": "1. **Diagnóstico repetido (5 min).** Graba otra vez tu diagnóstico de 90 segundos con las instrucciones de la clase 1. Todavía no veas el anterior."
+     "text": "1. **Diagnóstico repetido (5 min).** Graba otra vez tu autopresentación y tu diagnóstico con las instrucciones de la clase 1. Todavía no veas el anterior."
     },
     {
      "kind": "paragraph",
@@ -5327,8 +5327,12 @@
   {
    "id": "intro-1",
    "kind": "introduction",
-   "title": "Método Fernando Zea",
+   "title": "El Arte de Convencer",
    "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Método Fernando Zea"
+    },
     {
      "kind": "paragraph",
      "text": "Manual del curso · Cuaderno de trabajo · Zoom 60 min o presencial 75 min"
@@ -5527,20 +5531,8 @@
   {
    "id": "intro-5",
    "kind": "introduction",
-   "title": "Este manual es tu espacio de entrenamiento",
+   "title": "Bienvenida",
    "blocks": [
-    {
-     "kind": "paragraph",
-     "text": "Este manual de trabajo es un material original de la Academia de Oratoria Fernando Zea para acompañarte durante las 12 clases y después de ellas. No fue creado solo para leerse: úsalo, cuestiónalo, responde, escribe y vuelve a practicar. Tus respuestas se guardan en tu campus."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Subraya o marca las frases y los ejercicios que tengan especial significado para ti, así como los temas en los que necesitas entrenar más. Tus anotaciones son parte del aprendizaje."
-    },
-    {
-     "kind": "paragraph",
-     "text": "© 2026 Academia de Oratoria Fernando Zea. Todos los derechos reservados. Material para uso personal de quienes participan en el curso. Se agradece no divulgarlo, reproducirlo, distribuirlo ni utilizarlo para impartir cursos sin autorización escrita, salvo los usos permitidos por la ley. Las técnicas generales y las fuentes externas conservan su atribución correspondiente."
-    },
     {
      "kind": "heading",
      "text": "Por qué existe este curso"
@@ -5552,6 +5544,22 @@
     {
      "kind": "paragraph",
      "text": "Las mejores universidades del mundo enseñan comunicación con la misma lógica que este curso: teoría breve respaldada por investigación, práctica frecuente con retroalimentación, grabación y revisión, y un proyecto final que demuestra lo aprendido. Aquí sumamos herramientas que hace pocos años no existían: el Estudio de Práctica para grabarte, el Coach Interactivo para medir tu ritmo, tus pausas y tus muletillas, y la Videoteca de Oratoria para aprender de discursos reales analizados."
+    },
+    {
+     "kind": "heading",
+     "text": "Cómo usar este manual"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Este manual de trabajo es un material original de la Academia de Oratoria Fernando Zea para acompañarte durante las 12 clases y después de ellas. No fue creado solo para leerse: úsalo, cuestiónalo, responde, escribe y vuelve a practicar. Tus respuestas se guardan en tu campus."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Subraya o marca las frases y los ejercicios que tengan especial significado para ti, así como los temas en los que necesitas entrenar más. Tus anotaciones son parte del aprendizaje."
+    },
+    {
+     "kind": "paragraph",
+     "text": "© 2026 Academia de Oratoria Fernando Zea. Todos los derechos reservados. Material para uso personal de quienes participan en el curso. Se agradece no divulgarlo, reproducirlo, distribuirlo ni utilizarlo para impartir cursos sin autorización escrita, salvo los usos permitidos por la ley. Las técnicas generales y las fuentes externas conservan su atribución correspondiente."
     },
     {
      "kind": "heading",
@@ -5812,7 +5820,7 @@
   {
    "id": "intro-8",
    "kind": "introduction",
-   "title": "Cómo obtienes tu diploma",
+   "title": "Cómo funciona el curso y tu diploma",
    "blocks": [
     {
      "kind": "paragraph",
@@ -5849,6 +5857,14 @@
     {
      "kind": "paragraph",
      "text": "La recibes si completaste al menos 9 prácticas orales y presentaste tu proyecto final, pero no alcanzaste todos los requisitos del diploma. Puedes volver a presentar tu proyecto final una vez, dentro de los 30 días siguientes, para obtener el diploma."
+    },
+    {
+     "kind": "paragraph",
+     "text": "**Tu primera práctica: tu autopresentación**"
+    },
+    {
+     "kind": "paragraph",
+     "text": "La práctica de la clase 1 empieza con tu autopresentación: quién eres, a qué te dedicas y qué te trajo al curso. Es tu punto de partida. En la clase 12 la volverás a ver junto a tu proyecto final para medir tu avance con evidencia."
     },
     {
      "kind": "paragraph",
@@ -5981,7 +5997,7 @@
     },
     {
      "kind": "heading",
-     "text": "Cómo usar este banco de retos"
+     "text": "Antes de empezar"
     },
     {
      "kind": "paragraph",
@@ -6264,7 +6280,7 @@
    "blocks": [
     {
      "kind": "paragraph",
-     "text": "Aquí entrenas lo que hace una persona persuasiva cuando no tiene tiempo de prepararse: tomar postura, dar su mejor razón, anticipar la objeción y detectar los trucos de los demás. Elige un juego y la dificultad, y presiona **Empezar cronómetro**: el gimnasio te da el tema o la frase y te marca el tiempo."
+     "text": "Aquí entrenas lo que hace una persona persuasiva cuando no tiene tiempo de prepararse: tomar postura, dar su mejor razón, anticipar la objeción y detectar los trucos de los demás."
     },
     {
      "kind": "heading",
@@ -6301,26 +6317,6 @@
     {
      "kind": "paragraph",
      "text": "8. **Una vez por semana, presiona «Grabarme»** o activa el **Modo escenario** para practicar con murmullo de sala y aplausos."
-    },
-    {
-     "kind": "heading",
-     "text": "Cómo entrenar aquí"
-    },
-    {
-     "kind": "paragraph",
-     "text": "• Haz de tres a cinco retos al día, en voz alta y de pie."
-    },
-    {
-     "kind": "paragraph",
-     "text": "• Cuando te toque defender algo con lo que no estás de acuerdo, hazlo con honestidad intelectual: busca el mejor argumento, no el más fácil de tirar."
-    },
-    {
-     "kind": "paragraph",
-     "text": "• No inventes datos. Si no tienes uno, argumenta con razones y ejemplos."
-    },
-    {
-     "kind": "paragraph",
-     "text": "• Usa **Grabarme** una vez por semana y escucha si tu tesis se entiende en la primera frase."
     },
     {
      "kind": "heading",
@@ -7227,22 +7223,6 @@
     },
     {
      "kind": "heading",
-     "text": "Cómo se usa, en dos pasos"
-    },
-    {
-     "kind": "paragraph",
-     "text": "• **Paso 1 · Practica.** Presiona **Empezar rutina** y sigue los cinco pasos: cada uno trae su instrucción, su material y su cronómetro. También puedes practicar por tu cuenta (la entrega de una clase, la ruleta del Anexo A o el gimnasio del Anexo B)."
-    },
-    {
-     "kind": "paragraph",
-     "text": "• **Paso 2 · Anota.** Al terminar, llena el registro: fecha, qué practicaste, cuántos minutos, cómo te sentiste, lo que te salió bien y lo que vas a mejorar la próxima vez."
-    },
-    {
-     "kind": "paragraph",
-     "text": "• **La meta:** al menos tres prácticas por semana durante el curso. Lo que anotas en «lo que voy a mejorar» es tu objetivo para la siguiente práctica."
-    },
-    {
-     "kind": "heading",
      "text": "Rutina guiada de 15 minutos"
     },
     {
@@ -7482,7 +7462,7 @@
   {
    "id": "anexo-d",
    "kind": "annex",
-   "title": "ANEXO D · Mis fuentes y datos",
+   "title": "ANEXO D · Mi banco de datos",
    "blocks": [
     {
      "kind": "paragraph",
@@ -8020,26 +8000,6 @@
     {
      "kind": "paragraph",
      "text": "7. **Paso 3 · Día de la presentación:** marca las listas de 24 horas antes, una hora antes y cinco minutos antes. Al terminar, completa la lista de «Después»."
-    },
-    {
-     "kind": "heading",
-     "text": "Cómo usarlo"
-    },
-    {
-     "kind": "paragraph",
-     "text": "• **Paso 1 · Audiencia:** responde las seis preguntas antes de escribir una sola diapositiva."
-    },
-    {
-     "kind": "paragraph",
-     "text": "• **Paso 2 · Estructura y tiempos:** escribe tu propósito, tu primer minuto, tus puntos con sus minutos y tu último minuto. El planificador suma el tiempo y te avisa si no dejas un margen del 10 % para preguntas e imprevistos."
-    },
-    {
-     "kind": "paragraph",
-     "text": "• **Paso 3 · Día de la presentación:** marca la lista antes, durante y después."
-    },
-    {
-     "kind": "paragraph",
-     "text": "• **Ensaya por secciones:** el cronómetro avanza de la apertura a cada punto y al cierre, para que sepas en qué parte te alargas."
     },
     {
      "kind": "heading",
@@ -8797,7 +8757,7 @@
     },
     {
      "kind": "heading",
-     "text": "Cómo practicar con el teleprompter"
+     "text": "Consejos para leer sin que se note"
     },
     {
      "kind": "paragraph",

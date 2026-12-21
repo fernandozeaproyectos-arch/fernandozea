@@ -1,5 +1,6 @@
 ## Antes de la sesión
 
+- **La primera grabación del curso es la autopresentación** (en la entrega de esta clase). Es la línea base de cada participante: guárdala, anota en tu registro dos fortalezas y una prioridad por persona, y tenla a la mano para compararla en la clase 12.
 - Revisa las fichas personales: qué necesita convencer cada persona en su vida.
 - Ten la rúbrica de persuasión a la vista y el cronómetro de 90 segundos.
 - Confirma asistencia de ambas modalidades y define el orden de los diagnósticos.
@@ -19,7 +20,7 @@
 ## Minuto a minuto
 
 - **0 a 10 ·** Metodología: el recorrido del curso, el método aplicado a la persuasión y la prueba de la luz.
-- **10 a 45 ·** Diagnósticos en vivo de 90 segundos. Después de cada uno, el grupo dice: la conclusión, el camino de persuasión más fuerte (credibilidad, emoción o lógica) y si pasa la prueba de la luz.
+- **10 a 45 ·** Autopresentación de 20 segundos y diagnóstico en vivo de 90 segundos por persona. Después de cada uno, el grupo dice: la conclusión, el camino de persuasión más fuerte (credibilidad, emoción o lógica) y si pasa la prueba de la luz.
 - **45 a 55 ·** Una fortaleza y una mejora prioritaria por persona, con la rúbrica.
 - **55 a 60 ·** Cada quien dice en voz alta su objetivo de persuasión real. Requisitos del diploma.
 

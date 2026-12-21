@@ -1,4 +1,6 @@
-# Método Fernando Zea
+# El Arte de Convencer
+
+Método Fernando Zea
 
 Manual del curso · Cuaderno de trabajo · Zoom 60 min o presencial 75 min
 

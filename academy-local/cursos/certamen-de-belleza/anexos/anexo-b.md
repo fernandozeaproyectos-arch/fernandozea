@@ -1,6 +1,6 @@
 # Anexo B · Gimnasio de agilidad mental
 
-En un certamen, la pregunta que no esperabas llega frente al jurado, con luces y en segundos. Aquí entrenas exactamente eso: pensar y hablar al mismo tiempo, sin bloquearte. Elige un juego y la dificultad, y presiona **Empezar cronómetro**: el gimnasio te da las palabras, la pregunta o el tema, y te marca el tiempo.
+En un certamen, la pregunta que no esperabas llega frente al jurado, con luces y en segundos. Aquí entrenas exactamente eso: pensar y hablar al mismo tiempo, sin bloquearte.
 
 ## Paso a paso
 
@@ -12,13 +12,6 @@ En un certamen, la pregunta que no esperabas llega frente al jurado, con luces y
 6. **En los juegos con respuesta** («¿Cómo se dice?», «Del casual al profesional», «Gesto con intención»), di primero tu versión y después presiona «Ver respuesta» para comparar.
 7. **Presiona «Otro reto»** y repite. Haz de tres a cinco retos al día.
 8. **Una vez por semana, presiona «Grabarme»** o activa el **Modo escenario** para practicar con murmullo de sala y aplausos.
-
-## Cómo entrenar aquí
-
-- Haz de tres a cinco retos al día, de pie, con la postura de pasarela y mirando al frente.
-- Empieza en Fácil. Cuando termines tres retos seguidos sin quedarte en blanco, sube de dificultad.
-- Si te bloqueas, conecta la pregunta con algo que ya tienes claro: tu causa, tus valores, una historia tuya o un dato verificado de tu Anexo D.
-- Usa **Grabarme** una vez por semana y revisa tu mirada, tu sonrisa y tu cierre.
 
 ## Juego · Asociación inmediata
 

@@ -7,7 +7,7 @@
 ## Lo que vas a lograr
 
 - Presentar un mismo tema en tres registros (inspirar, enseñar y proponer), de 2 a 3 minutos cada uno, grabados.
-- Comparar tu diagnóstico de 90 segundos de la clase 1 con tu desempeño final usando la rúbrica de persuasión.
+- Comparar tu autopresentación y diagnóstico de la clase 1 con tu desempeño final usando la rúbrica de persuasión.
 - Diseñar un plan personal de práctica para seguir creciendo después del curso.
 
 **Tiempo estimado:** estudio 15 min · entrenamiento 105 min · entrega 5 min.
@@ -45,7 +45,7 @@ Por eso trabajarás **un solo tema en tres registros**. Elige algo que conozcas 
 
 **La prueba que atraviesa los tres registros:** la prueba de la luz de la clase 1. En ningún registro dices algo que no podrías explicar abiertamente a tu público.
 
-**La comparación con tu punto de partida.** Antes de presentar, repetirás el diagnóstico de 90 segundos de la clase 1 con las mismas instrucciones. No para medir si “ya lo haces bien”, sino para ver qué cambió y qué sigue.
+**La comparación con tu punto de partida.** Antes de presentar, repetirás la autopresentación y el diagnóstico de la clase 1 con las mismas instrucciones. No para medir si “ya lo haces bien”, sino para ver qué cambió y qué sigue.
 
 ## Lo que dice la evidencia
 
@@ -81,7 +81,7 @@ Mientras lo ves, observa:
 
 ## Entrenamiento
 
-1. **Diagnóstico repetido (5 min).** Graba otra vez tu diagnóstico de 90 segundos con las instrucciones de la clase 1. Todavía no veas el anterior.
+1. **Diagnóstico repetido (5 min).** Graba otra vez tu autopresentación y tu diagnóstico con las instrucciones de la clase 1. Todavía no veas el anterior.
 2. **Elige el tema (5 min).** Escribe tu tema y, para cada registro, una frase con el objetivo: “Quiero que mi público sienta / entienda / decida…”.
 3. **Guiones (30 min).** Escribe los tres guiones en tarjetas, no en texto corrido. Usa las listas de cada registro como comprobación.
 4. **Ensayo (20 min).** Ensaya cada registro en voz alta con cronómetro. Cada uno dura entre 2 y 3 minutos.

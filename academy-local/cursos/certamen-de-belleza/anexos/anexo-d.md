@@ -1,4 +1,4 @@
-# Anexo D · Mis fuentes y datos
+# Anexo D · Mi banco de datos
 
 Un dato bien elegido hace que la audiencia levante la mirada: convierte una opinión en algo que se puede comprobar. Frente a un jurado, un dato bien citado sobre tu causa demuestra que la conoces de verdad. Aquí aprendes a encontrar datos confiables, a comprobarlos y a decirlos en voz alta, y guardas los tuyos para tu entrevista, tu presentación y la pregunta final.
 

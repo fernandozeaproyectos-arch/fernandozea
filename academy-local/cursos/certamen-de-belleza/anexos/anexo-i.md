@@ -14,7 +14,7 @@ Leer frente a un teleprompter sin sonar a lectura es una habilidad profesional: 
 8. **Al terminar, revisa tu toma** y pregúntate si se notó que estabas leyendo. Repite el mismo texto hasta leerlo sin tropiezos y después sube la velocidad diez palabras.
 9. **Pasa al siguiente nivel** cuando leas los cuatro textos del nivel a la velocidad sugerida.
 
-## Cómo practicar con el teleprompter
+## Consejos para leer sin que se note
 
 - **Lee primero en silencio.** Antes de presionar Iniciar, recorre el texto una vez para entender la idea y ubicar las palabras difíciles.
 - **Empieza lento.** Usa la velocidad sugerida o una menor. Cuando leas sin tropiezos, súbela de diez en diez.

@@ -38,7 +38,7 @@ export function Stage({
     ? `Clase ${String(unit.sessionNumber).padStart(2, "0")} / 12`
     : unit.kind === "annex"
       ? "Anexo"
-      : "Introducción y fichas";
+      : "Introducción";
 
   const back = () => (index > 0 ? setIndex(index - 1) : onPrev());
   const forward = () => (index < slides.length - 1 ? setIndex(index + 1) : onNext());

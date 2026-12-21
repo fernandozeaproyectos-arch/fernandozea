@@ -1,6 +1,6 @@
 # Anexo B · Gimnasio de agilidad mental
 
-Aquí entrenas la habilidad de pensar y hablar al mismo tiempo. Elige un juego y la dificultad, y presiona **Empezar cronómetro**: el gimnasio te da las palabras, la pregunta o el tema, y te marca el tiempo. No hay respuestas correctas; lo que cuenta es arrancar sin bloquearte y terminar con una idea clara.
+Aquí entrenas la habilidad de pensar y hablar al mismo tiempo. No hay respuestas correctas; lo que cuenta es arrancar sin bloquearte y terminar con una idea clara.
 
 ## Paso a paso
 
@@ -12,13 +12,6 @@ Aquí entrenas la habilidad de pensar y hablar al mismo tiempo. Elige un juego y
 6. **En los juegos con respuesta** («¿Cómo se dice?», «Del casual al profesional», «Gesto con intención»), di primero tu versión y después presiona «Ver respuesta» para comparar.
 7. **Presiona «Otro reto»** y repite. Haz de tres a cinco retos al día.
 8. **Una vez por semana, presiona «Grabarme»** o activa el **Modo escenario** para practicar con murmullo de sala y aplausos.
-
-## Cómo entrenar aquí
-
-- Haz de tres a cinco retos al día, de preferencia en voz alta y de pie.
-- Empieza en Fácil. Cuando termines tres retos seguidos sin quedarte en blanco, sube de dificultad.
-- Si te bloqueas, di la primera idea concreta que tengas (un recuerdo, un lugar, una persona) y construye desde ahí.
-- Usa **Grabarme** una vez por semana y escucha si cerraste con una frase clara.
 
 ## Juego · Asociación inmediata
 

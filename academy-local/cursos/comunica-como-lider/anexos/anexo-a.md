@@ -13,7 +13,7 @@ Estas son preguntas como las que te hacen en una junta, en un comité, en un pas
 7. **Repite con dos preguntas más.** Cuando respondas con claridad tres seguidas, sube de nivel.
 8. **Una vez por semana, presiona «Grabarme»** y escucha tu respuesta: ¿se entendió tu idea en la primera frase?
 
-## Cómo usar la ruleta
+## Antes de empezar
 
 Elige tu nivel y presiona **Dame una pregunta**: la ruleta la elige al azar y no repite las que ya salieron hasta que las veas todas. Tienes cinco segundos para pensar y después respondes en voz alta; el cronómetro te marca el tiempo de tu nivel.
 

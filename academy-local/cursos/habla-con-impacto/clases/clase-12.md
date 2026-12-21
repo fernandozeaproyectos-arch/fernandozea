@@ -31,7 +31,7 @@ Después de tu discurso, responderás preguntas durante tres minutos con el mét
 
 **Cómo medir tu progreso**
 
-En la clase 1 grabaste tu diagnóstico. Hoy lo compararás con tu proyecto final en los mismos indicadores:
+En la clase 1 grabaste tu autopresentación: tu diagnóstico de punto de partida. Hoy lo compararás con tu proyecto final en los mismos indicadores:
 
 - **Palabras por minuto** (referencia: 110 a 170).
 - **Muletillas por minuto.**

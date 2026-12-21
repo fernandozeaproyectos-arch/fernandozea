@@ -8,6 +8,16 @@ Los cursos funcionan como **aula invertida**: el alumnado estudia la clase en el
 - **Abre esta guía en otra pantalla,** en una tableta o impresa. En Zoom, comparte solo la ventana del campus, nunca la pantalla completa.
 - **Proyecta solo dos o tres diapositivas clave** de la clase para recordar la idea central. El resto del tiempo proyecta las herramientas de práctica: la ruleta de preguntas, el gimnasio, el cronómetro y el Modo escenario.
 
+## Cómo está organizado el campus del alumnado
+
+- **Bienvenida** (para leer): portada, por qué existe el curso y cómo usar el manual, cómo se obtiene el diploma, la filosofía del método y los seis principios.
+- **Tu punto de partida** (para llenar antes de la clase 2): perfil, autoevaluación inicial, muletillas y diagnóstico de comunicación.
+- **Herramientas base** (para consultar todo el curso): los cinco recursos para captar la atención, la comunicación según el contexto y las cinco preguntas antes de comunicar.
+- **Clases** del 01 al 12.
+- **Anexos**, agrupados por uso: entrena cada día, tus bancos, prepara una presentación y consulta.
+
+**La primera grabación de todos los cursos es una autopresentación** (nombre, a qué se dedica y qué le trajo al curso; en algunos cursos continúa con un diagnóstico propio del tema). Es la línea base: en la clase 12 se compara con el proyecto final para mostrar el avance con evidencia.
+
 ## Estructura de cada sesión
 
 - **Zoom, 60 minutos:** 5 de bienvenida y propósito · 10 de dudas e idea clave · 35 de práctica · 10 de retroalimentación, cierre y tarea.
@@ -117,7 +127,7 @@ Extensión ideal: de 80 a 150 palabras. Evita adjetivos sin evidencia («muy bie
 
 Recuérdalo en las clases 1, 6 y 12. El diploma requiere cuatro cosas:
 
-- La ficha personal y el punto de partida completos antes de la clase 2.
+- La ficha personal y la autoevaluación inicial completas antes de la clase 2.
 - Las 12 prácticas orales entregadas en el campus.
 - La asistencia de su modalidad: en autodidacta, las clases 1, 6 y 12; en mentoría, al menos 10 de las 12.
 - Un promedio mínimo de 3.5 de 5 en la rúbrica del proyecto final, sin ningún criterio por debajo de 3.

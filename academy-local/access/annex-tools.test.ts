@@ -269,3 +269,13 @@ test("syllables and round timing for tongue twisters", () => {
   expect(total(slow)).toBeGreaterThan(total(fast) * 2);
   expect(slow).toHaveLength(8);
 });
+
+test("every course starts with a self-introduction as its first recording", () => {
+  for (const manual of Object.values(courses)) {
+    const first = (
+      manual as { units: { sessionNumber: number; assignment: { prompt: string } }[] }
+    ).units.find(({ sessionNumber }) => sessionNumber === 1);
+    expect(first?.assignment.prompt).toMatch(/^Autopresentación/);
+    expect(first?.assignment.prompt).toMatch(/presént/);
+  }
+});

@@ -1,6 +1,6 @@
 # Anexo B · Gimnasio de agilidad mental
 
-Aquí entrenas lo que hace una persona persuasiva cuando no tiene tiempo de prepararse: tomar postura, dar su mejor razón, anticipar la objeción y detectar los trucos de los demás. Elige un juego y la dificultad, y presiona **Empezar cronómetro**: el gimnasio te da el tema o la frase y te marca el tiempo.
+Aquí entrenas lo que hace una persona persuasiva cuando no tiene tiempo de prepararse: tomar postura, dar su mejor razón, anticipar la objeción y detectar los trucos de los demás.
 
 ## Paso a paso
 
@@ -12,13 +12,6 @@ Aquí entrenas lo que hace una persona persuasiva cuando no tiene tiempo de prep
 6. **En los juegos con respuesta** («¿Cómo se dice?», «Del casual al profesional», «Gesto con intención»), di primero tu versión y después presiona «Ver respuesta» para comparar.
 7. **Presiona «Otro reto»** y repite. Haz de tres a cinco retos al día.
 8. **Una vez por semana, presiona «Grabarme»** o activa el **Modo escenario** para practicar con murmullo de sala y aplausos.
-
-## Cómo entrenar aquí
-
-- Haz de tres a cinco retos al día, en voz alta y de pie.
-- Cuando te toque defender algo con lo que no estás de acuerdo, hazlo con honestidad intelectual: busca el mejor argumento, no el más fácil de tirar.
-- No inventes datos. Si no tienes uno, argumenta con razones y ejemplos.
-- Usa **Grabarme** una vez por semana y escucha si tu tesis se entiende en la primera frase.
 
 ## Juego · Tesis en una frase
 

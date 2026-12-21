@@ -143,6 +143,8 @@ export function liveCourse<T extends { title: string; sourceSha256: string; unit
     .filter(({ kind }) => kind === "introduction")
     .map((unit) => {
       const page = ownPages.get(unit.id);
+      // The same names in every course; the page and its answers stay the program's.
+      if (unit.id === "intro-3") return { ...unit, title: "Mi autoevaluación inicial" };
       if (!page || unit.blocks.some((block) => block.kind === "prompt")) return unit;
       return {
         ...unit,

@@ -12,13 +12,6 @@ Antes de cada presentación, discurso o reunión importante, usa este planificad
 6. **Ensaya al menos tres veces.** En una de ellas presiona «Grabarme» y activa el **Modo escenario** para practicar con murmullo de sala.
 7. **Paso 3 · Día de la presentación:** marca las listas de 24 horas antes, una hora antes y cinco minutos antes. Al terminar, completa la lista de «Después».
 
-## Cómo usarlo
-
-- **Paso 1 · Audiencia:** responde las seis preguntas antes de escribir una sola diapositiva.
-- **Paso 2 · Estructura y tiempos:** escribe tu propósito, tu primer minuto, tus puntos con sus minutos y tu último minuto. El planificador suma el tiempo y te avisa si no dejas un margen del 10 % para preguntas e imprevistos.
-- **Paso 3 · Día de la presentación:** marca la lista antes, durante y después.
-- **Ensaya por secciones:** el cronómetro avanza de la apertura a cada punto y al cierre, para que sepas en qué parte te alargas.
-
 ## Mapa de audiencia
 
 - ¿Quién me va a escuchar y qué papel tiene: decide, influye o ejecuta?

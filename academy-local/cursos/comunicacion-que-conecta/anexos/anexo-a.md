@@ -11,7 +11,7 @@
 7. **Repite con dos situaciones más.** Cuando resuelvas con claridad tres seguidas, sube de nivel.
 8. **Una vez por semana, presiona «Grabarme»** y escucha tu respuesta: ¿se entendió tu idea en la primera frase?
 
-## Cómo usar este banco de situaciones
+## Antes de empezar
 
 Cada situación es una conversación real que tarde o temprano vas a tener. No hay una respuesta correcta: el objetivo es entrenar tu capacidad de decir lo que piensas con claridad, respeto y firmeza, aun con presión.
 

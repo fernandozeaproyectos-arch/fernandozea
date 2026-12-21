@@ -157,7 +157,7 @@ Esta sesión es **en vivo para las dos modalidades**: si estudias en autodidacta
 
 ## Tu entrega
 
-**Consigna:** Diagnóstico: preséntate, cuenta en qué relación concreta quieres comunicarte mejor, una fortaleza que ya tienes y una mejora que buscas.
+**Consigna:** Autopresentación: preséntate (tu nombre, a qué te dedicas y qué te trajo al curso), cuenta en qué relación concreta quieres comunicarte mejor, una fortaleza que ya tienes y una mejora que buscas.
 
 **Duración:** de 1 min 40 s a 2 min 10 s.
 

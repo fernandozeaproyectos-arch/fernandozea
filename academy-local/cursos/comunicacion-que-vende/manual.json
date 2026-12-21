@@ -31,7 +31,7 @@
     },
     {
      "kind": "paragraph",
-     "text": "• Grabar un diagnóstico de dos minutos presentando tu producto, servicio o evento, y calificarlo con la rúbrica del curso."
+     "text": "• Grabar tu autopresentación y un diagnóstico de venta de tu producto, servicio o evento, y calificarlos con la rúbrica del curso."
     },
     {
      "kind": "paragraph",
@@ -183,11 +183,11 @@
     },
     {
      "kind": "paragraph",
-     "text": "2. **Prepara sin guion (10 min).** Anota solo cuatro cosas: para quién es, qué problema resuelve, una prueba de que funciona y qué le pedirás al final."
+     "text": "2. **Prepara sin guion (10 min).** Anota tu autopresentación en una frase (tu nombre, qué vendes y qué te trajo al curso) y cuatro cosas de tu oferta: para quién es, qué problema resuelve, una prueba de que funciona y qué le pedirás al final."
     },
     {
      "kind": "paragraph",
-     "text": "3. **Graba tu presentación de venta (2 min con cronómetro).** Imagina a un cliente ideal frente a ti y preséntale lo que ofreces. Si te pasas del tiempo, no repitas: el exceso también es información. **Este ejercicio es tu entrega: grábalo y entrégalo en la siguiente diapositiva.**"
+     "text": "3. **Graba tu autopresentación y tu presentación de venta (2 min con cronómetro).** Preséntate en unos 20 segundos. Después imagina a un cliente ideal frente a ti y preséntale lo que ofreces. Si te pasas del tiempo, no repitas: el exceso también es información. **Este ejercicio es tu entrega: grábalo y entrégalo en la siguiente diapositiva.**"
     },
     {
      "kind": "paragraph",
@@ -243,7 +243,7 @@
     },
     {
      "kind": "paragraph",
-     "text": "• **Lo que practicaste:** grabaste tu presentación de venta de dos minutos y la calificaste con la rúbrica del curso."
+     "text": "• **Lo que practicaste:** grabaste tu autopresentación y tu presentación de venta, y las calificaste con la rúbrica del curso."
     },
     {
      "kind": "paragraph",
@@ -391,7 +391,7 @@
     },
     {
      "kind": "paragraph",
-     "text": "**Consigna:** Diagnóstico: presenta lo que vendes a tu cliente ideal, con para quién es, qué problema resuelve, una prueba de que funciona y lo que le pides al final."
+     "text": "**Consigna:** Autopresentación y diagnóstico: preséntate en unos 20 segundos (tu nombre, qué vendes y qué te trajo al curso) y después presenta lo que vendes a tu cliente ideal, con para quién es, qué problema resuelve, una prueba de que funciona y lo que le pides al final."
     },
     {
      "kind": "paragraph",
@@ -443,7 +443,7 @@
     }
    ],
    "assignment": {
-    "prompt": "Diagnóstico: presenta lo que vendes a tu cliente ideal, con para quién es, qué problema resuelve, una prueba de que funciona y lo que le pides al final.",
+    "prompt": "Autopresentación y diagnóstico: preséntate en unos 20 segundos (tu nombre, qué vendes y qué te trajo al curso) y después presenta lo que vendes a tu cliente ideal, con para quién es, qué problema resuelve, una prueba de que funciona y lo que le pides al final.",
     "minSeconds": 100,
     "maxSeconds": 130,
     "focus": "si hablas del cliente o solo de tu producto, y si terminas con una petición concreta"
@@ -1352,7 +1352,7 @@
     },
     {
      "kind": "paragraph",
-     "text": "**La prueba que acompaña.** Una propuesta de valor sin evidencia es una promesa. Acompáñala con una prueba concreta y verificable: un resultado medido, un caso real con autorización, una garantía clara o una demostración. Guarda tus pruebas en **Mis fuentes y datos** (Anexo D)."
+     "text": "**La prueba que acompaña.** Una propuesta de valor sin evidencia es una promesa. Acompáñala con una prueba concreta y verificable: un resultado medido, un caso real con autorización, una garantía clara o una demostración. Guarda tus pruebas en **Mi banco de datos** (Anexo D)."
     },
     {
      "kind": "paragraph",
@@ -5111,8 +5111,12 @@
   {
    "id": "intro-1",
    "kind": "introduction",
-   "title": "Método Fernando Zea",
+   "title": "Comunicación que Vende",
    "blocks": [
+    {
+     "kind": "paragraph",
+     "text": "Método Fernando Zea"
+    },
     {
      "kind": "paragraph",
      "text": "Manual del curso · Cuaderno de trabajo · Zoom 60 min o presencial 75 min"
@@ -5311,20 +5315,8 @@
   {
    "id": "intro-5",
    "kind": "introduction",
-   "title": "Este manual es tu espacio de entrenamiento",
+   "title": "Bienvenida",
    "blocks": [
-    {
-     "kind": "paragraph",
-     "text": "Este manual de trabajo es un material original de la Academia de Oratoria Fernando Zea para acompañarte durante las 12 clases y después de ellas. No fue creado solo para leerse: úsalo, cuestiónalo, responde, escribe y vuelve a practicar. Tus respuestas se guardan en tu campus."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Subraya o marca las frases y los ejercicios que tengan especial significado para ti, así como los temas en los que necesitas entrenar más. Tus anotaciones son parte del aprendizaje."
-    },
-    {
-     "kind": "paragraph",
-     "text": "© 2026 Academia de Oratoria Fernando Zea. Todos los derechos reservados. Material para uso personal de quienes participan en el curso. Se agradece no divulgarlo, reproducirlo, distribuirlo ni utilizarlo para impartir cursos sin autorización escrita, salvo los usos permitidos por la ley. Las técnicas generales y las fuentes externas conservan su atribución correspondiente."
-    },
     {
      "kind": "heading",
      "text": "Por qué existe este curso"
@@ -5336,6 +5328,22 @@
     {
      "kind": "paragraph",
      "text": "Las mejores universidades del mundo enseñan comunicación con la misma lógica que este curso: teoría breve respaldada por investigación, práctica frecuente con retroalimentación, grabación y revisión, y un proyecto final que demuestra lo aprendido. Aquí sumamos herramientas que hace pocos años no existían: el Estudio de Práctica para grabarte, el Coach Interactivo para medir tu ritmo, tus pausas y tus muletillas, y la Videoteca de Oratoria para aprender de discursos reales analizados."
+    },
+    {
+     "kind": "heading",
+     "text": "Cómo usar este manual"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Este manual de trabajo es un material original de la Academia de Oratoria Fernando Zea para acompañarte durante las 12 clases y después de ellas. No fue creado solo para leerse: úsalo, cuestiónalo, responde, escribe y vuelve a practicar. Tus respuestas se guardan en tu campus."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Subraya o marca las frases y los ejercicios que tengan especial significado para ti, así como los temas en los que necesitas entrenar más. Tus anotaciones son parte del aprendizaje."
+    },
+    {
+     "kind": "paragraph",
+     "text": "© 2026 Academia de Oratoria Fernando Zea. Todos los derechos reservados. Material para uso personal de quienes participan en el curso. Se agradece no divulgarlo, reproducirlo, distribuirlo ni utilizarlo para impartir cursos sin autorización escrita, salvo los usos permitidos por la ley. Las técnicas generales y las fuentes externas conservan su atribución correspondiente."
     },
     {
      "kind": "heading",
@@ -5596,7 +5604,7 @@
   {
    "id": "intro-8",
    "kind": "introduction",
-   "title": "Cómo obtienes tu diploma",
+   "title": "Cómo funciona el curso y tu diploma",
    "blocks": [
     {
      "kind": "paragraph",
@@ -5633,6 +5641,14 @@
     {
      "kind": "paragraph",
      "text": "La recibes si completaste al menos 9 prácticas orales y presentaste tu proyecto final, pero no alcanzaste todos los requisitos del diploma. Puedes volver a presentar tu proyecto final una vez, dentro de los 30 días siguientes, para obtener el diploma."
+    },
+    {
+     "kind": "paragraph",
+     "text": "**Tu primera práctica: tu autopresentación**"
+    },
+    {
+     "kind": "paragraph",
+     "text": "La práctica de la clase 1 empieza con tu autopresentación: quién eres, a qué te dedicas y qué te trajo al curso. Es tu punto de partida. En la clase 12 la volverás a ver junto a tu proyecto final para medir tu avance con evidencia."
     },
     {
      "kind": "paragraph",
@@ -5769,7 +5785,7 @@
     },
     {
      "kind": "heading",
-     "text": "Cómo usar la ruleta"
+     "text": "Antes de empezar"
     },
     {
      "kind": "paragraph",
@@ -6024,7 +6040,7 @@
    "blocks": [
     {
      "kind": "paragraph",
-     "text": "Al vender, las preguntas y las objeciones llegan cuando menos las esperas. Aquí entrenas a responder con calma, honestidad y claridad en pocos segundos. Elige un juego y la dificultad, y presiona **Empezar cronómetro**: el gimnasio te da el material y te marca el tiempo."
+     "text": "Al vender, las preguntas y las objeciones llegan cuando menos las esperas. Aquí entrenas a responder con calma, honestidad y claridad en pocos segundos."
     },
     {
      "kind": "heading",
@@ -6061,26 +6077,6 @@
     {
      "kind": "paragraph",
      "text": "8. **Una vez por semana, presiona «Grabarme»** o activa el **Modo escenario** para practicar con murmullo de sala y aplausos."
-    },
-    {
-     "kind": "heading",
-     "text": "Cómo entrenar aquí"
-    },
-    {
-     "kind": "paragraph",
-     "text": "• Haz de tres a cinco retos al día, en voz alta, como si el cliente estuviera frente a ti."
-    },
-    {
-     "kind": "paragraph",
-     "text": "• Empieza en Fácil. Cuando resuelvas tres retos seguidos sin presionar ni titubear, sube de dificultad."
-    },
-    {
-     "kind": "paragraph",
-     "text": "• Si te bloqueas, vuelve a la pregunta: ¿qué necesita esta persona para poder decidir?"
-    },
-    {
-     "kind": "paragraph",
-     "text": "• Usa **Grabarme** una vez por semana y escucha si suenas a conversación o a discurso."
     },
     {
      "kind": "heading",
@@ -6899,22 +6895,6 @@
     },
     {
      "kind": "heading",
-     "text": "Cómo se usa, en dos pasos"
-    },
-    {
-     "kind": "paragraph",
-     "text": "• **Paso 1 · Practica.** Presiona **Empezar rutina** y sigue los cinco pasos: cada uno trae su instrucción, su material y su cronómetro. También puedes practicar por tu cuenta (la entrega de una clase, la ruleta del Anexo A o el gimnasio del Anexo B)."
-    },
-    {
-     "kind": "paragraph",
-     "text": "• **Paso 2 · Anota.** Al terminar, llena el registro: fecha, qué practicaste, cuántos minutos, cómo te sentiste, lo que te salió bien y lo que vas a mejorar la próxima vez."
-    },
-    {
-     "kind": "paragraph",
-     "text": "• **La meta:** al menos tres prácticas por semana durante el curso. Lo que anotas en «lo que voy a mejorar» es tu objetivo para la siguiente práctica."
-    },
-    {
-     "kind": "heading",
      "text": "Rutina guiada de 15 minutos"
     },
     {
@@ -7162,7 +7142,7 @@
   {
    "id": "anexo-d",
    "kind": "annex",
-   "title": "ANEXO D · Mis fuentes y datos",
+   "title": "ANEXO D · Mi banco de datos",
    "blocks": [
     {
      "kind": "paragraph",
@@ -7704,26 +7684,6 @@
     {
      "kind": "paragraph",
      "text": "7. **Paso 3 · Día de la presentación:** marca las listas de 24 horas antes, una hora antes y cinco minutos antes. Al terminar, completa la lista de «Después»."
-    },
-    {
-     "kind": "heading",
-     "text": "Cómo usarlo"
-    },
-    {
-     "kind": "paragraph",
-     "text": "• **Paso 1 · Audiencia:** responde las seis preguntas antes de escribir una sola diapositiva."
-    },
-    {
-     "kind": "paragraph",
-     "text": "• **Paso 2 · Estructura y tiempos:** escribe tu propósito, tu primer minuto, tus puntos con sus minutos y tu último minuto. El planificador suma el tiempo y te avisa si no dejas un margen del 10 % para preguntas e imprevistos."
-    },
-    {
-     "kind": "paragraph",
-     "text": "• **Paso 3 · Día de la presentación:** marca la lista antes, durante y después."
-    },
-    {
-     "kind": "paragraph",
-     "text": "• **Ensaya por secciones:** el cronómetro avanza de la apertura a cada punto y al cierre, para que sepas en qué parte te alargas."
     },
     {
      "kind": "heading",
@@ -8481,7 +8441,7 @@
     },
     {
      "kind": "heading",
-     "text": "Cómo practicar con el teleprompter"
+     "text": "Consejos para leer sin que se note"
     },
     {
      "kind": "paragraph",

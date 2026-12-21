@@ -69,6 +69,25 @@
    ]
   },
   {
+   "title": "Cómo está organizado el campus del alumnado",
+   "blocks": [
+    {
+     "type": "ul",
+     "items": [
+      "**Bienvenida** (para leer): portada, por qué existe el curso y cómo usar el manual, cómo se obtiene el diploma, la filosofía del método y los seis principios.",
+      "**Tu punto de partida** (para llenar antes de la clase 2): perfil, autoevaluación inicial, muletillas y diagnóstico de comunicación.",
+      "**Herramientas base** (para consultar todo el curso): los cinco recursos para captar la atención, la comunicación según el contexto y las cinco preguntas antes de comunicar.",
+      "**Clases** del 01 al 12.",
+      "**Anexos**, agrupados por uso: entrena cada día, tus bancos, prepara una presentación y consulta."
+     ]
+    },
+    {
+     "type": "p",
+     "text": "**La primera grabación de todos los cursos es una autopresentación** (nombre, a qué se dedica y qué le trajo al curso; en algunos cursos continúa con un diagnóstico propio del tema). Es la línea base: en la clase 12 se compara con el proyecto final para mostrar el avance con evidencia."
+    }
+   ]
+  },
+  {
    "title": "Estructura de cada sesión",
    "blocks": [
     {
@@ -278,7 +297,7 @@
     {
      "type": "ul",
      "items": [
-      "La ficha personal y el punto de partida completos antes de la clase 2.",
+      "La ficha personal y la autoevaluación inicial completas antes de la clase 2.",
       "Las 12 prácticas orales entregadas en el campus.",
       "La asistencia de su modalidad: en autodidacta, las clases 1, 6 y 12; en mentoría, al menos 10 de las 12.",
       "Un promedio mínimo de 3.5 de 5 en la rúbrica del proyecto final, sin ningún criterio por debajo de 3."
@@ -298,6 +317,23 @@
     {
      "type": "p",
      "text": "Los anexos son el gimnasio del curso: ahí el alumnado practica entre sesiones. Tu trabajo es presentarlos en vivo una vez, dejar una tarea concreta con cada uno y revisar después lo que hicieron. Esta sección te dice, anexo por anexo, qué decir, qué mostrar, qué pedir y qué revisar."
+    },
+    {
+     "type": "p",
+     "text": "En el menú del campus, los anexos aparecen agrupados por uso, con la Bitácora marcada como «Empieza aquí»:"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "**Entrena cada día:** C · Bitácora, J · Dicción y trabalenguas, B · Gimnasio, A · Ruleta e I · Teleprompter.",
+      "**Tus bancos:** D · Mi banco de datos, E · Mi banco de frases y F · Mi banco de historias.",
+      "**Prepara una presentación:** G · Planificador de discurso.",
+      "**Consulta:** H · Fichas de consulta."
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Aquí se explican en orden alfabético para que los encuentres rápido."
     },
     {
      "type": "p",
@@ -335,7 +371,7 @@
      "type": "ol",
      "items": [
       "Proyecta el anexo y lee el «Paso a paso».",
-      "Recuerda en una frase la estructura de respuesta del curso (está en «Cómo usar» del propio anexo).",
+      "Recuerda en una frase la estructura de respuesta del curso (está en «Antes de empezar» del propio anexo).",
       "Elige el primer nivel (en La Voz de una Reina, la primera categoría), presiona «Dame una pregunta» y respóndela tú en voz alta, como modelo. Respeta el tiempo.",
       "Pide una persona voluntaria. Presiona otra vez «Dame una pregunta» y deja que responda con el cronómetro a la vista.",
       "Da retroalimentación como indica la guía común: pregunta primero «¿qué notaste tú?», y después una fortaleza concreta y una sola prioridad.",
@@ -473,7 +509,7 @@
    ]
   },
   {
-   "title": "Anexo D · Mis fuentes y datos",
+   "title": "Anexo D · Mi banco de datos",
    "blocks": [
     {
      "type": "p",
@@ -854,6 +890,7 @@
       {
        "type": "ul",
        "items": [
+        "**La primera grabación del curso es la autopresentación** (en la entrega de esta clase). Es la línea base de cada participante: guárdala, anota en tu registro dos fortalezas y una prioridad por persona, y tenla a la mano para compararla en la clase 12.",
         "Revisa las fichas personales y el punto de partida de cada participante: certamen, fecha y metas.",
         "Ten listo el cronómetro de 45 segundos y la rúbrica común a la vista.",
         "Prepara tu propia presentación de 45 segundos para modelarla al inicio."
@@ -1026,7 +1063,7 @@
     }
    ],
    "assignment": {
-    "prompt": "Preséntate como si estuvieras frente al jurado: quién eres, qué te importa y qué quieres aportar con este certamen.",
+    "prompt": "Autopresentación: preséntate como si estuvieras frente al jurado: quién eres, qué te importa y qué quieres aportar con este certamen.",
     "duration": "de 40 a 50 segundos.",
     "focus": "tu punto de partida en claridad, mirada, sonrisa, voz y postura."
    }
@@ -2957,6 +2994,7 @@
       {
        "type": "ul",
        "items": [
+        "**Pon lado a lado la autopresentación de la clase 1 y el proyecto final** de cada participante y califica ambas con la misma rúbrica antes de la sesión. Lleva anotada una diferencia observable por persona («en la clase 1 dijiste \"este\" nueve veces; hoy, dos»).",
         "Ten a la mano el diagnóstico de la clase 1 y la entrega de la clase 6 de cada participante.",
         "Prepara preguntas finales al azar y dos preguntas de entrevista por persona.",
         "Confirma asistencia de ambas modalidades y organiza el orden. Ten lista la información del diploma."

@@ -8,7 +8,7 @@
 
 - Explicar con tus palabras la diferencia entre persuadir y manipular usando la prueba de la luz.
 - Identificar credibilidad, emoción y lógica en un mensaje propio o ajeno.
-- Grabar un diagnóstico de 90 segundos y calificarlo con la rúbrica de persuasión del curso.
+- Grabar tu autopresentación y un diagnóstico de persuasión, y calificarlos con la rúbrica del curso.
 
 **Tiempo estimado:** estudio 15 min · entrenamiento 30 min · entrega 5 min.
 
@@ -81,9 +81,9 @@ Este es tu **diagnóstico de punto de partida**. No buscas que salga perfecto; b
 
 1. **Elige tu tema (5 min).** Algo que de verdad crees: una idea, un proyecto, un cambio en tu trabajo, tu escuela, tu familia o tu comunidad. Escríbelo en una frase: “Quiero convencer a ___ de ___”.
 
-2. **Prepara sin guion (10 min).** Anota solo tres cosas: tu conclusión, una razón y algo que tu audiencia gane. No escribas el texto completo.
+2. **Prepara sin guion (10 min).** Anota solo cuatro cosas: tu autopresentación en una frase (tu nombre, a qué te dedicas y qué te trajo al curso), tu conclusión, una razón y algo que tu audiencia gane. No escribas el texto completo.
 
-3. **Graba (90 s con cronómetro).** Imagina a la persona real que quieres convencer y háblale a ella. Si te pasas del tiempo, no repitas: el exceso también es información. **Este ejercicio es tu entrega: grábalo y entrégalo en la siguiente diapositiva.**
+3. **Graba (1 min 45 s con cronómetro).** Empieza con tu autopresentación en unos 20 segundos. Después imagina a la persona real que quieres convencer y háblale a ella. Si te pasas del tiempo, no repitas: el exceso también es información. **Este ejercicio es tu entrega: grábalo y entrégalo en la siguiente diapositiva.**
 
 4. **Observa (10 min).** Mira la grabación una vez completa. Después responde: ¿en qué segundo quedó clara tu conclusión? ¿Usaste credibilidad, emoción y lógica, o solo una? ¿Pediste algo concreto al final?
 
@@ -105,7 +105,7 @@ Guarda la grabación y tus calificaciones: son tu punto de comparación para la 
 - **Todos persuadimos todos los días.** La pregunta no es si convences, sino cómo lo haces.
 - **Persuadir no es manipular.** La prueba de la luz: si te sentirías en paz con que tu audiencia supiera exactamente lo que hiciste y por qué, estás persuadiendo.
 - **Se convence por tres caminos.** Credibilidad, emoción y lógica, en equilibrio.
-- **Lo que practicaste:** grabaste un diagnóstico de 90 segundos sin guion y lo calificaste con la rúbrica de persuasión.
+- **Lo que practicaste:** grabaste tu autopresentación y un diagnóstico de persuasión sin guion, y los calificaste con la rúbrica del curso.
 - **En la siguiente clase:** conocerás a fondo a la persona o al grupo que quieres convencer.
 
 ## Comprueba lo aprendido
@@ -148,13 +148,13 @@ R: b · Un riesgo real bien explicado persuade y pasa la prueba de la luz; exage
 
 Esta sesión es **en vivo para las dos modalidades** (autodidacta y mentoría), por Zoom (60 min) o presencial (75 min).
 
-**Qué preparar:** tu grabación de 90 segundos, tu autoevaluación con la rúbrica y tu frase “Quiero convencer a ___ de ___”.
+**Qué preparar:** tu grabación de la autopresentación y el diagnóstico, tu autoevaluación con la rúbrica y tu frase “Quiero convencer a ___ de ___”.
 
 **Cómo se trabaja:**
 
 1. **Metodología:** Fernando Zea o un instructor del método presenta el recorrido del curso y cómo se aplica Pensar, Cuestionar y Comunicar a la persuasión.
 
-2. **Diagnósticos en vivo:** cada participante presenta su mensaje de 90 segundos. El grupo identifica la conclusión, el camino de persuasión más fuerte y si el mensaje pasa la prueba de la luz.
+2. **Diagnósticos en vivo:** cada participante se presenta en 20 segundos y expone su mensaje de 90 segundos. El grupo identifica la conclusión, el camino de persuasión más fuerte y si el mensaje pasa la prueba de la luz.
 
 3. **Retroalimentación:** el instructor señala una fortaleza y una mejora prioritaria por persona, con base en la rúbrica.
 
@@ -162,9 +162,9 @@ Esta sesión es **en vivo para las dos modalidades** (autodidacta y mentoría), 
 
 ## Tu entrega
 
-**Consigna:** Diagnóstico: convence a la persona real que tienes en mente de la idea que elegiste, con tu conclusión, una razón y lo que ella gana.
+**Consigna:** Autopresentación y diagnóstico: preséntate en unos 20 segundos (tu nombre, a qué te dedicas y qué te trajo al curso) y después convence a la persona real que tienes en mente de la idea que elegiste, con tu conclusión, una razón y lo que ella gana.
 
-**Duración:** de 1 min 20 s a 1 min 40 s.
+**Duración:** de 1 min 30 s a 2 min.
 
 **En esta clase se observa especialmente:** en qué segundo queda clara tu conclusión y si pides algo concreto.
 

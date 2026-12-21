@@ -13,7 +13,7 @@ Estas son preguntas y situaciones como las que enfrentas al vender: en una conve
 7. **Repite con dos situaciones más.** Cuando resuelvas con claridad tres seguidas, sube de nivel.
 8. **Una vez por semana, presiona «Grabarme»** y escucha tu respuesta: ¿se entendió tu idea en la primera frase?
 
-## Cómo usar la ruleta
+## Antes de empezar
 
 Elige tu nivel y presiona **Dame una pregunta**: la ruleta elige una situación al azar y no repite las que ya salieron hasta que las veas todas. Tienes cinco segundos para pensar y después respondes en voz alta, como si el cliente estuviera frente a ti; el cronómetro te marca el tiempo de tu nivel.
 

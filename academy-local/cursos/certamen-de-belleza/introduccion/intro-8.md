@@ -1,4 +1,4 @@
-# Cómo obtienes tu diploma
+# Cómo funciona el curso y tu diploma
 
 Al terminar el curso puedes recibir uno de dos documentos con folio único y código QR que cualquier persona puede verificar en fernandozea.com/verificar. El diploma acredita que alcanzaste el nivel del curso; la constancia, que participaste.
 
@@ -14,6 +14,10 @@ Lo recibes cuando cumples los cuatro requisitos:
 **Constancia de participación**
 
 La recibes si completaste al menos 9 prácticas orales y presentaste tu simulación final, pero no alcanzaste todos los requisitos del diploma. Puedes volver a presentar tu simulación final una vez, dentro de los 30 días siguientes, para obtener el diploma.
+
+**Tu primera práctica: tu autopresentación**
+
+La práctica de la clase 1 empieza con tu autopresentación: quién eres, a qué te dedicas y qué te trajo al curso. Es tu punto de partida. En la clase 12 la volverás a ver junto a tu proyecto final para medir tu avance con evidencia.
 
 **Cómo se revisan tus prácticas**
 
