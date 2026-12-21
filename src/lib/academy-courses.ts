@@ -253,11 +253,11 @@ export const academyCourses = [
   {
     slug: "negocios-y-liderazgo",
     kind: "approach",
-    course: HABLA_CON_IMPACTO,
+    course: COMUNICA_COMO_LIDER,
     label: "Negocios y Liderazgo",
-    title: "Oratoria para Negocios y Liderazgo · Habla con Impacto",
+    title: "Oratoria para Negocios y Liderazgo · Comunica como Líder",
     description:
-      "Entrena presentaciones ejecutivas, negociación y comunicación con equipos en 12 clases, autodidacta con tres clases en vivo o en mentoría en vivo por Zoom o presencial en Guadalajara.",
+      "Entrena presentaciones ejecutivas, reuniones, pitch, objeciones y comunicación con equipos en 12 clases, autodidacta con tres clases en vivo o en mentoría en vivo por Zoom o presencial en Guadalajara.",
     audience:
       "Empresarios, directivos, emprendedores y profesionales que presentan propuestas, lideran reuniones o negocian decisiones.",
     goal: "Llega a una reunión con una propuesta breve, un argumento que la sostenga y una petición clara para cerrar.",
@@ -278,9 +278,9 @@ export const academyCourses = [
           "Practica cómo explicar una decisión, asignar prioridades y dar retroalimentación concreta.",
       },
       {
-        title: "Networking profesional",
+        title: "Pitch y networking profesional",
         detail:
-          "Prepara una presentación breve de tu trabajo y una pregunta que abra una conversación con propósito.",
+          "Presenta tu idea en 60 segundos y prepara una presentación breve de tu trabajo que abra conversaciones con propósito.",
       },
     ],
     scenarios: [
@@ -320,37 +320,38 @@ export const academyCourses = [
         classes: "Clase 1",
         title: "Diagnóstico con un proyecto real",
         detail:
-          "Grabas la propuesta que hoy presentarías en tu trabajo y defines qué quieres mejorar.",
+          "Grabas la propuesta que hoy presentarías en tu trabajo y defines el proyecto con el que practicarás todo el curso.",
       },
       {
-        classes: "Clases 3 a 6",
-        title: "Mensaje, historias y estructura",
+        classes: "Clases 2 a 5",
+        title: "Conclusión primero, datos y diapositivas",
         detail:
-          "Ordenas tu propuesta con la conclusión primero y conviertes un caso de cliente o de equipo en historia.",
+          "Ordenas tu propuesta para quien decide, conviertes tus cifras en mensajes claros y diseñas diapositivas que acompañan tu voz.",
       },
       {
-        classes: "Clases 7 y 8",
-        title: "Presencia en sala y en pantalla",
-        detail: "Ajustas postura, mirada, voz y pausas para la sala de juntas y la videollamada.",
+        classes: "Clases 6 a 8",
+        title: "Comité, pantalla y reuniones",
+        detail:
+          "Presentas resultados ante un comité simulado, ajustas tu presencia en videollamada y conduces reuniones que terminan en acuerdos.",
       },
       {
         classes: "Clases 9 a 11",
-        title: "Persuasión, objeciones y preguntas",
+        title: "Pitch, objeciones y cambios difíciles",
         detail:
-          "Simulas las preguntas de un comité, un cliente exigente o un inversionista, y respondes con evidencia.",
+          "Presentas tu idea en 60 segundos, respondes las preguntas de un comité exigente y comunicas cambios o malas noticias a tu equipo.",
       },
       {
         classes: "Clase 12",
-        title: "Propuesta final",
+        title: "Presentación ejecutiva final",
         detail:
-          "Presentas la versión completa y la comparas con tu diagnóstico de la primera clase.",
+          "Presentas cinco minutos con ronda de preguntas, la comparas con tu diagnóstico y defines tu plan de liderazgo de 90 días.",
       },
     ],
     faq: [
       {
-        question: "¿Es un curso distinto de Habla con Impacto?",
+        question: "¿Es un curso distinto de Comunica como Líder?",
         answer:
-          "No. Es el mismo curso, con el mismo precio y las mismas 12 clases; los ejercicios y ejemplos se adaptan a reuniones, propuestas, negociaciones y liderazgo de equipos.",
+          "No. Es Comunica como Líder, con el mismo precio y las mismas 12 clases, pensadas desde el inicio para presentaciones ejecutivas, reuniones, pitch, objeciones y liderazgo de equipos.",
       },
       {
         question: "¿Puedo practicar con una presentación real de mi trabajo?",
