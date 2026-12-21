@@ -29,6 +29,7 @@ import {
 import { handleCertificates } from "./certificates.server";
 import { canReadManual } from "./manual-access";
 import { courseSlides } from "../components/campus/course-fields";
+import { instructorGuide } from "./instructor-guides.server";
 import {
   adminMutationSchema,
   questionEditSchema,
@@ -1125,6 +1126,14 @@ export async function handleCampus(request: Request, env: unknown): Promise<Resp
           "X-Robots-Tag": "noindex, nofollow, noarchive",
         },
       });
+    }
+    if (url.searchParams.get("view") === "instructor-guide") {
+      const permission = await rpc("academy_is_admin", {});
+      if (!permission.ok) return adminRpcError(permission);
+      if ((await permission.json()) !== true) return reply(403, { error: "access" });
+      const slug = parsePreviewCourse(url.searchParams.get("curso"));
+      if (!slug) return reply(400, { error: "course" });
+      return reply(200, instructorGuide(slug));
     }
     const studentPreview = url.searchParams.get("view") === "student-preview";
     if (studentPreview) {

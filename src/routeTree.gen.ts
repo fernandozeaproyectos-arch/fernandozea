@@ -23,6 +23,7 @@ import { Route as ResetPasswordRouteImport } from './routes/reset-password'
 import { Route as AcademiaCursoRouteImport } from './routes/academia_.$curso'
 import { Route as AcademiaAdminRouteImport } from './routes/academia_.admin'
 import { Route as AcademiaCampusRouteImport } from './routes/academia_.campus'
+import { Route as AcademiaGuiaRouteImport } from './routes/academia_.guia'
 import { Route as AcademiaRegistroRouteImport } from './routes/academia_.registro'
 import { Route as InsightsIndexRouteImport } from './routes/insights.index'
 import { Route as InsightsSlugRouteImport } from './routes/insights.$slug'
@@ -101,6 +102,11 @@ const AcademiaCampusRoute = AcademiaCampusRouteImport.update({
   path: '/academia/campus',
   getParentRoute: () => rootRouteImport,
 } as any)
+const AcademiaGuiaRoute = AcademiaGuiaRouteImport.update({
+  id: '/academia_/guia',
+  path: '/academia/guia',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const AcademiaRegistroRoute = AcademiaRegistroRouteImport.update({
   id: '/academia_/registro',
   path: '/academia/registro',
@@ -153,6 +159,7 @@ export interface FileRoutesByFullPath {
   '/academia/$curso': typeof AcademiaCursoRoute
   '/academia/admin': typeof AcademiaAdminRoute
   '/academia/campus': typeof AcademiaCampusRoute
+  '/academia/guia': typeof AcademiaGuiaRoute
   '/academia/registro': typeof AcademiaRegistroRoute
   '/insights/$slug': typeof InsightsSlugRoute
   '/servicios/comunicacion-pr': typeof ServiciosComunicacionPrRoute
@@ -176,6 +183,7 @@ export interface FileRoutesByTo {
   '/academia/$curso': typeof AcademiaCursoRoute
   '/academia/admin': typeof AcademiaAdminRoute
   '/academia/campus': typeof AcademiaCampusRoute
+  '/academia/guia': typeof AcademiaGuiaRoute
   '/academia/registro': typeof AcademiaRegistroRoute
   '/insights/$slug': typeof InsightsSlugRoute
   '/servicios/comunicacion-pr': typeof ServiciosComunicacionPrRoute
@@ -200,6 +208,7 @@ export interface FileRoutesById {
   '/academia_/$curso': typeof AcademiaCursoRoute
   '/academia_/admin': typeof AcademiaAdminRoute
   '/academia_/campus': typeof AcademiaCampusRoute
+  '/academia_/guia': typeof AcademiaGuiaRoute
   '/academia_/registro': typeof AcademiaRegistroRoute
   '/insights/$slug': typeof InsightsSlugRoute
   '/servicios/comunicacion-pr': typeof ServiciosComunicacionPrRoute
@@ -225,6 +234,7 @@ export interface FileRouteTypes {
     | '/academia/$curso'
     | '/academia/admin'
     | '/academia/campus'
+    | '/academia/guia'
     | '/academia/registro'
     | '/insights/$slug'
     | '/servicios/comunicacion-pr'
@@ -248,6 +258,7 @@ export interface FileRouteTypes {
     | '/academia/$curso'
     | '/academia/admin'
     | '/academia/campus'
+    | '/academia/guia'
     | '/academia/registro'
     | '/insights/$slug'
     | '/servicios/comunicacion-pr'
@@ -271,6 +282,7 @@ export interface FileRouteTypes {
     | '/academia_/$curso'
     | '/academia_/admin'
     | '/academia_/campus'
+    | '/academia_/guia'
     | '/academia_/registro'
     | '/insights/$slug'
     | '/servicios/comunicacion-pr'
@@ -295,6 +307,7 @@ export interface RootRouteChildren {
   AcademiaCursoRoute: typeof AcademiaCursoRoute
   AcademiaAdminRoute: typeof AcademiaAdminRoute
   AcademiaCampusRoute: typeof AcademiaCampusRoute
+  AcademiaGuiaRoute: typeof AcademiaGuiaRoute
   AcademiaRegistroRoute: typeof AcademiaRegistroRoute
   InsightsSlugRoute: typeof InsightsSlugRoute
   ServiciosComunicacionPrRoute: typeof ServiciosComunicacionPrRoute
@@ -404,6 +417,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AcademiaCampusRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/academia_/guia': {
+      id: '/academia_/guia'
+      path: '/academia/guia'
+      fullPath: '/academia/guia'
+      preLoaderRoute: typeof AcademiaGuiaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/academia_/registro': {
       id: '/academia_/registro'
       path: '/academia/registro'
@@ -471,6 +491,7 @@ const rootRouteChildren: RootRouteChildren = {
   AcademiaCursoRoute: AcademiaCursoRoute,
   AcademiaAdminRoute: AcademiaAdminRoute,
   AcademiaCampusRoute: AcademiaCampusRoute,
+  AcademiaGuiaRoute: AcademiaGuiaRoute,
   AcademiaRegistroRoute: AcademiaRegistroRoute,
   InsightsSlugRoute: InsightsSlugRoute,
   ServiciosComunicacionPrRoute: ServiciosComunicacionPrRoute,

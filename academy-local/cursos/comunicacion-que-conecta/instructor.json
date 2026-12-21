@@ -1,0 +1,703 @@
+{
+ "slug": "comunicacion-que-conecta",
+ "title": "Conversaciones que Conectan",
+ "overview": [],
+ "common": [
+  {
+   "title": "Cómo dar la sesión",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Los cursos funcionan como **aula invertida**: el alumnado estudia la clase en el campus antes de la sesión. La sesión en vivo no repite las diapositivas; es para **practicar, recibir retroalimentación y resolver dudas**."
+    },
+    {
+     "type": "ul",
+     "items": [
+      "**Proyecta la vista del estudiante,** no esta guía. Así el grupo reconoce el material y sabe dónde encontrarlo después.",
+      "**Abre esta guía en otra pantalla,** en una tableta o impresa. En Zoom, comparte solo la ventana del campus, nunca la pantalla completa.",
+      "**Proyecta solo dos o tres diapositivas clave** de la clase para recordar la idea central. El resto del tiempo proyecta las herramientas de práctica: la ruleta de preguntas, el gimnasio, el cronómetro y el Modo escenario."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Estructura de cada sesión",
+   "blocks": [
+    {
+     "type": "ul",
+     "items": [
+      "**Zoom, 60 minutos:** 5 de bienvenida y propósito · 10 de dudas e idea clave · 35 de práctica · 10 de retroalimentación, cierre y tarea.",
+      "**Presencial, 75 minutos:** 5 de bienvenida · 10 de dudas e idea clave · 45 de práctica · 15 de retroalimentación, cierre y tarea. Los 10 minutos extra de práctica sirven para que cada persona pase una vez más.",
+      "**Clases 1, 6 y 12:** son en vivo también para quienes estudian en modalidad autodidacta. Prevé grupos más grandes y reparte el tiempo para que todas las personas presenten.",
+      "Si el grupo es grande, divide la práctica en salas de tres: quien habla, quien responde o hace de público, y quien observa con la rúbrica. Rota los papeles."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Antes de cada sesión",
+   "blocks": [
+    {
+     "type": "ul",
+     "items": [
+      "Revisa las entregas de la clase anterior en **Grabaciones y evaluación** y anota una fortaleza y una prioridad por persona.",
+      "Elige dos o tres entregas que sirvan de ejemplo (con permiso de quien las hizo) o prepara un ejemplo propio.",
+      "Abre en el campus la clase del día, la herramienta de práctica que usarás y el cronómetro.",
+      "Prueba audio, cámara, luz y la ventana que vas a compartir.",
+      "Ten a la mano esta guía con el minuto a minuto de la sesión."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Cómo dar retroalimentación",
+   "blocks": [
+    {
+     "type": "ul",
+     "items": [
+      "**Una fortaleza y una prioridad.** Más de una prioridad a la vez dispersa la práctica.",
+      "**Describe lo que viste u oíste,** con un ejemplo concreto: «en el segundo 20 dijiste \"este\" tres veces», en lugar de «tienes muchas muletillas».",
+      "**Termina con un ejercicio para la semana,** no con una opinión.",
+      "**Pregunta primero:** «¿Qué notaste tú?». La autoevaluación aprende más que la corrección.",
+      "**Cuida el clima:** nadie se ríe de una toma ni la comenta fuera del grupo. Una práctica valiente se agradece antes de corregirla.",
+      "**No grabes ni compartas** las presentaciones del grupo sin permiso expreso."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "La rúbrica común",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Cada entrega se califica en el campus del 1 al 5 con cinco criterios comunes a todos los cursos:"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "**Claridad de idea:** el mensaje central se entiende en una frase.",
+      "**Estructura:** apertura, desarrollo y cierre reconocibles.",
+      "**Escucha y pertinencia:** responde a lo que se pregunta y a su audiencia.",
+      "**Voz y pausas:** volumen, ritmo y silencios al servicio del mensaje.",
+      "**Presencia y autenticidad:** mirada, cuerpo y tono coherentes con lo que dice."
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Referencia para calificar: **1** el criterio no aparece · **2** aparece por momentos · **3** se cumple con fallas visibles · **4** se cumple bien con un detalle por pulir · **5** se cumple con naturalidad y sería un buen ejemplo para el grupo."
+    }
+   ]
+  },
+  {
+   "title": "Herramientas del campus para usar en vivo",
+   "blocks": [
+    {
+     "type": "ul",
+     "items": [
+      "**Anexo A · Ruleta:** preguntas al azar por nivel, una a la vez, con cronómetro.",
+      "**Anexo B · Gimnasio de agilidad:** retos con material al azar, cronómetro y botón **Ver respuesta** en los juegos que lo tienen.",
+      "**Modo escenario:** murmullo, aplausos e interrupciones para practicar con distracciones. Pide audífonos si es por Zoom.",
+      "**Anexo G · Planificador:** útil en las clases 6 y 12 para preparar presentaciones con tiempos.",
+      "**Coach Interactivo:** reporte inmediato de muletillas, pausas y ritmo. Úsalo para comparar dos tomas de la misma persona."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Diploma",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Recuérdalo en las clases 1, 6 y 12. El diploma requiere cuatro cosas:"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "La ficha personal y el punto de partida completos antes de la clase 2.",
+      "Las 12 prácticas orales entregadas en el campus.",
+      "La asistencia de su modalidad: en autodidacta, las clases 1, 6 y 12; en mentoría, al menos 10 de las 12.",
+      "Un promedio mínimo de 3.5 de 5 en la rúbrica del proyecto final, sin ningún criterio por debajo de 3."
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Con al menos 9 prácticas y el proyecto final presentado se entrega la constancia de participación; la persona puede volver a presentar su proyecto final una vez, dentro de los 30 días siguientes, para obtener el diploma."
+    }
+   ]
+  }
+ ],
+ "sessions": [
+  {
+   "number": 1,
+   "title": "Clase 01 · Mi mapa de comunicación",
+   "liveForAll": true,
+   "goals": [
+    "Explicar con tus palabras cómo se aplica el método Pensar. Cuestionar. Comunicar. a tus conversaciones de todos los días.",
+    "Calificar tus 8 competencias de comunicación en tu mapa personal y elegir las dos que vas a entrenar primero.",
+    "Grabar un diagnóstico de 2 minutos y escribir tres metas en términos que cualquier persona pueda observar."
+   ],
+   "guide": [],
+   "studentPlan": [
+    {
+     "type": "p",
+     "text": "Esta sesión es **en vivo para las dos modalidades**: si estudias en autodidacta, te unes al grupo junto con quienes llevan la mentoría. La guía Fernando Zea o un instructor del método, por Zoom (60 min) o de forma presencial en Guadalajara (75 min)."
+    },
+    {
+     "type": "p",
+     "text": "**Qué preparar:** tu mapa de comunicación calificado, tu video de diagnóstico y tus tres metas escritas."
+    },
+    {
+     "type": "p",
+     "text": "**Cómo se trabaja:** en el inicio, el instructor presenta el método Pensar. Cuestionar. Comunicar., la rúbrica de conversación del curso y cómo usar el campus y el Coach Interactivo. Después, cada persona presenta en un minuto parte de su diagnóstico: la relación que quiere mejorar y su meta principal. El instructor y el grupo devuelven una observación concreta y una pregunta que ayude a afinar la meta. En la versión presencial se suma un breve ejercicio en parejas. Al cierre te llevas tu meta ajustada y la tarea de la clase 2."
+    }
+   ],
+   "quiz": [
+    {
+     "question": "Una persona se califica con 9 en escucha, pero no recuerda ninguna conversación en la que alguien le haya dicho que se sintió comprendido. ¿Qué le conviene hacer?",
+     "answer": "Buscar evidencia concreta, contrastar con su grabación y ajustar la calificación si hace falta.",
+     "why": "La autopercepción falla con frecuencia (Kruger y Dunning, 1999). El mapa sirve si cada número se apoya en situaciones reales, no en impresiones ni en falsa modestia."
+    },
+    {
+     "question": "¿Cuál de estas metas está escrita en términos observables?",
+     "answer": "“En las comidas de los domingos voy a preguntar ‘¿cómo te fue?’ y escuchar sin mirar el celular hasta que la otra persona termine.”",
+     "why": "Dice cuándo, qué conducta y cómo se comprueba. Las metas específicas orientan mejor el desempeño que las generales (Locke y Latham, 2002)."
+    },
+    {
+     "question": "Antes de pedir un aumento, alguien piensa: “Seguro me van a decir que no, aquí nunca valoran mi trabajo”. ¿Qué etapa del método le ayuda más en ese momento?",
+     "answer": "Cuestionar: revisar si esa idea es un hecho o una suposición.",
+     "why": "“Seguro dirá que no” es una predicción, no un hecho. Cuestionar la historia permite preparar la conversación en lugar de evitarla."
+    }
+   ],
+   "assignment": {
+    "prompt": "Diagnóstico: preséntate, cuenta en qué relación concreta quieres comunicarte mejor, una fortaleza que ya tienes y una mejora que buscas.",
+    "duration": "de 1 min 40 s a 2 min 10 s.",
+    "focus": "tu punto de partida en claridad, voz y congruencia."
+   }
+  },
+  {
+   "number": 2,
+   "title": "Clase 02 · Cómo nos comunicamos hoy",
+   "liveForAll": false,
+   "goals": [
+    "Identificar en una conversación real quién emite, qué mensaje, por qué canal, qué ruido interfiere y qué efecto produjo.",
+    "Elegir el canal adecuado para cada tipo de mensaje y justificar cuándo conviene llamar, escribir o hablar en persona.",
+    "Auditar una semana de tus conversaciones y detectar un hábito que te cuesta claridad o relaciones."
+   ],
+   "guide": [],
+   "studentPlan": [
+    {
+     "type": "p",
+     "text": "Esta es una **sesión de mentoría** (Zoom 60 min o presencial en Guadalajara 75 min) con aula invertida: llegas con la clase estudiada y tu auditoría iniciada. En tríos se rotan tres roles: **quien habla** presenta un malentendido real de su auditoría y el mensaje reescrito; **quien responde** reacciona como lo haría la otra persona; **quien observa** usa la rúbrica de conversación y señala el ruido y el canal. Después se repite la conversación en el canal mejor elegido. El instructor cierra con correcciones y la tarea de la clase 3."
+    },
+    {
+     "type": "p",
+     "text": "**Si estudias en autodidacta:** haz la misma práctica por tu cuenta. Elige un malentendido de tu auditoría, graba el mensaje original leído en voz alta y luego tu versión mejorada, y autoevalúate con la rúbrica de conversación: claridad de la petición, tono, respeto y siguiente paso."
+    }
+   ],
+   "quiz": [
+    {
+     "question": "Tienes que decirle a un cliente que su pedido llegará con una semana de retraso y sabes que está molesto por un problema anterior. ¿Qué canal conviene más?",
+     "answer": "Una llamada para explicar y escuchar, seguida de un correo que confirme lo acordado.",
+     "why": "Es un mensaje con carga emocional; necesita un canal rico, con voz y respuesta inmediata (Daft y Lengel, 1986). El correo posterior aporta el registro."
+    },
+    {
+     "question": "Escribes en el grupo de trabajo “Excelente idea, como siempre” y una colega se ofende porque lo leyó como sarcasmo. ¿Qué explica mejor lo ocurrido?",
+     "answer": "Que el texto no transmite el tono y tendemos a sobreestimar cuánto se entiende (Kruger, Epley y colegas, 2005).",
+     "why": "Quien escribe oye su tono en la cabeza; quien lee solo tiene el texto y lo interpreta a su manera. Si el tono importa, hay que hacerlo explícito o cambiar de canal."
+    },
+    {
+     "question": "Un médico explica un tratamiento con términos técnicos a un paciente que asiente pero no entiende. Según Schramm, ¿qué falló?",
+     "answer": "La zona compartida entre sus campos de experiencia era pequeña y no la amplió con palabras comunes ni comprobó comprensión.",
+     "why": "Cada persona interpreta desde su experiencia. Quien comunica es responsable de buscar la zona común y confirmar que el mensaje llegó."
+    }
+   ],
+   "assignment": {
+    "prompt": "Transmite en voz alta el mensaje que reescribiste esta semana, como si lo dejaras en un audio a esa persona.",
+    "duration": "de 50 a 70 segundos.",
+    "focus": "que el mensaje llegue claro y el tono ayude en lugar de confundir."
+   }
+  },
+  {
+   "number": 3,
+   "title": "Clase 03 · Claridad: por qué no nos entendemos",
+   "liveForAll": false,
+   "goals": [
+    "Detectar ambigüedades, abstracciones y suposiciones en tus propios mensajes y reescribirlos con precisión.",
+    "Recorrer la escalera de inferencias en una situación real para separar lo que observaste de lo que concluiste.",
+    "Formular peticiones claras con quién, qué y para cuándo, y comprobar la comprensión pidiendo un resumen."
+   ],
+   "guide": [],
+   "studentPlan": [
+    {
+     "type": "p",
+     "text": "Esta es una **sesión de mentoría** (Zoom 60 min o presencial en Guadalajara 75 min) con aula invertida: la teoría ya la estudiaste y la sesión es para practicar. En tríos con roles rotativos, **quien habla** lee uno de sus mensajes vagos y luego su versión reescrita; **quien responde** intenta cumplir la petición y dice qué dudas le quedan; **quien observa** usa la rúbrica de conversación, en especial la claridad de la petición y el acuerdo final. En una segunda ronda, cada persona baja en voz alta su escalera de inferencias ante quien responde. El instructor corrige en plenaria y deja la tarea de la clase 4."
+    },
+    {
+     "type": "p",
+     "text": "**Si estudias en autodidacta:** haz el mismo ejercicio por tu cuenta. Graba tu mensaje vago y tu versión clara, y luego tu escalera de inferencias dicha en voz alta. Autoevalúate con la rúbrica de conversación y pide a una persona de confianza que te resuma lo que entendió de tu petición."
+    }
+   ],
+   "quiz": [
+    {
+     "question": "Un compañero llega tarde a dos juntas seguidas y piensas: “No le importa este proyecto”. ¿Qué conviene hacer antes de hablar con él?",
+     "answer": "Bajar la escalera: separar el dato (llegó tarde dos veces) de la conclusión y preguntarle qué pasó.",
+     "why": "“No le importa” es una conclusión de lo alto de la escalera (Argyris, 1990). Compartir el dato y preguntar abre la conversación sin acusar."
+    },
+    {
+     "question": "Terminas de explicar un procedimiento a una persona nueva en el equipo. ¿Cuál es la mejor forma de comprobar que te entendió?",
+     "answer": "Pedirle que te explique con sus palabras cómo lo va a hacer.",
+     "why": "Casi todos responden “sí” a “¿quedó claro?”. La maldición del conocimiento hace que quien explica sobreestime lo que se entendió (Camerer, Loewenstein y Weber, 1989); el resumen lo revela."
+    },
+    {
+     "question": "¿Cuál de estas peticiones es más clara?",
+     "answer": "“¿Puedes llamar tú hoy antes de las tres al proveedor de papel para confirmar la entrega del jueves?”",
+     "why": "Se dirige a una persona concreta y dice qué y para cuándo. Las otras dos dejan a cada persona interpretar quién actúa, qué hacer y en qué plazo."
+    }
+   ],
+   "assignment": {
+    "prompt": "Baja la escalera de inferencias: dile a la persona lo que observaste, tu interpretación como hipótesis y una pregunta genuina.",
+    "duration": "de 1 min 30 s a 2 min.",
+    "focus": "separar dato e interpretación y preguntar sin acusar."
+   }
+  },
+  {
+   "number": 4,
+   "title": "Clase 04 · Lo que dice tu cuerpo, sin mitos",
+   "liveForAll": false,
+   "goals": [
+    "Explicar qué demostró y qué no demostró Mehrabian, y corregir el mito del 7-38-55 cuando lo escuches.",
+    "Ajustar tu distancia, tu mirada y tu postura al contexto y a la cultura de la otra persona.",
+    "Decir una misma frase con cuatro intenciones distintas usando solo la voz y el rostro, y verificar que se reconozcan."
+   ],
+   "guide": [],
+   "studentPlan": [
+    {
+     "type": "p",
+     "text": "Esta es una **sesión de mentoría** (Zoom 60 min o presencial en Guadalajara 75 min) con aula invertida. En tríos, **quien habla** dice la frase con una intención secreta; **quien responde** adivina la intención y contesta en consecuencia; **quien observa** anota con la rúbrica de conversación si el tono y el cuerpo fueron congruentes. En la modalidad presencial se agrega el ejercicio de distancia en parejas: una persona se acerca lentamente mientras conversan y la otra dice “alto” cuando se siente cómoda; luego comparan distancias y lo comentan. En Zoom, el ejercicio equivalente se hace con la distancia a la cámara y el encuadre. El instructor cierra con correcciones individuales y la tarea de la clase 5."
+    },
+    {
+     "type": "p",
+     "text": "**Si estudias en autodidacta:** graba tus cuatro intenciones, pide a una persona de confianza que las identifique y autoevalúate con la rúbrica de conversación en el criterio de tono y cuerpo congruentes."
+    }
+   ],
+   "quiz": [
+    {
+     "question": "En una capacitación, el instructor afirma que “solo el 7 % de lo que dices importa; lo demás es cuerpo y tono”. ¿Qué es lo más correcto?",
+     "answer": "Es una generalización indebida: Mehrabian lo midió solo para sentimientos y actitudes con señales contradictorias.",
+     "why": "El propio Mehrabian limitó sus porcentajes a mensajes de agrado o desagrado con señales incongruentes. Las palabras importan; la congruencia también."
+    },
+    {
+     "question": "Durante una conversación, tu compañero cruza los brazos. ¿Qué conviene hacer?",
+     "answer": "Observar otras señales y el contexto, y si te queda duda, preguntar cómo ve lo que propones.",
+     "why": "Un gesto aislado no tiene significado fijo; incluso las expresiones del rostro son una guía poco fiable de lo que alguien siente (Barrett y colegas, 2019). Preguntar es más preciso que interpretar."
+    },
+    {
+     "question": "Conversas con un colega de otro país y notas que cada vez que te acercas él da un paso atrás. ¿Qué indica mejor la proxémica?",
+     "answer": "Que su distancia cómoda es mayor, probablemente por cultura o costumbre, y conviene respetarla.",
+     "why": "Hall (1966) mostró que las distancias de conversación varían entre culturas. Ajustarte a la del otro comunica respeto."
+    }
+   ],
+   "assignment": {
+    "prompt": "Cuenta una noticia que te alegra de verdad y luego una que te preocupa, como si hablaras con alguien cercano.",
+    "duration": "de 1 min 30 s a 2 min.",
+    "focus": "que tu voz, tu rostro y tu cuerpo cambien con el contenido."
+   }
+  },
+  {
+   "number": 5,
+   "title": "Clase 05 · Escuchar para comprender",
+   "liveForAll": false,
+   "goals": [
+    "Parafrasear lo que dice otra persona antes de responder, de forma que ella confirme que la entendiste.",
+    "Hacer preguntas abiertas que amplíen la conversación en lugar de dirigirla.",
+    "Validar la emoción de alguien sin necesidad de darle la razón, e identificar la necesidad detrás de sus palabras."
+   ],
+   "guide": [],
+   "studentPlan": [
+    {
+     "type": "p",
+     "text": "Esta es una **sesión de mentoría** (Zoom 60 min o presencial en Guadalajara 75 min) con aula invertida. En tríos con roles rotativos, **quien habla** cuenta durante 3 minutos una situación real que le preocupa; **quien responde** solo puede parafrasear, preguntar abierto y validar; **quien observa** usa la rúbrica de conversación, sobre todo el criterio de escucha y paráfrasis, y cuenta interrupciones y preguntas. Al final, quien habló dice en qué momento se sintió más comprendido. El instructor da retroalimentación y deja la tarea de la clase 6: preparar el reto integrador."
+    },
+    {
+     "type": "p",
+     "text": "**Si estudias en autodidacta:** haz el ejercicio de 3 minutos con una persona de confianza, graba el audio con su permiso y autoevalúate con la rúbrica de conversación. Usa el conteo de interrupciones, paráfrasis y preguntas como tu evidencia."
+    }
+   ],
+   "quiz": [
+    {
+     "question": "Un colaborador te dice: “Siento que mis ideas nunca se toman en cuenta en las juntas”. ¿Cuál respuesta muestra escucha activa?",
+     "answer": "“Suena a que sientes que no te toman en cuenta. ¿En qué junta lo notaste más?”",
+     "why": "Valida la emoción y abre con una pregunta. La primera corrige al otro, y la tercera desvía la conversación hacia ti (Rogers y Farson, 1957)."
+    },
+    {
+     "question": "Tu pareja está molesta porque cancelaste un plan, y tú consideras que tenías un motivo válido. ¿Qué significa validar en ese caso?",
+     "answer": "Reconocer que su molestia tiene sentido desde su punto de vista, sin renunciar a explicar tu motivo después.",
+     "why": "Validar reconoce la emoción, no cambia los hechos ni exige ceder. Primero escuchas; después explicas."
+    },
+    {
+     "question": "En un curso te recomiendan imitar discretamente la postura y los gestos del cliente para ganarte su confianza. ¿Qué es lo más acertado?",
+     "answer": "La imitación que se asocia con agrado es sutil y suele surgir de la atención genuina; copiar a propósito distrae y puede notarse.",
+     "why": "Chartrand y Bargh (1999) estudiaron una imitación tan sutil que nadie la notaba. La sintonía es efecto de escuchar, no una técnica para manipular."
+    }
+   ],
+   "assignment": {
+    "prompt": "Escucha activa: resume con tus palabras lo que te contó alguien esta semana, valida su emoción y termina con una pregunta abierta.",
+    "duration": "de 1 min a 2 min.",
+    "focus": "parafrasear con precisión y validar sin dar consejos."
+   }
+  },
+  {
+   "number": 6,
+   "title": "Clase 06 · Asertividad: firmeza con respeto",
+   "liveForAll": true,
+   "goals": [
+    "Reconocer los estilos pasivo, agresivo, pasivo-agresivo y asertivo en conversaciones reales, empezando por las tuyas.",
+    "Pedir, decir que no y expresar un desacuerdo con frases firmes y respetuosas.",
+    "Grabar y evaluar con la rúbrica del curso tu reto integrador: la conversación que has estado postergando."
+   ],
+   "guide": [],
+   "studentPlan": [
+    {
+     "type": "p",
+     "text": "Esta sesión es **en vivo para las dos modalidades**: si estudias en autodidacta, te unes al grupo junto con quienes llevan la mentoría. La guía Fernando Zea o un instructor del método, por Zoom (60 min) o de forma presencial en Guadalajara (75 min)."
+    },
+    {
+     "type": "p",
+     "text": "**Qué preparar:** tu reto grabado y tu autoevaluación con la rúbrica."
+    },
+    {
+     "type": "p",
+     "text": "**Cómo se trabaja:** en tríos, cada persona presenta su reto en vivo o reproduce un fragmento. **Quien habla** sostiene la conversación postergada; **quien responde** interpreta a la otra persona con resistencias realistas; **quien observa** califica con la rúbrica de conversación. El instructor da a cada persona una fortaleza concreta y una mejora prioritaria. En la versión presencial se repite la conversación con la corrección. Al cierre recibes la evaluación de tu reto, que cuenta para el certificado, y la tarea de la clase 7."
+    }
+   ],
+   "quiz": [
+    {
+     "question": "Un colega te pide por cuarta vez que hagas su parte del reporte. Ya le dijiste que no y vuelve a insistir con nuevos argumentos. ¿Qué respuesta es asertiva?",
+     "answer": "“Entiendo que estás presionado. Aun así, no voy a poder hacerlo.”",
+     "why": "Aplica el disco rayado (Smith, 1975): reconoce al otro y repite el no sin nuevas justificaciones. La primera respuesta es pasiva y la tercera, agresiva."
+    },
+    {
+     "question": "En una junta, alguien dice que tu propuesta “no tiene ni pies ni cabeza”. ¿Cuál es la respuesta más asertiva?",
+     "answer": "“Puede que no la haya explicado bien. ¿Qué parte te parece más débil? Me interesa revisarla.”",
+     "why": "Es un banco de niebla: reconoce la parte posible de la crítica y abre la conversación sin atacar. La primera es pasivo-agresiva y la tercera, agresiva."
+    },
+    {
+     "question": "Una persona dice: “Yo soy muy asertiva: le digo a cada quien sus verdades en la cara, me duela a quien me duela”. ¿Qué es lo más preciso?",
+     "answer": "Describe un estilo más cercano a la agresividad: la asertividad incluye respetar los derechos y necesidades del otro.",
+     "why": "Alberti y Emmons (1970) definen la asertividad como expresarte sin violar los derechos de los demás. Y el exceso de asertividad también se evalúa mal (Ames y Flynn, 2007)."
+    }
+   ],
+   "assignment": {
+    "prompt": "Reto integrador: la conversación que has postergado, con tu petición clara, firme y respetuosa.",
+    "duration": "de 2 min a 3 min.",
+    "focus": "una petición clara, tono congruente y respeto por la otra persona."
+   }
+  },
+  {
+   "number": 7,
+   "title": "Clase 07 · Hablar sin herir",
+   "liveForAll": false,
+   "goals": [
+    "Separar una observación de una evaluación en cualquier frase que vayas a decir.",
+    "Convertir un reproche en un mensaje de cuatro partes: hecho, emoción, necesidad y petición.",
+    "Recibir una crítica escuchando la necesidad que hay detrás, sin contraatacar."
+   ],
+   "guide": [],
+   "studentPlan": [
+    {
+     "type": "p",
+     "text": "**Mentoría (Zoom 60 min o presencial en Guadalajara 75 min).** Llega con tus seis reproches transformados y tu mensaje real escrito. Aula invertida: no repasamos teoría, practicamos."
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Inicio (5 min) y dudas sobre falsos sentimientos y la diferencia entre necesidad y estrategia (10 min).",
+      "Práctica en tríos (35 min en Zoom, 50 en presencial). Roles que rotan: **quien habla** dice su mensaje de cuatro pasos; **quien responde** reacciona como lo haría la persona real, incluso con una crítica dura; **quien observa** usa la rúbrica (claridad de la petición, tono y cuerpo congruentes, respeto por la otra persona) y anota una frase exacta que funcionó y una que sonó a juicio. En una segunda ronda, quien habla practica recibir la crítica traduciéndola a hecho, emoción y necesidad.",
+      "Cierre y tarea (10 min): cada persona se compromete a decir su mensaje real esta semana."
+     ]
+    },
+    {
+     "type": "p",
+     "text": "**Autodidacta.** Haz el mismo ejercicio con una persona de confianza que interprete a tu interlocutor, o grábate respondiendo a una crítica leída en voz alta. Autoevalúate con la rúbrica del curso y guarda tu calificación para ver tu avance hacia el proyecto final."
+    }
+   ],
+   "quiz": [
+    {
+     "question": "Quieres hablar con un colega que interrumpe en las juntas. ¿Qué frase es una observación?",
+     "answer": "“En la junta de hoy me interrumpiste tres veces antes de terminar mi propuesta”.",
+     "why": "Describe lo que una cámara habría registrado, sin adjetivos ni generalizaciones; las otras dos son evaluaciones que invitan a defenderse."
+    },
+    {
+     "question": "Una amiga dice: “Me siento abandonada por ti”. ¿Cómo lo interpretas con lo visto en clase?",
+     "answer": "Es una interpretación sobre lo que tú hiciste; detrás puede haber tristeza o soledad y una necesidad de cercanía.",
+     "why": "“Abandonada” describe lo que cree que le hicieron; escuchar la emoción y la necesidad de fondo te permite responder sin defenderte."
+    },
+    {
+     "question": "Le pides a tu pareja que te acompañe esta noche a una cena de trabajo. Te responde que no podrá y tú le dejas de hablar el resto del día. ¿Qué ocurrió?",
+     "answer": "Fue una exigencia: el “no” recibió un castigo.",
+     "why": "La diferencia entre petición y exigencia se ve en la reacción ante el “no”. Una petición admite negociar otra estrategia para la misma necesidad."
+    }
+   ],
+   "assignment": {
+    "prompt": "Di tu mensaje de cuatro partes (hecho, emoción, necesidad y petición) como si la persona estuviera frente a ti.",
+    "duration": "de 40 a 70 segundos.",
+    "focus": "describir sin juzgar y pedir algo concreto."
+   }
+  },
+  {
+   "number": 8,
+   "title": "Clase 08 · Emociones en la conversación",
+   "liveForAll": false,
+   "goals": [
+    "Nombrar con precisión la emoción que sientes antes, durante y después de una conversación tensa.",
+    "Aplicar una pausa de regulación (respiración y reinterpretación) antes de responder.",
+    "Detectar una creencia que te limita y reescribirla con evidencia."
+   ],
+   "guide": [],
+   "studentPlan": [
+    {
+     "type": "p",
+     "text": "**Mentoría (Zoom 60 min o presencial en Guadalajara 75 min).** Trae tu bitácora emocional y tu creencia reescrita. Aula invertida: la sesión es para practicar bajo presión controlada."
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Inicio (5 min) y dudas sobre el esquema A-B-C y la respiración (10 min).",
+      "Práctica en tríos (35 min en Zoom, 50 en presencial). **Quien habla** plantea un tema delicado real; **quien responde** introduce una provocación moderada y pactada; **quien observa** usa la rúbrica, con atención especial al **manejo de la emoción** y a **tono y cuerpo congruentes**, y cronometra cuántos segundos de pausa hubo antes de responder. Rotan los roles y, al final, cada persona comparte qué creencia apareció en el momento.",
+      "Cierre y tarea (10 min): aplicar la pausa y la frase puente en una conversación real."
+     ]
+    },
+    {
+     "type": "p",
+     "text": "**Autodidacta.** Pide a alguien de confianza que te lea tres provocaciones distintas y grábate respondiendo con pausa, nombre de la emoción y frase puente. Autoevalúate con la rúbrica y anota en tu bitácora lo que aprendiste."
+    }
+   ],
+   "quiz": [
+    {
+     "question": "Antes de pedir un aumento sientes el corazón acelerado. ¿Qué te conviene decirte según la evidencia?",
+     "answer": "“Estoy entusiasmado, tengo energía para esta conversación”.",
+     "why": "En los estudios de Brooks (2014), reinterpretar la activación como entusiasmo mejoró el desempeño más que decirse “siento calma”."
+    },
+    {
+     "question": "Una persona de tu equipo no te saluda en la mañana y pasas el día con la idea de que tiene algo contra ti. ¿Dónde está la clave para cambiar cómo te sientes?",
+     "answer": "En la creencia: revisar si hay evidencia de que está molesto o si hay otras explicaciones.",
+     "why": "En el esquema A-B-C, la creencia es la que produce la emoción; cuestionarla con evidencia cambia la consecuencia."
+    },
+    {
+     "question": "Después de una discusión, alguien te recomienda golpear un cojín para “sacar el enojo”. ¿Qué responde la evidencia?",
+     "answer": "Desahogarse así puede aumentar el enojo; es mejor nombrar la emoción, respirar y reinterpretar.",
+     "why": "Bushman (2002) encontró más enojo y agresividad tras desahogarse golpeando; regular no es descargar."
+    }
+   ],
+   "assignment": {
+    "prompt": "Responde a una provocación: pausa y exhalación, una frase puente y tu respuesta serena.",
+    "duration": "de 40 a 90 segundos.",
+    "focus": "que tu ritmo y tu tono reflejen calma y no prisa."
+   }
+  },
+  {
+   "number": 9,
+   "title": "Clase 09 · Conversaciones difíciles y retroalimentación",
+   "liveForAll": false,
+   "goals": [
+    "Preparar una conversación difícil distinguiendo lo que pasó, lo que se siente y lo que está en",
+    "Dar retroalimentación con la estructura situación, conducta e impacto, y cerrar con un acuerdo.",
+    "Pedir y recibir retroalimentación sin defenderte de inmediato."
+   ],
+   "guide": [],
+   "studentPlan": [
+    {
+     "type": "p",
+     "text": "**Mentoría (Zoom 60 min o presencial en Guadalajara 75 min).** Trae tu mapa de las tres conversaciones, tu frase de apertura y tus dos retroalimentaciones escritas. Esta sesión es un ensayo general del proyecto final."
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Inicio (5 min) y dudas sobre intención e impacto (10 min).",
+      "Práctica en tríos (35 min en Zoom, 50 en presencial). **Quien habla** conduce su conversación real en cinco minutos; **quien responde** interpreta a la otra persona con las reacciones que quien habla le describió; **quien observa** califica con la rúbrica completa (claridad de la petición, escucha y paráfrasis, tono y cuerpo, manejo de la emoción, respeto, acuerdo o siguiente paso) y da una retroalimentación de situación, conducta e impacto. Rotan los roles.",
+      "Cierre y tarea (10 min): fecha concreta para tener la conversación real."
+     ]
+    },
+    {
+     "type": "p",
+     "text": "**Autodidacta.** Ensaya tu conversación grabada con una persona de confianza o en voz alta frente a la cámara. Autoevalúate con la rúbrica completa y escribe una retroalimentación de situación, conducta e impacto para ti mismo sobre tu ensayo."
+    }
+   ],
+   "quiz": [
+    {
+     "question": "Vas a hablar con tu socio porque sientes que trabajas más que él. ¿Cuál es la mejor apertura?",
+     "answer": "“Creo que vemos distinto cómo se reparte el trabajo. Quiero entender tu visión y contarte la mía”.",
+     "why": "Describe la diferencia como un observador neutral e invita a conversar; la primera acusa y la tercera evita el tema."
+    },
+    {
+     "question": "Un colaborador dice algo que te molesta en una junta. ¿Qué retroalimentación sigue la estructura de la clase?",
+     "answer": "“En la junta de hoy, cuando dijiste ‘eso no va a funcionar’ sin dar razones, el equipo dejó de proponer ideas. ¿Qué te preocupaba de la propuesta?”.",
+     "why": "Incluye situación, conducta observable, impacto y una pregunta; las otras califican la personalidad y, según Kluger y DeNisi (1996), eso puede empeorar el desempeño."
+    },
+    {
+     "question": "Te dan una crítica y tu primera reacción es pensar “eso no es cierto”. ¿Qué te conviene hacer?",
+     "answer": "Pedir un ejemplo concreto y buscar qué parte podría ser útil, aunque no estés de acuerdo con todo.",
+     "why": "Stone y Heen (2014) sugieren entender antes de evaluar: pedir ejemplos convierte una etiqueta en información útil."
+    }
+   ],
+   "assignment": {
+    "prompt": "Ensayo de tu conversación difícil: apertura y los primeros tiempos, hasta proponer un acuerdo.",
+    "duration": "de 2 min a 3 min.",
+    "focus": "abrir sin culpar, preguntar más de lo que afirmas y cerrar con un acuerdo."
+   }
+  },
+  {
+   "number": 10,
+   "title": "Clase 10 · Confianza auténtica",
+   "liveForAll": false,
+   "goals": [
+    "Diseñar una escalera de conversaciones graduadas para ganar confianza con práctica real.",
+    "Reescribir tu diálogo interno crítico con un lenguaje firme y compasivo.",
+    "Distinguir una vulnerabilidad que acerca de una exposición que no corresponde al contexto."
+   ],
+   "guide": [],
+   "studentPlan": [
+    {
+     "type": "p",
+     "text": "**Mentoría (Zoom 60 min o presencial en Guadalajara 75 min).** Trae tu escalera escrita y tu diálogo interno reescrito. La sesión es un espacio seguro para subir un escalón acompañado."
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Inicio (5 min) y dudas sobre zonas de aprendizaje y autocompasión (10 min).",
+      "Práctica en tríos (35 min en Zoom, 50 en presencial). **Quien habla** elige un escalón de su escalera que pueda simularse (opinar, pedir, decir que no, contar un error) y lo practica; **quien responde** interpreta a la otra persona con dificultad moderada; **quien observa** usa la rúbrica (tono y cuerpo congruentes, manejo de la emoción, claridad de la petición) y nombra primero una fortaleza concreta y después una mejora. Rotan los roles; quien quiera puede repetir un escalón más alto.",
+      "Cierre y tarea (10 min): subir un escalón real antes de la próxima sesión."
+     ]
+    },
+    {
+     "type": "p",
+     "text": "**Autodidacta.** Practica tu primer escalón con una persona de confianza o grábate simulándolo. Autoevalúate con la rúbrica, anota tu nivel de incomodidad antes y después y decide si repites el escalón o subes al siguiente."
+    }
+   ],
+   "quiz": [
+    {
+     "question": "Te da pánico hablar en público y decides empezar por dar la conferencia principal del congreso de tu empresa. ¿Qué opinas?",
+     "answer": "Es un salto a la zona de pánico; conviene una escalera de retos graduados en la zona de aprendizaje.",
+     "why": "Las experiencias de dominio graduadas construyen autoeficacia (Bandura, 1977); el salto al pánico suele reforzar el miedo."
+    },
+    {
+     "question": "Antes de una entrevista, alguien te recomienda dos minutos de postura de poder para elevar tu testosterona. ¿Qué es cierto?",
+     "answer": "Los efectos hormonales no se replicaron; lo que construye confianza es la preparación y la práctica.",
+     "why": "Ranehill et al. (2015) no replicaron los cambios hormonales; la postura puede darte más comodidad, pero no sustituye el entrenamiento."
+    },
+    {
+     "question": "Tras una presentación con errores te dices: “Eres un desastre, nunca vas a aprender”. ¿Qué respuesta refleja autocompasión?",
+     "answer": "“Me trabé en la segunda parte; a cualquiera le pasa. La próxima vez ensayo esa sección en voz alta”.",
+     "why": "Combina amabilidad, humanidad compartida y una mejora concreta (Neff, 2003); la opción a es autocomplacencia y la c es evitación."
+    }
+   ],
+   "assignment": {
+    "prompt": "Cuenta un error que cometiste al comunicarte y lo que aprendiste, con tono sereno y sin justificarte.",
+    "duration": "de 1 min 40 s a 2 min 10 s.",
+    "focus": "seguridad y vulnerabilidad pertinente, sin disculpas excesivas."
+   }
+  },
+  {
+   "number": 11,
+   "title": "Clase 11 · Marca personal y reputación",
+   "liveForAll": false,
+   "goals": [
+    "Comparar la imagen que quieres proyectar con la que otras personas perciben de ti.",
+    "Elaborar un FODA personal y una auditoría de tu presencia digital con acciones concretas.",
+    "Presentarte en 30 segundos y en 2 minutos con calidez y competencia."
+   ],
+   "guide": [],
+   "studentPlan": [
+    {
+     "type": "p",
+     "text": "**Mentoría (Zoom 60 min o presencial en Guadalajara 75 min).** Trae tu FODA, tus tres palabras comparadas con las que recibiste y tus dos presentaciones escritas."
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Inicio (5 min) y dudas sobre coherencia, calidez y competencia (10 min).",
+      "Práctica en tríos (35 min en Zoom, 50 en presencial). Simulamos un evento profesional. **Quien habla** se presenta en 30 segundos y, si le piden más, en 2 minutos; **quien responde** actúa como un contacto real que hace preguntas de seguimiento; **quien observa** usa la rúbrica (claridad, escucha y paráfrasis, tono y cuerpo congruentes, siguiente paso) y anota las tres palabras con las que describiría a quien habló. Al final se comparan con las palabras deseadas. Rotan los roles.",
+      "Cierre y tarea (10 min): aplicar los tres cambios de la auditoría digital."
+     ]
+    },
+    {
+     "type": "p",
+     "text": "**Autodidacta.** Practica tus presentaciones con una persona de confianza y pídele sus tres palabras al terminar. Autoevalúate con la rúbrica y ajusta tu versión de 30 segundos hasta que suene natural."
+    }
+   ],
+   "quiz": [
+    {
+     "question": "Tu perfil profesional dice que eres “empático y colaborativo”, pero en los grupos de trabajo respondes con mensajes secos y tardíos. ¿Qué pasa con tu reputación?",
+     "answer": "Las personas creen más a la conducta que al discurso; la incoherencia resta confianza.",
+     "why": "La marca personal es la coherencia entre lo que dices, haces y muestras; cuando chocan, la conducta gana."
+    },
+    {
+     "question": "En una reunión de negocios te presentas enumerando tus logros durante tres minutos sin preguntar nada. ¿Qué conviene ajustar?",
+     "answer": "Acortar, mostrar para quién trabajas y qué te mueve, y devolver la conversación con una pregunta.",
+     "why": "La calidez se evalúa primero (Fiske, Cuddy y Glick, 2007); una buena presentación combina competencia con interés genuino por la otra persona."
+    },
+    {
+     "question": "Quieres ampliar tu red de contactos en tu sector. ¿Qué estrategia es más coherente con el curso?",
+     "answer": "Escuchar con interés, recordar lo que te contaron y dar seguimiento aportando algo útil.",
+     "why": "Las relaciones se construyen con interés genuino, escucha y reciprocidad, no con volumen ni peticiones prematuras."
+    }
+   ],
+   "assignment": {
+    "prompt": "Tu presentación de dos minutos: quién eres, qué aportas y cómo quieres que te recuerden.",
+    "duration": "de 1 min 40 s a 2 min 10 s.",
+    "focus": "calidez y competencia, coherentes con tus tres palabras."
+   }
+  },
+  {
+   "number": 12,
+   "title": "Clase 12 · Proyecto final: la conversación que transforma",
+   "liveForAll": true,
+   "goals": [
+    "Conducir una conversación difícil simulada aplicando las herramientas del curso y evaluarla con la",
+    "Comparar tu mapa de 8 competencias y tu diagnóstico de la clase 1 con tu desempeño actual.",
+    "Diseñar un plan semanal de práctica para sostener tus avances en la vida diaria."
+   ],
+   "guide": [],
+   "studentPlan": [
+    {
+     "type": "p",
+     "text": "Esta sesión es **en vivo para las dos modalidades**: autodidacta y mentoría se reúnen en el mismo grupo. La guía Fernando Zea o un instructor del método, por Zoom (60 min) o de forma presencial en Guadalajara (75 min)."
+    },
+    {
+     "type": "p",
+     "text": "**Qué preparar:** tu simulación grabada y autoevaluada, tu mensaje de 3 minutos, tu mapa inicial y final y tu plan de hábitos."
+    },
+    {
+     "type": "p",
+     "text": "**Cómo se trabaja:** cada persona presenta en vivo su mensaje “Lo que hoy comunico distinto” y un fragmento de su simulación (o la repite en vivo con el instructor, que interpreta a la otra persona). El instructor evalúa con la rúbrica del curso y el grupo aporta una observación concreta de situación, conducta e impacto. En la versión presencial hay más tiempo para que cada persona repita en vivo el momento más difícil de su conversación. Al cierre, cada persona comparte su primer hábito semanal y recibe la confirmación de su evaluación para el certificado."
+    },
+    {
+     "type": "p",
+     "text": "**Después del curso:** si quieres seguir practicando con un grupo, puedes continuar de forma opcional en el **Entrenamiento Continuo**, cuyas clases se practican en el formato del **Club de Oratoria**: sesiones periódicas con retos mensuales, roles rotativos y retroalimentación con rúbrica. Es la manera más sencilla de convertir tu plan de hábitos en práctica constante."
+    }
+   ],
+   "quiz": [
+    {
+     "question": "En tu simulación final, la otra persona sube el tono y te acusa de exagerar. ¿Qué respuesta integra mejor el curso?",
+     "answer": "Hacer una pausa, parafrasear su molestia y volver a tu petición con calma.",
+     "why": "Combina regulación (pausa), escucha (paráfrasis) y firmeza (sostener la petición) sin atacar ni huir."
+    },
+    {
+     "question": "Al comparar tu mapa final con el inicial, tus calificaciones subieron en todas las competencias, pero en el video sigues sin cerrar con un acuerdo. ¿Qué conviene hacer?",
+     "answer": "Contrastar el mapa con la grabación y la rúbrica, y poner el cierre con acuerdo como meta de tu plan.",
+     "why": "La autopercepción necesita referencias externas (Kruger y Dunning, 1999); la grabación muestra la conducta y define la siguiente mejora."
+    },
+    {
+     "question": "Llevas tres semanas practicando un hábito nuevo, fallas dos días y piensas que ya no sirvió. ¿Qué dice la evidencia?",
+     "answer": "Formar un hábito suele tomar más tiempo y un tropiezo aislado no lo arruina; conviene retomarlo.",
+     "why": "Lally et al. (2010) encontraron una mediana de 66 días y que fallar una vez no afectó de forma importante el proceso."
+    }
+   ],
+   "assignment": {
+    "prompt": "Tu mensaje final de tres minutos: lo que cambió en tu forma de comunicarte y lo que vas a sostener.",
+    "duration": "de 2 min 30 s a 3 min.",
+    "focus": "la integración del curso y tu avance frente al diagnóstico."
+   }
+  }
+ ]
+}

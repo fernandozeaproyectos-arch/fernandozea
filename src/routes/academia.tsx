@@ -314,7 +314,7 @@ function Academia() {
           <SectionLabel>Cursos de 12 clases</SectionLabel>
           <Heading id="cursos-titulo">Elige tu curso</Heading>
           <p className="mt-4 max-w-2xl leading-relaxed text-muted-foreground">
-            El mismo método, con una práctica pensada para tu objetivo. Los cuatro cursos tienen 12
+            El mismo método, con una práctica pensada para tu objetivo. Los seis cursos tienen 12
             clases, las mismas modalidades y el mismo precio.
           </p>
           {/* Precio común a todos los cursos: se muestra una vez, no en cada tarjeta. */}
@@ -688,7 +688,7 @@ function Academia() {
             <WhatsAppButton
               motion
               message={
-                "Hola, me interesa un curso de la Academia de Oratoria.\n\nCurso (Habla con Impacto, Conversaciones que Conectan, El Arte de Convencer o La Voz de una Reina): \nModalidad (autodidacta, Zoom o presencial en Guadalajara): \nFormato (personalizado o semipersonalizado): "
+                "Hola, me interesa un curso de la Academia de Oratoria.\n\nCurso (Habla con Impacto, Conversaciones que Conectan, El Arte de Convencer, Comunica como Líder, Comunicación que Vende o La Voz de una Reina): \nModalidad (autodidacta, Zoom o presencial en Guadalajara): \nFormato (personalizado o semipersonalizado): "
               }
             >
               Solicitar inscripción por WhatsApp

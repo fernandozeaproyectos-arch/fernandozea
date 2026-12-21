@@ -1,0 +1,815 @@
+{
+ "slug": "el-arte-de-convencer",
+ "title": "El Arte de Convencer",
+ "overview": [],
+ "common": [
+  {
+   "title": "Cómo dar la sesión",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Los cursos funcionan como **aula invertida**: el alumnado estudia la clase en el campus antes de la sesión. La sesión en vivo no repite las diapositivas; es para **practicar, recibir retroalimentación y resolver dudas**."
+    },
+    {
+     "type": "ul",
+     "items": [
+      "**Proyecta la vista del estudiante,** no esta guía. Así el grupo reconoce el material y sabe dónde encontrarlo después.",
+      "**Abre esta guía en otra pantalla,** en una tableta o impresa. En Zoom, comparte solo la ventana del campus, nunca la pantalla completa.",
+      "**Proyecta solo dos o tres diapositivas clave** de la clase para recordar la idea central. El resto del tiempo proyecta las herramientas de práctica: la ruleta de preguntas, el gimnasio, el cronómetro y el Modo escenario."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Estructura de cada sesión",
+   "blocks": [
+    {
+     "type": "ul",
+     "items": [
+      "**Zoom, 60 minutos:** 5 de bienvenida y propósito · 10 de dudas e idea clave · 35 de práctica · 10 de retroalimentación, cierre y tarea.",
+      "**Presencial, 75 minutos:** 5 de bienvenida · 10 de dudas e idea clave · 45 de práctica · 15 de retroalimentación, cierre y tarea. Los 10 minutos extra de práctica sirven para que cada persona pase una vez más.",
+      "**Clases 1, 6 y 12:** son en vivo también para quienes estudian en modalidad autodidacta. Prevé grupos más grandes y reparte el tiempo para que todas las personas presenten.",
+      "Si el grupo es grande, divide la práctica en salas de tres: quien habla, quien responde o hace de público, y quien observa con la rúbrica. Rota los papeles."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Antes de cada sesión",
+   "blocks": [
+    {
+     "type": "ul",
+     "items": [
+      "Revisa las entregas de la clase anterior en **Grabaciones y evaluación** y anota una fortaleza y una prioridad por persona.",
+      "Elige dos o tres entregas que sirvan de ejemplo (con permiso de quien las hizo) o prepara un ejemplo propio.",
+      "Abre en el campus la clase del día, la herramienta de práctica que usarás y el cronómetro.",
+      "Prueba audio, cámara, luz y la ventana que vas a compartir.",
+      "Ten a la mano esta guía con el minuto a minuto de la sesión."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Cómo dar retroalimentación",
+   "blocks": [
+    {
+     "type": "ul",
+     "items": [
+      "**Una fortaleza y una prioridad.** Más de una prioridad a la vez dispersa la práctica.",
+      "**Describe lo que viste u oíste,** con un ejemplo concreto: «en el segundo 20 dijiste \"este\" tres veces», en lugar de «tienes muchas muletillas».",
+      "**Termina con un ejercicio para la semana,** no con una opinión.",
+      "**Pregunta primero:** «¿Qué notaste tú?». La autoevaluación aprende más que la corrección.",
+      "**Cuida el clima:** nadie se ríe de una toma ni la comenta fuera del grupo. Una práctica valiente se agradece antes de corregirla.",
+      "**No grabes ni compartas** las presentaciones del grupo sin permiso expreso."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "La rúbrica común",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Cada entrega se califica en el campus del 1 al 5 con cinco criterios comunes a todos los cursos:"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "**Claridad de idea:** el mensaje central se entiende en una frase.",
+      "**Estructura:** apertura, desarrollo y cierre reconocibles.",
+      "**Escucha y pertinencia:** responde a lo que se pregunta y a su audiencia.",
+      "**Voz y pausas:** volumen, ritmo y silencios al servicio del mensaje.",
+      "**Presencia y autenticidad:** mirada, cuerpo y tono coherentes con lo que dice."
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Referencia para calificar: **1** el criterio no aparece · **2** aparece por momentos · **3** se cumple con fallas visibles · **4** se cumple bien con un detalle por pulir · **5** se cumple con naturalidad y sería un buen ejemplo para el grupo."
+    }
+   ]
+  },
+  {
+   "title": "Herramientas del campus para usar en vivo",
+   "blocks": [
+    {
+     "type": "ul",
+     "items": [
+      "**Anexo A · Ruleta:** preguntas al azar por nivel, una a la vez, con cronómetro.",
+      "**Anexo B · Gimnasio de agilidad:** retos con material al azar, cronómetro y botón **Ver respuesta** en los juegos que lo tienen.",
+      "**Modo escenario:** murmullo, aplausos e interrupciones para practicar con distracciones. Pide audífonos si es por Zoom.",
+      "**Anexo G · Planificador:** útil en las clases 6 y 12 para preparar presentaciones con tiempos.",
+      "**Coach Interactivo:** reporte inmediato de muletillas, pausas y ritmo. Úsalo para comparar dos tomas de la misma persona."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Diploma",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Recuérdalo en las clases 1, 6 y 12. El diploma requiere cuatro cosas:"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "La ficha personal y el punto de partida completos antes de la clase 2.",
+      "Las 12 prácticas orales entregadas en el campus.",
+      "La asistencia de su modalidad: en autodidacta, las clases 1, 6 y 12; en mentoría, al menos 10 de las 12.",
+      "Un promedio mínimo de 3.5 de 5 en la rúbrica del proyecto final, sin ningún criterio por debajo de 3."
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Con al menos 9 prácticas y el proyecto final presentado se entrega la constancia de participación; la persona puede volver a presentar su proyecto final una vez, dentro de los 30 días siguientes, para obtener el diploma."
+    }
+   ]
+  }
+ ],
+ "sessions": [
+  {
+   "number": 1,
+   "title": "Clase 01 · Punto de partida: el arte de persuadir",
+   "liveForAll": true,
+   "goals": [
+    "Explicar con tus palabras la diferencia entre persuadir y manipular usando la prueba de la luz.",
+    "Identificar credibilidad, emoción y lógica en un mensaje propio o ajeno.",
+    "Grabar un diagnóstico de 90 segundos y calificarlo con la rúbrica de persuasión del curso."
+   ],
+   "guide": [],
+   "studentPlan": [
+    {
+     "type": "p",
+     "text": "Esta sesión es **en vivo para las dos modalidades** (autodidacta y mentoría), por Zoom (60 min) o presencial (75 min)."
+    },
+    {
+     "type": "p",
+     "text": "**Qué preparar:** tu grabación de 90 segundos, tu autoevaluación con la rúbrica y tu frase “Quiero convencer a ___ de ___”."
+    },
+    {
+     "type": "p",
+     "text": "**Cómo se trabaja:**"
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Metodología:** Fernando Zea o un instructor del método presenta el recorrido del curso y cómo se aplica Pensar, Cuestionar y Comunicar a la persuasión."
+     ]
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Diagnósticos en vivo:** cada participante presenta su mensaje de 90 segundos. El grupo identifica la conclusión, el camino de persuasión más fuerte y si el mensaje pasa la prueba de la luz."
+     ]
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Retroalimentación:** el instructor señala una fortaleza y una mejora prioritaria por persona, con base en la rúbrica."
+     ]
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Compromiso:** cada quien define el objetivo de persuasión real que trabajará durante el curso."
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "question": "Un vendedor te dice que “solo quedan dos lugares” para un taller, aunque sabe que hay veinte disponibles. ¿Cómo se clasifica según la prueba de la luz?",
+     "answer": "Manipulación, porque necesita que no sepas la verdad para que funcione.",
+     "why": "La urgencia falsa solo funciona si ocultas la realidad. Si la audiencia supiera lo que hiciste, no lo aceptaría."
+    },
+    {
+     "question": "Presentas una propuesta llena de cifras correctas, pero tu equipo la recibe con frialdad y nadie se compromete. ¿Qué es lo más probable que falte?",
+     "answer": "Conectar la propuesta con lo que le importa al equipo y mostrar tu compromiso con él.",
+     "why": "Los datos sostienen la idea, pero sin emoción legítima ni credibilidad (calidez y competencia) la gente no se mueve."
+    },
+    {
+     "question": "Estás preparando tu diagnóstico y piensas exagerar un poco un riesgo para que tu propuesta suene más urgente. ¿Qué te conviene hacer?",
+     "answer": "Presentar el riesgo real con su dato y explicar por qué importa.",
+     "why": "Un riesgo real bien explicado persuade y pasa la prueba de la luz; exagerarlo destruye tu credibilidad cuando alguien lo verifica."
+    }
+   ],
+   "assignment": {
+    "prompt": "Diagnóstico: convence a la persona real que tienes en mente de la idea que elegiste, con tu conclusión, una razón y lo que ella gana.",
+    "duration": "de 1 min 20 s a 1 min 40 s.",
+    "focus": "en qué segundo queda clara tu conclusión y si pides algo concreto."
+   }
+  },
+  {
+   "number": 2,
+   "title": "Clase 02 · Conoce a quien quieres convencer",
+   "liveForAll": false,
+   "goals": [
+    "Construir el perfil de la audiencia de un objetivo de persuasión real: qué le importa, qué sabe, qué teme, qué objeta y quién decide.",
+    "Distinguir si tu audiencia va a procesar tu mensaje por la ruta central o por la periférica y ajustar tu evidencia.",
+    "Anticipar las tres objeciones más probables y preparar una respuesta honesta para cada una."
+   ],
+   "guide": [],
+   "studentPlan": [
+    {
+     "type": "p",
+     "text": "**Mentoría (Zoom 60 min o presencial 75 min).** Se trabaja como aula invertida: llegas con la clase estudiada y la sesión se dedica a practicar."
+    },
+    {
+     "type": "p",
+     "text": "**Qué preparar:** tu mapa de empatía, tus 3 objeciones con respuesta y tu grabación de 60 segundos."
+    },
+    {
+     "type": "p",
+     "text": "**Cómo se trabaja:**"
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Revisión de mapas en parejas:** cada persona explica su audiencia en dos minutos; la pareja señala una suposición que no está comprobada."
+     ]
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Juego de objeciones en tríos:** una persona presenta su propuesta, otra hace de audiencia y plantea la objeción más dura, la tercera observa si la respuesta fue honesta y concreta. Rotan los papeles."
+     ]
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Cierre con el instructor:** retroalimentación sobre la ruta elegida y la evidencia que conviene preparar para la clase 3."
+     ]
+    },
+    {
+     "type": "p",
+     "text": "**Autodidacta:** haz el mismo ejercicio por tu cuenta. Pide a alguien de confianza que te lance tus tres objeciones sin avisarte el orden, graba tus respuestas y autoevalúate con los criterios de la rúbrica “adaptación a la audiencia” y “respuesta a la objeción principal”."
+    }
+   ],
+   "quiz": [
+    {
+     "question": "Vas a proponer a tu equipo un cambio que modificará su horario de trabajo. ¿Qué tipo de mensaje tiene más probabilidad de funcionar?",
+     "answer": "Uno con razones claras, datos verificables y respuesta a sus dudas, porque el tema les afecta directamente.",
+     "why": "Cuando el tema afecta directamente a la audiencia, tiende a procesarlo por la ruta central y analiza la calidad de los argumentos."
+    },
+    {
+     "question": "Convences a todo tu equipo de una idea, pero la directora la rechaza en cinco minutos. ¿Qué parte del análisis de audiencia probablemente faltó?",
+     "answer": "Identificar quién decide y qué le importa a esa persona.",
+     "why": "Persuadir al grupo equivocado es un error frecuente. Primero identifica quién decide y qué necesita oír."
+    },
+    {
+     "question": "Al preparar tu mapa de empatía descubres que tu propuesta le genera a tu audiencia un costo que no habías considerado. ¿Qué haces?",
+     "answer": "Ajustar la propuesta o presentar el costo con honestidad y explicar por qué vale la pena.",
+     "why": "Cuestionar tu propia idea es parte del método. Ocultar el costo no pasaría la prueba de la luz."
+    }
+   ],
+   "assignment": {
+    "prompt": "Explica tu propuesta empezando por lo que gana tu audiencia y respondiendo a la objeción más fuerte.",
+    "duration": "de 50 a 70 segundos.",
+    "focus": "nombrar lo que gana la audiencia antes de los 20 segundos."
+   }
+  },
+  {
+   "number": 3,
+   "title": "Clase 03 · La arquitectura del mensaje",
+   "liveForAll": false,
+   "goals": [
+    "Reescribir un mensaje desordenado como una pirámide: conclusión arriba, pocas ideas de apoyo agrupadas debajo.",
+    "Ordenar tus ideas de apoyo con un criterio lógico explícito (tiempo, estructura o importancia).",
+    "Entregar una versión de 60 segundos con la conclusión en la primera frase, señales de ruta y un cierre que recapitula."
+   ],
+   "guide": [],
+   "studentPlan": [
+    {
+     "type": "p",
+     "text": "**Mentoría (Zoom 60 min o presencial 75 min).** Aula invertida: la teoría ya la estudiaste; la sesión es para practicar."
+    },
+    {
+     "type": "p",
+     "text": "**Qué preparar:** tu mensaje original desordenado, tu pirámide escrita y tu grabación de 60 segundos."
+    },
+    {
+     "type": "p",
+     "text": "**Cómo se trabaja:**"
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Prueba de los diez segundos en parejas:** cada persona dice solo su primera frase. La pareja repite qué entendió que se propone. Si no coincide, se reescribe ahí mismo."
+     ]
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Rediseño en tríos:** el instructor comparte un mensaje desordenado; cada trío lo convierte en pirámide en ocho minutos y lo presenta. El grupo compara criterios de orden."
+     ]
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Presentaciones de 60 segundos:** cada persona presenta su versión con conclusión primero y recibe retroalimentación sobre agrupación, señales de ruta y cierre."
+     ]
+    },
+    {
+     "type": "p",
+     "text": "**Autodidacta:** haz el mismo ejercicio por tu cuenta. Pide a alguien que escuche solo tus primeros diez segundos y te diga qué propones. Después graba la versión completa y autoevalúate con los criterios “claridad de la conclusión” y “llamada a la acción concreta” de la rúbrica."
+    }
+   ],
+   "quiz": [
+    {
+     "question": "Tienes cinco minutos con un director para proponer un proyecto. ¿Cómo empiezas?",
+     "answer": "Con la propuesta y lo que necesitas de él, y después las razones.",
+     "why": "Con poco tiempo, la conclusión primero permite que quien decide entienda de inmediato qué se le pide y evalúe las razones con ese contexto."
+    },
+    {
+     "question": "Preparaste ocho razones a favor de tu propuesta. ¿Qué te conviene hacer al presentarla oralmente?",
+     "answer": "Agruparlas en tres familias o elegir las tres más fuertes.",
+     "why": "La memoria de trabajo mantiene alrededor de cuatro unidades a la vez. Más ideas sueltas se pierden y diluyen las más fuertes."
+    },
+    {
+     "question": "En una junta, explicas tu propuesta y notas que la gente se pierde a la mitad. ¿Qué recurso ayuda más en ese momento?",
+     "answer": "Una señal de ruta y una recapitulación breve: “Llevamos dos razones; falta la última”.",
+     "why": "Al hablar, la audiencia no puede volver atrás. Las señales de ruta le muestran dónde está y le devuelven el mapa."
+    }
+   ],
+   "assignment": {
+    "prompt": "Tu mensaje en pirámide: conclusión en la primera frase, señales de ruta, recapitulación y una petición concreta.",
+    "duration": "de 50 a 70 segundos.",
+    "focus": "conclusión primero y pocas ideas de apoyo bien agrupadas."
+   }
+  },
+  {
+   "number": 4,
+   "title": "Clase 04 · Argumentar con solidez",
+   "liveForAll": false,
+   "goals": [
+    "Construir un argumento completo con las seis piezas del modelo de Toulmin para tu objetivo de persuasión.",
+    "Distinguir entre argumentos en cadena y argumentos convergentes, y saber cuál es más frágil.",
+    "Evaluar una fuente con cuatro preguntas y detectar una falsa autoridad."
+   ],
+   "guide": [],
+   "studentPlan": [
+    {
+     "type": "p",
+     "text": "**Mentoría (Zoom 60 min o presencial 75 min).** Aula invertida: llegas con tu argumento escrito y la sesión es para someterlo a prueba."
+    },
+    {
+     "type": "p",
+     "text": "**Qué preparar:** tu argumento con las seis piezas, la revisión de tus fuentes y tu grabación de 90 segundos."
+    },
+    {
+     "type": "p",
+     "text": "**Cómo se trabaja:**"
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Prueba de estrés en tríos:** una persona argumenta, otra ataca la garantía y la tercera evalúa si la respuesta fue honesta y precisa. Rotan los papeles."
+     ]
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Taller de fuentes:** el grupo aplica las cuatro preguntas a citas reales de publicidad y redes."
+     ]
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Versión final:** cada persona presenta su argumento corregido y recibe retroalimentación sobre la calidad de la evidencia."
+     ]
+    },
+    {
+     "type": "p",
+     "text": "**Autodidacta:** haz el mismo ejercicio por tu cuenta. Pide a alguien que cuestione tu garantía o escribe tú las tres preguntas más incómodas que te podrían hacer y respóndelas en una grabación. Autoevalúate con el criterio “calidad de la evidencia” de la rúbrica."
+    }
+   ],
+   "quiz": [
+    {
+     "question": "Presentas datos correctos y verificables, pero tu jefe sigue sin aceptar tu propuesta. ¿Dónde está probablemente el desacuerdo?",
+     "answer": "En la garantía: la regla que conecta tus datos con tu conclusión.",
+     "why": "Si tu audiencia no comparte la regla que une los datos con la conclusión, los datos no bastan. Hazla explícita y respáldala."
+    },
+    {
+     "question": "Un anuncio de un suplemento cita a un actor famoso que asegura que “cambió su vida”. ¿Cómo evalúas esa fuente?",
+     "answer": "Es una falsa autoridad: no es experto en salud y además tiene un interés económico.",
+     "why": "Ser reconocido en un campo no da autoridad en otro, y el pago por el anuncio es un conflicto de interés."
+    },
+    {
+     "question": "Tu argumento depende de cuatro pasos encadenados. Un colega demuestra que el segundo paso es dudoso. ¿Qué te conviene?",
+     "answer": "Reconocer el problema y fortalecer la conclusión con una razón independiente que no dependa de esa cadena.",
+     "why": "Las cadenas son tan fuertes como su eslabón más débil. Las razones convergentes hacen que tu conclusión resista aunque una falle."
+    }
+   ],
+   "assignment": {
+    "prompt": "Tu argumento completo con las seis piezas de Toulmin, en voz alta.",
+    "duration": "de 1 min 20 s a 1 min 40 s.",
+    "focus": "que se escuchen la garantía y el calificador, no solo la afirmación."
+   }
+  },
+  {
+   "number": 5,
+   "title": "Clase 05 · Cuestiona: falacias y trampas del lenguaje",
+   "liveForAll": false,
+   "goals": [
+    "Reconocer siete falacias frecuentes en conversaciones, anuncios y discursos públicos.",
+    "Identificar el encuadre y las palabras cargadas de un mensaje, y reescribirlo de forma neutral.",
+    "Analizar un anuncio o discurso real con los patrones de retórica de esta clase y explicar qué intenta provocar."
+   ],
+   "guide": [],
+   "studentPlan": [
+    {
+     "type": "p",
+     "text": "**Mentoría (Zoom 60 min o presencial 75 min).** Aula invertida: llegas con tu análisis hecho y la sesión es para entrenar el ojo crítico."
+    },
+    {
+     "type": "p",
+     "text": "**Qué preparar:** el mensaje real que analizaste, tu lista de falacias y palabras cargadas, tu reescritura neutral y tu grabación."
+    },
+    {
+     "type": "p",
+     "text": "**Cómo se trabaja:**"
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Detectives en parejas:** el instructor proyecta fragmentos breves de anuncios y discursos públicos; cada pareja identifica la falacia o el patrón en un minuto y explica cómo defenderse."
+     ]
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Reescritura en tríos:** cada trío recibe un mensaje cargado y lo reescribe de forma neutral; el grupo compara qué información se conservó y qué juicio se eliminó."
+     ]
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Revisión del propio mensaje:** cada persona lee su argumento del curso y el grupo señala cualquier encuadre o palabra cargada que no pase la prueba de la luz."
+     ]
+    },
+    {
+     "type": "p",
+     "text": "**Autodidacta:** haz el mismo ejercicio por tu cuenta con dos mensajes distintos, uno de publicidad y uno político. Graba tu análisis y autoevalúate con el criterio “integridad” de la rúbrica aplicado a tu propio mensaje."
+    }
+   ],
+   "quiz": [
+    {
+     "question": "En una junta, alguien responde a tu propuesta: “Claro, como tú no tienes hijos, no entiendes lo que es trabajar con horarios fijos”. ¿Qué tipo de falacia es y cómo respondes?",
+     "answer": "Contra la persona; respondes regresando al argumento: “Puede ser; revisemos si los datos del horario sostienen o no la propuesta”.",
+     "why": "Ataca a quien argumenta, no al argumento. Volver al tema con calma desactiva la falacia sin escalar el conflicto."
+    },
+    {
+     "question": "Un banco anuncia: “9 de cada 10 clientes aprueban nuestro servicio”. Otro dice: “Uno de cada diez clientes está insatisfecho”. ¿Qué está pasando?",
+     "answer": "Es el mismo dato con diferente encuadre; conviene buscar otra información para comparar.",
+     "why": "Los números son equivalentes. El encuadre cambia la impresión, no los hechos."
+    },
+    {
+     "question": "Detectas que el argumento de un colega usa una generalización apresurada. ¿Qué conclusión es correcta?",
+     "answer": "Ese razonamiento no basta para probar su conclusión; hacen falta más casos o mejores datos.",
+     "why": "Una falacia invalida el razonamiento, no necesariamente la conclusión. Pide mejores razones en lugar de descartar la idea."
+    }
+   ],
+   "assignment": {
+    "prompt": "Explica qué intenta provocar el mensaje que analizaste, qué falacias o encuadres usa y cómo lo detectaste.",
+    "duration": "de 1 min 20 s a 1 min 40 s.",
+    "focus": "un análisis claro, ordenado y sin descalificar."
+   }
+  },
+  {
+   "number": 6,
+   "title": "Clase 06 · Historias que convencen",
+   "liveForAll": true,
+   "goals": [
+    "Explicar por qué las historias persuaden y en qué casos pueden engañar.",
+    "Construir una historia breve con personaje, deseo, obstáculo, punto de giro, cambio y mensaje, al servicio de un argumento.",
+    "Presentar el reto integrador: un discurso de 2 minutos que defiende una idea con una historia, una evidencia y una llamada a la acción concreta."
+   ],
+   "guide": [],
+   "studentPlan": [
+    {
+     "type": "p",
+     "text": "Esta sesión es **en vivo para las dos modalidades** (autodidacta y mentoría), por Zoom (60 min) o presencial (75 min)."
+    },
+    {
+     "type": "p",
+     "text": "**Qué preparar:** tu discurso del reto integrador de 2 minutos, tu grabación y tu autoevaluación con la rúbrica completa."
+    },
+    {
+     "type": "p",
+     "text": "**Cómo se trabaja:**"
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Presentaciones del reto:** cada participante presenta su discurso de 2 minutos en vivo, con cronómetro visible."
+     ]
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Evaluación con la rúbrica:** Fernando Zea o un instructor del método evalúa los siete criterios. El grupo aporta una observación específica sobre la historia y otra sobre la llamada a la acción."
+     ]
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Comparación:** cada persona identifica su mayor avance frente al diagnóstico de la clase 1."
+     ]
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Plan para la segunda mitad:** cada quien define el criterio de la rúbrica que trabajará con prioridad en las clases 7 a 12."
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "question": "Quieres convencer a tu municipio de instalar un semáforo y tienes la historia de un accidente grave en ese cruce. ¿Cómo la usas con integridad?",
+     "answer": "La cuentas tal como pasó y la acompañas con el dato real de incidentes en ese cruce.",
+     "why": "La historia da rostro al problema y el dato muestra su dimensión real. Exagerar la frecuencia sería usar la disponibilidad para engañar."
+    },
+    {
+     "question": "Tu discurso tiene una historia muy emotiva, pero al terminar la audiencia no sabe qué propones. ¿Qué falló?",
+     "answer": "La historia no estaba conectada con un mensaje ni con una llamada a la acción concreta.",
+     "why": "Una historia persuasiva sirve a un argumento. Sin mensaje y sin petición clara, conmueve pero no mueve."
+    },
+    {
+     "question": "Después de contar tu historia, piensas leer una tabla con diez cifras. ¿Qué te conviene?",
+     "answer": "Elegir una cifra clara y conectarla con el personaje de la historia.",
+     "why": "Demasiados números pueden enfriar el efecto de la historia; ninguno deja el caso sin respaldo. Una cifra bien conectada integra emoción y lógica."
+    }
+   ],
+   "assignment": {
+    "prompt": "Reto integrador: defiende tu idea con una historia, una evidencia y una llamada a la acción concreta.",
+    "duration": "de 1 min 40 s a 2 min 10 s.",
+    "focus": "historia al servicio del argumento y una acción con fecha."
+   }
+  },
+  {
+   "number": 7,
+   "title": "Clase 07 · Tu banco de historias",
+   "liveForAll": false,
+   "goals": [
+    "Identificar al menos cinco fuentes de historias en tu vida diaria y registrarlas con un hábito de captura semanal.",
+    "Construir un banco de 10 historias indexadas por el mensaje que cada una demuestra.",
+    "Contar una misma historia en tres duraciones (30 segundos, 2 minutos y 5 minutos) y adaptarla a video vertical."
+   ],
+   "guide": [],
+   "studentPlan": [
+    {
+     "type": "p",
+     "text": "**Mentoría (Zoom 60 min o presencial 75 min, aula invertida).** Llega con tus 10 fichas y la grabación de las tres versiones. En tríos, cada persona cuenta una historia de su banco en 30 segundos; los otros dos dicen qué mensaje escucharon. Si no coincide con la ficha, se ajusta la historia. Después, el instructor pide al azar un mensaje (“la paciencia paga”, “los datos sin contexto engañan”) y cada quien busca en su banco la historia que lo prueba y la cuenta en 2 minutos. Cierre: ronda de versiones verticales con retroalimentación sobre el gancho."
+    },
+    {
+     "type": "p",
+     "text": "**Autodidacta.** Elige tres mensajes al azar de una lista, busca en tu banco y cuenta cada historia con cronómetro. Grábate y autoevalúate con la rúbrica del curso en los criterios “historia que sostiene la idea” y “claridad de la conclusión”."
+    }
+   ],
+   "quiz": [
+    {
+     "question": "Tienes 40 historias anotadas por fecha y mañana debes hablar sobre la importancia de escuchar a los clientes. ¿Qué cambio te habría ahorrado más tiempo?",
+     "answer": "Haber indexado cada historia por el mensaje que demuestra.",
+     "why": "El banco sirve cuando buscas por la idea que necesitas probar; la fecha o el tema no te dicen qué historia sostiene tu mensaje."
+    },
+    {
+     "question": "En un video vertical empiezas con: “Antes de contarte esto, déjame explicarte el contexto de mi empresa”. ¿Qué es lo más probable y qué harías?",
+     "answer": "Muchos se van antes de llegar al conflicto; abriría con el momento de mayor tensión.",
+     "why": "En pantallas de teléfono la decisión de quedarse se toma al inicio; el gancho honesto da una razón para seguir y el contexto se añade después, en una frase."
+    },
+    {
+     "question": "Un colega te contó una experiencia personal dolorosa que ilustra perfectamente tu mensaje. ¿Qué haces?",
+     "answer": "Le pides permiso o cambias los detalles que lo identifiquen, y dices que no es tuya.",
+     "why": "La historia debe pasar la prueba de la luz de la clase 1: contarla de forma honesta, sin apropiarte de vivencias ajenas ni exponer a nadie."
+    }
+   ],
+   "assignment": {
+    "prompt": "Cuenta una historia de tu banco en su versión de dos minutos, empezando por el momento de mayor tensión.",
+    "duration": "de 1 min 40 s a 2 min 10 s.",
+    "focus": "estructura de la historia y el mensaje que demuestra."
+   }
+  },
+  {
+   "number": 8,
+   "title": "Clase 08 · Psicología de la influencia ética",
+   "liveForAll": false,
+   "goals": [
+    "Reconocer los siete principios de la influencia y dos sesgos clave en mensajes reales.",
+    "Distinguir cuándo un principio se usa con honestidad y cuándo se convierte en manipulación.",
+    "Rediseñar uno de tus mensajes para que use la psicología de la influencia de forma transparente y defenderte cuando la usen contigo."
+   ],
+   "guide": [],
+   "studentPlan": [
+    {
+     "type": "p",
+     "text": "**Mentoría (Zoom 60 min o presencial 75 min, aula invertida).** Trae tu auditoría y tu mensaje rediseñado. En parejas, cada persona presenta su propuesta en 90 segundos y la otra identifica los principios usados y aplica la prueba de la luz en voz alta. Después, juego de roles en tríos: uno vende usando presión fabricada, otro practica las tres preguntas de defensa y el tercero observa. Se rotan los papeles. Cierre: cada quien lee su versión final y el instructor da retroalimentación sobre integridad y adaptación a la audiencia."
+    },
+    {
+     "type": "p",
+     "text": "**Autodidacta.** Audita dos anuncios, rediseña tu mensaje y grábalo. Pregunta a alguien de confianza si sintió invitación o presión. Autoevalúate con la rúbrica del curso en “integridad” y “calidad de la evidencia”."
+    }
+   ],
+   "quiz": [
+    {
+     "question": "Tu curso tiene cupo ilimitado, pero un colega te sugiere poner “últimos 5 lugares” para acelerar las inscripciones. ¿Qué haces?",
+     "answer": "No lo pones; si quieres usar escasez, comunicas una fecha de cierre real o un beneficio limitado que exista.",
+     "why": "La escasez solo es ética cuando es verdadera; fabricarla rompe la prueba de la luz y la confianza cuando se descubre."
+    },
+    {
+     "question": "Un vendedor te dice primero que el auto cuesta 600,000 pesos y luego te ofrece “una oferta especial” de 480,000. ¿Qué sesgo debes vigilar?",
+     "answer": "El anclaje: la primera cifra hace que la segunda parezca barata, aunque no sepas si es un buen precio.",
+     "why": "El primer número funciona como ancla; compara con precios de mercado."
+    },
+    {
+     "question": "Un artículo afirma que mostrar la palabra “éxito” en una diapositiva durante medio segundo hace que el público vote a favor de tu propuesta. ¿Qué haces?",
+     "answer": "Lo tomas con escepticismo: muchos efectos de activación inconsciente no se han replicado, y no pasaría la prueba de la luz.",
+     "why": "La evidencia de este tipo de efectos es débil y, además, una influencia oculta contradice la ética del curso."
+    }
+   ],
+   "assignment": {
+    "prompt": "Tu propuesta con la influencia usada de forma transparente: que suene a invitación, no a presión.",
+    "duration": "de 1 min 20 s a 1 min 40 s.",
+    "focus": "influencia ética y afirmaciones que puedas comprobar."
+   }
+  },
+  {
+   "number": 9,
+   "title": "Clase 09 · Estructuras que mueven a la acción",
+   "liveForAll": false,
+   "goals": [
+    "Construir una propuesta de 3 minutos con la secuencia motivada de Monroe, de la atención a la acción concreta.",
+    "Elegir entre secuencia de Monroe, problema–solución–beneficio y PREP según el tiempo y la situación.",
+    "Responder objeciones con un método de cuatro pasos sin ponerte a la defensiva."
+   ],
+   "guide": [],
+   "studentPlan": [
+    {
+     "type": "p",
+     "text": "**Mentoría (Zoom 60 min o presencial 75 min, aula invertida).** Trae tu propuesta de 3 minutos ensayada y tus cinco objeciones escritas. En tríos: una persona presenta, otra hace de comité y lanza dos objeciones del banco del presentador más una sorpresa, y la tercera evalúa con la rúbrica del curso los criterios “respuesta a la objeción principal” y “llamada a la acción concreta”. Se rotan los papeles. El instructor cierra con una ronda rápida de PREP: preguntas al azar, 45 segundos por respuesta."
+    },
+    {
+     "type": "p",
+     "text": "**Autodidacta.** Graba tu propuesta y el simulacro de objeciones con tarjetas al azar. Revísalas con el Coach Interactivo y autoevalúate con la rúbrica en “respuesta a la objeción principal” y “llamada a la acción concreta”."
+    }
+   ],
+   "quiz": [
+    {
+     "question": "Tienes 3 minutos frente a un comité que no conoce el problema que quieres resolver. Empiezas a explicar tu solución desde el primer minuto. ¿Qué es lo más probable?",
+     "answer": "El comité no siente la necesidad y tu solución parece innecesaria; debiste construir el problema primero.",
+     "why": "Sin necesidad sentida, la solución no tiene a qué responder; en la secuencia de Monroe la necesidad va antes de la satisfacción. La conclusión primero funciona mejor cuando la audiencia ya conoce el problema."
+    },
+    {
+     "question": "En una junta te preguntan de improviso por qué conviene cambiar de proveedor. ¿Qué estructura usas?",
+     "answer": "PREP: tu respuesta, la razón, un ejemplo y repites la respuesta.",
+     "why": "Para respuestas cortas, PREP da una idea clara en menos de un minuto; Monroe es para propuestas completas y una lista larga diluye los argumentos fuertes."
+    },
+    {
+     "question": "Te objetan: “Eso ya se intentó hace dos años y no funcionó”. ¿Cuál es la mejor primera respuesta?",
+     "answer": "“Tiene razón en revisarlo. ¿Qué fue lo que no funcionó entonces?”",
+     "why": "Reconocer y aclarar antes de responder te permite conocer la objeción real y contestarla con evidencia, en lugar de discutir a ciegas."
+    }
+   ],
+   "assignment": {
+    "prompt": "Tu propuesta con la secuencia de Monroe: de la atención a una acción concreta con fecha.",
+    "duration": "de 2 min 30 s a 3 min.",
+    "focus": "que la necesidad se sienta antes de la solución."
+   }
+  },
+  {
+   "number": 10,
+   "title": "Clase 10 · Lenguaje que se recuerda",
+   "liveForAll": false,
+   "goals": [
+    "Usar siete figuras retóricas para volver memorable una idea sin sacrificar la verdad.",
+    "Sustituir lenguaje abstracto por imágenes concretas y dar razones explícitas con “porque”.",
+    "Eliminar hábitos que restan credibilidad y escribir tu “frase que se recuerda”."
+   ],
+   "guide": [],
+   "studentPlan": [
+    {
+     "type": "p",
+     "text": "**Mentoría (Zoom 60 min o presencial 75 min, aula invertida).** Trae tu párrafo original, tu versión reescrita y tu frase que se recuerda. En parejas, cada persona lee ambas versiones y la otra persona dice cuál recordará mañana y por qué. Después, “cacería de atenuantes”: en tríos, una persona habla 60 segundos sobre un tema al azar y las otras dos levantan la mano cada vez que escuchan una justificación, una queja o un absoluto. Al final, cada quien dice su frase que se recuerda frente al grupo; al cierre de la sesión, el instructor pregunta qué frases recuerda cada quien sin mirar sus notas."
+    },
+    {
+     "type": "p",
+     "text": "**Autodidacta.** Haz la reescritura y la limpieza, graba ambas versiones y prueba tu frase con tres personas: al día siguiente, pregúntales si la recuerdan. Autoevalúate con la rúbrica del curso en “claridad de la conclusión” e “integridad”."
+    }
+   ],
+   "quiz": [
+    {
+     "question": "Pides a tu equipo quedarse dos horas extra el viernes y das como razón: “porque necesitamos quedarnos”. Nadie acepta. ¿Qué explica la evidencia?",
+     "answer": "El “porque” funciona en peticiones pequeñas; en peticiones costosas la gente analiza la razón y necesita una real.",
+     "why": "En el estudio de Langer y colegas, la razón vacía solo funcionó con peticiones pequeñas; para algo costoso se necesita una razón concreta y verdadera."
+    },
+    {
+     "question": "Un compañero cierra así: “O aprobamos este sistema hoy, o la empresa quiebra”. Existen al menos otras dos opciones razonables. ¿Qué está pasando?",
+     "answer": "Usa una antítesis que se convierte en falso dilema porque oculta alternativas reales.",
+     "why": "El contraste en dos polos solo es legítimo cuando de verdad no hay más opciones; ocultar alternativas es una falacia."
+    },
+    {
+     "question": "Vas a presentar resultados que todavía tienen un margen de incertidumbre. ¿Cuál frase es más creíble y honesta?",
+     "answer": "“En dos de tres pruebas las ventas subieron 6 %; la tercera aún no termina.”",
+     "why": "Es precisa: afirma con firmeza lo que se sabe, sin absolutos falsos ni atenuantes que diluyen el mensaje."
+    }
+   ],
+   "assignment": {
+    "prompt": "Tu párrafo reescrito con figuras retóricas, imágenes concretas, un «porque» explícito y tu frase que se recuerda.",
+    "duration": "de 50 a 90 segundos.",
+    "focus": "que las figuras suenen naturales y no recitadas."
+   }
+  },
+  {
+   "number": 11,
+   "title": "Clase 11 · Influir en el día a día",
+   "liveForAll": false,
+   "goals": [
+    "Debatir una idea presentando la versión más fuerte de la postura contraria antes de responder.",
+    "Dirigir una reunión breve que termine con una decisión, responsables y fecha de seguimiento.",
+    "Manejar interrupciones y preguntas hostiles, en persona y en línea, sin perder tu mensaje ni la relación."
+   ],
+   "guide": [],
+   "studentPlan": [
+    {
+     "type": "p",
+     "text": "**Mentoría (Zoom 60 min o presencial 75 min, aula invertida).** Trae tu agenda de una reunión real y la versión más fuerte de una postura contraria. En tríos se hace un simulacro de reunión de 10 minutos con una decisión: una persona dirige, otra interrumpe y lanza una pregunta hostil, y la tercera observa con una lista: propósito, decisión, responsables, fecha, manejo de la interrupción. Se rotan los papeles. Después, ronda de debate en parejas: antes de responder, cada persona debe reformular la postura contraria hasta que la otra diga “sí, eso pienso”. En Zoom se practica además la mirada a cámara y la pregunta directa."
+    },
+    {
+     "type": "p",
+     "text": "**Autodidacta.** Dirige una reunión real o simulada, grábala y revísala con el Coach Interactivo; haz por escrito la versión más fuerte. Autoevalúate con la rúbrica del curso en “adaptación a la audiencia” y “respuesta a la objeción principal”."
+    }
+   ],
+   "quiz": [
+    {
+     "question": "En una discusión sobre trabajo remoto, tu colega dice que reduce la colaboración. Respondes: “Entonces, según tú, la gente en casa no hace nada”. ¿Qué hiciste?",
+     "answer": "Atacaste un hombre de paja: una caricatura que tu colega no defendió.",
+     "why": "Exageraste su argumento para derribarlo; lo correcto era preguntar, reformular y responder a su preocupación real."
+    },
+    {
+     "question": "Tu reunión de una hora terminó con buen ambiente, pero nadie sabe qué sigue. ¿Qué faltó?",
+     "answer": "Decisiones dichas en voz alta, responsables con nombre y fecha, y un mensaje de seguimiento.",
+     "why": "Una reunión persuade cuando convierte la conversación en compromisos concretos y verificables."
+    },
+    {
+     "question": "En una videollamada, un cliente pregunta con molestia: “¿Por qué deberíamos pagar más que el año pasado?”. ¿Cuál respuesta aplica mejor el método?",
+     "answer": "Una pausa, “Es lógico que lo pregunte”, la razón concreta del aumento y luego el puente al valor que recibe.",
+     "why": "Pausar, reconocer y contestar primero mantiene la credibilidad; el puente al mensaje funciona solo después de responder."
+    }
+   ],
+   "assignment": {
+    "prompt": "Expón la versión más fuerte de la postura contraria a la tuya y después responde con tu argumento.",
+    "duration": "de 1 min 30 s a 2 min 30 s.",
+    "focus": "representar con justicia la otra postura y responder sin atacar."
+   }
+  },
+  {
+   "number": 12,
+   "title": "Clase 12 · Proyecto final: tres registros",
+   "liveForAll": true,
+   "goals": [
+    "Presentar un mismo tema en tres registros (inspirar, enseñar y proponer), de 2 a 3 minutos cada uno, grabados.",
+    "Comparar tu diagnóstico de 90 segundos de la clase 1 con tu desempeño final usando la rúbrica de persuasión.",
+    "Diseñar un plan personal de práctica para seguir creciendo después del curso."
+   ],
+   "guide": [],
+   "studentPlan": [
+    {
+     "type": "p",
+     "text": "**Sesión en vivo para las dos modalidades (autodidacta y mentoría): presentación final y evaluación.** Zoom 60 min o presencial 75 min."
+    },
+    {
+     "type": "p",
+     "text": "**Qué preparar:** tus tres registros ensayados, tus tarjetas, tu diagnóstico de la clase 1 y el nuevo, y tu rúbrica de autoevaluación llena."
+    },
+    {
+     "type": "p",
+     "text": "**Cómo se trabaja:** cada persona presenta en vivo uno de sus tres registros, elegido al azar por Fernando Zea o un instructor del método, para comprobar que dominas los tres y no solo el favorito. Después recibes una evaluación con la rúbrica de persuasión, que se compara con tu autoevaluación y con tu diagnóstico inicial. Cada participante comparte un cambio concreto respecto a su diagnóstico y su plan de 90 días."
+    },
+    {
+     "type": "p",
+     "text": "**Siguiente paso (opcional):** la habilidad se mantiene con práctica frecuente frente a personas reales. Para seguir practicando, la academia ofrece el **Entrenamiento Continuo**, que se practica en el formato del **Club de Oratoria**: sesiones mensuales con improvisación, discursos preparados y evaluación con rúbrica. Es una opción para seguir; tu plan personal funciona también por tu cuenta."
+    }
+   ],
+   "quiz": [
+    {
+     "question": "Tu propuesta final emociona mucho, pero al terminar la dirección pregunta: “¿Y qué necesitas de nosotros?”. ¿Qué faltó?",
+     "answer": "La petición concreta: qué, quién y cuándo.",
+     "why": "En el registro de proponer, el cierre debe dejar claro qué decisión se pide; inspirar no sustituye a pedir."
+    },
+    {
+     "question": "En el registro de enseñar incluyes nueve estadísticas para demostrar que sabes del tema. ¿Qué consecuencia es más probable?",
+     "answer": "El público recuerda menos, porque la memoria de trabajo se satura y los datos fuertes se diluyen entre los débiles.",
+     "why": "Enseñar exige seleccionar: pocas ideas agrupadas y los datos más sólidos, como viste en las clases 3 y 4."
+    },
+    {
+     "question": "Después del curso decides practicar todo un fin de semana antes de tu próxima presentación importante, dentro de seis meses. ¿Qué te recomienda la evidencia?",
+     "answer": "Mejor práctica breve y espaciada cada semana, con grabación y retroalimentación.",
+     "why": "La práctica espaciada y deliberada produce mejor retención y mejora que concentrarla en un solo bloque."
+    }
+   ],
+   "assignment": {
+    "prompt": "Registro proponer: presenta tu propuesta final sobre el tema que elegiste, con evidencia y una acción concreta.",
+    "duration": "de 2 min a 3 min.",
+    "focus": "la integración del curso y tu avance frente al diagnóstico."
+   }
+  }
+ ]
+}

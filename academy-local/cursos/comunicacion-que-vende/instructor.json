@@ -1,0 +1,959 @@
+{
+ "slug": "comunicacion-que-vende",
+ "title": "Comunicación que Vende",
+ "overview": [],
+ "common": [
+  {
+   "title": "Cómo dar la sesión",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Los cursos funcionan como **aula invertida**: el alumnado estudia la clase en el campus antes de la sesión. La sesión en vivo no repite las diapositivas; es para **practicar, recibir retroalimentación y resolver dudas**."
+    },
+    {
+     "type": "ul",
+     "items": [
+      "**Proyecta la vista del estudiante,** no esta guía. Así el grupo reconoce el material y sabe dónde encontrarlo después.",
+      "**Abre esta guía en otra pantalla,** en una tableta o impresa. En Zoom, comparte solo la ventana del campus, nunca la pantalla completa.",
+      "**Proyecta solo dos o tres diapositivas clave** de la clase para recordar la idea central. El resto del tiempo proyecta las herramientas de práctica: la ruleta de preguntas, el gimnasio, el cronómetro y el Modo escenario."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Estructura de cada sesión",
+   "blocks": [
+    {
+     "type": "ul",
+     "items": [
+      "**Zoom, 60 minutos:** 5 de bienvenida y propósito · 10 de dudas e idea clave · 35 de práctica · 10 de retroalimentación, cierre y tarea.",
+      "**Presencial, 75 minutos:** 5 de bienvenida · 10 de dudas e idea clave · 45 de práctica · 15 de retroalimentación, cierre y tarea. Los 10 minutos extra de práctica sirven para que cada persona pase una vez más.",
+      "**Clases 1, 6 y 12:** son en vivo también para quienes estudian en modalidad autodidacta. Prevé grupos más grandes y reparte el tiempo para que todas las personas presenten.",
+      "Si el grupo es grande, divide la práctica en salas de tres: quien habla, quien responde o hace de público, y quien observa con la rúbrica. Rota los papeles."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Antes de cada sesión",
+   "blocks": [
+    {
+     "type": "ul",
+     "items": [
+      "Revisa las entregas de la clase anterior en **Grabaciones y evaluación** y anota una fortaleza y una prioridad por persona.",
+      "Elige dos o tres entregas que sirvan de ejemplo (con permiso de quien las hizo) o prepara un ejemplo propio.",
+      "Abre en el campus la clase del día, la herramienta de práctica que usarás y el cronómetro.",
+      "Prueba audio, cámara, luz y la ventana que vas a compartir.",
+      "Ten a la mano esta guía con el minuto a minuto de la sesión."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Cómo dar retroalimentación",
+   "blocks": [
+    {
+     "type": "ul",
+     "items": [
+      "**Una fortaleza y una prioridad.** Más de una prioridad a la vez dispersa la práctica.",
+      "**Describe lo que viste u oíste,** con un ejemplo concreto: «en el segundo 20 dijiste \"este\" tres veces», en lugar de «tienes muchas muletillas».",
+      "**Termina con un ejercicio para la semana,** no con una opinión.",
+      "**Pregunta primero:** «¿Qué notaste tú?». La autoevaluación aprende más que la corrección.",
+      "**Cuida el clima:** nadie se ríe de una toma ni la comenta fuera del grupo. Una práctica valiente se agradece antes de corregirla.",
+      "**No grabes ni compartas** las presentaciones del grupo sin permiso expreso."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "La rúbrica común",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Cada entrega se califica en el campus del 1 al 5 con cinco criterios comunes a todos los cursos:"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "**Claridad de idea:** el mensaje central se entiende en una frase.",
+      "**Estructura:** apertura, desarrollo y cierre reconocibles.",
+      "**Escucha y pertinencia:** responde a lo que se pregunta y a su audiencia.",
+      "**Voz y pausas:** volumen, ritmo y silencios al servicio del mensaje.",
+      "**Presencia y autenticidad:** mirada, cuerpo y tono coherentes con lo que dice."
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Referencia para calificar: **1** el criterio no aparece · **2** aparece por momentos · **3** se cumple con fallas visibles · **4** se cumple bien con un detalle por pulir · **5** se cumple con naturalidad y sería un buen ejemplo para el grupo."
+    }
+   ]
+  },
+  {
+   "title": "Herramientas del campus para usar en vivo",
+   "blocks": [
+    {
+     "type": "ul",
+     "items": [
+      "**Anexo A · Ruleta:** preguntas al azar por nivel, una a la vez, con cronómetro.",
+      "**Anexo B · Gimnasio de agilidad:** retos con material al azar, cronómetro y botón **Ver respuesta** en los juegos que lo tienen.",
+      "**Modo escenario:** murmullo, aplausos e interrupciones para practicar con distracciones. Pide audífonos si es por Zoom.",
+      "**Anexo G · Planificador:** útil en las clases 6 y 12 para preparar presentaciones con tiempos.",
+      "**Coach Interactivo:** reporte inmediato de muletillas, pausas y ritmo. Úsalo para comparar dos tomas de la misma persona."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Diploma",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Recuérdalo en las clases 1, 6 y 12. El diploma requiere cuatro cosas:"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "La ficha personal y el punto de partida completos antes de la clase 2.",
+      "Las 12 prácticas orales entregadas en el campus.",
+      "La asistencia de su modalidad: en autodidacta, las clases 1, 6 y 12; en mentoría, al menos 10 de las 12.",
+      "Un promedio mínimo de 3.5 de 5 en la rúbrica del proyecto final, sin ningún criterio por debajo de 3."
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Con al menos 9 prácticas y el proyecto final presentado se entrega la constancia de participación; la persona puede volver a presentar su proyecto final una vez, dentro de los 30 días siguientes, para obtener el diploma."
+    }
+   ]
+  }
+ ],
+ "sessions": [
+  {
+   "number": 1,
+   "title": "Clase 01 · Punto de partida: vender es ayudar a decidir",
+   "liveForAll": true,
+   "goals": [
+    "Explicar la diferencia entre vender con presión y vender con confianza, usando la prueba de la luz.",
+    "Identificar en qué etapa de una venta pierdes más oportunidades: atraer, conversar, proponer o cerrar.",
+    "Grabar un diagnóstico de dos minutos presentando tu producto, servicio o evento, y calificarlo con la rúbrica del curso."
+   ],
+   "guide": [],
+   "studentPlan": [
+    {
+     "type": "p",
+     "text": "Esta sesión es **en vivo para las dos modalidades** (autodidacta y mentoría), por Zoom (60 min) o presencial (75 min)."
+    },
+    {
+     "type": "p",
+     "text": "**Qué preparar:** tu grabación de dos minutos, tu autoevaluación con la rúbrica y tu frase “Ofrezco ___ a ___ para ___”."
+    },
+    {
+     "type": "p",
+     "text": "**Cómo se trabaja:**"
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Metodología:** Fernando Zea o un instructor del método presenta el recorrido del curso y cómo se aplica Pensar, Cuestionar y Comunicar a las ventas."
+     ]
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Diagnósticos en vivo:** cada participante presenta su oferta en dos minutos. El grupo actúa como clientes y dice qué entendió, qué le generó confianza y qué le generó duda."
+     ]
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Retroalimentación:** el instructor señala una fortaleza y una mejora prioritaria por persona, con base en la rúbrica."
+     ]
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Compromiso:** cada quien define el producto, servicio o evento que trabajará durante el curso y su meta comercial realista para los próximos tres meses."
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "question": "Un cliente te pregunta si tu servicio le garantiza un resultado que depende de muchos factores. ¿Qué respondes?",
+     "answer": "Explicas qué resultados suelen obtener tus clientes, de qué depende y qué parte depende de ti.",
+     "why": "Prometer lo que no controlas puede cerrar una venta hoy y destruir tu reputación mañana. La honestidad sobre lo que depende de ti genera confianza."
+    },
+    {
+     "question": "Dices “últimos dos lugares” cada vez que promocionas tu taller, aunque nunca se llena. ¿Cómo se clasifica según la prueba de la luz?",
+     "answer": "Es presión engañosa: solo funciona si el cliente no sabe la verdad.",
+     "why": "La escasez inventada no pasa la prueba de la luz. Si el cliente supiera que siempre hay lugares, dejaría de confiar en ti."
+    },
+    {
+     "question": "En tu diagnóstico, hablaste dos minutos de tu producto y nunca mencionaste al cliente. ¿Qué criterio de la rúbrica necesitas reforzar primero?",
+     "answer": "Enfoque en el cliente: su situación y lo que gana.",
+     "why": "El cliente compra la solución a su situación, no la descripción de tu producto. Empieza por él."
+    }
+   ],
+   "assignment": {
+    "prompt": "Diagnóstico: presenta lo que vendes a tu cliente ideal, con para quién es, qué problema resuelve, una prueba de que funciona y lo que le pides al final.",
+    "duration": "de 1 min 40 s a 2 min 10 s.",
+    "focus": "si hablas del cliente o solo de tu producto, y si terminas con una petición concreta."
+   }
+  },
+  {
+   "number": 2,
+   "title": "Clase 02 · Mentalidad y hábitos de quien vende",
+   "liveForAll": false,
+   "goals": [
+    "Reinterpretar el rechazo con un estilo explicativo que te permita seguir intentando y aprender.",
+    "Diseñar tres hábitos comerciales medibles que dependan de ti, no del resultado.",
+    "Responder a un “no” en voz alta con calma, aprendizaje y una puerta abierta."
+   ],
+   "guide": [],
+   "studentPlan": [
+    {
+     "type": "p",
+     "text": "**Mentoría (Zoom 60 min o presencial 75 min).** Aula invertida: llegas con tus tres hábitos y tu respuesta al “no”."
+    },
+    {
+     "type": "p",
+     "text": "**Qué preparar:** tu rechazo reinterpretado, tus tres hábitos en formato “si es ___, entonces ___” y tu grabación."
+    },
+    {
+     "type": "p",
+     "text": "**Cómo se trabaja:**"
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Ronda de rechazos:** cada participante ofrece su producto en 30 segundos y el grupo responde con un “no” realista. Cada quien practica su respuesta."
+     ]
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Revisión de hábitos:** el grupo revisa si los hábitos de cada persona son medibles, realistas y dependen de ella."
+     ]
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Compromiso semanal:** cada persona dice en voz alta la actividad comercial que hará esta semana y la registrará en su bitácora."
+     ]
+    },
+    {
+     "type": "p",
+     "text": "**Autodidacta:** haz el mismo ejercicio por tu cuenta. Practica tu respuesta al “no” con cinco objeciones distintas en voz alta y registra tus hábitos en la bitácora. Autoevalúate con el criterio “Integridad” de la rúbrica."
+    }
+   ],
+   "quiz": [
+    {
+     "question": "Después de tres respuestas negativas seguidas, piensas: “Nunca voy a saber vender”. ¿Qué estilo explicativo estás usando?",
+     "answer": "Pesimista: permanente y personal.",
+     "why": "Explicar el rechazo como permanente y personal se asocia con vender menos y abandonar más. Revisa si es temporal y sobre la situación."
+    },
+    {
+     "question": "¿Cuál de estas metas depende completamente de ti?",
+     "answer": "“Esta semana tendré cinco conversaciones con posibles clientes y responderé en menos de 24 horas.”",
+     "why": "Las metas de actividad dependen de ti y, sostenidas en el tiempo, producen resultados. Las metas de resultado también importan, pero no las controlas por completo."
+    },
+    {
+     "question": "Un programa te promete que ganarás una cantidad fija al mes si sigues su método. ¿Qué te conviene hacer?",
+     "answer": "Pedir evidencia de cuántas personas lo logran realmente y en qué condiciones.",
+     "why": "Los resultados en ventas dependen de muchas variables. Una promesa de ingresos sin evidencia sobre el promedio de participantes es una señal de alerta."
+    }
+   ],
+   "assignment": {
+    "prompt": "Tu respuesta a un “no”: agradece, pregunta qué faltó, deja la puerta abierta y explica qué aprendiste de ese rechazo.",
+    "duration": "de 1 min a 1 min 30 s.",
+    "focus": "la calma en tu tono y que interpretes el rechazo como información, no como un juicio sobre ti."
+   }
+  },
+  {
+   "number": 3,
+   "title": "Clase 03 · Conversa antes de proponer",
+   "liveForAll": false,
+   "goals": [
+    "Preparar cuatro tipos de preguntas para entender la situación, el problema, su impacto y lo que el cliente quiere lograr.",
+    "Escuchar para comprender y resumir lo que dijo el cliente antes de proponer.",
+    "Identificar si una persona es o no tu cliente ideal antes de invertir tiempo en una propuesta."
+   ],
+   "guide": [],
+   "studentPlan": [
+    {
+     "type": "p",
+     "text": "**Mentoría (Zoom 60 min o presencial 75 min).** La sesión es de práctica en parejas."
+    },
+    {
+     "type": "p",
+     "text": "**Qué preparar:** tu descripción de cliente ideal, tu banco de preguntas y tu grabación."
+    },
+    {
+     "type": "p",
+     "text": "**Cómo se trabaja:**"
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Parejas:** una persona actúa como cliente con un caso realista y la otra conversa solo con preguntas durante cinco minutos, sin proponer nada. Después cambian."
+     ]
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Resumen:** al terminar, quien vende resume lo que entendió y el “cliente” califica del 1 al 5 qué tan bien fue escuchado."
+     ]
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Retroalimentación:** el instructor señala qué preguntas abrieron la conversación y cuáles la cerraron."
+     ]
+    },
+    {
+     "type": "p",
+     "text": "**Autodidacta:** haz el mismo ejercicio por tu cuenta. Ten una conversación real esta semana con un posible cliente usando solo tu banco de preguntas en los primeros diez minutos. Autoevalúate con el criterio “Escucha y preguntas” de la rúbrica."
+    }
+   ],
+   "quiz": [
+    {
+     "question": "Un posible cliente te llama y tú le explicas durante diez minutos todo lo que ofreces. Al final dice que lo pensará. ¿Qué faltó probablemente?",
+     "answer": "Preguntar primero por su situación, su problema y lo que quiere lograr.",
+     "why": "Sin entender al cliente, hablas de cosas que tal vez no le importan. Las preguntas te dicen qué necesita escuchar."
+    },
+    {
+     "question": "¿Cuál de estas es una pregunta de impacto?",
+     "answer": "“¿Qué le cuesta a su empresa que los vendedores nuevos tarden tres meses en cerrar su primera venta?”",
+     "why": "Las preguntas de impacto ayudan al cliente a dimensionar lo que significa su problema. La primera es de situación y la tercera pide una decisión antes de tiempo."
+    },
+    {
+     "question": "Durante la conversación descubres que la persona no tiene el problema que tú resuelves. ¿Qué haces?",
+     "answer": "Decírselo con honestidad y, si puedes, recomendarle otra opción.",
+     "why": "La honestidad ahorra tiempo a los dos y construye una reputación que trae recomendaciones."
+    }
+   ],
+   "assignment": {
+    "prompt": "Una conversación simulada: cuatro preguntas (situación, problema, impacto y resultado deseado) y un resumen de lo que escuchaste.",
+    "duration": "de 1 min 10 s a 1 min 40 s.",
+    "focus": "que tus preguntas sean abiertas, que dejes pausas para la respuesta y que el resumen se centre en el cliente."
+   }
+  },
+  {
+   "number": 4,
+   "title": "Clase 04 · Tu propuesta de valor en una frase",
+   "liveForAll": false,
+   "goals": [
+    "Escribir tu propuesta de valor en una frase: para quién es, qué problema resuelve y qué resultado puede esperar.",
+    "Convertir las características de tu producto en beneficios y los beneficios en el “trabajo” que el cliente necesita resolver.",
+    "Presentar tu propuesta de valor con una prueba concreta en menos de 45 segundos."
+   ],
+   "guide": [],
+   "studentPlan": [
+    {
+     "type": "p",
+     "text": "**Mentoría (Zoom 60 min o presencial 75 min).** Aula invertida: llegas con tu propuesta de valor y tu prueba."
+    },
+    {
+     "type": "p",
+     "text": "**Qué preparar:** tu tabla de características, beneficios y trabajos, tu propuesta en una frase y tu grabación."
+    },
+    {
+     "type": "p",
+     "text": "**Cómo se trabaja:**"
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Evento simulado:** los participantes circulan y se preguntan “¿a qué te dedicas?”. Cada quien responde con su propuesta de valor en 45 segundos."
+     ]
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Votación:** al final, cada persona dice qué propuesta recuerda y por qué."
+     ]
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Ajuste:** cada quien reescribe su propuesta con lo aprendido y la presenta de nuevo."
+     ]
+    },
+    {
+     "type": "p",
+     "text": "**Autodidacta:** haz el mismo ejercicio por tu cuenta. Di tu propuesta de valor a tres personas esta semana y pregúntales qué entendieron. Autoevalúate con el criterio “Propuesta de valor clara” de la rúbrica."
+    }
+   ],
+   "quiz": [
+    {
+     "question": "¿Cuál de estas frases es una propuesta de valor más fuerte?",
+     "answer": "“Ayudo a emprendedores que venden en línea a responder mensajes en minutos y no en días, mediante un sistema de respuestas que su equipo aprende en una tarde.”",
+     "why": "Es específica sobre el cliente, el problema, el resultado y el cómo. Las otras dos podrían decirlas cualquiera."
+    },
+    {
+     "question": "Tu producto tiene doce características. Tienes dos minutos con un cliente. ¿Qué haces?",
+     "answer": "Eliges los dos o tres beneficios que más le importan a ese cliente según lo que te contó.",
+     "why": "El cliente necesita saber qué gana él. Elegir los beneficios que le importan demuestra que escuchaste."
+    },
+    {
+     "question": "Un cliente obtuvo un resultado excepcional con tu servicio. ¿Cómo lo usas como testimonio?",
+     "answer": "Pides su autorización y aclaras que es un caso destacado, junto con el resultado típico.",
+     "why": "Un testimonio honesto es real, autorizado y no se presenta como garantía cuando no es el resultado típico."
+    }
+   ],
+   "assignment": {
+    "prompt": "Tu propuesta de valor en una frase, con su prueba más sólida, como si alguien te preguntara en un evento a qué te dedicas.",
+    "duration": "de 40 a 60 segundos.",
+    "focus": "que se entienda para quién es, qué resultado ofreces y cuál es tu prueba."
+   }
+  },
+  {
+   "number": 5,
+   "title": "Clase 05 · Influencia ética en las ventas",
+   "liveForAll": false,
+   "goals": [
+    "Explicar los principios de la influencia más usados en ventas y la diferencia entre usarlos con verdad y usarlos con trampa.",
+    "Revisar tus mensajes de venta con la prueba de la luz y corregir cualquier presión engañosa.",
+    "Integrar al menos dos principios de influencia de forma honesta en tu presentación de venta."
+   ],
+   "guide": [],
+   "studentPlan": [
+    {
+     "type": "p",
+     "text": "**Mentoría (Zoom 60 min o presencial 75 min).** Aula invertida: llegas con tus mensajes auditados."
+    },
+    {
+     "type": "p",
+     "text": "**Qué preparar:** tus mensajes de venta con las correcciones, tus dos principios honestos y tu grabación."
+    },
+    {
+     "type": "p",
+     "text": "**Cómo se trabaja:**"
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Detector de trampas:** el instructor muestra anuncios y mensajes de venta reales; el grupo identifica qué principios usan y si pasan la prueba de la luz."
+     ]
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Antes y después:** cada participante comparte un mensaje original y su versión corregida."
+     ]
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Presentación con ética:** tres participantes presentan su oferta con dos principios honestos y reciben retroalimentación del grupo como clientes."
+     ]
+    },
+    {
+     "type": "p",
+     "text": "**Autodidacta:** haz el mismo ejercicio por tu cuenta. Revisa cinco anuncios de otras empresas y clasifica sus tácticas con la prueba de la luz. Autoevalúate con el criterio “Integridad” de la rúbrica."
+    }
+   ],
+   "quiz": [
+    {
+     "question": "Tu taller tiene cupo para 30 personas y llevas 12 inscritos. ¿Cuál es un uso honesto de la escasez?",
+     "answer": "“El cupo es de 30 personas para poder atender a cada participante; cerramos inscripciones el viernes.”",
+     "why": "La escasez real (cupo y fecha verdaderos) funciona aunque el cliente conozca toda la información. La primera es falsa."
+    },
+    {
+     "question": "¿Cuál de estas acciones pasa la prueba de la luz?",
+     "answer": "Mostrar tres testimonios reales y autorizados, aclarando que los resultados varían.",
+     "why": "Solo los testimonios reales, autorizados y presentados con honestidad funcionarían igual si el cliente supiera cómo se obtuvieron."
+    },
+    {
+     "question": "Al cerrar una conversación de venta, le dices al cliente: “Tú decides; si no es para ti, no pasa nada”. ¿Qué efecto suele tener?",
+     "answer": "Reduce la sensación de presión y, en promedio, aumenta la disposición a aceptar.",
+     "why": "Recordar la libertad de decidir es ético y, según la evidencia, suele aumentar la aceptación frente a no mencionarla."
+    }
+   ],
+   "assignment": {
+    "prompt": "Tu presentación de venta con dos principios de influencia usados de forma verdadera y una frase que recuerde al cliente que es libre de decidir.",
+    "duration": "de 1 min 10 s a 1 min 40 s.",
+    "focus": "que cada principio que uses sea verificable y que el cierre respete la libertad del cliente."
+   }
+  },
+  {
+   "number": 6,
+   "title": "Clase 06 · Reto intermedio: tu presentación de venta completa",
+   "liveForAll": true,
+   "goals": [
+    "Integrar en una presentación de venta de cuatro minutos lo aprendido: escucha, propuesta de valor, prueba e influencia ética.",
+    "Responder una objeción real sin presionar y terminar con una petición concreta.",
+    "Evaluar tu presentación con la rúbrica completa y compararla con tu diagnóstico de la clase 1."
+   ],
+   "guide": [],
+   "studentPlan": [
+    {
+     "type": "p",
+     "text": "Esta sesión es **en vivo para las dos modalidades** (autodidacta y mentoría), por Zoom (60 min) o presencial (75 min)."
+    },
+    {
+     "type": "p",
+     "text": "**Qué preparar:** tu presentación de cuatro minutos lista, tu objeción con su respuesta y tu comparación con el diagnóstico."
+    },
+    {
+     "type": "p",
+     "text": "**Cómo se trabaja:**"
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Presentaciones de venta:** cada participante presenta cuatro minutos. El instructor y el grupo actúan como clientes y plantean una objeción inesperada."
+     ]
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Evaluación con la rúbrica:** el instructor evalúa cada presentación con los siete criterios y señala la mayor mejora respecto al diagnóstico."
+     ]
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Plan de la segunda mitad:** cada persona elige los dos criterios en los que se concentrará en las clases 7 a 12."
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "question": "Sabes que la objeción más común a tu servicio es el precio. ¿Qué te conviene hacer en tu presentación?",
+     "answer": "Nombrar la objeción y responderla con honestidad: qué incluye, qué evita y por qué vale lo que cuesta.",
+     "why": "Mencionar el argumento contrario y responderlo suele ser más persuasivo que ignorarlo, y muestra que no tienes nada que esconder."
+    },
+    {
+     "question": "En tu reto, ¿con qué conviene empezar?",
+     "answer": "Con la situación del cliente, mostrando que entiendes lo que te contó.",
+     "why": "Empezar por el cliente demuestra que escuchaste y lo mantiene atento. Tu experiencia es una prueba que aparece después."
+    },
+    {
+     "question": "Tu presentación suena memorizada y rígida. ¿Qué te conviene cambiar en tu preparación?",
+     "answer": "Ensayar la estructura y las ideas en voz alta, con tus palabras, y memorizar solo el primer minuto y los datos.",
+     "why": "Memorizar el texto completo suena rígido; no ensayar suena desordenado. Ensayar la estructura con tus palabras suena natural."
+    }
+   ],
+   "assignment": {
+    "prompt": "Reto intermedio: tu presentación de venta con situación del cliente, problema, propuesta de valor, prueba, la objeción más probable y tu cierre con siguiente paso.",
+    "duration": "de 2 min 30 s a 3 min.",
+    "focus": "la integración de todo lo aprendido y que respondas la objeción sin presionar."
+   }
+  },
+  {
+   "number": 7,
+   "title": "Clase 07 · Objeciones y cierre sin presión",
+   "liveForAll": false,
+   "goals": [
+    "Responder las cinco objeciones más comunes (precio, tiempo, consulta, desconfianza y “lo voy a pensar”) con un método de cuatro pasos.",
+    "Distinguir una objeción real de una excusa amable y responder a cada una con respeto.",
+    "Cerrar con una pregunta clara que ofrezca un siguiente paso concreto, sin presión."
+   ],
+   "guide": [],
+   "studentPlan": [
+    {
+     "type": "p",
+     "text": "**Mentoría (Zoom 60 min o presencial 75 min).** La sesión es una ronda intensiva de objeciones."
+    },
+    {
+     "type": "p",
+     "text": "**Qué preparar:** tus cinco objeciones con su respuesta, tu cierre, tu plan de seguimiento y tu grabación."
+    },
+    {
+     "type": "p",
+     "text": "**Cómo se trabaja:**"
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Ruleta de objeciones:** cada participante presenta su oferta en un minuto y recibe tres objeciones al azar del grupo."
+     ]
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Pausa y repetición:** el instructor detiene en los momentos clave y la persona vuelve a responder aplicando los cuatro pasos."
+     ]
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Cierre en vivo:** cada quien termina con su pregunta de cierre y el grupo dice si se sintió presionado o acompañado."
+     ]
+    },
+    {
+     "type": "p",
+     "text": "**Autodidacta:** haz el mismo ejercicio por tu cuenta. Graba tus respuestas a las cinco objeciones y escúchalas como si fueras el cliente. Autoevalúate con el criterio “Manejo de objeciones” de la rúbrica."
+    }
+   ],
+   "quiz": [
+    {
+     "question": "Un cliente dice “está caro”. ¿Cuál es el mejor primer paso?",
+     "answer": "Reconocer y preguntar con qué lo está comparando o qué le haría sentir que vale la pena.",
+     "why": "“Caro” puede significar muchas cosas. Preguntar te permite responder a la preocupación real, no a la que supones."
+    },
+    {
+     "question": "Al cerrar, el cliente parece dudar. ¿Qué frase respeta su libertad y mantiene un siguiente paso?",
+     "answer": "“¿Te reservo el lugar del sábado? Si prefieres pensarlo, te escribo el lunes; tú decides.”",
+     "why": "Propone un siguiente paso concreto y respeta la decisión. La presión falsa genera resistencia; la pregunta negativa cierra la puerta."
+    },
+    {
+     "question": "Un cliente dice “lo voy a pensar” y quedan en hablar el lunes. ¿Qué te conviene hacer?",
+     "answer": "Escribirle el lunes, como acordaron, con una pregunta concreta, y respetar su respuesta.",
+     "why": "El seguimiento acordado es servicio; la insistencia diaria es presión; no dar seguimiento deja perder ventas que el cliente sí quería."
+    }
+   ],
+   "assignment": {
+    "prompt": "El cliente dice “está caro” o “lo voy a pensar”: respóndele con los cuatro pasos y termina con tu cierre con siguiente paso y libertad de decidir.",
+    "duration": "de 1 min 10 s a 1 min 40 s.",
+    "focus": "que preguntes antes de responder y que el cierre sea concreto sin presionar."
+   }
+  },
+  {
+   "number": 8,
+   "title": "Clase 08 · Marca personal y contenido que atrae",
+   "liveForAll": false,
+   "goals": [
+    "Definir tu marca personal en tres elementos: para quién eres, qué problema resuelves y qué te distingue.",
+    "Diseñar un plan de contenido útil con cuatro tipos de publicación para atraer a tu cliente ideal.",
+    "Grabar un video corto que enseñe algo útil y termine con una invitación clara."
+   ],
+   "guide": [],
+   "studentPlan": [
+    {
+     "type": "p",
+     "text": "**Mentoría (Zoom 60 min o presencial 75 min).** Aula invertida: llegas con tu plan de contenido y tu video."
+    },
+    {
+     "type": "p",
+     "text": "**Qué preparar:** tus tres elementos de marca, tu plan de cuatro semanas y tu video corto."
+    },
+    {
+     "type": "p",
+     "text": "**Cómo se trabaja:**"
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Revisión de perfiles:** cada participante muestra su perfil principal; el grupo dice en diez segundos para quién parece ser y qué resuelve."
+     ]
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Festival de videos:** se ven los videos cortos y el grupo evalúa el gancho, la idea y la invitación."
+     ]
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Ajuste del plan:** cada quien ajusta su plan con la retroalimentación y se compromete con su primera publicación."
+     ]
+    },
+    {
+     "type": "p",
+     "text": "**Autodidacta:** haz el mismo ejercicio por tu cuenta. Publica tu video corto esta semana y registra en tu bitácora qué respuesta tuvo. Autoevalúate con el criterio “Propuesta de valor clara” de la rúbrica."
+    }
+   ],
+   "quiz": [
+    {
+     "question": "Tienes 300 seguidores y casi todos son tu cliente ideal. Otro profesional tiene 50,000 de todo tipo. ¿Qué es más probable?",
+     "answer": "Que tu público, aunque pequeño, convierta mejor porque es el adecuado.",
+     "why": "Una audiencia pequeña y específica suele generar más ventas que una grande y dispersa."
+    },
+    {
+     "question": "¿Cuál de estos videos tiene más probabilidades de construir confianza con tu cliente ideal?",
+     "answer": "Un video de 45 segundos que resuelve una duda concreta con un ejemplo y te invita a escribir.",
+     "why": "El contenido útil y concreto muestra competencia y calidez. La promoción constante cansa y la frase genérica no te distingue."
+    },
+    {
+     "question": "Un servicio te ofrece comprar 10,000 seguidores para “dar más credibilidad”. ¿Qué te conviene?",
+     "answer": "No hacerlo: no son clientes, distorsionan tus datos y dañan tu credibilidad si se descubre.",
+     "why": "Los seguidores comprados no compran, no pasan la prueba de la luz y pueden destruir la confianza en tu marca."
+    }
+   ],
+   "assignment": {
+    "prompt": "Un video corto que enseñe algo útil a tu cliente ideal: gancho, una sola idea con un ejemplo y una invitación clara.",
+    "duration": "de 40 a 60 segundos.",
+    "focus": "que el gancho capte la atención en los primeros segundos y que la invitación sea concreta."
+   }
+  },
+  {
+   "number": 9,
+   "title": "Clase 09 · Llena tus eventos, talleres y cursos",
+   "liveForAll": false,
+   "goals": [
+    "Diseñar el recorrido de una persona desde que se entera de tu evento hasta que asiste: descubrir, registrarse, confirmar y llegar.",
+    "Escribir una invitación personal y un mensaje de recordatorio que aumenten la asistencia.",
+    "Presentar tu evento en 60 segundos con para quién es, qué se llevará y cómo inscribirse."
+   ],
+   "guide": [],
+   "studentPlan": [
+    {
+     "type": "p",
+     "text": "**Mentoría (Zoom 60 min o presencial 75 min).** Aula invertida: llegas con el recorrido de tu evento."
+    },
+    {
+     "type": "p",
+     "text": "**Qué preparar:** tu frase del evento, tu recorrido con fechas, tres invitaciones, tres recordatorios y tu grabación."
+    },
+    {
+     "type": "p",
+     "text": "**Cómo se trabaja:**"
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Revisión de recorridos:** cada participante presenta su recorrido y el grupo identifica el paso más débil."
+     ]
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Invitaciones en voz alta:** cada persona lee una invitación personal y el grupo dice si aceptaría y por qué."
+     ]
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Anuncio del evento:** cada quien presenta su evento en 60 segundos como si lo anunciara en vivo."
+     ]
+    },
+    {
+     "type": "p",
+     "text": "**Autodidacta:** haz el mismo ejercicio por tu cuenta. Envía tus tres invitaciones personales esta semana y registra en tu bitácora cuántas respuestas obtuviste. Autoevalúate con el criterio “Cierre con siguiente paso” de la rúbrica."
+    }
+   ],
+   "quiz": [
+    {
+     "question": "Se registraron 50 personas a tu evento en línea, pero sueles tener poca asistencia. ¿Qué acción tiene más impacto?",
+     "answer": "Enviar recordatorios en momentos clave y pedir a cada persona que planee desde dónde se conectará.",
+     "why": "Entre el registro y el evento se pierde la mayor parte de la asistencia. Los recordatorios y los planes concretos ayudan a convertir la intención en asistencia."
+    },
+    {
+     "question": "¿Cuál de estas invitaciones tiene más probabilidades de funcionar?",
+     "answer": "“Hola, Ana: pensé en ti porque me contaste que vas a presentar tu proyecto a inversionistas. El sábado doy un taller de cuatro horas donde sales con tu presentación lista. ¿Te aparto un lugar?”",
+     "why": "La invitación personal con una razón, un beneficio concreto y una pregunta fácil genera más respuesta que un mensaje genérico."
+    },
+    {
+     "question": "Invitas a conocidos a una presentación de una oportunidad de negocio. ¿Qué es lo correcto?",
+     "answer": "Decir desde el inicio que es una presentación de negocio y no prometer ingresos sin mostrar lo que gana una persona típica.",
+     "why": "La transparencia sobre lo que es la reunión y sobre los ingresos típicos es lo ético y protege tu reputación."
+    }
+   ],
+   "assignment": {
+    "prompt": "La presentación de tu evento en un minuto: para quién es, qué se llevarán, cuándo y cómo inscribirse.",
+    "duration": "de 50 a 70 segundos.",
+    "focus": "que el beneficio sea concreto y que la forma de inscribirse quede clara."
+   }
+  },
+  {
+   "number": 10,
+   "title": "Clase 10 · Experiencias que se recuerdan y se recomiendan",
+   "liveForAll": false,
+   "goals": [
+    "Diseñar un taller, una clase o un evento con apertura, momentos de práctica, un momento cumbre y un cierre memorable.",
+    "Aplicar tres técnicas de aprendizaje con evidencia: practicar recordando, repartir la práctica y aprender haciendo.",
+    "Diseñar el cierre de tu experiencia para que las personas apliquen lo aprendido y te recomienden."
+   ],
+   "guide": [],
+   "studentPlan": [
+    {
+     "type": "p",
+     "text": "**Mentoría (Zoom 60 min o presencial 75 min).** Aula invertida: llegas con el diseño de tu experiencia."
+    },
+    {
+     "type": "p",
+     "text": "**Qué preparar:** tu estructura con tiempos, tus tres técnicas integradas, tu cierre y tu grabación."
+    },
+    {
+     "type": "p",
+     "text": "**Cómo se trabaja:**"
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Microtaller:** cada participante imparte 5 minutos de su experiencia al grupo, con al menos una práctica."
+     ]
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**El pico y el final:** el grupo dice cuál fue el momento que más recuerda de cada microtaller y si el final fue memorable."
+     ]
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Ajuste:** cada quien ajusta su diseño con la retroalimentación."
+     ]
+    },
+    {
+     "type": "p",
+     "text": "**Autodidacta:** haz el mismo ejercicio por tu cuenta. Imparte 15 minutos de tu experiencia a dos o tres personas de confianza y pregúntales al día siguiente qué recuerdan. Autoevalúate con el criterio “Enfoque en el cliente” de la rúbrica."
+    }
+   ],
+   "quiz": [
+    {
+     "question": "Tu taller tuvo un buen contenido, pero terminó de forma apresurada porque se acabó el tiempo. ¿Qué efecto es probable?",
+     "answer": "Que el recuerdo de la experiencia sea peor, porque el final tiene un peso especial en cómo se recuerda.",
+     "why": "Según la regla del pico y el final, el cierre influye mucho en el recuerdo de toda la experiencia. Protege el tiempo del cierre."
+    },
+    {
+     "question": "Quieres que tus alumnos recuerden lo que enseñaste dentro de un mes. ¿Qué es más efectivo?",
+     "answer": "Pedirles que recuerden y apliquen lo aprendido con preguntas y ejercicios, y repetirlo en varias sesiones.",
+     "why": "Practicar recordando y repartir la práctica fortalecen la memoria más que releer o repetir la explicación."
+    },
+    {
+     "question": "¿Cuál de estas estructuras favorece más el aprendizaje en un taller de tres horas?",
+     "answer": "Bloques cortos de idea seguidos de práctica y retroalimentación.",
+     "why": "El aprendizaje activo, con práctica después de cada idea, produce mejores resultados que la exposición prolongada."
+    }
+   ],
+   "assignment": {
+    "prompt": "La apertura de tu taller o evento: conecta con el problema de tu audiencia y di con claridad lo que se llevarán.",
+    "duration": "de 1 min 10 s a 1 min 40 s.",
+    "focus": "que la apertura conecte con la audiencia antes de hablar de ti."
+   }
+  },
+  {
+   "number": 11,
+   "title": "Clase 11 · Vender desde el escenario y en línea, con ética",
+   "liveForAll": false,
+   "goals": [
+    "Estructurar una conferencia o clase en línea que entregue valor real y termine con una oferta clara.",
+    "Presentar tu oferta en tres minutos con transparencia: qué incluye, para quién es y para quién no, precio y condiciones.",
+    "Distinguir las tácticas de venta desde el escenario que construyen confianza de las que presionan o engañan."
+   ],
+   "guide": [],
+   "studentPlan": [
+    {
+     "type": "p",
+     "text": "**Mentoría (Zoom 60 min o presencial 75 min).** Aula invertida: llegas con tu estructura y tu oferta."
+    },
+    {
+     "type": "p",
+     "text": "**Qué preparar:** tu estructura con tiempos, tu contenido útil, tu oferta transparente y tu grabación."
+    },
+    {
+     "type": "p",
+     "text": "**Cómo se trabaja:**"
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Detector de señales de alerta:** el instructor muestra fragmentos de ofertas reales desde el escenario y el grupo identifica qué construye confianza y qué presiona."
+     ]
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Ofertas en vivo:** cada participante presenta su transición y su oferta en tres minutos; el grupo dice qué le generó confianza y qué duda le quedó."
+     ]
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Ajuste:** cada quien corrige su oferta con lo aprendido."
+     ]
+    },
+    {
+     "type": "p",
+     "text": "**Autodidacta:** haz el mismo ejercicio por tu cuenta. Muestra tu oferta escrita a dos personas de tu público y pregúntales qué les generó confianza y qué duda les quedó. Autoevalúate con el criterio “Integridad” de la rúbrica."
+    }
+   ],
+   "quiz": [
+    {
+     "question": "En tu conferencia de una hora, ¿cuánto tiempo conviene dedicar a enseñar contenido útil?",
+     "answer": "La mayor parte, con contenido que puedan aplicar aunque no compren.",
+     "why": "Enseñar de verdad demuestra tu valor y aplica la reciprocidad de forma honesta. Guardar todo para quien paga genera desconfianza."
+    },
+    {
+     "question": "¿Cuál de estas ofertas es transparente?",
+     "answer": "“El programa cuesta $4,500; si te inscribes antes del viernes, $3,900, como en cada edición. Si después de la primera semana no es para ti, te devolvemos tu dinero.”",
+     "why": "Precio real, fecha real y condiciones claras. La primera usa un precio de referencia falso y presión de tiempo."
+    },
+    {
+     "question": "Desde el escenario dices: “Este programa no es para ti si buscas resultados en una semana”. ¿Qué efecto tiene?",
+     "answer": "Filtras a las personas correctas y aumentas la confianza de quienes sí son tu cliente.",
+     "why": "Decir para quién no es tu oferta muestra honestidad, reduce devoluciones y atrae a quien realmente se beneficiará."
+    }
+   ],
+   "assignment": {
+    "prompt": "Tu oferta desde el escenario o en línea, en tres minutos: transición desde el contenido, qué es, qué incluye, para quién es y para quién no, precio y condiciones, y cómo inscribirse.",
+    "duration": "de 2 min 30 s a 3 min.",
+    "focus": "la transparencia de la oferta y que el cierre deje libertad para decidir."
+   }
+  },
+  {
+   "number": 12,
+   "title": "Clase 12 · Proyecto final: tu presentación de venta y tu plan de 90 días",
+   "liveForAll": true,
+   "goals": [
+    "Presentar tu proyecto final: una presentación de venta de cinco minutos de tu producto, servicio o evento, con ronda de objeciones.",
+    "Comparar tu proyecto final con tu diagnóstico de la clase 1 usando la rúbrica y describir tu avance con evidencia.",
+    "Diseñar un plan comercial de 90 días con metas de actividad, contenido, eventos y seguimiento."
+   ],
+   "guide": [],
+   "studentPlan": [
+    {
+     "type": "p",
+     "text": "Esta sesión es **en vivo para las dos modalidades** (autodidacta y mentoría), por Zoom (60 min) o presencial (75 min)."
+    },
+    {
+     "type": "p",
+     "text": "**Qué preparar:** tu presentación final de cinco minutos, tus respuestas a las objeciones, tu comparación con el diagnóstico y tu plan comercial de 90 días."
+    },
+    {
+     "type": "p",
+     "text": "**Cómo se trabaja:**"
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Presentaciones finales:** cada participante presenta cinco minutos ante el grupo y el instructor, que actúan como clientes y plantean objeciones."
+     ]
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Evaluación final:** el instructor evalúa cada presentación con la rúbrica completa y la compara con el diagnóstico."
+     ]
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Plan de 90 días:** cada persona comparte su plan y su primera meta de actividad."
+     ]
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Cierre del curso:** reconocimiento de avances y entrega de información sobre el diploma y el Entrenamiento Continuo."
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "question": "Al comparar tu proyecto final con tu diagnóstico, ¿qué conclusión es más útil?",
+     "answer": "“En el diagnóstico hablé de mí 90 segundos y no hice ninguna petición; hoy empecé por la situación del cliente y cerré con un siguiente paso concreto.”",
+     "why": "Un avance con evidencia concreta te permite saber qué funcionó y qué seguir practicando."
+    },
+    {
+     "question": "¿Cuál de estas metas es más útil para tu plan de 90 días?",
+     "answer": "“Si es lunes a las 9:00, entonces escribo a cinco posibles clientes; si es domingo a las 18:00, reviso mi bitácora y ajusto.”",
+     "why": "Las intenciones de implementación con situación y acción concretas se cumplen con más frecuencia que las metas generales."
+    },
+    {
+     "question": "En tu proyecto final, un cliente te pregunta si puedes garantizarle un resultado que no depende solo de ti. ¿Qué respondes?",
+     "answer": "Explicas qué resultados suelen obtener tus clientes, de qué depende y qué parte depende de ti, y qué garantía real ofreces.",
+     "why": "La honestidad sobre lo que controlas protege tu reputación y genera la confianza que trae clientes de regreso."
+    }
+   ],
+   "assignment": {
+    "prompt": "Proyecto final: tu presentación de venta en versión de tres minutos, con la situación del cliente, problema, propuesta de valor, prueba honesta, la objeción anticipada y tu oferta con cierre.",
+    "duration": "de 2 min 30 s a 3 min.",
+    "focus": "la integración de todo el curso, la integridad de tu oferta y la diferencia visible respecto a tu diagnóstico."
+   }
+  }
+ ]
+}

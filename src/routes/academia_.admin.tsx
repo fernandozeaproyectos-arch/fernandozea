@@ -134,6 +134,16 @@ function Admin() {
             Ver como estudiante
           </Link>
         </Button>
+        <Button asChild variant="outline">
+          <Link
+            to="/academia/guia"
+            search={{ curso: "certamen-de-belleza", clase: 0 }}
+            target="_blank"
+            rel="noopener"
+          >
+            Guía del instructor
+          </Link>
+        </Button>
         <h1 data-campus-title className="font-display text-3xl sm:text-4xl">Administración del campus</h1>
       </header>
       <ManualReader kind="instructor" />

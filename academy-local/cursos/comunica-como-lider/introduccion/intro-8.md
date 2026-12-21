@@ -29,6 +29,20 @@ Tu instructor califica del 1 al 5 los mismos cinco criterios que usas en cada pr
 - Voz y pausas: volumen, ritmo y silencios al servicio del mensaje.
 - Presencia y autenticidad: mirada, cuerpo y tono coherentes con lo que dices.
 
+**Los criterios propios de este curso**
+
+Además de los cinco criterios comunes, en las sesiones en vivo, en tu proyecto final y en tus autoevaluaciones se observan los criterios propios de este curso, también del 1 al 5. Te ayudan a saber exactamente qué se espera de ti en cada práctica:
+
+- Conclusión primero
+- Adaptación a quien decide
+- Evidencia clara
+- Estructura y tiempo
+- Presencia: voz, mirada y pausas
+- Manejo de preguntas
+- Petición concreta
+
+Cuando una clase te pida autoevaluarte con un criterio, búscalo en esta lista.
+
 El diploma indica el nombre del curso, las horas según tu modalidad, las fechas, las competencias que trabajaste y la firma del director de la academia.
 
 ? ¿Qué requisito del diploma te va a costar más trabajo y cómo te vas a organizar para cumplirlo?

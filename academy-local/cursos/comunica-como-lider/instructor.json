@@ -1,0 +1,959 @@
+{
+ "slug": "comunica-como-lider",
+ "title": "Comunica como Líder",
+ "overview": [],
+ "common": [
+  {
+   "title": "Cómo dar la sesión",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Los cursos funcionan como **aula invertida**: el alumnado estudia la clase en el campus antes de la sesión. La sesión en vivo no repite las diapositivas; es para **practicar, recibir retroalimentación y resolver dudas**."
+    },
+    {
+     "type": "ul",
+     "items": [
+      "**Proyecta la vista del estudiante,** no esta guía. Así el grupo reconoce el material y sabe dónde encontrarlo después.",
+      "**Abre esta guía en otra pantalla,** en una tableta o impresa. En Zoom, comparte solo la ventana del campus, nunca la pantalla completa.",
+      "**Proyecta solo dos o tres diapositivas clave** de la clase para recordar la idea central. El resto del tiempo proyecta las herramientas de práctica: la ruleta de preguntas, el gimnasio, el cronómetro y el Modo escenario."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Estructura de cada sesión",
+   "blocks": [
+    {
+     "type": "ul",
+     "items": [
+      "**Zoom, 60 minutos:** 5 de bienvenida y propósito · 10 de dudas e idea clave · 35 de práctica · 10 de retroalimentación, cierre y tarea.",
+      "**Presencial, 75 minutos:** 5 de bienvenida · 10 de dudas e idea clave · 45 de práctica · 15 de retroalimentación, cierre y tarea. Los 10 minutos extra de práctica sirven para que cada persona pase una vez más.",
+      "**Clases 1, 6 y 12:** son en vivo también para quienes estudian en modalidad autodidacta. Prevé grupos más grandes y reparte el tiempo para que todas las personas presenten.",
+      "Si el grupo es grande, divide la práctica en salas de tres: quien habla, quien responde o hace de público, y quien observa con la rúbrica. Rota los papeles."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Antes de cada sesión",
+   "blocks": [
+    {
+     "type": "ul",
+     "items": [
+      "Revisa las entregas de la clase anterior en **Grabaciones y evaluación** y anota una fortaleza y una prioridad por persona.",
+      "Elige dos o tres entregas que sirvan de ejemplo (con permiso de quien las hizo) o prepara un ejemplo propio.",
+      "Abre en el campus la clase del día, la herramienta de práctica que usarás y el cronómetro.",
+      "Prueba audio, cámara, luz y la ventana que vas a compartir.",
+      "Ten a la mano esta guía con el minuto a minuto de la sesión."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Cómo dar retroalimentación",
+   "blocks": [
+    {
+     "type": "ul",
+     "items": [
+      "**Una fortaleza y una prioridad.** Más de una prioridad a la vez dispersa la práctica.",
+      "**Describe lo que viste u oíste,** con un ejemplo concreto: «en el segundo 20 dijiste \"este\" tres veces», en lugar de «tienes muchas muletillas».",
+      "**Termina con un ejercicio para la semana,** no con una opinión.",
+      "**Pregunta primero:** «¿Qué notaste tú?». La autoevaluación aprende más que la corrección.",
+      "**Cuida el clima:** nadie se ríe de una toma ni la comenta fuera del grupo. Una práctica valiente se agradece antes de corregirla.",
+      "**No grabes ni compartas** las presentaciones del grupo sin permiso expreso."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "La rúbrica común",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Cada entrega se califica en el campus del 1 al 5 con cinco criterios comunes a todos los cursos:"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "**Claridad de idea:** el mensaje central se entiende en una frase.",
+      "**Estructura:** apertura, desarrollo y cierre reconocibles.",
+      "**Escucha y pertinencia:** responde a lo que se pregunta y a su audiencia.",
+      "**Voz y pausas:** volumen, ritmo y silencios al servicio del mensaje.",
+      "**Presencia y autenticidad:** mirada, cuerpo y tono coherentes con lo que dice."
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Referencia para calificar: **1** el criterio no aparece · **2** aparece por momentos · **3** se cumple con fallas visibles · **4** se cumple bien con un detalle por pulir · **5** se cumple con naturalidad y sería un buen ejemplo para el grupo."
+    }
+   ]
+  },
+  {
+   "title": "Herramientas del campus para usar en vivo",
+   "blocks": [
+    {
+     "type": "ul",
+     "items": [
+      "**Anexo A · Ruleta:** preguntas al azar por nivel, una a la vez, con cronómetro.",
+      "**Anexo B · Gimnasio de agilidad:** retos con material al azar, cronómetro y botón **Ver respuesta** en los juegos que lo tienen.",
+      "**Modo escenario:** murmullo, aplausos e interrupciones para practicar con distracciones. Pide audífonos si es por Zoom.",
+      "**Anexo G · Planificador:** útil en las clases 6 y 12 para preparar presentaciones con tiempos.",
+      "**Coach Interactivo:** reporte inmediato de muletillas, pausas y ritmo. Úsalo para comparar dos tomas de la misma persona."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Diploma",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Recuérdalo en las clases 1, 6 y 12. El diploma requiere cuatro cosas:"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "La ficha personal y el punto de partida completos antes de la clase 2.",
+      "Las 12 prácticas orales entregadas en el campus.",
+      "La asistencia de su modalidad: en autodidacta, las clases 1, 6 y 12; en mentoría, al menos 10 de las 12.",
+      "Un promedio mínimo de 3.5 de 5 en la rúbrica del proyecto final, sin ningún criterio por debajo de 3."
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Con al menos 9 prácticas y el proyecto final presentado se entrega la constancia de participación; la persona puede volver a presentar su proyecto final una vez, dentro de los 30 días siguientes, para obtener el diploma."
+    }
+   ]
+  }
+ ],
+ "sessions": [
+  {
+   "number": 1,
+   "title": "Clase 01 · Punto de partida: tu voz en el trabajo",
+   "liveForAll": true,
+   "goals": [
+    "Explicar qué distingue una comunicación ejecutiva de una explicación cualquiera: propósito, conclusión y decisión.",
+    "Identificar cómo te perciben hoy en dos dimensiones, calidez y competencia, y cuál necesitas reforzar.",
+    "Grabar un diagnóstico de dos minutos sobre un proyecto real y calificarlo con la rúbrica del curso."
+   ],
+   "guide": [],
+   "studentPlan": [
+    {
+     "type": "p",
+     "text": "Esta sesión es **en vivo para las dos modalidades** (autodidacta y mentoría), por Zoom (60 min) o presencial (75 min)."
+    },
+    {
+     "type": "p",
+     "text": "**Qué preparar:** tu grabación de dos minutos, tu autoevaluación con la rúbrica y tu frase “Necesito que ___ decida ___”."
+    },
+    {
+     "type": "p",
+     "text": "**Cómo se trabaja:**"
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Metodología:** Fernando Zea o un instructor del método presenta el recorrido del curso y cómo se aplica Pensar, Cuestionar y Comunicar al trabajo."
+     ]
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Diagnósticos en vivo:** cada participante presenta su mensaje de dos minutos como si estuviera en una junta real. El grupo identifica en qué segundo quedó clara la decisión y cuál fue el siguiente paso."
+     ]
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Retroalimentación:** el instructor señala una fortaleza y una mejora prioritaria por persona, con base en la rúbrica."
+     ]
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Compromiso:** cada quien define el proyecto real que trabajará durante el curso y la presentación o reunión importante que tiene en los próximos tres meses."
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "question": "Tienes cinco minutos en la junta para pedir más presupuesto. ¿Cómo te conviene empezar?",
+     "answer": "Con la cantidad que necesitas, para qué y qué pasa si se aprueba.",
+     "why": "Quien decide necesita saber primero qué se le pide y por qué. El contexto llega después, si lo piden."
+    },
+    {
+     "question": "Un colega muy preparado expone con datos impecables, pero el equipo lo describe como “frío” y nadie se compromete con sus propuestas. ¿Qué dimensión le conviene reforzar?",
+     "answer": "Calidez: mostrar que entiende y le importan las preocupaciones del equipo.",
+     "why": "Percibimos a las personas por calidez y competencia. Con mucha competencia y poca calidez se gana respeto, pero no compromiso."
+    },
+    {
+     "question": "Terminas una presentación de avance con “eso es todo, gracias”. ¿Qué le faltó?",
+     "answer": "Una decisión o acción concreta: qué se aprueba, quién lo hace y para cuándo.",
+     "why": "En el trabajo, una presentación sin siguiente paso deja el tema en el aire. Cierra con una decisión, un responsable y una fecha."
+    }
+   ],
+   "assignment": {
+    "prompt": "Diagnóstico: presenta tu proyecto real a la persona que decide, con la decisión que buscas, la razón principal, un dato y el siguiente paso.",
+    "duration": "de 1 min 40 s a 2 min 10 s.",
+    "focus": "en qué segundo queda clara la decisión que pides y si terminas con un siguiente paso concreto."
+   }
+  },
+  {
+   "number": 2,
+   "title": "Clase 02 · La conclusión primero",
+   "liveForAll": false,
+   "goals": [
+    "Formular la idea principal de cualquier mensaje de trabajo en una sola frase que pueda decirse en 15 segundos.",
+    "Ordenar un mensaje en forma de pirámide: conclusión, tres razones agrupadas y el detalle disponible.",
+    "Responder una pregunta difícil de tu jefa o jefe en 30 segundos sin rodeos."
+   ],
+   "guide": [],
+   "studentPlan": [
+    {
+     "type": "p",
+     "text": "**Mentoría (Zoom 60 min o presencial 75 min).** Aula invertida: llegas con tu pirámide escrita y la sesión es para ponerla a prueba."
+    },
+    {
+     "type": "p",
+     "text": "**Qué preparar:** tu pirámide completa, tu introducción de tres frases y tu grabación de 90 segundos."
+    },
+    {
+     "type": "p",
+     "text": "**Cómo se trabaja:**"
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Prueba de los 15 segundos:** cada persona dice su idea principal y su petición; el grupo repite lo que entendió. Si no coincide, se reescribe en el momento."
+     ]
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Pasillo en vivo:** el instructor hace preguntas inesperadas sobre cada proyecto y cada quien responde en 30 segundos con la conclusión primero."
+     ]
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Reorganización:** en parejas, cada quien ordena el mensaje de otra persona en pirámide y lo compara con el original."
+     ]
+    },
+    {
+     "type": "p",
+     "text": "**Autodidacta:** haz el mismo ejercicio por tu cuenta. Escribe cinco preguntas difíciles sobre tu proyecto, respóndelas en voz alta con el cronómetro en 30 segundos y autoevalúate con el criterio “Conclusión primero” de la rúbrica."
+    }
+   ],
+   "quiz": [
+    {
+     "question": "Tu idea principal es “Quiero hablar del nuevo sistema de nómina”. ¿Qué problema tiene?",
+     "answer": "Es un tema, no una afirmación: no dice qué piensas ni qué necesitas.",
+     "why": "Una idea principal afirma algo: “Recomiendo posponer el nuevo sistema de nómina un mes para capacitar a las sucursales”. Un tema solo anuncia de qué vas a hablar."
+    },
+    {
+     "question": "Tienes nueve razones para justificar un cambio. ¿Qué te conviene hacer?",
+     "answer": "Agruparlas en tres categorías y presentar las categorías con su mejor evidencia.",
+     "why": "La memoria de trabajo de quien escucha es limitada. Tres grupos con su mejor evidencia se recuerdan y se evalúan mejor que nueve puntos sueltos."
+    },
+    {
+     "question": "Tu director te pregunta en el elevador si el proyecto va a estar a tiempo. ¿Cuál es la mejor respuesta?",
+     "answer": "“Va a tener una semana de retraso por el proveedor; ya tengo un plan para recuperar tres días y te lo mando hoy”.",
+     "why": "Conclusión primero, honesta y con un siguiente paso. La primera hace esperar; la tercera oculta un riesgo que después dañará tu credibilidad."
+    }
+   ],
+   "assignment": {
+    "prompt": "Tu mensaje en pirámide: introducción breve, idea principal, tres razones agrupadas y tu petición.",
+    "duration": "de 1 min 10 s a 1 min 40 s.",
+    "focus": "que la idea principal aparezca en los primeros 20 segundos y que las razones estén agrupadas."
+   }
+  },
+  {
+   "number": 3,
+   "title": "Clase 03 · Habla para quien decide",
+   "liveForAll": false,
+   "goals": [
+    "Hacer un mapa de audiencia: quién decide, quién influye, quién ejecuta y qué le preocupa a cada quien.",
+    "Detectar la “maldición del conocimiento” en tu propio mensaje y traducir tu lenguaje técnico.",
+    "Adaptar el mismo mensaje a dos audiencias distintas sin cambiar la conclusión."
+   ],
+   "guide": [],
+   "studentPlan": [
+    {
+     "type": "p",
+     "text": "**Mentoría (Zoom 60 min o presencial 75 min).** Aula invertida: llegas con tu mapa de audiencia y tus dos versiones."
+    },
+    {
+     "type": "p",
+     "text": "**Qué preparar:** tu mapa de audiencia, la lista de tecnicismos que traduciste y tu grabación de 90 segundos."
+    },
+    {
+     "type": "p",
+     "text": "**Cómo se trabaja:**"
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Juego de papeles:** cada participante presenta su propuesta; el grupo actúa como quien decide, quien influye y quien ejecuta, y cada papel hace la pregunta que más le preocupa."
+     ]
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Detector de tecnicismos:** el grupo levanta la mano cada vez que escucha una palabra que no entendería alguien de otra área."
+     ]
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Ajuste:** cada quien reescribe su primer minuto con lo aprendido y lo presenta de nuevo."
+     ]
+    },
+    {
+     "type": "p",
+     "text": "**Autodidacta:** haz el mismo ejercicio por tu cuenta. Graba tu mensaje dos veces, una para quien decide y otra para quien ejecuta, y compáralas. Autoevalúate con el criterio “Adaptación a quien decide” de la rúbrica."
+    }
+   ],
+   "quiz": [
+    {
+     "question": "Tu propuesta convenció al director, pero el equipo operativo la recibe con resistencia y la implementación se atrasa. ¿Qué faltó probablemente?",
+     "answer": "Tomar en cuenta las preocupaciones de quien ejecuta: esfuerzo, viabilidad y participación.",
+     "why": "Quien ejecuta tiene preocupaciones distintas a las de quien decide. Ignorarlas convierte una aprobación en un proyecto estancado."
+    },
+    {
+     "question": "Explicas tu proyecto y usas cinco siglas de tu área. Nadie pregunta nada. ¿Qué es lo más probable?",
+     "answer": "Que varias personas se perdieron y no quisieron interrumpir.",
+     "why": "La maldición del conocimiento hace que lo obvio para ti parezca obvio para todos. El silencio no confirma que te entendieron."
+    },
+    {
+     "question": "Debes presentar el mismo proyecto a finanzas y al equipo que lo hará. ¿Qué cambia entre una versión y otra?",
+     "answer": "El énfasis, el nivel de detalle y las objeciones que anticipas; la conclusión es la misma.",
+     "why": "Cambiar la conclusión según la audiencia daña tu credibilidad. Lo que adaptas es qué destacas y qué preguntas respondes."
+    }
+   ],
+   "assignment": {
+    "prompt": "Tu propuesta para la persona que decide: conclusión, lo que gana, la objeción que anticipas con su respuesta y tu petición.",
+    "duration": "de 1 min 10 s a 1 min 40 s.",
+    "focus": "que hables de lo que le importa a quien decide y que respondas una objeción antes de que la hagan."
+   }
+  },
+  {
+   "number": 4,
+   "title": "Clase 04 · Datos que se entienden",
+   "liveForAll": false,
+   "goals": [
+    "Traducir una cifra a una comparación concreta que tu audiencia pueda imaginar.",
+    "Elegir el tipo de gráfica adecuado para lo que quieres mostrar y quitarle todo lo que distrae.",
+    "Presentar un dato con su fuente, su significado y la decisión que implica, en menos de 30 segundos."
+   ],
+   "guide": [],
+   "studentPlan": [
+    {
+     "type": "p",
+     "text": "**Mentoría (Zoom 60 min o presencial 75 min).** Aula invertida: llegas con tus datos traducidos y tu gráfica rediseñada."
+    },
+    {
+     "type": "p",
+     "text": "**Qué preparar:** tus tres datos con la regla de tres pasos, tu gráfica antes y después, y tu grabación de 90 segundos."
+    },
+    {
+     "type": "p",
+     "text": "**Cómo se trabaja:**"
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Galería de gráficas:** cada persona muestra su gráfica antes y después. El grupo dice en cinco segundos qué conclusión ve."
+     ]
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Traductor en vivo:** el instructor da cifras reales de noticias o reportes públicos y cada participante las traduce en voz alta."
+     ]
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Presentación de datos:** cada persona presenta su dato más importante en 30 segundos y recibe retroalimentación sobre claridad y honestidad."
+     ]
+    },
+    {
+     "type": "p",
+     "text": "**Autodidacta:** haz el mismo ejercicio por tu cuenta. Muestra tu gráfica a alguien durante cinco segundos y pregúntale qué conclusión vio. Autoevalúate con el criterio “Evidencia clara” de la rúbrica."
+    }
+   ],
+   "quiz": [
+    {
+     "question": "Quieres mostrar cómo cambiaron las ventas mes a mes durante el año. ¿Qué gráfica conviene?",
+     "answer": "Una gráfica de líneas con los doce meses.",
+     "why": "Para mostrar una tendencia en el tiempo, la línea es la forma más clara. Un pastel con doce partes no permite comparar."
+    },
+    {
+     "question": "Tu dato es “la rotación de personal fue de 22 % anual”. ¿Cuál es la mejor traducción para dirección?",
+     "answer": "“Cada año se va más de una de cada cinco personas que contratamos; es como reemplazar a todo el equipo de ventas cada año”, si el tamaño del equipo lo confirma.",
+     "why": "La proporción y la comparación con algo conocido hacen imaginable el dato. Solo usa la comparación si es exacta."
+    },
+    {
+     "question": "Una diferencia entre dos sucursales es pequeña, pero quieres que se vea grande. ¿Qué haces?",
+     "answer": "Muestras la diferencia real y explicas por qué, aunque sea pequeña, importa.",
+     "why": "Exagerar visualmente una diferencia puede funcionar un día y destruir tu credibilidad cuando alguien lo note. Explica por qué la diferencia importa."
+    }
+   ],
+   "assignment": {
+    "prompt": "Tus tres datos más importantes, cada uno con su fuente, lo que significa en palabras de tu audiencia y lo que implica para tu propuesta.",
+    "duration": "de 1 min 10 s a 1 min 40 s.",
+    "focus": "que cada dato tenga fuente y una traducción que la audiencia pueda imaginar."
+   }
+  },
+  {
+   "number": 5,
+   "title": "Clase 05 · Diapositivas que ayudan",
+   "liveForAll": false,
+   "goals": [
+    "Diseñar diapositivas con una afirmación como título y una evidencia visual que la sostiene.",
+    "Aplicar cuatro principios del aprendizaje multimedia: coherencia, señalización, redundancia y segmentación.",
+    "Preparar un documento de respaldo para el detalle, separado de lo que proyectas."
+   ],
+   "guide": [],
+   "studentPlan": [
+    {
+     "type": "p",
+     "text": "**Mentoría (Zoom 60 min o presencial 75 min).** Aula invertida: llegas con tus diapositivas rediseñadas."
+    },
+    {
+     "type": "p",
+     "text": "**Qué preparar:** tus títulos como afirmaciones, tres a cinco diapositivas terminadas, la lista de tu documento de respaldo y tu grabación."
+    },
+    {
+     "type": "p",
+     "text": "**Cómo se trabaja:**"
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Prueba de los títulos:** cada persona lee solo sus títulos en orden. El grupo dice si se entiende el mensaje completo."
+     ]
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Clínica de diapositivas:** el grupo revisa una diapositiva de cada participante con los cuatro principios y propone un cambio concreto."
+     ]
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Presenta sin leer:** cada quien presenta dos minutos con sus diapositivas; el instructor señala cuándo la pantalla compite con la persona."
+     ]
+    },
+    {
+     "type": "p",
+     "text": "**Autodidacta:** haz el mismo ejercicio por tu cuenta. Muestra tus títulos a alguien sin explicarle nada y pídele que te diga cuál es tu propuesta. Autoevalúate con el criterio “Estructura y tiempo” de la rúbrica."
+    }
+   ],
+   "quiz": [
+    {
+     "question": "Tu diapositiva dice “Resultados del trimestre” y tiene ocho viñetas. ¿Cuál es el mejor cambio?",
+     "answer": "Escribir como título la conclusión principal, mostrar una evidencia visual y llevar el resto a un documento de respaldo.",
+     "why": "Un título que afirma la conclusión y una sola evidencia visual se entienden mejor. El detalle no se pierde: va al documento de respaldo."
+    },
+    {
+     "question": "Mientras presentas, la pantalla muestra exactamente el texto que estás diciendo. ¿Qué principio no estás respetando?",
+     "answer": "Redundancia: la audiencia lee y escucha lo mismo, y ambas cosas compiten.",
+     "why": "Cuando el texto en pantalla duplica la narración, la audiencia procesa peor. Deja en pantalla la evidencia y di tú la explicación."
+    },
+    {
+     "question": "Te piden que tu presentación “también sirva como documento” para quien no asistió. ¿Qué haces?",
+     "answer": "Preparar diapositivas para presentar y un documento breve de respaldo para consultar.",
+     "why": "Una sola pieza no puede ser buena presentación y buen documento al mismo tiempo. Separarlas mejora las dos."
+    }
+   ],
+   "assignment": {
+    "prompt": "Tu propuesta en dos minutos con tres a cinco diapositivas de afirmación y evidencia, sin leerlas.",
+    "duration": "de 1 min 40 s a 2 min 10 s.",
+    "focus": "que expliques cada evidencia con tus palabras y no leas la pantalla."
+   }
+  },
+  {
+   "number": 6,
+   "title": "Clase 06 · Reto intermedio: presenta resultados ante un comité",
+   "liveForAll": true,
+   "goals": [
+    "Integrar en una sola presentación lo aprendido: conclusión primero, audiencia, datos traducidos y apoyos visuales.",
+    "Presentar resultados en cuatro minutos y responder dos preguntas del comité con la conclusión primero.",
+    "Evaluar tu presentación con la rúbrica completa y compararla con tu diagnóstico de la clase 1."
+   ],
+   "guide": [],
+   "studentPlan": [
+    {
+     "type": "p",
+     "text": "Esta sesión es **en vivo para las dos modalidades** (autodidacta y mentoría), por Zoom (60 min) o presencial (75 min)."
+    },
+    {
+     "type": "p",
+     "text": "**Qué preparar:** tu presentación de cuatro minutos lista para presentar, tus diapositivas si las usas y tus cinco preguntas incómodas con respuesta."
+    },
+    {
+     "type": "p",
+     "text": "**Cómo se trabaja:**"
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Comité en vivo:** cada participante presenta sus resultados en cuatro minutos. El instructor y el grupo actúan como comité y hacen dos preguntas."
+     ]
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Evaluación con la rúbrica:** el instructor evalúa cada presentación con los siete criterios y señala la mayor mejora respecto al diagnóstico."
+     ]
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Plan de la segunda mitad:** cada persona elige los dos criterios en los que se concentrará en las clases 7 a 12."
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "question": "En tu presentación, un miembro del comité pregunta algo cuya respuesta no conoces. ¿Qué haces?",
+     "answer": "Dices que no lo tienes en este momento, explicas qué sí sabes y te comprometes a enviarlo en una fecha concreta.",
+     "why": "Evadir una pregunta puede pasar desapercibido a veces, pero un comité atento lo nota y evalúa peor a quien lo hace. La honestidad con un compromiso concreto protege tu credibilidad."
+    },
+    {
+     "question": "Tu proyecto tiene un riesgo importante que el comité todavía no conoce. ¿Cuándo conviene mencionarlo?",
+     "answer": "Dentro de tu presentación, con el plan para manejarlo.",
+     "why": "Nombrar el riesgo tú mismo, con un plan, muestra competencia y honestidad. Si el comité lo descubre después, pierde confianza en todo lo demás."
+    },
+    {
+     "question": "Tienes tres días para preparar tu presentación ante el consejo. ¿Qué forma de ensayo da mejores resultados?",
+     "answer": "Ensayarla en voz alta, cronometrada, grabarte y corregir un aspecto en cada ensayo.",
+     "why": "La práctica deliberada (en voz alta, con retroalimentación y un objetivo de mejora por ensayo) produce más avance que repasar en la mente o memorizar un texto."
+    }
+   ],
+   "assignment": {
+    "prompt": "Reto intermedio: presenta los resultados de tu proyecto ante un comité, con conclusión y petición, contexto breve, tres hallazgos con dato, el riesgo y tu cierre con decisión.",
+    "duration": "de 2 min 30 s a 3 min.",
+    "focus": "la integración de todo lo aprendido: conclusión al inicio, datos traducidos, riesgo nombrado y petición concreta al final."
+   }
+  },
+  {
+   "number": 7,
+   "title": "Clase 07 · Presentar en línea y en formato híbrido",
+   "liveForAll": false,
+   "goals": [
+    "Preparar tu espacio para una videollamada: cámara, luz, audio y encuadre, en menos de diez minutos.",
+    "Mantener la atención en línea con una interacción planeada cada pocos minutos.",
+    "Conducir una presentación híbrida en la que las personas conectadas participen igual que las de la sala."
+   ],
+   "guide": [],
+   "studentPlan": [
+    {
+     "type": "p",
+     "text": "**Mentoría (Zoom 60 min o presencial 75 min).** Esta sesión se trabaja preferentemente en línea, aunque tu modalidad sea presencial."
+    },
+    {
+     "type": "p",
+     "text": "**Qué preparar:** tu espacio técnico listo, tu presentación con interacciones marcadas y tu grabación de 90 segundos."
+    },
+    {
+     "type": "p",
+     "text": "**Cómo se trabaja:**"
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Revisión de espacios:** cada participante muestra su encuadre, luz y audio; el grupo sugiere un ajuste."
+     ]
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Presenta con interacción:** cada persona presenta tres minutos e incluye al menos una interacción con el grupo."
+     ]
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Simulación híbrida:** parte del grupo actúa como sala y parte como conectados; quien presenta aplica las tres reglas híbridas."
+     ]
+    },
+    {
+     "type": "p",
+     "text": "**Autodidacta:** haz el mismo ejercicio por tu cuenta. Graba una videollamada de cinco minutos contigo mismo con tu presentación compartida y revisa si miraste a la cámara en los momentos importantes. Autoevalúate con el criterio “Presencia” de la rúbrica."
+    }
+   ],
+   "quiz": [
+    {
+     "question": "Tienes una presentación importante en línea y solo puedes mejorar una cosa de tu equipo técnico. ¿Cuál conviene priorizar?",
+     "answer": "El audio: audífonos con micrófono o un micrófono externo.",
+     "why": "La calidad del audio influye en cómo se evalúa a quien habla. Un buen audio con imagen regular funciona mejor que lo contrario."
+    },
+    {
+     "question": "En una reunión híbrida, alguien de la sala hace una pregunta. ¿Qué te conviene hacer antes de responder?",
+     "answer": "Repetir la pregunta para que la escuchen las personas conectadas.",
+     "why": "Quien está conectado suele no escuchar bien a la sala. Repetir la pregunta lo incluye en la conversación."
+    },
+    {
+     "question": "Llevas quince minutos presentando en línea y nadie ha hablado. ¿Qué haces?",
+     "answer": "Hacer una pregunta directa a una persona por su nombre o pedir una respuesta breve en el chat.",
+     "why": "En línea la atención se pierde más rápido. Invitar a participar de forma concreta reactiva al grupo."
+    }
+   ],
+   "assignment": {
+    "prompt": "Tu apertura en línea: espacio preparado, mirada a la cámara, conclusión de tu propuesta y una interacción con tu equipo.",
+    "duration": "de 1 min 10 s a 1 min 40 s.",
+    "focus": "que mires a la cámara en los momentos importantes y que la interacción sea concreta."
+   }
+  },
+  {
+   "number": 8,
+   "title": "Clase 08 · Reuniones que sirven",
+   "liveForAll": false,
+   "goals": [
+    "Decidir si un tema necesita reunión o puede resolverse por otro medio.",
+    "Preparar una agenda en forma de preguntas, con tiempos, responsables y el resultado esperado.",
+    "Conducir una reunión que termina con acuerdos escritos: qué se decidió, quién lo hace y para cuándo."
+   ],
+   "guide": [],
+   "studentPlan": [
+    {
+     "type": "p",
+     "text": "**Mentoría (Zoom 60 min o presencial 75 min).** La sesión es una reunión real conducida por los participantes."
+    },
+    {
+     "type": "p",
+     "text": "**Qué preparar:** tu agenda en preguntas, tu apertura escrita, tu formato de acuerdos y tu grabación de 90 segundos."
+    },
+    {
+     "type": "p",
+     "text": "**Cómo se trabaja:**"
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Reuniones relámpago:** por turnos, cada participante conduce una reunión de diez minutos sobre una pregunta real, con el grupo como equipo."
+     ]
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Observadores:** dos personas observan cada reunión: una registra quién habla y cuánto; la otra, si se cumplieron propósito, tiempo y acuerdos."
+     ]
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Retroalimentación:** el instructor y los observadores señalan una fortaleza y una mejora para quien condujo."
+     ]
+    },
+    {
+     "type": "p",
+     "text": "**Autodidacta:** haz el mismo ejercicio por tu cuenta. Aplica tu agenda en preguntas en una reunión real de tu trabajo esta semana y registra al final cuántos acuerdos con responsable y fecha lograste. Autoevalúate con el criterio “Petición concreta” de la rúbrica."
+    }
+   ],
+   "quiz": [
+    {
+     "question": "Tu reunión semanal consiste en que cada persona lee su avance. ¿Qué cambio tiene más impacto?",
+     "answer": "Pedir los avances por escrito antes y usar la reunión para decidir lo que necesita conversación.",
+     "why": "Leer información que podría enviarse por escrito consume la reunión. El tiempo juntos se aprovecha para decidir y resolver."
+    },
+    {
+     "question": "En una reunión, el director da su opinión primero y después nadie lo contradice. ¿Qué te conviene hacer la próxima vez?",
+     "answer": "Recoger opiniones en ronda empezando por quien tiene menos jerarquía, o pedir que todos escriban su postura antes de discutir.",
+     "why": "Cuando la persona de más jerarquía habla primero, los demás tienden a alinearse. Invertir el orden o pedir opiniones por escrito protege la diversidad de ideas."
+    },
+    {
+     "question": "La reunión terminó con una buena conversación, pero una semana después nadie hizo nada. ¿Qué faltó?",
+     "answer": "Cerrar con acuerdos explícitos: qué se decidió, quién lo hace y para cuándo, enviados por escrito.",
+     "why": "Sin responsables ni fechas, las buenas conversaciones no se convierten en acciones."
+    }
+   ],
+   "assignment": {
+    "prompt": "La apertura de tu reunión (propósito, resultado esperado y agenda en preguntas) y su cierre con tres acuerdos con responsable y fecha.",
+    "duration": "de 1 min 10 s a 1 min 40 s.",
+    "focus": "que el propósito y el resultado esperado queden claros desde el inicio y que cada acuerdo tenga responsable y fecha."
+   }
+  },
+  {
+   "number": 9,
+   "title": "Clase 09 · Tu idea en 60 segundos: el pitch",
+   "liveForAll": false,
+   "goals": [
+    "Presentar una idea o un proyecto en 60 segundos con una estructura de cinco piezas: problema, propuesta, prueba, beneficio y petición.",
+    "Ampliar ese mismo pitch a cinco minutos sin perder la claridad.",
+    "Adaptar tu pitch a tres situaciones: un pasillo, una junta y una convocatoria formal."
+   ],
+   "guide": [],
+   "studentPlan": [
+    {
+     "type": "p",
+     "text": "**Mentoría (Zoom 60 min o presencial 75 min).** Aula invertida: llegas con tu pitch de 60 segundos ensayado y la estructura de tu versión de cinco minutos."
+    },
+    {
+     "type": "p",
+     "text": "**Qué preparar:** tus cinco piezas escritas, tu grabación de 60 segundos y las notas de tu versión larga."
+    },
+    {
+     "type": "p",
+     "text": "**Cómo se trabaja:**"
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Elevador:** cada participante presenta su pitch de 60 segundos; el grupo dice qué petición escuchó y si la aceptaría."
+     ]
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Versión larga:** tres participantes presentan su versión de cinco minutos; el grupo actúa como comité de una convocatoria interna."
+     ]
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Mejora en vivo:** cada persona reescribe una pieza de su pitch con la retroalimentación y lo presenta de nuevo."
+     ]
+    },
+    {
+     "type": "p",
+     "text": "**Autodidacta:** haz el mismo ejercicio por tu cuenta. Presenta tu pitch a una persona real de tu trabajo esta semana y anota qué respondió a tu petición. Autoevalúate con el criterio “Petición concreta” de la rúbrica."
+    }
+   ],
+   "quiz": [
+    {
+     "question": "Tienes 60 segundos con el director general en un evento. ¿Qué petición te conviene hacer?",
+     "answer": "Una reunión breve para mostrarle los datos.",
+     "why": "En un pitch breve, la petición pequeña y concreta tiene más probabilidades de aceptarse y abre la puerta a la decisión mayor."
+    },
+    {
+     "question": "Tu pitch dice: “Mi propuesta va a revolucionar por completo la forma en que trabajamos”. ¿Qué riesgo tiene?",
+     "answer": "Una promesa exagerada despierta desconfianza; es mejor un beneficio concreto y verificable.",
+     "why": "Las afirmaciones grandilocuentes restan credibilidad. Un beneficio concreto, como horas ahorradas o devoluciones evitadas, convence más."
+    },
+    {
+     "question": "Te piden presentar tu idea en cinco minutos y solo tienes el pitch de 60 segundos. ¿Qué haces?",
+     "answer": "Mantener las cinco piezas y profundizar cada una: historia del problema, cómo funciona, evidencia y objeción, beneficios con números, y petición con costos y fechas.",
+     "why": "El pitch largo es el mismo pitch con más profundidad en cada pieza, no uno distinto."
+    }
+   ],
+   "assignment": {
+    "prompt": "Tu pitch de 60 segundos: problema, propuesta, prueba, beneficio y una petición pequeña y concreta.",
+    "duration": "de 50 a 70 segundos.",
+    "focus": "que las cinco piezas se escuchen con claridad y que la petición sea concreta."
+   }
+  },
+  {
+   "number": 10,
+   "title": "Clase 10 · Preguntas difíciles y objeciones",
+   "liveForAll": false,
+   "goals": [
+    "Responder preguntas difíciles con un método de cuatro pasos: escuchar, confirmar, responder y verificar.",
+    "Manejar cuatro tipos de preguntas incómodas: la hostil, la que no sabes, la que no te toca y la que mezcla varias.",
+    "Preparar una matriz de objeciones para tu proyecto real y responderlas con calma bajo presión."
+   ],
+   "guide": [],
+   "studentPlan": [
+    {
+     "type": "p",
+     "text": "**Mentoría (Zoom 60 min o presencial 75 min).** La sesión es una ronda intensiva de preguntas."
+    },
+    {
+     "type": "p",
+     "text": "**Qué preparar:** tu matriz de objeciones, tu frase para “no lo sé” y tu grabación."
+    },
+    {
+     "type": "p",
+     "text": "**Cómo se trabaja:**"
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Silla caliente:** cada participante presenta su propuesta en dos minutos y recibe tres minutos de preguntas difíciles del grupo y del instructor."
+     ]
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Pausa y repetición:** el instructor detiene en los momentos clave y la persona vuelve a responder aplicando los cuatro pasos."
+     ]
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Retroalimentación:** el grupo señala la mejor respuesta de cada participante y una pregunta que le costó."
+     ]
+    },
+    {
+     "type": "p",
+     "text": "**Autodidacta:** haz el mismo ejercicio por tu cuenta. Pide a alguien de confianza que te haga diez preguntas difíciles sobre tu proyecto y grábate respondiendo. Autoevalúate con el criterio “Manejo de preguntas” de la rúbrica."
+    }
+   ],
+   "quiz": [
+    {
+     "question": "Al terminar tu presentación, alguien te pregunta por un dato que no tienes. ¿Qué haces?",
+     "answer": "Dices que no lo tienes, explicas lo que sí sabes y te comprometes a enviarlo en una fecha concreta.",
+     "why": "Inventar o evadir puede descubrirse y daña tu credibilidad. Reconocer el límite con un compromiso concreto la protege."
+    },
+    {
+     "question": "Un directivo te hace una pregunta en tono agresivo frente a todos. ¿Qué te conviene primero?",
+     "answer": "Confirmar la pregunta, reconocer la preocupación legítima y responder al contenido con calma.",
+     "why": "Responder al contenido y no al tono, reconociendo lo legítimo, muestra calidez y competencia y baja la tensión."
+    },
+    {
+     "question": "Te hacen una pregunta larga que mezcla el costo, los tiempos y quién será responsable. ¿Cómo empiezas?",
+     "answer": "Separas la pregunta: “Escucho tres preguntas; empiezo por el costo”.",
+     "why": "Separar una pregunta múltiple te da orden, muestra que escuchaste y evita que olvides una parte."
+    }
+   ],
+   "assignment": {
+    "prompt": "Dos preguntas difíciles de tu matriz de objeciones, una de ellas hostil, respondidas con los cuatro pasos: escuchar, confirmar, responder y verificar.",
+    "duration": "de 1 min 20 s a 2 min.",
+    "focus": "que confirmes cada pregunta antes de responder y que mantengas la calma en el tono."
+   }
+  },
+  {
+   "number": 11,
+   "title": "Clase 11 · Comunicar cambios y malas noticias",
+   "liveForAll": false,
+   "goals": [
+    "Comunicar una mala noticia a tu equipo o a tu jefe con una estructura de seis pasos, sin rodeos y con respeto.",
+    "Anunciar un cambio explicando el porqué, lo que cambia, lo que no cambia y lo que sigue.",
+    "Dar retroalimentación que mejora el desempeño, centrada en conductas y no en la persona."
+   ],
+   "guide": [],
+   "studentPlan": [
+    {
+     "type": "p",
+     "text": "**Mentoría (Zoom 60 min o presencial 75 min).** La sesión es de práctica en parejas con situaciones reales."
+    },
+    {
+     "type": "p",
+     "text": "**Qué preparar:** tus seis pasos escritos, tus cuatro preguntas del cambio, tu retroalimentación de práctica y tu grabación."
+    },
+    {
+     "type": "p",
+     "text": "**Cómo se trabaja:**"
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Parejas:** cada participante comunica su mala noticia a su pareja, que responde como lo haría la persona real. Después cambian de papel."
+     ]
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Observación:** una tercera persona observa si se cumplieron los seis pasos y si hubo rodeos."
+     ]
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Anuncio de cambio:** tres participantes anuncian un cambio al grupo y reciben preguntas como si fueran su equipo."
+     ]
+    },
+    {
+     "type": "p",
+     "text": "**Autodidacta:** haz el mismo ejercicio por tu cuenta. Escribe las tres reacciones más difíciles que podría tener la persona real y grábate respondiendo a cada una con el paso 5. Autoevalúate con el criterio “Presencia” de la rúbrica."
+    }
+   ],
+   "quiz": [
+    {
+     "question": "Debes avisar a un colaborador que no será promovido este año. ¿Cuál es el mejor inicio?",
+     "answer": "Preparar un momento privado, anunciar que la noticia no es buena y decirla en una o dos frases claras.",
+     "why": "Claridad con respeto, en un momento adecuado. Los rodeos largos aumentan la ansiedad y el correo quita la oportunidad de atender su reacción."
+    },
+    {
+     "question": "Anuncias un cambio de horario en una reunión y nadie hace preguntas. ¿Qué te conviene hacer después?",
+     "answer": "Repetir el mensaje por otro medio (correo y conversaciones uno a uno) y abrir un canal para dudas.",
+     "why": "El silencio no significa comprensión. Los cambios se comunican más de una vez y por más de un medio."
+    },
+    {
+     "question": "¿Cuál de estas frases es una retroalimentación útil?",
+     "answer": "“El reporte del lunes llegó el miércoles y el cliente tuvo que posponer su reunión. ¿Qué necesitas para entregarlo a tiempo la próxima semana?”",
+     "why": "Describe una situación y una conducta concretas, explica el impacto y acuerda un siguiente paso, sin juzgar a la persona."
+    }
+   ],
+   "assignment": {
+    "prompt": "Tu mala noticia o tu cambio, como si la persona o el equipo estuviera frente a ti: anuncio, noticia clara, porqué, reconocimiento de la emoción y lo que sigue.",
+    "duration": "de 1 min 10 s a 1 min 40 s.",
+    "focus": "que la noticia se diga con claridad y sin rodeos, y que reconozcas la emoción antes de hablar de soluciones."
+   }
+  },
+  {
+   "number": 12,
+   "title": "Clase 12 · Proyecto final: presentación ejecutiva y plan de liderazgo",
+   "liveForAll": true,
+   "goals": [
+    "Presentar tu proyecto real en una presentación ejecutiva de cinco minutos con ronda de preguntas, integrando todo el curso.",
+    "Comparar tu proyecto final con tu diagnóstico de la clase 1 usando la rúbrica y describir tu avance con evidencia.",
+    "Diseñar un plan de práctica de 90 días para tus presentaciones, reuniones y conversaciones de trabajo."
+   ],
+   "guide": [],
+   "studentPlan": [
+    {
+     "type": "p",
+     "text": "Esta sesión es **en vivo para las dos modalidades** (autodidacta y mentoría), por Zoom (60 min) o presencial (75 min)."
+    },
+    {
+     "type": "p",
+     "text": "**Qué preparar:** tu presentación final de cinco minutos, tus diapositivas si las usas, tu matriz de objeciones actualizada, tu comparación con el diagnóstico y tu plan de 90 días."
+    },
+    {
+     "type": "p",
+     "text": "**Cómo se trabaja:**"
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Presentaciones finales:** cada participante presenta cinco minutos ante el grupo y el instructor, que actúan como comité y hacen preguntas."
+     ]
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Evaluación final:** el instructor evalúa cada presentación con la rúbrica completa y la compara con el diagnóstico."
+     ]
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Plan de 90 días:** cada persona comparte su plan y su primera prueba real."
+     ]
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Cierre del curso:** reconocimiento de avances y entrega de información sobre el diploma y el Entrenamiento Continuo."
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "question": "Al comparar tu proyecto final con tu diagnóstico, ¿qué tipo de conclusión es más útil?",
+     "answer": "“Mi decisión aparece en el segundo 10 y en el diagnóstico aparecía en el minuto 1:20.”",
+     "why": "Un avance con evidencia concreta te permite saber qué funcionó y qué seguir practicando. Las impresiones generales no se pueden medir ni repetir."
+    },
+    {
+     "question": "¿Cuál de estos planes tiene más probabilidades de cumplirse?",
+     "answer": "“Si es el primer lunes del mes a las 8:00, entonces preparo mi presentación del mes con el Planificador y me grabo.”",
+     "why": "Las intenciones de implementación, con situación y acción concretas, se cumplen con más frecuencia que las intenciones generales."
+    },
+    {
+     "question": "En tu proyecto final, el comité pregunta algo que no esperabas y no sabes la respuesta exacta. ¿Qué haces?",
+     "answer": "Confirmas la pregunta, explicas lo que sí sabes y te comprometes a enviar el dato con una fecha.",
+     "why": "Los cuatro pasos y la honestidad con un compromiso concreto protegen tu credibilidad incluso ante lo inesperado."
+    }
+   ],
+   "assignment": {
+    "prompt": "Proyecto final: tu presentación ejecutiva en versión de tres minutos, con conclusión y petición, contexto breve, tres hallazgos con dato, riesgo y cierre con decisión, responsable y fecha.",
+    "duration": "de 2 min 30 s a 3 min.",
+    "focus": "la integración de todo el curso y la diferencia visible respecto a tu diagnóstico de la clase 1."
+   }
+  }
+ ]
+}

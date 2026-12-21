@@ -35,9 +35,7 @@ export type AcademyCourse = {
 export const HABLA_CON_IMPACTO = "habla-con-impacto";
 export const COMUNICACION_QUE_CONECTA = "comunicacion-que-conecta";
 export const EL_ARTE_DE_CONVENCER = "el-arte-de-convencer";
-/** En preparación: solo en la vista de administrador hasta que se publique en el catálogo. */
 export const COMUNICA_COMO_LIDER = "comunica-como-lider";
-/** En preparación: solo en la vista de administrador hasta que se publique en el catálogo. */
 export const COMUNICACION_QUE_VENDE = "comunicacion-que-vende";
 
 /** Las clases presenciales se imparten solo en Guadalajara. */
@@ -183,6 +181,72 @@ export const academyCourses = [
         title: "Influencia ética y lenguaje memorable",
         detail:
           "Usa los principios de la influencia sin manipular, responde objeciones y crea frases que se recuerdan.",
+      },
+    ],
+  },
+  {
+    slug: COMUNICA_COMO_LIDER,
+    kind: "course",
+    label: "Comunica como Líder",
+    title: "Comunica como Líder: curso de comunicación ejecutiva y presentaciones efectivas",
+    description:
+      "Curso de comunicación ejecutiva, presentaciones efectivas y liderazgo del Método Fernando Zea: presenta resultados, datos y propuestas, conduce reuniones, haz un pitch y responde preguntas difíciles. 12 clases: autodidacta con tres clases en vivo o mentoría en vivo por Zoom o presencial en Guadalajara.",
+    audience:
+      "Líderes, gerentes, directivos, emprendedores y profesionales que presentan ante comités, clientes, inversionistas o su equipo, en persona, en línea o en formato híbrido.",
+    goal: "Graba una presentación de tu trabajo como punto de partida y termina con una presentación ejecutiva de 5 minutos con ronda de preguntas y un plan de liderazgo de 90 días.",
+    topics: [
+      {
+        title: "La conclusión primero",
+        detail:
+          "Ordena tus presentaciones para quien decide: recomendación, razones y siguiente paso en los primeros minutos.",
+      },
+      {
+        title: "Datos y diapositivas que se entienden",
+        detail:
+          "Convierte cifras en mensajes claros y diseña diapositivas que acompañan a tu voz en lugar de competir con ella.",
+      },
+      {
+        title: "Reuniones, pitch y formato híbrido",
+        detail:
+          "Conduce reuniones que terminan en acuerdos, presenta tu idea en 60 segundos y conecta en pantalla.",
+      },
+      {
+        title: "Preguntas difíciles y malas noticias",
+        detail:
+          "Responde objeciones con calma y comunica cambios o malas noticias con claridad, respeto y un plan.",
+      },
+    ],
+  },
+  {
+    slug: COMUNICACION_QUE_VENDE,
+    kind: "course",
+    label: "Comunicación que Vende",
+    title: "Comunicación que Vende: curso de comunicación para ventas y técnicas de venta",
+    description:
+      "Curso de comunicación para ventas, técnicas de venta y oratoria comercial del Método Fernando Zea: escucha al cliente, presenta tu propuesta de valor, responde objeciones, cierra sin presión, llena tus eventos y vende desde el escenario con ética. 12 clases: autodidacta con tres clases en vivo o mentoría en vivo por Zoom o presencial en Guadalajara.",
+    audience:
+      "Profesionistas independientes, coaches, terapeutas, formadores, conferencistas, emprendedores, equipos comerciales y personas en venta directa que quieren vender lo que ofrecen sin presionar.",
+    goal: "Graba tu presentación de venta como diagnóstico y termina con una presentación de 5 minutos con ronda de objeciones y un plan comercial de 90 días.",
+    topics: [
+      {
+        title: "Conversar antes de proponer",
+        detail:
+          "Haz las preguntas que descubren lo que el cliente necesita y escucha antes de hablar de tu producto.",
+      },
+      {
+        title: "Propuesta de valor y objeciones",
+        detail:
+          "Explica en una frase por qué tu oferta importa, sostenla con pruebas honestas y responde las objeciones más comunes.",
+      },
+      {
+        title: "Marca personal y eventos llenos",
+        detail:
+          "Atrae con contenido útil, invita de forma personal y diseña talleres que la gente recuerda y recomienda.",
+      },
+      {
+        title: "Vender desde el escenario, con ética",
+        detail:
+          "Enseña de verdad y presenta una oferta transparente: precio real, condiciones claras y libertad para decidir.",
       },
     ],
   },

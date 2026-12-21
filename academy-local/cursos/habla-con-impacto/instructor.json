@@ -1,0 +1,989 @@
+{
+ "slug": "habla-con-impacto",
+ "title": "Habla con Impacto",
+ "overview": [],
+ "common": [
+  {
+   "title": "Cómo dar la sesión",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Los cursos funcionan como **aula invertida**: el alumnado estudia la clase en el campus antes de la sesión. La sesión en vivo no repite las diapositivas; es para **practicar, recibir retroalimentación y resolver dudas**."
+    },
+    {
+     "type": "ul",
+     "items": [
+      "**Proyecta la vista del estudiante,** no esta guía. Así el grupo reconoce el material y sabe dónde encontrarlo después.",
+      "**Abre esta guía en otra pantalla,** en una tableta o impresa. En Zoom, comparte solo la ventana del campus, nunca la pantalla completa.",
+      "**Proyecta solo dos o tres diapositivas clave** de la clase para recordar la idea central. El resto del tiempo proyecta las herramientas de práctica: la ruleta de preguntas, el gimnasio, el cronómetro y el Modo escenario."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Estructura de cada sesión",
+   "blocks": [
+    {
+     "type": "ul",
+     "items": [
+      "**Zoom, 60 minutos:** 5 de bienvenida y propósito · 10 de dudas e idea clave · 35 de práctica · 10 de retroalimentación, cierre y tarea.",
+      "**Presencial, 75 minutos:** 5 de bienvenida · 10 de dudas e idea clave · 45 de práctica · 15 de retroalimentación, cierre y tarea. Los 10 minutos extra de práctica sirven para que cada persona pase una vez más.",
+      "**Clases 1, 6 y 12:** son en vivo también para quienes estudian en modalidad autodidacta. Prevé grupos más grandes y reparte el tiempo para que todas las personas presenten.",
+      "Si el grupo es grande, divide la práctica en salas de tres: quien habla, quien responde o hace de público, y quien observa con la rúbrica. Rota los papeles."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Antes de cada sesión",
+   "blocks": [
+    {
+     "type": "ul",
+     "items": [
+      "Revisa las entregas de la clase anterior en **Grabaciones y evaluación** y anota una fortaleza y una prioridad por persona.",
+      "Elige dos o tres entregas que sirvan de ejemplo (con permiso de quien las hizo) o prepara un ejemplo propio.",
+      "Abre en el campus la clase del día, la herramienta de práctica que usarás y el cronómetro.",
+      "Prueba audio, cámara, luz y la ventana que vas a compartir.",
+      "Ten a la mano esta guía con el minuto a minuto de la sesión."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Cómo dar retroalimentación",
+   "blocks": [
+    {
+     "type": "ul",
+     "items": [
+      "**Una fortaleza y una prioridad.** Más de una prioridad a la vez dispersa la práctica.",
+      "**Describe lo que viste u oíste,** con un ejemplo concreto: «en el segundo 20 dijiste \"este\" tres veces», en lugar de «tienes muchas muletillas».",
+      "**Termina con un ejercicio para la semana,** no con una opinión.",
+      "**Pregunta primero:** «¿Qué notaste tú?». La autoevaluación aprende más que la corrección.",
+      "**Cuida el clima:** nadie se ríe de una toma ni la comenta fuera del grupo. Una práctica valiente se agradece antes de corregirla.",
+      "**No grabes ni compartas** las presentaciones del grupo sin permiso expreso."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "La rúbrica común",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Cada entrega se califica en el campus del 1 al 5 con cinco criterios comunes a todos los cursos:"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "**Claridad de idea:** el mensaje central se entiende en una frase.",
+      "**Estructura:** apertura, desarrollo y cierre reconocibles.",
+      "**Escucha y pertinencia:** responde a lo que se pregunta y a su audiencia.",
+      "**Voz y pausas:** volumen, ritmo y silencios al servicio del mensaje.",
+      "**Presencia y autenticidad:** mirada, cuerpo y tono coherentes con lo que dice."
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Referencia para calificar: **1** el criterio no aparece · **2** aparece por momentos · **3** se cumple con fallas visibles · **4** se cumple bien con un detalle por pulir · **5** se cumple con naturalidad y sería un buen ejemplo para el grupo."
+    }
+   ]
+  },
+  {
+   "title": "Herramientas del campus para usar en vivo",
+   "blocks": [
+    {
+     "type": "ul",
+     "items": [
+      "**Anexo A · Ruleta:** preguntas al azar por nivel, una a la vez, con cronómetro.",
+      "**Anexo B · Gimnasio de agilidad:** retos con material al azar, cronómetro y botón **Ver respuesta** en los juegos que lo tienen.",
+      "**Modo escenario:** murmullo, aplausos e interrupciones para practicar con distracciones. Pide audífonos si es por Zoom.",
+      "**Anexo G · Planificador:** útil en las clases 6 y 12 para preparar presentaciones con tiempos.",
+      "**Coach Interactivo:** reporte inmediato de muletillas, pausas y ritmo. Úsalo para comparar dos tomas de la misma persona."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Diploma",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Recuérdalo en las clases 1, 6 y 12. El diploma requiere cuatro cosas:"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "La ficha personal y el punto de partida completos antes de la clase 2.",
+      "Las 12 prácticas orales entregadas en el campus.",
+      "La asistencia de su modalidad: en autodidacta, las clases 1, 6 y 12; en mentoría, al menos 10 de las 12.",
+      "Un promedio mínimo de 3.5 de 5 en la rúbrica del proyecto final, sin ningún criterio por debajo de 3."
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Con al menos 9 prácticas y el proyecto final presentado se entrega la constancia de participación; la persona puede volver a presentar su proyecto final una vez, dentro de los 30 días siguientes, para obtener el diploma."
+    }
+   ]
+  }
+ ],
+ "sessions": [
+  {
+   "number": 1,
+   "title": "Clase 01 · Punto de partida",
+   "liveForAll": true,
+   "goals": [
+    "Explicar con tus palabras las tres etapas del método: Pensar, Cuestionar y Comunicar.",
+    "Grabar un diagnóstico de 60 segundos y calificarlo con la rúbrica del curso.",
+    "Definir tres metas observables que podrás comparar en la clase 12."
+   ],
+   "guide": [],
+   "studentPlan": [
+    {
+     "type": "p",
+     "text": "Esta sesión es **en vivo para las dos modalidades** (autodidacta y mentoría), por Zoom (60 min) o presencial en Guadalajara (75 min)."
+    },
+    {
+     "type": "p",
+     "text": "**Qué preparar:** tu toma de 60 segundos, el reporte del Coach Interactivo, tu autoevaluación y tus tres metas."
+    },
+    {
+     "type": "p",
+     "text": "**Cómo se trabaja:**"
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Metodología:** Fernando Zea o un instructor del método presenta el recorrido de las 12 clases, cómo usar el campus y qué se evalúa en las clases 6 y 12."
+     ]
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Presentaciones breves:** cada participante se presenta en vivo en 60 segundos. El grupo escucha con una sola pregunta en mente: ¿qué recuerdo de esta persona?"
+     ]
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Retroalimentación:** el instructor señala una fortaleza y una prioridad de mejora por persona, con base en la rúbrica."
+     ]
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Compromiso:** cada quien confirma sus metas y la primera práctica de la semana."
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "question": "Te das cuenta de que en tu diagnóstico hablaste muy rápido y casi no hiciste pausas. ¿Qué es lo más útil hacer ahora?",
+     "answer": "Guardarla como línea base y convertir lo que viste en una meta observable.",
+     "why": "La línea base sirve precisamente para comparar. Borrarla te quita la evidencia de tu avance."
+    },
+    {
+     "question": "¿Cuál de estas metas es más fácil de entrenar y comprobar?",
+     "answer": "“Quiero presentar dos minutos sin leer y con menos de cinco muletillas por minuto”.",
+     "why": "Una meta específica indica qué practicar y cómo saber si lo lograste."
+    },
+    {
+     "question": "Según la investigación sobre práctica deliberada, ¿qué hace que hablar en público mejore con el tiempo?",
+     "answer": "Practicar un aspecto concreto, recibir retroalimentación y repetir.",
+     "why": "La mejora viene de ejercicios con intención y retroalimentación, no solo de la cantidad de horas."
+    }
+   ],
+   "assignment": {
+    "prompt": "Preséntate y responde: ¿en qué situaciones de tu vida quieres hablar mejor y por qué? Es tu diagnóstico de punto de partida.",
+    "duration": "de 50 a 70 segundos.",
+    "focus": "tu forma natural de hablar hoy: claridad, voz y mirada."
+   }
+  },
+  {
+   "number": 2,
+   "title": "Clase 02 · Nervios y audiencia",
+   "liveForAll": false,
+   "goals": [
+    "Aplicar una rutina de respiración y reinterpretación de los nervios antes de hablar.",
+    "Diseñar una escalera de exposición gradual con cinco situaciones reales.",
+    "Completar una ficha de audiencia y adaptar un mensaje a lo que esa audiencia necesita."
+   ],
+   "guide": [],
+   "studentPlan": [
+    {
+     "type": "p",
+     "text": "Sesión para la **mentoría en vivo** (Zoom 60 min o presencial 75 min). Si estudias en modalidad autodidacta, haz el mismo ejercicio por tu cuenta y califícate con la rúbrica."
+    },
+    {
+     "type": "p",
+     "text": "**Qué preparar:** tu escalera de exposición, tu ficha de audiencia y tu toma de 90 segundos."
+    },
+    {
+     "type": "p",
+     "text": "**Cómo se trabaja:**"
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Respiración guiada en grupo** antes de empezar a hablar."
+     ]
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Rondas de exposición:** cada participante habla 30 segundos, luego 60 y luego 90, con temas cada vez más personales."
+     ]
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Cambio de audiencia:** el instructor asigna una audiencia distinta (la dirección, un grupo de estudiantes, clientes) y cada persona adapta el mismo mensaje."
+     ]
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Retroalimentación** centrada en qué cambió cuando el foco pasó de ti a la audiencia."
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "question": "Minutos antes de presentar sientes el corazón acelerado. Según la investigación, ¿qué te conviene decirte?",
+     "answer": "“Esta energía me ayuda: mi cuerpo se está preparando”.",
+     "why": "Reinterpretar la activación como energía útil mejora el desempeño más que intentar suprimirla."
+    },
+    {
+     "question": "Después de tu presentación te preocupa que todo el público haya notado que te temblaba la voz. ¿Qué explica mejor esa preocupación?",
+     "answer": "La ilusión de transparencia: los nervios se perciben mucho menos de lo que creemos.",
+     "why": "Creemos que nuestros nervios son evidentes, pero el público rara vez los nota con la intensidad que imaginamos."
+    },
+    {
+     "question": "Vas a explicar un proyecto técnico a personas de otra área. ¿Qué pregunta de tu ficha de audiencia es la más importante?",
+     "answer": "¿Qué saben del tema y qué les preocupa?",
+     "why": "Adaptar el mensaje depende de lo que la audiencia ya sabe y de lo que le importa."
+    }
+   ],
+   "assignment": {
+    "prompt": "Explica tu tema a la audiencia de tu ficha, como si estuviera frente a ti. Haz la respiración 4-6 justo antes de grabar.",
+    "duration": "de 1 min 15 s a 1 min 40 s.",
+    "focus": "que el mensaje se adapte a la audiencia y que los nervios no aceleren tu ritmo."
+   }
+  },
+  {
+   "number": 3,
+   "title": "Clase 03 · Mensaje y pensamiento crítico",
+   "liveForAll": false,
+   "goals": [
+    "Formular el mensaje central de una presentación en una frase de menos de 25 palabras.",
+    "Distinguir hechos, opiniones e inferencias en un texto o discurso.",
+    "Verificar un dato con al menos dos fuentes independientes antes de usarlo."
+   ],
+   "guide": [],
+   "studentPlan": [
+    {
+     "type": "p",
+     "text": "Sesión para la **mentoría en vivo** (Zoom 60 min o presencial 75 min). Si estudias en modalidad autodidacta, haz el mismo ejercicio por tu cuenta y califícate con la rúbrica."
+    },
+    {
+     "type": "p",
+     "text": "**Qué preparar:** tu mensaje central, tus cinco afirmaciones clasificadas y tu dato verificado."
+    },
+    {
+     "type": "p",
+     "text": "**Cómo se trabaja:**"
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Ronda de elevador:** cada participante dice su mensaje en 30 segundos y el grupo lo repite con sus palabras. Si el grupo no puede repetirlo, se reescribe en vivo."
+     ]
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Detector de afirmaciones:** el instructor lee fragmentos de discursos reales y el grupo identifica hechos, opiniones e inferencias."
+     ]
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Verificación en vivo:** se revisa un dato elegido por el grupo con lectura lateral."
+     ]
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Retroalimentación** sobre claridad y solidez del mensaje."
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "question": "“Las ventas bajaron porque subimos el precio”. ¿Qué tipo de afirmación es?",
+     "answer": "Una inferencia que conecta un dato con una causa.",
+     "why": "Que las ventas bajaron es un hecho; que fue por el precio es una inferencia que necesita sustento."
+    },
+    {
+     "question": "Encuentras un dato sorprendente en un sitio que no conoces. ¿Qué haces primero?",
+     "answer": "Abres otras fuentes para ver qué dicen sobre ese sitio y ese dato.",
+     "why": "La lectura lateral consiste en comprobar fuera de la página qué tan confiable es la fuente y el dato."
+    },
+    {
+     "question": "Tu compañera, especialista en finanzas, explica un tema y nadie le entiende, aunque ella cree que fue muy clara. ¿Qué lo explica mejor?",
+     "answer": "La maldición del conocimiento.",
+     "why": "Cuando dominamos un tema, olvidamos cómo se ve desde fuera y omitimos pasos que para nosotros son obvios."
+    }
+   ],
+   "assignment": {
+    "prompt": "Presenta tu mensaje central en una frase y sostenlo con un dato verificado, mencionando la fuente y el año.",
+    "duration": "de 50 a 70 segundos.",
+    "focus": "un mensaje que quepa en una frase y un dato citado con su fuente."
+   }
+  },
+  {
+   "number": 4,
+   "title": "Clase 04 · Emoción, razón e historias",
+   "liveForAll": false,
+   "goals": [
+    "Identificar credibilidad, emoción y lógica en un discurso propio o ajeno.",
+    "Construir una historia breve con personaje, conflicto, decisión y aprendizaje.",
+    "Unir una historia con un dato verificable para sostener un mismo mensaje en 90 segundos."
+   ],
+   "guide": [],
+   "studentPlan": [
+    {
+     "type": "p",
+     "text": "Sesión para la **mentoría en vivo** (Zoom 60 min o presencial 75 min). Si estudias en modalidad autodidacta, haz el mismo ejercicio por tu cuenta y califícate con la rúbrica."
+    },
+    {
+     "type": "p",
+     "text": "**Qué preparar:** tu banco de tres historias y tu toma de 90 segundos."
+    },
+    {
+     "type": "p",
+     "text": "**Cómo se trabaja:**"
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Clasificación en grupo:** el instructor presenta fragmentos de discursos y el grupo identifica credibilidad, emoción y lógica."
+     ]
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Historias en vivo:** cada participante cuenta su historia de 90 segundos. El grupo responde dos preguntas: ¿qué sentí? y ¿qué idea me llevo?"
+     ]
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Ajuste:** el instructor ayuda a recortar detalles que no aportan y a conectar la historia con el mensaje central."
+     ]
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Retroalimentación** individual con la rúbrica del curso."
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "question": "Tu presentación tiene cifras correctas, pero el público la escucha sin interés. ¿Qué te conviene agregar?",
+     "answer": "Un caso concreto que muestre a quién afecta el problema, seguido de tus datos.",
+     "why": "Un caso concreto despierta interés y los datos demuestran que no es una excepción."
+    },
+    {
+     "question": "Quieres usar una historia que escuchaste, pero no sabes si es verdadera. ¿Qué haces?",
+     "answer": "La presentas como un ejemplo hipotético o buscas un caso documentado.",
+     "why": "Una historia presentada como real que resulta falsa destruye tu credibilidad."
+    },
+    {
+     "question": "Según la investigación de Damasio, ¿qué papel tiene la emoción en las decisiones?",
+     "answer": "Participa en el buen juicio; sin ella decidir se vuelve muy difícil.",
+     "why": "Las personas con daño en áreas emocionales razonaban, pero no lograban decidir en su vida diaria."
+    }
+   ],
+   "assignment": {
+    "prompt": "Reto de 90 segundos: una historia (45 s), un dato verificable (20 s) y tu mensaje con una propuesta (25 s).",
+    "duration": "de 1 min 20 s a 1 min 40 s.",
+    "focus": "historia con personaje, conflicto, decisión y aprendizaje, unida a un dato."
+   }
+  },
+  {
+   "number": 5,
+   "title": "Clase 05 · Aperturas y estructura",
+   "liveForAll": false,
+   "goals": [
+    "Abrir una presentación de cinco formas distintas en menos de 30 segundos cada una.",
+    "Elegir la estructura adecuada para un propósito: informar, proponer o inspirar.",
+    "Ordenar un discurso de tres minutos en un máximo de tres ideas principales."
+   ],
+   "guide": [],
+   "studentPlan": [
+    {
+     "type": "p",
+     "text": "Sesión para la **mentoría en vivo** (Zoom 60 min o presencial 75 min). Si estudias en modalidad autodidacta, haz el mismo ejercicio por tu cuenta y califícate con la rúbrica."
+    },
+    {
+     "type": "p",
+     "text": "**Qué preparar:** tus cinco aperturas escritas y tu estructura de tres ideas."
+    },
+    {
+     "type": "p",
+     "text": "**Cómo se trabaja:**"
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Ronda de aperturas:** cada participante presenta tres de sus aperturas y el grupo vota cuál le dio más ganas de seguir escuchando."
+     ]
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Estructura en vivo:** el instructor da un tema al azar y cada persona tiene dos minutos para armar apertura, puente y tres ideas."
+     ]
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Presentación:** cada participante presenta su estructura en dos minutos."
+     ]
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Retroalimentación** sobre claridad del recorrido y fuerza de la apertura."
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "question": "Vas a proponer un cambio a la dirección de tu empresa. ¿Qué estructura te conviene?",
+     "answer": "Problema, solución y beneficio, con la conclusión al inicio.",
+     "why": "Para proponer, la audiencia necesita entender el problema, tu solución y lo que gana, y saber desde el inicio a dónde vas."
+    },
+    {
+     "question": "¿Por qué conviene limitar tu presentación a tres ideas principales?",
+     "answer": "Porque la memoria de trabajo sostiene pocas unidades de información a la vez.",
+     "why": "La investigación sobre memoria de trabajo muestra que retenemos pocas ideas al mismo tiempo."
+    },
+    {
+     "question": "¿Qué hace una buena frase puente después de la apertura?",
+     "answer": "Le da a la audiencia un mapa de lo que viene.",
+     "why": "El mapa ayuda a la audiencia a seguir tu recorrido sin esfuerzo."
+    }
+   ],
+   "assignment": {
+    "prompt": "Presenta tu apertura, una frase puente y tus tres ideas principales, todavía sin cierre.",
+    "duration": "de 1 min 40 s a 2 min 10 s.",
+    "focus": "una apertura que capte la atención y una estructura de máximo tres ideas."
+   }
+  },
+  {
+   "number": 6,
+   "title": "Clase 06 · Cierres y primer reto integrador",
+   "liveForAll": true,
+   "goals": [
+    "Diseñar tres tipos de cierre: resumen memorable, llamada a la acción y regreso al inicio.",
+    "Presentar el Reto 1 “Preséntate con impacto” en 60 segundos con apertura, mensaje y cierre.",
+    "Comparar tu reto con tu diagnóstico de la clase 1 e identificar tu avance concreto."
+   ],
+   "guide": [],
+   "studentPlan": [
+    {
+     "type": "p",
+     "text": "Esta sesión es **en vivo para las dos modalidades** (autodidacta y mentoría), por Zoom (60 min) o presencial en Guadalajara (75 min)."
+    },
+    {
+     "type": "p",
+     "text": "**Qué preparar:** tu Reto 1 grabado, el reporte del Coach Interactivo, tu autoevaluación y la comparación con tu diagnóstico."
+    },
+    {
+     "type": "p",
+     "text": "**Cómo se trabaja:**"
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Presentación en vivo del Reto 1:** cada participante se presenta en 60 segundos frente al grupo."
+     ]
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Evaluación con rúbrica:** el instructor y el grupo califican claridad, estructura, voz, cuerpo y conexión."
+     ]
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Comparación de avance:** el instructor señala el cambio más visible desde la clase 1 y la prioridad para la segunda mitad del curso."
+     ]
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Plan para las clases 7 a 12:** cada persona elige el aspecto que más trabajará en voz, cuerpo y persuasión."
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "question": "Terminaste tu presentación y abriste una ronda de preguntas. La última pregunta fue difícil y tu respuesta no quedó del todo clara. ¿Qué haces?",
+     "answer": "Respondes y vuelves a cerrar con tu mensaje central en una frase.",
+     "why": "Volver a cerrar después de las preguntas asegura que la última idea que escuche la audiencia sea tu mensaje."
+    },
+    {
+     "question": "¿Cuál de estas llamadas a la acción tiene más probabilidad de cumplirse?",
+     "answer": "“Firmen hoy la lista y asistan el primer sábado del mes”.",
+     "why": "Una acción concreta, posible y con fecha facilita pasar de la intención a la conducta."
+    },
+    {
+     "question": "Según la regla del pico y el final, ¿qué recuerda más la audiencia de tu presentación?",
+     "answer": "El momento más intenso y cómo terminaste.",
+     "why": "La experiencia se recuerda por su punto más intenso y por su final, no por el promedio."
+    }
+   ],
+   "assignment": {
+    "prompt": "Reto 1 «Preséntate con impacto»: apertura, mensaje y cierre en 60 segundos.",
+    "duration": "de 50 a 70 segundos.",
+    "focus": "un cierre memorable y tu avance frente al diagnóstico de la clase 1."
+   }
+  },
+  {
+   "number": 7,
+   "title": "Clase 07 · Mirada, cuerpo y espacio",
+   "liveForAll": false,
+   "goals": [
+    "Sostener la mirada con distintas personas del público durante una idea completa.",
+    "Usar gestos que acompañen tu mensaje y eliminar los que distraen.",
+    "Planear tu posición y tus desplazamientos para que tengan intención."
+   ],
+   "guide": [],
+   "studentPlan": [
+    {
+     "type": "p",
+     "text": "Sesión para la **mentoría en vivo** (Zoom 60 min o presencial 75 min). Si estudias en modalidad autodidacta, haz el mismo ejercicio por tu cuenta y califícate con la rúbrica."
+    },
+    {
+     "type": "p",
+     "text": "**Qué preparar:** tu toma de cuerpo completo y tu rúbrica corporal."
+    },
+    {
+     "type": "p",
+     "text": "**Cómo se trabaja:**"
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Calentamiento corporal:** postura, respiración y gestos en grupo."
+     ]
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Presentación con observación silenciosa:** cada participante presenta dos minutos y el grupo observa sin escuchar el contenido, solo el cuerpo."
+     ]
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Ajuste en vivo:** el instructor propone un cambio de posición, mirada o gesto y la persona repite el fragmento."
+     ]
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**En Zoom:** práctica de mirada al lente y encuadre; en presencial: uso del espacio y desplazamientos."
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "question": "Alguien te dice que “el 93 % de la comunicación es no verbal”. ¿Qué respondes?",
+     "answer": "Que esa cifra viene de estudios muy específicos sobre mensajes contradictorios y no se aplica a cualquier discurso.",
+     "why": "Mehrabian estudió situaciones concretas; su propio autor aclaró que la fórmula no describe la comunicación en general."
+    },
+    {
+     "question": "En una videollamada importante, ¿hacia dónde conviene mirar mientras hablas?",
+     "answer": "Al lente de la cámara, con la ventana de las personas justo debajo.",
+     "why": "Para quien te ve, mirar al lente equivale a mirarle a los ojos."
+    },
+    {
+     "question": "Te cuesta dejar de tocarte la cara cuando hablas. ¿Qué estrategia funciona mejor?",
+     "answer": "Darle a tus manos gestos útiles que ilustren tu mensaje.",
+     "why": "Los gestos que distraen se sustituyen con gestos que acompañan el mensaje, no se esconden."
+    }
+   ],
+   "assignment": {
+    "prompt": "Presenta tu estructura con apertura y cierre en video de cuerpo completo, con la cámara a unos dos metros.",
+    "duration": "de 1 min 40 s a 2 min 10 s.",
+    "focus": "mirada por persona, gestos con propósito y desplazamientos con intención."
+   }
+  },
+  {
+   "number": 8,
+   "title": "Clase 08 · Voz, pausas y muletillas",
+   "liveForAll": false,
+   "goals": [
+    "Ajustar volumen, ritmo y énfasis según el espacio y la importancia de cada idea.",
+    "Reducir tus muletillas sustituyéndolas por pausas con intención.",
+    "Presentar el Reto 2 “Lo que me importa” en dos minutos y medirlo con el Coach Interactivo."
+   ],
+   "guide": [],
+   "studentPlan": [
+    {
+     "type": "p",
+     "text": "Sesión para la **mentoría en vivo** (Zoom 60 min o presencial 75 min). Si estudias en modalidad autodidacta, haz el mismo ejercicio por tu cuenta y califícate con la rúbrica."
+    },
+    {
+     "type": "p",
+     "text": "**Qué preparar:** tu Reto 2 grabado y el reporte del Coach Interactivo."
+    },
+    {
+     "type": "p",
+     "text": "**Cómo se trabaja:**"
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Calentamiento vocal** en grupo."
+     ]
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Contador de muletillas en vivo:** cada participante presenta su Reto 2 mientras una persona del grupo cuenta muletillas y otra marca pausas."
+     ]
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Repetición inmediata:** el instructor elige el fragmento con más muletillas y la persona lo repite con pausas."
+     ]
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Retroalimentación** sobre volumen, énfasis y ritmo."
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "question": "El Coach Interactivo te indica que hablaste a 190 palabras por minuto. ¿Qué te conviene practicar?",
+     "answer": "Agregar pausas después de cada idea importante.",
+     "why": "Las pausas bajan tu ritmo de manera natural y le dan tiempo a la audiencia para procesar."
+    },
+    {
+     "question": "Notas que tus muletillas aparecen sobre todo al pasar de una idea a otra. ¿Qué estrategia es más efectiva?",
+     "answer": "Preparar tus transiciones y hacer una pausa en lugar de la muletilla.",
+     "why": "Las muletillas aparecen cuando el cerebro planea; una transición preparada y una pausa resuelven esa necesidad."
+    },
+    {
+     "question": "¿Qué función tienen las pausas según la investigación sobre el habla espontánea?",
+     "answer": "Aparecen de forma natural cuando planeamos lo que vamos a decir.",
+     "why": "Las pausas son parte normal de la planeación del habla; usarlas con intención mejora la claridad."
+    }
+   ],
+   "assignment": {
+    "prompt": "Reto 2 «Lo que me importa»: explica en dos minutos algo que te importa de verdad.",
+    "duration": "de 1 min 40 s a 2 min 10 s.",
+    "focus": "volumen, ritmo, énfasis y pausas en lugar de muletillas."
+   }
+  },
+  {
+   "number": 9,
+   "title": "Clase 09 · Credibilidad y persuasión",
+   "liveForAll": false,
+   "goals": [
+    "Identificar las tres fuentes de credibilidad y fortalecer la tuya antes de una presentación.",
+    "Construir un discurso persuasivo con los cinco pasos de la secuencia de Monroe.",
+    "Responder la objeción principal de tu audiencia dentro de tu propio discurso."
+   ],
+   "guide": [],
+   "studentPlan": [
+    {
+     "type": "p",
+     "text": "Sesión para la **mentoría en vivo** (Zoom 60 min o presencial 75 min). Si estudias en modalidad autodidacta, haz el mismo ejercicio por tu cuenta y califícate con la rúbrica."
+    },
+    {
+     "type": "p",
+     "text": "**Qué preparar:** tu discurso persuasivo de tres minutos y tu objeción con respuesta."
+    },
+    {
+     "type": "p",
+     "text": "**Cómo se trabaja:**"
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Presentaciones persuasivas:** cada participante presenta su propuesta."
+     ]
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Abogado del diablo:** una persona del grupo plantea una objeción distinta a la preparada y quien presenta responde en 30 segundos."
+     ]
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Revisión ética en grupo:** ¿algún argumento exageró o escondió información?"
+     ]
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Retroalimentación** sobre credibilidad, estructura y llamada a la acción."
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "question": "Tu propuesta tiene un costo alto que la audiencia seguramente notará. ¿Qué te conviene hacer?",
+     "answer": "Mencionarlo, explicar por qué vale la pena y cómo se puede manejar.",
+     "why": "Presentar el argumento contrario y refutarlo es más persuasivo que ignorarlo."
+    },
+    {
+     "question": "Tu audiencia tiene poco tiempo y poco interés en el tema. Según el modelo de probabilidad de elaboración, ¿qué pasa?",
+     "answer": "Se guía más por señales superficiales, así que debes hacer que el tema le importe.",
+     "why": "Con baja motivación, la audiencia procesa menos; conectar el tema con sus intereses aumenta la atención a tus argumentos."
+    },
+    {
+     "question": "¿En qué paso de la secuencia de Monroe describes cómo será la situación si se adopta tu propuesta?",
+     "answer": "Visualización.",
+     "why": "La visualización ayuda a la audiencia a imaginar el resultado, positivo o negativo, antes de pedirle actuar."
+    }
+   ],
+   "assignment": {
+    "prompt": "Presenta tu discurso persuasivo completo con la secuencia de Monroe y responde dentro de él la objeción principal.",
+    "duration": "de 2 min 30 s a 3 min.",
+    "focus": "credibilidad, la secuencia completa y la objeción respondida."
+   }
+  },
+  {
+   "number": 10,
+   "title": "Clase 10 · Guion, ensayo e improvisación",
+   "liveForAll": false,
+   "goals": [
+    "Convertir un guion en un mapa de palabras clave y ensayarlo sin leer.",
+    "Usar asistentes de inteligencia artificial de forma ética para preparar, sin delegar tu voz ni tus datos.",
+    "Responder temas al azar con una estructura de 60 segundos y presentar el Reto 3 “Convénceme”."
+   ],
+   "guide": [],
+   "studentPlan": [
+    {
+     "type": "p",
+     "text": "Sesión para la **mentoría en vivo** (Zoom 60 min o presencial 75 min). Si estudias en modalidad autodidacta, haz el mismo ejercicio por tu cuenta y califícate con la rúbrica."
+    },
+    {
+     "type": "p",
+     "text": "**Qué preparar:** tu Reto 3 grabado, tu mapa de palabras clave y cinco respuestas a temas al azar."
+    },
+    {
+     "type": "p",
+     "text": "**Cómo se trabaja:**"
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Rueda de improvisación:** el instructor da temas al azar y cada participante responde en 60 segundos."
+     ]
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Reto 3 en vivo:** cada persona presenta “Convénceme” solo con su mapa."
+     ]
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Pregunta sorpresa:** después de cada presentación, el grupo hace una pregunta que no estaba preparada."
+     ]
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Retroalimentación** sobre naturalidad, estructura y uso del mapa."
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "question": "Un asistente de inteligencia artificial te da una estadística perfecta para tu discurso, pero sin fuente. ¿Qué haces?",
+     "answer": "La buscas en una fuente original y solo la usas si la encuentras.",
+     "why": "Estas herramientas pueden producir datos falsos que suenan convincentes; todo dato se verifica en su fuente."
+    },
+    {
+     "question": "¿Cuál es la forma más efectiva de ensayar un discurso?",
+     "answer": "Decirlo en voz alta sin ver las notas y revisar después qué olvidaste.",
+     "why": "Practicar la recuperación fortalece la memoria más que releer, y te permite recuperarte de los olvidos."
+    },
+    {
+     "question": "Te hacen una pregunta inesperada sobre un tema que conoces poco. ¿Qué estructura te ayuda a responder en 60 segundos?",
+     "answer": "Idea, razón, ejemplo e idea.",
+     "why": "Una estructura breve te permite ordenar lo que sí sabes y conectarlo con la pregunta."
+    }
+   ],
+   "assignment": {
+    "prompt": "Reto 3 «Convénceme»: presenta tu discurso solo con tu mapa de palabras clave, sin leer.",
+    "duration": "de 2 min 30 s a 3 min.",
+    "focus": "hablar sin leer, con estructura clara y mensaje central."
+   }
+  },
+  {
+   "number": 11,
+   "title": "Clase 11 · Preguntas difíciles, cámara y medios",
+   "liveForAll": false,
+   "goals": [
+    "Responder preguntas difíciles, hostiles o fuera de tema con un método de cuatro pasos.",
+    "Hablar frente a una cámara o en una videollamada con presencia y naturalidad.",
+    "Grabar un video vertical de 45 segundos con un mensaje claro para redes sociales o medios."
+   ],
+   "guide": [],
+   "studentPlan": [
+    {
+     "type": "p",
+     "text": "Sesión para la **mentoría en vivo** (Zoom 60 min o presencial 75 min). Si estudias en modalidad autodidacta, haz el mismo ejercicio por tu cuenta y califícate con la rúbrica."
+    },
+    {
+     "type": "p",
+     "text": "**Qué preparar:** tus cinco preguntas temidas con respuesta y tu video vertical de 45 segundos."
+    },
+    {
+     "type": "p",
+     "text": "**Cómo se trabaja:**"
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Conferencia de prensa simulada:** cada participante presenta su proyecto en un minuto y el grupo hace preguntas difíciles durante tres minutos."
+     ]
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Pregunta hostil:** el instructor plantea una pregunta con tono agresivo o premisa falsa."
+     ]
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Revisión de videos:** el grupo ve los videos verticales y vota qué gancho detiene mejor la atención."
+     ]
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Retroalimentación** sobre honestidad de las respuestas, calma y presencia en cámara."
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "question": "Te hacen una pregunta cuya respuesta no conoces. ¿Qué es lo más profesional?",
+     "answer": "Decir que no tienes el dato, comprometerte a verificarlo y cumplir.",
+     "why": "Reconocer el límite con un compromiso concreto protege tu integridad, una de las fuentes de credibilidad."
+    },
+    {
+     "question": "Durante una videollamada, ¿hacia dónde debes mirar para que la audiencia sienta contacto visual?",
+     "answer": "Al lente de la cámara.",
+     "why": "El lente funciona como la mirada de tu audiencia; mirarlo genera la sensación de contacto visual."
+    },
+    {
+     "question": "¿En qué orden van los pasos para responder una pregunta difícil?",
+     "answer": "Escuchar completa, reconocer, responder directo y puentear al mensaje.",
+     "why": "Primero se escucha y se reconoce la preocupación; después se responde de forma directa y al final se conecta con el mensaje."
+    }
+   ],
+   "assignment": {
+    "prompt": "Responde tu pregunta más temida con los cuatro pasos: escucha, reconoce, responde directo y vuelve a tu mensaje.",
+    "duration": "de 50 a 70 segundos.",
+    "focus": "responder la pregunta exacta y volver a tu mensaje sin sonar evasivo."
+   }
+  },
+  {
+   "number": 12,
+   "title": "Clase 12 · Proyecto final y plan de por vida",
+   "liveForAll": true,
+   "goals": [
+    "Presentar tu proyecto final de cinco minutos integrando todo lo aprendido en el curso.",
+    "Medir tu progreso comparando tu proyecto final con tu diagnóstico de la clase 1.",
+    "Diseñar un plan personal de práctica para los próximos doce meses."
+   ],
+   "guide": [],
+   "studentPlan": [
+    {
+     "type": "p",
+     "text": "Esta sesión es **en vivo para las dos modalidades** (Zoom 60 min o presencial 75 min): es la presentación de tu proyecto final."
+    },
+    {
+     "type": "p",
+     "text": "**Qué preparar:** tu discurso de cinco minutos, tu comparación de indicadores y tu plan de por vida."
+    },
+    {
+     "type": "p",
+     "text": "**Cómo se trabaja:**"
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Presentación del proyecto final:** cada participante presenta su discurso de cinco minutos."
+     ]
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Ronda de preguntas:** el grupo y el instructor hacen preguntas durante tres minutos."
+     ]
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Progreso compartido:** cada persona comparte en un minuto su mayor avance respecto a su diagnóstico."
+     ]
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Compromiso público:** cada participante lee en voz alta su intención de implementación."
+     ]
+    },
+    {
+     "type": "ol",
+     "items": [
+      "**Cierre del curso** y retroalimentación final del instructor."
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "question": "¿Qué forma de práctica produce un aprendizaje más duradero según la investigación sobre la práctica espaciada?",
+     "answer": "Sesiones breves y regulares distribuidas en el tiempo.",
+     "why": "Distribuir la práctica en el tiempo produce aprendizaje más duradero que concentrarla."
+    },
+    {
+     "question": "¿Cuál de estas frases es una intención de implementación bien formulada?",
+     "answer": "“Si es miércoles al terminar la comida, entonces responderé una pregunta al azar en voz alta en mi oficina”.",
+     "why": "Una intención de implementación asocia una acción concreta a un momento y un lugar específicos."
+    },
+    {
+     "question": "El Coach Interactivo analiza tomas de hasta tres minutos y tu proyecto final dura cinco. ¿Cómo comparas tu progreso?",
+     "answer": "Analizas un fragmento de tres minutos y lo comparas con tu diagnóstico en los mismos indicadores.",
+     "why": "Comparar en las mismas condiciones y con los mismos indicadores permite ver tu progreso real."
+    }
+   ],
+   "assignment": {
+    "prompt": "Presenta tres minutos de tu proyecto final: apertura, mensaje central, historia o dato, objeción y cierre.",
+    "duration": "de 2 min 30 s a 3 min.",
+    "focus": "la integración de todo el curso y tu avance frente al diagnóstico."
+   }
+  }
+ ]
+}
