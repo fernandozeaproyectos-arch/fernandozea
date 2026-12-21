@@ -37,6 +37,17 @@ Articular es mover labios, lengua y mandíbula para que cada sílaba se entienda
 
 No se habla igual en una entrevista privada, en una cabina de radio o en un auditorio. En conversación, el volumen es moderado y el ritmo natural. En radio, la voz carga todo el mensaje: la sonrisa debe escucharse. En auditorio, el volumen sube, el ritmo baja y las pausas se alargan para que la sala alcance a seguirte.
 
+**En tu certamen: la voz en el escenario y en el micrófono**
+
+El micrófono del certamen no hace el trabajo por ti: amplifica lo bueno y también lo que falta. Una voz débil se oye débil más fuerte; una voz apresurada se oye apresurada para todo el auditorio.
+
+- **Distancia constante:** sostén el micrófono de mano a unos cinco centímetros de la boca y un poco abajo, y gíralo contigo si mueves la cabeza.
+- **Volumen desde la respiración:** no subas el tono para sonar segura; apoya el aire y deja que el sonido salga sin apretar la garganta.
+- **Ritmo de escenario:** habla un poco más lento que en una conversación. El eco y la emoción del público hacen que lo rápido se entienda menos.
+- **Énfasis en lo importante:** marca en cada respuesta una o dos palabras clave y dales peso con una pausa breve antes.
+
+Calienta la voz antes de cada ensayo y del certamen. Cinco minutos bastan, y se notan desde la primera palabra.
+
 ## Lo que dice la evidencia
 
 - **Klofstad, Anderson y Peters (2012)** encontraron que, al escuchar voces grabadas, los participantes tendieron a preferir como líderes a las voces de tono más grave, tanto en hombres como en mujeres. No se trata de impostar la voz, sino de no subir el tono por los nervios.

@@ -32,6 +32,17 @@ Hace once clases grabaste una presentación de 45 segundos y escribiste tres met
 
 El curso termina, pero tu preparación no. Las habilidades que entrenaste se mantienen con práctica frecuente y se pierden si las dejas. Un plan concreto, con días, horas y ejercicios, es la diferencia entre lo que aprendiste y lo que vas a poder hacer el día del certamen. Y después del certamen, estas habilidades te sirven en entrevistas de trabajo, presentaciones, medios y cualquier momento en que tu voz importe.
 
+**En tu certamen: el plan de los últimos 30 días**
+
+Lo que hagas entre esta clase y tu certamen decide cuánto de lo aprendido llegará al escenario. Un plan realista se ve así:
+
+- **Cada día (15 minutos):** una pregunta de la ruleta grabada, revisada con el Coach Interactivo.
+- **Cada semana:** una simulación completa (presentación, entrevista y pregunta final) frente a alguien que haga de jurado, y una revisión de temas de actualidad.
+- **Diez días antes:** actualiza tus datos y tus tres mensajes clave; ensaya con el vestuario y el calzado del certamen.
+- **La víspera:** no aprendas nada nuevo. Repasa tu primera frase, tu rutina de respiración y duerme.
+
+Después del certamen, ganes o no, la voz que entrenaste sigue siendo tuya: en tu año de reinado, en tu carrera y en cada causa que decidas representar. Si quieres seguir practicando con un grupo, el Club de Oratoria es el siguiente paso.
+
 ## Lo que dice la evidencia
 
 - **Gollwitzer (1999)** mostró que las intenciones de implementación (“si es lunes a las 8 p. m., entonces practico la pregunta final 15 minutos”) aumentan la probabilidad de cumplir una meta frente a intenciones generales.

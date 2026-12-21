@@ -42,6 +42,16 @@ Una repregunta (“¿y si no tuvieras presupuesto?”, “¿no crees que eso es 
 
 Inventar es peor que reconocerlo. “No conozco ese dato con precisión, pero lo que sí sé es…” demuestra honestidad y seguridad a la vez.
 
+**En tu certamen: tu ficha es tu guion de entrevista**
+
+La mayoría de las preguntas de la entrevista privada salen de lo que escribiste en tu ficha de inscripción: tu ocupación, tus pasatiempos, tu causa, tus logros y tus metas. Léela como la leerá el jurado y prepara qué contarías de cada línea.
+
+- **Cada dato de tu ficha merece una historia breve:** no basta con decir que haces voluntariado; ten lista la experiencia que lo muestra.
+- **Tu causa, en tres partes:** qué problema atiende, qué has hecho tú concretamente y qué dato verificado lo sostiene.
+- **Preguntas incómodas:** «¿Por qué deberías ganar tú?», «¿Cuál es tu mayor defecto?», «¿Qué opinas de quienes critican los certámenes?». Prepara una respuesta honesta para cada una.
+
+No memorices las respuestas. Repasa los temas y practica con preguntas nuevas: el jurado notará la diferencia entre una participante que recita y una que conversa.
+
 ## Lo que dice la evidencia
 
 - **Rogers y Norton (2011)** mostraron que los oyentes a menudo no detectan cuando alguien esquiva una pregunta con habilidad, pero castigan con desconfianza cuando la evasión es evidente. Responder la pregunta exacta protege tu credibilidad.

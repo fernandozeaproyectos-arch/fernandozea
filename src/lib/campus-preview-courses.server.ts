@@ -135,10 +135,26 @@ export function liveCourse<T extends { title: string; sourceSha256: string; unit
       sourcePages: [],
       blocks: page.blocks,
     }));
+  // Reading pages the course rewrote replace the program's text. Pages where the participant
+  // writes answers (profile, starting point, filler words, diagnosis) keep the program's version,
+  // so no answer is lost; reading edits of rewritten pages are kept apart.
+  const ownPages = new Map((source.introduction ?? []).map((page) => [page.id, page]));
+  const introduction = base.units
+    .filter(({ kind }) => kind === "introduction")
+    .map((unit) => {
+      const page = ownPages.get(unit.id);
+      if (!page || unit.blocks.some((block) => block.kind === "prompt")) return unit;
+      return {
+        ...unit,
+        title: page.title,
+        blocks: page.blocks,
+        editUnit: `v2/${unit.id}`,
+      };
+    });
   return {
     ...base,
     units: [
-      ...base.units.filter(({ kind }) => kind === "introduction"),
+      ...introduction,
       ...added,
       ...sessions,
       ...withOwnAnnexes(base.units, source.annexes, "v2/"),

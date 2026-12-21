@@ -1126,3 +1126,29 @@ test("only an administrator assigns a course, and only one of the six", async ()
   ) as unknown as typeof fetch;
   expect((await post("comunica-como-lider")).status).toBe(403);
 });
+
+test("La Voz de una Reina shows its rewritten reading pages and keeps the answer pages", async () => {
+  const { liveCourse } = await import("../../src/lib/campus-preview-courses.server");
+  const live = liveCourse(manual as never) as unknown as {
+    units: {
+      id: string;
+      title: string;
+      blocks: { kind: string; text: string }[];
+      editUnit?: string;
+    }[];
+  };
+  const byId = new Map(live.units.map((unit) => [unit.id, unit]));
+  expect(byId.get("intro-1")?.title).toBe("La Voz de una Reina");
+  expect(byId.get("intro-5")?.editUnit).toBe("v2/intro-5");
+  expect(byId.get("intro-5")?.blocks.some(({ text }) => text === "Por qué existe este curso")).toBe(
+    true,
+  );
+  // Pages with the participant's answers are the program's own, unchanged.
+  for (const id of ["intro-2", "intro-3", "intro-4", "intro-7"]) {
+    const original = (manual as { units: { id: string; blocks: unknown[] }[] }).units.find(
+      (unit) => unit.id === id,
+    );
+    expect(byId.get(id)?.blocks).toEqual(original?.blocks as never);
+    expect(byId.get(id)?.editUnit).toBeUndefined();
+  }
+});

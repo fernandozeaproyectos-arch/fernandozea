@@ -44,6 +44,16 @@ Todas las clases siguen el mismo recorrido, en este orden:
 - **Comprueba:** repasas lo que te llevas y respondes un quiz de tres preguntas.
 - **Graba y entrega:** cuando un paso del entrenamiento te pide grabar, la diapositiva siguiente abre la grabadora para que lo hagas en ese momento. Una de esas grabaciones es tu entrega de la clase: el Coach Interactivo te da un reporte al instante y tu instructora o instructor te envía un informe de evaluación.
 
+**En tu certamen: los primeros diez segundos**
+
+Piensa en los momentos en que el jurado te conoce: cuando entras a la sala de la entrevista, cuando te presentas en el escenario y cuando dices tu nombre y tu estado en la presentación oficial. En los tres, lo primero que llega es la misma secuencia: cómo caminas, dónde te detienes, si miras a las personas y cuál es tu primera frase.
+
+- **Entrada:** camina a tu ritmo, detente por completo antes de hablar y mira primero a una persona del jurado.
+- **Primera frase:** tu nombre y una idea que solo tú puedes decir. «Soy Mariana y represento a una comunidad que convirtió un basurero en un parque» se recuerda; «soy Mariana, tengo 22 años y estudio Administración» no.
+- **Cierre de la presentación:** termina con una frase completa y una pausa, no con «y bueno, eso es todo».
+
+Tu diagnóstico de hoy no busca que lo hagas perfecto. Busca que veas con evidencia desde dónde empiezas, para que en la clase 12 puedas demostrar cuánto avanzaste.
+
 ## Lo que dice la evidencia
 
 - **Willis y Todorov (2006)** mostraron que las personas se forman juicios sobre confianza y competencia a partir de un rostro visto apenas una décima de segundo, y que más tiempo de exposición aumenta la seguridad del juicio más que su contenido. La primera impresión es rápida.

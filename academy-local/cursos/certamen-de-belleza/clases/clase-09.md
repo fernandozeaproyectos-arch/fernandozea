@@ -38,6 +38,17 @@ Frente a la cámara, mira al lente como si fuera los ojos de alguien a quien apr
 
 Antes de una entrevista con medios, define tus tres mensajes clave (por ejemplo: quién eres, tu causa y lo que invitas a hacer). Si te preguntan algo fuera de tema, responde brevemente y vuelve con naturalidad a uno de tus mensajes.
 
+**En tu certamen: tu agenda de medios**
+
+Desde que te inscribes, probablemente darás entrevistas en radio, televisión y transmisiones en vivo, y publicarás videos en tus redes. Cada formato es una oportunidad de repetir tus tres mensajes clave hasta que se asocien con tu nombre.
+
+- **Radio:** describe lo que haces con imágenes verbales; nadie ve tu vestido ni tu sonrisa.
+- **Televisión:** respuestas de 15 a 30 segundos. Si te interrumpen, ya dijiste lo importante.
+- **Transmisión en directo:** saluda por nombre a quien comenta y responde preguntas reales del chat.
+- **Video corto:** tu mensaje en los primeros tres segundos, una idea por video y una invitación al final.
+
+Antes de cada entrevista, pregunta cuánto dura, si es en vivo o grabada y quién más participa. Llegar con esa información y con tus tres mensajes clave escritos te da la seguridad de una profesional de la comunicación.
+
 ## Lo que dice la evidencia
 
 - **McLuhan (1964)** propuso que “el medio es el mensaje”: cada medio cambia la forma en que recibimos una idea. Adaptar la forma al canal no es superficial; es parte de comunicar bien.

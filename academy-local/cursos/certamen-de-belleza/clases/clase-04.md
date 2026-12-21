@@ -30,6 +30,17 @@ Las muletillas casi siempre llenan un silencio que nos incomoda. Por eso no se e
 
 En la entrevista y en la pregunta final, muchas candidatas empiezan a responder antes de que termine la pregunta. Así se pierden matices y terminan contestando otra cosa. Escuchar la pregunta completa, hacer una pausa y, si hace falta, parafrasearla (“si entiendo bien, me pregunta…”) te da segundos para ordenar tu idea y demuestra respeto por quien pregunta.
 
+**En tu certamen: las muletillas bajo presión**
+
+Las muletillas aumentan justo en los momentos que más importan: la pregunta final, una repregunta inesperada o una entrevista con medios. Por eso no basta con eliminarlas en una conversación tranquila; hay que entrenar la pausa con presión.
+
+- **Antes de responder:** escucha la pregunta completa, respira y empieza con tu postura. El silencio de dos segundos antes de hablar se ve como reflexión, no como duda.
+- **Muletillas de cierre:** «y pues eso», «¿no?», «o sea, sí». Prepara tu frase de cierre para no necesitarlas.
+- **Muletillas corporales:** acomodar el cabello, tocar la banda o balancearte. Elige una posición base para tus manos y regresa a ella.
+- **Escuchar también se ve:** mientras el jurado pregunta, quédate quieta y mira a quien habla. Asentir con calma muestra que entiendes.
+
+Graba tus respuestas de la ruleta con el Modo escenario encendido. Si logras pausar con murmullo y aplausos, lo lograrás en el certamen.
+
 ## Lo que dice la evidencia
 
 - **Clark y Fox Tree (2002)** analizaron grandes muestras de conversación y propusieron que “eh” y “em” funcionan como señales de que la persona está buscando qué decir y que la pausa siguiente será breve o larga. Son parte natural del habla, pero en exceso desvían la atención.

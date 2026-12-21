@@ -34,6 +34,17 @@ En un certamen hay una sonrisa que parece fija desde que subes hasta que bajas. 
 
 En la entrevista privada sueles estar sentada; en el escenario, de pie. Sentada: espalda apoyada sin recargarte del todo, pies firmes, manos visibles sobre las piernas o la mesa. De pie: peso repartido, sin balancearte, y desplazamientos solo cuando cambias de idea.
 
+**En tu certamen: el cuerpo en cada etapa**
+
+Tu lenguaje corporal se evalúa en momentos distintos, y cada uno pide algo diferente:
+
+- **Entrevista privada (sentada):** espalda erguida sin rigidez, manos visibles sobre las piernas o la mesa, y mirada para cada persona del panel.
+- **Presentación oficial (de pie):** pies plantados al hablar, manos en posición base y gestos solo para lo importante.
+- **Pregunta final (con micrófono):** una mano sostiene el micrófono siempre a la misma distancia; la otra acompaña tu idea con un gesto con intención.
+- **Mientras esperas o escuchas a otras participantes:** también te observan. Quietud, atención y una expresión amable.
+
+La sonrisa acompaña lo que dices: si te preguntan sobre un tema doloroso, una expresión seria y empática comunica más respeto que una sonrisa de escenario. Consulta también las Fichas 7 y 8 del Anexo H.
+
 ## Lo que dice la evidencia
 
 - **Mehrabian (1971)** estudió cómo las personas interpretan sentimientos cuando palabras sueltas y tono se contradicen. Su conclusión no significa que “el 93 % de la comunicación sea no verbal”, como suele repetirse, pero sí que la incongruencia hace que la gente dude de las palabras.

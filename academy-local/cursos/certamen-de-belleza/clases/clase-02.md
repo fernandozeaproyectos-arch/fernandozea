@@ -32,6 +32,17 @@ Sentir nervios es normal y no se elimina por completo. Lo que sí se entrena son
 
 La confianza se construye como la condición física: con cargas que aumentan poco a poco. Si tu único entrenamiento es el día del certamen, cada vez será igual de difícil. Si hablas en situaciones pequeñas y frecuentes (un video para tus redes, una presentación ante tu familia, una entrevista con una amiga que haga de jurado), tu cuerpo aprende que puede hacerlo.
 
+**En tu certamen: el día de la final**
+
+Los nervios del certamen tienen momentos predecibles: el ensayo general, la espera tras bambalinas, el anuncio de finalistas y el instante en que tomas el micrófono. Prepara qué hacer en cada uno, en lugar de esperar a sentirte tranquila.
+
+- **Tras bambalinas:** tres respiraciones 4-6, hombros abajo y tu primera frase repetida en voz baja.
+- **Al escuchar tu nombre:** camina, detente, sonríe y respira una vez antes de hablar. Nadie te apresura.
+- **Si te tiembla la voz:** baja el ritmo y apoya la voz en la respiración; el temblor se nota mucho menos de lo que sientes.
+- **Si te quedas en blanco:** regresa a la pregunta, di tu postura en una frase y desarrolla desde ahí.
+
+Tu escalera de exposición debe terminar en situaciones parecidas a la final: hablar con luces, con público desconocido y con tiempo límite. Cada escalón que subes antes del certamen es un escalón menos de miedo el día que cuenta.
+
 ## Lo que dice la evidencia
 
 - **Jamieson, Mendes, Blackstock y Schmader (2010)** encontraron que estudiantes a quienes se les explicó que la activación antes de un examen puede ayudar al rendimiento obtuvieron mejores resultados que el grupo de comparación.

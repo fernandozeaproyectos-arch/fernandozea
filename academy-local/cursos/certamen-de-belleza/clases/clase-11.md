@@ -40,6 +40,18 @@ En muchos certámenes, la pregunta final ocurre en el momento de mayor presión:
 
 Si te dan 30 segundos, entrena para terminar en 25. Si te cortan a la mitad de tu cierre, pierdes tu frase más importante. El cronómetro es tu aliado desde hoy.
 
+**En tu certamen: cómo se ve una gran pregunta final**
+
+Imagina la pregunta «¿Qué le dirías a una niña que quiere ser como tú?» con 45 segundos de tiempo.
+
+- **Postura (5 s):** «Le diría que no quiera ser como yo, sino la mejor versión de ella».
+- **Desarrollo (30 s):** una razón y un recurso. «Porque yo tardé años en dejar de compararme. Me di cuenta el día que una alumna de mi taller de lectura me dijo que quería escribir como ella misma, no como su maestra…».
+- **Cierre (10 s):** regresar a la idea con una frase que se pueda repetir. «Las coronas se comparten; las voces propias se construyen».
+
+Compárala con una respuesta que empieza «Es una excelente pregunta, muchas gracias…» y termina con «y por eso quiero ser reina». La primera responde, sostiene y deja una idea; la segunda consume el tiempo sin decir nada propio.
+
+Entrena con cronómetro visible hasta terminar en 40 segundos cuando te den 45: el margen te protege de un corte en tu mejor frase.
+
 ## Lo que dice la evidencia
 
 - **Kahneman, Fredrickson, Schreiber y Redelmeier (1993)** describieron la regla del pico y el final: recordamos una experiencia sobre todo por su momento más intenso y por cómo termina. Tu cierre pesa más de lo que crees.

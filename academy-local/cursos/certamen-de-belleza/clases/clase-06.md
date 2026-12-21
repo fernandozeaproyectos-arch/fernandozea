@@ -34,6 +34,16 @@ Te puede tocar una pregunta sobre algo que no conoces. Inventar es peor que reco
 
 La agilidad se apoya en lo que ya pensaste. Si tienes claras tus causas, tus valores, tus historias y tus datos verificados, cualquier pregunta puede conectarse con ellos. Tu Anexo D y tus fichas son tu banco de ideas.
 
+**En tu certamen: cuando la pregunta te sorprende**
+
+En la pregunta final y en la entrevista privada es frecuente recibir algo que no esperabas: un tema de actualidad, una pregunta personal o un dilema sin respuesta correcta. El objetivo no es tener todas las respuestas, sino mostrar cómo piensas.
+
+- **Pregunta de actualidad que conoces poco:** reconoce lo que no sabes, comparte el principio con el que lo analizarías y conecta con algo que sí conoces.
+- **Pregunta personal:** responde con honestidad y en positivo, sin justificarte de más ni contar más de lo que quieres compartir.
+- **Dilema:** elige una postura, explica tu razón y reconoce lo que tiene de valioso la otra opción.
+
+Las tres estructuras rápidas de esta clase (respuesta, razón y ejemplo; antes, ahora y después; qué pasa, por qué importa y qué propongo) son tu red de seguridad. Practícalas con temas al azar hasta que elegir una te tome menos de tres segundos.
+
 ## Lo que dice la evidencia
 
 - **Cowan (2001)** revisó investigaciones sobre la memoria de trabajo y concluyó que podemos mantener activos pocos elementos a la vez, alrededor de cuatro. Bajo presión, una estructura breve libera la mente para pensar en el contenido.

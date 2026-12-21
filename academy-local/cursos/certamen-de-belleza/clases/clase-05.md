@@ -42,6 +42,17 @@ No necesitas usar los cinco. Necesitas conocerlos para elegir el que mejor se ad
 
 Un dato inventado o mal citado puede costarte credibilidad en segundos, sobre todo frente a un jurado que conoce el tema. Si no recuerdas la cifra exacta, es mejor decir “según la UNESCO, millones de niñas no asisten a la escuela” que inventar un número. Para eso está tu **Anexo D · Mis fuentes y estadísticas**.
 
+**En tu certamen: responder primero frente al jurado**
+
+Los jurados escuchan decenas de respuestas el mismo día. Las que se recuerdan dicen su postura en la primera frase y la sostienen con algo concreto. Compara dos inicios a la pregunta «¿Qué significa para ti el liderazgo?»:
+
+- **Débil:** «Es una muy buena pregunta. El liderazgo es algo muy importante en la sociedad actual, y creo que todas las personas podemos ser líderes…».
+- **Fuerte:** «Para mí, liderar es hacer que otras personas crean que pueden. Lo aprendí coordinando a quince voluntarias en una campaña de lectura…».
+
+El segundo inicio ya respondió en la primera frase y anunció un ejemplo real. Esa es la estructura respuesta, razón y ejemplo.
+
+Prepara desde hoy tu **banco de ejemplos**: cinco experiencias breves de tu vida (tu causa, un logro, un error, una persona que te inspira y un momento difícil). Con ellas podrás sostener casi cualquier respuesta del jurado sin inventar nada.
+
 ## Lo que dice la evidencia
 
 - **Murdock (1962)** mostró el efecto de posición serial: recordamos mejor lo que se dice al principio y al final. Por eso tu primera frase y tu cierre son los lugares más valiosos de una respuesta.

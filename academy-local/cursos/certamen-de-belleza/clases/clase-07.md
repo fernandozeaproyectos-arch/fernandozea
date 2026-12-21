@@ -45,6 +45,17 @@ Antes de defender una idea, pregúntate:
 
 En un certamen pueden pedirte tu postura sobre un tema polémico. La forma más sólida y respetuosa de responder es reconocer primero la mejor versión de la postura contraria y después explicar la tuya. Eso demuestra madurez y hace tu argumento más creíble.
 
+**En tu certamen: temas polémicos con respeto**
+
+Los jurados preguntan cada vez más sobre temas que dividen opiniones: redes sociales, medio ambiente, igualdad, migración, salud mental o el valor mismo de los certámenes. No buscan una respuesta «correcta», sino criterio, respeto y claridad.
+
+- **Distingue antes de opinar:** ¿qué parte de lo que vas a decir es un hecho verificable y qué parte es tu opinión?
+- **Reconoce la otra postura:** «Entiendo a quienes piensan que…» antes de explicar la tuya muestra apertura y te da credibilidad.
+- **Evita absolutos:** «todos», «nunca», «siempre» suelen ser exageraciones fáciles de cuestionar.
+- **No descalifiques:** puedes estar en desacuerdo con una idea sin atacar a quienes la sostienen.
+
+Una reina representa a personas que piensan muy distinto entre sí. Responder con criterio y respeto a un tema difícil demuestra justo esa capacidad.
+
 ## Lo que dice la evidencia
 
 - **Nickerson (1998)** revisó décadas de investigación sobre el sesgo de confirmación y concluyó que es uno de los errores de razonamiento más extendidos, presente en contextos cotidianos y profesionales.
