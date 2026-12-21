@@ -3,7 +3,9 @@ import { ClipboardCheck, Download, FileText, Play } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Label } from "@/components/ui/label";
 import { Textarea } from "@/components/ui/textarea";
+import { previewCourseOptions } from "@/lib/campus-preview-courses";
 import {
+  courseAssignmentRequest,
   downloadInstructorManual,
   fetchInstructorManual,
   practiceRequest,
@@ -24,6 +26,82 @@ const PAYMENT_PRESETS = [
   { label: "Presencial · 2.º pago (1–7)", through: 7, hint: "Presencial en Guadalajara" },
   { label: "Curso completo (1–12)", through: 12, hint: "Último pago cubierto o pago total" },
 ];
+
+/** The course this student sees in the campus. */
+function CourseAssignment({ student }: { student: string }) {
+  const [saved, setSaved] = useState<string>();
+  const [course, setCourse] = useState("");
+  const [busy, setBusy] = useState(false);
+  const [message, setMessage] = useState("");
+  useEffect(() => {
+    let active = true;
+    void courseAssignmentRequest(student)
+      .then(({ course: current }) => {
+        if (!active) return;
+        setSaved(current);
+        setCourse(current);
+      })
+      .catch((error: Error) => {
+        if (active) setMessage(error.message);
+      });
+    return () => {
+      active = false;
+    };
+  }, [student]);
+
+  async function save() {
+    setBusy(true);
+    setMessage("");
+    try {
+      const result = await courseAssignmentRequest(student, course);
+      setSaved(result.course);
+      setMessage("Curso guardado. La persona lo verá al volver a cargar el campus.");
+    } catch (error) {
+      setMessage(error instanceof Error ? error.message : "No se guardó el curso.");
+    } finally {
+      setBusy(false);
+    }
+  }
+
+  return (
+    <div className="space-y-2">
+      <label htmlFor={`curso-${student}`} className="block text-sm font-medium">
+        Curso en el que está inscrita la persona
+      </label>
+      <p className="text-xs text-muted-foreground">
+        Es el curso que verá en el campus. Elígelo antes de habilitar las clases.
+      </p>
+      <div className="flex flex-wrap items-center gap-2">
+        <select
+          id={`curso-${student}`}
+          value={course}
+          disabled={busy || saved === undefined}
+          onChange={(event) => setCourse(event.currentTarget.value)}
+          className="rounded-md border border-input bg-background p-2 text-sm"
+        >
+          {saved === undefined && <option value="">Cargando…</option>}
+          {previewCourseOptions.map((option) => (
+            <option key={option.slug} value={option.slug}>
+              {option.label}
+            </option>
+          ))}
+        </select>
+        <Button
+          size="sm"
+          disabled={busy || saved === undefined || course === saved}
+          onClick={() => void save()}
+        >
+          Guardar curso
+        </Button>
+      </div>
+      {message && (
+        <p role="status" className="text-sm">
+          {message}
+        </p>
+      )}
+    </div>
+  );
+}
 
 export function ClassAccess({ student }: { student: string }) {
   const [grants, setGrants] = useState<number[]>();
@@ -59,6 +137,7 @@ export function ClassAccess({ student }: { student: string }) {
 
   return (
     <div className="w-full space-y-3 border-t border-border pt-3">
+      <CourseAssignment student={student} />
       {grants && (
         <>
           <fieldset disabled={busy}>

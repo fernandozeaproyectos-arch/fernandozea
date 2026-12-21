@@ -31,6 +31,12 @@ import { canReadManual } from "./manual-access";
 import { courseSlides } from "../components/campus/course-fields";
 import { instructorGuide } from "./instructor-guides.server";
 import {
+  DEFAULT_COURSE,
+  assignmentRequestSchema,
+  readCourseAssignments,
+  writeCourseAssignment,
+} from "./course-assignments.server";
+import {
   adminMutationSchema,
   questionEditSchema,
   readingEditSchema,
@@ -264,8 +270,11 @@ export async function handleCampus(request: Request, env: unknown): Promise<Resp
   const coach = endpoint === "/api/campus/coach";
   const certificates = endpoint === "/api/campus/certificate";
   const method = request.method;
+  // The administrator assigns each student's course through the course endpoint.
+  const courseAssignment =
+    endpoint === "/api/campus/course" && url.searchParams.get("view") === "course-assignment";
   const allowed =
-    admin || practice || laboratory || coach || certificates
+    admin || practice || laboratory || coach || certificates || courseAssignment
       ? ["GET", "POST"]
       : endpoint === "/api/campus/course" || endpoint === "/api/campus/manual"
         ? ["GET"]
@@ -289,7 +298,13 @@ export async function handleCampus(request: Request, env: unknown): Promise<Resp
   const bearer = authorization?.startsWith("Bearer ") ? authorization.slice(7) : undefined;
   const session = tokenSchema.safeParse(bearer ?? cookie);
   if (
-    (method === "GET" || admin || practice || laboratory || coach || certificates) &&
+    (method === "GET" ||
+      admin ||
+      practice ||
+      laboratory ||
+      coach ||
+      certificates ||
+      courseAssignment) &&
     !session.success
   )
     return reply(401, { error: "session" });
@@ -1135,6 +1150,48 @@ export async function handleCampus(request: Request, env: unknown): Promise<Resp
       if (!slug) return reply(400, { error: "course" });
       return reply(200, instructorGuide(slug));
     }
+    const storageKey = () => {
+      const key = z
+        .string()
+        .min(1)
+        .safeParse(bindings.SUPABASE_SERVICE_ROLE_KEY ?? bindings.ACADEMY_SUPABASE_SERVICE_KEY);
+      return key.success ? key.data : null;
+    };
+    if (url.searchParams.get("view") === "course-assignment") {
+      const permission = await rpc("academy_is_admin", {});
+      if (!permission.ok) return adminRpcError(permission);
+      if ((await permission.json()) !== true) return reply(403, { error: "access" });
+      const key = storageKey();
+      if (!key) return reply(503, { error: "course-assignment-storage" });
+      if (method === "POST") {
+        const body = assignmentRequestSchema.safeParse(await request.json().catch(() => null));
+        if (!body.success) return reply(400, { error: "input" });
+        try {
+          await writeCourseAssignment(
+            upstream,
+            key,
+            programId,
+            body.data.student,
+            body.data.course,
+          );
+        } catch {
+          return reply(503, { error: "course-assignment-storage" });
+        }
+        return reply(200, { course: body.data.course });
+      }
+      const student = z.string().uuid().safeParse(url.searchParams.get("student"));
+      try {
+        const stored = await readCourseAssignments(upstream, key, programId);
+        if (!student.success)
+          return reply(
+            200,
+            Object.fromEntries(Object.entries(stored).map(([id, { course }]) => [id, course])),
+          );
+        return reply(200, { course: stored[student.data]?.course ?? DEFAULT_COURSE });
+      } catch {
+        return reply(503, { error: "course-assignment-storage" });
+      }
+    }
     const studentPreview = url.searchParams.get("view") === "student-preview";
     if (studentPreview) {
       const permission = await rpc("academy_is_admin", {});
@@ -1142,17 +1199,33 @@ export async function handleCampus(request: Request, env: unknown): Promise<Resp
       if ((await permission.json()) !== true) return reply(403, { error: "access" });
     }
 
-    const requestedCourse = studentPreview
-      ? parsePreviewCourse(url.searchParams.get("curso"))
-      : null;
-    const { course, replaced } = previewCourse(
-      liveCourse(
-        studentPreview
-          ? await deps.readCourse(programId)
-          : await loadAuthorizedCourse(session.data, programId, deps),
-      ),
-      requestedCourse,
-    );
+    const authorized = studentPreview
+      ? await deps.readCourse(programId)
+      : await loadAuthorizedCourse(session.data, programId, deps);
+    // An enrolled student sees the course assigned to them; without an assignment (or if the
+    // assignment cannot be read), the enabled program's course, as before.
+    let requestedCourse = studentPreview ? parsePreviewCourse(url.searchParams.get("curso")) : null;
+    if (!studentPreview) {
+      const key = storageKey();
+      if (key) {
+        try {
+          const identity = await upstream("/auth/v1/user", publicKey, {
+            headers: { Authorization: `Bearer ${session.data}` },
+          });
+          const user = identity.ok
+            ? z.object({ id: z.string().uuid() }).safeParse(await identity.json())
+            : null;
+          if (user?.success) {
+            const assigned = (await readCourseAssignments(upstream, key, programId))[user.data.id]
+              ?.course;
+            if (assigned && assigned !== DEFAULT_COURSE) requestedCourse = assigned;
+          }
+        } catch {
+          requestedCourse = null;
+        }
+      }
+    }
+    const { course, replaced } = previewCourse(liveCourse(authorized), requestedCourse);
     const rewritten = course.units.some((unit) => "editUnit" in unit);
     let unlockedLessons = Array.from({ length: 12 }, (_, index) => index + 1);
     if (!studentPreview) {
@@ -1197,8 +1270,8 @@ export async function handleCampus(request: Request, env: unknown): Promise<Resp
     );
     return reply(200, {
       ...course,
-      // The enabled program is the pageant course; prepared courses are only shown in preview.
-      courseSlug: replaced && requestedCourse ? requestedCourse : "certamen-de-belleza",
+      // The enabled program's course, or the course assigned to the student (or previewed).
+      courseSlug: replaced && requestedCourse ? requestedCourse : DEFAULT_COURSE,
       units: orderedUnits(
         units.filter(({ id }) => !deleted.has(id)),
         readingEdits.find(

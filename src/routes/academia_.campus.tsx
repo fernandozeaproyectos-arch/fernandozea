@@ -237,7 +237,9 @@ function CampusMode({
         participantName={participantName}
         preview={preview}
         previewCourse={previewCourse}
-        studentManual={studentManual && !preview}
+        studentManual={
+          studentManual && !preview && state.course.courseSlug === "certamen-de-belleza"
+        }
         onLogout={() => void logout()}
       />
     );

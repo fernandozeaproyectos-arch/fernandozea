@@ -1047,3 +1047,82 @@ test("a class assignment becomes the student's practice attempt for that class",
   expect((await request(9)).status).toBe(403);
   expect(calls.some(({ path }) => path.includes("academy_practice_"))).toBe(false);
 });
+
+const studentId = "7d0f0a52-6a7b-4f4c-9a55-3b9d3c1f8e21";
+function studentFetch(assignments: unknown, writes: { path: string; body: string }[] = []) {
+  return mock(async (input: string, init: RequestInit = {}) => {
+    const path = new URL(input).pathname;
+    if (path.endsWith("/user")) return Response.json({ id: studentId });
+    if (path.endsWith("/academy_can_access_program")) return Response.json(true);
+    if (path.endsWith("/academy_is_admin")) return Response.json(true);
+    if (path.endsWith("/academy_my_lessons")) return Response.json([1, 2]);
+    if (path.endsWith("/academy_read_question_edits")) return Response.json([]);
+    if (path.endsWith("/academy_reading_edits")) return Response.json([]);
+    if (path.includes("/course-assignments/")) {
+      if (init.method === "POST") {
+        writes.push({ path, body: String(init.body) });
+        return Response.json({});
+      }
+      return assignments === null
+        ? new Response("not found", { status: 404 })
+        : Response.json(assignments);
+    }
+    return Response.json(manual);
+  }) as unknown as typeof fetch;
+}
+
+test("an enrolled student sees the course assigned by the administrator", async () => {
+  globalThis.fetch = studentFetch({
+    [studentId]: { course: "comunicacion-que-vende", updated_at: "2026-12-20T00:00:00Z" },
+  });
+  const response = await handleCampus(sessionRequest(), config);
+  expect(response.status).toBe(200);
+  const body = await response.json();
+  expect(body.courseSlug).toBe("comunicacion-que-vende");
+  const titles = body.units
+    .map(({ title }: { title: string }) => title)
+    .join(" | ")
+    .toLowerCase();
+  expect(titles).toContain("vender es ayudar a decidir");
+  expect(body.units.some(({ id }: { id: string }) => id === "clase-03")).toBe(false);
+});
+
+test("a student without an assigned course keeps La Voz de una Reina", async () => {
+  globalThis.fetch = studentFetch(null);
+  const response = await handleCampus(sessionRequest(), config);
+  expect(response.status).toBe(200);
+  expect((await response.json()).courseSlug).toBe("certamen-de-belleza");
+});
+
+test("only an administrator assigns a course, and only one of the six", async () => {
+  const writes: { path: string; body: string }[] = [];
+  globalThis.fetch = studentFetch(null, writes);
+  const post = (course: string) =>
+    handleCampus(
+      new Request(`${origin}/api/campus/course?view=course-assignment`, {
+        method: "POST",
+        headers: {
+          origin,
+          authorization: `Bearer ${token}`,
+          "content-type": "application/json",
+        },
+        body: JSON.stringify({ student: studentId, course }),
+      }),
+      config,
+    );
+  expect((await post("curso-inventado")).status).toBe(400);
+  const saved = await post("comunica-como-lider");
+  expect(saved.status).toBe(200);
+  expect(writes).toHaveLength(1);
+  expect(writes[0].path).toBe(
+    `/storage/v1/object/academy-private/course-assignments/${program}.json`,
+  );
+  expect(JSON.parse(writes[0].body)[studentId].course).toBe("comunica-como-lider");
+
+  globalThis.fetch = mock(async (input: string) =>
+    new URL(input).pathname.endsWith("/academy_is_admin")
+      ? Response.json(false)
+      : Response.json({}),
+  ) as unknown as typeof fetch;
+  expect((await post("comunica-como-lider")).status).toBe(403);
+});

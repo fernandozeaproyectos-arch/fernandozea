@@ -346,7 +346,7 @@ function Applicants() {
                 disabled={!!pending}
                 onClick={() => setManageAccess(manageAccess === applicant.id ? "" : applicant.id)}
               >
-                Gestionar clases
+                Curso y clases
               </Button>
             )}
             {applicant.status !== "pending" && (

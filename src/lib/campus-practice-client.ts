@@ -58,3 +58,29 @@ export async function downloadInstructorManual() {
   link.click();
   setTimeout(() => URL.revokeObjectURL(url), 1000);
 }
+
+/** Administrator: the course a student sees in the campus. */
+export async function courseAssignmentRequest(
+  student: string,
+  course?: string,
+): Promise<{ course: string }> {
+  const { data } = await supabase.auth.getSession();
+  if (!data.session) throw new Error("Vuelve a iniciar sesión.");
+  const response = await fetch(
+    `/api/campus/course?view=course-assignment&student=${encodeURIComponent(student)}`,
+    {
+      method: course ? "POST" : "GET",
+      cache: "no-store",
+      headers: {
+        Authorization: `Bearer ${data.session.access_token}`,
+        ...(course ? { "Content-Type": "application/json" } : {}),
+      },
+      body: course ? JSON.stringify({ student, course }) : undefined,
+      signal: AbortSignal.timeout(20000),
+    },
+  );
+  if (response.status === 401) throw new Error("Vuelve a iniciar sesión.");
+  if (response.status === 403) throw new Error("Tu cuenta no tiene permiso para esta acción.");
+  if (!response.ok) throw new Error("No se pudo consultar o guardar el curso. Intenta de nuevo.");
+  return response.json() as Promise<{ course: string }>;
+}

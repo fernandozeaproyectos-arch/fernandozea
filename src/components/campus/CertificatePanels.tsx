@@ -6,6 +6,8 @@ import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Textarea } from "@/components/ui/textarea";
 import { coachModalities, type CoachModality } from "@/lib/campus-coach";
+import { previewCourseOptions } from "@/lib/campus-preview-courses";
+import { courseAssignmentRequest } from "@/lib/campus-practice-client";
 import {
   certificateRequest,
   defaultCompetencies,
@@ -97,6 +99,19 @@ export function StudentRecord({ student, name }: { student: string; name: string
   const [notice, setNotice] = useState("");
   const [error, setError] = useState("");
   const [revision, setRevision] = useState(0);
+  // The diploma names the course the student is enrolled in; it can still be edited.
+  useEffect(() => {
+    let active = true;
+    void courseAssignmentRequest(student)
+      .then(({ course: slug }) => {
+        const label = previewCourseOptions.find((option) => option.slug === slug)?.label;
+        if (active && label) setCourse((current) => current || label);
+      })
+      .catch(() => undefined);
+    return () => {
+      active = false;
+    };
+  }, [student]);
 
   useEffect(() => {
     let active = true;
