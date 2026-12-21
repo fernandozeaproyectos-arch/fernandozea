@@ -1385,10 +1385,10 @@ export function CourseReader({
                         <img
                           src="/academia-instructor-campus.webp"
                           alt={`${INSTRUCTOR.name}, instructor del curso`}
-                          width={480}
-                          height={600}
+                          width={640}
+                          height={800}
                           loading="lazy"
-                          className="h-28 w-[5.6rem] shrink-0 rounded-xl object-cover object-top"
+                          className="h-40 w-32 shrink-0 rounded-xl object-cover object-top shadow-lg shadow-black/40 ring-1 ring-amber-200/30 sm:h-44 sm:w-[8.8rem]"
                         />
                         <div className="min-w-0 space-y-1">
                           <p className="text-xs font-semibold uppercase tracking-[0.14em] text-amber-200">
