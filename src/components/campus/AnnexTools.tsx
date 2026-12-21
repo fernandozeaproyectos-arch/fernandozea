@@ -20,6 +20,7 @@ import { Label } from "@/components/ui/label";
 import { Textarea } from "@/components/ui/textarea";
 import { PracticeStudio } from "./PracticeStudio";
 import { ReadingText } from "./ReadingText";
+import { TeleprompterTool } from "./Teleprompter";
 import type { CourseUnit } from "./types";
 import {
   annexSections,
@@ -85,6 +86,8 @@ export function AnnexWorkspace({ kind, ...props }: ToolProps & { kind: AnnexTool
   if (kind === "datos") return <FactsBank {...props} />;
   if (kind === "historias") return <StoryBank {...props} />;
   if (kind === "planificador") return <SpeechPlanner {...props} />;
+  if (kind === "teleprompter")
+    return <TeleprompterTool unit={props.unit} accountId={props.accountId} />;
   return <PhrasesBank {...props} />;
 }
 

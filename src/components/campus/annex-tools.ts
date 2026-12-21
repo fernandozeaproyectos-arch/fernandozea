@@ -6,7 +6,14 @@ import type { CourseUnit } from "./types";
  * the course files; this module only reads it.
  */
 export type AnnexToolKind =
-  "ruleta" | "gimnasio" | "bitacora" | "datos" | "frases" | "historias" | "planificador";
+  | "ruleta"
+  | "gimnasio"
+  | "bitacora"
+  | "datos"
+  | "frases"
+  | "historias"
+  | "planificador"
+  | "teleprompter";
 
 const toolByAnnex: Record<string, AnnexToolKind> = {
   "anexo-a": "ruleta",
@@ -16,6 +23,7 @@ const toolByAnnex: Record<string, AnnexToolKind> = {
   "anexo-e": "frases",
   "anexo-f": "historias",
   "anexo-g": "planificador",
+  "anexo-i": "teleprompter",
 };
 
 export type AnnexSection = { title: string; paragraphs: string[]; prompts: string[] };
@@ -34,6 +42,7 @@ export function annexToolKind(unit: CourseUnit | undefined): AnnexToolKind | und
     frases: parts.some(({ title }) => /^Tipos de frase/i.test(title)),
     historias: parts.some(({ title }) => /^Estructura de una historia/i.test(title)),
     planificador: parts.some(({ title }) => /^Mapa de audiencia/i.test(title)),
+    teleprompter: teleprompter(parts).levels.some(({ scripts }) => scripts.length > 0),
   };
   return ready[kind] ? kind : undefined;
 }
@@ -477,4 +486,84 @@ export function planTiming(sections: number[], available: number) {
     over: used > target,
     left: Math.round((target - used) * 100) / 100,
   };
+}
+
+/* ---------------------------- Anexo I · Teleprompter ---------------------------- */
+
+export type PromptToken = { kind: "word" | "pause" | "long"; text: string; emphasis?: boolean };
+export type PromptScript = {
+  title: string;
+  level: number;
+  paragraphs: PromptToken[][];
+  words: number;
+};
+export type PromptLevel = {
+  number: number;
+  name: string;
+  description: string;
+  wpm: number;
+  scripts: PromptScript[];
+};
+
+/** Seconds a script mark adds while reading: a short and a long pause. */
+export const PAUSE_SECONDS = { pause: 0.45, long: 1 };
+
+/** "Texto con / pausas, // pausas largas y **énfasis**" → tokens for the prompter. */
+export function promptTokens(text: string): PromptToken[] {
+  const tokens: PromptToken[] = [];
+  let emphasis = false;
+  for (const raw of text.split(/\s+/).filter(Boolean)) {
+    if (raw === "//") tokens.push({ kind: "long", text: "//" });
+    else if (raw === "/") tokens.push({ kind: "pause", text: "/" });
+    else {
+      const opens = raw.startsWith("**");
+      const closes = raw.replace(/[.,;:!?¡¿»)]+$/, "").endsWith("**");
+      if (opens) emphasis = true;
+      tokens.push({
+        kind: "word",
+        text: raw.replace(/\*\*/g, ""),
+        emphasis: emphasis || undefined,
+      });
+      if (closes) emphasis = false;
+    }
+  }
+  return tokens;
+}
+
+/** Time a token takes at a given speed (words per minute). */
+export const tokenSeconds = (token: PromptToken, wpm: number) =>
+  token.kind === "word" ? 60 / wpm : PAUSE_SECONDS[token.kind];
+
+export function scriptSeconds(script: PromptScript, wpm: number) {
+  return script.paragraphs.flat().reduce((total, token) => total + tokenSeconds(token, wpm), 0);
+}
+
+export function teleprompter(parts: AnnexSection[]) {
+  const levels: PromptLevel[] = [];
+  const guide: AnnexSection[] = [];
+  for (const part of parts) {
+    const level = part.title.match(/^Nivel (\d+) · (.+)$/);
+    if (level) {
+      const speed = field(part, "Velocidad sugerida")?.match(/\d+/);
+      levels.push({
+        number: Number(level[1]),
+        name: level[2].trim(),
+        description: plain(
+          part.paragraphs.find((text) => !/^velocidad sugerida:/i.test(plain(text))) ?? "",
+        ),
+        wpm: speed ? Number(speed[0]) : 120,
+        scripts: [],
+      });
+    } else if (/^Texto · /.test(part.title) && levels.length) {
+      const current = levels[levels.length - 1];
+      const paragraphs = part.paragraphs.map(promptTokens).filter((tokens) => tokens.length);
+      current.scripts.push({
+        title: part.title.replace(/^Texto · /, "").trim(),
+        level: current.number,
+        paragraphs,
+        words: paragraphs.flat().filter(({ kind }) => kind === "word").length,
+      });
+    } else guide.push(part);
+  }
+  return { guide, levels };
 }

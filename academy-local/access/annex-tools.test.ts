@@ -18,6 +18,9 @@ import {
   speechPlanner,
   storyBank,
   trainingLog,
+  promptTokens,
+  scriptSeconds,
+  teleprompter,
 } from "../../src/components/campus/annex-tools";
 import type { CourseUnit } from "../../src/components/campus/types";
 
@@ -40,6 +43,7 @@ for (const [name, course] of Object.entries(courses))
       "anexo-f",
       "anexo-g",
       "anexo-h",
+      "anexo-i",
     ]);
     // Anexo H (fichas de consulta) is reading, so it keeps its slides.
     expect(units.map(annexToolKind)).toEqual([
@@ -51,6 +55,7 @@ for (const [name, course] of Object.entries(courses))
       "historias",
       "planificador",
       undefined,
+      "teleprompter",
     ]);
     const [a, b, c, d, e, f, g] = units.map(annexSections);
     expect(storyBank(f).structure).toHaveLength(3);
@@ -164,4 +169,52 @@ test("gym list items with an arrow hide the answer until the student reveals it"
     expect(casual.chips[0]).not.toContain("→");
     expect(casual.answer).toBeTruthy();
   }
+});
+
+test("teleprompter scripts come in four levels and none passes a minute at its suggested speed", () => {
+  for (const manual of Object.values(courses)) {
+    const unit = (manual as { annexes: { id: string }[] }).annexes.find(
+      (annex) => annex.id === "anexo-i",
+    );
+    const { levels } = teleprompter(annexSections(unit as never));
+    expect(levels.map(({ number }) => number)).toEqual([1, 2, 3, 4]);
+    expect(levels.map(({ wpm }) => wpm)).toEqual([100, 120, 140, 155]);
+    for (const level of levels) {
+      expect(level.scripts.length).toBeGreaterThanOrEqual(4);
+      for (const script of level.scripts)
+        expect(scriptSeconds(script, level.wpm)).toBeLessThanOrEqual(60);
+    }
+    // Level 1 has no marks; higher levels teach pauses and emphasis.
+    expect(
+      levels[0].scripts
+        .flatMap(({ paragraphs }) => paragraphs.flat())
+        .every(({ kind }) => kind === "word"),
+    ).toBe(true);
+    const tokens = levels[3].scripts.flatMap(({ paragraphs }) => paragraphs.flat());
+    expect(tokens.some(({ kind }) => kind === "long")).toBe(true);
+    expect(tokens.some(({ emphasis }) => emphasis)).toBe(true);
+  }
+});
+
+test("prompt tokens read pauses and emphasis that spans several words", () => {
+  const tokens = promptTokens("Crecimos **un 18 por ciento**, / y ahora // seguimos.");
+  expect(tokens.map(({ kind }) => kind)).toEqual([
+    "word",
+    "word",
+    "word",
+    "word",
+    "word",
+    "pause",
+    "word",
+    "word",
+    "long",
+    "word",
+  ]);
+  expect(tokens.filter(({ emphasis }) => emphasis).map(({ text }) => text)).toEqual([
+    "un",
+    "18",
+    "por",
+    "ciento,",
+  ]);
+  expect(tokens[1].text).toBe("un");
 });
