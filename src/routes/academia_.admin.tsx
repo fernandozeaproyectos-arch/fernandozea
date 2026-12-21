@@ -41,9 +41,13 @@ export const Route = createFileRoute("/academia_/admin")({
       { title: "Administración del campus | Academia de Oratoria Fernando Zea" },
       {
         name: "description",
-        content: "Administración privada del alumnado, clases y materiales de Academia de Oratoria Fernando Zea.",
+        content:
+          "Administración privada del alumnado, clases y materiales de Academia de Oratoria Fernando Zea.",
       },
-      { property: "og:title", content: "Administración del campus | Academia de Oratoria Fernando Zea" },
+      {
+        property: "og:title",
+        content: "Administración del campus | Academia de Oratoria Fernando Zea",
+      },
       {
         property: "og:description",
         content: "Panel privado de administración de Academia de Oratoria Fernando Zea.",
@@ -146,7 +150,9 @@ function Admin() {
             </Link>
           </Button>
         </div>
-        <h1 data-campus-title className="font-display text-3xl sm:text-4xl">Administración del campus</h1>
+        <h1 data-campus-title className="font-display text-3xl sm:text-4xl">
+          Administración del campus
+        </h1>
       </header>
       <ManualReader kind="instructor" />
       <nav
@@ -580,7 +586,9 @@ function SectionOrder({
     <details className="rounded-lg border border-border p-3">
       <summary className="cursor-pointer font-medium">Reordenar secciones</summary>
       <p className="my-3 text-sm text-muted-foreground">
-        Arrastra los títulos o usa las flechas. Guarda el orden para aplicarlo al curso.
+        Arrastra los títulos o usa las flechas. Guarda el orden para aplicarlo al curso. El orden se
+        aplica dentro de cada parte del índice (Bienvenida, Tu punto de partida, Herramientas base,
+        Clases y cada grupo de anexos): las partes no se mezclan.
       </p>
       <ol className="space-y-2">
         {draft.map((unit, index) => (

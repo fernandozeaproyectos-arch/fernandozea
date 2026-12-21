@@ -233,7 +233,10 @@ function projectedQuestionEdits(edits: QuestionEdit[]): QuestionEdit[] {
   );
 }
 
-function orderedUnits<T extends { id: string }>(units: T[], storedOrder?: string): T[] {
+function orderedUnits<T extends { id: string; kind?: string }>(
+  units: T[],
+  storedOrder?: string,
+): T[] {
   if (!storedOrder) return units;
   let order: unknown;
   try {
@@ -254,9 +257,26 @@ function orderedUnits<T extends { id: string }>(units: T[], storedOrder?: string
   const activityRank = ranks.get("intro-7");
   if (activityRank !== undefined && !ranks.has("intro-7-diagnostico"))
     ranks.set("intro-7-diagnostico", activityRank + 0.5);
+  // A saved order that predates sections added later (new pages or annexes) is out of date:
+  // mixing it with the new sections would scatter them, so the default order applies.
+  if (units.some(({ id }) => !ranks.has(id))) return units;
+  // The order is followed inside each part of the index; the parts themselves never split.
   return [...units].sort(
-    (a, b) => (ranks.get(a.id) ?? order.length) - (ranks.get(b.id) ?? order.length),
+    (a, b) => indexPart(a) - indexPart(b) || ranks.get(a.id)! - ranks.get(b.id)!,
   );
+}
+
+/** The part of the student index a section belongs to, in reading order. */
+function indexPart(unit: { id: string; kind?: string }) {
+  if (unit.kind === "session") return 10;
+  if (unit.kind === "annex") {
+    const position = annexOrder.indexOf(unit.id);
+    if (position < 0) return 30;
+    return 20 + (position < 5 ? 0 : position < 8 ? 1 : position < 9 ? 2 : 3);
+  }
+  if (["intro-2", "intro-3", "intro-4", "intro-7-diagnostico"].includes(unit.id)) return 1;
+  if (["intro-6", "intro-6-contexto", "intro-7"].includes(unit.id)) return 2;
+  return 0;
 }
 
 const courseSchema = z.object({

@@ -580,10 +580,11 @@ test("reading edits are authorized and returned only for unlocked course units",
   expect((await saveOrder(["intro", "intro"])).status).toBe(409);
   const reversed = ["clase-12", "intro"];
   expect((await saveOrder(reversed, "reading")).status).toBe(200);
+  // The order applies inside each part of the index; the introduction never goes after a class.
   for (const view of ["questions", "reading"]) {
     expect(
       (await (await getCatalog(view)).json()).units.map(({ id }: { id: string }) => id),
-    ).toEqual(reversed);
+    ).toEqual(["intro", "clase-12"]);
   }
   const preview = await handleCampus(
     new Request(`${origin}/api/campus/course?view=student-preview`, {
@@ -591,7 +592,10 @@ test("reading edits are authorized and returned only for unlocked course units",
     }),
     config,
   );
-  expect((await preview.json()).units.map(({ id }: { id: string }) => id)).toEqual(reversed);
+  expect((await preview.json()).units.map(({ id }: { id: string }) => id)).toEqual([
+    "intro",
+    "clase-12",
+  ]);
 
   const deletion = { ...reading, block_index: deletedSectionIndex };
   expect(
@@ -630,13 +634,14 @@ test("introductory sections are separate in both catalogs and keep existing read
       { kind: "paragraph", text: "La comunicación en radio" },
     ],
   };
+  // "intro" belongs to the welcome part, so it stays before the base tools (intro-6).
   const ids = [
     "intro-5",
     "intro-5-filosofia",
     "intro-5-principios",
+    "intro",
     "intro-6",
     "intro-6-contexto",
-    "intro",
   ];
   globalThis.fetch = mock(async (input: string, init: RequestInit) => {
     const path = new URL(input).pathname;
@@ -681,10 +686,10 @@ test("introductory sections are separate in both catalogs and keep existing read
       expect(units[0].blocks).toEqual(training.blocks.slice(0, 1));
       expect(units[1].readingEdits).toEqual({ 1: "Filosofía editada" });
       expect(units[2].blocks).toEqual(training.blocks.slice(3));
-      expect(units[3].blocks).toEqual(resources.blocks.slice(0, 1));
-      expect(units[4].title).toBe("La comunicación cambia con el contexto");
-      expect(units[4].blocks).toEqual(resources.blocks.slice(1));
-      expect(units[4].readingEdits).toEqual({ 1: "Contexto editado" });
+      expect(units[4].blocks).toEqual(resources.blocks.slice(0, 1));
+      expect(units[5].title).toBe("La comunicación cambia con el contexto");
+      expect(units[5].blocks).toEqual(resources.blocks.slice(1));
+      expect(units[5].readingEdits).toEqual({ 1: "Contexto editado" });
     }
   }
 
@@ -1168,4 +1173,64 @@ test("La Voz de una Reina shows its rewritten reading pages and keeps the answer
     expect(byId.get(id)?.blocks).toEqual(original?.blocks as never);
     expect(byId.get(id)?.editUnit).toBeUndefined();
   }
+});
+
+test("a saved order from an earlier layout gives way to the default, and parts never split", async () => {
+  const units = (ids: string[]) =>
+    ids.map((id) => ({
+      id,
+      kind: id.startsWith("anexo") ? "annex" : id.startsWith("clase") ? "session" : "introduction",
+      title: id,
+      sourcePages: [],
+      blocks: [{ kind: "paragraph", text: id }],
+      ...(id.startsWith("clase") ? { sessionNumber: 1 } : {}),
+    }));
+  const run = async (stored: string[]) => {
+    globalThis.fetch = mock(async (input: string) => {
+      const path = new URL(input).pathname;
+      if (path.endsWith("/academy_is_admin")) return Response.json(true);
+      if (path.endsWith("/academy_read_question_edits")) return Response.json([]);
+      if (path.endsWith("/academy_reading_edits"))
+        return Response.json([
+          {
+            unit_id: sectionOrderUnit,
+            block_index: sectionOrderIndex,
+            body: JSON.stringify(stored),
+          },
+        ]);
+      return Response.json({
+        ...course,
+        units: units([
+          "intro-1",
+          "intro-8",
+          "clase-01",
+          "anexo-a",
+          "anexo-b",
+          "anexo-c",
+          "anexo-j",
+        ]),
+      });
+    }) as unknown as typeof fetch;
+    const response = await handleCampus(
+      new Request(`${origin}/api/campus/course?view=student-preview`, {
+        headers: { Authorization: `Bearer ${token}` },
+      }),
+      config,
+    );
+    return (await response.json()).units.map(({ id }: { id: string }) => id);
+  };
+  // Saved before the diploma page and the diction annex existed: the default order applies.
+  expect(await run(["intro-1", "clase-01", "anexo-a", "anexo-b", "anexo-c"])).toEqual([
+    "intro-1",
+    "intro-8",
+    "clase-01",
+    "anexo-c",
+    "anexo-j",
+    "anexo-b",
+    "anexo-a",
+  ]);
+  // A complete saved order is followed inside each part, without splitting the parts.
+  expect(
+    await run(["anexo-a", "intro-8", "anexo-b", "anexo-c", "anexo-j", "intro-1", "clase-01"]),
+  ).toEqual(["intro-8", "intro-1", "clase-01", "anexo-a", "anexo-b", "anexo-c", "anexo-j"]);
 });
