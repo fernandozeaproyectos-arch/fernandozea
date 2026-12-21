@@ -77,6 +77,26 @@ Material: lista Eventos
 
 Tiempo: 30 segundos
 
+## Juego · ¿Cómo se dice?
+
+Aparece una frase con un error frecuente del español hablado. Dila en voz alta ya corregida, con naturalidad, como si fuera parte de tu discurso. Después presiona **Ver respuesta** y compara.
+
+Material: lista Español correcto
+
+Tiempo: 10 segundos
+
+Reto extra: usa la forma correcta en una frase nueva sobre tu tema.
+
+## Juego · Abre con un objeto
+
+Recibes un objeto. Imagina que lo sacas del bolsillo o lo muestras en silencio al empezar tu presentación. Abre con él, conéctalo con tu mensaje y termina con tu idea principal en una frase. Un objeto inesperado despierta la curiosidad antes de que digas la primera palabra.
+
+Material: lista Objetos
+
+Tiempo: 30 segundos
+
+Reto extra: vuelve a mencionar el objeto en tu cierre para que la apertura y el final se respondan.
+
 ## Banco · Palabras
 
 Fácil: café, libro, bicicleta, mochila, curso de cocina, clases de guitarra, pastel, plantas, zapatos, agenda, lámpara, perfume, gimnasio, camisa, mascota
@@ -150,3 +170,54 @@ Avanzado: programa de liderazgo para empresas, conferencia para mil personas, fr
 - El cliente que más te enseñó
 - Vender sin presionar
 - La confianza como ventaja
+
+## Banco · Español correcto
+
+- Haiga sido como haiga sido, lo importante es el resultado. → Haya sido como haya sido. «Haiga» no es una forma correcta del verbo haber.
+- ¿Ya dijistes lo que piensas? → ¿Ya dijiste lo que piensas? En pasado, la segunda persona no lleva «s» final: dijiste, fuiste, viniste.
+- Ayer fuistes el primero en llegar. → Ayer fuiste el primero en llegar.
+- ¿A qué hora veniste? → ¿A qué hora viniste?
+- Ayer conducí dos horas para llegar. → Ayer conduje dos horas para llegar.
+- Hubieron muchas personas en el evento. → Hubo muchas personas en el evento. Con este sentido, «haber» se usa en singular.
+- Habemos muchos interesados en el proyecto. → Somos muchos los interesados en el proyecto.
+- Pienso de que es una buena idea. → Pienso que es una buena idea. Sobra el «de» (dequeísmo).
+- Me acuerdo que lo dijimos en la junta. → Me acuerdo de que lo dijimos en la junta. Aquí el «de» sí es necesario.
+- Más sin embargo, no estoy de acuerdo. → Sin embargo, no estoy de acuerdo. «Más sin embargo» repite la misma idea.
+- En base a los resultados, decidimos cambiar. → Con base en los resultados (o a partir de los resultados), decidimos cambiar.
+- Hay que preveer los riesgos. → Hay que prever los riesgos. «Prever» se escribe y se pronuncia con una sola «e».
+- No vino nadien a la reunión. → No vino nadie a la reunión.
+- Ellos dijieron que sí. → Ellos dijeron que sí.
+- Dejaron las sillas a la interperie. → Dejaron las sillas a la intemperie.
+- Vamos a negocear el precio. → Vamos a negociar el precio.
+- Llegamos temprano al aereopuerto. → Llegamos temprano al aeropuerto.
+- Según la metereología, va a llover. → Según la meteorología, va a llover.
+- Váyamos a comer después de la junta. → Vayamos a comer después de la junta. El acento va en «ya»: va-YA-mos.
+- Vamos a subir para arriba al escenario. → Vamos a subir al escenario. «Subir» ya indica hacia arriba.
+- Te lo vuelvo a repetir: es importante. → Te lo repito: es importante.
+- Hace tres años atrás empecé este proyecto. → Hace tres años empecé este proyecto (o: tres años atrás empecé este proyecto).
+- Te explico a grosso modo cómo funciona. → Te explico grosso modo cómo funciona.
+- La gente están muy contentos. → La gente está muy contenta. «Gente» es singular.
+- Me dijistes que ibas a venir. → Me dijiste que ibas a venir.
+
+## Banco · Objetos
+
+- Una llave
+- Un reloj de arena
+- Una foto vieja
+- Un boleto de avión
+- Una semilla
+- Una brújula
+- Una vela apagada
+- Un lápiz sin punta
+- Un celular apagado
+- Una carta escrita a mano
+- Un vaso medio lleno
+- Una pieza de rompecabezas
+- Un mapa doblado
+- Una moneda
+- Una curita
+- Una pila
+- Un paraguas cerrado
+- Un cuaderno en blanco
+- Unos zapatos desgastados
+- Un cronómetro

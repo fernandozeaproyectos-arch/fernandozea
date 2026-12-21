@@ -651,6 +651,7 @@ function AgilityGym({ unit, preview, accountId, onDraftChange }: ToolProps) {
   const [challenge, setChallenge] = useState<GymChallenge>();
   const [twist, setTwist] = useState(-1);
   const [round, setRound] = useState(0);
+  const [revealed, setRevealed] = useState(false);
   const [done, addDone] = useDailyCount(`campus-gimnasio:${accountId}:${unit.id}`);
   const game: GymGame | undefined = data.games[selected];
 
@@ -659,6 +660,7 @@ function AgilityGym({ unit, preview, accountId, onDraftChange }: ToolProps) {
     if (!target) return;
     setChallenge(drawChallenge(target, data.banks, nextLevel, Math.random, nextCount));
     setTwist(-1);
+    setRevealed(false);
     setRound((value) => value + 1);
   }
   useEffect(() => {
@@ -782,6 +784,17 @@ function AgilityGym({ unit, preview, accountId, onDraftChange }: ToolProps) {
                   {challenge.mission}
                 </p>
               )}
+              {challenge.answer &&
+                (revealed ? (
+                  <p className="campus-rise rounded-xl border border-emerald-300/50 bg-emerald-500/10 px-4 py-3 text-lg text-emerald-100">
+                    <b className="text-emerald-200">Respuesta: </b>
+                    {challenge.answer}
+                  </p>
+                ) : (
+                  <Button type="button" variant="outline" onClick={() => setRevealed(true)}>
+                    Ver respuesta
+                  </Button>
+                ))}
               {challenge.twists && twist >= 0 && (
                 <p
                   className="campus-rise rounded-xl border border-rose-300/50 bg-rose-500/10 px-4 py-3 text-lg text-rose-100"

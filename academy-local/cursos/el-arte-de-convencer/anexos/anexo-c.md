@@ -68,6 +68,22 @@ Tu bitácora es tu diario de práctica. Hablar bien se entrena como un deporte: 
 - Lectura en voz alta
 - Otra práctica
 
+
+## Escalera de práctica en la vida diaria
+
+La forma más eficaz de perder el miedo a hablar es hablar, empezando por situaciones fáciles y subiendo poco a poco. No necesitas un escenario: tu vida diaria está llena de oportunidades. Sube un escalón por semana y registra cada intento en tu bitácora.
+
+1. **Haz una pregunta en voz alta** en una clase, una junta o una conferencia.
+2. **Cuenta una anécdota** completa, con inicio, conflicto y cierre, en una comida con familia o amistades.
+3. **Di unas palabras** en un cumpleaños, una despedida o un brindis: un minuto, una historia y un buen deseo.
+4. **Presenta un tema o una propuesta** de tres minutos en una junta, una clase o una reunión de tu comunidad.
+5. **Habla ante personas que no conoces:** una asociación, la escuela de tus hijos, un grupo de tu colonia o una reunión de tu gremio.
+6. **Ofrécete como presentador, maestro de ceremonias o ponente** en un evento.
+
+**Para cada escalón:** prepara tu primera frase, tu mensaje en una idea y tu cierre. Después, anota en tu bitácora qué salió bien y qué cambiarías. Si un escalón te cuesta demasiado, repítelo antes de subir: el avance gradual reduce la ansiedad con más eficacia que lanzarte a lo más difícil.
+
+**Fuente:** Ebrahimi, O. V., Pallesen, S., Kenter, R. M. F. y Nordgreen, T. (2019). Psychological interventions for the fear of public speaking: A meta-analysis. *Frontiers in Psychology, 10*, 488.
+
 ## Mi compromiso de continuidad
 
 Al terminar las 12 clases, la práctica es lo que mantiene lo que aprendiste. Escribe cuándo, cuánto y cómo vas a seguir entrenando.

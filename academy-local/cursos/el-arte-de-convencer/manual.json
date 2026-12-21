@@ -6420,6 +6420,46 @@
     },
     {
      "kind": "heading",
+     "text": "Juego · ¿Cómo se dice?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Aparece una frase con un error frecuente del español hablado. Dila en voz alta ya corregida, con naturalidad, como si fuera parte de tu discurso. Después presiona **Ver respuesta** y compara."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Material: lista Español correcto"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Tiempo: 10 segundos"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Reto extra: usa la forma correcta en una frase nueva sobre tu tema."
+    },
+    {
+     "kind": "heading",
+     "text": "Juego · Abre con un objeto"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Recibes un objeto. Imagina que lo sacas del bolsillo o lo muestras en silencio al empezar tu presentación. Abre con él, conéctalo con tu mensaje y termina con tu idea principal en una frase. Un objeto inesperado despierta la curiosidad antes de que digas la primera palabra."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Material: lista Objetos"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Tiempo: 30 segundos"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Reto extra: vuelve a mencionar el objeto en tu cierre para que la apertura y el final se respondan."
+    },
+    {
+     "kind": "heading",
      "text": "Banco · Palabras"
     },
     {
@@ -6693,6 +6733,194 @@
     {
      "kind": "paragraph",
      "text": "• Nadie recicla en tu edificio aunque hay contenedores."
+    },
+    {
+     "kind": "heading",
+     "text": "Banco · Español correcto"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Haiga sido como haiga sido, lo importante es el resultado. → Haya sido como haya sido. «Haiga» no es una forma correcta del verbo haber."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• ¿Ya dijistes lo que piensas? → ¿Ya dijiste lo que piensas? En pasado, la segunda persona no lleva «s» final: dijiste, fuiste, viniste."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Ayer fuistes el primero en llegar. → Ayer fuiste el primero en llegar."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• ¿A qué hora veniste? → ¿A qué hora viniste?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Ayer conducí dos horas para llegar. → Ayer conduje dos horas para llegar."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Hubieron muchas personas en el evento. → Hubo muchas personas en el evento. Con este sentido, «haber» se usa en singular."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Habemos muchos interesados en el proyecto. → Somos muchos los interesados en el proyecto."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Pienso de que es una buena idea. → Pienso que es una buena idea. Sobra el «de» (dequeísmo)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Me acuerdo que lo dijimos en la junta. → Me acuerdo de que lo dijimos en la junta. Aquí el «de» sí es necesario."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Más sin embargo, no estoy de acuerdo. → Sin embargo, no estoy de acuerdo. «Más sin embargo» repite la misma idea."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• En base a los resultados, decidimos cambiar. → Con base en los resultados (o a partir de los resultados), decidimos cambiar."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Hay que preveer los riesgos. → Hay que prever los riesgos. «Prever» se escribe y se pronuncia con una sola «e»."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• No vino nadien a la reunión. → No vino nadie a la reunión."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Ellos dijieron que sí. → Ellos dijeron que sí."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Dejaron las sillas a la interperie. → Dejaron las sillas a la intemperie."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Vamos a negocear el precio. → Vamos a negociar el precio."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Llegamos temprano al aereopuerto. → Llegamos temprano al aeropuerto."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Según la metereología, va a llover. → Según la meteorología, va a llover."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Váyamos a comer después de la junta. → Vayamos a comer después de la junta. El acento va en «ya»: va-YA-mos."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Vamos a subir para arriba al escenario. → Vamos a subir al escenario. «Subir» ya indica hacia arriba."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Te lo vuelvo a repetir: es importante. → Te lo repito: es importante."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Hace tres años atrás empecé este proyecto. → Hace tres años empecé este proyecto (o: tres años atrás empecé este proyecto)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Te explico a grosso modo cómo funciona. → Te explico grosso modo cómo funciona."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• La gente están muy contentos. → La gente está muy contenta. «Gente» es singular."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Me dijistes que ibas a venir. → Me dijiste que ibas a venir."
+    },
+    {
+     "kind": "heading",
+     "text": "Banco · Objetos"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Una llave"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Un reloj de arena"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Una foto vieja"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Un boleto de avión"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Una semilla"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Una brújula"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Una vela apagada"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Un lápiz sin punta"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Un celular apagado"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Una carta escrita a mano"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Un vaso medio lleno"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Una pieza de rompecabezas"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Un mapa doblado"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Una moneda"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Una curita"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Una pila"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Un paraguas cerrado"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Un cuaderno en blanco"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Unos zapatos desgastados"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• Un cronómetro"
     }
    ]
   },
@@ -6904,6 +7132,46 @@
     {
      "kind": "paragraph",
      "text": "• Otra práctica"
+    },
+    {
+     "kind": "heading",
+     "text": "Escalera de práctica en la vida diaria"
+    },
+    {
+     "kind": "paragraph",
+     "text": "La forma más eficaz de perder el miedo a hablar es hablar, empezando por situaciones fáciles y subiendo poco a poco. No necesitas un escenario: tu vida diaria está llena de oportunidades. Sube un escalón por semana y registra cada intento en tu bitácora."
+    },
+    {
+     "kind": "paragraph",
+     "text": "1. **Haz una pregunta en voz alta** en una clase, una junta o una conferencia."
+    },
+    {
+     "kind": "paragraph",
+     "text": "2. **Cuenta una anécdota** completa, con inicio, conflicto y cierre, en una comida con familia o amistades."
+    },
+    {
+     "kind": "paragraph",
+     "text": "3. **Di unas palabras** en un cumpleaños, una despedida o un brindis: un minuto, una historia y un buen deseo."
+    },
+    {
+     "kind": "paragraph",
+     "text": "4. **Presenta un tema o una propuesta** de tres minutos en una junta, una clase o una reunión de tu comunidad."
+    },
+    {
+     "kind": "paragraph",
+     "text": "5. **Habla ante personas que no conoces:** una asociación, la escuela de tus hijos, un grupo de tu colonia o una reunión de tu gremio."
+    },
+    {
+     "kind": "paragraph",
+     "text": "6. **Ofrécete como presentador, maestro de ceremonias o ponente** en un evento."
+    },
+    {
+     "kind": "paragraph",
+     "text": "**Para cada escalón:** prepara tu primera frase, tu mensaje en una idea y tu cierre. Después, anota en tu bitácora qué salió bien y qué cambiarías. Si un escalón te cuesta demasiado, repítelo antes de subir: el avance gradual reduce la ansiedad con más eficacia que lanzarte a lo más difícil."
+    },
+    {
+     "kind": "paragraph",
+     "text": "**Fuente:** Ebrahimi, O. V., Pallesen, S., Kenter, R. M. F. y Nordgreen, T. (2019). Psychological interventions for the fear of public speaking: A meta-analysis. *Frontiers in Psychology, 10*, 488."
     },
     {
      "kind": "heading",
@@ -7474,7 +7742,7 @@
    "blocks": [
     {
      "kind": "paragraph",
-     "text": "Cuatro fichas breves para situaciones que aparecen en cualquier curso y en cualquier escenario: memorizar sin sonar a memoria, manejar interrupciones y audiencias difíciles, prepararte si eres introvertido y conducir reuniones que sirven. Consúltalas cuando las necesites."
+     "text": "Seis fichas breves para situaciones que aparecen en cualquier curso y en cualquier escenario: memorizar sin sonar a memoria, manejar interrupciones y audiencias difíciles, prepararte si eres introvertido, conducir reuniones que sirven, hablar un español impecable y cuidar tu imagen, el micrófono y el lugar. Consúltalas cuando las necesites."
     },
     {
      "kind": "heading",
@@ -7615,6 +7883,142 @@
     {
      "kind": "paragraph",
      "text": "**Fuentes:** Rogelberg, S. G. (2019). *The surprising science of meetings*. Oxford University Press. · Edmondson, A. (1999). Psychological safety and learning behavior in work teams. *Administrative Science Quarterly, 44*(2), 350–383."
+    },
+    {
+     "kind": "heading",
+     "text": "Ficha 5 · Habla un español impecable"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Un error de lenguaje no invalida tu mensaje, pero distrae y puede restarte credibilidad justo cuando más la necesitas. Es frecuente que una sola palabra mal dicha en un acto público se recuerde más que todo el discurso. La buena noticia: los errores frecuentes son pocos y se corrigen con atención."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• **Los verbos en pasado:** dijiste, fuiste, viniste (sin «s» final). Conduje, produje, traduje (no «conducí»). Haya (no «haiga»)."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• **El verbo «haber» como existencia va en singular:** hubo muchas personas, habrá cambios."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• **El «de» que sobra y el que falta:** «pienso que», «creo que» (sin «de»); «me acuerdo de que», «estoy seguro de que» (con «de»). Truco: cambia la frase por una pregunta. Si dices «¿de qué te acuerdas?», lleva «de»; si dices «¿qué piensas?», no lo lleva."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• **Redundancias:** subir para arriba, volver a repetir, más sin embargo, hace años atrás. Elimina la palabra que repite la idea."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• **Palabras que se suelen pronunciar mal:** prever, nadie, dijeron, intemperie, negociar, aeropuerto, meteorología, vayamos."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• **Expresiones que conviene cambiar:** «en base a» por «con base en» o «a partir de»; «a grosso modo» por «grosso modo»."
+    },
+    {
+     "kind": "paragraph",
+     "text": "**Si dudas de una palabra:** consúltala antes en el *Diccionario panhispánico de dudas* o cámbiala por otra que domines. En el escenario, la palabra más segura es la que puedes decir sin pensar."
+    },
+    {
+     "kind": "paragraph",
+     "text": "**Si te equivocas en vivo:** corrige con naturalidad («perdón, quise decir…») y continúa. Una corrección breve y tranquila transmite seguridad; disculparte varias veces llama más la atención que el error."
+    },
+    {
+     "kind": "paragraph",
+     "text": "**Importante:** el acento regional, las palabras propias de tu región y tu forma de hablar no son errores. Esta ficha trata de la norma común del español, no de sonar como otra persona."
+    },
+    {
+     "kind": "paragraph",
+     "text": "**Fuentes:** Real Academia Española y Asociación de Academias de la Lengua Española (2005). *Diccionario panhispánico de dudas*. Santillana. · Real Academia Española (2018). *Libro de estilo de la lengua española según la norma panhispánica*. Espasa."
+    },
+    {
+     "kind": "heading",
+     "text": "Ficha 6 · Tu imagen, el micrófono y el lugar"
+    },
+    {
+     "kind": "paragraph",
+     "text": "La audiencia se forma una primera impresión muy rápido, a veces en una fracción de segundo, aunque después la ajusta con lo que dices y haces. Cuida estos tres frentes para que nada distraiga de tu mensaje."
+    },
+    {
+     "kind": "paragraph",
+     "text": "**Tu imagen**"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• **Vístete según el contexto,** un poco más formal que tu audiencia. No hay una regla única: una conferencia de tecnología no es una ceremonia."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• **Que contraste con el fondo.** Si el fondo es oscuro, evita el negro; si es claro, evita el blanco. Pregunta antes de qué color es el escenario."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• **Comodidad primero.** Ropa y calzado que hayas usado antes, que te permitan moverte y respirar, y que no hagan ruido."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• **Nada que toques sin darte cuenta:** pulseras que suenan, plumas, llaves en el bolsillo."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• **En video y cámara,** evita rayas finas y estampados pequeños: vibran en pantalla."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• **Tu identidad es tuya.** Tu cuerpo, tu cultura y tu estilo no tienen que cambiar para hablar en público. La meta es que tu imagen acompañe tu mensaje, no que se parezca a la de otra persona."
+    },
+    {
+     "kind": "paragraph",
+     "text": "**El micrófono**"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• **De mano:** sostenlo de frente, a unos cinco centímetros de la boca y un poco abajo. No tapes la rejilla. Si giras la cabeza, gira el micrófono contigo."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• **De solapa:** colócalo al centro del pecho, a una mano por debajo de la barbilla. Mantén la cabeza al frente. Si te ayudan con la colocación, que sea en un momento tranquilo, no a la carrera."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• **De diadema:** ajústalo junto a la comisura de la boca, sin tocar los labios."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• **De atril:** ajusta la altura antes de empezar y mantén siempre la misma distancia."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• **Prueba de sonido:** di tu primera frase con tu volumen real, no «probando, uno, dos». No soples ni golpees el micrófono."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• **Regla de oro:** trata todo micrófono como si estuviera encendido, también en los pasillos y en el baño."
+    },
+    {
+     "kind": "paragraph",
+     "text": "**El lugar**"
+    },
+    {
+     "kind": "paragraph",
+     "text": "• **Llega con tiempo** y recorre el espacio: camina el escenario y siéntate en la última fila para ver lo que verá tu audiencia."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• **Revisa la técnica:** proyector, conexión, control para avanzar las diapositivas, luces, agua y reloj visible."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• **Lleva tu presentación en dos formatos y en dos lugares:** por ejemplo, el archivo original y un PDF, en tu computadora y en una memoria o en la nube."
+    },
+    {
+     "kind": "paragraph",
+     "text": "• **Plan B:** tu presentación debe funcionar sin diapositivas. Si falla el proyector, di con calma qué pasa, cuenta tu historia principal y sigue tu estructura de memoria."
+    },
+    {
+     "kind": "paragraph",
+     "text": "**Fuentes:** Willis, J. y Todorov, A. (2006). First impressions: Making up your mind after a 100-ms exposure to a face. *Psychological Science, 17*(7), 592–598."
     }
    ]
   }

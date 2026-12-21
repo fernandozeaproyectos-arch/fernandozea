@@ -1,6 +1,6 @@
 # Anexo H · Fichas de consulta
 
-Cuatro fichas breves para situaciones que aparecen en cualquier curso y en cualquier escenario: memorizar sin sonar a memoria, manejar interrupciones y audiencias difíciles, prepararte si eres introvertido y conducir reuniones que sirven. Consúltalas cuando las necesites.
+Seis fichas breves para situaciones que aparecen en cualquier curso y en cualquier escenario: memorizar sin sonar a memoria, manejar interrupciones y audiencias difíciles, prepararte si eres introvertido, conducir reuniones que sirven, hablar un español impecable y cuidar tu imagen, el micrófono y el lugar. Consúltalas cuando las necesites.
 
 ## Ficha 1 · Memorizar sin sonar a memoria
 
@@ -50,3 +50,53 @@ Ser introvertido no te impide comunicar bien. Introversión no es lo mismo que t
 - **Más corta es mejor.** Si planeas una hora, prueba con 45 minutos.
 
 **Fuentes:** Rogelberg, S. G. (2019). *The surprising science of meetings*. Oxford University Press. · Edmondson, A. (1999). Psychological safety and learning behavior in work teams. *Administrative Science Quarterly, 44*(2), 350–383.
+
+## Ficha 5 · Habla un español impecable
+
+Un error de lenguaje no invalida tu mensaje, pero distrae y puede restarte credibilidad justo cuando más la necesitas. Es frecuente que una sola palabra mal dicha en un acto público se recuerde más que todo el discurso. La buena noticia: los errores frecuentes son pocos y se corrigen con atención.
+
+- **Los verbos en pasado:** dijiste, fuiste, viniste (sin «s» final). Conduje, produje, traduje (no «conducí»). Haya (no «haiga»).
+- **El verbo «haber» como existencia va en singular:** hubo muchas personas, habrá cambios.
+- **El «de» que sobra y el que falta:** «pienso que», «creo que» (sin «de»); «me acuerdo de que», «estoy seguro de que» (con «de»). Truco: cambia la frase por una pregunta. Si dices «¿de qué te acuerdas?», lleva «de»; si dices «¿qué piensas?», no lo lleva.
+- **Redundancias:** subir para arriba, volver a repetir, más sin embargo, hace años atrás. Elimina la palabra que repite la idea.
+- **Palabras que se suelen pronunciar mal:** prever, nadie, dijeron, intemperie, negociar, aeropuerto, meteorología, vayamos.
+- **Expresiones que conviene cambiar:** «en base a» por «con base en» o «a partir de»; «a grosso modo» por «grosso modo».
+
+**Si dudas de una palabra:** consúltala antes en el *Diccionario panhispánico de dudas* o cámbiala por otra que domines. En el escenario, la palabra más segura es la que puedes decir sin pensar.
+
+**Si te equivocas en vivo:** corrige con naturalidad («perdón, quise decir…») y continúa. Una corrección breve y tranquila transmite seguridad; disculparte varias veces llama más la atención que el error.
+
+**Importante:** el acento regional, las palabras propias de tu región y tu forma de hablar no son errores. Esta ficha trata de la norma común del español, no de sonar como otra persona.
+
+**Fuentes:** Real Academia Española y Asociación de Academias de la Lengua Española (2005). *Diccionario panhispánico de dudas*. Santillana. · Real Academia Española (2018). *Libro de estilo de la lengua española según la norma panhispánica*. Espasa.
+
+## Ficha 6 · Tu imagen, el micrófono y el lugar
+
+La audiencia se forma una primera impresión muy rápido, a veces en una fracción de segundo, aunque después la ajusta con lo que dices y haces. Cuida estos tres frentes para que nada distraiga de tu mensaje.
+
+**Tu imagen**
+
+- **Vístete según el contexto,** un poco más formal que tu audiencia. No hay una regla única: una conferencia de tecnología no es una ceremonia.
+- **Que contraste con el fondo.** Si el fondo es oscuro, evita el negro; si es claro, evita el blanco. Pregunta antes de qué color es el escenario.
+- **Comodidad primero.** Ropa y calzado que hayas usado antes, que te permitan moverte y respirar, y que no hagan ruido.
+- **Nada que toques sin darte cuenta:** pulseras que suenan, plumas, llaves en el bolsillo.
+- **En video y cámara,** evita rayas finas y estampados pequeños: vibran en pantalla.
+- **Tu identidad es tuya.** Tu cuerpo, tu cultura y tu estilo no tienen que cambiar para hablar en público. La meta es que tu imagen acompañe tu mensaje, no que se parezca a la de otra persona.
+
+**El micrófono**
+
+- **De mano:** sostenlo de frente, a unos cinco centímetros de la boca y un poco abajo. No tapes la rejilla. Si giras la cabeza, gira el micrófono contigo.
+- **De solapa:** colócalo al centro del pecho, a una mano por debajo de la barbilla. Mantén la cabeza al frente. Si te ayudan con la colocación, que sea en un momento tranquilo, no a la carrera.
+- **De diadema:** ajústalo junto a la comisura de la boca, sin tocar los labios.
+- **De atril:** ajusta la altura antes de empezar y mantén siempre la misma distancia.
+- **Prueba de sonido:** di tu primera frase con tu volumen real, no «probando, uno, dos». No soples ni golpees el micrófono.
+- **Regla de oro:** trata todo micrófono como si estuviera encendido, también en los pasillos y en el baño.
+
+**El lugar**
+
+- **Llega con tiempo** y recorre el espacio: camina el escenario y siéntate en la última fila para ver lo que verá tu audiencia.
+- **Revisa la técnica:** proyector, conexión, control para avanzar las diapositivas, luces, agua y reloj visible.
+- **Lleva tu presentación en dos formatos y en dos lugares:** por ejemplo, el archivo original y un PDF, en tu computadora y en una memoria o en la nube.
+- **Plan B:** tu presentación debe funcionar sin diapositivas. Si falla el proyector, di con calma qué pasa, cuenta tu historia principal y sigue tu estructura de memoria.
+
+**Fuentes:** Willis, J. y Todorov, A. (2006). First impressions: Making up your mind after a 100-ms exposure to a face. *Psychological Science, 17*(7), 592–598.

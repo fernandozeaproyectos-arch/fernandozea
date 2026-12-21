@@ -269,6 +269,8 @@ export type GymChallenge = {
   mission?: string;
   /** Words that appear while the timer runs (Cambio de rumbo). */
   twists?: string[];
+  /** A hidden answer the student reveals after trying ("frase → respuesta" in a bank). */
+  answer?: string;
 };
 
 const letters = "ABCDEFGHIJLMNOPRSTUV".split("");
@@ -318,8 +320,11 @@ export function drawChallenge(
         ),
       };
     }
-    case "lista":
-      return { chips: [pick(banks.lists[game.list ?? ""] ?? [], rng) ?? ""] };
+    case "lista": {
+      const item = pick(banks.lists[game.list ?? ""] ?? [], rng) ?? "";
+      const [shown, answer] = item.split(/\s+→\s+/);
+      return answer ? { chips: [shown.trim()], answer: answer.trim() } : { chips: [item] };
+    }
     case "frase":
       return { chips: [pick(banks.phrases, rng) ?? ""] };
     default:

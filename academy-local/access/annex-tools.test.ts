@@ -142,3 +142,18 @@ test("the planner keeps a 10 % margin for questions", () => {
   });
   expect(planTiming([0.75, 2, 2, 0.5], 5).over).toBe(true);
 });
+
+test("gym list items with an arrow hide the answer until the student reveals it", () => {
+  for (const manual of Object.values(courses)) {
+    const unit = (manual as { annexes: { id: string }[] }).annexes.find(
+      (annex) => annex.id === "anexo-b",
+    );
+    const data = gym(annexSections(unit as never));
+    const game = data.games.find((item) => item.title === "¿Cómo se dice?");
+    expect(game?.list).toBe("español correcto");
+    const challenge = drawChallenge(game!, data.banks, 0, () => 0);
+    expect(challenge.chips[0]).not.toContain("→");
+    expect(challenge.answer?.length).toBeGreaterThan(5);
+    expect(data.games.some((item) => item.title === "Abre con un objeto")).toBe(true);
+  }
+});
