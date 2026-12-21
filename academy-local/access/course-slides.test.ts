@@ -59,7 +59,7 @@ test("prepared classes group by section, keep lead-ins with activities and make 
     "comunicacion-que-conecta",
     "el-arte-de-convencer",
     "comunica-como-lider",
-    "vende-con-confianza",
+    "comunicacion-que-vende",
   ]) {
     const prepared = require(`../cursos/${slug}/manual.json`) as {
       units: (Course["units"][number] & { quiz: unknown[] })[];

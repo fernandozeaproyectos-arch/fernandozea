@@ -4,7 +4,7 @@ import conecta from "../cursos/comunicacion-que-conecta/manual.json";
 import convencer from "../cursos/el-arte-de-convencer/manual.json";
 import impacto from "../cursos/habla-con-impacto/manual.json";
 import lider from "../cursos/comunica-como-lider/manual.json";
-import vende from "../cursos/vende-con-confianza/manual.json";
+import vende from "../cursos/comunicacion-que-vende/manual.json";
 import {
   annexSections,
   annexToolKind,

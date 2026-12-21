@@ -3,8 +3,7 @@
 // de entorno VITE_GA4_ID / VITE_META_PIXEL_ID) para activar la medición.
 // GA4:  G-XXXXXXXXXX      ·  Meta Pixel: 1234567890123456
 // ---------------------------------------------------------------------------
-export const GA4_ID: string =
-  (import.meta.env.VITE_GA4_ID as string | undefined) ?? "G-HXKX5DLT5Z";
+export const GA4_ID: string = (import.meta.env.VITE_GA4_ID as string | undefined) ?? "G-HXKX5DLT5Z";
 export const META_PIXEL_ID: string =
   (import.meta.env.VITE_META_PIXEL_ID as string | undefined) ?? "";
 
@@ -12,7 +11,10 @@ declare global {
   interface Window {
     dataLayer?: unknown[];
     gtag?: (...args: unknown[]) => void;
-    fbq?: ((...args: unknown[]) => void) & { callMethod?: (...args: unknown[]) => void; queue?: unknown[] };
+    fbq?: ((...args: unknown[]) => void) & {
+      callMethod?: (...args: unknown[]) => void;
+      queue?: unknown[];
+    };
     _fbq?: unknown;
   }
 }

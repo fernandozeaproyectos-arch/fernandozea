@@ -1,4 +1,4 @@
-# Comunicación que Conecta
+# Conversaciones que Conectan
 ### Comunicación asertiva, empática y emocionalmente inteligente · Método Fernando Zea · Edición 2027
 
 > **Estado:** base de trabajo para revisión. Contenido original de la academia. Un programa de otra
@@ -10,11 +10,11 @@
 ## 1. Por qué existe este curso
 
 **Habla con Impacto** entrena a la persona frente a un público: un discurso, una presentación, una
-entrevista. **Comunicación que Conecta** entrena la comunicación **de persona a persona**: pedir,
+entrevista. **Conversaciones que Conectan** entrena la comunicación **de persona a persona**: pedir,
 decir que no, escuchar, dar y recibir retroalimentación, sostener una conversación difícil sin
 romper la relación y proyectar una reputación coherente. Son los dos lados del mismo método:
 
-| | Habla con Impacto | Comunicación que Conecta |
+| | Habla con Impacto | Conversaciones que Conectan |
 |---|---|---|
 | Escenario | Uno frente a muchos | Uno frente a uno y en equipo |
 | Pregunta central | ¿Cómo hago que mi mensaje se recuerde? | ¿Cómo digo lo que pienso sin dañar la relación? |

@@ -98,7 +98,7 @@ Al comparar, su calificación en “Conclusión primero” subió de 2 a 5, y su
 - **Tu avance tiene evidencia.** Dos grabaciones, la misma rúbrica y tres mejoras que puedes demostrar.
 - **La habilidad se mantiene con práctica.** Un plan con días y horas concretos convierte la intención en hábito.
 - **Lo que practicaste:** preparar, ensayar y grabar tu presentación ejecutiva final, compararla con tu diagnóstico y diseñar tu plan de 90 días.
-- **Lo que sigue:** tu Entrenamiento Continuo en el Club de Oratoria y, si quieres profundizar, El Arte de Convencer para la persuasión y Comunicación que Conecta para las conversaciones uno a uno.
+- **Lo que sigue:** tu Entrenamiento Continuo en el Club de Oratoria y, si quieres profundizar, El Arte de Convencer para la persuasión y Conversaciones que Conectan para las conversaciones uno a uno.
 
 ## Comprueba lo aprendido
 

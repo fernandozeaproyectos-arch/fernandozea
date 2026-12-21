@@ -2,7 +2,7 @@
 
 Al terminar el curso puedes recibir uno de dos documentos con folio único y código QR que cualquier persona puede verificar en fernandozea.com/verificar. El diploma acredita que alcanzaste el nivel del curso; la constancia, que participaste.
 
-**Diploma de Vende con Confianza**
+**Diploma de Comunicación que Vende**
 
 Lo recibes cuando cumples los cuatro requisitos:
 

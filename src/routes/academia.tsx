@@ -688,7 +688,7 @@ function Academia() {
             <WhatsAppButton
               motion
               message={
-                "Hola, me interesa un curso de la Academia de Oratoria.\n\nCurso (Habla con Impacto, Comunicación que Conecta, El Arte de Convencer o Certámenes de Belleza): \nModalidad (autodidacta, Zoom o presencial en Guadalajara): \nFormato (personalizado o semipersonalizado): "
+                "Hola, me interesa un curso de la Academia de Oratoria.\n\nCurso (Habla con Impacto, Conversaciones que Conectan, El Arte de Convencer o La Voz de una Reina): \nModalidad (autodidacta, Zoom o presencial en Guadalajara): \nFormato (personalizado o semipersonalizado): "
               }
             >
               Solicitar inscripción por WhatsApp

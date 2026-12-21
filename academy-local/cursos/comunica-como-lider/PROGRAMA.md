@@ -12,7 +12,7 @@
 
 La comunicación en el trabajo es la necesidad más frecuente de quienes llegan a la academia, y
 ninguno de los cursos la cubría completa. Habla con Impacto enseña a hablar en público;
-Comunicación que Conecta, las conversaciones uno a uno; El Arte de Convencer, la persuasión. Este
+Conversaciones que Conectan, las conversaciones uno a uno; El Arte de Convencer, la persuasión. Este
 curso aplica todo eso a las situaciones que se repiten en cualquier organización: presentar
 resultados ante un comité, defender una propuesta, conducir reuniones, presentar en línea, responder
 preguntas difíciles y comunicar cambios y malas noticias.

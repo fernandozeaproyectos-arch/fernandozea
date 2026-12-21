@@ -38,7 +38,7 @@ export const EL_ARTE_DE_CONVENCER = "el-arte-de-convencer";
 /** En preparación: solo en la vista de administrador hasta que se publique en el catálogo. */
 export const COMUNICA_COMO_LIDER = "comunica-como-lider";
 /** En preparación: solo en la vista de administrador hasta que se publique en el catálogo. */
-export const VENDE_CON_CONFIANZA = "vende-con-confianza";
+export const COMUNICACION_QUE_VENDE = "comunicacion-que-vende";
 
 /** Las clases presenciales se imparten solo en Guadalajara. */
 export const GUADALAJARA = {
@@ -58,7 +58,7 @@ export const academyCourses = [
     slug: HABLA_CON_IMPACTO,
     kind: "course",
     label: "Habla con Impacto",
-    title: "Habla con Impacto: curso de oratoria y comunicación",
+    title: "Habla con Impacto: curso de oratoria para hablar en público",
     description:
       "Curso de oratoria y hablar en público del Método Fernando Zea para cualquier persona: confianza, mensaje, historias, estructura, voz, lenguaje corporal, persuasión, improvisación y comunicación en cámara y medios. 12 clases: autodidacta con tres clases en vivo o mentoría en vivo por Zoom o presencial en Guadalajara.",
     audience:
@@ -90,8 +90,8 @@ export const academyCourses = [
   {
     slug: "certamen-de-belleza",
     kind: "course",
-    label: "Curso Especializado en Certámenes de Belleza",
-    title: "Curso Especializado en Certámenes de Belleza",
+    label: "La Voz de una Reina",
+    title: "La Voz de una Reina: curso de oratoria para certámenes de belleza",
     description:
       "Prepara tus entrevistas con el jurado, la pregunta final y tu presencia en el escenario. Curso de 12 clases: autodidacta con tres clases en vivo o mentoría en vivo por Zoom o presencial en Guadalajara.",
     audience:
@@ -123,8 +123,8 @@ export const academyCourses = [
   {
     slug: COMUNICACION_QUE_CONECTA,
     kind: "course",
-    label: "Comunicación que Conecta",
-    title: "Comunicación que Conecta: curso de comunicación asertiva y empática",
+    label: "Conversaciones que Conectan",
+    title: "Conversaciones que Conectan: curso de comunicación asertiva y empática",
     description:
       "Curso de comunicación asertiva, escucha activa, comunicación no violenta, inteligencia emocional y conversaciones difíciles del Método Fernando Zea. 12 clases: autodidacta con tres clases en vivo o mentoría en vivo por Zoom o presencial en Guadalajara.",
     audience:

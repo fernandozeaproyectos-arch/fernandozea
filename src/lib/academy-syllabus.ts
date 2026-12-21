@@ -300,7 +300,7 @@ export const academySyllabus: Record<string, SyllabusClass[]> = {
         "Presenta tu proyecto ante un comité, compáralo con tu diagnóstico y diseña tu plan de 90 días.",
     },
   ],
-  "vende-con-confianza": [
+  "comunicacion-que-vende": [
     {
       title: "Punto de partida: vender es ayudar a decidir",
       detail:

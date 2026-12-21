@@ -2,7 +2,7 @@
 
 Al terminar el curso puedes recibir uno de dos documentos con folio único y código QR que cualquier persona puede verificar en fernandozea.com/verificar. El diploma acredita que alcanzaste el nivel del curso; la constancia, que participaste.
 
-**Diploma del Curso Especializado en Certámenes de Belleza**
+**Diploma de La Voz de una Reina**
 
 Lo recibes cuando cumples los cuatro requisitos:
 

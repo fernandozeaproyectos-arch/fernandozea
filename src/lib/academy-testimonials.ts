@@ -74,7 +74,9 @@ function vttSeconds(vtt: string) {
   const ends = [...vtt.matchAll(/--> (\d+):(\d+):(\d+)\.(\d+)/g)];
   const last = ends.at(-1);
   if (!last) return 0;
-  return Math.ceil(Number(last[1]) * 3600 + Number(last[2]) * 60 + Number(last[3]) + Number(last[4]) / 1000);
+  return Math.ceil(
+    Number(last[1]) * 3600 + Number(last[2]) * 60 + Number(last[3]) + Number(last[4]) / 1000,
+  );
 }
 
 export const academyTestimonials = TESTIMONIALS.map((entry) => {

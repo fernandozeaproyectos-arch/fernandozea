@@ -7,7 +7,7 @@ export const ACADEMY_PHILOSOPHY =
 export const ACADEMY_MOTTO = "Pensar. Cuestionar. Comunicar.";
 
 /** Descripción para buscadores: cursos, modalidad autodidacta y filosofía. */
-export const ACADEMY_DESCRIPTION = `Cursos de oratoria y hablar en público del Método Fernando Zea: Habla con Impacto, Comunicación que Conecta, El Arte de Convencer y Curso Especializado en Certámenes de Belleza. Autodidacta con clases en vivo desde ${paymentAmount(AUTODIDACTA_MXN, "mxn")} MXN o mentoría en vivo. ${ACADEMY_MOTTO}`;
+export const ACADEMY_DESCRIPTION = `Cursos de oratoria y hablar en público del Método Fernando Zea: Habla con Impacto, Conversaciones que Conectan, El Arte de Convencer y La Voz de una Reina (oratoria para certámenes de belleza). Autodidacta con clases en vivo desde ${paymentAmount(AUTODIDACTA_MXN, "mxn")} MXN o mentoría en vivo. ${ACADEMY_MOTTO}`;
 
 export const INSTRUCTOR = {
   name: "Fernando Zea",
@@ -119,7 +119,7 @@ export const ACADEMY_FAQ = [
   {
     question: "¿Qué curso me conviene?",
     answer:
-      "Si quieres perder el miedo y hablar en público con seguridad, empieza por Habla con Impacto. Si lo que más te cuesta es expresarte con las personas (decir que no, escuchar, dar retroalimentación o manejar conflictos), elige Comunicación que Conecta. Si necesitas convencer con evidencia e historias, vender ideas o debatir, elige El Arte de Convencer. Si participas en certámenes, el Curso Especializado en Certámenes de Belleza. Todos tienen 12 clases, las mismas modalidades y el mismo tronco común.",
+      "Si quieres perder el miedo y hablar en público con seguridad, empieza por Habla con Impacto. Si lo que más te cuesta es expresarte con las personas (decir que no, escuchar, dar retroalimentación o manejar conflictos), elige Conversaciones que Conectan. Si necesitas convencer con evidencia e historias, vender ideas o debatir, elige El Arte de Convencer. Si participas en certámenes de belleza, elige La Voz de una Reina. Todos tienen 12 clases, las mismas modalidades y el mismo tronco común.",
   },
   {
     question: "¿Necesito experiencia previa para tomar un curso?",
@@ -173,7 +173,7 @@ export const ACADEMY_FAQ = [
   {
     question: "¿Qué hago al terminar un curso?",
     answer:
-      "Puedes seguir practicando en el Club de Oratoria del Entrenamiento Continuo: cuatro clases en vivo por mensualidad con improvisación, discursos preparados, evaluación y un torneo semestral. También puedes tomar otro curso de la academia: Habla con Impacto, Comunicación que Conecta y El Arte de Convencer se complementan.",
+      "Puedes seguir practicando en el Club de Oratoria del Entrenamiento Continuo: cuatro clases en vivo por mensualidad con improvisación, discursos preparados, evaluación y un torneo semestral. También puedes tomar otro curso de la academia: Habla con Impacto, Conversaciones que Conectan y El Arte de Convencer se complementan.",
   },
   {
     question: "¿Puedo entrar al Club de Oratoria sin haber tomado un curso?",

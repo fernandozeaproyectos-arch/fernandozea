@@ -5,7 +5,7 @@ export const previewCourseSlugs = [
   "comunicacion-que-conecta",
   "el-arte-de-convencer",
   "comunica-como-lider",
-  "vende-con-confianza",
+  "comunicacion-que-vende",
 ] as const;
 export type PreviewCourseSlug = (typeof previewCourseSlugs)[number];
 
@@ -17,12 +17,12 @@ export const previewCourseOptions: {
 }[] = [
   {
     slug: "certamen-de-belleza",
-    label: "Curso Especializado en Certámenes de Belleza",
+    label: "La Voz de una Reina",
     ready: true,
   },
   { slug: "habla-con-impacto", label: "Habla con Impacto", ready: true },
-  { slug: "comunicacion-que-conecta", label: "Comunicación que Conecta", ready: true },
+  { slug: "comunicacion-que-conecta", label: "Conversaciones que Conectan", ready: true },
   { slug: "el-arte-de-convencer", label: "El Arte de Convencer", ready: true },
   { slug: "comunica-como-lider", label: "Comunica como Líder", ready: true },
-  { slug: "vende-con-confianza", label: "Vende con Confianza", ready: true },
+  { slug: "comunicacion-que-vende", label: "Comunicación que Vende", ready: true },
 ];

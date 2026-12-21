@@ -1,4 +1,5 @@
-export type CtaTo = "/servicios/comunicacion-pr" | "/servicios/marketing-digital" | "/medios-propios";
+export type CtaTo =
+  "/servicios/comunicacion-pr" | "/servicios/marketing-digital" | "/medios-propios";
 
 export type Post = {
   slug: string;
@@ -13,8 +14,14 @@ export type Post = {
   cta: { label: string; to: CtaTo };
 };
 
-const PR = { label: "Ver servicio de Comunicación y PR", to: "/servicios/comunicacion-pr" } as const;
-const MD = { label: "Ver servicio de Marketing Digital", to: "/servicios/marketing-digital" } as const;
+const PR = {
+  label: "Ver servicio de Comunicación y PR",
+  to: "/servicios/comunicacion-pr",
+} as const;
+const MD = {
+  label: "Ver servicio de Marketing Digital",
+  to: "/servicios/marketing-digital",
+} as const;
 
 export const POSTS: Post[] = [
   {

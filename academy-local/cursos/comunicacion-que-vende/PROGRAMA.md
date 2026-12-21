@@ -1,4 +1,4 @@
-# Vende con Confianza
+# Comunicación que Vende
 ### Comunicación para vender productos, servicios, eventos y desde el escenario · Método Fernando Zea · Edición 2027
 
 > **Estado:** base de trabajo para revisión, visible solo en la vista de administrador. Contenido
@@ -18,7 +18,7 @@ cursos que prometen “ventas millonarias” con urgencias falsas y presión des
 curso ofrece lo contrario y lo convierte en su ventaja: **vender con confianza**, con la misma ética
 que El Arte de Convencer, aplicada a la venta.
 
-| | El Arte de Convencer | Vende con Confianza |
+| | El Arte de Convencer | Comunicación que Vende |
 |---|---|---|
 | Pregunta central | ¿Cómo convenzo sin manipular? | ¿Cómo vendo lo que ofrezco sin presionar? |
 | Ejes | Argumentación, falacias, historias, influencia, retórica | Escucha, propuesta de valor, objeciones, marca personal, eventos, escenario |

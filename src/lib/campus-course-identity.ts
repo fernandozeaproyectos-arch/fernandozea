@@ -15,43 +15,43 @@ const critical = { id: "criterio", label: "Pensamiento crítico" } as const;
 
 const identities: Record<string, CourseIdentity> = {
   "certamen-de-belleza": {
-    name: "Curso Especializado en Certámenes de Belleza",
-    tagline: "Oratoria, pensamiento crítico y comunicación de alto impacto para certámenes",
+    name: "La Voz de una Reina",
+    tagline: "Curso de oratoria para certámenes de belleza: entrevista, pregunta final y discurso",
     stage: "from-slate-950 via-slate-950 to-fuchsia-950",
     accent: "text-pink-200",
     practice: [{ id: "certamen", label: "Certamen de belleza" }, critical],
   },
   "habla-con-impacto": {
     name: "Habla con Impacto",
-    tagline: "Oratoria, pensamiento crítico y comunicación estratégica",
+    tagline: "Curso de oratoria para hablar en público con seguridad",
     stage: "from-slate-950 via-slate-950 to-blue-950",
     accent: "text-sky-200",
     practice: [critical],
   },
   "comunicacion-que-conecta": {
-    name: "Comunicación que Conecta",
-    tagline: "Comunicación asertiva, empática y emocionalmente inteligente",
+    name: "Conversaciones que Conectan",
+    tagline: "Curso de comunicación asertiva, escucha activa e inteligencia emocional",
     stage: "from-slate-950 via-slate-950 to-teal-950",
     accent: "text-teal-200",
     practice: [critical],
   },
   "el-arte-de-convencer": {
     name: "El Arte de Convencer",
-    tagline: "Persuasión ética, argumentación y storytelling",
+    tagline: "Curso de persuasión, argumentación y storytelling",
     stage: "from-slate-950 via-slate-950 to-amber-950",
     accent: "text-amber-200",
     practice: [critical],
   },
   "comunica-como-lider": {
     name: "Comunica como Líder",
-    tagline: "Presentaciones, reuniones y pitch para tu trabajo",
+    tagline: "Curso de comunicación ejecutiva, presentaciones efectivas y liderazgo",
     stage: "from-slate-950 via-slate-950 to-indigo-950",
     accent: "text-indigo-200",
     practice: [critical],
   },
-  "vende-con-confianza": {
-    name: "Vende con Confianza",
-    tagline: "Comunicación para vender productos, servicios, eventos y desde el escenario",
+  "comunicacion-que-vende": {
+    name: "Comunicación que Vende",
+    tagline: "Curso de comunicación para ventas, técnicas de venta y oratoria comercial",
     stage: "from-slate-950 via-slate-950 to-emerald-950",
     accent: "text-emerald-200",
     practice: [critical],
