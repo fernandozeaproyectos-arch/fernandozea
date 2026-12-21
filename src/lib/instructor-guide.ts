@@ -16,5 +16,6 @@ export type InstructorGuide = {
   title: string;
   overview: GuideSection[];
   common: GuideSection[];
+  annexes: GuideSection[];
   sessions: GuideSession[];
 };

@@ -1,5 +1,16 @@
 # Anexo A · Ruleta de 50 situaciones
 
+## Paso a paso
+
+1. **Elige tu nivel.** Si es tu primera vez, empieza en el Nivel 1 (30 segundos).
+2. **Presiona «Dame una pregunta».** La ruleta elige una al azar y no repite las que ya viste.
+3. **Piensa cinco segundos.** Imagina a la otra persona frente a ti y decide qué necesitas decirle.
+4. **Responde en voz alta, como si estuvieras en la conversación.** Describe hechos observables, nombra lo que sientes o lo que te importa y haz una petición concreta. Si practicas en pareja, la otra persona responde con naturalidad.
+5. **Termina dentro del tiempo.** Si suena el final, cierra con una frase; no te quedes a la mitad.
+6. **Califícate del 1 al 5** en claridad, estructura y tiempo, y anota qué harías diferente.
+7. **Repite con dos situaciones más.** Cuando resuelvas con claridad tres seguidas, sube de nivel.
+8. **Una vez por semana, presiona «Grabarme»** y escucha tu respuesta: ¿se entendió tu idea en la primera frase?
+
 ## Cómo usar este banco de situaciones
 
 Cada situación es una conversación real que tarde o temprano vas a tener. No hay una respuesta correcta: el objetivo es entrenar tu capacidad de decir lo que piensas con claridad, respeto y firmeza, aun con presión.

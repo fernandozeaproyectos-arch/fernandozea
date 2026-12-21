@@ -2,6 +2,17 @@
 
 En el trabajo, las preguntas que más importan llegan sin aviso: en el pasillo, en el elevador, al final de una junta. Aquí entrenas a pensar y responder al mismo tiempo, con la conclusión primero. Elige un juego y la dificultad, y presiona **Empezar cronómetro**: el gimnasio te da el material y te marca el tiempo.
 
+## Paso a paso
+
+1. **Elige un juego** de la lista. Lee su instrucción completa antes de empezar.
+2. **Elige la dificultad.** Empieza en Fácil; sube cuando termines tres retos seguidos sin quedarte en blanco.
+3. **Presiona «Empezar cronómetro».** Aparecen las palabras, la pregunta o el tema del reto.
+4. **Habla en voz alta desde el primer segundo,** de preferencia de pie. Si te bloqueas, di la primera idea concreta que tengas y construye desde ahí.
+5. **Cierra con una frase clara** antes de que termine el tiempo.
+6. **En los juegos con respuesta** («¿Cómo se dice?», «Del casual al profesional», «Gesto con intención»), di primero tu versión y después presiona «Ver respuesta» para comparar.
+7. **Presiona «Otro reto»** y repite. Haz de tres a cinco retos al día.
+8. **Una vez por semana, presiona «Grabarme»** o activa el **Modo escenario** para practicar con murmullo de sala y aplausos.
+
 ## Cómo entrenar aquí
 
 - Haz de tres a cinco retos al día, en voz alta, como si la persona estuviera frente a ti.

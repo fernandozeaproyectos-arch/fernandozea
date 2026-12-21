@@ -12,13 +12,16 @@ import type { GuideBlock, GuideSection, InstructorGuide } from "@/lib/instructor
 
 type Search = { curso: PreviewCourseSlug; clase: number };
 
+/** The "clase" value of the annex page of the guide. */
+const ANNEXES = 13;
+
 export const Route = createFileRoute("/academia_/guia")({
   validateSearch: (search: Record<string, unknown>): Search => {
     const curso = previewCourseSlugs.includes(search.curso as PreviewCourseSlug)
       ? (search.curso as PreviewCourseSlug)
       : "certamen-de-belleza";
     const clase = Number(search.clase);
-    return { curso, clase: Number.isInteger(clase) && clase >= 0 && clase <= 12 ? clase : 0 };
+    return { curso, clase: Number.isInteger(clase) && clase >= 0 && clase <= ANNEXES ? clase : 0 };
   },
   head: () => ({
     meta: [
@@ -188,6 +191,7 @@ function InstructorGuidePage() {
                   Clase {String(index + 1).padStart(2, "0")}
                 </option>
               ))}
+              <option value={ANNEXES}>Anexos: cómo guiarlos paso a paso</option>
             </select>
           </label>
           <Button type="button" variant="outline" onClick={() => window.print()}>
@@ -217,6 +221,13 @@ function InstructorGuidePage() {
         <div className="space-y-5">
           <Sections sections={guide.overview} />
           <Sections sections={guide.common} />
+        </div>
+      )}
+
+      {guide && clase === ANNEXES && (
+        <div className="space-y-5">
+          <h2 className="font-display text-2xl sm:text-3xl">Anexos: cómo guiarlos paso a paso</h2>
+          <Sections sections={guide.annexes ?? []} />
         </div>
       )}
 

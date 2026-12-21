@@ -21,9 +21,11 @@ import { Textarea } from "@/components/ui/textarea";
 import { PracticeStudio } from "./PracticeStudio";
 import { ReadingText } from "./ReadingText";
 import { TeleprompterTool } from "./Teleprompter";
+import { DictionTool } from "./Diction";
 import type { CourseUnit } from "./types";
 import {
   annexSections,
+  annexSteps,
   bullet,
   drawChallenge,
   factsGuide,
@@ -80,6 +82,15 @@ function writeLocal(key: string, value: unknown) {
 const today = () => new Date().toLocaleDateString("en-CA");
 
 export function AnnexWorkspace({ kind, ...props }: ToolProps & { kind: AnnexToolKind }) {
+  return (
+    <div className="space-y-5">
+      <StepByStep unit={props.unit} accountId={props.accountId} />
+      <AnnexTool kind={kind} {...props} />
+    </div>
+  );
+}
+
+function AnnexTool({ kind, ...props }: ToolProps & { kind: AnnexToolKind }) {
   if (kind === "ruleta") return <QuestionRoulette {...props} />;
   if (kind === "gimnasio") return <AgilityGym {...props} />;
   if (kind === "bitacora") return <TrainingLog {...props} />;
@@ -88,7 +99,68 @@ export function AnnexWorkspace({ kind, ...props }: ToolProps & { kind: AnnexTool
   if (kind === "planificador") return <SpeechPlanner {...props} />;
   if (kind === "teleprompter")
     return <TeleprompterTool unit={props.unit} accountId={props.accountId} />;
+  if (kind === "diccion")
+    return (
+      <DictionTool
+        unit={props.unit}
+        accountId={props.accountId}
+        recorder={
+          <RecordToggle
+            id={`${props.unit.id}-diccion`}
+            goal={[10, 60]}
+            preview={props.preview}
+            accountId={props.accountId}
+            onDraftChange={props.onDraftChange}
+          />
+        }
+      />
+    );
   return <PhrasesBank {...props} />;
+}
+
+/** The annex's step-by-step guide, open until the student folds it. */
+function StepByStep({ unit, accountId }: { unit: CourseUnit; accountId: string }) {
+  const steps = useMemo(() => annexSteps(unit), [unit]);
+  const key = `pasos-plegados:${accountId}:${unit.id}`;
+  const [open, setOpen] = useState(true);
+  useEffect(() => setOpen(!readLocal(key, false)), [key]);
+  if (!steps.length) return null;
+  return (
+    <section className="rounded-2xl border border-sky-300/40 bg-sky-950/30 p-4 sm:p-6">
+      <button
+        type="button"
+        className="flex w-full items-center justify-between gap-3 text-left"
+        aria-expanded={open}
+        onClick={() => {
+          setOpen(!open);
+          writeLocal(key, open);
+        }}
+      >
+        <span className="font-display text-xl text-sky-100">Paso a paso</span>
+        <span className="flex items-center gap-1 text-sm text-sky-200">
+          {open ? "Ocultar" : `Ver los ${steps.length} pasos`}
+          <ChevronDown
+            aria-hidden="true"
+            className={`size-5 transition-transform ${open ? "rotate-180" : ""}`}
+          />
+        </span>
+      </button>
+      {open && (
+        <ol className="mt-4 space-y-2.5 text-base text-slate-100 sm:text-lg">
+          {steps.map((step, index) => (
+            <li key={index} className="flex gap-3">
+              <span className="grid size-7 shrink-0 place-items-center rounded-full bg-sky-300 text-sm font-bold text-slate-950">
+                {index + 1}
+              </span>
+              <span className="min-w-0 pt-0.5">
+                <ReadingText text={step} />
+              </span>
+            </li>
+          ))}
+        </ol>
+      )}
+    </section>
+  );
 }
 
 /* --------------------------------- Shared ---------------------------------- */

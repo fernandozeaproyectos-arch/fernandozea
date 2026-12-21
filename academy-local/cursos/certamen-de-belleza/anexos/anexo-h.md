@@ -2,6 +2,14 @@
 
 Nueve fichas breves para situaciones que aparecen en cualquier curso y en cualquier escenario: memorizar sin sonar a memoria, manejar interrupciones y audiencias difíciles, prepararte si eres introvertido, conducir reuniones que sirven, hablar un español impecable, cuidar tu imagen, el micrófono y el lugar, usar tu lenguaje corporal con intención según la situación, y ajustar tu acento y tu registro sin perder tu naturalidad. Consúltalas cuando las necesites.
 
+## Paso a paso
+
+1. **Consulta la ficha que necesitas** cuando aparezca la situación: antes de una junta, antes de grabar un video, si te toca un público difícil o si quieres pulir tu español.
+2. **Léela completa una vez** y subraya una sola idea que vas a aplicar.
+3. **Practica esa idea en voz alta** antes de la situación real (por ejemplo, la respuesta a una interrupción o la entonación al final de tus frases).
+4. **Después de la situación, vuelve a la ficha** y revisa qué aplicaste y qué te faltó.
+5. **No intentes aplicar todas las fichas a la vez.** Una ficha por semana es un buen ritmo.
+
 ## Ficha 1 · Memorizar sin sonar a memoria
 
 Memorizar un discurso palabra por palabra tiene dos riesgos: suenas a lectura y, si olvidas una frase, se cae todo lo que sigue. Lo que conviene memorizar es la **estructura**, no el texto.

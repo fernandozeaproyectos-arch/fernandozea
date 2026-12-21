@@ -2,6 +2,17 @@
 
 Los líderes que comunican bien no inventan una historia cada vez que presentan: tienen un repertorio y eligen la adecuada para cada mensaje. Aquí guardas tus historias reales con su enseñanza, para encontrarlas cuando las necesites y practicarlas en voz alta hasta que salgan naturales.
 
+## Paso a paso
+
+1. **Si no sabes qué contar,** usa las preguntas de «Dónde encontrar tus historias» y elige un recuerdo real.
+2. **Ponle un título corto** que te ayude a reconocerla.
+3. **Escríbela en tres partes:** situación (dónde, cuándo y quién), conflicto (qué estaba en juego) y cambio (qué pasó al final y qué aprendiste).
+4. **Escribe su enseñanza en una frase** y los temas para los que sirve.
+5. **Presiona «Guardar en mi banco de historias».**
+6. **Presiona «Practicar en voz alta»** y cuéntala con el cronómetro, en la duración que elegiste. Con el tiempo, prepara sus tres versiones: 30 segundos, un minuto y tres minutos.
+7. **Cuando prepares un discurso,** busca por enseñanza o tema y elige la historia que sostenga tu idea.
+8. **Meta:** una historia nueva por semana; al terminar el curso tendrás al menos diez.
+
 ## Por qué tener un banco de historias
 
 La historia es uno de los cinco recursos para captar la atención (frase, historia, dato verificable, analogía y pregunta). Una historia breve y real hace que la audiencia imagine, sienta y recuerde tu idea. Pero en el momento de hablar casi nadie recuerda sus mejores historias. Si las tienes guardadas por enseñanza, eliges en segundos la que sostiene tu mensaje.

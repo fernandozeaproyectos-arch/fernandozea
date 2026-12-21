@@ -2,6 +2,18 @@
 
 Leer frente a un teleprompter sin sonar a lectura es una habilidad profesional: la usan quienes conducen noticieros, quienes graban videos para redes y quienes dan discursos en eventos con pantalla. Aquí entrenas con textos cortos, ninguno de más de un minuto a la velocidad sugerida, organizados en cuatro niveles de dificultad. Los textos son de práctica: los lugares, las cifras y las situaciones son ficticios.
 
+## Paso a paso
+
+1. **Elige tu nivel.** Si es tu primera vez, empieza en el Nivel 1 aunque te parezca fácil.
+2. **Elige un texto** y léelo una vez en silencio para entender la idea y ubicar las palabras difíciles.
+3. **Ajusta la velocidad.** Empieza en la sugerida o diez palabras más lento.
+4. **Si quieres practicar la mirada, presiona «Verme en la cámara».** Para revisar tu lectura después, marca «Grabar la próxima lectura».
+5. **Presiona «Iniciar».** Después de la cuenta regresiva, lee en voz alta el renglón de la franja dorada, como si se lo contaras a una persona.
+6. **Respeta las marcas:** una diagonal es una pausa breve, dos diagonales una pausa larga y las palabras resaltadas se destacan con la voz.
+7. **Si el texto se te adelanta, no corras:** toca el texto para pausar y continúa con calma.
+8. **Al terminar, revisa tu toma** y pregúntate si se notó que estabas leyendo. Repite el mismo texto hasta leerlo sin tropiezos y después sube la velocidad diez palabras.
+9. **Pasa al siguiente nivel** cuando leas los cuatro textos del nivel a la velocidad sugerida.
+
 ## Cómo practicar con el teleprompter
 
 - **Lee primero en silencio.** Antes de presionar Iniciar, recorre el texto una vez para entender la idea y ubicar las palabras difíciles.
@@ -47,7 +59,7 @@ Velocidad sugerida: 120 palabras por minuto
 
 ## Texto · Presentación personal
 
-Buenas tardes. / Mi nombre es Alex y me dedico a enseñar a niños y niñas a leer. // Empecé sin sueldo hace cinco años, en una biblioteca pequeña de mi colonia, / con tres alumnos y una caja de libros donados. // Hoy acompañamos a más de cien familias. / Lo que más me gusta de mi trabajo es ver el momento exacto en que alguien entiende una frase por primera vez. // Ese momento, / para mí, / lo cambia todo. // Gracias por recibirme.
+Buenas tardes. / Mi nombre es Alex y me dedico a enseñar a niños y niñas a leer. // Empecé sin sueldo hace cinco años, en una biblioteca pequeña de mi colonia, / con tres estudiantes y una caja de libros donados. // Hoy acompañamos a más de cien familias. / Lo que más me gusta de mi trabajo es ver el momento exacto en que alguien entiende una frase por primera vez. // Ese momento, / para mí, / lo cambia todo. // Gracias por recibirme.
 
 ## Texto · Aviso a la comunidad
 

@@ -2,6 +2,16 @@
 
 Tu bitácora es tu diario de práctica. Hablar bien se entrena como un deporte: con sesiones cortas y frecuentes. Aquí haces tu rutina guiada de 15 minutos y después anotas en un minuto qué practicaste, qué te salió bien y qué vas a mejorar. Con el tiempo verás tu avance en números.
 
+## Paso a paso
+
+1. **Elige un momento fijo del día** para practicar (por ejemplo, al despertar o antes de comer) y ponte de pie en un lugar donde puedas hablar en voz alta.
+2. **Presiona «Empezar rutina».** Son cinco pasos: respiración, articulación, lectura, respuesta espontánea y recurso de impacto.
+3. **Sigue cada paso con su cronómetro.** Lee la instrucción, haz el ejercicio con el material que aparece y presiona «Siguiente paso» al terminar. Usa «Otro» si quieres cambiar el material.
+4. **Al terminar, llena tu registro** en un minuto: qué practicaste, cuántos minutos, cómo te sentiste, lo que te salió bien y lo que vas a mejorar.
+5. **Presiona «Guardar en mi bitácora».** Tus números de avance se actualizan solos.
+6. **Lee lo que anotaste en «lo que voy a mejorar»** antes de tu siguiente práctica: ese es tu objetivo del día.
+7. **Meta del curso:** al menos tres prácticas por semana. Sube un escalón de la «Escalera de práctica en la vida diaria» cada semana.
+
 ## Cómo se usa, en dos pasos
 
 - **Paso 1 · Practica.** Presiona **Empezar rutina** y sigue los cinco pasos: cada uno trae su instrucción, su material y su cronómetro. También puedes practicar por tu cuenta (la entrega de una clase, la ruleta del Anexo A o el gimnasio del Anexo B).

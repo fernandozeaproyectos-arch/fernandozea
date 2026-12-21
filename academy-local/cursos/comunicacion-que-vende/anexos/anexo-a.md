@@ -2,6 +2,17 @@
 
 Estas son preguntas y situaciones como las que enfrentas al vender: en una conversación, en un mensaje, en un evento o frente a un grupo. No buscan una respuesta perfecta: entrenan tu capacidad de responder con calma, honestidad y un siguiente paso claro.
 
+## Paso a paso
+
+1. **Elige tu nivel.** Si es tu primera vez, empieza en el Nivel 1 (30 segundos).
+2. **Presiona «Dame una pregunta».** La ruleta elige una al azar y no repite las que ya viste.
+3. **Piensa cinco segundos.** El cronómetro te los marca. Decide solo tu idea principal; no intentes armar toda la respuesta.
+4. **Responde en voz alta, como si el cliente estuviera frente a ti.** Escucha o pregunta primero si hace falta, responde a la preocupación real y termina con un siguiente paso que respete la libertad del cliente.
+5. **Termina dentro del tiempo.** Si suena el final, cierra con una frase; no te quedes a la mitad.
+6. **Califícate del 1 al 5** en claridad, estructura y tiempo, y anota qué harías diferente.
+7. **Repite con dos situaciones más.** Cuando resuelvas con claridad tres seguidas, sube de nivel.
+8. **Una vez por semana, presiona «Grabarme»** y escucha tu respuesta: ¿se entendió tu idea en la primera frase?
+
 ## Cómo usar la ruleta
 
 Elige tu nivel y presiona **Dame una pregunta**: la ruleta elige una situación al azar y no repite las que ya salieron hasta que las veas todas. Tienes cinco segundos para pensar y después respondes en voz alta, como si el cliente estuviera frente a ti; el cronómetro te marca el tiempo de tu nivel.

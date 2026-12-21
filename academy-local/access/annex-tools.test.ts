@@ -18,7 +18,12 @@ import {
   speechPlanner,
   storyBank,
   trainingLog,
+  annexSteps,
+  diction,
   promptTokens,
+  ROUNDS,
+  syllables,
+  twisterTiming,
   scriptSeconds,
   teleprompter,
 } from "../../src/components/campus/annex-tools";
@@ -44,6 +49,7 @@ for (const [name, course] of Object.entries(courses))
       "anexo-g",
       "anexo-h",
       "anexo-i",
+      "anexo-j",
     ]);
     // Anexo H (fichas de consulta) is reading, so it keeps its slides.
     expect(units.map(annexToolKind)).toEqual([
@@ -56,6 +62,7 @@ for (const [name, course] of Object.entries(courses))
       "planificador",
       undefined,
       "teleprompter",
+      "diccion",
     ]);
     const [a, b, c, d, e, f, g] = units.map(annexSections);
     expect(storyBank(f).structure).toHaveLength(3);
@@ -175,6 +182,7 @@ test("teleprompter scripts come in four levels and none passes a minute at its s
   for (const manual of Object.values(courses)) {
     const unit = (manual as { annexes: { id: string }[] }).annexes.find(
       (annex) => annex.id === "anexo-i",
+      "anexo-j",
     );
     const { levels } = teleprompter(annexSections(unit as never));
     expect(levels.map(({ number }) => number)).toEqual([1, 2, 3, 4]);
@@ -217,4 +225,47 @@ test("prompt tokens read pauses and emphasis that spans several words", () => {
     "ciento,",
   ]);
   expect(tokens[1].text).toBe("un");
+});
+
+test("every annex opens with its step-by-step guide, kept out of the tools", () => {
+  for (const manual of Object.values(courses)) {
+    for (const annex of (manual as { annexes: Parameters<typeof asUnit>[0][] }).annexes) {
+      const unit = asUnit(annex);
+      const steps = annexSteps(unit);
+      expect(steps.length).toBeGreaterThanOrEqual(5);
+      expect(steps.every((step) => !/^\d+\./.test(step))).toBe(true);
+      expect(annexSections(unit).some(({ title }) => /paso a paso/i.test(title))).toBe(false);
+    }
+  }
+});
+
+test("diction: warm-up, seven sounds with three levels, pairs and timed rounds", () => {
+  for (const manual of Object.values(courses)) {
+    const unit = (manual as { annexes: { id: string }[] }).annexes.find(
+      (annex) => annex.id === "anexo-j",
+    );
+    const data = diction(annexSections(unit as never));
+    expect(data.warmup.map(({ seconds }) => seconds)).toEqual([30, 30, 30, 30, 30, 30]);
+    expect(data.sounds).toHaveLength(7);
+    for (const sound of data.sounds) {
+      expect(sound.twisters.map(({ level }) => level)).toEqual([1, 2, 3]);
+      expect(sound.pairs.length).toBeGreaterThanOrEqual(5);
+      expect(sound.how && sound.mistake && sound.forWhom && sound.pairsTip).toBeTruthy();
+    }
+    expect(data.guide.map(({ title }) => title)).toContain("Las tres vueltas");
+  }
+});
+
+test("syllables and round timing for tongue twisters", () => {
+  expect(
+    ["tres", "tristes", "tigres", "aúlla", "Eulalia", "ahijado", "hoy", "guitarra", "cipreses"].map(
+      syllables,
+    ),
+  ).toEqual([1, 2, 2, 3, 3, 4, 1, 3, 3]);
+  const slow = twisterTiming("Tres tristes tigres tragaban trigo en un trigal.", ROUNDS[0].rate);
+  const fast = twisterTiming("Tres tristes tigres tragaban trigo en un trigal.", ROUNDS[2].rate);
+  const total = (list: { seconds: number }[]) =>
+    list.reduce((sum, { seconds }) => sum + seconds, 0);
+  expect(total(slow)).toBeGreaterThan(total(fast) * 2);
+  expect(slow).toHaveLength(8);
 });

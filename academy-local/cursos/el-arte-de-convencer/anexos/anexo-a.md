@@ -1,5 +1,16 @@
 # Anexo A · Ruleta de 50 retos
 
+## Paso a paso
+
+1. **Elige tu nivel.** Si es tu primera vez, empieza en el Nivel 1 (30 segundos).
+2. **Presiona «Dame una pregunta».** La ruleta elige una al azar y no repite las que ya viste.
+3. **Piensa diez segundos.** El cronómetro te los marca. Decide tu tesis en una frase; no intentes armar todo el argumento.
+4. **Responde en voz alta y de pie.** Usa la arquitectura del curso: tesis, razones con evidencia verificable, un ejemplo, la objeción más fuerte con su respuesta y una petición concreta. Si no tienes un dato, no lo inventes.
+5. **Termina dentro del tiempo.** Si suena el final, cierra con una frase; no te quedes a la mitad.
+6. **Califícate del 1 al 5** en claridad, estructura y tiempo, y anota qué harías diferente.
+7. **Repite con dos retos más.** Cuando resuelvas con claridad tres seguidos, sube de nivel.
+8. **Una vez por semana, presiona «Grabarme»** y escucha tu respuesta: ¿se entendió tu idea en la primera frase?
+
 ## Cómo usar este banco de retos
 
 Cada reto te pide convencer a alguien, defender una postura o desarmar un argumento. Los temas son variados a propósito: quien persuade bien no depende de que el tema le resulte cómodo.

@@ -2,6 +2,17 @@
 
 Estas son preguntas como las que te hacen en una junta, en un comité, en un pasillo o en una entrevista de trabajo. No buscan una respuesta perfecta: entrenan tu capacidad de responder con la conclusión primero, aunque la pregunta te tome por sorpresa.
 
+## Paso a paso
+
+1. **Elige tu nivel.** Si es tu primera vez, empieza en el Nivel 1 (30 segundos).
+2. **Presiona «Dame una pregunta».** La ruleta elige una al azar y no repite las que ya viste.
+3. **Piensa cinco segundos.** El cronómetro te los marca. Decide solo tu idea principal; no intentes armar toda la respuesta.
+4. **Responde en voz alta y de pie.** Usa la estructura del curso: tu conclusión en la primera frase, una razón o un dato y un siguiente paso. Si la pregunta es sobre tu trabajo, responde con un caso real.
+5. **Termina dentro del tiempo.** Si suena el final, cierra con una frase; no te quedes a la mitad.
+6. **Califícate del 1 al 5** en claridad, estructura y tiempo, y anota qué harías diferente.
+7. **Repite con dos preguntas más.** Cuando respondas con claridad tres seguidas, sube de nivel.
+8. **Una vez por semana, presiona «Grabarme»** y escucha tu respuesta: ¿se entendió tu idea en la primera frase?
+
 ## Cómo usar la ruleta
 
 Elige tu nivel y presiona **Dame una pregunta**: la ruleta la elige al azar y no repite las que ya salieron hasta que las veas todas. Tienes cinco segundos para pensar y después respondes en voz alta; el cronómetro te marca el tiempo de tu nivel.

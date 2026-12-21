@@ -2,6 +2,17 @@
 
 Aquí entrenas la habilidad de pensar y hablar al mismo tiempo. Elige un juego y la dificultad, y presiona **Empezar cronómetro**: el gimnasio te da las palabras, la pregunta o el tema, y te marca el tiempo. No hay respuestas correctas; lo que cuenta es arrancar sin bloquearte y terminar con una idea clara.
 
+## Paso a paso
+
+1. **Elige un juego** de la lista. Lee su instrucción completa antes de empezar.
+2. **Elige la dificultad.** Empieza en Fácil; sube cuando termines tres retos seguidos sin quedarte en blanco.
+3. **Presiona «Empezar cronómetro».** Aparecen las palabras, la pregunta o el tema del reto.
+4. **Habla en voz alta desde el primer segundo,** de preferencia de pie. Si te bloqueas, di la primera idea concreta que tengas y construye desde ahí.
+5. **Cierra con una frase clara** antes de que termine el tiempo.
+6. **En los juegos con respuesta** («¿Cómo se dice?», «Del casual al profesional», «Gesto con intención»), di primero tu versión y después presiona «Ver respuesta» para comparar.
+7. **Presiona «Otro reto»** y repite. Haz de tres a cinco retos al día.
+8. **Una vez por semana, presiona «Grabarme»** o activa el **Modo escenario** para practicar con murmullo de sala y aplausos.
+
 ## Cómo entrenar aquí
 
 - Haz de tres a cinco retos al día, de preferencia en voz alta y de pie.

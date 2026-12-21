@@ -2,6 +2,17 @@
 
 Estas son preguntas como las que hace un jurado en entrevista o en la pregunta final. No buscan una respuesta correcta: entrenan tu capacidad de responder con autenticidad, estructura y calma, aunque la pregunta te tome por sorpresa.
 
+## Paso a paso
+
+1. **Elige una categoría.** Si es tu primera vez, empieza por «Identidad y desarrollo personal» (30 segundos).
+2. **Presiona «Dame una pregunta».** La ruleta elige una al azar y no repite las que ya viste.
+3. **Piensa cinco segundos.** El cronómetro te los marca. Decide solo tu idea principal; no intentes armar toda la respuesta.
+4. **Responde en voz alta y de pie, como frente al jurado.** Responde la pregunta concreta en tu primera frase, justifica con una razón, da un ejemplo o un dato verificable y cierra regresando a tu idea.
+5. **Termina dentro del tiempo.** Si suena el final, cierra con una frase; no te quedes a la mitad.
+6. **Califícate del 1 al 5** en claridad, estructura y tiempo, y anota qué harías diferente.
+7. **Repite con dos preguntas más.** Cuando respondas con claridad tres seguidas, cambia de categoría o practica respuestas más largas.
+8. **Una vez por semana, presiona «Grabarme»** y escucha tu respuesta: ¿se entendió tu idea en la primera frase?
+
 ## Cómo usar la ruleta
 
 Elige una categoría y presiona **Dame una pregunta**: la ruleta la elige al azar y no repite las que ya salieron hasta que las veas todas. Tienes cinco segundos para pensar y después respondes en voz alta; el cronómetro te marca el tiempo.

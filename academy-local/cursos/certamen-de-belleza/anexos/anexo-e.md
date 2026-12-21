@@ -2,6 +2,16 @@
 
 Las personas que hablan bien casi nunca improvisan sus mejores frases: las coleccionan. Aquí guardas las frases que te gustaría usar en tu presentación personal, tu entrevista y la pregunta final (citas con autor, frases propias, preguntas, analogías y cierres) y las encuentras por tipo o por momento del discurso cuando las necesites.
 
+## Paso a paso
+
+1. **Lee los tipos de frase** y elige uno para empezar: cita, frase propia, pregunta, analogía o cierre.
+2. **Escribe la frase tal como la dirías,** con su autor. Si la creaste tú, escribe «mía».
+3. **Si es una cita, comprueba el autor** con las «Reglas para citar bien»: muchas frases famosas están mal atribuidas.
+4. **Elige su tipo y el momento del discurso** en que la usarías (apertura, transición o cierre) y presiona «Guardar en mi banco».
+5. **Dila en voz alta tres veces,** con una pausa antes de la frase y otra después.
+6. **Cuando prepares un discurso, filtra por momento** («Apertura», «Transición» o «Cierre») y elige la que mejor sostenga tu mensaje. Usa «Copiar» para pasarla a tu guion.
+7. **Meta:** guarda al menos dos frases por semana durante el curso.
+
 ## Por qué tener un banco de frases
 
 La frase es el primero de los cinco recursos para captar la atención (frase, historia, dato verificable, analogía y pregunta). Una buena frase abre un discurso con fuerza, une dos ideas en una transición o cierra de forma que la audiencia la recuerde. Si las tienes guardadas, ya no dependes de la inspiración del momento.

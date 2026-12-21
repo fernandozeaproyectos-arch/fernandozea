@@ -61,3 +61,25 @@ test("written session guides have the instructor's sections", () => {
     expect(guide.sessions.every((session) => session.guide.length > 0)).toBe(true);
   }
 });
+
+test("the guide explains how to present, assign and review every annex", () => {
+  const letters = "ABCDEFGHIJ".split("");
+  for (const guide of Object.values(guides)) {
+    const titles = guide.annexes.map(({ title }) => title);
+    for (const letter of letters)
+      expect(titles.some((title) => title.startsWith(`Anexo ${letter} ·`))).toBe(true);
+    for (const section of guide.annexes.filter(({ title }) => title.startsWith("Anexo "))) {
+      const text = JSON.stringify(section.blocks);
+      for (const label of [
+        "Para qué sirve",
+        "Cuándo presentarlo",
+        "Paso a paso en la sesión",
+        "Tarea para casa",
+        "Qué revisar en la siguiente sesión",
+        "Errores frecuentes",
+      ])
+        expect(text).toContain(label);
+      expect(section.blocks.some(({ type }) => type === "ol")).toBe(true);
+    }
+  }
+});

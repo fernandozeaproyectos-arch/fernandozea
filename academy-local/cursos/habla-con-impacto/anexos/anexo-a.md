@@ -1,5 +1,16 @@
 # Anexo A · Ruleta de 50 preguntas
 
+## Paso a paso
+
+1. **Elige tu nivel.** Si es tu primera vez, empieza en el Nivel 1 (30 segundos).
+2. **Presiona «Dame una pregunta».** La ruleta elige una al azar y no repite las que ya viste.
+3. **Piensa cinco segundos.** El cronómetro te los marca. Decide solo tu idea principal; no intentes armar toda la respuesta.
+4. **Responde en voz alta y de pie.** Usa la estructura idea, razón, ejemplo e idea: tu postura en la primera frase, por qué, un caso o un dato, y cierra repitiendo tu idea.
+5. **Termina dentro del tiempo.** Si suena el final, cierra con una frase; no te quedes a la mitad.
+6. **Califícate del 1 al 5** en claridad, estructura y tiempo, y anota qué harías diferente.
+7. **Repite con dos preguntas más.** Cuando respondas con claridad tres seguidas, sube de nivel.
+8. **Una vez por semana, presiona «Grabarme»** y escucha tu respuesta: ¿se entendió tu idea en la primera frase?
+
 ## Cómo usar este banco de preguntas
 
 Estas preguntas no buscan una respuesta correcta: entrenan tu capacidad de ordenar ideas bajo presión. Los temas son variados a propósito, porque en la vida real casi nunca eliges de qué te van a preguntar.

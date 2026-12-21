@@ -4,6 +4,7 @@ Usage: python3 academy-local/cursos/build_instructor.py academy-local/cursos/<sl
 
 It joins three sources:
 - GUIA_INSTRUCTOR_COMUN.md: what applies to every course (preparation, feedback, tools).
+- GUIA_INSTRUCTOR_ANEXOS.md: how to present, assign and review each annex, step by step.
 - <slug>/instructor/guia.md: the course overview (focus, criteria, what usually costs work).
 - <slug>/instructor/clase-NN.md: the session guide written for the instructor.
 And it takes from each student class (<slug>/clases/clase-NN.md) what the instructor must
@@ -136,11 +137,13 @@ def build(course: Path) -> dict:
     meta = json.loads((course / "curso.json").read_text(encoding="utf-8"))
     overview = course / "instructor" / "guia.md"
     common = HERE / "GUIA_INSTRUCTOR_COMUN.md"
+    annexes = HERE / "GUIA_INSTRUCTOR_ANEXOS.md"
     return {
         "slug": meta["slug"],
         "title": meta["title"],
         "overview": sections(overview.read_text(encoding="utf-8")) if overview.exists() else [],
         "common": sections(common.read_text(encoding="utf-8")) if common.exists() else [],
+        "annexes": sections(annexes.read_text(encoding="utf-8")) if annexes.exists() else [],
         "sessions": [session(course, number) for number in range(1, 13)],
     }
 

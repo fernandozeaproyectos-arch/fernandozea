@@ -2,6 +2,17 @@
 
 En la persuasión ética, la evidencia es lo que separa un argumento de una simple opinión: un dato bien elegido y bien citado hace que tu propuesta resista las preguntas difíciles. Aquí aprendes a encontrar datos confiables, a comprobarlos y a decirlos en voz alta, y guardas los tuyos para usarlos en tus discursos y presentaciones.
 
+## Paso a paso
+
+1. **Elige el tema** de tu próximo discurso, presentación o respuesta.
+2. **Busca el dato en una fuente confiable** de la lista «Dónde buscar datos confiables». Evita cadenas, imágenes sin fuente y sitios que venden algo.
+3. **Comprueba el dato** con los cinco puntos de «Cómo comprobar un dato»: quién lo publica, de qué año es, a quién se refiere, si aparece en una segunda fuente y si lo puedes explicar en una frase.
+4. **Escríbelo en el formulario** tal como lo publica la fuente, con la institución, el año y el enlace.
+5. **Escribe cómo lo dirías en voz alta:** redondea la cifra y tradúcela a algo que la audiencia imagine.
+6. **Elige con qué recurso lo combinas** (pregunta, analogía, historia o frase) y presiona «Guardar en mis datos».
+7. **Di el dato en voz alta tres veces** empezando por la fuente y con una pausa después de la cifra.
+8. **Revisa tus datos cada tres meses:** las cifras cambian y un dato viejo resta credibilidad.
+
 ## El dato es uno de los cinco recursos para captar la atención
 
 En el curso aprendes cinco formas de abrir o reforzar una idea: **frase**, **historia**, **dato verificable**, **analogía** y **pregunta**. El dato es el que más credibilidad da, pero solo funciona si la audiencia lo entiende y lo siente cerca. Por eso casi siempre se combina con otro recurso:

@@ -13,7 +13,8 @@ export type AnnexToolKind =
   | "frases"
   | "historias"
   | "planificador"
-  | "teleprompter";
+  | "teleprompter"
+  | "diccion";
 
 const toolByAnnex: Record<string, AnnexToolKind> = {
   "anexo-a": "ruleta",
@@ -24,6 +25,7 @@ const toolByAnnex: Record<string, AnnexToolKind> = {
   "anexo-f": "historias",
   "anexo-g": "planificador",
   "anexo-i": "teleprompter",
+  "anexo-j": "diccion",
 };
 
 export type AnnexSection = { title: string; paragraphs: string[]; prompts: string[] };
@@ -43,6 +45,7 @@ export function annexToolKind(unit: CourseUnit | undefined): AnnexToolKind | und
     historias: parts.some(({ title }) => /^Estructura de una historia/i.test(title)),
     planificador: parts.some(({ title }) => /^Mapa de audiencia/i.test(title)),
     teleprompter: teleprompter(parts).levels.some(({ scripts }) => scripts.length > 0),
+    diccion: diction(parts).sounds.length > 0,
   };
   return ready[kind] ? kind : undefined;
 }
@@ -59,8 +62,24 @@ export function annexSections(unit: CourseUnit): AnnexSection[] {
     else sections[sections.length - 1].paragraphs.push(text);
   });
   return sections.filter(
-    ({ title, paragraphs, prompts }) => title || paragraphs.length || prompts.length,
+    ({ title, paragraphs, prompts }) =>
+      (title || paragraphs.length || prompts.length) && !isStepGuide(title),
   );
+}
+
+const isStepGuide = (title: string) => /^Paso a paso$/i.test(title.trim());
+
+/** The annex's "Paso a paso": numbered steps shown above every tool. */
+export function annexSteps(unit: CourseUnit): string[] {
+  const steps: string[] = [];
+  let inside = false;
+  unit.blocks.forEach((block, index) => {
+    if (unit.hiddenReadingBlocks?.includes(index)) return;
+    const text = (unit.readingEdits?.[index] ?? block.text).trim();
+    if (block.kind === "heading") inside = isStepGuide(text);
+    else if (inside && text) steps.push(text.replace(/^\d+\.\s*/, ""));
+  });
+  return steps;
 }
 
 export const bullet = (text: string) => text.replace(/^•\s*/, "");
@@ -566,4 +585,90 @@ export function teleprompter(parts: AnnexSection[]) {
     } else guide.push(part);
   }
   return { guide, levels };
+}
+
+/* ------------------------- Anexo J · Dicción y trabalenguas ------------------------- */
+
+export type WarmupStep = { name: string; seconds: number; text: string };
+export type TwisterLevel = { level: number; text: string };
+export type DictionSound = {
+  name: string;
+  forWhom: string;
+  how: string;
+  mistake: string;
+  twisters: TwisterLevel[];
+  pairs: [string, string][];
+  pairsTip: string;
+};
+
+/** "si se te traban…" (after its label) → "Si se te traban…". */
+const sentence = (text?: string) => (text ? text.charAt(0).toUpperCase() + text.slice(1) : "");
+
+export function diction(parts: AnnexSection[]) {
+  const warmupPart = find(parts, /^Calentamiento/i);
+  const warmup: WarmupStep[] = (warmupPart?.paragraphs ?? []).filter(isBullet).flatMap((item) => {
+    const match = plain(bullet(item)).match(/^(.+?)\s*\((\d+)\s*s\):\s*(.+)$/);
+    return match
+      ? [{ name: match[1].trim(), seconds: Number(match[2]), text: match[3].trim() }]
+      : [];
+  });
+  const sounds: DictionSound[] = parts
+    .filter(({ title }) => /^Sonido · /.test(title))
+    .map((part) => ({
+      name: part.title.replace(/^Sonido · /, "").trim(),
+      forWhom: sentence(field(part, "Para quién")),
+      how: sentence(field(part, "Cómo se articula")),
+      mistake: sentence(field(part, "Error frecuente")),
+      twisters: part.paragraphs.filter(isBullet).flatMap((item) => {
+        const match = plain(bullet(item)).match(/^Nivel (\d+):\s*(.+)$/);
+        return match ? [{ level: Number(match[1]), text: match[2].trim() }] : [];
+      }),
+      pairs: (field(part, "Pares") ?? "")
+        .split("·")
+        .map((pair) => pair.split("/").map((word) => word.trim()))
+        .filter((pair): pair is [string, string] => pair.length === 2 && !!pair[0] && !!pair[1]),
+      pairsTip: sentence(field(part, "Con los pares")),
+    }))
+    .filter(({ twisters }) => twisters.length > 0);
+  const guide = parts.filter((part) => part !== warmupPart && !/^Sonido · /.test(part.title));
+  return { warmup, sounds, guide };
+}
+
+/** Approximate Spanish syllables in a word (vowel nuclei, splitting hiatus). */
+export function syllables(word: string): number {
+  const clean = word
+    .toLowerCase()
+    .replace(/[^a-záéíóúüñy]/g, "")
+    .replace(/(q|g)u([eiéí])/g, "$1$2")
+    .replace(/y(?=[aeiouáéíóú])/g, "j");
+  const groups = clean.match(/[aeiouáéíóúü]+y?|y$/g) ?? [];
+  let count = 0;
+  for (const group of groups) {
+    count += 1;
+    for (let index = 1; index < group.length; index += 1) {
+      const a = group[index - 1];
+      const b = group[index];
+      const strong = (letter: string) => "aeoáéó".includes(letter);
+      const stressedWeak = (letter: string) => "íú".includes(letter);
+      if ((strong(a) && strong(b)) || stressedWeak(a) || stressedWeak(b)) count += 1;
+    }
+  }
+  return Math.max(1, count);
+}
+
+export const ROUNDS = [
+  { name: "Lenta", rate: 2.5 },
+  { name: "Normal", rate: 4.5 },
+  { name: "Rápida", rate: 6 },
+];
+
+/** Seconds each word of a tongue twister lasts at a rate in syllables per second. */
+export function twisterTiming(text: string, rate: number) {
+  return text
+    .split(/\s+/)
+    .filter(Boolean)
+    .map((word) => {
+      const pause = /[.;:?!»]$/.test(word) ? 0.5 : /,$/.test(word) ? 0.3 : 0;
+      return { word, seconds: syllables(word) / rate + pause };
+    });
 }
