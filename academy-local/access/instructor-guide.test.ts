@@ -43,5 +43,8 @@ test("written session guides have the instructor's sections", () => {
         expect(titles).toContain(required);
     }
   }
-  expect(guides.certamen.sessions.every(({ guide }) => guide.length)).toBe(true);
+  for (const guide of Object.values(guides)) {
+    expect(guide.overview.length).toBeGreaterThan(0);
+    expect(guide.sessions.every((session) => session.guide.length > 0)).toBe(true);
+  }
 });

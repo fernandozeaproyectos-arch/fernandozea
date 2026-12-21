@@ -1,7 +1,54 @@
 {
  "slug": "comunica-como-lider",
  "title": "Comunica como Líder",
- "overview": [],
+ "overview": [
+  {
+   "title": "Enfoque del curso",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Es comunicación ejecutiva aplicada al trabajo real de cada participante. Desde la clase 1, cada persona define un **proyecto real** y una presentación o reunión importante en los próximos meses: todo el curso se practica con ese material. El estándar es el de un comité ocupado: **conclusión primero, datos que se entienden, petición concreta y calma ante las preguntas.**"
+    }
+   ]
+  },
+  {
+   "title": "Lo que suele costar en este curso",
+   "blocks": [
+    {
+     "type": "ul",
+     "items": [
+      "**Enterrar la conclusión** detrás del contexto y la metodología.",
+      "**Diapositivas como teleprompter.** La pantalla acompaña; no se lee.",
+      "**Defenderse ante las preguntas.** Una pregunta difícil es interés, no ataque.",
+      "**Comunicar malas noticias con rodeos.** Claridad, respeto y un plan.",
+      "**Confidencialidad.** Pide que no compartan datos sensibles de su empresa; pueden cambiar cifras y nombres."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Cómo simular al comité",
+   "blocks": [
+    {
+     "type": "ul",
+     "items": [
+      "Asigna papeles: quien decide (pregunta por el costo y el riesgo), quien influye (pregunta por el impacto en su área) y quien ejecuta (pregunta por los recursos y el plazo).",
+      "Interrumpe con amabilidad como lo haría un directivo: «Vamos al punto, ¿qué necesitas de nosotros?».",
+      "Toma el tiempo a la vista y respeta el límite."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Criterios del curso",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Además de los cinco criterios comunes, observa: conclusión primero · adaptación a quien decide · evidencia clara · estructura y tiempo · presencia (voz, mirada y pausas) · manejo de preguntas · petición concreta."
+    }
+   ]
+  }
+ ],
  "common": [
   {
    "title": "Cómo dar la sesión",
@@ -136,7 +183,92 @@
     "Identificar cómo te perciben hoy en dos dimensiones, calidez y competencia, y cuál necesitas reforzar.",
     "Grabar un diagnóstico de dos minutos sobre un proyecto real y calificarlo con la rúbrica del curso."
    ],
-   "guide": [],
+   "guide": [
+    {
+     "title": "Antes de la sesión",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "Revisa las fichas: rol, sector y presentaciones que enfrenta cada participante.",
+        "Prepara tu propio mensaje de dos minutos «como en una junta» para modelar."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Para abrir",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "«En el trabajo, cómo comunicamos una idea decide si esa idea avanza. Hoy medimos desde dónde empezamos.»"
+      }
+     ]
+    },
+    {
+     "title": "Minuto a minuto",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**0 a 5 ·** Bienvenida, confidencialidad de datos de empresa y propósito.",
+        "**5 a 15 ·** El método aplicado al trabajo, el campus y la rúbrica.",
+        "**15 a 45 ·** Diagnósticos de dos minutos como en una junta real. El grupo identifica en qué segundo entendió la idea principal.",
+        "**45 a 55 ·** Una fortaleza y una prioridad por persona.",
+        "**55 a 60 ·** Cada quien define su proyecto real y su presentación importante. Diploma."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Qué proyectar",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "El recorrido de las 12 clases.",
+        "El cronómetro.",
+        "La rúbrica."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Preguntas para el grupo",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "¿En qué segundo entendieron la idea principal?",
+        "¿Qué pidió al final? ¿Lo aceptarían?",
+        "¿Qué presentación importante tienen en los próximos tres meses?"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Errores típicos y cómo corregirlos",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**Empezar con el contexto histórico del proyecto.** Pide la recomendación en la primera frase.",
+        "**No pedir nada.** Toda presentación en el trabajo busca una decisión o un apoyo.",
+        "**Datos confidenciales en la sesión.** Cambiar cifras o nombres."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Para cerrar",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "«Definan su proyecto real y entreguen su diagnóstico. Lo vamos a mejorar clase por clase.»"
+      }
+     ]
+    }
+   ],
    "studentPlan": [
     {
      "type": "p",
@@ -207,7 +339,90 @@
     "Ordenar un mensaje en forma de pirámide: conclusión, tres razones agrupadas y el detalle disponible.",
     "Responder una pregunta difícil de tu jefa o jefe en 30 segundos sin rodeos."
    ],
-   "guide": [],
+   "guide": [
+    {
+     "title": "Antes de la sesión",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "Revisa los proyectos de cada participante y prepara preguntas de «pasillo» para cada uno."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Para abrir",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "«Su jefe tiene 15 segundos para entenderles. Hoy los aprovechamos.»"
+      }
+     ]
+    },
+    {
+     "title": "Minuto a minuto",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**0 a 5 ·** Propósito: la pirámide y la conclusión primero.",
+        "**5 a 20 ·** Prueba de los 15 segundos: idea principal y petición; el grupo repite lo que entendió.",
+        "**20 a 40 ·** Pasillo en vivo: preguntas inesperadas sobre cada proyecto, respuesta en 30 segundos.",
+        "**40 a 52 ·** En parejas, ordenar en pirámide el mensaje de otra persona.",
+        "**52 a 60 ·** Retroalimentación y tarea."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Qué proyectar",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "La pirámide del mensaje.",
+        "El cronómetro de 15 y 30 segundos."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Preguntas para el grupo",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "¿Qué entendieron en 15 segundos?",
+        "¿La primera frase fue la conclusión o el contexto?",
+        "¿Qué cambió al ordenar en pirámide?"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Errores típicos y cómo corregirlos",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**«Les quiero platicar sobre…»** Eso anuncia un tema, no una conclusión.",
+        "**Conclusiones sin petición.** Agregar qué se necesita y de quién.",
+        "**Responder al pasillo con todo el detalle.** Conclusión y una razón; el detalle, si lo piden."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Para cerrar",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "«Reescriban su presentación real con la conclusión primero y entreguen su práctica.»"
+      }
+     ]
+    }
+   ],
    "studentPlan": [
     {
      "type": "p",
@@ -276,7 +491,90 @@
     "Detectar la “maldición del conocimiento” en tu propio mensaje y traducir tu lenguaje técnico.",
     "Adaptar el mismo mensaje a dos audiencias distintas sin cambiar la conclusión."
    ],
-   "guide": [],
+   "guide": [
+    {
+     "title": "Antes de la sesión",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "Prepara los papeles del juego: quien decide, quien influye y quien ejecuta, con una pregunta típica de cada uno."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Para abrir",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "«Una misma propuesta se presenta distinto a quien decide, a quien influye y a quien ejecuta.»"
+      }
+     ]
+    },
+    {
+     "title": "Minuto a minuto",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**0 a 5 ·** Propósito: el mapa de la audiencia en el trabajo.",
+        "**5 a 35 ·** Juego de papeles: cada participante presenta y el grupo actúa como quien decide, influye y ejecuta.",
+        "**35 a 45 ·** Detector de tecnicismos: el grupo levanta la mano con cada palabra que otra área no entendería.",
+        "**45 a 55 ·** Ajuste: reescribir y presentar de nuevo el primer minuto.",
+        "**55 a 60 ·** Retroalimentación y tarea."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Qué proyectar",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "El mapa de la audiencia.",
+        "El Anexo G (Planificador de discurso), sección del mapa de audiencia."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Preguntas para el grupo",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "¿Qué le importa a quien decide? ¿Y a quien ejecuta?",
+        "¿Qué palabra no entendería alguien de otra área?",
+        "¿Qué cambió en su primer minuto?"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Errores típicos y cómo corregirlos",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**Hablar a todos igual.** Adaptar el beneficio y la petición a cada papel.",
+        "**Jerga del área.** Traducir a impacto en el negocio.",
+        "**Olvidar a quien ejecuta.** Sin su apoyo, la decisión no se cumple."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Para cerrar",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "«Graben su mensaje dos veces: para quien decide y para quien ejecuta. Entreguen su práctica.»"
+      }
+     ]
+    }
+   ],
    "studentPlan": [
     {
      "type": "p",
@@ -345,7 +643,91 @@
     "Elegir el tipo de gráfica adecuado para lo que quieres mostrar y quitarle todo lo que distrae.",
     "Presentar un dato con su fuente, su significado y la decisión que implica, en menos de 30 segundos."
    ],
-   "guide": [],
+   "guide": [
+    {
+     "title": "Antes de la sesión",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "Prepara cifras reales de reportes públicos para traducir en voz alta.",
+        "Pide que cada persona traiga una gráfica antes y después."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Para abrir",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "«Un número no habla solo. Hoy le damos voz: qué significa y qué decisión cambia.»"
+      }
+     ]
+    },
+    {
+     "title": "Minuto a minuto",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**0 a 5 ·** Propósito: datos con mensaje.",
+        "**5 a 20 ·** Galería de gráficas: el grupo dice en cinco segundos qué conclusión ve.",
+        "**20 a 35 ·** Traductor en vivo: cifras de reportes traducidas a comparaciones comprensibles.",
+        "**35 a 52 ·** Cada persona presenta su dato más importante en 30 segundos.",
+        "**52 a 60 ·** Retroalimentación sobre claridad y honestidad. Tarea."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Qué proyectar",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "Las gráficas antes y después.",
+        "Las cifras para traducir."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Preguntas para el grupo",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "¿Qué conclusión vieron en cinco segundos?",
+        "¿El título de la gráfica dice la conclusión?",
+        "¿La comparación es fiel al dato o lo exagera?"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Errores típicos y cómo corregirlos",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**Gráficas con todo.** Una gráfica, un mensaje, el dato clave resaltado.",
+        "**Ejes manipulados** que exageran el cambio. Honestidad ante todo.",
+        "**Decimales innecesarios.** Redondear lo que no cambia la decisión."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Para cerrar",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "«Rehagan su gráfica principal con el título como conclusión y entreguen su práctica.»"
+      }
+     ]
+    }
+   ],
    "studentPlan": [
     {
      "type": "p",
@@ -414,7 +796,91 @@
     "Aplicar cuatro principios del aprendizaje multimedia: coherencia, señalización, redundancia y segmentación.",
     "Preparar un documento de respaldo para el detalle, separado de lo que proyectas."
    ],
-   "guide": [],
+   "guide": [
+    {
+     "title": "Antes de la sesión",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "Pide que cada persona traiga sus diapositivas y una diapositiva para la clínica.",
+        "Ten a la mano los cuatro principios de la clase."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Para abrir",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "«Si pueden leer sus diapositivas, no necesitan presentarlas. Hoy las diseñamos para acompañar a su voz.»"
+      }
+     ]
+    },
+    {
+     "title": "Minuto a minuto",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**0 a 5 ·** Propósito: los cuatro principios.",
+        "**5 a 20 ·** Prueba de los títulos: leer solo los títulos en orden.",
+        "**20 a 35 ·** Clínica de diapositivas: un cambio concreto por persona.",
+        "**35 a 52 ·** Presentar dos minutos sin leer.",
+        "**52 a 60 ·** Retroalimentación y tarea."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Qué proyectar",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "Las diapositivas de cada participante, por turno.",
+        "Un ejemplo de títulos que cuentan la historia completa."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Preguntas para el grupo",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "¿Se entiende el mensaje completo solo con los títulos?",
+        "¿Dónde miraron: a la persona o a la pantalla?",
+        "¿Qué sobra en esta diapositiva?"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Errores típicos y cómo corregirlos",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**Títulos que son temas** («Resultados»). Títulos que son conclusiones.",
+        "**Párrafos en pantalla.** Una idea por diapositiva.",
+        "**Leer la pantalla de espaldas.** Vistazo de lado y volver al público."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Para cerrar",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "«Apliquen la prueba de los títulos a su presentación real y entreguen su práctica.»"
+      }
+     ]
+    }
+   ],
    "studentPlan": [
     {
      "type": "p",
@@ -483,7 +949,91 @@
     "Presentar resultados en cuatro minutos y responder dos preguntas del comité con la conclusión primero.",
     "Evaluar tu presentación con la rúbrica completa y compararla con tu diagnóstico de la clase 1."
    ],
-   "guide": [],
+   "guide": [
+    {
+     "title": "Antes de la sesión",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "Ten los diagnósticos de la clase 1.",
+        "Confirma asistencia de ambas modalidades y el orden.",
+        "Prepara dos preguntas de comité por participante y la rúbrica completa."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Para abrir",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "«Hoy son el comité. Cada persona presenta resultados como si de ello dependiera su presupuesto.»"
+      }
+     ]
+    },
+    {
+     "title": "Minuto a minuto",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**0 a 5 ·** Bienvenida y orden.",
+        "**5 a 45 ·** Comité en vivo: cuatro minutos de presentación y dos preguntas por persona.",
+        "**45 a 55 ·** Evaluación con los siete criterios y comparación con el diagnóstico.",
+        "**55 a 60 ·** Dos criterios por persona para la segunda mitad. Diploma."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Qué proyectar",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "El cronómetro.",
+        "La rúbrica con los criterios del curso."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Preguntas para el grupo",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "Como comité, ¿aprobarían la petición? ¿Por qué?",
+        "¿Qué dato los convenció?",
+        "¿Qué mejoró desde el diagnóstico?"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Errores típicos y cómo corregirlos",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**Pasarse del tiempo.** En comité, quien se pasa pierde la atención.",
+        "**Resultados sin «y por lo tanto…».** Cada resultado con su implicación.",
+        "**Respuestas largas a preguntas simples.** Respuesta, razón y volver al mensaje."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Para cerrar",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "«Entreguen su presentación de resultados y elijan sus dos criterios para la segunda mitad.»"
+      }
+     ]
+    }
+   ],
    "studentPlan": [
     {
      "type": "p",
@@ -548,7 +1098,91 @@
     "Mantener la atención en línea con una interacción planeada cada pocos minutos.",
     "Conducir una presentación híbrida en la que las personas conectadas participen igual que las de la sala."
    ],
-   "guide": [],
+   "guide": [
+    {
+     "title": "Antes de la sesión",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "Pide cámara, luz y audio listos; en presencial, prepara una laptop para simular a los conectados.",
+        "Ten las tres reglas híbridas de la clase."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Para abrir",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "«En una videollamada compiten con el correo, el celular y otra pestaña. Hoy aprendemos a ganar esa atención.»"
+      }
+     ]
+    },
+    {
+     "title": "Minuto a minuto",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**0 a 5 ·** Propósito: presencia en pantalla e interacción.",
+        "**5 a 15 ·** Revisión de espacios: encuadre, luz y audio; un ajuste por persona.",
+        "**15 a 40 ·** Presentaciones de tres minutos con al menos una interacción.",
+        "**40 a 52 ·** Simulación híbrida: parte del grupo en sala y parte conectada.",
+        "**52 a 60 ·** Retroalimentación y tarea."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Qué proyectar",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "La Ficha 8 del Anexo H (videollamada).",
+        "Las tres reglas híbridas."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Preguntas para el grupo",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "¿Cuándo sintieron que les miraba a ustedes?",
+        "¿Qué interacción funcionó mejor?",
+        "¿Los conectados se sintieron incluidos?"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Errores típicos y cómo corregirlos",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**Cámara por debajo de los ojos.** A la altura de los ojos o un poco arriba.",
+        "**Olvidar a los conectados en formato híbrido.** Nombrarlos y darles la palabra primero.",
+        "**Interacciones de compromiso** («¿alguna pregunta?»). Preguntas concretas o encuestas."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Para cerrar",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "«Graben una presentación en videollamada y revisen si miran a la cámara. Entreguen su práctica.»"
+      }
+     ]
+    }
+   ],
    "studentPlan": [
     {
      "type": "p",
@@ -617,7 +1251,90 @@
     "Preparar una agenda en forma de preguntas, con tiempos, responsables y el resultado esperado.",
     "Conducir una reunión que termina con acuerdos escritos: qué se decidió, quién lo hace y para cuándo."
    ],
-   "guide": [],
+   "guide": [
+    {
+     "title": "Antes de la sesión",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "Pide que cada persona traiga una pregunta real que una reunión de su trabajo debe resolver.",
+        "Prepara las hojas de observación: quién habla y cuánto; propósito, tiempo y acuerdos."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Para abrir",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "«Una buena reunión se mide por los acuerdos con los que sales, no por las horas que dura.»"
+      }
+     ]
+    },
+    {
+     "title": "Minuto a minuto",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**0 a 5 ·** Propósito: agenda en preguntas, papeles y acuerdos.",
+        "**5 a 45 ·** Reuniones relámpago de diez minutos: cada participante conduce una; dos personas observan.",
+        "**45 a 55 ·** Retroalimentación de observadores y tuya.",
+        "**55 a 60 ·** Tarea."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Qué proyectar",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "La Ficha 4 del Anexo H (reuniones que sirven).",
+        "El cronómetro de diez minutos."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Preguntas para el grupo",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "¿Se cumplió el propósito en el tiempo?",
+        "¿Quién habló más y quién no habló?",
+        "¿Qué acuerdo, con qué responsable y para cuándo?"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Errores típicos y cómo corregirlos",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**Agendas de temas.** Agendas de preguntas.",
+        "**Una voz domina.** Rondas de opinión empezando por quien tiene menos jerarquía.",
+        "**Cerrar sin leer los acuerdos.** Leerlos en voz alta y enviarlos el mismo día."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Para cerrar",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "«Apliquen la agenda en preguntas en una reunión real y registren los acuerdos. Entreguen su práctica.»"
+      }
+     ]
+    }
+   ],
    "studentPlan": [
     {
      "type": "p",
@@ -686,7 +1403,91 @@
     "Ampliar ese mismo pitch a cinco minutos sin perder la claridad.",
     "Adaptar tu pitch a tres situaciones: un pasillo, una junta y una convocatoria formal."
    ],
-   "guide": [],
+   "guide": [
+    {
+     "title": "Antes de la sesión",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "Revisa los pitch entregados y elige a tres participantes para la versión de cinco minutos."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Para abrir",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "«Tienen 60 segundos y una petición. Si al final nadie sabe qué piden, no hubo pitch.»"
+      }
+     ]
+    },
+    {
+     "title": "Minuto a minuto",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**0 a 5 ·** Propósito: la estructura del pitch.",
+        "**5 a 30 ·** Elevador: pitch de 60 segundos; el grupo dice qué petición escuchó y si la aceptaría.",
+        "**30 a 48 ·** Versión larga: tres participantes presentan cinco minutos ante un comité.",
+        "**48 a 56 ·** Mejora en vivo: reescribir una pieza y presentar de nuevo.",
+        "**56 a 60 ·** Retroalimentación y tarea."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Qué proyectar",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "La estructura del pitch.",
+        "El cronómetro de 60 segundos.",
+        "El juego «Pitch de 60 segundos» del gimnasio como calentamiento."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Preguntas para el grupo",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "¿Qué petición escucharon?",
+        "¿La aceptarían? ¿Qué les faltó para decir que sí?",
+        "¿Qué parte del pitch recuerdan?"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Errores típicos y cómo corregirlos",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**Pitch sin problema claro.** El problema antes de la solución.",
+        "**Petición ambigua** («apoyo»). Qué, cuánto y para cuándo.",
+        "**Hablar rápido para que quepa todo.** Recortar, no acelerar."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Para cerrar",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "«Presenten su pitch a una persona real de su trabajo esta semana y entreguen su práctica.»"
+      }
+     ]
+    }
+   ],
    "studentPlan": [
     {
      "type": "p",
@@ -755,7 +1556,89 @@
     "Manejar cuatro tipos de preguntas incómodas: la hostil, la que no sabes, la que no te toca y la que mezcla varias.",
     "Preparar una matriz de objeciones para tu proyecto real y responderlas con calma bajo presión."
    ],
-   "guide": [],
+   "guide": [
+    {
+     "title": "Antes de la sesión",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "Prepara tres preguntas difíciles por participante: una de costo, una de riesgo y una con premisa falsa."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Para abrir",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "«Una pregunta difícil es una señal de interés. Quien responde con calma gana más que quien presentó perfecto.»"
+      }
+     ]
+    },
+    {
+     "title": "Minuto a minuto",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**0 a 5 ·** Propósito: los cuatro pasos para preguntas difíciles.",
+        "**5 a 45 ·** Silla caliente: dos minutos de propuesta y tres de preguntas difíciles; detén en los momentos clave y pide repetir la respuesta.",
+        "**45 a 55 ·** El grupo señala la mejor respuesta de cada persona y la pregunta que más le costó.",
+        "**55 a 60 ·** Tarea."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Qué proyectar",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "Los cuatro pasos para responder.",
+        "La Ficha 2 del Anexo H (preguntas hostiles)."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Preguntas para el grupo",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "¿Respondió la pregunta exacta?",
+        "¿Qué hizo cuando no sabía la respuesta?",
+        "¿Cómo volvió a su mensaje?"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Errores típicos y cómo corregirlos",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**Defenderse antes de entender.** Pausa y confirmar la pregunta.",
+        "**Inventar ante lo que no se sabe.** «No lo tengo ahora; se lo envío mañana».",
+        "**Respuestas que repiten toda la presentación.** Respuesta breve y volver al mensaje."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Para cerrar",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "«Pidan a alguien de confianza diez preguntas difíciles sobre su proyecto y entreguen su práctica.»"
+      }
+     ]
+    }
+   ],
    "studentPlan": [
     {
      "type": "p",
@@ -824,7 +1707,90 @@
     "Anunciar un cambio explicando el porqué, lo que cambia, lo que no cambia y lo que sigue.",
     "Dar retroalimentación que mejora el desempeño, centrada en conductas y no en la persona."
    ],
-   "guide": [],
+   "guide": [
+    {
+     "title": "Antes de la sesión",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "Pide que cada persona prepare una mala noticia o un cambio real (con nombres y datos cambiados).",
+        "Prepara la hoja de observación de los seis pasos."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Para abrir",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "«Las malas noticias no se suavizan con rodeos: se cuidan con claridad, respeto y un plan.»"
+      }
+     ]
+    },
+    {
+     "title": "Minuto a minuto",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**0 a 5 ·** Propósito: los seis pasos para comunicar malas noticias.",
+        "**5 a 35 ·** Parejas con observador: comunicar la mala noticia; la pareja responde como la persona real; cambian de papel.",
+        "**35 a 52 ·** Anuncio de cambio: tres participantes anuncian un cambio al grupo y reciben preguntas como su equipo.",
+        "**52 a 60 ·** Retroalimentación y tarea."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Qué proyectar",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "Los seis pasos.",
+        "Nada durante los ejercicios en parejas."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Preguntas para el grupo",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "¿En qué segundo llegó la noticia?",
+        "¿Hubo rodeos o tecnicismos que la escondieran?",
+        "¿Qué plan o siguiente paso dio?"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Errores típicos y cómo corregirlos",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**Rodeos largos antes de la noticia.** Una frase de preparación y la noticia.",
+        "**Culpar a otros o a «la dirección».** Asumir el mensaje.",
+        "**Prometer lo que no depende de uno.** Comprometerse solo con lo que se puede cumplir."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Para cerrar",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "«Escriban las tres reacciones más difíciles de la persona real y ensayen su respuesta. Entreguen su práctica.»"
+      }
+     ]
+    }
+   ],
    "studentPlan": [
     {
      "type": "p",
@@ -893,7 +1859,93 @@
     "Comparar tu proyecto final con tu diagnóstico de la clase 1 usando la rúbrica y describir tu avance con evidencia.",
     "Diseñar un plan de práctica de 90 días para tus presentaciones, reuniones y conversaciones de trabajo."
    ],
-   "guide": [],
+   "guide": [
+    {
+     "title": "Antes de la sesión",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "Ten el diagnóstico de cada participante.",
+        "Confirma asistencia de ambas modalidades y el orden.",
+        "Prepara preguntas de comité y la rúbrica completa; ten la información del diploma."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Para abrir",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "«Hoy presentan como líderes ante un comité. Lo comparamos con su primer día.»"
+      }
+     ]
+    },
+    {
+     "title": "Minuto a minuto",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**0 a 5 ·** Bienvenida y orden.",
+        "**5 a 45 ·** Presentaciones finales de cinco minutos con preguntas del comité (en grupos grandes, preguntas de dos minutos).",
+        "**45 a 53 ·** Evaluación final y comparación con el diagnóstico.",
+        "**53 a 58 ·** Plan de 90 días: cada persona comparte su primera prueba real.",
+        "**58 a 60 ·** Cierre, diploma y Entrenamiento Continuo."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Qué proyectar",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "El cronómetro.",
+        "La rúbrica.",
+        "Al cierre, los requisitos del diploma."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Preguntas para el grupo",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "Como comité, ¿qué aprobarían y por qué?",
+        "¿Cuál es su mayor avance desde el diagnóstico?",
+        "¿Cuál es su primera prueba real en los próximos 90 días?"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Errores típicos y cómo corregirlos",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**Volver a enterrar la conclusión por nervios.** Recordar la prueba de los 15 segundos.",
+        "**Planes sin fecha.** Primera prueba con día.",
+        "**Responder preguntas con defensividad.** Los cuatro pasos."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Para cerrar",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "«Un líder se reconoce por cómo comunica cuando hay presión.» Califica las presentaciones en el campus para emitir diplomas y constancias."
+      }
+     ]
+    }
+   ],
    "studentPlan": [
     {
      "type": "p",

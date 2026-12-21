@@ -1,7 +1,53 @@
 {
  "slug": "comunicacion-que-conecta",
  "title": "Conversaciones que Conectan",
- "overview": [],
+ "overview": [
+  {
+   "title": "Enfoque del curso",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Este curso no entrena discursos, sino **conversaciones**: pedir, decir que no, escuchar, dar retroalimentación y resolver desacuerdos sin dañar la relación. La práctica central son los **tríos con roles rotativos**: quien habla, quien responde y quien observa con la rúbrica. Cuida que cada persona trabaje con situaciones reales de su vida, sin exponer más de lo que quiera compartir."
+    }
+   ]
+  },
+  {
+   "title": "Lo que suele costar en este curso",
+   "blocks": [
+    {
+     "type": "ul",
+     "items": [
+      "**Hablar de conversaciones en lugar de tenerlas.** Lleva siempre la práctica a un ensayo en voz alta.",
+      "**Situaciones demasiado personales o dolorosas.** Ofrece elegir otra situación o un caso ficticio; esto no es terapia.",
+      "**Confundir asertividad con imponer.** Firmeza con respeto: lo que pido y lo que cuido de la relación.",
+      "**Quien observa no da retroalimentación concreta.** Pide siempre situación, conducta e impacto."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Cuidado del grupo",
+   "blocks": [
+    {
+     "type": "ul",
+     "items": [
+      "Lo que se cuenta en los tríos se queda en los tríos.",
+      "Nadie está obligado a compartir una situación; puede usar un caso ficticio.",
+      "Si alguien se conmueve, haz una pausa, valida y ofrece continuar después. Si detectas una situación de riesgo, sugiere con discreción buscar apoyo profesional."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Criterios del curso",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Además de los cinco criterios comunes, observa la **rúbrica de conversación**: claridad de la petición · escucha y paráfrasis · tono y cuerpo congruentes · manejo de la emoción · respeto por la otra persona · acuerdo o siguiente paso."
+    }
+   ]
+  }
+ ],
  "common": [
   {
    "title": "Cómo dar la sesión",
@@ -136,7 +182,91 @@
     "Calificar tus 8 competencias de comunicación en tu mapa personal y elegir las dos que vas a entrenar primero.",
     "Grabar un diagnóstico de 2 minutos y escribir tres metas en términos que cualquier persona pueda observar."
    ],
-   "guide": [],
+   "guide": [
+    {
+     "title": "Antes de la sesión",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "Revisa los mapas de comunicación y las tres metas de cada participante.",
+        "Prepara la explicación de los tríos y la rúbrica de conversación."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Para abrir",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "«Cada día tenemos conversaciones que cuidan o desgastan una relación. Este curso es para elegir cuál de las dos tenemos.»"
+      }
+     ]
+    },
+    {
+     "title": "Minuto a minuto",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**0 a 5 ·** Bienvenida, reglas de confidencialidad y cuidado del grupo.",
+        "**5 a 15 ·** El método, la rúbrica de conversación, el campus y el Coach Interactivo.",
+        "**15 a 45 ·** Cada persona presenta en un minuto la relación que quiere mejorar y su meta.",
+        "**45 a 55 ·** Una fortaleza y una prioridad por persona, a partir de su mapa.",
+        "**55 a 60 ·** Requisitos del diploma y primera práctica de la semana."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Qué proyectar",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "El mapa de las 8 competencias.",
+        "La rúbrica de conversación."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Preguntas para el grupo",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "¿Qué conversación vienen posponiendo?",
+        "¿Cuál de sus 8 competencias es la más fuerte? ¿Y la que más les cuesta?",
+        "¿Cómo sabrán dentro de 12 semanas que avanzaron?"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Errores típicos y cómo corregirlos",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**Metas sobre la otra persona** («que mi jefe me escuche»). Llévalas a lo que depende de uno: «pedir con claridad».",
+        "**Sobreexponerse el primer día.** Recuerda que se comparte solo lo que cada quien quiera.",
+        "**Calificarse con dureza en el mapa.** Es un punto de partida, no una calificación."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Para cerrar",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "«Entreguen su diagnóstico de dos minutos y observen esta semana una conversación propia sin juzgarla.»"
+      }
+     ]
+    }
+   ],
    "studentPlan": [
     {
      "type": "p",
@@ -183,7 +313,91 @@
     "Elegir el canal adecuado para cada tipo de mensaje y justificar cuándo conviene llamar, escribir o hablar en persona.",
     "Auditar una semana de tus conversaciones y detectar un hábito que te cuesta claridad o relaciones."
    ],
-   "guide": [],
+   "guide": [
+    {
+     "title": "Antes de la sesión",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "Prepara tres situaciones para decidir el canal adecuado (mensaje, llamada, en persona).",
+        "Revisa las auditorías de una semana de conversaciones."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Para abrir",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "«Muchos conflictos no nacen de lo que dijimos, sino de cómo y por dónde lo dijimos.»"
+      }
+     ]
+    },
+    {
+     "title": "Minuto a minuto",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**0 a 5 ·** Propósito: emisor, mensaje, canal, ruido y efecto.",
+        "**5 a 15 ·** Dudas y la idea clave: elegir el canal según el mensaje.",
+        "**15 a 45 ·** Tríos: cada persona reconstruye una conversación real que salió mal y el trío identifica dónde estuvo el ruido; después la ensaya por el canal adecuado.",
+        "**45 a 55 ·** Plenaria: el hábito que cada quien detectó en su auditoría.",
+        "**55 a 60 ·** Cierre y tarea."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Qué proyectar",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "El esquema del proceso de comunicación.",
+        "La tabla de canales: cuándo escribir, llamar o hablar en persona."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Preguntas para el grupo",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "¿Qué mensaje mandaron por escrito que debió ser una llamada?",
+        "¿Cuál fue el ruido en esa conversación: el lugar, la emoción, la prisa?",
+        "¿Qué hábito les cuesta claridad o relaciones?"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Errores típicos y cómo corregirlos",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**Resolver temas delicados por mensaje.** Lo delicado, mejor en voz y con tiempo.",
+        "**Culpar al otro del malentendido.** Analizar primero la parte propia del proceso.",
+        "**Auditorías sin conclusión.** Pedir un solo hábito concreto para cambiar."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Para cerrar",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "«Esta semana elijan el canal antes de cada conversación importante y entreguen su práctica.»"
+      }
+     ]
+    }
+   ],
    "studentPlan": [
     {
      "type": "p",
@@ -226,7 +440,91 @@
     "Recorrer la escalera de inferencias en una situación real para separar lo que observaste de lo que concluiste.",
     "Formular peticiones claras con quién, qué y para cuándo, y comprobar la comprensión pidiendo un resumen."
    ],
-   "guide": [],
+   "guide": [
+    {
+     "title": "Antes de la sesión",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "Prepara frases ambiguas para reescribir («mándamelo cuando puedas», «hay que mejorar esto»).",
+        "Ten a la mano la escalera de inferencias."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Para abrir",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "«\"Pensé que era obvio\" es la frase que más malentendidos ha causado. Hoy la retiramos.»"
+      }
+     ]
+    },
+    {
+     "title": "Minuto a minuto",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**0 a 5 ·** Propósito: precisión, escalera de inferencias y peticiones claras.",
+        "**5 a 15 ·** Reescritura en grupo de frases ambiguas.",
+        "**15 a 40 ·** Tríos: quien habla hace una petición real; quien responde resume lo que entendió; quien observa revisa si hubo quién, qué y para cuándo.",
+        "**40 a 52 ·** Escalera de inferencias con una situación real de una persona voluntaria.",
+        "**52 a 60 ·** Retroalimentación y tarea."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Qué proyectar",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "La escalera de inferencias.",
+        "Las frases ambiguas, una por una."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Preguntas para el grupo",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "¿Qué observaron y qué concluyeron? ¿Dónde está la diferencia?",
+        "¿La otra persona podría hacer exactamente lo que pidieron con esa frase?",
+        "¿Qué cambió cuando pidieron un resumen?"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Errores típicos y cómo corregirlos",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**Peticiones sin plazo.** Agregar «para cuándo».",
+        "**Tomar una inferencia por un hecho.** Bajar la escalera: ¿qué vi exactamente?",
+        "**Pedir un resumen como examen.** Hacerlo con amabilidad: «para asegurarme de que me expliqué bien»."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Para cerrar",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "«Hagan tres peticiones claras esta semana y pidan un resumen en al menos una. Entreguen su práctica.»"
+      }
+     ]
+    }
+   ],
    "studentPlan": [
     {
      "type": "p",
@@ -269,7 +567,91 @@
     "Ajustar tu distancia, tu mirada y tu postura al contexto y a la cultura de la otra persona.",
     "Decir una misma frase con cuatro intenciones distintas usando solo la voz y el rostro, y verificar que se reconozcan."
    ],
-   "guide": [],
+   "guide": [
+    {
+     "title": "Antes de la sesión",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "Prepara una frase neutra para decir con cuatro intenciones.",
+        "Ten la explicación del estudio de Mehrabian y sus límites."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Para abrir",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "«Seguramente han oído que el 93 % de la comunicación es no verbal. Hoy vamos a ver por qué no es cierto, y qué sí sabemos del cuerpo.»"
+      }
+     ]
+    },
+    {
+     "title": "Minuto a minuto",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**0 a 5 ·** Propósito y el mito del 7-38-55.",
+        "**5 a 15 ·** Qué demostró Mehrabian y qué no.",
+        "**15 a 40 ·** Ronda de intenciones: cada persona dice la misma frase con cuatro intenciones y el grupo las adivina.",
+        "**40 a 52 ·** Tríos: una conversación breve ajustando distancia, mirada y postura al contexto.",
+        "**52 a 60 ·** Retroalimentación y tarea."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Qué proyectar",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "La diapositiva del mito y la explicación correcta.",
+        "La Ficha 8 del Anexo H (el cuerpo según la situación)."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Preguntas para el grupo",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "¿Qué intención reconocieron y cómo la reconocieron?",
+        "¿Cuándo su tono contradijo sus palabras?",
+        "¿Qué cambia en la distancia y la mirada según la cultura o la relación?"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Errores típicos y cómo corregirlos",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**Interpretar un gesto aislado** («cruzó los brazos, está a la defensiva»). Leer el conjunto y el contexto.",
+        "**Sobreactuar las intenciones.** Pequeños cambios de voz y rostro bastan.",
+        "**Repetir el mito del 93 %.** Corregirlo con lo que sí dice el estudio."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Para cerrar",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "«Observen esta semana una conversación donde el tono y las palabras no coincidan. Entreguen su práctica.»"
+      }
+     ]
+    }
+   ],
    "studentPlan": [
     {
      "type": "p",
@@ -312,7 +694,90 @@
     "Hacer preguntas abiertas que amplíen la conversación en lugar de dirigirla.",
     "Validar la emoción de alguien sin necesidad de darle la razón, e identificar la necesidad detrás de sus palabras."
    ],
-   "guide": [],
+   "guide": [
+    {
+     "title": "Antes de la sesión",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "Prepara el formato de tríos: quien habla (3 min), quien responde (solo parafrasea, pregunta abierto y valida) y quien observa (cuenta interrupciones, paráfrasis y preguntas)."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Para abrir",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "«Escuchar no es esperar nuestro turno para hablar. Hoy vamos a escuchar para comprender.»"
+      }
+     ]
+    },
+    {
+     "title": "Minuto a minuto",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**0 a 5 ·** Propósito: paráfrasis, preguntas abiertas y validación.",
+        "**5 a 15 ·** Dudas y un ejemplo modelado por ti.",
+        "**15 a 45 ·** Tríos con roles rotativos: tres rondas de tres minutos más un minuto de retroalimentación.",
+        "**45 a 55 ·** Plenaria: qué fue lo más difícil de solo escuchar.",
+        "**55 a 60 ·** Cierre y tarea."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Qué proyectar",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "Ejemplos de paráfrasis, preguntas abiertas y validación.",
+        "El formato de conteo para quien observa."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Preguntas para el grupo",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "¿Cuántas veces interrumpieron? ¿Por qué?",
+        "¿La persona confirmó que la entendieron?",
+        "¿Qué necesidad había detrás de sus palabras?"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Errores típicos y cómo corregirlos",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**Dar consejos en lugar de escuchar.** Solo paráfrasis, preguntas y validación en este ejercicio.",
+        "**Preguntas cerradas disfrazadas** («¿no crees que…?»). Abrir con qué, cómo, cuéntame.",
+        "**Validar como dar la razón.** Validar la emoción no implica estar de acuerdo."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Para cerrar",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "«Hagan una conversación esta semana en la que parafraseen antes de responder. Entreguen su práctica.»"
+      }
+     ]
+    }
+   ],
    "studentPlan": [
     {
      "type": "p",
@@ -355,7 +820,92 @@
     "Pedir, decir que no y expresar un desacuerdo con frases firmes y respetuosas.",
     "Grabar y evaluar con la rúbrica del curso tu reto integrador: la conversación que has estado postergando."
    ],
-   "guide": [],
+   "guide": [
+    {
+     "title": "Antes de la sesión",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "Confirma asistencia de ambas modalidades.",
+        "Ten los diagnósticos de la clase 1 y la rúbrica de conversación.",
+        "Prepara ejemplos breves de los cuatro estilos: pasivo, agresivo, pasivo-agresivo y asertivo."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Para abrir",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "«La asertividad es decir lo que necesitamos sin dejar de cuidar a la otra persona. Hoy ensayamos la conversación que vienen posponiendo.»"
+      }
+     ]
+    },
+    {
+     "title": "Minuto a minuto",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**0 a 5 ·** Bienvenida a ambas modalidades.",
+        "**5 a 15 ·** Los cuatro estilos: el grupo los identifica en ejemplos.",
+        "**15 a 45 ·** Reto integrador: cada persona ensaya su conversación postergada; tú o una persona del grupo interpretan a la otra parte.",
+        "**45 a 55 ·** Evaluación con la rúbrica de conversación y comparación con el diagnóstico.",
+        "**55 a 60 ·** Prioridad para las clases 7 a 12 y recordatorio del diploma."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Qué proyectar",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "La tabla de los cuatro estilos.",
+        "La rúbrica de conversación."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Preguntas para el grupo",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "¿Qué estilo reconocen como el suyo bajo presión?",
+        "¿Qué frase sonó firme y respetuosa a la vez?",
+        "¿Qué cambió desde su diagnóstico?"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Errores típicos y cómo corregirlos",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**Pedir disculpas por pedir.** Una petición clara no necesita justificarse de más.",
+        "**Decir que no con excusas falsas.** Un no honesto y breve es más respetuoso.",
+        "**Subir el tono para sonar firme.** La firmeza está en la claridad, no en el volumen."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Para cerrar",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "«Elijan una fecha para tener la conversación real y entreguen su reto grabado.»"
+      }
+     ]
+    }
+   ],
    "studentPlan": [
     {
      "type": "p",
@@ -402,7 +952,91 @@
     "Convertir un reproche en un mensaje de cuatro partes: hecho, emoción, necesidad y petición.",
     "Recibir una crítica escuchando la necesidad que hay detrás, sin contraatacar."
    ],
-   "guide": [],
+   "guide": [
+    {
+     "title": "Antes de la sesión",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "Prepara reproches comunes para convertirlos en el mensaje de cuatro partes.",
+        "Prepara una crítica ficticia para practicar recibirla."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Para abrir",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "«Se puede decir todo lo que necesitamos sin herir. Hoy separamos lo que pasó de lo que pensamos de la otra persona.»"
+      }
+     ]
+    },
+    {
+     "title": "Minuto a minuto",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**0 a 5 ·** Propósito: observación sin evaluación y el mensaje de cuatro partes.",
+        "**5 a 15 ·** Ronda en grupo: separar observación y evaluación en frases.",
+        "**15 a 40 ·** Tríos: convertir un reproche real en hecho, emoción, necesidad y petición, y decirlo en voz alta.",
+        "**40 a 52 ·** Recibir una crítica: escuchar la necesidad detrás, sin contraatacar.",
+        "**52 a 60 ·** Retroalimentación y tarea."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Qué proyectar",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "La estructura hecho, emoción, necesidad y petición.",
+        "Ejemplos de observación frente a evaluación."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Preguntas para el grupo",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "¿Qué parte del mensaje les costó más: la emoción o la petición?",
+        "¿Qué sintieron al recibir la crítica?",
+        "¿Qué necesidad había detrás?"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Errores típicos y cómo corregirlos",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**«Siento que eres injusto»** (una evaluación disfrazada de emoción). Nombrar la emoción propia: «me siento frustrado».",
+        "**Peticiones que son exigencias.** Una petición acepta un no y abre a negociar.",
+        "**Contraatacar al recibir una crítica.** Parafrasear primero."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Para cerrar",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "«Usen el mensaje de cuatro partes en una conversación esta semana y entreguen su práctica.»"
+      }
+     ]
+    }
+   ],
    "studentPlan": [
     {
      "type": "p",
@@ -453,7 +1087,91 @@
     "Aplicar una pausa de regulación (respiración y reinterpretación) antes de responder.",
     "Detectar una creencia que te limita y reescribirla con evidencia."
    ],
-   "guide": [],
+   "guide": [
+    {
+     "title": "Antes de la sesión",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "Prepara una lista de emociones con matices (no solo enojo, tristeza y alegría).",
+        "Ten la pausa de regulación lista para guiarla."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Para abrir",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "«No podemos evitar sentir; sí podemos elegir qué hacemos con lo que sentimos antes de responder.»"
+      }
+     ]
+    },
+    {
+     "title": "Minuto a minuto",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**0 a 5 ·** Propósito: nombrar, regular y reescribir creencias.",
+        "**5 a 12 ·** Pausa de regulación guiada en grupo.",
+        "**12 a 40 ·** Tríos: quien habla recuerda una conversación tensa, nombra con precisión su emoción y ensaya su respuesta después de la pausa.",
+        "**40 a 52 ·** Creencias limitantes: cada persona reescribe una con evidencia.",
+        "**52 a 60 ·** Retroalimentación y tarea."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Qué proyectar",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "La rueda de emociones o la lista de matices.",
+        "Los pasos de la pausa de regulación."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Preguntas para el grupo",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "¿Qué nombre exacto le ponen a lo que sintieron?",
+        "¿Qué cambió en su respuesta después de la pausa?",
+        "¿Qué evidencia contradice su creencia?"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Errores típicos y cómo corregirlos",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**Nombres vagos** («me sentí mal»). Buscar la palabra precisa.",
+        "**Reprimir en lugar de regular.** Regular es reconocer y elegir, no ocultar.",
+        "**Creencias reescritas en positivo sin evidencia.** Que sea creíble y apoyada en hechos."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Para cerrar",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "«Practiquen la pausa antes de una conversación tensa esta semana y entreguen su práctica.»"
+      }
+     ]
+    }
+   ],
    "studentPlan": [
     {
      "type": "p",
@@ -500,11 +1218,94 @@
    "title": "Clase 09 · Conversaciones difíciles y retroalimentación",
    "liveForAll": false,
    "goals": [
-    "Preparar una conversación difícil distinguiendo lo que pasó, lo que se siente y lo que está en",
+    "Preparar una conversación difícil distinguiendo lo que pasó, lo que se siente y lo que está en juego para cada identidad.",
     "Dar retroalimentación con la estructura situación, conducta e impacto, y cerrar con un acuerdo.",
     "Pedir y recibir retroalimentación sin defenderte de inmediato."
    ],
-   "guide": [],
+   "guide": [
+    {
+     "title": "Antes de la sesión",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "Pide que cada persona traiga el mapa de sus tres conversaciones, su frase de apertura y dos retroalimentaciones escritas.",
+        "Prepara el formato de tríos con la rúbrica completa."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Para abrir",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "«Hoy es el ensayo general del proyecto final. Una conversación difícil no se gana: se entiende y se cierra con un acuerdo.»"
+      }
+     ]
+    },
+    {
+     "title": "Minuto a minuto",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**0 a 5 ·** Propósito: las tres conversaciones y la retroalimentación situación, conducta e impacto.",
+        "**5 a 15 ·** Dudas sobre intención e impacto.",
+        "**15 a 50 ·** Tríos: quien habla conduce su conversación real en cinco minutos; quien responde interpreta a la otra persona; quien observa califica con la rúbrica. Rotan.",
+        "**50 a 60 ·** Cierre y fecha concreta para la conversación real."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Qué proyectar",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "El mapa de las tres conversaciones.",
+        "La estructura situación, conducta e impacto."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Preguntas para el grupo",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "¿Cómo abrieron sin culpar?",
+        "¿Preguntaron más de lo que afirmaron?",
+        "¿Llegaron a un acuerdo o un siguiente paso concreto?"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Errores típicos y cómo corregirlos",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**Aperturas que acusan.** Describir la diferencia como observador neutral.",
+        "**Retroalimentación sobre la persona** («eres desorganizado»). Hablar de conductas concretas.",
+        "**Cerrar sin acuerdo.** Proponer qué hará cada parte y cuándo."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Para cerrar",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "«Elijan la fecha de su conversación real y entreguen su ensayo grabado.»"
+      }
+     ]
+    }
+   ],
    "studentPlan": [
     {
      "type": "p",
@@ -555,7 +1356,91 @@
     "Reescribir tu diálogo interno crítico con un lenguaje firme y compasivo.",
     "Distinguir una vulnerabilidad que acerca de una exposición que no corresponde al contexto."
    ],
-   "guide": [],
+   "guide": [
+    {
+     "title": "Antes de la sesión",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "Revisa las escaleras de conversaciones graduadas.",
+        "Prepara ejemplos de diálogo interno crítico para reescribir."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Para abrir",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "«La confianza no se espera: se construye conversación por conversación.»"
+      }
+     ]
+    },
+    {
+     "title": "Minuto a minuto",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**0 a 5 ·** Propósito: escalera de conversaciones, diálogo interno y vulnerabilidad apropiada.",
+        "**5 a 20 ·** Reescritura en grupo del diálogo interno: firme y compasivo.",
+        "**20 a 45 ·** Tríos: cada persona ensaya el siguiente escalón de su escalera.",
+        "**45 a 53 ·** Vulnerabilidad: qué acerca y qué no corresponde al contexto.",
+        "**53 a 60 ·** Retroalimentación y tarea."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Qué proyectar",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "Ejemplos de diálogo interno antes y después.",
+        "La escalera de conversaciones."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Preguntas para el grupo",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "¿Cómo se hablan cuando se equivocan? ¿Le hablarían así a un amigo?",
+        "¿Qué escalón subieron esta semana?",
+        "¿Cuándo compartir algo personal acerca y cuándo incomoda?"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Errores típicos y cómo corregirlos",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**Saltar escalones.** Subir de uno en uno.",
+        "**Diálogo interno complaciente.** Compasivo no es indulgente: reconoce el error y propone mejorar.",
+        "**Sobreexponerse para conectar.** Compartir lo que sirve a la relación y al contexto."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Para cerrar",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "«Suban un escalón esta semana y registren cómo les fue. Entreguen su práctica.»"
+      }
+     ]
+    }
+   ],
    "studentPlan": [
     {
      "type": "p",
@@ -606,7 +1491,91 @@
     "Elaborar un FODA personal y una auditoría de tu presencia digital con acciones concretas.",
     "Presentarte en 30 segundos y en 2 minutos con calidez y competencia."
    ],
-   "guide": [],
+   "guide": [
+    {
+     "title": "Antes de la sesión",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "Pide a cada persona que traiga su FODA personal y la auditoría de su presencia digital.",
+        "Ten el cronómetro para presentaciones de 30 segundos y de 2 minutos."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Para abrir",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "«La reputación es lo que dicen de nosotros cuando no estamos. Se construye con cada conversación.»"
+      }
+     ]
+    },
+    {
+     "title": "Minuto a minuto",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**0 a 5 ·** Propósito: imagen deseada frente a imagen percibida.",
+        "**5 a 15 ·** Dudas y ejemplos de calidez y competencia.",
+        "**15 a 45 ·** Presentaciones de 30 segundos y de 2 minutos; el grupo dice qué percibió.",
+        "**45 a 53 ·** Una acción concreta de su FODA y su auditoría digital.",
+        "**53 a 60 ·** Retroalimentación y tarea."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Qué proyectar",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "La matriz FODA personal.",
+        "El cronómetro."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Preguntas para el grupo",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "¿Qué tres palabras usarían para describir a quien se presentó?",
+        "¿Coinciden con las que esa persona quería proyectar?",
+        "¿Qué dice su presencia digital de ustedes?"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Errores típicos y cómo corregirlos",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**Presentaciones que son currículum.** Agregar una historia o un propósito.",
+        "**Competencia sin calidez, o calidez sin competencia.** Equilibrar las dos.",
+        "**Auditorías sin acción.** Una acción concreta por semana."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Para cerrar",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "«Pregunten a tres personas qué tres palabras usarían para describirlos. Entreguen su presentación.»"
+      }
+     ]
+    }
+   ],
    "studentPlan": [
     {
      "type": "p",
@@ -653,11 +1622,96 @@
    "title": "Clase 12 · Proyecto final: la conversación que transforma",
    "liveForAll": true,
    "goals": [
-    "Conducir una conversación difícil simulada aplicando las herramientas del curso y evaluarla con la",
+    "Conducir una conversación difícil simulada aplicando las herramientas del curso y evaluarla con la rúbrica.",
     "Comparar tu mapa de 8 competencias y tu diagnóstico de la clase 1 con tu desempeño actual.",
     "Diseñar un plan semanal de práctica para sostener tus avances en la vida diaria."
    ],
-   "guide": [],
+   "guide": [
+    {
+     "title": "Antes de la sesión",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "Ten el diagnóstico y el mapa inicial de cada participante.",
+        "Confirma asistencia de ambas modalidades y el orden.",
+        "Prepara la rúbrica de conversación completa y la información del diploma."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Para abrir",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "«Hoy no evaluamos discursos: evaluamos cómo cambió su manera de conversar.»"
+      }
+     ]
+    },
+    {
+     "title": "Minuto a minuto",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**0 a 5 ·** Bienvenida y orden.",
+        "**5 a 45 ·** Cada persona presenta su mensaje «Lo que hoy comunico distinto» y un fragmento de su simulación, o la repite en vivo contigo como la otra persona.",
+        "**45 a 55 ·** Evaluación con la rúbrica y una observación del grupo de situación, conducta e impacto.",
+        "**55 a 60 ·** Primer hábito semanal de cada persona, diploma y Entrenamiento Continuo."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Qué proyectar",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "El cronómetro.",
+        "La rúbrica de conversación.",
+        "Al cierre, los requisitos del diploma."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Preguntas para el grupo",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "¿Qué conversación tuvieron gracias al curso?",
+        "¿Qué competencia de su mapa subió más?",
+        "¿Qué hábito sostendrán cada semana?"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Errores típicos y cómo corregirlos",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**Simulaciones sin la parte difícil.** Pedir repetir el momento más tenso.",
+        "**Planes de hábitos amplios.** Un hábito semanal concreto.",
+        "**Comparaciones con otras personas.** Comparar con su propio mapa inicial."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Para cerrar",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "«Las conversaciones difíciles no desaparecen, pero ahora saben cuidarlas.» Califica las simulaciones en el campus para emitir diplomas y constancias."
+      }
+     ]
+    }
+   ],
    "studentPlan": [
     {
      "type": "p",

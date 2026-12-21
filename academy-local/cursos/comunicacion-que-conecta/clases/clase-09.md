@@ -7,11 +7,11 @@
 ## Lo que vas a lograr
 
 - Preparar una conversación difícil distinguiendo lo que pasó, lo que se siente y lo que está en
-
-**Tiempo estimado:** estudio 15 min · entrenamiento 45 min · entrega 5 min.
   juego para cada identidad.
 - Dar retroalimentación con la estructura situación, conducta e impacto, y cerrar con un acuerdo.
 - Pedir y recibir retroalimentación sin defenderte de inmediato.
+
+**Tiempo estimado:** estudio 15 min · entrenamiento 45 min · entrega 5 min.
 
 ## La idea clave
 

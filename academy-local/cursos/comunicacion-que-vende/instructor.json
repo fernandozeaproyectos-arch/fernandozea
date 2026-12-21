@@ -1,7 +1,50 @@
 {
  "slug": "comunicacion-que-vende",
  "title": "Comunicación que Vende",
- "overview": [],
+ "overview": [
+  {
+   "title": "Enfoque del curso",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Es un curso de comunicación para vender **sin presión y sin promesas imposibles**. Desde la clase 1, cada persona trabaja con un **producto, servicio o evento real** y una meta comercial realista. La prueba de la luz guía cada técnica: ¿la podrías explicar abiertamente a tu cliente? El estándar es que el cliente decida mejor, no que compre a cualquier costo."
+    }
+   ]
+  },
+  {
+   "title": "Lo que suele costar en este curso",
+   "blocks": [
+    {
+     "type": "ul",
+     "items": [
+      "**Hablar del producto antes de entender al cliente.** Las preguntas van primero.",
+      "**Miedo a pedir la venta** o, al contrario, presionar. El cierre es una pregunta que respeta la libertad de decidir.",
+      "**Promesas de resultados o ingresos.** Corrígelas siempre, también en venta directa.",
+      "**Copiar tácticas de urgencia falsa.** Señálalas con la prueba de la luz.",
+      "**Rechazo tomado como algo personal.** Un «no» es información sobre el ajuste, no sobre la persona."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Venta directa y redes de mercadeo",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Si hay participantes en venta directa, cuida que presenten su oportunidad con transparencia: sin promesas de ingresos, con información real de costos y resultados típicos, y separando producto de oportunidad."
+    }
+   ]
+  },
+  {
+   "title": "Criterios del curso",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Además de los cinco criterios comunes, observa: enfoque en el cliente · propuesta de valor clara · evidencia honesta · escucha y preguntas · manejo de objeciones · cierre con siguiente paso · integridad."
+    }
+   ]
+  }
+ ],
  "common": [
   {
    "title": "Cómo dar la sesión",
@@ -136,7 +179,91 @@
     "Identificar en qué etapa de una venta pierdes más oportunidades: atraer, conversar, proponer o cerrar.",
     "Grabar un diagnóstico de dos minutos presentando tu producto, servicio o evento, y calificarlo con la rúbrica del curso."
    ],
-   "guide": [],
+   "guide": [
+    {
+     "title": "Antes de la sesión",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "Revisa las fichas: qué vende cada participante y a quién.",
+        "Prepara tu propia oferta de dos minutos para modelar."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Para abrir",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "«Vender no es convencer a alguien de algo que no necesita: es ayudarle a decidir. Hoy vemos desde dónde empezamos.»"
+      }
+     ]
+    },
+    {
+     "title": "Minuto a minuto",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**0 a 5 ·** Bienvenida, reglas del grupo y la prueba de la luz.",
+        "**5 a 15 ·** El método aplicado a la venta, el campus y la rúbrica.",
+        "**15 a 45 ·** Diagnósticos: cada persona presenta su oferta en dos minutos; el grupo actúa como clientes y dice qué entendió, qué le interesó y qué duda le quedó.",
+        "**45 a 55 ·** Una fortaleza y una prioridad por persona.",
+        "**55 a 60 ·** Producto o evento del curso, meta comercial realista y diploma."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Qué proyectar",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "La prueba de la luz.",
+        "La rúbrica con los criterios del curso."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Preguntas para el grupo",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "Como clientes, ¿qué entendieron que les ofrece?",
+        "¿Qué duda les impediría comprar?",
+        "¿Se sintieron presionados o acompañados?"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Errores típicos y cómo corregirlos",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**Empezar por la historia de la empresa.** Empezar por la situación del cliente.",
+        "**Lista de características.** Traducir a lo que cambia para el cliente.",
+        "**Cerrar con «cualquier cosa me avisas».** Proponer un siguiente paso concreto."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Para cerrar",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "«Definan su producto o evento del curso y una meta realista. Entreguen su diagnóstico.»"
+      }
+     ]
+    }
+   ],
    "studentPlan": [
     {
      "type": "p",
@@ -207,7 +334,91 @@
     "Diseñar tres hábitos comerciales medibles que dependan de ti, no del resultado.",
     "Responder a un “no” en voz alta con calma, aprendizaje y una puerta abierta."
    ],
-   "guide": [],
+   "guide": [
+    {
+     "title": "Antes de la sesión",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "Prepara «no» realistas para cada tipo de producto del grupo.",
+        "Revisa los hábitos comerciales entregados."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Para abrir",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "«Quien vende escucha muchos no. La diferencia está en qué hace con cada uno.»"
+      }
+     ]
+    },
+    {
+     "title": "Minuto a minuto",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**0 a 5 ·** Propósito: estilo explicativo, autoeficacia y metas de actividad.",
+        "**5 a 30 ·** Ronda de rechazos: oferta de 30 segundos, un «no» realista y una respuesta tranquila que deja la puerta abierta.",
+        "**30 a 45 ·** Revisión de hábitos: ¿medibles, realistas y dependen de la persona?",
+        "**45 a 55 ·** Compromiso semanal en voz alta.",
+        "**55 a 60 ·** Tarea."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Qué proyectar",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "Ejemplos de metas de resultado frente a metas de actividad.",
+        "La bitácora del Anexo C."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Preguntas para el grupo",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "¿Qué se dicen cuando alguien les dice que no?",
+        "¿Qué parte del resultado depende de ustedes?",
+        "¿Qué actividad harán esta semana, cuántas veces y cuándo?"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Errores típicos y cómo corregirlos",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**Metas de resultado** («vender diez»). Convertirlas en actividad: «diez conversaciones».",
+        "**Insistir después del no.** Agradecer, preguntar qué no encajó y dejar la puerta abierta.",
+        "**Interpretar el no como algo personal.** Es información sobre el ajuste."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Para cerrar",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "«Registren su actividad comercial de la semana en la bitácora y entreguen su práctica.»"
+      }
+     ]
+    }
+   ],
    "studentPlan": [
     {
      "type": "p",
@@ -276,7 +487,89 @@
     "Escuchar para comprender y resumir lo que dijo el cliente antes de proponer.",
     "Identificar si una persona es o no tu cliente ideal antes de invertir tiempo en una propuesta."
    ],
-   "guide": [],
+   "guide": [
+    {
+     "title": "Antes de la sesión",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "Prepara casos de cliente realistas para las parejas (necesidad, objeción oculta y presupuesto)."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Para abrir",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "«Quien pregunta, dirige. Hoy vamos a vender sin hablar de nuestro producto durante cinco minutos.»"
+      }
+     ]
+    },
+    {
+     "title": "Minuto a minuto",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**0 a 5 ·** Propósito: preguntas de situación, problema, impacto y resultado deseado.",
+        "**5 a 35 ·** Parejas: quien vende conversa cinco minutos solo con preguntas; al final resume y el «cliente» califica qué tan escuchado se sintió.",
+        "**35 a 50 ·** Rotación de parejas con un caso nuevo.",
+        "**50 a 60 ·** Retroalimentación: qué preguntas abrieron la conversación y cuáles la cerraron. Tarea."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Qué proyectar",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "Los cuatro tipos de preguntas con ejemplos.",
+        "Nada durante la práctica."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Preguntas para el grupo",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "Como clientes, ¿del 1 al 5 qué tan escuchados se sintieron?",
+        "¿Qué pregunta les hizo pensar algo nuevo?",
+        "¿Qué descubrieron que no habrían sabido si proponían antes?"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Errores típicos y cómo corregirlos",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**Preguntas que son propuestas disfrazadas** («¿no te gustaría ahorrar?»). Preguntas abiertas y genuinas.",
+        "**Interrogatorio.** Parafrasear entre pregunta y pregunta.",
+        "**Proponer al primer problema.** Explorar el impacto antes."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Para cerrar",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "«Tengan una conversación real esta semana usando solo su banco de preguntas al inicio. Entreguen su práctica.»"
+      }
+     ]
+    }
+   ],
    "studentPlan": [
     {
      "type": "p",
@@ -345,7 +638,90 @@
     "Convertir las características de tu producto en beneficios y los beneficios en el “trabajo” que el cliente necesita resolver.",
     "Presentar tu propuesta de valor con una prueba concreta en menos de 45 segundos."
    ],
-   "guide": [],
+   "guide": [
+    {
+     "title": "Antes de la sesión",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "Prepara el espacio para un evento simulado (en Zoom, salas de dos personas que rotan)."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Para abrir",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "«\"¿A qué te dedicas?\" es la pregunta de venta más frecuente. Hoy la respondemos para que quieran saber más.»"
+      }
+     ]
+    },
+    {
+     "title": "Minuto a minuto",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**0 a 5 ·** Propósito: propuesta de valor en una frase y una prueba.",
+        "**5 a 30 ·** Evento simulado: rondas de dos minutos con «¿a qué te dedicas?» y la propuesta de valor.",
+        "**30 a 40 ·** Votación: qué propuesta recuerda cada persona y por qué.",
+        "**40 a 55 ·** Ajuste: reescribir y presentar de nuevo.",
+        "**55 a 60 ·** Tarea."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Qué proyectar",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "La fórmula de la propuesta de valor.",
+        "Ejemplos de pruebas honestas."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Preguntas para el grupo",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "¿Qué propuesta recuerdan sin mirar sus notas?",
+        "¿Para quién es y qué le cambia?",
+        "¿Qué prueba la sostiene?"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Errores típicos y cómo corregirlos",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**Propuestas para todo el mundo.** Elegir un cliente ideal.",
+        "**Superlativos sin prueba** («el mejor»). Un dato o caso verificable.",
+        "**Jerga del sector.** Palabras de su cliente."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Para cerrar",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "«Digan su propuesta a tres personas esta semana y pregunten qué entendieron. Entreguen su práctica.»"
+      }
+     ]
+    }
+   ],
    "studentPlan": [
     {
      "type": "p",
@@ -414,7 +790,90 @@
     "Revisar tus mensajes de venta con la prueba de la luz y corregir cualquier presión engañosa.",
     "Integrar al menos dos principios de influencia de forma honesta en tu presentación de venta."
    ],
-   "guide": [],
+   "guide": [
+    {
+     "title": "Antes de la sesión",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "Selecciona anuncios y mensajes de venta reales, con tácticas honestas y engañosas."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Para abrir",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "«Las técnicas de influencia funcionan. Por eso mismo hay que usarlas con verdad.»"
+      }
+     ]
+    },
+    {
+     "title": "Minuto a minuto",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**0 a 5 ·** Propósito: principios de la influencia y la prueba de la luz.",
+        "**5 a 25 ·** Detector de trampas: el grupo clasifica los mensajes reales.",
+        "**25 a 40 ·** Antes y después: cada persona comparte un mensaje original y su versión corregida.",
+        "**40 a 55 ·** Tres participantes presentan su oferta con dos principios honestos.",
+        "**55 a 60 ·** Retroalimentación y tarea."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Qué proyectar",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "Los anuncios reales.",
+        "La prueba de la luz."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Preguntas para el grupo",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "¿Este mensaje pasaría la prueba de la luz?",
+        "¿Qué escasez, urgencia o testimonio es real y cuál no?",
+        "¿Cómo recordaron al cliente que es libre de decidir?"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Errores típicos y cómo corregirlos",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**Urgencia falsa.** Solo fechas y cupos reales.",
+        "**Testimonios excepcionales como típicos.** Presentar el resultado típico.",
+        "**Presionar con reciprocidad** («ya te di mucho»). Dar sin condicionar."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Para cerrar",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "«Revisen un mensaje de venta propio con la prueba de la luz y entreguen su versión honesta.»"
+      }
+     ]
+    }
+   ],
    "studentPlan": [
     {
      "type": "p",
@@ -483,7 +942,91 @@
     "Responder una objeción real sin presionar y terminar con una petición concreta.",
     "Evaluar tu presentación con la rúbrica completa y compararla con tu diagnóstico de la clase 1."
    ],
-   "guide": [],
+   "guide": [
+    {
+     "title": "Antes de la sesión",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "Ten los diagnósticos de la clase 1.",
+        "Confirma asistencia de ambas modalidades y el orden.",
+        "Prepara una objeción por participante y la rúbrica completa."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Para abrir",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "«Hoy presentan su venta completa. Los clientes somos nosotros, y vamos a objetar.»"
+      }
+     ]
+    },
+    {
+     "title": "Minuto a minuto",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**0 a 5 ·** Bienvenida y orden.",
+        "**5 a 45 ·** Presentaciones de venta de cuatro minutos con una objeción.",
+        "**45 a 55 ·** Evaluación con los siete criterios y comparación con el diagnóstico.",
+        "**55 a 60 ·** Dos criterios para la segunda mitad. Diploma."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Qué proyectar",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "El cronómetro.",
+        "La rúbrica con los criterios del curso."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Preguntas para el grupo",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "Como clientes, ¿comprarían? ¿Qué les faltó?",
+        "¿Cómo respondió la objeción?",
+        "¿Qué mejoró desde el diagnóstico?"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Errores típicos y cómo corregirlos",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**Presentaciones sin preguntas al cliente.** Integrar al menos una pregunta de descubrimiento.",
+        "**Precio escondido hasta el final o evitado.** Precio claro y con lo que incluye.",
+        "**Cierres que presionan.** Siguiente paso con libertad de decidir."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Para cerrar",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "«Entreguen su presentación de venta y elijan sus dos criterios para la segunda mitad.»"
+      }
+     ]
+    }
+   ],
    "studentPlan": [
     {
      "type": "p",
@@ -548,7 +1091,89 @@
     "Distinguir una objeción real de una excusa amable y responder a cada una con respeto.",
     "Cerrar con una pregunta clara que ofrezca un siguiente paso concreto, sin presión."
    ],
-   "guide": [],
+   "guide": [
+    {
+     "title": "Antes de la sesión",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "Activa la ruleta del Anexo A en el nivel 2 (objeciones)."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Para abrir",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "«Una objeción no es un no: es una pregunta que el cliente aún no sabe formular.»"
+      }
+     ]
+    },
+    {
+     "title": "Minuto a minuto",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**0 a 5 ·** Propósito: los cuatro pasos para objeciones y el cierre sin presión.",
+        "**5 a 35 ·** Ruleta de objeciones: oferta de un minuto y tres objeciones al azar; detén y pide repetir con los cuatro pasos.",
+        "**35 a 52 ·** Cierre en vivo: el grupo dice si se sintió presionado o acompañado.",
+        "**52 a 60 ·** Retroalimentación y tarea."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Qué proyectar",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "La ruleta del Anexo A en el nivel de objeciones.",
+        "Los cuatro pasos."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Preguntas para el grupo",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "¿Respondió la objeción real o la que suponía?",
+        "¿El cierre los acompañó o los presionó?",
+        "¿Qué pregunta de cierre usarían ustedes?"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Errores típicos y cómo corregirlos",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**Responder sin preguntar.** «¿Qué es lo que más te preocupa del precio?»",
+        "**Descuentos al primer «está caro».** Primero valor, después opciones.",
+        "**Cierres de doble alternativa manipuladores.** Preguntar con libertad: «¿te gustaría empezar?»."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Para cerrar",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "«Graben sus respuestas a las cinco objeciones más comunes y entreguen su práctica.»"
+      }
+     ]
+    }
+   ],
    "studentPlan": [
     {
      "type": "p",
@@ -617,7 +1242,90 @@
     "Diseñar un plan de contenido útil con cuatro tipos de publicación para atraer a tu cliente ideal.",
     "Grabar un video corto que enseñe algo útil y termine con una invitación clara."
    ],
-   "guide": [],
+   "guide": [
+    {
+     "title": "Antes de la sesión",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "Pide que cada persona tenga a la mano su perfil principal y su video corto."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Para abrir",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "«Su marca personal es lo que su cliente ideal entiende de ustedes en diez segundos.»"
+      }
+     ]
+    },
+    {
+     "title": "Minuto a minuto",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**0 a 5 ·** Propósito: tres elementos de la marca y cuatro tipos de contenido.",
+        "**5 a 25 ·** Revisión de perfiles: en diez segundos, ¿para quién parece ser y qué resuelve?",
+        "**25 a 45 ·** Festival de videos: gancho, idea e invitación.",
+        "**45 a 55 ·** Ajuste del plan de contenido y primera publicación.",
+        "**55 a 60 ·** Tarea."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Qué proyectar",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "Los perfiles y videos de cada participante, por turno.",
+        "Los cuatro tipos de contenido: enseña, responde, muestra e invita."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Preguntas para el grupo",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "¿Para quién parece ser este perfil?",
+        "¿Qué los hizo seguir viendo después de tres segundos?",
+        "¿Qué invitación concreta hizo el video?"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Errores típicos y cómo corregirlos",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**Solo contenido de venta.** Más contenido que enseña y responde.",
+        "**Ganchos lentos.** La primera frase es el mensaje.",
+        "**Promesas exageradas para atraer.** La misma honestidad que en persona."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Para cerrar",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "«Publiquen su video esta semana y registren qué respuesta tuvo. Entreguen su práctica.»"
+      }
+     ]
+    }
+   ],
    "studentPlan": [
     {
      "type": "p",
@@ -686,7 +1394,90 @@
     "Escribir una invitación personal y un mensaje de recordatorio que aumenten la asistencia.",
     "Presentar tu evento en 60 segundos con para quién es, qué se llevará y cómo inscribirse."
    ],
-   "guide": [],
+   "guide": [
+    {
+     "title": "Antes de la sesión",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "Pide que cada persona traiga el recorrido de su evento: descubrir, registrarse, confirmar y llegar."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Para abrir",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "«Un evento se llena con invitaciones personales y recordatorios cuidados, no con un solo anuncio.»"
+      }
+     ]
+    },
+    {
+     "title": "Minuto a minuto",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**0 a 5 ·** Propósito: el recorrido del asistente.",
+        "**5 a 20 ·** Revisión de recorridos: el paso más débil de cada uno.",
+        "**20 a 40 ·** Invitaciones personales en voz alta: ¿aceptarían?",
+        "**40 a 55 ·** Anuncio del evento en 60 segundos.",
+        "**55 a 60 ·** Retroalimentación y tarea."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Qué proyectar",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "El recorrido del asistente.",
+        "El juego «Invitación relámpago» del gimnasio como calentamiento."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Preguntas para el grupo",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "¿En qué paso se pierden más personas?",
+        "¿Por qué aceptarían o no esa invitación?",
+        "¿Qué se llevará quien asista?"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Errores típicos y cómo corregirlos",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**Invitaciones masivas e impersonales.** Nombre, por qué pensaste en esa persona y qué se llevará.",
+        "**Sin recordatorios.** Recordatorio con fecha, hora, lugar y algo que preparar.",
+        "**Ocultar que habrá una oferta.** Transparencia desde la invitación."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Para cerrar",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "«Envíen tres invitaciones personales y registren las respuestas. Entreguen su práctica.»"
+      }
+     ]
+    }
+   ],
    "studentPlan": [
     {
      "type": "p",
@@ -755,7 +1546,89 @@
     "Aplicar tres técnicas de aprendizaje con evidencia: practicar recordando, repartir la práctica y aprender haciendo.",
     "Diseñar el cierre de tu experiencia para que las personas apliquen lo aprendido y te recomienden."
    ],
-   "guide": [],
+   "guide": [
+    {
+     "title": "Antes de la sesión",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "Organiza los turnos de microtaller de cinco minutos (en grupos grandes, salas)."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Para abrir",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "«La gente no recuerda todo un taller: recuerda su mejor momento y cómo terminó.»"
+      }
+     ]
+    },
+    {
+     "title": "Minuto a minuto",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**0 a 5 ·** Propósito: el pico y el final, práctica de recuerdo y aprendizaje activo.",
+        "**5 a 45 ·** Microtalleres de cinco minutos con al menos una práctica.",
+        "**45 a 53 ·** El grupo dice qué momento recuerda de cada microtaller y si el final fue memorable.",
+        "**53 a 60 ·** Ajuste del diseño y tarea."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Qué proyectar",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "El esquema del pico y el final.",
+        "El cronómetro."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Preguntas para el grupo",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "¿Qué momento recuerdan de cada microtaller?",
+        "¿Practicaron algo o solo escucharon?",
+        "¿Cómo terminó? ¿Les dejó ganas de más?"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Errores típicos y cómo corregirlos",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**Microtalleres que son conferencias.** Al menos una práctica activa.",
+        "**Finales que se apagan** con preguntas sueltas. Preparar un cierre memorable.",
+        "**Querer enseñarlo todo.** Una idea bien practicada."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Para cerrar",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "«Impartan 15 minutos de su experiencia a dos o tres personas y pregunten al día siguiente qué recuerdan. Entreguen su práctica.»"
+      }
+     ]
+    }
+   ],
    "studentPlan": [
     {
      "type": "p",
@@ -824,7 +1697,90 @@
     "Presentar tu oferta en tres minutos con transparencia: qué incluye, para quién es y para quién no, precio y condiciones.",
     "Distinguir las tácticas de venta desde el escenario que construyen confianza de las que presionan o engañan."
    ],
-   "guide": [],
+   "guide": [
+    {
+     "title": "Antes de la sesión",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "Prepara fragmentos de ofertas desde el escenario, con tácticas honestas y de presión."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Para abrir",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "«Desde el escenario se vende mejor cuando la audiencia ya recibió algo valioso.»"
+      }
+     ]
+    },
+    {
+     "title": "Minuto a minuto",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**0 a 5 ·** Propósito: enseñar de verdad y presentar una oferta transparente.",
+        "**5 a 18 ·** Detector de señales de alerta en los fragmentos.",
+        "**18 a 48 ·** Ofertas en vivo de tres minutos; el grupo dice qué le generó confianza y qué duda le quedó.",
+        "**48 a 56 ·** Ajuste de la oferta.",
+        "**56 a 60 ·** Tarea."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Qué proyectar",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "Los fragmentos de ofertas.",
+        "La estructura de la oferta transparente y las señales de alerta."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Preguntas para el grupo",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "¿Qué les generó confianza?",
+        "¿El precio y las condiciones fueron reales y claros?",
+        "¿Dijo para quién no es la oferta?"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Errores típicos y cómo corregirlos",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**Precios de referencia inflados.** Precio real y condiciones reales.",
+        "**Cuentas regresivas falsas.** Fechas que se respetan.",
+        "**Transiciones bruscas del contenido a la venta.** Preparar la frase puente."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Para cerrar",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "«Muestren su oferta escrita a dos personas de su público y entreguen su oferta grabada.»"
+      }
+     ]
+    }
+   ],
    "studentPlan": [
     {
      "type": "p",
@@ -893,7 +1849,93 @@
     "Comparar tu proyecto final con tu diagnóstico de la clase 1 usando la rúbrica y describir tu avance con evidencia.",
     "Diseñar un plan comercial de 90 días con metas de actividad, contenido, eventos y seguimiento."
    ],
-   "guide": [],
+   "guide": [
+    {
+     "title": "Antes de la sesión",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "Ten el diagnóstico de cada participante.",
+        "Confirma asistencia de ambas modalidades y el orden.",
+        "Prepara objeciones para cada presentación, la rúbrica completa y la información del diploma."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Para abrir",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "«Hoy presentan su venta final. Somos sus clientes y vamos a objetar con cariño y con exigencia.»"
+      }
+     ]
+    },
+    {
+     "title": "Minuto a minuto",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**0 a 5 ·** Bienvenida y orden.",
+        "**5 a 45 ·** Presentaciones de cinco minutos con objeciones del grupo (en grupos grandes, dos minutos de objeciones).",
+        "**45 a 53 ·** Evaluación final y comparación con el diagnóstico.",
+        "**53 a 58 ·** Plan de 90 días: primera meta de actividad de cada persona.",
+        "**58 a 60 ·** Cierre, diploma y Entrenamiento Continuo."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Qué proyectar",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "El cronómetro.",
+        "La rúbrica.",
+        "Al cierre, los requisitos del diploma."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Preguntas para el grupo",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "Como clientes, ¿qué los acercó a decir que sí?",
+        "¿Cuál es su mayor avance desde el diagnóstico?",
+        "¿Cuál es su meta de actividad semanal para los próximos 90 días?"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Errores típicos y cómo corregirlos",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**Promesas de resultados para cerrar.** Explicar de qué depende el resultado.",
+        "**Planes de resultado sin actividad.** Metas semanales de actividad.",
+        "**Olvidar la libertad de decidir.** Cerrar con una pregunta que la respete."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Para cerrar",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "«Vender con confianza es una reputación que se construye con cada cliente.» Califica las presentaciones en el campus para emitir diplomas y constancias."
+      }
+     ]
+    }
+   ],
    "studentPlan": [
     {
      "type": "p",

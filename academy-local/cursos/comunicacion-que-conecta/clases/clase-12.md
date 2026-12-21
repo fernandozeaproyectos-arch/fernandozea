@@ -7,11 +7,11 @@
 ## Lo que vas a lograr
 
 - Conducir una conversación difícil simulada aplicando las herramientas del curso y evaluarla con la
-
-**Tiempo estimado:** estudio 15 min · entrenamiento 65 min · entrega 5 min.
   rúbrica.
 - Comparar tu mapa de 8 competencias y tu diagnóstico de la clase 1 con tu desempeño actual.
 - Diseñar un plan semanal de práctica para sostener tus avances en la vida diaria.
+
+**Tiempo estimado:** estudio 15 min · entrenamiento 65 min · entrega 5 min.
 
 ## La idea clave
 

@@ -72,7 +72,14 @@ def quiz(text: str) -> list[dict]:
     body = section(text, "Comprueba lo aprendido")
     questions = []
     for block in re.split(r"\n\s*\n", body):
-        lines = [line.strip() for line in block.splitlines() if line.strip()]
+        lines: list[str] = []
+        for line in (raw.strip() for raw in block.splitlines()):
+            if not line:
+                continue
+            if lines and not re.match(r"^(P:|R:|[abc]\)\s)", line):
+                lines[-1] += " " + line
+            else:
+                lines.append(line)
         if not lines or not lines[0].startswith("P:"):
             continue
         options = {
@@ -92,17 +99,18 @@ def quiz(text: str) -> list[dict]:
 
 
 def field(body: str, name: str) -> str:
-    match = re.search(rf"\*\*{re.escape(name)}:\*\*\s*(.+)", body)
-    return match.group(1).strip() if match else ""
+    match = re.search(rf"\*\*{re.escape(name)}:\*\*\s*(.+?)(?:\n\s*\n|\Z)", body, flags=re.S)
+    return re.sub(r"\s+", " ", match.group(1)).strip() if match else ""
 
 
 def session(course: Path, number: int) -> dict:
     student = (course / "clases" / f"clase-{number:02d}.md").read_text(encoding="utf-8")
     title = student.splitlines()[0].lstrip("# ").strip()
     goals = [
-        re.sub(r"^-\s+", "", line)
-        for line in section(student, "Lo que vas a lograr").splitlines()
-        if line.startswith("- ")
+        item
+        for block in blocks(section(student, "Lo que vas a lograr").split("**Tiempo")[0])
+        if block["type"] == "ul"
+        for item in block["items"]
     ]
     live = section(student, "Para la sesión en vivo")
     delivery = section(student, "Tu entrega")

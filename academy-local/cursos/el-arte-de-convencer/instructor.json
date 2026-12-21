@@ -1,7 +1,49 @@
 {
  "slug": "el-arte-de-convencer",
  "title": "El Arte de Convencer",
- "overview": [],
+ "overview": [
+  {
+   "title": "Enfoque del curso",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Entrena las dos caras de la persuasión: **convencer con integridad** y **no dejarse manipular**. Cada persona trabaja con un **objetivo de persuasión real** (a quién quiere convencer y de qué) desde la clase 2 hasta el proyecto final. La prueba de la luz guía todo el curso: ¿podrías explicar abiertamente cómo intentas convencer?"
+    }
+   ]
+  },
+  {
+   "title": "Lo que suele costar en este curso",
+   "blocks": [
+    {
+     "type": "ul",
+     "items": [
+      "**Confundir convencer con ganar una discusión.** El objetivo es que la otra persona decida mejor, no derrotarla.",
+      "**Evidencia débil** (anécdotas, autoridades falsas). Pide siempre la garantía y la fuente.",
+      "**Detectar falacias en otros y no en uno mismo.** Haz que analicen sus propios mensajes.",
+      "**Usar la psicología de la influencia como truco.** Recuerda la prueba de la luz cada vez."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "El objetivo de persuasión",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Desde la clase 2, cada participante debe tener escrito a quién quiere convencer, de qué y qué decisión espera. Pídelo al inicio de cada sesión: la práctica se vuelve real y el proyecto final se construye solo."
+    }
+   ]
+  },
+  {
+   "title": "Criterios del curso",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Además de los cinco criterios comunes, observa la **rúbrica de persuasión**: claridad de la conclusión · calidad de la evidencia · adaptación a la audiencia · historia que sostiene la idea · respuesta a la objeción principal · llamada a la acción concreta · integridad."
+    }
+   ]
+  }
+ ],
  "common": [
   {
    "title": "Cómo dar la sesión",
@@ -136,7 +178,92 @@
     "Identificar credibilidad, emoción y lógica en un mensaje propio o ajeno.",
     "Grabar un diagnóstico de 90 segundos y calificarlo con la rúbrica de persuasión del curso."
    ],
-   "guide": [],
+   "guide": [
+    {
+     "title": "Antes de la sesión",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "Revisa las fichas personales: qué necesita cada persona convencer en su vida.",
+        "Prepara dos mensajes breves para analizar: uno persuasivo honesto y uno manipulador."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Para abrir",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "«Convencer no es imponer ni engañar. Hoy aprendemos la diferencia con una sola pregunta: ¿lo podrías explicar a la luz del día?»"
+      }
+     ]
+    },
+    {
+     "title": "Minuto a minuto",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**0 a 5 ·** Bienvenida, reglas del grupo y propósito del curso.",
+        "**5 a 15 ·** El método, la prueba de la luz y la rúbrica de persuasión.",
+        "**15 a 25 ·** Análisis en grupo: credibilidad, emoción y lógica en los dos mensajes.",
+        "**25 a 50 ·** Diagnósticos de 90 segundos: cada persona defiende una idea.",
+        "**50 a 60 ·** Una fortaleza y una prioridad por persona; requisitos del diploma."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Qué proyectar",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "La prueba de la luz.",
+        "Los dos mensajes para analizar.",
+        "La rúbrica de persuasión."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Preguntas para el grupo",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "¿Qué diferencia hay entre los dos mensajes?",
+        "¿Qué los convenció: la persona, la emoción o los datos?",
+        "¿A quién necesitan convencer este año y de qué?"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Errores típicos y cómo corregirlos",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**Defender una idea sin decir qué se pide.** Toda persuasión termina en una decisión concreta.",
+        "**Pensar que persuadir es «manipular bonito».** Usa la prueba de la luz con ejemplos.",
+        "**Diagnósticos que son opiniones sin razones.** Pide al menos una razón y un ejemplo."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Para cerrar",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "«Para la clase 2 traigan escrito su objetivo de persuasión real: a quién, de qué y qué decisión esperan.»"
+      }
+     ]
+    }
+   ],
    "studentPlan": [
     {
      "type": "p",
@@ -207,7 +334,91 @@
     "Distinguir si tu audiencia va a procesar tu mensaje por la ruta central o por la periférica y ajustar tu evidencia.",
     "Anticipar las tres objeciones más probables y preparar una respuesta honesta para cada una."
    ],
-   "guide": [],
+   "guide": [
+    {
+     "title": "Antes de la sesión",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "Revisa los objetivos de persuasión entregados.",
+        "Prepara el formato del perfil de audiencia: qué le importa, sabe, teme, objeta y quién decide."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Para abrir",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "«No se convence a una idea: se convence a una persona. Hoy la conocemos antes de hablarle.»"
+      }
+     ]
+    },
+    {
+     "title": "Minuto a minuto",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**0 a 5 ·** Propósito: perfil de audiencia y rutas central y periférica.",
+        "**5 a 15 ·** Dudas y un perfil modelado por ti.",
+        "**15 a 40 ·** Tríos: cada persona presenta el perfil de su audiencia y el trío anticipa las tres objeciones más probables.",
+        "**40 a 52 ·** Respuestas honestas a las objeciones, en voz alta.",
+        "**52 a 60 ·** Retroalimentación y tarea."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Qué proyectar",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "El perfil de audiencia.",
+        "La diferencia entre ruta central y periférica."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Preguntas para el grupo",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "¿Qué teme su audiencia? ¿Qué gana o pierde con su propuesta?",
+        "¿Quién decide realmente?",
+        "¿Su audiencia analizará a fondo o decidirá rápido?"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Errores típicos y cómo corregirlos",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**Perfiles basados en lo que uno quiere que piense la audiencia.** Basarse en lo que sí se sabe.",
+        "**Ignorar a quien decide.** Identificarlo antes de preparar el mensaje.",
+        "**Respuestas a objeciones que niegan la preocupación.** Reconocer lo que tiene de cierto."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Para cerrar",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "«Completen el perfil de su audiencia real y entreguen su práctica.»"
+      }
+     ]
+    }
+   ],
    "studentPlan": [
     {
      "type": "p",
@@ -276,7 +487,91 @@
     "Ordenar tus ideas de apoyo con un criterio lógico explícito (tiempo, estructura o importancia).",
     "Entregar una versión de 60 segundos con la conclusión en la primera frase, señales de ruta y un cierre que recapitula."
    ],
-   "guide": [],
+   "guide": [
+    {
+     "title": "Antes de la sesión",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "Prepara un mensaje desordenado para reescribir en pirámide.",
+        "Revisa las entregas y elige un ejemplo con la conclusión enterrada."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Para abrir",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "«Si su conclusión llega al minuto tres, la mitad de su audiencia ya decidió sin ella.»"
+      }
+     ]
+    },
+    {
+     "title": "Minuto a minuto",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**0 a 5 ·** Propósito: la pirámide y las señales de ruta.",
+        "**5 a 15 ·** Reescritura en grupo del mensaje desordenado.",
+        "**15 a 45 ·** Versiones de 60 segundos: conclusión en la primera frase, ideas agrupadas y cierre que recapitula.",
+        "**45 a 53 ·** El grupo repite la conclusión de cada persona.",
+        "**53 a 60 ·** Retroalimentación y tarea."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Qué proyectar",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "La pirámide del mensaje.",
+        "Ejemplos de señales de ruta."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Preguntas para el grupo",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "¿Cuál fue la conclusión? ¿En qué segundo la escucharon?",
+        "¿Con qué criterio ordenó sus ideas?",
+        "¿Qué idea de apoyo sobraba?"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Errores típicos y cómo corregirlos",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**Contar la historia del análisis antes de la conclusión.** Conclusión primero.",
+        "**Ideas de apoyo que se repiten.** Agruparlas y quedarse con tres.",
+        "**Cierres que agregan ideas nuevas.** El cierre recapitula y pide."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Para cerrar",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "«Reescriban su mensaje real en pirámide y entreguen su versión de 60 segundos.»"
+      }
+     ]
+    }
+   ],
    "studentPlan": [
     {
      "type": "p",
@@ -345,7 +640,91 @@
     "Distinguir entre argumentos en cadena y argumentos convergentes, y saber cuál es más frágil.",
     "Evaluar una fuente con cuatro preguntas y detectar una falsa autoridad."
    ],
-   "guide": [],
+   "guide": [
+    {
+     "title": "Antes de la sesión",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "Prepara un argumento de ejemplo con las seis piezas de Toulmin.",
+        "Elige dos fuentes para evaluar: una confiable y una falsa autoridad."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Para abrir",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "«Un argumento es tan fuerte como su pieza más débil. Hoy encontramos la suya.»"
+      }
+     ]
+    },
+    {
+     "title": "Minuto a minuto",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**0 a 5 ·** Propósito: el modelo de Toulmin.",
+        "**5 a 15 ·** Desarmar en grupo el argumento de ejemplo.",
+        "**15 a 25 ·** Evaluar las dos fuentes con las cuatro preguntas.",
+        "**25 a 50 ·** Tríos: cada persona presenta su argumento; quien observa busca la garantía y el refutador.",
+        "**50 a 60 ·** Retroalimentación y tarea."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Qué proyectar",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "El esquema de Toulmin.",
+        "Las cuatro preguntas para evaluar una fuente."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Preguntas para el grupo",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "¿Cuál es la garantía que conecta el dato con la conclusión?",
+        "¿Qué tendría que pasar para que el argumento fallara?",
+        "¿Por qué esta fuente sabe de este tema?"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Errores típicos y cómo corregirlos",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**Garantías implícitas.** Hacerlas explícitas: «esto importa porque…».",
+        "**Argumentos en cadena largos.** Si falla un eslabón, cae todo; preferir razones convergentes.",
+        "**Citar a una celebridad como experta.** Autoridad en el tema, no fama."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Para cerrar",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "«Completen las seis piezas de su argumento real y entreguen su práctica.»"
+      }
+     ]
+    }
+   ],
    "studentPlan": [
     {
      "type": "p",
@@ -414,7 +793,91 @@
     "Identificar el encuadre y las palabras cargadas de un mensaje, y reescribirlo de forma neutral.",
     "Analizar un anuncio o discurso real con los patrones de retórica de esta clase y explicar qué intenta provocar."
    ],
-   "guide": [],
+   "guide": [
+    {
+     "title": "Antes de la sesión",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "Elige un anuncio y un fragmento de discurso político reales para analizar, de distintas posturas para mantener la neutralidad.",
+        "Ten la lista de las siete falacias."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Para abrir",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "«Hoy cambiamos de lado: en lugar de convencer, aprendemos a no dejarnos convencer con trampas.»"
+      }
+     ]
+    },
+    {
+     "title": "Minuto a minuto",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**0 a 5 ·** Propósito: falacias, encuadres y palabras cargadas.",
+        "**5 a 20 ·** Ronda de falacias: el grupo las identifica en ejemplos breves.",
+        "**20 a 40 ·** Análisis del anuncio y del discurso: qué intentan provocar y cómo.",
+        "**40 a 52 ·** Reescritura neutral de un mensaje cargado.",
+        "**52 a 60 ·** Retroalimentación y tarea."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Qué proyectar",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "Las siete falacias con un ejemplo cada una.",
+        "El anuncio y el fragmento de discurso."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Preguntas para el grupo",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "¿Qué falacia es y por qué funciona?",
+        "¿Qué palabra está cargada y cómo la dirían de forma neutral?",
+        "¿Han usado alguna de estas falacias ustedes?"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Errores típicos y cómo corregirlos",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**Llamar falacia a todo lo que no les gusta.** Una falacia es un error de razonamiento, no un desacuerdo.",
+        "**Análisis sesgados por la postura política.** Aplicar el mismo criterio a todas las posturas.",
+        "**No revisar los propios mensajes.** Analizar también el propio objetivo de persuasión."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Para cerrar",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "«Analicen un mensaje que reciban esta semana y entreguen su análisis grabado.»"
+      }
+     ]
+    }
+   ],
    "studentPlan": [
     {
      "type": "p",
@@ -483,7 +946,93 @@
     "Construir una historia breve con personaje, deseo, obstáculo, punto de giro, cambio y mensaje, al servicio de un argumento.",
     "Presentar el reto integrador: un discurso de 2 minutos que defiende una idea con una historia, una evidencia y una llamada a la acción concreta."
    ],
-   "guide": [],
+   "guide": [
+    {
+     "title": "Antes de la sesión",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "Ten los diagnósticos de la clase 1.",
+        "Confirma asistencia de ambas modalidades y el orden de presentación.",
+        "Prepara la rúbrica de persuasión para evaluar el reto integrador."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Para abrir",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "«Hoy presentan su primer discurso completo: una idea, una historia, una evidencia y una petición.»"
+      }
+     ]
+    },
+    {
+     "title": "Minuto a minuto",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**0 a 5 ·** Bienvenida y orden.",
+        "**5 a 12 ·** Por qué persuaden las historias y cuándo engañan.",
+        "**12 a 45 ·** Reto integrador: discursos de 2 minutos.",
+        "**45 a 55 ·** Evaluación con la rúbrica y comparación con el diagnóstico.",
+        "**55 a 60 ·** Prioridad para la segunda mitad y recordatorio del diploma."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Qué proyectar",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "La estructura de la historia: personaje, deseo, obstáculo, giro, cambio y mensaje.",
+        "El cronómetro.",
+        "La rúbrica de persuasión."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Preguntas para el grupo",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "¿La historia sostuvo la idea o la distrajo?",
+        "¿Qué evidencia la respaldó?",
+        "¿Qué pidió exactamente al final?"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Errores típicos y cómo corregirlos",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**Historias bonitas que no prueban nada.** Conectar la historia con la conclusión.",
+        "**Evidencia sin fuente.** Una sola evidencia verificable vale más que tres dudosas.",
+        "**Peticiones vagas.** Qué, quién y cuándo."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Para cerrar",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "«Ya tienen la estructura completa. Entreguen su reto si aún no lo hicieron.»"
+      }
+     ]
+    }
+   ],
    "studentPlan": [
     {
      "type": "p",
@@ -554,7 +1103,91 @@
     "Construir un banco de 10 historias indexadas por el mensaje que cada una demuestra.",
     "Contar una misma historia en tres duraciones (30 segundos, 2 minutos y 5 minutos) y adaptarla a video vertical."
    ],
-   "guide": [],
+   "guide": [
+    {
+     "title": "Antes de la sesión",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "Pide que cada persona traiga al menos cinco historias anotadas.",
+        "Prepara la plantilla del banco del Anexo F."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Para abrir",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "«Las mejores historias no están en los libros: están en su semana, si aprenden a verlas.»"
+      }
+     ]
+    },
+    {
+     "title": "Minuto a minuto",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**0 a 5 ·** Propósito: fuentes de historias y el banco indexado por mensaje.",
+        "**5 a 15 ·** Lluvia de fuentes de historias en grupo.",
+        "**15 a 45 ·** Tríos: cada persona cuenta una historia en 30 segundos, 2 minutos y la versión de video vertical.",
+        "**45 a 53 ·** Indexar historias por el mensaje que demuestran.",
+        "**53 a 60 ·** Retroalimentación y tarea."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Qué proyectar",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "El Anexo F (Mi banco de historias).",
+        "El cronómetro para las tres duraciones."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Preguntas para el grupo",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "¿Qué mensaje demuestra esta historia?",
+        "¿Qué recortaron al pasar de 2 minutos a 30 segundos?",
+        "¿Dónde encontraron historias que no habían notado?"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Errores típicos y cómo corregirlos",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**Bancos de anécdotas sin mensaje.** Cada historia con la idea que prueba.",
+        "**Perder el giro al recortar.** El obstáculo y el giro se quedan siempre.",
+        "**Contar historias ajenas como propias.** Atribuir siempre."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Para cerrar",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "«Lleguen a diez historias en su banco y entreguen una historia en tres duraciones.»"
+      }
+     ]
+    }
+   ],
    "studentPlan": [
     {
      "type": "p",
@@ -597,7 +1230,90 @@
     "Distinguir cuándo un principio se usa con honestidad y cuándo se convierte en manipulación.",
     "Rediseñar uno de tus mensajes para que use la psicología de la influencia de forma transparente y defenderte cuando la usen contigo."
    ],
-   "guide": [],
+   "guide": [
+    {
+     "title": "Antes de la sesión",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "Prepara ejemplos reales de los siete principios de la influencia: uno honesto y uno manipulador de cada tipo cuando sea posible."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Para abrir",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "«Los principios de la influencia funcionan con o sin nuestro permiso. Hoy aprendemos a usarlos con verdad y a reconocerlos cuando los usan con nosotros.»"
+      }
+     ]
+    },
+    {
+     "title": "Minuto a minuto",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**0 a 5 ·** Propósito: siete principios y dos sesgos.",
+        "**5 a 25 ·** Clasificación en grupo: ¿honesto o manipulador? Con la prueba de la luz.",
+        "**25 a 45 ·** Rediseño: cada persona ajusta un mensaje propio para usar un principio de forma transparente y lo presenta.",
+        "**45 a 53 ·** Defensa: qué responder cuando usan un principio contra uno.",
+        "**53 a 60 ·** Retroalimentación y tarea."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Qué proyectar",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "Los siete principios con ejemplos.",
+        "La prueba de la luz."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Preguntas para el grupo",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "¿Este uso del principio pasaría la prueba de la luz?",
+        "¿Qué principio usaron para convencerles la última vez que compraron algo por impulso?",
+        "¿Cómo se defenderían?"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Errores típicos y cómo corregirlos",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**Escasez o urgencia falsas.** Solo si son reales y verificables.",
+        "**Prueba social inventada.** Testimonios reales y autorizados.",
+        "**Usar los principios en lugar de razones.** Complementan los argumentos; no los sustituyen."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Para cerrar",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "«Revisen un mensaje propio con la prueba de la luz y entreguen su versión transparente.»"
+      }
+     ]
+    }
+   ],
    "studentPlan": [
     {
      "type": "p",
@@ -640,7 +1356,90 @@
     "Elegir entre secuencia de Monroe, problema–solución–beneficio y PREP según el tiempo y la situación.",
     "Responder objeciones con un método de cuatro pasos sin ponerte a la defensiva."
    ],
-   "guide": [],
+   "guide": [
+    {
+     "title": "Antes de la sesión",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "Revisa los objetivos de persuasión y prepara una objeción inesperada para cada persona."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Para abrir",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "«Una buena propuesta no termina en aplausos: termina en una acción concreta.»"
+      }
+     ]
+    },
+    {
+     "title": "Minuto a minuto",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**0 a 5 ·** Propósito: Monroe, problema–solución–beneficio y PREP.",
+        "**5 a 12 ·** Cuándo usar cada estructura.",
+        "**12 a 42 ·** Propuestas de 3 minutos con la secuencia de Monroe.",
+        "**42 a 52 ·** Objeción inesperada y respuesta con el método de cuatro pasos.",
+        "**52 a 60 ·** Retroalimentación y tarea."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Qué proyectar",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "La secuencia motivada de Monroe.",
+        "El método de cuatro pasos para objeciones."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Preguntas para el grupo",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "¿En qué paso los convenció?",
+        "¿Qué acción concreta pidió?",
+        "¿Cómo respondió la objeción sin ponerse a la defensiva?"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Errores típicos y cómo corregirlos",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**Saltar la visualización.** Mostrar cómo se ve el futuro con y sin la propuesta.",
+        "**Discutir la objeción.** Reconocer, preguntar, responder y confirmar.",
+        "**Elegir la estructura larga para un minuto.** Con poco tiempo, PREP."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Para cerrar",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "«Presenten su propuesta real a una persona esta semana y entreguen su versión grabada.»"
+      }
+     ]
+    }
+   ],
    "studentPlan": [
     {
      "type": "p",
@@ -683,7 +1482,91 @@
     "Sustituir lenguaje abstracto por imágenes concretas y dar razones explícitas con “porque”.",
     "Eliminar hábitos que restan credibilidad y escribir tu “frase que se recuerda”."
    ],
-   "guide": [],
+   "guide": [
+    {
+     "title": "Antes de la sesión",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "Prepara ejemplos de las siete figuras retóricas.",
+        "Prepara frases abstractas para convertir en imágenes concretas."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Para abrir",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "«Una idea verdadera que nadie recuerda no cambia nada. Hoy hacemos que su idea se quede.»"
+      }
+     ]
+    },
+    {
+     "title": "Minuto a minuto",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**0 a 5 ·** Propósito: figuras retóricas, lenguaje concreto y el «porque».",
+        "**5 a 20 ·** Juego en grupo: identificar figuras y crear una por persona.",
+        "**20 a 40 ·** Cada persona presenta su «frase que se recuerda» dentro de su mensaje.",
+        "**40 a 52 ·** Limpieza: hábitos que restan credibilidad (rellenos, atenuadores, superlativos).",
+        "**52 a 60 ·** Retroalimentación y tarea."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Qué proyectar",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "Las siete figuras con ejemplos.",
+        "El banco de frases del Anexo E."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Preguntas para el grupo",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "¿Qué frase recuerdan de lo que escucharon hoy?",
+        "¿Esta imagen es fiel a los hechos o los exagera?",
+        "¿Qué palabra le restó fuerza a la frase?"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Errores típicos y cómo corregirlos",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**Frases ingeniosas que no dicen nada.** La figura sirve a una idea.",
+        "**Exagerar para sonar memorable.** Memorable y verdadero.",
+        "**Atenuadores** («quizás», «un poquito»). Quitar los que no expresan una duda real."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Para cerrar",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "«Guarden su frase en el banco de frases y entreguen su mensaje con ella.»"
+      }
+     ]
+    }
+   ],
    "studentPlan": [
     {
      "type": "p",
@@ -726,7 +1609,91 @@
     "Dirigir una reunión breve que termine con una decisión, responsables y fecha de seguimiento.",
     "Manejar interrupciones y preguntas hostiles, en persona y en línea, sin perder tu mensaje ni la relación."
    ],
-   "guide": [],
+   "guide": [
+    {
+     "title": "Antes de la sesión",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "Prepara temas de debate respetuosos.",
+        "Prepara una reunión breve simulada con un problema que exija una decisión."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Para abrir",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "«La persuasión más frecuente no ocurre en un escenario: ocurre en reuniones, mensajes y conversaciones.»"
+      }
+     ]
+    },
+    {
+     "title": "Minuto a minuto",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**0 a 5 ·** Propósito: debate, reuniones con decisión e interrupciones.",
+        "**5 a 25 ·** Debate en parejas: exponer la mejor versión de la postura contraria antes de responder.",
+        "**25 a 45 ·** Reunión simulada de 10 minutos que termina con decisión, responsables y fecha; rota quien la dirige.",
+        "**45 a 53 ·** Interrupciones y preguntas hostiles, en persona y en línea.",
+        "**53 a 60 ·** Retroalimentación y tarea."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Qué proyectar",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "Las reglas del debate.",
+        "La Ficha 2 del Anexo H (interrupciones y audiencias difíciles) y la Ficha 4 (reuniones)."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Preguntas para el grupo",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "¿La postura contraria quedó bien expuesta?",
+        "¿La reunión terminó con una decisión?",
+        "¿Cómo recuperaron su mensaje después de la interrupción?"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Errores típicos y cómo corregirlos",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**Hombres de paja.** La versión más fuerte de la otra postura.",
+        "**Reuniones sin cierre.** Decisión, responsable y fecha.",
+        "**Ceder la palabra ante cualquier interrupción.** Reconocer y posponer con fecha."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Para cerrar",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "«Dirijan una reunión real esta semana con cierre de acuerdos y entreguen su práctica.»"
+      }
+     ]
+    }
+   ],
    "studentPlan": [
     {
      "type": "p",
@@ -769,7 +1736,92 @@
     "Comparar tu diagnóstico de 90 segundos de la clase 1 con tu desempeño final usando la rúbrica de persuasión.",
     "Diseñar un plan personal de práctica para seguir creciendo después del curso."
    ],
-   "guide": [],
+   "guide": [
+    {
+     "title": "Antes de la sesión",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "Ten el diagnóstico de 90 segundos de cada participante.",
+        "Confirma asistencia de ambas modalidades y el orden.",
+        "Prepara la rúbrica de persuasión y la información del diploma."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Para abrir",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "«Hoy presentan un mismo tema de tres maneras: para inspirar, para enseñar y para proponer.»"
+      }
+     ]
+    },
+    {
+     "title": "Minuto a minuto",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**0 a 5 ·** Bienvenida y orden.",
+        "**5 a 45 ·** Cada persona presenta en vivo uno de sus tres registros (los tres están grabados) y responde una pregunta.",
+        "**45 a 55 ·** Evaluación con la rúbrica y comparación con el diagnóstico.",
+        "**55 a 60 ·** Planes de práctica, diploma y Entrenamiento Continuo."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Qué proyectar",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "El cronómetro.",
+        "La rúbrica de persuasión.",
+        "Al cierre, los requisitos del diploma."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Preguntas para el grupo",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "¿Qué cambió entre inspirar, enseñar y proponer?",
+        "¿Qué avance ven desde su diagnóstico?",
+        "¿A quién van a convencer este mes y de qué?"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Errores típicos y cómo corregirlos",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**Tres registros que suenan igual.** Cambiar el propósito, la estructura y la petición.",
+        "**Olvidar la integridad bajo presión.** Recordar la prueba de la luz.",
+        "**Planes sin fecha.** Una práctica con día y hora."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Para cerrar",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "«Convencer con integridad es una forma de respetar a los demás.» Califica los proyectos finales en el campus para emitir diplomas y constancias."
+      }
+     ]
+    }
+   ],
    "studentPlan": [
     {
      "type": "p",

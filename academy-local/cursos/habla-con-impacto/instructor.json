@@ -1,7 +1,54 @@
 {
  "slug": "habla-con-impacto",
  "title": "Habla con Impacto",
- "overview": [],
+ "overview": [
+  {
+   "title": "Enfoque del curso",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Es el curso base de la academia: lleva a una persona del miedo a hablar a presentar cinco minutos con mensaje, estructura, voz y presencia. La meta no es que nadie sienta nervios, sino que **hablen con claridad a pesar de ellos**. Cada sesión deja una sola mejora visible por persona."
+    }
+   ]
+  },
+  {
+   "title": "Lo que suele costar en este curso",
+   "blocks": [
+    {
+     "type": "ul",
+     "items": [
+      "**El miedo a ser evaluado.** En las primeras sesiones, celebra el intento antes de corregir.",
+      "**Leer o memorizar.** A partir de la clase 10, el mapa de palabras clave sustituye al guion.",
+      "**Mensajes difusos.** Pide siempre el mensaje central en una frase antes de cualquier presentación.",
+      "**Querer corregirlo todo.** Una prioridad por persona y por semana."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Los tres retos del curso",
+   "blocks": [
+    {
+     "type": "ul",
+     "items": [
+      "**Reto 1 · «Preséntate con impacto» (clase 6):** 60 segundos con apertura, mensaje y cierre.",
+      "**Reto 2 · «Lo que me importa» (clase 8):** 2 minutos medidos con el Coach Interactivo.",
+      "**Reto 3 · «Convénceme» (clase 10):** propuesta persuasiva presentada solo con el mapa de palabras clave.",
+      "**Proyecto final (clase 12):** discurso de 5 minutos con ronda de preguntas, comparado con el diagnóstico."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Criterios del curso",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Este curso usa los cinco criterios comunes de la rúbrica."
+    }
+   ]
+  }
+ ],
  "common": [
   {
    "title": "Cómo dar la sesión",
@@ -136,7 +183,92 @@
     "Grabar un diagnóstico de 60 segundos y calificarlo con la rúbrica del curso.",
     "Definir tres metas observables que podrás comparar en la clase 12."
    ],
-   "guide": [],
+   "guide": [
+    {
+     "title": "Antes de la sesión",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "Revisa las fichas personales: para qué quiere cada persona hablar mejor.",
+        "Prepara tu propia presentación de 60 segundos para modelarla.",
+        "Ten el cronómetro y la rúbrica común a la vista."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Para abrir",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "«Lo que grabemos hoy no es un examen: es su punto de partida. En la clase 12 lo van a ver otra vez y van a medir su avance.»"
+      }
+     ]
+    },
+    {
+     "title": "Minuto a minuto",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**0 a 5 ·** Bienvenida y reglas del grupo: respeto, confidencialidad y nadie se ríe de una toma.",
+        "**5 a 15 ·** El método en tres etapas, el recorrido de las 12 clases, cómo usar el campus y qué se evalúa en las clases 6 y 12.",
+        "**15 a 45 ·** Presentaciones de 60 segundos. Después de cada una, el grupo dice qué recuerda de esa persona.",
+        "**45 a 55 ·** Una fortaleza y una prioridad por persona.",
+        "**55 a 60 ·** Metas, primera práctica de la semana y requisitos del diploma."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Qué proyectar",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "La diapositiva de las tres etapas del método.",
+        "El cronómetro durante las presentaciones."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Preguntas para el grupo",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "¿Qué recuerdan de cada presentación?",
+        "¿Qué les gustaría que el público recordara de ustedes?",
+        "¿En qué situación concreta quieren hablar mejor dentro de tres meses?"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Errores típicos y cómo corregirlos",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**Presentarse solo con nombre y cargo.** Pide un dato, una historia o una razón que solo esa persona puede contar.",
+        "**Disculparse antes de empezar.** Señálalo con amabilidad y pide empezar directo.",
+        "**Metas vagas** («hablar mejor»). Ayuda a convertirlas en algo observable: «terminar sin leer», «menos de cinco muletillas»."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Para cerrar",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "«Su tarea es entregar su diagnóstico en el campus y practicar su presentación tres veces en voz alta, de pie.»"
+      }
+     ]
+    }
+   ],
    "studentPlan": [
     {
      "type": "p",
@@ -207,7 +339,91 @@
     "Diseñar una escalera de exposición gradual con cinco situaciones reales.",
     "Completar una ficha de audiencia y adaptar un mensaje a lo que esa audiencia necesita."
    ],
-   "guide": [],
+   "guide": [
+    {
+     "title": "Antes de la sesión",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "Revisa las escaleras de exposición y las fichas de audiencia entregadas.",
+        "Prepara tres audiencias distintas para el cambio de audiencia: la dirección, estudiantes y clientes."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Para abrir",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "«Los nervios no desaparecen: se convierten en energía cuando dejamos de pensar en nosotros y pensamos en la audiencia.»"
+      }
+     ]
+    },
+    {
+     "title": "Minuto a minuto",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**0 a 5 ·** Respiración guiada en grupo.",
+        "**5 a 15 ·** Dudas y la idea clave: reinterpretar los nervios y mover el foco hacia la audiencia.",
+        "**15 a 35 ·** Rondas de 30, 60 y 90 segundos, con temas cada vez más personales.",
+        "**35 a 50 ·** Cambio de audiencia: cada persona adapta el mismo mensaje a una audiencia asignada.",
+        "**50 a 60 ·** Retroalimentación: qué cambió cuando el foco pasó a la audiencia. Tarea."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Qué proyectar",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "La rutina de respiración.",
+        "La ficha de audiencia."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Preguntas para el grupo",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "¿Qué sienten en el cuerpo antes de hablar? ¿Qué pasa si lo llaman energía?",
+        "¿Qué cambiaron al hablarle a la dirección en lugar de a estudiantes?",
+        "¿Cuál es el siguiente escalón realista de su escalera?"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Errores típicos y cómo corregirlos",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**Hablar más rápido para «terminar pronto».** Pide una pausa después de cada idea.",
+        "**Adaptar solo el vocabulario.** La adaptación cambia también el ejemplo y lo que se pide.",
+        "**Escaleras sin pasos intermedios.** Ayuda a agregar situaciones de menor exposición."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Para cerrar",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "«Esta semana suban un escalón de su escalera y regístrenlo en la bitácora. Entreguen su práctica en el campus.»"
+      }
+     ]
+    }
+   ],
    "studentPlan": [
     {
      "type": "p",
@@ -278,7 +494,91 @@
     "Distinguir hechos, opiniones e inferencias en un texto o discurso.",
     "Verificar un dato con al menos dos fuentes independientes antes de usarlo."
    ],
-   "guide": [],
+   "guide": [
+    {
+     "title": "Antes de la sesión",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "Elige tres fragmentos breves de discursos reales con hechos, opiniones e inferencias mezclados.",
+        "Elige un dato polémico para verificar en vivo con lectura lateral."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Para abrir",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "«Si su audiencia no puede repetir su mensaje en una frase, no lo hay. Hoy lo encontramos.»"
+      }
+     ]
+    },
+    {
+     "title": "Minuto a minuto",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**0 a 5 ·** Propósito: mensaje central de menos de 25 palabras.",
+        "**5 a 25 ·** Ronda de elevador: cada persona dice su mensaje en 30 segundos y el grupo lo repite con sus palabras. Si no pueden, se reescribe en vivo.",
+        "**25 a 40 ·** Detector de afirmaciones: el grupo clasifica hechos, opiniones e inferencias.",
+        "**40 a 52 ·** Verificación en vivo de un dato con dos fuentes independientes.",
+        "**52 a 60 ·** Retroalimentación sobre claridad y solidez. Tarea."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Qué proyectar",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "Los fragmentos de discurso, uno por uno.",
+        "El navegador para la verificación en vivo."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Preguntas para el grupo",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "¿Qué entendieron? Díganlo en una frase.",
+        "¿Cómo sabemos que esto es un hecho y no una opinión?",
+        "¿Quién publicó este dato y qué dicen otras fuentes?"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Errores típicos y cómo corregirlos",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**Mensajes que son temas** («el liderazgo»). Pide una afirmación: qué quieres que piensen o hagan.",
+        "**Frases largas con varias ideas.** Quédate con una.",
+        "**Confiar en la primera fuente.** Modela la lectura lateral: salir de la página y ver quién la respalda."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Para cerrar",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "«Escriban su mensaje central en una tarjeta y pruébenlo con dos personas esta semana: si lo repiten, funciona.»"
+      }
+     ]
+    }
+   ],
    "studentPlan": [
     {
      "type": "p",
@@ -349,7 +649,91 @@
     "Construir una historia breve con personaje, conflicto, decisión y aprendizaje.",
     "Unir una historia con un dato verificable para sostener un mismo mensaje en 90 segundos."
    ],
-   "guide": [],
+   "guide": [
+    {
+     "title": "Antes de la sesión",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "Elige fragmentos de discursos donde predomine credibilidad, emoción o lógica.",
+        "Prepara una historia propia de 90 segundos para modelar la estructura."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Para abrir",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "«Los datos convencen a la cabeza; las historias hacen que la cabeza quiera escuchar. Hoy unimos las dos.»"
+      }
+     ]
+    },
+    {
+     "title": "Minuto a minuto",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**0 a 5 ·** Propósito y la estructura personaje, conflicto, decisión y aprendizaje.",
+        "**5 a 15 ·** Clasificación en grupo de credibilidad, emoción y lógica.",
+        "**15 a 45 ·** Historias de 90 segundos. El grupo responde: ¿qué sentí? y ¿qué idea me llevo?",
+        "**45 a 52 ·** Ajuste en vivo: recortar detalles y conectar la historia con el mensaje.",
+        "**52 a 60 ·** Retroalimentación con la rúbrica y tarea."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Qué proyectar",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "La diapositiva de la estructura de la historia.",
+        "Opcional: el Anexo F (Mi banco de historias)."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Preguntas para el grupo",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "¿En qué momento apareció el conflicto?",
+        "¿Qué sintieron y qué idea se llevan?",
+        "¿Qué dato sostendría esta historia?"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Errores típicos y cómo corregirlos",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**Historias sin conflicto.** Pregunta: «¿Qué estuvo en riesgo?».",
+        "**Demasiado contexto inicial.** Que empiece cerca del momento clave.",
+        "**Moraleja explicada de más.** Un aprendizaje en una frase basta."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Para cerrar",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "«Guarden esta historia en su banco del Anexo F y entreguen su versión de 90 segundos con un dato verificable.»"
+      }
+     ]
+    }
+   ],
    "studentPlan": [
     {
      "type": "p",
@@ -420,7 +804,92 @@
     "Elegir la estructura adecuada para un propósito: informar, proponer o inspirar.",
     "Ordenar un discurso de tres minutos en un máximo de tres ideas principales."
    ],
-   "guide": [],
+   "guide": [
+    {
+     "title": "Antes de la sesión",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "Prepara temas al azar para armar estructuras (el gimnasio o la ruleta sirven).",
+        "Revisa las aperturas entregadas y elige dos buenas como ejemplo, con permiso."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Para abrir",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "«Tienen 30 segundos para que la audiencia decida si les sigue escuchando. Hoy los vamos a usar bien.»"
+      }
+     ]
+    },
+    {
+     "title": "Minuto a minuto",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**0 a 5 ·** Propósito: aperturas y estructuras según el propósito.",
+        "**5 a 20 ·** Ronda de aperturas: cada persona presenta tres y el grupo vota cuál dio más ganas de seguir escuchando.",
+        "**20 a 30 ·** Estructura en vivo: tema al azar y dos minutos para armar apertura, puente y tres ideas.",
+        "**30 a 50 ·** Presentaciones de dos minutos.",
+        "**50 a 60 ·** Retroalimentación sobre el recorrido y la apertura. Tarea."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Qué proyectar",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "La diapositiva de los cinco tipos de apertura.",
+        "Las estructuras para informar, proponer e inspirar.",
+        "El cronómetro."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Preguntas para el grupo",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "¿Qué apertura les hizo querer seguir escuchando? ¿Por qué?",
+        "¿Cuál era el propósito: informar, proponer o inspirar?",
+        "¿Pueden decir las tres ideas que escucharon?"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Errores típicos y cómo corregirlos",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**Abrir con agradecimientos largos.** La apertura engancha primero; los agradecimientos, después y breves.",
+        "**Cinco o seis ideas principales.** Máximo tres.",
+        "**Falta de puente** entre la apertura y las ideas. Pide una frase que anuncie el recorrido."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Para cerrar",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "«Entreguen su presentación de tres minutos con su mejor apertura y tres ideas.»"
+      }
+     ]
+    }
+   ],
    "studentPlan": [
     {
      "type": "p",
@@ -491,7 +960,93 @@
     "Presentar el Reto 1 “Preséntate con impacto” en 60 segundos con apertura, mensaje y cierre.",
     "Comparar tu reto con tu diagnóstico de la clase 1 e identificar tu avance concreto."
    ],
-   "guide": [],
+   "guide": [
+    {
+     "title": "Antes de la sesión",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "Ten el diagnóstico de la clase 1 de cada participante.",
+        "Confirma asistencia de ambas modalidades y define el orden de presentación.",
+        "Prepara la rúbrica común para calificar en vivo."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Para abrir",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "«Hoy presentan su primer reto y lo comparamos con su punto de partida. No compiten con nadie más.»"
+      }
+     ]
+    },
+    {
+     "title": "Minuto a minuto",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**0 a 5 ·** Bienvenida a ambas modalidades y orden.",
+        "**5 a 35 ·** Reto 1 «Preséntate con impacto»: 60 segundos por persona.",
+        "**35 a 45 ·** Evaluación con la rúbrica: claridad, estructura, voz, cuerpo y conexión.",
+        "**45 a 55 ·** Comparación con la clase 1: el cambio más visible y la prioridad para la segunda mitad.",
+        "**55 a 60 ·** Plan para las clases 7 a 12 y recordatorio del diploma."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Qué proyectar",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "El cronómetro.",
+        "La rúbrica común al evaluar.",
+        "La diapositiva de los tres tipos de cierre."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Preguntas para el grupo",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "¿Qué tipo de cierre usaron y qué efecto tuvo?",
+        "¿Qué cambio ven entre su diagnóstico y hoy?",
+        "¿Qué quieren trabajar más: voz, cuerpo o persuasión?"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Errores típicos y cómo corregirlos",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**Cierres que se apagan** («y bueno, eso es todo»). Pide una última frase preparada y una pausa.",
+        "**Pasarse del tiempo.** El reto es de 60 segundos: ensayar con cronómetro.",
+        "**Subestimar el avance.** Muestra la comparación concreta."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Para cerrar",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "«Ya tienen evidencia de que avanzan. En la segunda mitad trabajamos cuerpo, voz y persuasión.»"
+      }
+     ]
+    }
+   ],
    "studentPlan": [
     {
      "type": "p",
@@ -562,7 +1117,91 @@
     "Usar gestos que acompañen tu mensaje y eliminar los que distraen.",
     "Planear tu posición y tus desplazamientos para que tengan intención."
    ],
-   "guide": [],
+   "guide": [
+    {
+     "title": "Antes de la sesión",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "En presencial, prepara el espacio para desplazarse; en Zoom, pide cámara a la altura de los ojos.",
+        "Ten la Ficha 7 del Anexo H (lenguaje corporal) como referencia."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Para abrir",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "«El cuerpo habla antes que la boca. Hoy hacemos que diga lo mismo.»"
+      }
+     ]
+    },
+    {
+     "title": "Minuto a minuto",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**0 a 8 ·** Calentamiento corporal: postura, respiración y gestos.",
+        "**8 a 15 ·** Dudas y la idea clave: una idea, una mirada; gestos con intención.",
+        "**15 a 45 ·** Presentaciones de dos minutos con observación silenciosa: el grupo solo observa el cuerpo.",
+        "**45 a 55 ·** Ajuste en vivo: un cambio de posición, mirada o gesto y se repite el fragmento.",
+        "**55 a 60 ·** Retroalimentación y tarea."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Qué proyectar",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "La Ficha 7 del Anexo H.",
+        "El juego «Gesto con intención» del gimnasio como calentamiento."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Preguntas para el grupo",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "Sin escuchar el contenido, ¿qué comunicó su cuerpo?",
+        "¿A quién miró? ¿A quién olvidó?",
+        "¿Qué gesto ayudó y cuál distrajo?"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Errores típicos y cómo corregirlos",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**Balancearse o cambiar de pie.** Pies plantados en las ideas importantes.",
+        "**Mirar al techo o al piso al pensar.** Pausa mirando a una persona.",
+        "**Caminar sin propósito.** Caminar en las transiciones, detenerse en las ideas."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Para cerrar",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "«Graben su presentación y véanla sin sonido. Entreguen la versión con sus ajustes.»"
+      }
+     ]
+    }
+   ],
    "studentPlan": [
     {
      "type": "p",
@@ -633,7 +1272,90 @@
     "Reducir tus muletillas sustituyéndolas por pausas con intención.",
     "Presentar el Reto 2 “Lo que me importa” en dos minutos y medirlo con el Coach Interactivo."
    ],
-   "guide": [],
+   "guide": [
+    {
+     "title": "Antes de la sesión",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "Prepara un calentamiento vocal de cinco minutos.",
+        "Asigna quién cuenta muletillas y quién marca pausas para cada participante."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Para abrir",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "«Su voz es la que lleva el mensaje. Hoy la usamos con intención, y la pausa se vuelve su mejor aliada.»"
+      }
+     ]
+    },
+    {
+     "title": "Minuto a minuto",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**0 a 8 ·** Calentamiento vocal en grupo.",
+        "**8 a 40 ·** Reto 2 «Lo que me importa» (2 minutos): una persona cuenta muletillas y otra marca pausas.",
+        "**40 a 52 ·** Repetición inmediata del fragmento con más muletillas, ahora con pausas.",
+        "**52 a 60 ·** Retroalimentación sobre volumen, énfasis y ritmo. Tarea."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Qué proyectar",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "El trabalenguas del día del Anexo C.",
+        "Una tabla con el conteo de muletillas antes y después."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Preguntas para el grupo",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "¿Dónde aparecen sus muletillas: al empezar, al cambiar de idea o al cerrar?",
+        "¿Qué palabra merecía más énfasis?",
+        "¿Cómo se sintió la pausa por dentro y cómo se vio desde fuera?"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Errores típicos y cómo corregirlos",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**Cambiar una muletilla por otra.** Silencio, no sustituto.",
+        "**Volumen que cae al final de la frase.** Sostener hasta la última sílaba.",
+        "**Tono plano.** Marcar dos palabras clave por frase y enfatizarlas."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Para cerrar",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "«Midan su Reto 2 con el Coach Interactivo y entreguen la versión con menos muletillas.»"
+      }
+     ]
+    }
+   ],
    "studentPlan": [
     {
      "type": "p",
@@ -704,7 +1426,91 @@
     "Construir un discurso persuasivo con los cinco pasos de la secuencia de Monroe.",
     "Responder la objeción principal de tu audiencia dentro de tu propio discurso."
    ],
-   "guide": [],
+   "guide": [
+    {
+     "title": "Antes de la sesión",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "Revisa las propuestas entregadas y anota la objeción más probable de cada una.",
+        "Prepara objeciones distintas a las que cada persona preparó."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Para abrir",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "«Convencer no es ganarle a nadie: es ayudar a alguien a ver lo que tú ves, con razones que resistan preguntas.»"
+      }
+     ]
+    },
+    {
+     "title": "Minuto a minuto",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**0 a 5 ·** Propósito: credibilidad y la secuencia de Monroe.",
+        "**5 a 35 ·** Presentaciones persuasivas.",
+        "**35 a 48 ·** Abogado del diablo: objeción inesperada y respuesta en 30 segundos.",
+        "**48 a 54 ·** Revisión ética en grupo: ¿algún argumento exageró o escondió información?",
+        "**54 a 60 ·** Retroalimentación y tarea."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Qué proyectar",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "La secuencia de Monroe en cinco pasos.",
+        "Las tres fuentes de credibilidad."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Preguntas para el grupo",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "¿Qué les hizo creerle a quien presentó?",
+        "¿Qué pidió exactamente al final?",
+        "¿Hubo algo exagerado o escondido?"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Errores típicos y cómo corregirlos",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**Llamada a la acción vaga** («piénsenlo»). Pide algo concreto, con plazo.",
+        "**Ignorar la objeción principal.** Que la nombre y la responda dentro del discurso.",
+        "**Exagerar beneficios.** La credibilidad se pierde con una sola exageración."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Para cerrar",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "«Ajusten su propuesta con la objeción que escucharon hoy y entreguen la nueva versión.»"
+      }
+     ]
+    }
+   ],
    "studentPlan": [
     {
      "type": "p",
@@ -775,7 +1581,91 @@
     "Usar asistentes de inteligencia artificial de forma ética para preparar, sin delegar tu voz ni tus datos.",
     "Responder temas al azar con una estructura de 60 segundos y presentar el Reto 3 “Convénceme”."
    ],
-   "guide": [],
+   "guide": [
+    {
+     "title": "Antes de la sesión",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "Prepara temas al azar para la rueda de improvisación (ruleta o gimnasio).",
+        "Pide que cada persona traiga su mapa de palabras clave, no su guion."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Para abrir",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "«Hoy dejamos el papel. Lo que preparamos no es un texto: es un camino.»"
+      }
+     ]
+    },
+    {
+     "title": "Minuto a minuto",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**0 a 5 ·** Propósito: del guion al mapa y uso ético de la inteligencia artificial.",
+        "**5 a 20 ·** Rueda de improvisación: temas al azar, 60 segundos.",
+        "**20 a 45 ·** Reto 3 «Convénceme» solo con el mapa.",
+        "**45 a 53 ·** Pregunta sorpresa del grupo después de cada presentación.",
+        "**53 a 60 ·** Retroalimentación sobre naturalidad y estructura. Tarea."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Qué proyectar",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "Un ejemplo de mapa de palabras clave.",
+        "La ruleta o el gimnasio para la improvisación."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Preguntas para el grupo",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "¿Cuándo miraron su mapa y por qué?",
+        "¿Qué estructura usaron para improvisar?",
+        "¿En qué parte de su preparación usaron inteligencia artificial y qué decidieron ustedes?"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Errores típicos y cómo corregirlos",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**Mapas que son el guion en letra pequeña.** Máximo una palabra o dos por idea.",
+        "**Improvisar sin estructura.** Recordar idea, razón, ejemplo e idea.",
+        "**Copiar texto generado por IA.** La herramienta prepara; la voz y los datos verificados son propios."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Para cerrar",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "«Entreguen su Reto 3 sin leer. Si se pierden, pausa, miren el mapa y sigan.»"
+      }
+     ]
+    }
+   ],
    "studentPlan": [
     {
      "type": "p",
@@ -846,7 +1736,91 @@
     "Hablar frente a una cámara o en una videollamada con presencia y naturalidad.",
     "Grabar un video vertical de 45 segundos con un mensaje claro para redes sociales o medios."
    ],
-   "guide": [],
+   "guide": [
+    {
+     "title": "Antes de la sesión",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "Prepara preguntas difíciles, una hostil y una con premisa falsa para cada participante.",
+        "Revisa los videos verticales entregados y elige los que comentarás, con permiso."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Para abrir",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "«Una pregunta difícil no es un ataque: es la oportunidad de mostrar calma y criterio.»"
+      }
+     ]
+    },
+    {
+     "title": "Minuto a minuto",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**0 a 5 ·** Propósito y el método de cuatro pasos.",
+        "**5 a 35 ·** Conferencia de prensa simulada: un minuto de presentación y tres de preguntas difíciles.",
+        "**35 a 45 ·** Pregunta hostil o con premisa falsa.",
+        "**45 a 53 ·** Revisión de videos: qué gancho detiene mejor la atención.",
+        "**53 a 60 ·** Retroalimentación sobre honestidad, calma y presencia en cámara."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Qué proyectar",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "El método de cuatro pasos para preguntas difíciles.",
+        "Los videos verticales."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Preguntas para el grupo",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "¿Respondió la pregunta o la evadió?",
+        "¿Cómo corrigió la premisa falsa sin perder la calma?",
+        "¿Qué se entiende en los primeros tres segundos del video?"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Errores típicos y cómo corregirlos",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**Responder al tono en lugar del contenido.** Pausa, reconocer y responder al fondo.",
+        "**Aceptar una premisa falsa.** Corregirla con respeto antes de responder.",
+        "**Mirar la pantalla y no el lente.** Mirar a la cámara en las frases clave."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Para cerrar",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "«Graben su video vertical final y entreguen su respuesta a una pregunta difícil.»"
+      }
+     ]
+    }
+   ],
    "studentPlan": [
     {
      "type": "p",
@@ -917,7 +1891,92 @@
     "Medir tu progreso comparando tu proyecto final con tu diagnóstico de la clase 1.",
     "Diseñar un plan personal de práctica para los próximos doce meses."
    ],
-   "guide": [],
+   "guide": [
+    {
+     "title": "Antes de la sesión",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "Ten el diagnóstico de la clase 1 y el Reto 1 de cada participante.",
+        "Confirma asistencia de ambas modalidades y el orden de presentación.",
+        "Prepara la rúbrica común para la evaluación final y la información del diploma."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Para abrir",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "«Hoy presentan lo mejor de lo que construyeron. Lo vamos a comparar con su primer día.»"
+      }
+     ]
+    },
+    {
+     "title": "Minuto a minuto",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**0 a 5 ·** Bienvenida y orden.",
+        "**5 a 45 ·** Proyectos finales de cinco minutos con preguntas (en grupos grandes, reduce las preguntas a dos minutos).",
+        "**45 a 52 ·** Progreso compartido: un minuto por persona sobre su mayor avance.",
+        "**52 a 57 ·** Compromiso público: cada persona lee su intención de implementación.",
+        "**57 a 60 ·** Cierre del curso, diploma y Entrenamiento Continuo."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Qué proyectar",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "El cronómetro durante los proyectos.",
+        "Al cierre, los requisitos del diploma y el Club de Oratoria."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Preguntas para el grupo",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "¿Cuál es su mayor avance desde la clase 1?",
+        "¿Qué van a practicar cada semana este año?",
+        "¿Qué le dirían a alguien que tiene miedo de hablar en público?"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Errores típicos y cómo corregirlos",
+     "blocks": [
+      {
+       "type": "ul",
+       "items": [
+        "**Proyectos que superan el tiempo.** Ensayar con cronómetro y recortar una idea.",
+        "**Planes anuales vagos.** Convertirlos en «si es ___, entonces ___».",
+        "**Olvidar la comparación con el diagnóstico.** Pedir evidencia concreta del avance."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Para cerrar",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "«Hablar bien no es un talento que se tiene: es una práctica que se mantiene.» Califica los proyectos finales en el campus para emitir diplomas y constancias."
+      }
+     ]
+    }
+   ],
    "studentPlan": [
     {
      "type": "p",
