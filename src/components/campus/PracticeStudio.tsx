@@ -141,10 +141,9 @@ export function PracticeStudio({
   }, [hasDraft, onDraftChange]);
 
   useEffect(() => {
-    if (preview && !guided) return;
     mounted.current = true;
     setMobileCamera(usesNativeVideoCamera(navigator.userAgent, navigator.maxTouchPoints));
-    if (!localPractice && (!guided || !preview))
+    if (!localPractice && !preview)
       void practiceRequest<PracticeAttempt[]>(undefined, lesson)
         .then((attempts) => {
           if (!mounted.current) return;
@@ -298,14 +297,13 @@ export function PracticeStudio({
   }
 
   function openNativeCamera() {
-    if (preview || !captureInput.current) return;
+    if (!captureInput.current) return;
     captureInput.current.value = "";
     setMessage("");
     captureInput.current.click();
   }
 
   async function acceptNativeVideo(file: File) {
-    if (preview && !guided) return;
     setMessage("");
     const contentType = nativeRecordingType(file.type, file.name);
     if (!contentType || !file.size) {
@@ -401,7 +399,6 @@ export function PracticeStudio({
   }
 
   async function start() {
-    if (preview && !guided) return;
     const mimeType =
       typeof MediaRecorder !== "undefined"
         ? mimeCandidates.find((mime) => MediaRecorder.isTypeSupported(mime))
@@ -751,7 +748,7 @@ export function PracticeStudio({
           {history.some((item) => item.submitted_at) ? "Entrega registrada" : "Entrega obligatoria"}
         </span>
       </div>
-      {mobileCamera && !preview && (
+      {mobileCamera && (
         <input
           ref={captureInput}
           type="file"
@@ -971,13 +968,15 @@ export function PracticeStudio({
               </Button>
             ) : clip ? (
               <>
-                <Button
-                  disabled={busy || !!clipLimitMessage}
-                  className="bg-cyan-200 text-slate-950 hover:bg-cyan-100"
-                  onClick={() => void submit()}
-                >
-                  <Upload /> {busy ? "Entregando…" : "Entregar grabación"}
-                </Button>
+                {!preview && (
+                  <Button
+                    disabled={busy || !!clipLimitMessage}
+                    className="bg-cyan-200 text-slate-950 hover:bg-cyan-100"
+                    onClick={() => void submit()}
+                  >
+                    <Upload /> {busy ? "Entregando…" : "Entregar grabación"}
+                  </Button>
+                )}
                 <Button
                   variant="outline"
                   disabled={busy}
@@ -1002,7 +1001,7 @@ export function PracticeStudio({
             ) : (
               <>
                 <Button
-                  disabled={busy || preview}
+                  disabled={busy}
                   className="bg-cyan-200 text-slate-950 hover:bg-cyan-100"
                   onClick={() => (mobileCamera ? openNativeCamera() : void start())}
                 >
@@ -1017,7 +1016,7 @@ export function PracticeStudio({
                     <Upload /> Cargar respuesta grabada
                   </Button>
                 )}
-                {mobileCamera && !preview && (
+                {mobileCamera && (
                   <Button
                     variant="outline"
                     disabled={busy}
@@ -1073,7 +1072,8 @@ export function PracticeStudio({
           )}
           {preview && (
             <p className="text-sm text-slate-300">
-              Pregunta de ejemplo. La cámara y las entregas están desactivadas en esta vista.
+              Vista de estudiante: puedes grabar, revisar y descargar tu práctica. En esta vista la
+              grabación no se entrega ni se guarda en el campus.
             </p>
           )}
           {!preview && !recording && !clip && (
