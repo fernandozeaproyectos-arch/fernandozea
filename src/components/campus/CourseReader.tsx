@@ -281,10 +281,7 @@ export function CourseReader({
 
   function completeLesson(lesson: number) {
     setCompleted((current) => (current.includes(lesson) ? current : [...current, lesson]));
-    celebrate(
-      `¡Clase ${String(lesson).padStart(2, "0")} completada!`,
-      "Entregaste tu práctica. Cada toma te acerca a tu diploma.",
-    );
+    setFinished(lesson);
   }
   const [slide, setSlide] = useState(0);
   const [references, setReferences] = useState<{ unit: number; slide: number }[]>([]);
@@ -433,6 +430,47 @@ export function CourseReader({
     }
   }, []);
   const canNarrate = visibleBlocks.length > 0 && !isCover && !activeField && !activeQuiz;
+  useEffect(() => {
+    // The "new" hint introduces narration once and then gets out of the way.
+    if (narrationSeen) return;
+    const timer = setTimeout(() => {
+      setNarrationSeen(true);
+      try {
+        localStorage.setItem("campus-escuchar-visto", "1");
+      } catch {
+        // The hint may show again next visit.
+      }
+    }, 7000);
+    return () => clearTimeout(timer);
+  }, [narrationSeen]);
+  // A class reads as a few named stages (its section headings) instead of a long slide count.
+  const stages = useMemo(() => {
+    const steps = guided.length
+      ? guided.length + 1
+      : slides.length + (realUnit?.sessionNumber ? 1 : 0);
+    if (!realUnit?.sessionNumber || guided.length) return [{ label: "", start: 0, end: steps - 1 }];
+    let current = "Inicio";
+    const labels = slides.map((item) => {
+      const heading = item.blocks
+        .map((index) => realUnit?.blocks[index])
+        .find((block) => block?.kind === "heading");
+      if (heading) current = heading.text.replace(/\*\*/g, "").replace(/[:.]$/, "").trim();
+      return current;
+    });
+    labels.push("Entrega");
+    return labels.reduce<{ label: string; start: number; end: number }[]>((list, label, index) => {
+      const last = list[list.length - 1];
+      if (last?.label === label) last.end = index;
+      else list.push({ label, start: index, end: index });
+      return list;
+    }, []);
+  }, [realUnit, slides, guided.length]);
+  const stagePosition = isArchive ? -1 : slide;
+  const currentStage = Math.max(
+    0,
+    stages.findIndex(({ start, end }) => stagePosition >= start && stagePosition <= end),
+  );
+  const [finished, setFinished] = useState<number | null>(null);
   const streakKey = `campus-dias:${accountId}`;
   const [streak, setStreak] = useState(0);
   useEffect(() => {
@@ -611,6 +649,38 @@ export function CourseReader({
     lastDone.current = milestone;
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [percent]);
+  const saveStatus = (
+    <p
+      className={`inline-flex items-center gap-1.5 rounded-full px-2.5 py-1 text-xs transition-colors ${
+        saving === "error"
+          ? "bg-amber-400/15 text-amber-200"
+          : saving === "saved"
+            ? "bg-emerald-400/15 text-emerald-200"
+            : "bg-slate-800/80 text-slate-300"
+      }`}
+      role={saving === "error" ? "alert" : "status"}
+    >
+      {preview ? (
+        "Respuesta de prueba · solo en esta vista"
+      ) : saving === "saving" ? (
+        <>
+          <LoaderCircle aria-hidden="true" className="size-3 animate-spin" /> Guardando…
+        </>
+      ) : saving === "saved" ? (
+        <>
+          <Check aria-hidden="true" className="size-3" /> Guardado en tu cuenta
+        </>
+      ) : saving === "error" ? (
+        storageFailed ? (
+          "No se pudo guardar la respuesta"
+        ) : (
+          "Pendiente de guardar en este navegador"
+        )
+      ) : (
+        "Tus respuestas se guardan solas"
+      )}
+    </p>
+  );
   if (!realUnit)
     return (
       <p className="p-6 text-muted-foreground">El curso todavía no tiene secciones disponibles.</p>
@@ -792,10 +862,12 @@ export function CourseReader({
       className="min-h-dvh bg-background text-foreground print:hidden"
     >
       {preview && (
-        <div className="z-30 space-y-2 border-b border-border bg-card px-4 py-3 sm:sticky sm:top-0 sm:px-6">
-          <div className="flex flex-wrap items-center justify-between gap-3">
-            <div className="flex flex-wrap items-center gap-2 text-sm">
-              <strong>Vista de estudiante</strong>
+        <div className="sticky top-0 z-40 border-b border-amber-300/30 bg-slate-950/95 px-3 py-1.5 backdrop-blur sm:px-6">
+          <div className="flex items-center justify-between gap-2">
+            <div className="flex min-w-0 items-center gap-2 text-xs sm:text-sm">
+              <span className="hidden shrink-0 rounded-full bg-amber-300/15 px-2 py-0.5 text-[11px] font-semibold uppercase tracking-wide text-amber-200 sm:inline">
+                Vista de estudiante
+              </span>
               <label htmlFor="preview-course" className="sr-only">
                 Curso que quieres revisar
               </label>
@@ -811,7 +883,7 @@ export function CourseReader({
                     },
                   })
                 }
-                className="min-h-9 rounded-md border border-input bg-background px-2 text-sm"
+                className="h-8 min-w-0 max-w-[11rem] rounded-md border border-slate-700 bg-slate-900 px-2 text-xs sm:max-w-none sm:text-sm"
               >
                 {previewCourseOptions.map(({ slug, label, ready }) => (
                   <option key={slug} value={slug} disabled={!ready}>
@@ -820,17 +892,29 @@ export function CourseReader({
                 ))}
               </select>
             </div>
-            <Button asChild size="sm">
-              <Link to="/academia/admin">Volver al panel administrativo</Link>
-            </Button>
+            <div className="flex shrink-0 items-center gap-1">
+              <details className="group relative">
+                <summary className="flex h-8 cursor-pointer list-none items-center rounded-md px-2 text-xs text-slate-300 hover:bg-slate-800 [&::-webkit-details-marker]:hidden">
+                  ¿Qué veo?
+                </summary>
+                <p className="absolute right-0 top-full z-50 mt-2 w-[min(22rem,calc(100vw-1.5rem))] rounded-xl border border-slate-700 bg-slate-900 p-3 text-xs leading-relaxed text-slate-300 shadow-2xl">
+                  Recorrido del estudiante: {structure.introduction} secciones de introducción
+                  (bienvenida, punto de partida y herramientas base) → {structure.sessions} clases
+                  (la 1, la 6 y la 12 en vivo en las dos modalidades) → {structure.annexes} anexos ·
+                  Además: Videoteca de Oratoria, Estudio de Práctica con Coach Interactivo y Mi
+                  ficha con diplomas. Simulación con todas las clases abiertas; puedes grabar tu
+                  práctica, pero no se entrega y los cambios son temporales.
+                </p>
+              </details>
+              <Button asChild size="sm" className="h-8 px-2.5 text-xs">
+                <Link to="/academia/admin">
+                  <ArrowLeft aria-hidden="true" />
+                  <span className="hidden sm:inline">Panel administrativo</span>
+                  <span className="sm:hidden">Panel</span>
+                </Link>
+              </Button>
+            </div>
           </div>
-          <p className="text-xs text-muted-foreground">
-            Recorrido del estudiante: {structure.introduction} secciones de introducción
-            (bienvenida, punto de partida y herramientas base) → {structure.sessions} clases (la 1,
-            la 6 y la 12 en vivo en las dos modalidades) → {structure.annexes} anexos · Además:
-            Videoteca de Oratoria, Estudio de Práctica con Coach Interactivo y Mi ficha con
-            diplomas. Simulación con todas las clases abiertas; los cambios son temporales.
-          </p>
         </div>
       )}
       <header
@@ -963,7 +1047,7 @@ export function CourseReader({
           <nav
             id="course-index"
             aria-labelledby="course-index-title"
-            className={`course-index-scroll hidden min-w-0 self-start overflow-y-auto overscroll-contain border-r border-border bg-secondary/70 px-3 py-6 lg:sticky lg:block ${preview ? "lg:top-16 lg:max-h-[calc(100dvh-4rem)]" : "lg:top-0 lg:max-h-dvh"}`}
+            className={`course-index-scroll hidden min-w-0 self-start overflow-y-auto overscroll-contain border-r border-border bg-secondary/70 px-3 py-6 lg:sticky lg:block ${preview ? "lg:top-11 lg:max-h-[calc(100dvh-2.75rem)]" : "lg:top-0 lg:max-h-dvh"}`}
           >
             <div className="flex justify-end">
               <Button
@@ -1059,8 +1143,14 @@ export function CourseReader({
               className={`relative border-b border-slate-700 bg-slate-900 px-4 py-3 sm:px-10 ${narrator.supported && canNarrate ? "sm:pr-52" : ""}`}
             >
               <div className="mb-1 flex items-center justify-between gap-2">
-                <p className="min-w-0 truncate text-sm font-semibold text-sky-300">
+                <p className="flex min-w-0 items-center gap-2 truncate text-xs font-semibold uppercase tracking-[0.14em] text-amber-200/90">
                   {eyebrow(unit, groups[selected])}
+                  {streak > 1 && (
+                    <span className="hidden items-center gap-1 rounded-full border border-slate-700 px-2 py-0.5 text-[11px] normal-case tracking-normal text-slate-300 sm:inline-flex">
+                      <Flame aria-hidden="true" className="size-3 text-amber-300" />
+                      {streak} días seguidos
+                    </span>
+                  )}
                 </p>
                 {narrator.supported && canNarrate && (
                   <div className="relative flex shrink-0 items-center justify-end gap-1.5 sm:absolute sm:right-10 sm:top-3">
@@ -1123,50 +1213,70 @@ export function CourseReader({
                 id="course-unit-title"
                 ref={heading}
                 tabIndex={-1}
-                className="scroll-mt-5 break-words font-display text-xl leading-tight tracking-normal outline-none sm:text-2xl"
+                className={`break-words font-editorial text-[1.4rem] font-semibold leading-tight outline-none sm:text-[1.9rem] ${preview ? "scroll-mt-14" : "scroll-mt-5"}`}
               >
                 {displayTitle(unit)}
                 {activity && <span className="sr-only">{`. ${activity.title}`}</span>}
               </h1>
-              <p className="mt-1 text-sm text-slate-300" aria-live="polite">
+              <p className="mt-1.5 text-sm text-slate-300" aria-live="polite">
                 {unit.sessionNumber
                   ? ""
                   : `${unit.kind === "annex" ? "Anexo" : "Sección"} ${groupPosition} de ${groupUnits.length} · `}
-                {isArchive
-                  ? `Material anterior · Diapositiva ${readingPosition + 1} de ${slides.length}`
-                  : annexTool
-                    ? "Herramienta interactiva de práctica"
-                    : `Diapositiva ${slide + 1} de ${slideCount}`}
+                {isArchive ? (
+                  `Material anterior · ${readingPosition + 1} de ${slides.length}`
+                ) : annexTool ? (
+                  "Herramienta interactiva de práctica"
+                ) : stages.length > 1 ? (
+                  <>
+                    <span className="font-medium text-white">{stages[currentStage].label}</span>
+                    <span className="text-slate-400">
+                      {" "}
+                      · Etapa {currentStage + 1} de {stages.length}
+                    </span>
+                  </>
+                ) : (
+                  `${slide + 1} de ${slideCount}`
+                )}
               </p>
-              <progress
-                className="campus-stage-progress mt-2 h-1.5 w-full max-w-xs overflow-hidden rounded-full accent-sky-400"
-                aria-label="Progreso de la sección"
-                value={isArchive ? readingPosition + 1 : slide + 1}
-                max={isArchive ? slides.length : slideCount}
-              />
+              {!annexTool && (
+                <div
+                  className="mt-2.5 flex max-w-xl gap-1"
+                  role="progressbar"
+                  aria-label={stages.length > 1 ? "Etapas de la clase" : "Progreso de la sección"}
+                  aria-valuemin={1}
+                  aria-valuemax={isArchive ? slides.length : slideCount}
+                  aria-valuenow={isArchive ? readingPosition + 1 : slide + 1}
+                >
+                  {(isArchive ? [{ label: "", start: 0, end: slides.length - 1 }] : stages).map(
+                    (stage, index) => {
+                      const position = isArchive ? readingPosition : slide;
+                      const span = stage.end - stage.start + 1;
+                      const filled =
+                        position > stage.end
+                          ? 100
+                          : position < stage.start
+                            ? 0
+                            : ((position - stage.start + 1) / span) * 100;
+                      return (
+                        <span
+                          key={`${stage.label}-${index}`}
+                          title={stage.label || undefined}
+                          className="campus-stage-seg"
+                          style={{ flex: `${Math.max(1, span)} 1 0` }}
+                        >
+                          <span style={{ width: `${filled}%` }} />
+                        </span>
+                      );
+                    },
+                  )}
+                </div>
+              )}
             </div>
             {!isPractice && (
               <div
-                className={`items-center gap-x-3 gap-y-2 border-b border-slate-700 bg-slate-950/80 px-5 py-2 text-xs text-slate-300 sm:flex sm:flex-wrap sm:gap-x-4 sm:px-10 ${slideCardCount > 0 ? "flex" : "hidden"}`}
+                className={`items-center gap-x-3 gap-y-2 border-b border-slate-800 bg-slate-950/80 px-5 py-2 text-xs text-slate-300 sm:px-10 ${slideCardCount > 0 ? "flex" : "hidden"}`}
                 aria-live="polite"
               >
-                <span className="hidden shrink-0 sm:inline">Avance del curso</span>
-                <span className="h-2 min-w-24 flex-1 overflow-hidden rounded-full bg-slate-800">
-                  <span
-                    className="campus-live-bar block h-full rounded-full bg-gradient-to-r from-sky-300 to-amber-300"
-                    style={{ width: `${Math.max(2, percent)}%` }}
-                  />
-                </span>
-                <span className="rounded-full border border-slate-600 px-2.5 py-1 font-semibold text-amber-200 tabular-nums">
-                  {percent} %
-                </span>
-                {streak > 0 && (
-                  <span className="hidden items-center gap-1 rounded-full border border-slate-600 px-2.5 py-1 sm:inline-flex">
-                    <Flame aria-hidden="true" className="size-3.5 text-amber-300" />
-                    Racha: <b className="text-amber-200">{streak}</b>
-                    {streak === 1 ? " día" : " días"}
-                  </span>
-                )}
                 {slideCardCount > 0 && (
                   <span className="rounded-full border border-slate-600 px-2.5 py-1">
                     Exploraste{" "}
@@ -1299,6 +1409,7 @@ export function CourseReader({
                   ref={slideRef}
                   key={`${unit.id}:${slide}`}
                   data-campus-slide={direction}
+                  data-campus-reading
                   className="relative z-10 mx-auto w-full max-w-[76rem] space-y-5 2xl:space-y-6"
                 >
                   {activity && unit.sessionNumber ? (
@@ -1320,6 +1431,7 @@ export function CourseReader({
                         openReference={openReference}
                         availableReferences={availableReferences}
                       />
+                      {!!activity.fields?.length && saveStatus}
                     </>
                   ) : activeQuiz ? (
                     <QuizSlide key={`${unit.id}:${slide}`} quiz={activeQuiz} lead={leadText} />
@@ -1351,6 +1463,7 @@ export function CourseReader({
                           )
                         }
                       />
+                      {saveStatus}
                     </>
                   ) : isCover ? (
                     <div className="space-y-6">
@@ -1436,42 +1549,27 @@ export function CourseReader({
             )}
             <nav
               aria-label="Navegación de diapositivas"
-              className={`z-20 grid grid-cols-2 gap-2 border-t border-slate-700 bg-slate-900/95 px-4 py-2.5 backdrop-blur sm:grid-cols-[auto_minmax(0,1fr)_auto] sm:items-center sm:gap-4 sm:px-10 ${isPractice || activeRecording || annexTool ? "" : "sticky bottom-0"}`}
+              className={`z-20 grid grid-cols-[auto_minmax(0,1fr)_auto] items-center gap-3 border-t border-slate-800 bg-slate-950/90 px-3 py-2.5 backdrop-blur-md sm:gap-4 sm:px-10 sm:py-3 ${isPractice || activeRecording || annexTool ? "" : "sticky bottom-0"}`}
             >
               <Button
                 variant="outline"
-                className="justify-self-start border-slate-500 bg-slate-900 text-white hover:bg-slate-800 hover:text-white"
+                className="h-11 justify-self-start rounded-full border-slate-600 bg-transparent px-4 text-slate-100 hover:bg-slate-800 hover:text-white"
                 disabled={practiceInProgress || (selected === 0 && slide === 0)}
                 onClick={() => move(-1)}
               >
                 <ArrowLeft aria-hidden="true" />
-                Anterior
+                <span className="hidden sm:inline">Anterior</span>
               </Button>
-              {questionCount > 0 && (
-                <select
-                  aria-label="Ir a una pregunta"
-                  className="hidden w-full min-w-0 max-w-md justify-self-center rounded-md border border-slate-600 bg-slate-950 px-3 py-2 text-sm text-slate-300 focus-visible:outline-2 focus-visible:outline-sky-300 md:col-span-1 md:col-start-2 md:row-start-1 md:block"
-                  value={activeField ? String(slide) : ""}
-                  disabled={practiceInProgress}
-                  onChange={(event) => {
-                    if (!event.currentTarget.value) return;
-                    const position = Number(event.currentTarget.value);
-                    if (questions.some((question) => question.position === position))
-                      choose(selected, position);
-                  }}
-                >
-                  <option value="" disabled>
-                    Ir a una pregunta
-                  </option>
-                  {questions.map(({ position, label }, number) => (
-                    <option key={position} value={position}>
-                      {/^\d+\.\s/.test(label) ? label : `${number + 1}. ${label}`}
-                    </option>
-                  ))}
-                </select>
-              )}
+              <p
+                aria-hidden="true"
+                className="truncate text-center text-xs tabular-nums text-slate-400"
+              >
+                {annexTool
+                  ? ""
+                  : `${isArchive ? readingPosition + 1 : slide + 1} / ${isArchive ? slides.length : slideCount}`}
+              </p>
               <Button
-                className="col-start-2 row-start-1 justify-self-end bg-sky-300 text-slate-950 hover:bg-sky-200 sm:col-start-3"
+                className="h-11 justify-self-end rounded-full bg-gradient-to-r from-sky-300 to-sky-200 px-6 font-semibold text-slate-950 shadow-lg shadow-sky-500/20 hover:from-sky-200 hover:to-white"
                 disabled={
                   practiceInProgress ||
                   (isArchive
@@ -1484,53 +1582,134 @@ export function CourseReader({
                 <ArrowRight aria-hidden="true" />
               </Button>
             </nav>
-            <footer className="border-t border-slate-700 bg-slate-900 px-5 py-4 sm:px-10">
-              {(activeField || activity?.fields?.length) && (
-                <p
-                  className="mb-4 text-xs text-slate-300"
-                  role={saving === "error" ? "alert" : "status"}
-                >
-                  {preview
-                    ? "Respuesta de prueba · solo en esta vista."
-                    : saving === "saving"
-                      ? "Guardando respuesta…"
-                      : saving === "saved"
-                        ? "Respuesta guardada en tu cuenta."
-                        : saving === "error"
-                          ? storageFailed
-                            ? "No se pudo guardar la respuesta."
-                            : "La respuesta sigue pendiente en este navegador."
-                          : "Las respuestas se guardan en tu cuenta."}
-                </p>
+            <footer className="space-y-3 border-t border-slate-800 bg-slate-900/80 px-5 py-4 sm:px-10">
+              {(questionCount > 0 ||
+                (unit.sessionNumber && !isPractice && !isArchive) ||
+                (guidedCount > 0 && slides.length > 0)) && (
+                <div className="flex flex-wrap items-center gap-2">
+                  {questionCount > 0 && (
+                    <select
+                      aria-label="Ir a una pregunta"
+                      className="h-9 w-full min-w-0 rounded-md border border-slate-700 bg-slate-950 px-3 text-sm text-slate-300 focus-visible:outline-2 focus-visible:outline-sky-300 sm:w-auto sm:max-w-sm"
+                      value={activeField ? String(slide) : ""}
+                      disabled={practiceInProgress}
+                      onChange={(event) => {
+                        if (!event.currentTarget.value) return;
+                        const position = Number(event.currentTarget.value);
+                        if (questions.some((question) => question.position === position))
+                          choose(selected, position);
+                      }}
+                    >
+                      <option value="" disabled>
+                        Ir a una pregunta de esta sección
+                      </option>
+                      {questions.map(({ position, label }, number) => (
+                        <option key={position} value={position}>
+                          {/^\d+\.\s/.test(label) ? label : `${number + 1}. ${label}`}
+                        </option>
+                      ))}
+                    </select>
+                  )}
+                  {unit.sessionNumber && !isPractice && !isArchive && (
+                    <Button
+                      variant="ghost"
+                      size="sm"
+                      className="text-cyan-200 hover:bg-slate-800 hover:text-white"
+                      disabled={practiceInProgress}
+                      onClick={() => choose(selected, practiceSlide)}
+                    >
+                      <AudioLines /> Ir a la entrega de la clase
+                    </Button>
+                  )}
+                  {guidedCount > 0 && slides.length > 0 && (
+                    <Button
+                      variant="ghost"
+                      size="sm"
+                      disabled={practiceInProgress}
+                      onClick={() =>
+                        choose(selected, isArchive ? restorePosition(selected) : archiveStart)
+                      }
+                    >
+                      {isArchive
+                        ? "Volver al recorrido guiado"
+                        : "Consultar material y respuestas anteriores"}
+                    </Button>
+                  )}
+                </div>
               )}
-              {unit.sessionNumber && !isPractice && !isArchive && (
-                <Button
-                  variant="ghost"
-                  className="mt-2 text-cyan-200 hover:bg-slate-800 hover:text-white"
-                  disabled={practiceInProgress}
-                  onClick={() => choose(selected, practiceSlide)}
-                >
-                  <AudioLines /> Ir a la práctica oral
-                </Button>
-              )}
-              {guidedCount > 0 && slides.length > 0 && (
-                <Button
-                  variant="ghost"
-                  className="mt-2"
-                  disabled={practiceInProgress}
-                  onClick={() =>
-                    choose(selected, isArchive ? restorePosition(selected) : archiveStart)
-                  }
-                >
-                  {isArchive
-                    ? "Volver al recorrido guiado"
-                    : "Consultar material y respuestas anteriores"}
-                </Button>
-              )}
-              <p className="mt-4 text-xs text-slate-400">
+              <p className="text-xs text-slate-500">
                 © 2026 Academia de Oratoria Fernando Zea · Material de uso personal.
               </p>
             </footer>
+            {finished !== null &&
+              (() => {
+                const nextIndex = course.units.findIndex(
+                  (item) => item.sessionNumber === finished + 1,
+                );
+                return (
+                  <div
+                    className="campus-finish fixed inset-0 z-[80] grid place-items-center bg-slate-950/80 p-4 backdrop-blur-sm"
+                    role="dialog"
+                    aria-modal="true"
+                    aria-labelledby="campus-finish-title"
+                  >
+                    <div className="campus-finish-card relative w-full max-w-md overflow-hidden rounded-3xl border border-amber-200/40 bg-gradient-to-b from-slate-900 to-slate-950 p-7 text-center shadow-2xl sm:p-9">
+                      <div
+                        aria-hidden="true"
+                        className="pointer-events-none absolute inset-x-0 -top-24 h-48 bg-[radial-gradient(ellipse_at_center,rgb(252_211_77/0.28),transparent_70%)]"
+                      />
+                      <span className="relative mx-auto grid size-16 place-items-center rounded-full bg-gradient-to-br from-amber-200 to-amber-500 text-amber-950 shadow-lg shadow-amber-500/30">
+                        <Trophy aria-hidden="true" className="size-7" />
+                      </span>
+                      <p className="relative mt-5 text-xs font-semibold uppercase tracking-[0.18em] text-amber-200">
+                        Práctica entregada
+                      </p>
+                      <h2
+                        id="campus-finish-title"
+                        className="relative mt-2 font-editorial text-3xl font-semibold text-white"
+                      >
+                        Clase {String(finished).padStart(2, "0")} completada
+                      </h2>
+                      <p className="relative mt-3 text-sm leading-relaxed text-slate-300">
+                        Tu instructor revisará tu grabación con la rúbrica del curso. Cada entrega
+                        te acerca a tu diploma.
+                      </p>
+                      <div className="relative mt-6 flex justify-center gap-1" aria-hidden="true">
+                        {Array.from({ length: 12 }, (_, index) => (
+                          <span
+                            key={index}
+                            className={`h-1.5 w-5 rounded-full ${completed.includes(index + 1) ? "bg-amber-300" : "bg-slate-700"}`}
+                          />
+                        ))}
+                      </div>
+                      <p className="relative mt-2 text-xs text-slate-400">
+                        {completed.length} de 12 prácticas entregadas
+                      </p>
+                      <div className="relative mt-7 flex flex-col gap-2 sm:flex-row sm:justify-center">
+                        {nextIndex >= 0 && (
+                          <Button
+                            className="h-11 rounded-full bg-amber-300 px-6 font-semibold text-slate-950 hover:bg-amber-200"
+                            onClick={() => {
+                              setFinished(null);
+                              choose(nextIndex, 0);
+                            }}
+                          >
+                            Ir a la clase {String(finished + 1).padStart(2, "0")}
+                            <ArrowRight aria-hidden="true" />
+                          </Button>
+                        )}
+                        <Button
+                          variant="outline"
+                          className="h-11 rounded-full border-slate-600 bg-transparent text-slate-100 hover:bg-slate-800 hover:text-white"
+                          onClick={() => setFinished(null)}
+                        >
+                          Seguir en esta clase
+                        </Button>
+                      </div>
+                    </div>
+                  </div>
+                );
+              })()}
             <div
               role="status"
               aria-live="polite"

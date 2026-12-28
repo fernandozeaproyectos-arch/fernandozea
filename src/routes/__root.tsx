@@ -12,10 +12,9 @@ import { useEffect, useState, type ReactNode } from "react";
 import appCss from "../styles.css?url";
 import { reportLovableError } from "../lib/lovable-error-reporting";
 import { Analytics } from "@/components/site/Analytics";
-import { supabase } from '@/integrations/supabase/client';
-import { AccountContext } from '@/lib/account-context';
-import { passwordLinkType } from '@/lib/account-rules';
-
+import { supabase } from "@/integrations/supabase/client";
+import { AccountContext } from "@/lib/account-context";
+import { passwordLinkType } from "@/lib/account-rules";
 
 function NotFoundComponent() {
   return (
@@ -82,8 +81,15 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Fernando Zea | Relaciones Públicas, Comunicación Integral, Marketing Digital e IA · Américas" },
-      { name: "description", content: "Agencia de relaciones públicas, comunicación integral, marketing digital avanzado e inteligencia artificial con cobertura en México, EUA y América Latina." },
+      {
+        title:
+          "Fernando Zea | Relaciones Públicas, Comunicación Integral, Marketing Digital e IA · Américas",
+      },
+      {
+        name: "description",
+        content:
+          "Agencia de relaciones públicas, comunicación integral, marketing digital avanzado e inteligencia artificial con cobertura en México, EUA y América Latina.",
+      },
       { name: "author", content: "Fernando Zea" },
       { property: "og:type", content: "website" },
       { property: "og:site_name", content: "Fernando Zea" },
@@ -93,10 +99,26 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { property: "og:image:height", content: "854" },
       { name: "twitter:image", content: "https://fernandozea.com/og-site.jpg" },
       { name: "twitter:card", content: "summary_large_image" },
-      { property: "og:title", content: "Fernando Zea | Relaciones Públicas, Comunicación Integral, Marketing Digital e IA · Américas" },
-      { name: "twitter:title", content: "Fernando Zea | Relaciones Públicas, Comunicación Integral, Marketing Digital e IA · Américas" },
-      { property: "og:description", content: "Agencia de relaciones públicas, comunicación integral, marketing digital avanzado e inteligencia artificial con cobertura en México, EUA y América Latina." },
-      { name: "twitter:description", content: "Agencia de relaciones públicas, comunicación integral, marketing digital avanzado e inteligencia artificial con cobertura en México, EUA y América Latina." },
+      {
+        property: "og:title",
+        content:
+          "Fernando Zea | Relaciones Públicas, Comunicación Integral, Marketing Digital e IA · Américas",
+      },
+      {
+        name: "twitter:title",
+        content:
+          "Fernando Zea | Relaciones Públicas, Comunicación Integral, Marketing Digital e IA · Américas",
+      },
+      {
+        property: "og:description",
+        content:
+          "Agencia de relaciones públicas, comunicación integral, marketing digital avanzado e inteligencia artificial con cobertura en México, EUA y América Latina.",
+      },
+      {
+        name: "twitter:description",
+        content:
+          "Agencia de relaciones públicas, comunicación integral, marketing digital avanzado e inteligencia artificial con cobertura en México, EUA y América Latina.",
+      },
     ],
     links: [
       { rel: "stylesheet", href: appCss },
@@ -106,7 +128,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { rel: "preconnect", href: "https://fonts.gstatic.com", crossOrigin: "anonymous" },
       {
         rel: "stylesheet",
-        href: "https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap",
+        href: "https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..600&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap",
       },
     ],
   }),
@@ -135,16 +157,23 @@ function RootComponent() {
   const router = useRouter();
   const [signedIn, setSignedIn] = useState(false);
   useEffect(() => {
-    if (passwordLinkType(window.location.hash) && window.location.pathname !== '/auth' && window.location.pathname !== '/reset-password') {
+    if (
+      passwordLinkType(window.location.hash) &&
+      window.location.pathname !== "/auth" &&
+      window.location.pathname !== "/reset-password"
+    ) {
       window.location.replace(`/auth${window.location.hash}`);
       return;
     }
-    void supabase.auth.getUser().then(({ data }) => setSignedIn(!!data.user)).catch(() => setSignedIn(false));
+    void supabase.auth
+      .getUser()
+      .then(({ data }) => setSignedIn(!!data.user))
+      .catch(() => setSignedIn(false));
     const { data } = supabase.auth.onAuthStateChange((event) => {
-      if (event !== 'SIGNED_IN' && event !== 'SIGNED_OUT' && event !== 'USER_UPDATED') return;
-      setSignedIn(event !== 'SIGNED_OUT');
+      if (event !== "SIGNED_IN" && event !== "SIGNED_OUT" && event !== "USER_UPDATED") return;
+      setSignedIn(event !== "SIGNED_OUT");
       void router.invalidate();
-      if (event === 'SIGNED_OUT') queryClient.clear();
+      if (event === "SIGNED_OUT") queryClient.clear();
       else void queryClient.invalidateQueries();
     });
     return () => {
@@ -155,11 +184,10 @@ function RootComponent() {
   return (
     <QueryClientProvider client={queryClient}>
       <AccountContext.Provider value={{ signedIn }}>
-      <Analytics />
-      {/* Required: nested routes render here. Removing <Outlet /> breaks all child routes. */}
-      <Outlet />
+        <Analytics />
+        {/* Required: nested routes render here. Removing <Outlet /> breaks all child routes. */}
+        <Outlet />
       </AccountContext.Provider>
     </QueryClientProvider>
-
   );
 }

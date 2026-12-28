@@ -274,7 +274,7 @@ export function SlideBody({
               data-reveal
               data-say
               style={reveal(order++)}
-              className="font-display text-3xl leading-tight text-sky-200 sm:text-4xl whitespace-pre-wrap [overflow-wrap:anywhere]"
+              className="font-editorial text-[1.85rem] font-semibold leading-[1.12] text-white sm:text-[2.6rem] whitespace-pre-wrap [overflow-wrap:anywhere]"
             >
               <ReadingText text={text} />
             </h2>
@@ -300,8 +300,8 @@ export function SlideBody({
             style={reveal(order++)}
             className={
               quote
-                ? "border-l-4 border-amber-300/80 pl-5 font-display text-2xl leading-snug text-slate-50 sm:text-3xl"
-                : "whitespace-pre-wrap [overflow-wrap:anywhere] text-slate-100 sm:text-xl 2xl:text-[1.375rem] 2xl:leading-relaxed"
+                ? "max-w-[34ch] border-l-2 border-amber-300/90 pl-5 font-editorial text-[1.6rem] italic leading-snug text-amber-50 sm:pl-7 sm:text-[2.1rem]"
+                : "max-w-[68ch] whitespace-pre-wrap [overflow-wrap:anywhere] text-[1.0625rem] leading-[1.75] text-slate-200 sm:text-[1.1875rem] 2xl:text-[1.3rem]"
             }
           >
             <ReadingText text={text} />

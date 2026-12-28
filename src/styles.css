@@ -38,6 +38,7 @@
   --font-display: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
   --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
   --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  --font-editorial: "Fraunces", ui-serif, Georgia, serif;
 }
 
 :root {
@@ -856,6 +857,76 @@
     nav
     a:is(:hover, :focus-visible) {
     translate: 3px 0;
+  }
+}
+
+/* Campus · tipografía editorial y lectura cómoda. */
+.font-editorial {
+  font-family: var(--font-editorial);
+  font-optical-sizing: auto;
+  font-variation-settings: "SOFT" 30;
+  letter-spacing: -0.015em;
+}
+[data-campus-reading] {
+  font-weight: 400;
+  font-feature-settings: "ss01", "cv11";
+}
+[data-campus-reading] p {
+  text-wrap: pretty;
+}
+[data-campus-reading] :is(h1, h2, h3) {
+  text-wrap: balance;
+}
+/* Barra de etapas de la clase. */
+.campus-stage-seg {
+  position: relative;
+  height: 6px;
+  border-radius: 999px;
+  background: rgb(148 163 184 / 0.22);
+  overflow: hidden;
+}
+.campus-stage-seg > span {
+  position: absolute;
+  inset: 0 auto 0 0;
+  border-radius: inherit;
+  background: linear-gradient(90deg, #7dd3fc, var(--primary));
+  transition: width 420ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+/* Botón de grabación tipo cámara. */
+.campus-rec-dot {
+  display: inline-block;
+  width: 0.9rem;
+  height: 0.9rem;
+  border-radius: 999px;
+  background: #fff;
+  box-shadow: 0 0 0 3px rgb(255 255 255 / 0.25);
+}
+@media (prefers-reduced-motion: no-preference) {
+  .campus-recording-ring {
+    animation: campusRecPulse 1.6s ease-out infinite;
+  }
+  .campus-finish {
+    animation: campusFinishIn 520ms cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+  .campus-finish-card {
+    animation: campusRise 620ms 80ms cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+}
+@keyframes campusRecPulse {
+  0% {
+    box-shadow: 0 0 0 0 rgb(244 63 94 / 0.55);
+  }
+  100% {
+    box-shadow: 0 0 0 14px rgb(244 63 94 / 0);
+  }
+}
+@keyframes campusFinishIn {
+  from {
+    opacity: 0;
+    backdrop-filter: blur(0);
+  }
+  to {
+    opacity: 1;
   }
 }
 

@@ -617,7 +617,7 @@ export function PracticeStudio({
           muted
           playsInline
           autoPlay
-          className="aspect-video w-full max-w-xl rounded-lg bg-black object-contain"
+          className="aspect-video w-full max-w-xl -scale-x-100 rounded-xl bg-black object-cover ring-2 ring-rose-400/70"
         />
         {clip && !recording && (
           <>
@@ -645,7 +645,10 @@ export function PracticeStudio({
         )}
         <div className="flex flex-wrap gap-2">
           {recording ? (
-            <Button onClick={() => recorder.current?.stop()}>
+            <Button
+              className="campus-recording-ring h-12 rounded-full bg-white px-6 font-semibold text-slate-950 hover:bg-slate-100"
+              onClick={() => recorder.current?.stop()}
+            >
               <CircleStop /> Detener
             </Button>
           ) : (
@@ -653,6 +656,7 @@ export function PracticeStudio({
               {guided.referenceTake !== take && (
                 <Button
                   disabled={busy || loadingDrafts}
+                  className="h-12 rounded-full bg-rose-500 px-6 font-semibold text-white shadow-lg shadow-rose-500/25 hover:bg-rose-400"
                   onClick={() => {
                     if (
                       !clip ||
@@ -663,7 +667,8 @@ export function PracticeStudio({
                       void start();
                   }}
                 >
-                  <Camera /> {busy ? "Preparando…" : clip ? "Repetir esta toma" : "Grabar"}
+                  <span aria-hidden="true" className="campus-rec-dot" />{" "}
+                  {busy ? "Preparando…" : clip ? "Repetir esta toma" : "Grabar"}
                 </Button>
               )}
               <Button
@@ -781,27 +786,23 @@ export function PracticeStudio({
           </p>
           <h2
             id="practice-title"
-            className="text-balance font-display text-3xl leading-snug sm:text-4xl"
+            className="max-w-3xl text-balance font-editorial text-[1.45rem] font-semibold leading-snug sm:text-[2rem]"
           >
             {assignment.prompt}
           </h2>
-          <dl className="grid gap-3 text-sm sm:grid-cols-2">
-            <div className="rounded-xl border border-slate-600 bg-slate-950/70 p-3">
+          <dl className="grid grid-cols-[auto_minmax(0,1fr)] gap-2 text-xs sm:gap-3 sm:text-sm">
+            <div className="rounded-xl border border-slate-700 bg-slate-950/60 px-3 py-2">
               <dt className="text-cyan-100">Duración</dt>
-              <dd className="mt-1 text-white">
+              <dd className="mt-0.5 whitespace-nowrap text-white">
                 {span(assignment.minSeconds, assignment.maxSeconds)}
               </dd>
             </div>
-            <div className="rounded-xl border border-slate-600 bg-slate-950/70 p-3">
+            <div className="rounded-xl border border-slate-700 bg-slate-950/60 px-3 py-2">
               <dt className="text-cyan-100">Se observa especialmente</dt>
-              <dd className="mt-1 text-white">{assignment.focus}</dd>
+              <dd className="mt-0.5 text-white">{assignment.focus}</dd>
             </div>
           </dl>
-          <p className="max-w-2xl text-sm text-slate-300">
-            Graba tu respuesta y entrégala. El Coach Interactivo puede darte un reporte al instante;
-            tu instructora o instructor la revisa con la rúbrica del curso y te envía tu informe de
-            evaluación. Esta entrega cuenta para tu diploma.
-          </p>
+
           {history.some(
             (item) =>
               item.submitted_at && item.prompt.startsWith(`Entrega de la clase ${lessonLabel}`),
@@ -812,7 +813,7 @@ export function PracticeStudio({
             </p>
           ) : (
             <Button
-              className="bg-cyan-200 text-slate-950 hover:bg-cyan-100"
+              className="h-12 w-full rounded-full bg-cyan-200 px-6 text-base font-semibold text-slate-950 hover:bg-cyan-100 sm:w-auto"
               disabled={busy || (!preview && !ready)}
               onClick={() => {
                 setQuestion({
@@ -827,6 +828,11 @@ export function PracticeStudio({
               <Camera /> Empezar mi entrega <ArrowRight />
             </Button>
           )}
+          <p className="max-w-2xl text-sm text-slate-300">
+            Graba tu respuesta y entrégala. El Coach Interactivo puede darte un reporte al instante;
+            tu instructora o instructor la revisa con la rúbrica del curso y te envía tu informe de
+            evaluación. Esta entrega cuenta para tu diploma.
+          </p>
           <button
             type="button"
             className="block text-sm text-cyan-100 underline underline-offset-4"
@@ -846,7 +852,10 @@ export function PracticeStudio({
               ← Volver a tu entrega de la clase {lessonLabel}
             </button>
           )}
-          <h2 id="practice-title" className="font-display text-3xl sm:text-5xl">
+          <h2
+            id="practice-title"
+            className="font-editorial text-[1.6rem] font-semibold leading-tight sm:text-[2.4rem]"
+          >
             {assignment ? "Práctica libre" : "Tu turno de hablar"}
           </h2>
           <p className="max-w-2xl text-slate-200">
@@ -904,7 +913,11 @@ export function PracticeStudio({
           </p>
           <h2
             id="practice-title"
-            className="text-balance font-display text-3xl leading-snug sm:text-5xl"
+            className={`max-w-3xl text-balance transition-all duration-300 ${
+              recording || clip
+                ? "line-clamp-3 text-base leading-snug text-slate-200 sm:text-xl"
+                : "font-editorial text-[1.45rem] font-semibold leading-snug sm:text-[2.2rem]"
+            }`}
           >
             {question.prompt}
           </h2>
@@ -927,22 +940,22 @@ export function PracticeStudio({
                   : "Objetivo: 60–90 segundos"}
             </span>
           </div>
-          {recording && (
-            <progress
-              aria-label="Progreso hacia el límite de tres minutos"
-              value={seconds}
-              max={limit}
-              className="block h-2 w-full max-w-2xl accent-rose-300"
-            />
-          )}
-          <video
-            ref={videoPreview}
+          <div
             hidden={!recording}
-            muted
-            playsInline
-            autoPlay
-            className="aspect-video w-full max-w-2xl rounded-xl bg-black object-contain"
-          />
+            className="relative w-full max-w-2xl overflow-hidden rounded-2xl bg-black ring-2 ring-rose-400/70"
+          >
+            <video
+              ref={videoPreview}
+              muted
+              playsInline
+              autoPlay
+              className="aspect-video w-full -scale-x-100 object-cover"
+            />
+            <span className="absolute left-3 top-3 inline-flex items-center gap-1.5 rounded-full bg-black/60 px-2.5 py-1 font-mono text-xs font-semibold tabular-nums text-white backdrop-blur">
+              <span className="size-2 rounded-full bg-rose-500 motion-safe:animate-pulse" />
+              REC {clock(seconds)}
+            </span>
+          </div>
           {clipLimitMessage && (
             <p role="alert" className="text-sm text-amber-200">
               {clipLimitMessage}
@@ -953,16 +966,16 @@ export function PracticeStudio({
               controls
               playsInline
               src={clip.url}
-              className="aspect-video w-full max-w-2xl rounded-xl bg-black"
+              className="aspect-video w-full max-w-2xl rounded-2xl bg-black object-contain"
             />
           )}
-          <div className="flex flex-wrap gap-2">
+          <div className="flex flex-wrap gap-2 max-sm:sticky max-sm:bottom-0 max-sm:z-20 max-sm:-mx-5 max-sm:border-t max-sm:border-slate-800 max-sm:bg-slate-950/95 max-sm:px-5 max-sm:py-3 max-sm:backdrop-blur [&>*]:max-sm:flex-1">
             {recording ? (
               <Button
                 onClick={() => {
                   if (recorder.current?.state === "recording") recorder.current.stop();
                 }}
-                className="bg-rose-300 text-slate-950 hover:bg-rose-200"
+                className="campus-recording-ring h-14 rounded-full bg-white px-8 text-base font-semibold text-slate-950 hover:bg-slate-100"
               >
                 <CircleStop /> Detener
               </Button>
@@ -1002,10 +1015,10 @@ export function PracticeStudio({
               <>
                 <Button
                   disabled={busy}
-                  className="bg-cyan-200 text-slate-950 hover:bg-cyan-100"
+                  className="h-14 w-full basis-full rounded-full bg-rose-500 px-8 text-base font-semibold text-white shadow-lg shadow-rose-500/30 hover:bg-rose-400 sm:w-auto sm:basis-auto"
                   onClick={() => (mobileCamera ? openNativeCamera() : void start())}
                 >
-                  <Camera /> Empezar a grabar
+                  <span aria-hidden="true" className="campus-rec-dot" /> Empezar a grabar
                 </Button>
                 {lesson > 1 && !preview && (
                   <Button
