@@ -12,8 +12,8 @@ import {
   AUTODIDACTA_USD,
   CONTINUOUS_FORMATS,
   CONTINUOUS_MODALITIES,
-  ZOOM_GROUP_COURSE_MXN,
-  ZOOM_GROUP_COURSE_USD,
+  ZOOM_PERSONAL_MXN,
+  ZOOM_PERSONAL_USD,
   bothCurrencies,
   paymentAmount,
 } from "@/lib/academy-pricing";
@@ -221,7 +221,7 @@ const COMPARISON: { label: string; self: string; live: string }[] = [
   {
     label: "Inversión",
     self: bothCurrencies(AUTODIDACTA_MXN, AUTODIDACTA_USD),
-    live: `Desde ${bothCurrencies(ZOOM_GROUP_COURSE_MXN, ZOOM_GROUP_COURSE_USD)}`,
+    live: bothCurrencies(ZOOM_PERSONAL_MXN, ZOOM_PERSONAL_USD),
   },
 ];
 
@@ -350,8 +350,10 @@ function Academia() {
                 </span>
               </p>
               <p className="mt-1 text-sm leading-relaxed text-foreground">
-                Autodidacta con tres clases en vivo con tu maestro · Mentoría en vivo desde{" "}
-                {bothCurrencies(ZOOM_GROUP_COURSE_MXN, ZOOM_GROUP_COURSE_USD)} · 12 clases
+                Cursos personalizados · Autodidacta con tres sesiones individuales en vivo ·
+                Mentoría personalizada de 12 clases{" "}
+                {bothCurrencies(ZOOM_PERSONAL_MXN, ZOOM_PERSONAL_USD)} · En grupo, hasta 50 % menos
+                por persona
               </p>
             </div>
             <div
@@ -465,17 +467,17 @@ function Academia() {
               <span className="font-display text-2xl text-gold">
                 {paymentAmount(AUTODIDACTA_MXN, "mxn")}
               </span>{" "}
-              MXN · {paymentAmount(AUTODIDACTA_USD, "usd")} · tres clases en vivo con tu maestro
+              MXN · {paymentAmount(AUTODIDACTA_USD, "usd")} · tres sesiones individuales en vivo
             </p>
             <p className="text-sm">
               <span className="block text-xs font-medium uppercase tracking-wide text-muted-foreground">
-                Mentoría en vivo
+                Mentoría personalizada
               </span>
-              Desde{" "}
               <span className="font-display text-2xl text-gold">
-                {paymentAmount(ZOOM_GROUP_COURSE_MXN, "mxn")}
+                {paymentAmount(ZOOM_PERSONAL_MXN, "mxn")}
               </span>{" "}
-              MXN · {paymentAmount(ZOOM_GROUP_COURSE_USD, "usd")} · las 12 clases en vivo
+              MXN · {paymentAmount(ZOOM_PERSONAL_USD, "usd")} · las 12 clases en vivo · en grupo,
+              hasta 50 % menos
             </p>
             <a
               href="#modalidades"
@@ -536,7 +538,7 @@ function Academia() {
                       </Link>
                     </Button>
                     <WhatsAppButton
-                      message={`Hola, me interesa ${course.label}.\n\nModalidad (autodidacta, Zoom o presencial en Guadalajara): \nFormato (personalizado o semipersonalizado): `}
+                      message={`Hola, me interesa ${course.label}.\n\nModalidad (autodidacta, Zoom o presencial en Guadalajara): \nFormato (personalizado 1 a 1, en pareja o en grupo de 3 a 6): `}
                     >
                       Solicitar inscripción
                     </WhatsAppButton>
@@ -843,8 +845,9 @@ function Academia() {
           <p className="mt-4 max-w-3xl leading-relaxed text-muted-foreground">
             El mismo precio aplica a cualquiera de los cursos. Por Zoom pagas en 2 partes, antes de
             las clases 1 y 6, y cada bloque de clases se habilita al cubrir su pago. En presencial
-            (solo en Guadalajara, Jalisco, México) puedes pagar en 3 parcialidades sin recargos. El
-            formato semipersonalizado es por persona y abre con un mínimo de cuatro participantes.
+            (solo en Guadalajara, Jalisco, México) puedes pagar en 3 parcialidades sin recargos.
+            Todos los cursos son personalizados: empiezas cuando tú decides, sin esperar a que se
+            llene un grupo.
           </p>
           <div className="mt-8">
             <CoursePlans detailed />
@@ -853,7 +856,7 @@ function Academia() {
             <WhatsAppButton
               motion
               message={
-                "Hola, me interesa un curso de la Academia de Oratoria.\n\nCurso (Habla con Impacto, Conversaciones que Conectan, El Arte de Convencer, Comunica como Líder, Comunicación que Vende o La Voz de una Reina): \nModalidad (autodidacta, Zoom o presencial en Guadalajara): \nFormato (personalizado o semipersonalizado): "
+                "Hola, me interesa un curso de la Academia de Oratoria.\n\nCurso (Habla con Impacto, Conversaciones que Conectan, El Arte de Convencer, Comunica como Líder, Comunicación que Vende o La Voz de una Reina): \nModalidad (autodidacta, Zoom o presencial en Guadalajara): \nFormato (personalizado 1 a 1, en pareja o en grupo de 3 a 6): "
               }
             >
               Solicitar inscripción por WhatsApp
@@ -942,10 +945,10 @@ function Academia() {
             </h2>
             <p className="mt-4 max-w-2xl leading-relaxed text-muted-foreground">
               La oratoria se entrena como un músculo: con práctica constante. En el Club de Oratoria
-              hablas cada semana frente a un grupo real, recibes retroalimentación y mides tu avance
-              mes con mes. Cada mensualidad incluye cuatro clases en vivo: sesión temática, dos
-              sesiones de práctica con improvisación y discursos preparados, y una sesión de
-              evaluación. Al cierre de cada semestre se celebra el Torneo de Oratoria del Club.
+              hablas cada semana con tu maestro, recibes retroalimentación personal y mides tu
+              avance mes con mes. Cada mensualidad incluye cuatro sesiones individuales en vivo:
+              sesión temática, dos sesiones de práctica con improvisación y discursos preparados, y
+              una sesión de evaluación.
             </p>
             <p className="mt-3 max-w-2xl leading-relaxed text-muted-foreground">
               Abierto a cualquier persona, hayas tomado o no un curso con nosotros. Sin contratos:
@@ -998,7 +1001,7 @@ function Academia() {
               <WhatsAppButton
                 motion
                 message={
-                  "Hola, quiero inscribirme al Club de Oratoria (Entrenamiento Continuo). ¿Podemos confirmar mi primera clase?\n\nModalidad (Zoom o presencial en Guadalajara): \nFormato (personalizado o semipersonalizado): \n¿Has tomado antes un curso de oratoria? (cuál): "
+                  "Hola, quiero inscribirme al Club de Oratoria (Entrenamiento Continuo). ¿Podemos confirmar mi primera clase?\n\nModalidad (Zoom o presencial en Guadalajara): \n¿Has tomado antes un curso de oratoria? (cuál): "
                 }
               >
                 Inscribirme al Club

@@ -2,6 +2,7 @@ import { ChevronDown, Laptop, MapPin, Video } from "lucide-react";
 import {
   COURSE_MODALITIES,
   type CourseModality,
+  GROUP_DISCOUNT_NOTE,
   PRICE_VALIDITY_NOTE,
   paymentAmount,
   paymentSchedule,
@@ -41,7 +42,7 @@ export function CoursePlans({ detailed = false }: { detailed?: boolean }) {
             >
               {featured && (
                 <p className="mb-3 inline-block rounded-full bg-gold/15 px-3 py-1 text-xs font-medium text-gold">
-                  20 % menos que la mentoría grupal
+                  Tu horario · sesiones individuales
                 </p>
               )}
               <div className="flex items-start gap-3">
@@ -112,6 +113,10 @@ export function CoursePlans({ detailed = false }: { detailed?: boolean }) {
           );
         })}
       </div>
+      <p className="mt-4 rounded-md border border-gold/40 bg-background/40 p-4 text-sm leading-relaxed">
+        <strong className="font-medium text-gold">{GROUP_DISCOUNT_NOTE.split("?")[0]}?</strong>
+        {GROUP_DISCOUNT_NOTE.slice(GROUP_DISCOUNT_NOTE.indexOf("?") + 1)}
+      </p>
     </div>
   );
 }

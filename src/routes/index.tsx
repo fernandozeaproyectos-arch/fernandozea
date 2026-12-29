@@ -425,8 +425,8 @@ function Home() {
                   Fórmula, con experiencia en conducción, entrevistas y comunicación empresarial.
                 </li>
                 <li>
-                  <strong>Fundador de Academia de Oratoria Fernando Zea</strong>, donde desarrolla su propio
-                  método de formación en oratoria, comunicación y expresión en público.
+                  <strong>Fundador de Academia de Oratoria Fernando Zea</strong>, donde desarrolla
+                  su propio método de formación en oratoria, comunicación y expresión en público.
                 </li>
               </ul>
               <p className="mt-4 text-muted-foreground leading-relaxed">
@@ -543,11 +543,15 @@ function Home() {
               <dl className="mt-6 grid max-w-2xl gap-4 sm:grid-cols-2">
                 <div className="border-t border-border pt-3">
                   <dt className="font-medium">Personalizada</dt>
-                  <dd className="text-sm text-muted-foreground">Sesiones individuales.</dd>
+                  <dd className="text-sm text-muted-foreground">
+                    Sesiones individuales, en el horario que acuerdes.
+                  </dd>
                 </div>
                 <div className="border-t border-border pt-3">
-                  <dt className="font-medium">Semipersonalizada</dt>
-                  <dd className="text-sm text-muted-foreground">Grupos de 4 a 10 participantes.</dd>
+                  <dt className="font-medium">En pareja o en grupo</dt>
+                  <dd className="text-sm text-muted-foreground">
+                    Si vienen juntas de 2 a 6 personas, hasta 50 % menos por persona.
+                  </dd>
                 </div>
               </dl>
               <Link

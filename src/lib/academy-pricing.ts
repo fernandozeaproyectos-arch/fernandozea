@@ -6,7 +6,9 @@
  *  - Zoom (autodidacta y mentoría): 2 pagos, antes de la clase 1 y antes de la clase 6.
  *  - Presencial: 3 pagos, antes de las clases 1, 4 y 8.
  *  - Presencial solo en Guadalajara, Jalisco, México.
- *  - Autodidacta: 20 % menos que el Zoom semipersonalizado ($6,050 → $4,840 MXN).
+ *  - Cursos personalizados: no hay grupos abiertos. Quien forma su propio grupo cerrado obtiene
+ *    descuento por persona sobre el personalizado: 2 personas 30 %, de 3 a 6 personas 50 %.
+ *  - Autodidacta: $4,840 MXN, con tres sesiones individuales en vivo (clases 1, 6 y 12).
  *  - Vigencia: PRICES_VALID_UNTIL. Al cambiar precios, actualizar también esa fecha.
  *  - Dólares: tarifas propias, redondeadas hacia arriba a dólares enteros porque cubren la
  *    comisión que se cobra a la Academia al recibir pagos en dólares (PayPal o ARQ).
@@ -43,23 +45,23 @@ export const COURSE_MODALITIES: CourseModality[] = [
     id: "autodidacta",
     title: "Autodidacta con clases en vivo",
     summary:
-      "Avanzas a tu ritmo en el campus y en las clases 1, 6 y 12 te conectas en vivo por Zoom para presentar tu discurso y recibir evaluación y guía.",
+      "Avanzas a tu ritmo en el campus y en las clases 1, 6 y 12 tienes una sesión individual en vivo por Zoom con tu maestro para presentar tu discurso y recibir evaluación y guía.",
     minutes: 60,
-    liveClasses: "3 clases en vivo (1, 6 y 12)",
+    liveClasses: "3 sesiones individuales en vivo (1, 6 y 12)",
     plans: [
       {
         id: "autodidacta",
         title: "Autodidacta",
-        participants: "Campus + clases 1, 6 y 12 en vivo",
+        participants: "Campus + sesiones individuales en las clases 1, 6 y 12",
         payments: payments(ZOOM_CLASSES, [2420, 2420], [158, 158]),
       },
     ],
   },
   {
     id: "zoom",
-    title: "Mentoría en vivo — Zoom",
+    title: "Mentoría personalizada — Zoom",
     summary:
-      "Las 12 clases en vivo por Zoom, con práctica guiada y retroalimentación en cada sesión.",
+      "Las 12 clases en vivo por Zoom, personalizadas: práctica guiada y retroalimentación en cada sesión.",
     minutes: 60,
     liveClasses: "12 clases en vivo",
     plans: [
@@ -70,18 +72,24 @@ export const COURSE_MODALITIES: CourseModality[] = [
         payments: payments(ZOOM_CLASSES, [8200, 8200], [506, 506]),
       },
       {
-        id: "group",
-        title: "Semipersonalizado",
-        participants: "4 a 10 participantes",
-        payments: payments(ZOOM_CLASSES, [3025, 3025], [197, 197]),
+        id: "pair",
+        title: "En pareja",
+        participants: "2 personas · precio por persona, 30 % menos",
+        payments: payments(ZOOM_CLASSES, [5740, 5740], [355, 355]),
+      },
+      {
+        id: "closed-group",
+        title: "Tu propio grupo",
+        participants: "3 a 6 personas · precio por persona, 50 % menos",
+        payments: payments(ZOOM_CLASSES, [4100, 4100], [253, 253]),
       },
     ],
   },
   {
     id: "presencial",
-    title: "Mentoría en vivo — Presencial (Guadalajara)",
+    title: "Mentoría personalizada — Presencial (Guadalajara)",
     summary:
-      "Las 12 clases en vivo y en persona en Guadalajara, Jalisco, México, con práctica guiada y retroalimentación.",
+      "Las 12 clases en vivo y en persona en Guadalajara, Jalisco, México, personalizadas: práctica guiada y retroalimentación.",
     minutes: 75,
     liveClasses: "12 clases en vivo",
     plans: [
@@ -92,10 +100,16 @@ export const COURSE_MODALITIES: CourseModality[] = [
         payments: payments(IN_PERSON_CLASSES, [7990, 7990, 7990], [503, 503, 503]),
       },
       {
-        id: "group",
-        title: "Semipersonalizado",
-        participants: "4 a 10 participantes",
-        payments: payments(IN_PERSON_CLASSES, [2750, 2750, 2750], [180, 180, 180]),
+        id: "pair",
+        title: "En pareja",
+        participants: "2 personas · precio por persona, 30 % menos",
+        payments: payments(IN_PERSON_CLASSES, [5600, 5590, 5590], [353, 353, 353]),
+      },
+      {
+        id: "closed-group",
+        title: "Tu propio grupo",
+        participants: "3 a 6 personas · precio por persona, 50 % menos",
+        payments: payments(IN_PERSON_CLASSES, [3995, 3995, 3995], [252, 252, 252]),
       },
     ],
   },
@@ -109,10 +123,18 @@ export function planTotal(plan: CoursePlan, currency: "mxn" | "usd") {
 
 export const AUTODIDACTA_PLAN = COURSE_MODALITIES[0].plans[0];
 export const AUTODIDACTA_MXN = planTotal(AUTODIDACTA_PLAN, "mxn");
-export const ZOOM_GROUP_PLAN = COURSE_MODALITIES[1].plans[1];
-export const ZOOM_GROUP_COURSE_MXN = planTotal(ZOOM_GROUP_PLAN, "mxn");
 export const AUTODIDACTA_USD = planTotal(AUTODIDACTA_PLAN, "usd");
-export const ZOOM_GROUP_COURSE_USD = planTotal(ZOOM_GROUP_PLAN, "usd");
+/** Mentoría personalizada 1 a 1 por Zoom: la referencia "desde" de la mentoría. */
+export const ZOOM_PERSONAL_PLAN = COURSE_MODALITIES[1].plans[0];
+export const ZOOM_PERSONAL_MXN = planTotal(ZOOM_PERSONAL_PLAN, "mxn");
+export const ZOOM_PERSONAL_USD = planTotal(ZOOM_PERSONAL_PLAN, "usd");
+/** Descuentos por persona al formar un grupo cerrado (sobre el personalizado). */
+export const GROUP_DISCOUNTS = [
+  { people: "2 personas", percent: 30 },
+  { people: "3 a 6 personas", percent: 50 },
+] as const;
+export const GROUP_DISCOUNT_NOTE =
+  "¿Vienen en grupo? Si se inscriben juntas 2 personas, cada una paga 30 % menos; de 3 a 6 personas, 50 % menos. Toman las clases juntas, en el horario que acuerden.";
 
 /**
  * Entrenamiento Continuo · Club de Oratoria (mensualidad, 4 clases, abierto al público).
@@ -125,23 +147,22 @@ export const CONTINUOUS_MODALITIES = [
     title: "Online en vivo — Zoom",
     type: "online",
     minutes: 60,
-    mxn: { personalized: 6090, group: 2190 },
-    usd: { personalized: 376, group: 143 },
+    mxn: { personalized: 6090 },
+    usd: { personalized: 376 },
   },
   {
     title: "Presencial · Guadalajara",
     type: "inPerson",
     minutes: 75,
-    mxn: { personalized: 8790, group: 3090 },
-    usd: { personalized: 554, group: 203 },
+    mxn: { personalized: 8790 },
+    usd: { personalized: 554 },
   },
 ] as const;
 
 export const FORMATS = [
   { id: "personalized", title: "Personalizado", participants: "1 a 1" },
-  { id: "group", title: "Semipersonalizado", participants: "4 a 10 participantes" },
 ] as const;
-export const CONTINUOUS_FORMATS = [...FORMATS].reverse();
+export const CONTINUOUS_FORMATS = FORMATS;
 
 const mxnFormat = new Intl.NumberFormat("en-US", { maximumFractionDigits: 0 });
 const usdFormat = new Intl.NumberFormat("en-US", {

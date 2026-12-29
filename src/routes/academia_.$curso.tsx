@@ -20,8 +20,8 @@ import {
   CONTINUOUS_MODALITIES,
   FORMATS,
   paymentAmount,
-  ZOOM_GROUP_COURSE_MXN,
-  ZOOM_GROUP_COURSE_USD,
+  ZOOM_PERSONAL_MXN,
+  ZOOM_PERSONAL_USD,
   bothCurrencies,
 } from "@/lib/academy-pricing";
 import { CoursePlans, PriceHeader } from "@/components/academy/CoursePlans";
@@ -118,7 +118,10 @@ function AcademyCoursePage() {
   const syllabus = getSyllabus(course.parent?.slug ?? course.slug);
   const continuous = "continuous" in course && course.continuous;
   const price = continuous
-    ? bothCurrencies(CONTINUOUS_MODALITIES[0].mxn.group, CONTINUOUS_MODALITIES[0].usd.group)
+    ? bothCurrencies(
+        CONTINUOUS_MODALITIES[0].mxn.personalized,
+        CONTINUOUS_MODALITIES[0].usd.personalized,
+      )
     : bothCurrencies(AUTODIDACTA_MXN, AUTODIDACTA_USD);
   const [currency] = useCurrency();
 
@@ -173,8 +176,8 @@ function AcademyCoursePage() {
                 {continuous ? `${price} al mes` : `Desde ${price} por el curso completo`}
               </strong>
               {continuous
-                ? "Por persona en Zoom semipersonalizado · 4 clases por mensualidad"
-                : `Autodidacta con tres clases en vivo con tu maestro · Mentoría en vivo desde ${bothCurrencies(ZOOM_GROUP_COURSE_MXN, ZOOM_GROUP_COURSE_USD)} · 12 clases`}
+                ? "Personalizado por Zoom · 4 sesiones individuales por mensualidad"
+                : `Curso personalizado · Autodidacta con tres sesiones individuales en vivo · Mentoría personalizada de 12 clases ${bothCurrencies(ZOOM_PERSONAL_MXN, ZOOM_PERSONAL_USD)} · En grupo, hasta 50 % menos por persona`}
             </p>
             {course.parent && (
               <p className="mt-5 max-w-2xl rounded-md border border-gold/40 p-4 text-sm leading-relaxed">
@@ -366,8 +369,8 @@ function AcademyCoursePage() {
           </h2>
           <p className="mt-4 max-w-3xl leading-relaxed text-muted-foreground">
             {continuous
-              ? "Cuatro clases en vivo al mes, una por semana. Abierto a cualquier persona, hayas tomado o no un curso de la academia. Pagas mes a mes, al inicio de cada ciclo, y cancelas cuando quieras: sin contratos ni permanencia mínima. Si quieres aprender el método completo, un curso de 12 clases tiene mejor precio por clase."
-              : "Doce clases en el curso elegido. En la modalidad autodidacta avanzas a tu ritmo y te conectas en vivo en las clases 1, 6 y 12; en la mentoría las 12 clases son en vivo. Por Zoom pagas en 2 partes, antes de las clases 1 y 6; en presencial, en 3 parcialidades sin recargos."}
+              ? "Cuatro sesiones individuales en vivo al mes, una por semana. Abierto a cualquier persona, hayas tomado o no un curso de la academia. Pagas mes a mes, al inicio de cada ciclo, y cancelas cuando quieras: sin contratos ni permanencia mínima. Si quieres aprender el método completo, un curso de 12 clases tiene mejor precio por clase."
+              : "Doce clases en el curso elegido. Todos los cursos son personalizados. En la modalidad autodidacta avanzas a tu ritmo y tienes sesiones individuales en vivo en las clases 1, 6 y 12; en la mentoría las 12 clases son en vivo, contigo. Por Zoom pagas en 2 partes, antes de las clases 1 y 6; en presencial, en 3 parcialidades sin recargos."}
           </p>
           {continuous ? (
             <>
@@ -421,7 +424,7 @@ function AcademyCoursePage() {
           <p className="mt-5 text-sm text-muted-foreground">
             Tarifas por persona {continuous ? "por mensualidad" : "por el curso completo"}.
             {continuous
-              ? " La Academia confirma tu primera clase individual o tu lugar en un grupo activo por WhatsApp."
+              ? " La Academia confirma tu primera sesión por WhatsApp."
               : " Si vives fuera de México pagas en dólares, con la comisión internacional ya incluida. Consulta cada pago y las condiciones de facturación en la página de la Academia."}
           </p>
           {!continuous && (
@@ -436,7 +439,7 @@ function AcademyCoursePage() {
           >
             <WhatsAppButton
               motion
-              message={`Hola, me interesa ${course.parent ? `${course.parent.label} (enfoque ${course.label})` : course.title}.\n\nModalidad (${continuous ? "Zoom o presencial en Guadalajara" : "autodidacta, Zoom o presencial en Guadalajara"}): \nFormato (personalizado o semipersonalizado): `}
+              message={`Hola, me interesa ${course.parent ? `${course.parent.label} (enfoque ${course.label})` : course.title}.\n\nModalidad (${continuous ? "Zoom o presencial en Guadalajara" : "autodidacta, Zoom o presencial en Guadalajara"}): ${continuous ? "" : "\nFormato (personalizado 1 a 1, en pareja o en grupo de 3 a 6): "}`}
             >
               Solicitar inscripción por WhatsApp
             </WhatsAppButton>

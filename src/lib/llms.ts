@@ -65,7 +65,7 @@ export function llmsTxt() {
 
   const continuousText = CONTINUOUS_MODALITIES.map(
     (mode) =>
-      `- ${mode.title} (${mode.minutes} min por clase): semipersonalizado ${paymentAmount(mode.mxn.group, "mxn")} MXN o ${paymentAmount(mode.usd.group, "usd")} al mes; personalizado ${paymentAmount(mode.mxn.personalized, "mxn")} MXN o ${paymentAmount(mode.usd.personalized, "usd")} al mes.`,
+      `- ${mode.title} (${mode.minutes} min por clase): personalizado ${paymentAmount(mode.mxn.personalized, "mxn")} MXN o ${paymentAmount(mode.usd.personalized, "usd")} al mes.`,
   ).join("\n");
 
   return `# ${academyName}
@@ -89,7 +89,7 @@ ${courseText}
 
 ## Modalidades e inversión (mismo precio para cualquier curso)
 ${modalityText}
-La modalidad autodidacta cuesta 20 % menos que la mentoría grupal por Zoom y, a diferencia de los cursos solo grabados, incluye tres clases en vivo con el maestro (1, 6 y 12). Precios vigentes hasta el 28 de febrero de 2027. Precios sin IVA; se emite factura en México y se aceptan dólares por PayPal o ARQ.
+Todos los cursos son personalizados. La modalidad autodidacta, a diferencia de los cursos solo grabados, incluye tres sesiones individuales en vivo con el maestro (clases 1, 6 y 12). Si se inscriben juntas 2 personas, cada una paga 30 % menos que el personalizado; de 3 a 6 personas, 50 % menos. Precios vigentes hasta el 28 de febrero de 2027. Precios sin IVA; se emite factura en México y se aceptan dólares por PayPal o ARQ.
 
 ## Qué incluye cada curso
 ${INCLUDED.map((item) => `- ${item.title}${item.soon ? " (próximamente)" : ""}: ${item.detail}`).join("\n")}

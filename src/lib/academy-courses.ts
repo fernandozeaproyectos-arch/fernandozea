@@ -591,9 +591,9 @@ export const academyCourses = [
     label: "Entrenamiento Continuo · Club de Oratoria",
     title: "Club de Oratoria · Entrenamiento Continuo del Método Fernando Zea",
     description:
-      "Club de Oratoria del Método Fernando Zea, abierto a cualquier persona: cuatro clases en vivo al mes para hablar frente a un grupo real con improvisación, discursos preparados, evaluación con rúbrica y un torneo semestral. Pagas mes a mes y cancelas cuando quieras. Zoom o presencial en Guadalajara, individual o en grupo.",
+      "Club de Oratoria del Método Fernando Zea, abierto a cualquier persona: cuatro sesiones individuales en vivo al mes con tu maestro: improvisación, discursos preparados y evaluación con rúbrica. Pagas mes a mes y cancelas cuando quieras. Por Zoom o presencial en Guadalajara.",
     audience:
-      "Cualquier persona que quiera practicar oratoria de forma constante frente a un grupo real: personas egresadas de la academia, profesionales que ya hablan en público y quieren pulir su estilo, o quien prefiere empezar con un mes de práctica.",
+      "Cualquier persona que quiera practicar oratoria de forma constante, con retroalimentación personal cada semana: personas egresadas de la academia, profesionales que ya hablan en público y quieren pulir su estilo, o quien prefiere empezar con un mes de práctica.",
     goal: "Cada mes eliges un reto, lo practicas en el club y lo comparas con tu punto de partida en la sesión de evaluación.",
     continuous: true,
     topics: [
@@ -608,14 +608,14 @@ export const academyCourses = [
           "Hablas con un tema al azar, presentas discursos de 3 a 5 minutos y recibes evaluación con rúbrica.",
       },
       {
-        title: "Roles del club",
+        title: "Plan a tu medida",
         detail:
-          "Rotas como maestro de ceremonias, cronometrista, contador de muletillas y evaluador: escuchar también entrena.",
+          "Cada mes ajustamos el reto a lo que tienes enfrente: una presentación, una entrevista, un evento o un certamen.",
       },
       {
-        title: "Evaluación y torneo",
+        title: "Evaluación mensual",
         detail:
-          "Comparas tu avance cada mes y puedes competir en el Torneo de Oratoria del Club al cierre del semestre.",
+          "En la última sesión del mes comparas tu avance con tu punto de partida y defines el siguiente reto.",
       },
     ],
   },
@@ -697,7 +697,7 @@ function courseOffers(url: string) {
 
 function continuousOffers(url: string) {
   const plans = CONTINUOUS_MODALITIES.flatMap((mode) =>
-    (["group", "personalized"] as const).map((format) => mode.mxn[format]),
+    (["personalized"] as const).map((format) => mode.mxn[format]),
   );
   return {
     offers: {

@@ -3,8 +3,8 @@ import { TRAJECTORY } from "./site-metrics";
 import {
   AUTODIDACTA_MXN,
   AUTODIDACTA_USD,
-  ZOOM_GROUP_COURSE_MXN,
-  ZOOM_GROUP_COURSE_USD,
+  ZOOM_PERSONAL_MXN,
+  ZOOM_PERSONAL_USD,
   paymentAmount,
 } from "./academy-pricing";
 
@@ -134,12 +134,22 @@ export const ACADEMY_FAQ = [
   },
   {
     question: "¿Qué diferencia hay entre la modalidad autodidacta y la mentoría en vivo?",
-    answer: `En la modalidad autodidacta (${paymentAmount(AUTODIDACTA_MXN, "mxn")} MXN) avanzas a tu ritmo en el campus y te conectas en vivo en las clases 1, 6 y 12. En la mentoría en vivo (desde ${paymentAmount(ZOOM_GROUP_COURSE_MXN, "mxn")} MXN) las 12 clases son en vivo con práctica y retroalimentación en cada sesión.`,
+    answer: `En la modalidad autodidacta (${paymentAmount(AUTODIDACTA_MXN, "mxn")} MXN) avanzas a tu ritmo en el campus y tienes tres sesiones individuales en vivo con tu maestro, en las clases 1, 6 y 12. En la mentoría personalizada (${paymentAmount(ZOOM_PERSONAL_MXN, "mxn")} MXN por Zoom) las 12 clases son en vivo, contigo, con práctica y retroalimentación en cada sesión.`,
+  },
+  {
+    question: "¿Los cursos son personalizados?",
+    answer:
+      "Sí. Todos los cursos son personalizados: en la mentoría las 12 clases son contigo, en el horario que acuerdes con tu maestro, y en la modalidad autodidacta tus tres clases en vivo (1, 6 y 12) son sesiones individuales. No esperas a que se llene un grupo: empiezas cuando tú decides.",
+  },
+  {
+    question: "¿Hay descuento si nos inscribimos varias personas?",
+    answer:
+      "Sí. Si se inscriben juntas 2 personas, cada una paga 30 % menos que el personalizado; si son de 3 a 6 personas, cada una paga 50 % menos. Toman las 12 clases juntas, en el horario que acuerden, como su propio grupo. Para empresas o grupos de más de 6 personas preparamos una propuesta a la medida.",
   },
   {
     question: "¿Qué pasa en las clases en vivo de la modalidad autodidacta?",
     answer:
-      "En las clases 1, 6 y 12 te unes a la sesión en vivo del grupo, guiada por Fernando Zea o por un instructor del método. En la clase 1 conoces la metodología; en la 6 y en la 12 presentas tu discurso y recibes evaluación y guía sobre tu avance.",
+      "En las clases 1, 6 y 12 tienes una sesión individual de 60 minutos por Zoom con Fernando Zea o con un instructor del método. En la clase 1 conoces la metodología y defines tus metas; en la 6 y en la 12 presentas tu discurso y recibes evaluación y guía sobre tu avance.",
   },
   {
     question: "¿Cuánto dura cada clase?",
@@ -158,7 +168,7 @@ export const ACADEMY_FAQ = [
   },
   {
     question: "¿Puedo tomar el curso desde fuera de México?",
-    answer: `Sí. Las modalidades por Zoom se toman desde cualquier país, incluido Estados Unidos, y pagas en dólares estadounidenses mediante PayPal o ARQ: autodidacta con clases en vivo ${paymentAmount(AUTODIDACTA_USD, "usd")} y mentoría en vivo por Zoom desde ${paymentAmount(ZOOM_GROUP_COURSE_USD, "usd")} por el curso completo, en 2 pagos. Los precios en dólares ya incluyen la comisión por el cobro internacional.`,
+    answer: `Sí. Las modalidades por Zoom se toman desde cualquier país, incluido Estados Unidos, y pagas en dólares estadounidenses mediante PayPal o ARQ: autodidacta con sesiones individuales en vivo ${paymentAmount(AUTODIDACTA_USD, "usd")} y mentoría personalizada por Zoom ${paymentAmount(ZOOM_PERSONAL_USD, "usd")} por el curso completo, en 2 pagos; en pareja o en grupo, con 30 % o 50 % menos por persona. Los precios en dólares ya incluyen la comisión por el cobro internacional.`,
   },
   {
     question: "¿Qué es la Videoteca de Oratoria?",
@@ -178,11 +188,11 @@ export const ACADEMY_FAQ = [
   {
     question: "¿Qué hago al terminar un curso?",
     answer:
-      "Puedes seguir practicando en el Club de Oratoria del Entrenamiento Continuo: cuatro clases en vivo por mensualidad con improvisación, discursos preparados, evaluación y un torneo semestral. También puedes tomar otro curso de la academia: Habla con Impacto, Conversaciones que Conectan, El Arte de Convencer, Comunica como Líder y Comunicación que Vende se complementan.",
+      "Puedes seguir practicando en el Club de Oratoria del Entrenamiento Continuo: cuatro sesiones individuales en vivo por mensualidad con improvisación, discursos preparados y evaluación. También puedes tomar otro curso de la academia: Habla con Impacto, Conversaciones que Conectan, El Arte de Convencer, Comunica como Líder y Comunicación que Vende se complementan.",
   },
   {
     question: "¿Puedo entrar al Club de Oratoria sin haber tomado un curso?",
     answer:
-      "Sí. El Club de Oratoria (Entrenamiento Continuo) está abierto a cualquier persona que quiera practicar cada semana frente a un grupo real. Pagas mes a mes y cancelas cuando quieras, sin contratos. Si lo que buscas es aprender el método completo desde la base, te conviene un curso de 12 clases: incluye el campus, los ejercicios y la evaluación, y el precio por clase es menor.",
+      "Sí. El Club de Oratoria (Entrenamiento Continuo) está abierto a cualquier persona que quiera practicar cada semana con su maestro, en sesiones individuales. Pagas mes a mes y cancelas cuando quieras, sin contratos. Si lo que buscas es aprender el método completo desde la base, te conviene un curso de 12 clases: incluye el campus, los ejercicios y la evaluación, y el precio por clase es menor.",
   },
 ];
