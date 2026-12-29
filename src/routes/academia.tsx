@@ -18,7 +18,6 @@ import {
   paymentAmount,
 } from "@/lib/academy-pricing";
 import {
-  ACCESS_POLICY,
   ACADEMY_DESCRIPTION,
   ACADEMY_FAQ,
   ACADEMY_MOTTO,
@@ -32,7 +31,17 @@ import { academyTestimonials, testimonialSchema } from "@/lib/academy-testimonia
 import { personId, siteUrl, structuredData } from "@/lib/public-seo";
 import { continuousTitle } from "@/lib/continuous-program";
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { ArrowRight, Check, ChevronDown, LogIn, Pause, Play } from "lucide-react";
+import {
+  ArrowRight,
+  CalendarClock,
+  Check,
+  ChevronDown,
+  CreditCard,
+  LogIn,
+  Pause,
+  Play,
+  UserRound,
+} from "lucide-react";
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import { PageShell, SectionLabel } from "@/components/site/PageShell";
 import { WhatsAppButton } from "@/components/site/WhatsAppButton";
@@ -844,12 +853,38 @@ function Academia() {
           <SectionLabel>Modalidades e inversión</SectionLabel>
           <Heading id="inversion-titulo">Inversión por curso completo</Heading>
           <p className="mt-4 max-w-3xl leading-relaxed text-muted-foreground">
-            El mismo precio aplica a cualquiera de los cursos. Por Zoom pagas en 2 partes, antes de
-            las clases 1 y 6, y cada bloque de clases se habilita al cubrir su pago. En presencial
-            (solo en Guadalajara, Jalisco, México) puedes pagar en 3 parcialidades sin recargos.
-            Todos los cursos son personalizados: empiezas cuando tú decides, sin esperar a que se
-            llene un grupo. {ACCESS_POLICY}
+            El mismo precio aplica a cualquiera de los seis cursos.
           </p>
+          <ul className="mt-5 grid max-w-5xl gap-3 sm:grid-cols-3">
+            {[
+              {
+                icon: CreditCard,
+                title: "Pagos por etapas",
+                text: "Por Zoom, 2 pagos: antes de las clases 1 y 6. Presencial (solo en Guadalajara), 3 parcialidades sin recargos. Cada bloque de clases se abre al cubrir su pago.",
+              },
+              {
+                icon: UserRound,
+                title: "Cursos personalizados",
+                text: "Empiezas cuando tú decides, en el horario que acuerdes con tu maestro, sin esperar a que se llene un grupo.",
+              },
+              {
+                icon: CalendarClock,
+                title: "6 meses de acceso",
+                text: "3 meses para tus 12 clases, con Coach Interactivo y Simulador, y 3 meses más para repasar. Tu diploma se verifica siempre.",
+              },
+            ].map(({ icon: Icon, title, text }) => (
+              <li
+                key={title}
+                className="flex gap-3 rounded-md border border-border bg-background/40 p-4"
+              >
+                <Icon aria-hidden="true" className="mt-0.5 size-5 shrink-0 text-gold" />
+                <p className="text-sm leading-relaxed text-muted-foreground">
+                  <strong className="block font-medium text-foreground">{title}</strong>
+                  {text}
+                </p>
+              </li>
+            ))}
+          </ul>
           <div className="mt-8">
             <CoursePlans detailed />
           </div>
