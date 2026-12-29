@@ -122,9 +122,13 @@ export async function chooseVoice(id: VoiceId, deps: Deps) {
   return !!response?.ok;
 }
 
-export async function voiceClipId(text: string, option: Pick<VoiceOption, "model" | "voice">) {
+export async function voiceClipId(
+  text: string,
+  option: Pick<VoiceOption, "model" | "voice">,
+  instructions = voiceInstructions,
+) {
   const bytes = new TextEncoder().encode(
-    [option.model, option.voice, styleVersion, voiceInstructions, text].join("\n"),
+    [option.model, option.voice, styleVersion, instructions, text].join("\n"),
   );
   const digest = await crypto.subtle.digest("SHA-256", bytes);
   return [...new Uint8Array(digest)].map((byte) => byte.toString(16).padStart(2, "0")).join("");
@@ -169,9 +173,14 @@ export type VoiceResult =
   | { ok: true; audio: ArrayBuffer; type: string; cached: boolean; voice: VoiceId }
   | { ok: false; status: number; error: string };
 
-async function generate(text: string, option: VoiceOption, deps: Deps): Promise<VoiceResult> {
+async function generate(
+  text: string,
+  option: VoiceOption,
+  deps: Deps,
+  instructions = voiceInstructions,
+): Promise<VoiceResult> {
   const fetcher = deps.fetcher ?? fetch;
-  const id = await voiceClipId(text, option);
+  const id = await voiceClipId(text, option, instructions);
   const path = `/storage/v1/object/academy-private/voice/${id}.audio`;
   if (deps.storageKey) {
     const stored = await deps
@@ -199,11 +208,11 @@ async function generate(text: string, option: VoiceOption, deps: Deps): Promise<
     : [option.model];
   const shapes: Record<string, unknown>[] = google
     ? [
-        { voice: option.voice, instructions: voiceInstructions, response_format: "mp3" },
+        { voice: option.voice, instructions, response_format: "mp3" },
         { voice: option.voice, response_format: "wav" },
         { voice: option.voice.toLowerCase() },
       ]
-    : [{ voice: option.voice, instructions: voiceInstructions, response_format: "mp3" }];
+    : [{ voice: option.voice, instructions, response_format: "mp3" }];
   const variants = models.flatMap((model) => shapes.map((shape) => ({ model, ...shape })));
   let response: Response | null = null;
   for (const variant of variants) {
@@ -257,9 +266,10 @@ export async function narrate(
   text: string,
   deps: Deps,
   option?: VoiceOption,
+  instructions?: string,
 ): Promise<VoiceResult> {
   const chosen = option ?? (await chosenVoice(deps));
-  const result = await generate(text, chosen, deps);
+  const result = await generate(text, chosen, deps, instructions);
   // A retired or failing model should not silence the course: try the backup voice once.
   if (!result.ok && !option && result.error === "voice-unavailable" && chosen.id !== backupVoiceId)
     return generate(text, voiceOption(backupVoiceId), deps);

@@ -185,6 +185,7 @@ export function ContinuousReader({
         <SpacesHub
           onOpen={(next, tab) => openSpace(next, tab)}
           locked={{
+            simulador: "Incluido en los cursos de 12 clases",
             ...(voiceReady(spaceUnits) ? {} : { voz: "No disponible por ahora" }),
             ...(repertoireReady(spaceUnits) ? {} : { repertorio: "No disponible por ahora" }),
           }}

@@ -1,4 +1,5 @@
 import { OratoryLabAdmin } from "@/components/campus/OratoryLabAdmin";
+import { SimulatorAdmin } from "@/components/campus/SimulatorAdmin";
 
 const RhetoricAdmin = lazy(() => import("@/components/retorica/RhetoricAdmin"));
 import {
@@ -123,7 +124,7 @@ async function adminRequest<T>(
 
 function Admin() {
   const [view, setView] = useState<
-    "applicants" | "questions" | "reading" | "evaluation" | "lab" | "rhetoric"
+    "applicants" | "questions" | "reading" | "evaluation" | "simulator" | "lab" | "rhetoric"
   >("applicants");
   return (
     <main data-academy-mobile className="mx-auto max-w-6xl space-y-8 px-5 py-10 sm:px-8">
@@ -190,6 +191,13 @@ function Admin() {
           Evaluación
         </Button>
         <Button
+          variant={view === "simulator" ? "default" : "outline"}
+          aria-pressed={view === "simulator"}
+          onClick={() => setView("simulator")}
+        >
+          Simulador
+        </Button>
+        <Button
           variant={view === "lab" ? "default" : "outline"}
           aria-pressed={view === "lab"}
           onClick={() => setView("lab")}
@@ -212,6 +220,8 @@ function Admin() {
         <Questions />
       ) : view === "reading" ? (
         <ReadingEditor />
+      ) : view === "simulator" ? (
+        <SimulatorAdmin />
       ) : view === "lab" ? (
         <OratoryLabAdmin />
       ) : view === "rhetoric" ? (

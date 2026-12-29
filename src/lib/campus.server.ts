@@ -18,6 +18,7 @@ import {
 import type { PreviewCourseSlug } from "./campus-preview-courses";
 import { practiceAction } from "./campus-practice";
 import { handleCoach } from "./coach.server";
+import { handleSimulator } from "./simulator.server";
 import { draftLabAnalysis, readAnalyses, withAnalyses, writeAnalysis } from "./lab-analysis.server";
 import {
   chooseVoice,
@@ -364,12 +365,21 @@ export async function handleCampus(request: Request, env: unknown): Promise<Resp
   const certificates = endpoint === "/api/campus/certificate";
   const exam = endpoint === "/api/campus/exam";
   const rhetoric = endpoint === "/api/campus/retorica";
+  const simulator = endpoint === "/api/campus/simulador";
   const method = request.method;
   // The administrator assigns each student's course through the course endpoint.
   const courseAssignment =
     endpoint === "/api/campus/course" && url.searchParams.get("view") === "course-assignment";
   const allowed =
-    admin || practice || laboratory || coach || certificates || exam || rhetoric || courseAssignment
+    admin ||
+    practice ||
+    laboratory ||
+    coach ||
+    certificates ||
+    exam ||
+    rhetoric ||
+    simulator ||
+    courseAssignment
       ? ["GET", "POST"]
       : endpoint === "/api/campus/course" || endpoint === "/api/campus/manual"
         ? ["GET"]
@@ -401,6 +411,7 @@ export async function handleCampus(request: Request, env: unknown): Promise<Resp
       certificates ||
       exam ||
       rhetoric ||
+      simulator ||
       courseAssignment) &&
     !session.success
   )
@@ -573,6 +584,16 @@ export async function handleCampus(request: Request, env: unknown): Promise<Resp
       });
     }
     if (coach) return await handleCoach(request, { rpc, reply, programId, bindings });
+    if (simulator)
+      return await handleSimulator(request, url, {
+        rpc,
+        reply,
+        programId,
+        bindings,
+        upstream,
+        publicKey,
+        sessionToken: session.data,
+      });
     if (certificates) return await handleCertificates(request, url, { rpc, reply, programId });
     if (rhetoric) {
       const club = z.string().trim().uuid().safeParse(bindings.ACADEMY_CONTINUOUS_PROGRAM_ID);

@@ -3,6 +3,8 @@ import type { GuidedReference } from "./types";
 import { OratoryLab } from "./OratoryLab";
 
 const RhetoricLab = lazy(() => import("@/components/retorica/RhetoricLab"));
+const SimulatorSpace = lazy(() => import("./SimulatorSpace"));
+import { previewCourseSlugs } from "@/lib/campus-preview-courses";
 import { usePageMotion } from "@/hooks/use-page-motion";
 import { ReadingText } from "./ReadingText";
 import { ParticipantProfile } from "./ParticipantProfile";
@@ -375,7 +377,7 @@ export function CourseReader({
   const firstPayment = preview || !!course.unlockedLessons?.length;
   const paymentLock = "Se abre con tu primer pago";
   const spaceLocks: Partial<Record<SpaceId, string>> = {
-    ...(firstPayment ? {} : { retorica: paymentLock }),
+    ...(firstPayment ? {} : { retorica: paymentLock, simulador: paymentLock }),
     ...(voiceReady(course.units) ? {} : { voz: paymentLock }),
     ...(repertoireReady(course.units) ? {} : { repertorio: paymentLock }),
   };
@@ -1158,6 +1160,23 @@ export function CourseReader({
           }
         >
           <RhetoricLab preview={preview} />
+        </Suspense>
+      )}
+      {space === "simulador" && (
+        <Suspense
+          fallback={
+            <p className="px-6 py-16 text-center text-slate-300">
+              Abriendo el Simulador de Conversaciones…
+            </p>
+          }
+        >
+          <SimulatorSpace
+            course={
+              previewCourseSlugs.find((slug) => slug === course.courseSlug) ?? "certamen-de-belleza"
+            }
+            preview={preview}
+            onDraftChange={setPracticeInProgress}
+          />
         </Suspense>
       )}
       {studentManual && !inSpace && (

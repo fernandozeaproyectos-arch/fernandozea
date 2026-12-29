@@ -15,6 +15,7 @@ import {
   Sparkles,
   Trash2,
   Type,
+  UsersRound,
 } from "lucide-react";
 import { AnnexWorkspace } from "./AnnexTools";
 import { annexToolKind } from "./annex-tools";
@@ -40,7 +41,7 @@ const tabClass = (on: boolean) =>
       : "border-slate-600 bg-slate-900/80 text-slate-200 hover:border-amber-200 hover:text-white"
   }`;
 
-function SpaceHeader({
+export function SpaceHeader({
   eyebrow,
   title,
   children,
@@ -97,6 +98,13 @@ const cards: {
     tagline: "Convierte tus ideas en mensajes que conectan.",
     points: ["56 recursos en 6 etapas", "10 dinámicas y tu reto de hoy"],
     icon: Sparkles,
+  },
+  {
+    id: "simulador",
+    title: "Simulador de Conversaciones",
+    tagline: "Practica con alguien que te escucha y te responde.",
+    points: ["2 situaciones reales de tu curso", "Voz natural y reporte al final"],
+    icon: UsersRound,
   },
   {
     id: "voz",

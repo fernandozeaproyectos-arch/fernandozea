@@ -1,8 +1,8 @@
 import { annexToolKind, savedEntries } from "./annex-tools";
 import type { CourseUnit } from "./types";
 
-/** The four training spaces sit above every course: they belong to the student, not to one class. */
-export type SpaceId = "videoteca" | "retorica" | "voz" | "repertorio";
+/** The training spaces sit above every course: they belong to the student, not to one class. */
+export type SpaceId = "videoteca" | "retorica" | "simulador" | "voz" | "repertorio";
 export type VoiceTab = "voz" | "diccion" | "teleprompter";
 export type RepertoireTab = "datos" | "frases" | "historias" | "retorica";
 

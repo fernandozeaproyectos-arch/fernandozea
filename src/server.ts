@@ -65,6 +65,7 @@ export default {
           "/api/campus/certificate",
           "/api/campus/exam",
           "/api/campus/retorica",
+          "/api/campus/simulador",
           "/api/campus/voice",
         ].includes(pathname)
       ) {

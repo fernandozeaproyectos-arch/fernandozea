@@ -176,3 +176,38 @@ export async function prepareExamAudio(
     throw new CoachAudioError("No se detectó suficiente voz. Revisa que el micrófono esté activo.");
   return { ...summary, wavBase64: toBase64(encodeWav(samples, sampleRate)) };
 }
+
+/** One answer of the Simulador de Conversaciones: from one second to two minutes, 16 kHz mono. */
+export async function prepareTurnAudio(take: Blob, maxSeconds: number): Promise<PreparedAudio> {
+  if (typeof OfflineAudioContext === "undefined")
+    throw new CoachAudioError(
+      "Tu navegador no permite enviar audio. Prueba con Chrome, Edge o Safari actualizados.",
+    );
+  let decoded: AudioBuffer;
+  try {
+    decoded = await new OfflineAudioContext(1, 1, coachSampleRate).decodeAudioData(
+      await take.arrayBuffer(),
+    );
+  } catch {
+    throw new CoachAudioError(
+      "No se pudo leer tu respuesta. Graba de nuevo con el micrófono activo.",
+    );
+  }
+  if (decoded.duration < 1) throw new CoachAudioError("Tu respuesta fue demasiado corta.");
+  if (decoded.duration > maxSeconds + 5)
+    throw new CoachAudioError("Cada respuesta puede durar hasta dos minutos.");
+  const offline = new OfflineAudioContext(
+    1,
+    Math.ceil(decoded.duration * coachSampleRate),
+    coachSampleRate,
+  );
+  const source = offline.createBufferSource();
+  source.buffer = decoded;
+  source.connect(offline.destination);
+  source.start();
+  const samples = (await offline.startRendering()).getChannelData(0);
+  const summary = summarizePauses(samples, coachSampleRate);
+  if (summary.speakingSeconds < 0.8)
+    throw new CoachAudioError("No se escuchó tu voz. Revisa que el micrófono esté activo.");
+  return { ...summary, wavBase64: toBase64(encodeWav(samples, coachSampleRate)) };
+}
