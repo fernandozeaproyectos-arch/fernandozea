@@ -29,6 +29,7 @@ import {
 } from "./campus-voice.server";
 import { handleCertificates } from "./certificates.server";
 import { handleFinalExam } from "./final-exam.server";
+import { handleRhetoric } from "./rhetoric.server";
 import { canReadManual } from "./manual-access";
 import { courseSlides } from "../components/campus/course-fields";
 import { instructorGuide } from "./instructor-guides.server";
@@ -361,12 +362,13 @@ export async function handleCampus(request: Request, env: unknown): Promise<Resp
   const coach = endpoint === "/api/campus/coach";
   const certificates = endpoint === "/api/campus/certificate";
   const exam = endpoint === "/api/campus/exam";
+  const rhetoric = endpoint === "/api/campus/retorica";
   const method = request.method;
   // The administrator assigns each student's course through the course endpoint.
   const courseAssignment =
     endpoint === "/api/campus/course" && url.searchParams.get("view") === "course-assignment";
   const allowed =
-    admin || practice || laboratory || coach || certificates || exam || courseAssignment
+    admin || practice || laboratory || coach || certificates || exam || rhetoric || courseAssignment
       ? ["GET", "POST"]
       : endpoint === "/api/campus/course" || endpoint === "/api/campus/manual"
         ? ["GET"]
@@ -397,6 +399,7 @@ export async function handleCampus(request: Request, env: unknown): Promise<Resp
       coach ||
       certificates ||
       exam ||
+      rhetoric ||
       courseAssignment) &&
     !session.success
   )
@@ -567,6 +570,7 @@ export async function handleCampus(request: Request, env: unknown): Promise<Resp
     }
     if (coach) return await handleCoach(request, { rpc, reply, programId, bindings });
     if (certificates) return await handleCertificates(request, url, { rpc, reply, programId });
+    if (rhetoric) return await handleRhetoric(request, url, { rpc, reply, programId });
     if (exam)
       return await handleFinalExam(request, url, {
         rpc,
