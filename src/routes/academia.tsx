@@ -186,11 +186,11 @@ export const Route = createFileRoute("/academia")({
             "@id": `${ACADEMY_URL}#trailer`,
             name: TRAILER.title,
             description:
-              "Recorrido de 52 segundos por la plataforma de la Academia: cursos, clases, Laboratorio de Retórica, Estudio de Voz, Mi Repertorio, dinámicas y testimonios de alumnas.",
+              "Recorrido de 58 segundos por la plataforma de la Academia: cursos, clases, Laboratorio de Retórica, Estudio de Voz, Mi Repertorio, dinámicas y testimonios de alumnas.",
             thumbnailUrl: siteUrl + TRAILER.horizontal.poster,
             contentUrl: siteUrl + TRAILER.horizontal.video,
             uploadDate: TRAILER.uploadDate,
-            duration: "PT52S",
+            duration: "PT58S",
             width: 1280,
             height: 720,
             inLanguage: "es",
@@ -203,7 +203,7 @@ export const Route = createFileRoute("/academia")({
   component: Academia,
 });
 
-/** Trailer de la Academia (52 s). El texto sirve como transcripción para buscadores e IA. */
+/** Trailer de la Academia (58 s). El texto sirve como transcripción para buscadores e IA. */
 const TRAILER = {
   title: `Trailer de la ${academyName}`,
   uploadDate: "2026-12-29",
@@ -497,7 +497,7 @@ function Academia() {
                 className="inline-flex min-h-11 items-center gap-2 text-sm text-gold hover:underline"
               >
                 <Play aria-hidden="true" className="size-4" />
-                Ver el trailer · 52 s
+                Ver el trailer · 58 s
               </a>
             </div>
             <div className="mt-6 flex flex-col gap-3 rounded-lg border border-gold/40 bg-card/70 px-4 py-3 sm:flex-row sm:items-center sm:justify-between">
@@ -536,7 +536,7 @@ function Academia() {
           <SectionLabel>Recorre la Academia</SectionLabel>
           <Heading id="trailer-titulo">Una plataforma completa para entrenar tu voz</Heading>
           <p className="mt-3 max-w-5xl leading-relaxed text-muted-foreground">
-            En 52 segundos: los cursos, las clases, el Laboratorio de Retórica, el Estudio de Voz,
+            En 58 segundos: los cursos, las clases, el Laboratorio de Retórica, el Estudio de Voz,
             Mi Repertorio, las dinámicas y lo que cuentan nuestras alumnas.
           </p>
           <div className="mt-8">
