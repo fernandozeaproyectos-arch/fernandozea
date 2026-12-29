@@ -1,5 +1,4 @@
 import {
-  academyApproaches,
   academyCourseSchema,
   academyCourses,
   academyImage,
@@ -587,9 +586,6 @@ function Academia() {
           </p>
           <div className="mt-6 grid gap-5 lg:grid-cols-2">
             {realCourses.map((course) => {
-              const approaches = academyApproaches.filter(
-                (approach) => approach.course === course.slug,
-              );
               return (
                 <article
                   key={course.slug}
@@ -607,23 +603,6 @@ function Academia() {
                       </li>
                     ))}
                   </ul>
-                  {approaches.length > 0 && (
-                    <p className="mt-4 text-sm text-muted-foreground">
-                      Enfoques:{" "}
-                      {approaches.map((approach, index) => (
-                        <span key={approach.slug}>
-                          <Link
-                            to="/academia/$curso"
-                            params={{ curso: approach.slug }}
-                            className="text-gold underline-offset-4 hover:underline"
-                          >
-                            {approach.label}
-                          </Link>
-                          {index < approaches.length - 1 ? " · " : ""}
-                        </span>
-                      ))}
-                    </p>
-                  )}
                   <div className="mt-auto flex flex-col gap-3 pt-6 sm:flex-row sm:flex-wrap">
                     <Button asChild className="min-h-11">
                       <Link
