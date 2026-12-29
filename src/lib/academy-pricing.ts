@@ -8,7 +8,7 @@
  *  - Presencial solo en Guadalajara, Jalisco, México.
  *  - Cursos personalizados: no hay grupos abiertos. Quien forma su propio grupo cerrado obtiene
  *    descuento por persona sobre el personalizado: 2 personas 30 %, de 3 a 6 personas 50 %.
- *  - Autodidacta: $4,840 MXN, con tres sesiones individuales en vivo (clases 1, 6 y 12).
+ *  - Autodidacta: $6,490 MXN, con tres sesiones individuales en vivo (clases 1, 6 y 12).
  *  - Vigencia: PRICES_VALID_UNTIL. Al cambiar precios, actualizar también esa fecha.
  *  - Dólares: tarifas propias, redondeadas hacia arriba a dólares enteros porque cubren la
  *    comisión que se cobra a la Academia al recibir pagos en dólares (PayPal o ARQ).
@@ -53,7 +53,7 @@ export const COURSE_MODALITIES: CourseModality[] = [
         id: "autodidacta",
         title: "Autodidacta",
         participants: "Campus + sesiones individuales en las clases 1, 6 y 12",
-        payments: payments(ZOOM_CLASSES, [2420, 2420], [158, 158]),
+        payments: payments(ZOOM_CLASSES, [3245, 3245], [212, 212]),
       },
     ],
   },
@@ -175,12 +175,12 @@ export const PRICES_VALID_UNTIL = "2027-02-28";
 /** Texto de vigencia, visible junto a cada tabla de precios. */
 export const PRICE_VALIDITY_NOTE = "Precios vigentes hasta el 28 de febrero de 2027.";
 
-/** $4,840 · US$158.00 (los dólares siempre con dos decimales). */
+/** $6,490 · US$212.00 (los dólares siempre con dos decimales). */
 export function paymentAmount(amount: number, currency: "mxn" | "usd") {
   return currency === "usd" ? `US$${usdFormat.format(amount)}` : `$${mxnFormat.format(amount)}`;
 }
 
-/** "$4,840 MXN · US$316.00": el precio en las dos monedas, para textos breves. */
+/** "$6,490 MXN · US$424.00": el precio en las dos monedas, para textos breves. */
 export function bothCurrencies(mxn: number, usd: number) {
   return `${paymentAmount(mxn, "mxn")} MXN · ${paymentAmount(usd, "usd")}`;
 }
