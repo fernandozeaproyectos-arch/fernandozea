@@ -47,6 +47,7 @@ import {
   Check,
   ChevronDown,
   CreditCard,
+  Laptop,
   LogIn,
   Pause,
   Play,
@@ -553,60 +554,12 @@ function Academia() {
             El mismo método, con una práctica pensada para tu objetivo. Los seis cursos tienen 12
             clases, las mismas modalidades y el mismo precio.
           </p>
-          {/* Precio común a todos los cursos: se muestra una vez, no en cada tarjeta. */}
-          <CurrencySwitch className="mt-6" />
-          <div className="mt-4 grid gap-4 md:grid-cols-2">
-            {PLAN_SUMMARIES.map((plan) => (
-              <article
-                key={plan.title}
-                className={`flex flex-col rounded-md border bg-card p-5 sm:p-6 ${
-                  plan.featured ? "border-gold/60" : "border-border"
-                }`}
-              >
-                <p className="text-xs font-medium uppercase tracking-wide text-gold">
-                  {plan.title}
-                </p>
-                <p className="mt-1 text-sm text-muted-foreground">{plan.fit}</p>
-                <p className="mt-3 font-display leading-tight text-gold">
-                  <span className="text-3xl tabular-nums">
-                    {paymentAmount(plan.price[currency], currency)}
-                  </span>{" "}
-                  <span className="text-sm">
-                    {currency === "mxn" ? "MXN + IVA · " : "· "}curso completo de 12 clases
-                  </span>
-                </p>
-                <p className="mt-1 font-medium text-foreground">
-                  {currency === "mxn"
-                    ? paymentAmount(plan.price.usd, "usd")
-                    : `${paymentAmount(plan.price.mxn, "mxn")} MXN + IVA`}
-                </p>
-                <p className="mt-1 text-sm text-muted-foreground">
-                  2 pagos de {dual(plan.payment.mxn, plan.payment.usd, currency)}, antes de las
-                  clases 1 y 6
-                </p>
-                <ul className="mt-4 space-y-2 border-t border-border pt-4 text-sm">
-                  {plan.includes.map((item) => (
-                    <li key={item} className="flex gap-2 leading-relaxed">
-                      <Check aria-hidden="true" className="mt-1 size-4 shrink-0 text-gold" />
-                      {item}
-                    </li>
-                  ))}
-                </ul>
-                {plan.note && (
-                  <p className="mt-4 rounded-md bg-background/50 p-3 text-sm leading-relaxed text-muted-foreground">
-                    {plan.note(currency)}
-                  </p>
-                )}
-              </article>
-            ))}
-          </div>
-          <a
-            href="#modalidades"
-            className="mt-2 inline-flex min-h-11 items-center gap-2 text-sm text-gold hover:underline"
-          >
-            Comparar modalidades en detalle
-            <ArrowRight aria-hidden="true" className="size-4 rotate-90" />
-          </a>
+          <p className="mt-8 flex items-center gap-3 text-sm font-medium">
+            <span className="grid size-7 place-items-center rounded-full border border-gold/60 text-gold">
+              1
+            </span>
+            Elige tu objetivo: seis cursos, cada uno con su propia práctica
+          </p>
           <div className="mt-6 grid gap-5 lg:grid-cols-2">
             {realCourses.map((course) => {
               const approaches = academyApproaches.filter(
@@ -666,6 +619,94 @@ function Academia() {
                 </article>
               );
             })}
+          </div>
+
+          {/* Precio común a todos los cursos: se muestra una vez, no en cada tarjeta. */}
+          <div className="mt-12 rounded-xl border border-gold/30 bg-gradient-to-b from-gold/[0.08] via-transparent to-transparent p-5 sm:p-8 lg:p-10">
+            <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
+              <div>
+                <p className="flex items-center gap-3 text-sm font-medium">
+                  <span className="grid size-7 place-items-center rounded-full bg-gold text-background">
+                    2
+                  </span>
+                  Elige cómo tomarlo
+                </p>
+                <p className="mt-2 max-w-xl text-sm leading-relaxed text-muted-foreground">
+                  Cualquiera de los seis cursos, en la modalidad que prefieras. Mismo precio para
+                  todos.
+                </p>
+              </div>
+              <CurrencySwitch />
+            </div>
+            <div className="mt-6 grid gap-5 md:grid-cols-2">
+              {PLAN_SUMMARIES.map((plan) => {
+                const Icon = plan.featured ? UserRound : Laptop;
+                return (
+                  <article
+                    key={plan.title}
+                    className={`relative flex flex-col rounded-lg border bg-background p-6 shadow-lg sm:p-7 ${
+                      plan.featured ? "border-gold ring-1 ring-gold/40" : "border-border"
+                    }`}
+                  >
+                    {plan.featured && (
+                      <span className="absolute -top-3 right-6 rounded-full bg-gold px-3 py-1 text-xs font-medium text-background">
+                        Más acompañamiento
+                      </span>
+                    )}
+                    <div className="flex items-center gap-3">
+                      <span className="grid size-11 shrink-0 place-items-center rounded-full bg-gold/15 text-gold">
+                        <Icon aria-hidden="true" className="size-5" />
+                      </span>
+                      <div>
+                        <h3 className="font-display text-xl leading-tight">{plan.title}</h3>
+                        <p className="text-sm text-muted-foreground">{plan.fit}</p>
+                      </div>
+                    </div>
+                    <div className="mt-5 rounded-md bg-card/60 p-4 text-center">
+                      <p className="font-display leading-none text-gold">
+                        <span className="text-4xl tabular-nums">
+                          {paymentAmount(plan.price[currency], currency)}
+                        </span>{" "}
+                        <span className="text-sm">{currency === "mxn" ? "MXN + IVA" : ""}</span>
+                      </p>
+                      <p className="mt-2 text-sm font-medium text-foreground">
+                        {currency === "mxn"
+                          ? paymentAmount(plan.price.usd, "usd")
+                          : `${paymentAmount(plan.price.mxn, "mxn")} MXN + IVA`}{" "}
+                        · curso completo de 12 clases
+                      </p>
+                      <p className="mt-1 text-xs text-muted-foreground">
+                        2 pagos de {dual(plan.payment.mxn, plan.payment.usd, currency)}, antes de
+                        las clases 1 y 6
+                      </p>
+                    </div>
+                    <p className="mt-5 text-xs font-medium uppercase tracking-wide text-muted-foreground">
+                      Incluye
+                    </p>
+                    <ul className="mt-2 space-y-2 text-sm">
+                      {plan.includes.map((item) => (
+                        <li key={item} className="flex gap-2 leading-relaxed">
+                          <Check aria-hidden="true" className="mt-1 size-4 shrink-0 text-gold" />
+                          {item}
+                        </li>
+                      ))}
+                    </ul>
+                    {plan.note && (
+                      <p className="mt-auto border-t border-border pt-4 text-sm leading-relaxed text-muted-foreground [&:not(:first-child)]:mt-5">
+                        {plan.note(currency)}
+                      </p>
+                    )}
+                  </article>
+                );
+              })}
+            </div>
+            <a
+              href="#modalidades"
+              className="mt-4 inline-flex min-h-11 items-center gap-2 text-sm text-gold hover:underline"
+            >
+              Comparar modalidades en detalle
+              <ArrowRight aria-hidden="true" className="size-4 rotate-90" />
+            </a>
           </div>
 
           <div id="modalidades" className="mt-14 scroll-mt-28">
