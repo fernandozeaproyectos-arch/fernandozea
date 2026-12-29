@@ -18,6 +18,7 @@ import {
   type OwnCertificate,
   type StudentExtras,
 } from "@/lib/certificate-client";
+import { meetsDiploma } from "@/lib/final-exam";
 
 function localDate(value: Date) {
   return value.toLocaleDateString("en-CA", { timeZone: "America/Mexico_City" });
@@ -151,8 +152,14 @@ export function StudentRecord({ student, name }: { student: string; name: string
     .map((line) => line.trim())
     .filter(Boolean);
   const hoursValue = Number(hours);
+  // The diploma is released by the approved final exam at the diploma's level.
+  const finalExam = extras?.final_exam;
+  const finalLevel =
+    finalExam?.approved_at && finalExam.scores ? meetsDiploma(finalExam.scores) : null;
+  const diplomaReleased = !!finalLevel?.meets;
   const ready =
     confirmed &&
+    (kind !== "diploma" || diplomaReleased) &&
     !!course.trim() &&
     Number.isInteger(hoursValue) &&
     hoursValue >= 1 &&
@@ -351,7 +358,7 @@ export function StudentRecord({ student, name }: { student: string; name: string
                   />
                   <span>
                     {kind === "diploma"
-                      ? `Confirmo que ${name} cumplió los requisitos: 12 clases, quizzes con promedio de 80 % o más, retos y proyecto final entregados y la asistencia de su modalidad.`
+                      ? `Confirmo que ${name} cumplió los requisitos: ficha y autoevaluación inicial, las 12 prácticas orales entregadas, la asistencia de su modalidad y el examen final aprobado.`
                       : `Confirmo que ${name} participó en el curso en las fechas indicadas.`}{" "}
                     Se emitirá con su nombre actual de la ficha y la modalidad{" "}
                     {coachModalities[extras.modality].toLowerCase()}.
@@ -362,6 +369,21 @@ export function StudentRecord({ student, name }: { student: string; name: string
                     Deja como máximo 8 competencias.
                   </p>
                 )}
+                <p
+                  role="status"
+                  className={`rounded-md border p-2 text-sm ${diplomaReleased ? "border-emerald-300 text-emerald-700" : "border-amber-300 text-amber-700"}`}
+                >
+                  Examen final:{" "}
+                  {!finalExam
+                    ? "sin entregar."
+                    : !finalExam.approved_at
+                      ? finalExam.has_draft
+                        ? "entregado; el dictamen está por aprobar en Grabaciones y evaluación."
+                        : "entregado; falta evaluarlo en Grabaciones y evaluación."
+                      : finalLevel?.meets
+                        ? `aprobado con promedio ${finalLevel.average.toFixed(1)}. El diploma está liberado.`
+                        : `aprobado con promedio ${finalLevel?.average.toFixed(1) ?? "—"}; no alcanza el nivel del diploma (3.5 sin criterios debajo de 3). Puede emitirse la constancia.`}
+                </p>
                 <Button type="submit" disabled={busy || !ready}>
                   Emitir {documentTitle[kind].toLowerCase()}
                 </Button>

@@ -3102,8 +3102,8 @@
     }
    ],
    "assignment": {
-    "prompt": "Presenta tres minutos de tu proyecto final: apertura, mensaje central, historia o dato, objeción y cierre.",
-    "duration": "de 2 min 30 s a 3 min.",
+    "prompt": "Examen final: tu proyecto final completo en una sola toma: apertura, mensaje central, historia o dato, objeción y cierre.",
+    "duration": "de 4 min a 8 min.",
     "focus": "la integración de todo el curso y tu avance frente al diagnóstico."
    }
   }

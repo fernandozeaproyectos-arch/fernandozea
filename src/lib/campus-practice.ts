@@ -22,7 +22,8 @@ export const practiceAction = z.discriminatedUnion("action", [
   z.object({
     action: z.literal("submit"),
     attempt: z.string().uuid(),
-    seconds: z.number().int().min(1).max(180),
+    // Class 12 is the final exam (4 to 8 minutes); the database applies each class's limit.
+    seconds: z.number().int().min(1).max(480),
   }),
   z.object({
     action: z.literal("lessons"),

@@ -81,7 +81,7 @@ Al comparar, su calificación en “Conclusión primero” subió de 2 a 5, y su
 
 5. **Usa la lista del día de la presentación (5 min).** Revisa lo que harás 24 horas antes, una hora antes y cinco minutos antes.
 
-6. **Graba tu versión de tres minutos.** Presenta tu proyecto con la estructura final, recortando cada parte para que quepa en tres minutos. La versión completa de cinco minutos con preguntas la presentas en la sesión en vivo. Analiza la grabación con el Coach Interactivo. **Este ejercicio es tu entrega: grábalo y entrégalo en la siguiente diapositiva.**
+6. **Graba tu examen final (de 4 a 8 min).** Presenta tu proyecto completo en una sola toma, con la estructura final y sin cortes. Si te equivocas, sigue: también se evalúa cómo te recuperas. En la sesión en vivo respondes las preguntas sobre tu presentación. **Este ejercicio es tu entrega: grábalo y entrégalo en la siguiente diapositiva.**
 
 7. **Compara y planea (10 min).** Califica tu proyecto final con la rúbrica, compáralo con tu diagnóstico, escribe tres avances con evidencia y diseña tu plan de 90 días.
 
@@ -180,12 +180,12 @@ Esta sesión es **en vivo para las dos modalidades** (autodidacta y mentoría), 
 
 ## Tu entrega
 
-**Consigna:** Proyecto final: tu presentación ejecutiva en versión de tres minutos, con conclusión y petición, contexto breve, tres hallazgos con dato, riesgo y cierre con decisión, responsable y fecha.
+**Consigna:** Examen final: tu presentación ejecutiva completa en una sola toma, con conclusión y petición, contexto breve, tres hallazgos con dato, riesgo y cierre con decisión, responsable y fecha.
 
-**Duración:** de 2 min 30 s a 3 min.
+**Duración:** de 4 min a 8 min.
 
 **En esta clase se observa especialmente:** la integración de todo el curso y la diferencia visible respecto a tu diagnóstico de la clase 1.
 
 **Cómo entregarla:** la diapositiva que sigue al paso 6 del entrenamiento abre la grabadora con esta consigna. Si no la entregaste ahí, presiona **Siguiente** para hacerlo ahora. Ahí verás esta consigna; graba con la cámara del campus o sube tu video y presiona **Entregar grabación**. Puedes ensayar las veces que quieras, pero solo entregas una toma.
 
-**Cómo se revisa:** el Coach Interactivo analiza tu entrega al instante (ritmo, pausas, muletillas, mensaje y estructura). En autodidacta, tu instructor evalúa tu avance en vivo en las clases 1, 6 y 12; en la mentoría en vivo, además revisa cada entrega con la rúbrica del curso y te envía un informe. Entregar la práctica de cada clase es requisito para tu diploma.
+**Cómo se revisa:** es tu examen final. Al entregarlo, el Coach Interactivo prepara un dictamen detallado con los cinco criterios de la rúbrica, los momentos clave con su minuto y la comparación con tu diagnóstico de la clase 1. Tu instructor lo revisa, lo ajusta si hace falta y lo aprueba; lo recibes ya validado en tu práctica oral. El examen final aprobado es requisito para tu diploma. No usa tus análisis mensuales del Coach.

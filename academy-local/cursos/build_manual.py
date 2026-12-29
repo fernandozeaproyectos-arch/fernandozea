@@ -174,7 +174,11 @@ def parse_assignment(path: Path) -> dict:
         return total
 
     low, high = seconds(duration.group(1) + (" segundos" if duration.group(1).isdigit() else "")), seconds(duration.group(2))
-    if not 1 <= low <= high <= 180:
+    if path.stem == "clase-12":
+        # The final exam: one full take of 4 to 8 minutes.
+        if not 240 <= low <= high <= 480:
+            raise ValueError(f"{path}: el examen final debe durar de 4 a 8 minutos")
+    elif not 1 <= low <= high <= 180:
         raise ValueError(f"{path}: la entrega debe durar como máximo 3 minutos")
     return {
         "prompt": plain(prompt.group(1).strip()),

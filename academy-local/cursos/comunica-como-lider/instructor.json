@@ -3057,8 +3057,8 @@
     }
    ],
    "assignment": {
-    "prompt": "Proyecto final: tu presentación ejecutiva en versión de tres minutos, con conclusión y petición, contexto breve, tres hallazgos con dato, riesgo y cierre con decisión, responsable y fecha.",
-    "duration": "de 2 min 30 s a 3 min.",
+    "prompt": "Examen final: tu presentación ejecutiva completa en una sola toma, con conclusión y petición, contexto breve, tres hallazgos con dato, riesgo y cierre con decisión, responsable y fecha.",
+    "duration": "de 4 min a 8 min.",
     "focus": "la integración de todo el curso y la diferencia visible respecto a tu diagnóstico de la clase 1."
    }
   }

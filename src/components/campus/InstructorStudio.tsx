@@ -1,5 +1,5 @@
-import { useEffect, useState, type FormEvent } from "react";
-import { ClipboardCheck, Download, FileText, Play } from "lucide-react";
+import { useEffect, useRef, useState, type FormEvent } from "react";
+import { ClipboardCheck, Download, FileText, Play, ShieldCheck, Wand2 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Label } from "@/components/ui/label";
 import { Textarea } from "@/components/ui/textarea";
@@ -12,6 +12,9 @@ import {
 } from "@/lib/campus-practice-client";
 import { rubric, type PracticeAttempt } from "@/lib/campus-practice";
 import { supabase } from "@/integrations/supabase/client";
+import type { AdminFinalReview } from "@/lib/final-exam";
+import { approveFinalExam, loadFinalReviews } from "@/lib/final-exam-client";
+import { FinalDictamen } from "./FinalDictamen";
 
 const lessonsThrough = (last: number) => Array.from({ length: last }, (_, index) => index + 1);
 
@@ -210,6 +213,21 @@ export function InstructorStudio() {
     [manual],
   );
   const [revision, setRevision] = useState(0);
+  const [reviews, setReviews] = useState<Map<string, AdminFinalReview>>(new Map());
+  const [reviewsError, setReviewsError] = useState("");
+  useEffect(() => {
+    let active = true;
+    void loadFinalReviews()
+      .then((items) => {
+        if (!active) return;
+        setReviews(new Map(items.map((item) => [item.attempt_id, item])));
+        setReviewsError("");
+      })
+      .catch((reason: Error) => active && setReviewsError(reason.message));
+    return () => {
+      active = false;
+    };
+  }, [revision]);
   useEffect(() => {
     let active = true;
     void practiceRequest<PracticeAttempt[]>(undefined, undefined, true)
@@ -326,10 +344,16 @@ export function InstructorStudio() {
           </div>
         </figure>
       )}
+      {reviewsError && visible?.some(({ lesson }) => lesson === 12) && (
+        <p role="status" className="text-sm text-muted-foreground">
+          Dictámenes del examen final: {reviewsError}
+        </p>
+      )}
       {visible?.map((attempt) => (
         <Submission
-          key={attempt.id}
+          key={`${attempt.id}:${reviews.has(attempt.id)}`}
           attempt={attempt}
+          review={reviews.get(attempt.id)}
           onSaved={() => setRevision((current) => current + 1)}
         />
       ))}
@@ -337,10 +361,27 @@ export function InstructorStudio() {
   );
 }
 
-function Submission({ attempt, onSaved }: { attempt: PracticeAttempt; onSaved: () => void }) {
+function Submission({
+  attempt,
+  review,
+  onSaved,
+}: {
+  attempt: PracticeAttempt;
+  review?: AdminFinalReview;
+  onSaved: () => void;
+}) {
+  const finalExam = attempt.lesson === 12;
+  const draft = review?.draft;
   const [url, setUrl] = useState("");
-  const [scores, setScores] = useState(attempt.scores ?? [0, 0, 0, 0, 0]);
-  const [feedback, setFeedback] = useState(attempt.feedback ?? "");
+  const video = useRef<HTMLVideoElement>(null);
+  // An ungraded final exam starts from the Coach's proposal; the instructor adjusts it and approves.
+  const [scores, setScores] = useState(
+    attempt.scores ??
+      (finalExam && draft ? draft.criteria.map(({ score }) => score) : [0, 0, 0, 0, 0]),
+  );
+  const [feedback, setFeedback] = useState(
+    attempt.feedback ?? (finalExam && draft ? draft.summary : ""),
+  );
   const [message, setMessage] = useState("");
   const [busy, setBusy] = useState(false);
 
@@ -365,8 +406,18 @@ function Submission({ attempt, onSaved }: { attempt: PracticeAttempt; onSaved: (
     setBusy(true);
     setMessage("");
     try {
-      await practiceRequest({ action: "grade", attempt: attempt.id, scores, feedback });
-      setMessage("Evaluación guardada.");
+      if (finalExam) {
+        await approveFinalExam({
+          attempt: attempt.id,
+          scores,
+          feedback,
+          dictamen: draft ?? null,
+        });
+        setMessage("Dictamen aprobado. La persona ya puede verlo en su examen final.");
+      } else {
+        await practiceRequest({ action: "grade", attempt: attempt.id, scores, feedback });
+        setMessage("Evaluación guardada.");
+      }
       onSaved();
     } catch (error) {
       setMessage(error instanceof Error ? error.message : "No se guardó la evaluación.");
@@ -378,12 +429,22 @@ function Submission({ attempt, onSaved }: { attempt: PracticeAttempt; onSaved: (
   return (
     <details className="space-y-4 rounded-xl border border-border bg-card p-4">
       <summary className="cursor-pointer font-medium">
-        {attempt.full_name} · Clase {attempt.lesson} · {attempt.duration_seconds} s ·{" "}
-        {attempt.scores ? "Calificada" : "Por evaluar"}
+        {attempt.full_name} · {finalExam ? "Examen final" : `Clase ${attempt.lesson}`} ·{" "}
+        {attempt.duration_seconds} s ·{" "}
+        {finalExam
+          ? review?.approved_at
+            ? "Dictamen aprobado"
+            : draft
+              ? "Dictamen por aprobar"
+              : "Por evaluar"
+          : attempt.scores
+            ? "Calificada"
+            : "Por evaluar"}
       </summary>
       <p className="text-sm">{attempt.prompt}</p>
       {url && (
         <video
+          ref={video}
           controls
           playsInline
           src={url}
@@ -393,6 +454,52 @@ function Submission({ attempt, onSaved }: { attempt: PracticeAttempt; onSaved: (
       <Button size="sm" variant="outline" disabled={busy} onClick={() => void loadVideo()}>
         <Play /> {url ? "Renovar enlace de video" : "Cargar video"}
       </Button>
+      {finalExam && review?.approved_at && review.published && (
+        <div className="space-y-3">
+          <p className="flex items-center gap-2 text-sm font-semibold text-emerald-700">
+            <ShieldCheck className="size-4" /> Dictamen aprobado y publicado. Puedes ajustarlo y
+            volver a aprobarlo.
+          </p>
+          <FinalDictamen dictamen={review.published} theme="admin" />
+        </div>
+      )}
+      {finalExam && draft && !review?.approved_at && (
+        <div className="space-y-3">
+          <p className="text-sm text-muted-foreground">
+            Borrador preparado por el Coach Interactivo. La persona no lo ve hasta que lo apruebes.
+            Toca un minuto para ir a ese momento del video.
+          </p>
+          <FinalDictamen
+            dictamen={draft}
+            theme="admin"
+            draft
+            onSeek={(time) => {
+              if (!video.current) {
+                void loadVideo();
+                return;
+              }
+              video.current.currentTime = time;
+              void video.current.play();
+            }}
+          />
+          <Button
+            size="sm"
+            variant="outline"
+            onClick={() => {
+              setScores(draft.criteria.map(({ score }) => score));
+              setFeedback(draft.summary);
+            }}
+          >
+            <Wand2 /> Volver a la propuesta del Coach
+          </Button>
+        </div>
+      )}
+      {finalExam && !draft && (
+        <p className="text-sm text-muted-foreground">
+          No hay borrador del Coach para este examen (no se preparó o falló). Califica con la
+          rúbrica y escribe el dictamen; al aprobarlo, la persona lo recibe en su examen final.
+        </p>
+      )}
       <form onSubmit={(event) => void grade(event)} className="space-y-3">
         <fieldset className="grid gap-2 sm:grid-cols-2" disabled={busy}>
           <legend className="mb-2 text-sm font-medium">Rúbrica</legend>
@@ -425,16 +532,24 @@ function Submission({ attempt, onSaved }: { attempt: PracticeAttempt; onSaved: (
           ))}
         </fieldset>
         <label className="block space-y-2 text-sm">
-          <span>Retroalimentación para la persona participante</span>
+          <span>
+            {finalExam
+              ? "Comentario del dictamen para la persona (lo verá como comentario de su instructor)"
+              : "Retroalimentación para la persona participante"}
+          </span>
           <Textarea
+            rows={finalExam ? 7 : undefined}
             value={feedback}
             disabled={busy}
             onChange={(event) => setFeedback(event.currentTarget.value)}
             maxLength={3000}
           />
         </label>
-        <Button type="submit" disabled={busy || scores.some((value) => !value)}>
-          <ClipboardCheck /> Guardar evaluación
+        <Button
+          type="submit"
+          disabled={busy || scores.some((value) => !value) || (finalExam && !feedback.trim())}
+        >
+          <ClipboardCheck /> {finalExam ? "Aprobar y publicar dictamen" : "Guardar evaluación"}
         </Button>
       </form>
       {message && (

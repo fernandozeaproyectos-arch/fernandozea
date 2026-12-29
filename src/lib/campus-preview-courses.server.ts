@@ -197,7 +197,14 @@ function withOwnAnnexes(units: Unit[], own: Source["annexes"], editPrefix?: stri
   return merged.sort((left, right) => left.id.localeCompare(right.id));
 }
 
-/** The class assignment of the enabled program (Certámenes de Belleza), checked on the server. */
-export function liveAssignment(lesson: number): Assignment | undefined {
-  return (certamen as Source).units.find((unit) => unit.sessionNumber === lesson)?.assignment;
+/**
+ * The class assignment of the student's course, checked on the server. Without a prepared course,
+ * the enabled program (Certámenes de Belleza).
+ */
+export function liveAssignment(
+  lesson: number,
+  course?: PreviewCourseSlug | null,
+): Assignment | undefined {
+  const source = (course && sources[course]) || (certamen as Source);
+  return source.units.find((unit) => unit.sessionNumber === lesson)?.assignment;
 }

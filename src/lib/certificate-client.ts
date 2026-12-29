@@ -21,6 +21,13 @@ export type StudentExtras = {
   program_title: string | null;
   enrolled_on: string | null;
   coach_used: number;
+  /** The class 12 final exam; absent until the database has migration 0010. */
+  final_exam?: {
+    submitted_at: string;
+    scores: number[] | null;
+    has_draft: boolean;
+    approved_at: string | null;
+  } | null;
   certificates: {
     folio: string;
     course_title: string;

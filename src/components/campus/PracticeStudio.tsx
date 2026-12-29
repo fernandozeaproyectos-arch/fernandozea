@@ -24,6 +24,8 @@ import {
 import { practiceRequest } from "@/lib/campus-practice-client";
 import { rubric, type DrawnQuestion, type PracticeAttempt } from "@/lib/campus-practice";
 import { supabase } from "@/integrations/supabase/client";
+import { FinalDictamen } from "./FinalDictamen";
+import { FinalExamPanel, prepareDictamen, sampleDictamen } from "./FinalExamPanel";
 import { CoachPanel } from "./CoachPanel";
 import type { PracticeCategory } from "@/lib/campus-course-identity";
 
@@ -33,7 +35,6 @@ const categoryLabels: Record<PracticeCategory, string> = {
 };
 const defaultCategories: PracticeCategory[] = ["certamen", "criterio"];
 const levels = ["Inicial", "Intermedia", "Avanzada"];
-const limit = maxRecordingSeconds;
 const mimeCandidates = ["video/webm;codecs=vp8,opus", "video/webm", "video/mp4"];
 
 type Clip = { blob: Blob; seconds: number; url: string };
@@ -83,6 +84,12 @@ export function PracticeStudio({
   const [freePractice, setFreePractice] = useState(false);
   const lessonLabel = String(lesson).padStart(2, "0");
   const assignmentId = "entrega";
+  // Class 12 is the final exam: one full take of 4 to 8 minutes with a reviewed dictamen.
+  const examMode = lesson === 12 && !!assignment && assignment.maxSeconds > maxRecordingSeconds;
+  const examRecording = examMode && question?.id === assignmentId;
+  const limit = examRecording && assignment ? assignment.maxSeconds : maxRecordingSeconds;
+  const [examRevision, setExamRevision] = useState(0);
+  const [examPreparing, setExamPreparing] = useState(false);
   const [history, setHistory] = useState<PracticeAttempt[]>([]);
   const [take, setTake] = useState(0);
   const [clips, setClips] = useState<Record<number, Clip>>({});
@@ -256,7 +263,7 @@ export function PracticeStudio({
       if (elapsed >= limit && recorder.current?.state === "recording") recorder.current.stop();
     }, 200);
     return () => window.clearInterval(timer);
-  }, [recording]);
+  }, [recording, limit]);
 
   async function reveal() {
     if (preview) {
@@ -475,6 +482,7 @@ export function PracticeStudio({
 
   async function submit() {
     if (preview || !clip || clip.seconds > limit || clip.blob.size > maxRecordingBytes) return;
+    if (examRecording && assignment && clip.seconds < assignment.minSeconds - 15) return;
     setBusy(true);
     setMessage("");
     try {
@@ -522,6 +530,22 @@ export function PracticeStudio({
         ...previous.filter(({ id }) => id !== attempt.id),
       ]);
       onSubmitted?.(lesson);
+      if (examRecording && !attempt.submitted_at) {
+        // The Coach prepares the draft dictamen; the instructor approves it before the student sees it.
+        const delivered = clip.blob;
+        setExamPreparing(true);
+        setExamRevision((value) => value + 1);
+        void prepareDictamen(attempt.id, delivered)
+          .catch((reason: Error) =>
+            setMessage(
+              `Tu examen quedó entregado. ${reason.message} Puedes reintentar el dictamen desde esta pantalla.`,
+            ),
+          )
+          .finally(() => {
+            setExamPreparing(false);
+            setExamRevision((value) => value + 1);
+          });
+      }
       if (guided) {
         // A completed cloud delivery also makes it safe to leave this screen.
         setExported((previous) => ({ ...previous, [take]: true }));
@@ -533,9 +557,11 @@ export function PracticeStudio({
       setMessage(
         attempt.submitted_at
           ? "Ya habías entregado esta actividad. Conserva el nuevo video como toma de práctica."
-          : question?.id === assignmentId
-            ? "Entrega recibida. Quedó registrada para tu diploma; analízala con el Coach Interactivo y llévala a tu próxima clase en vivo."
-            : "Grabación entregada. Tu instructor podrá revisarla desde su panel.",
+          : examRecording
+            ? "Examen final entregado. El Coach Interactivo está preparando tu dictamen para que tu instructor lo revise y lo apruebe."
+            : question?.id === assignmentId
+              ? "Entrega recibida. Quedó registrada para tu diploma; analízala con el Coach Interactivo y llévala a tu próxima clase en vivo."
+              : "Grabación entregada. Tu instructor podrá revisarla desde su panel.",
       );
     } catch (error) {
       setMessage(error instanceof Error ? error.message : "No se pudo entregar el video.");
@@ -547,10 +573,14 @@ export function PracticeStudio({
   const clipLimitMessage =
     clip &&
     (clip.seconds > limit
-      ? "La grabación supera los tres minutos. Puedes guardar la copia y hacer una toma más corta para entregar."
-      : clip.blob.size > maxRecordingBytes
-        ? "El video supera 150 MB. Puedes guardar una copia y volver a grabar en menor resolución o desde el campus."
-        : "");
+      ? examRecording
+        ? "Tu examen supera los ocho minutos. Guarda la copia y haz una toma más breve para entregar."
+        : "La grabación supera los tres minutos. Puedes guardar la copia y hacer una toma más corta para entregar."
+      : examRecording && assignment && clip.seconds < assignment.minSeconds - 15
+        ? "Tu examen dura menos de cuatro minutos. Desarrolla tu exposición completa y vuelve a grabar."
+        : clip.blob.size > maxRecordingBytes
+          ? "El video supera 150 MB. Puedes guardar una copia y volver a grabar en menor resolución o desde el campus."
+          : "");
 
   if (guided) {
     const [minimum, maximum] = guided.goal;
@@ -782,7 +812,7 @@ export function PracticeStudio({
       {!question && assignment && !freePractice ? (
         <div className="space-y-5 motion-safe:animate-in motion-safe:fade-in">
           <p className="text-sm font-semibold uppercase tracking-[0.12em] text-cyan-100">
-            Tu entrega de la clase {lessonLabel}
+            {examMode ? "Tu examen final · Clase 12" : `Tu entrega de la clase ${lessonLabel}`}
           </p>
           <h2
             id="practice-title"
@@ -803,14 +833,41 @@ export function PracticeStudio({
             </div>
           </dl>
 
+          {examMode && (
+            <p className="text-sm text-slate-300">
+              Es tu examen final: una sola toma de principio a fin. Al entregarlo, el audio se envía
+              una sola vez al Coach Interactivo para preparar tu dictamen; no se guardan ni el audio
+              ni la transcripción. Tu instructor revisa el dictamen y lo aprueba antes de que lo
+              recibas. No usa tus análisis mensuales del Coach.
+            </p>
+          )}
+          {examMode && !preview && (
+            <FinalExamPanel
+              revision={examRevision}
+              take={lastDelivered}
+              preparing={examPreparing}
+            />
+          )}
+          {examMode && preview && (
+            <details className="rounded-2xl border border-slate-700 bg-slate-950/40 p-4">
+              <summary className="cursor-pointer text-sm font-semibold text-sky-100">
+                Vista de estudiante: ver un ejemplo del dictamen aprobado
+              </summary>
+              <div className="mt-4">
+                <FinalDictamen dictamen={sampleDictamen} approvedAt={new Date().toISOString()} />
+              </div>
+            </details>
+          )}
           {history.some(
             (item) =>
               item.submitted_at && item.prompt.startsWith(`Entrega de la clase ${lessonLabel}`),
           ) ? (
-            <p className="flex items-center gap-2 rounded-xl border border-emerald-300/50 bg-emerald-300/10 p-3 text-sm text-emerald-100">
-              <CheckCircle2 size={18} /> Ya entregaste la práctica de esta clase. Puedes seguir
-              practicando con preguntas al azar.
-            </p>
+            examMode ? null : (
+              <p className="flex items-center gap-2 rounded-xl border border-emerald-300/50 bg-emerald-300/10 p-3 text-sm text-emerald-100">
+                <CheckCircle2 size={18} /> Ya entregaste la práctica de esta clase. Puedes seguir
+                practicando con preguntas al azar.
+              </p>
+            )
           ) : (
             <Button
               className="h-12 w-full rounded-full bg-cyan-200 px-6 text-base font-semibold text-slate-950 hover:bg-cyan-100 sm:w-auto"
@@ -825,7 +882,8 @@ export function PracticeStudio({
                 setSeconds(0);
               }}
             >
-              <Camera /> Empezar mi entrega <ArrowRight />
+              <Camera /> {examMode ? "Empezar mi examen final" : "Empezar mi entrega"}{" "}
+              <ArrowRight />
             </Button>
           )}
           <p className="max-w-2xl text-sm text-slate-300">
@@ -1082,7 +1140,8 @@ export function PracticeStudio({
             </button>
           )}
           {/* Administrators previewing the course use their own monthly allowance of 20 analyses. */}
-          {clip && !recording && (
+          {/* The final exam gets its own dictamen; the Coach analyzes takes of up to three minutes. */}
+          {clip && !recording && !examRecording && (
             <CoachPanel take={clip.blob} lesson={lesson} prompt={question.prompt} />
           )}
           {preview && (
@@ -1096,7 +1155,9 @@ export function PracticeStudio({
             <p className="text-sm text-slate-300">
               {mobileCamera
                 ? "Permite el acceso a la cámara y al micrófono si el teléfono lo solicita. Al volver, revisa el video y usa Guardar en el teléfono para conservar una copia en Fotos o Galería."
-                : "Tu instructor tendrá acceso a la grabación que entregues. El límite de grabación es de tres minutos."}
+                : examMode
+                  ? "Tu instructor tendrá acceso a la grabación que entregues. Tu examen dura de 4 a 8 minutos."
+                  : "Tu instructor tendrá acceso a la grabación que entregues. El límite de grabación es de tres minutos."}
             </p>
           )}
         </div>

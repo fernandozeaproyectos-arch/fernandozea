@@ -84,8 +84,8 @@ Mientras lo ves, observa:
 1. **Diagnóstico repetido (5 min).** Graba otra vez tu autopresentación y tu diagnóstico con las instrucciones de la clase 1. Todavía no veas el anterior.
 2. **Elige el tema (5 min).** Escribe tu tema y, para cada registro, una frase con el objetivo: “Quiero que mi público sienta / entienda / decida…”.
 3. **Guiones (30 min).** Escribe los tres guiones en tarjetas, no en texto corrido. Usa las listas de cada registro como comprobación.
-4. **Ensayo (20 min).** Ensaya cada registro en voz alta con cronómetro. Cada uno dura entre 2 y 3 minutos.
-5. **Grabación final (15 min).** **Graba los tres registros** en una misma sesión, de pie y con la cámara a la altura de los ojos. **Este ejercicio es tu entrega: grábalo y entrégalo en la siguiente diapositiva.**
+4. **Ensayo (20 min).** Ensaya cada registro en voz alta con cronómetro. Cada uno dura entre 1 min 30 s y 2 min 30 s, para que los tres quepan en tu examen final.
+5. **Graba tu examen final (de 4 a 8 min).** **Graba los tres registros en una sola toma**, uno tras otro, de pie y con la cámara a la altura de los ojos. Si te equivocas, sigue: también se evalúa cómo te recuperas. **Este ejercicio es tu entrega: grábalo y entrégalo en la siguiente diapositiva.**
 6. **Coach Interactivo.** Sube las cuatro grabaciones (diagnóstico nuevo y tres registros) al **Coach Interactivo** y compara ritmo, pausas y muletillas con tu diagnóstico de la clase 1.
 7. **Rúbrica (15 min).** Califica cada registro del 1 al 5 en los siete criterios del curso: claridad de la conclusión, calidad de la evidencia, adaptación a la audiencia, historia que sostiene la idea, respuesta a la objeción principal, llamada a la acción concreta e integridad. Pon tu diagnóstico inicial y el nuevo lado a lado.
 8. **Plan para seguir (10 min).** Define tres hábitos con fecha y frecuencia. Por ejemplo: revisión semanal del banco de historias; una propuesta escrita con Monroe cada mes; una grabación mensual comparada con la anterior. Escribe una meta de práctica para los próximos 90 días.
@@ -180,12 +180,12 @@ R: c · Proponer busca que alguien con poder de decisión diga sí a algo concre
 
 ## Tu entrega
 
-**Consigna:** Registro proponer: presenta tu propuesta final sobre el tema que elegiste, con evidencia y una acción concreta.
+**Consigna:** Examen final: tus tres registros sobre el tema que elegiste, en una sola toma, con evidencia y una acción concreta.
 
-**Duración:** de 2 min a 3 min.
+**Duración:** de 4 min a 8 min.
 
 **En esta clase se observa especialmente:** la integración del curso y tu avance frente al diagnóstico.
 
 **Cómo entregarla:** la diapositiva que sigue al paso 5 del entrenamiento abre la grabadora con esta consigna. Si no la entregaste ahí, presiona **Siguiente** para hacerlo ahora. Ahí verás esta consigna; graba con la cámara del campus o sube tu video y presiona **Entregar grabación**. Puedes ensayar las veces que quieras, pero solo entregas una toma.
 
-**Cómo se revisa:** el Coach Interactivo analiza tu entrega al instante (ritmo, pausas, muletillas, mensaje y estructura). En autodidacta, tu instructor evalúa tu avance en vivo en las clases 1, 6 y 12; en la mentoría en vivo, además revisa cada entrega con la rúbrica del curso y te envía un informe. Entregar la práctica de cada clase es requisito para tu diploma.
+**Cómo se revisa:** es tu examen final. Al entregarlo, el Coach Interactivo prepara un dictamen detallado con los cinco criterios de la rúbrica, los momentos clave con su minuto y la comparación con tu diagnóstico de la clase 1. Tu instructor lo revisa, lo ajusta si hace falta y lo aprueba; lo recibes ya validado en tu práctica oral. El examen final aprobado es requisito para tu diploma. No usa tus análisis mensuales del Coach.

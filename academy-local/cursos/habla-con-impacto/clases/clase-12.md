@@ -90,7 +90,7 @@ Mientras lo ves, observa:
 
 3. **Ensayo completo (15 min).** Presenta tu discurso de cinco minutos al menos tres veces, de pie y con cronómetro.
 
-4. **Graba tu fragmento (3 min).** En el Estudio de Práctica, graba tres minutos de tu proyecto final. **Este ejercicio es tu entrega: grábalo y entrégalo en la siguiente diapositiva.**
+4. **Graba tu examen final (de 4 a 8 min).** En el Estudio de Práctica, graba tu proyecto final completo en una sola toma, de pie y de principio a fin: apertura, mensaje central, historia o dato, objeción y cierre. Si te equivocas, sigue: también se evalúa cómo te recuperas. **Este ejercicio es tu entrega: grábalo y entrégalo en la siguiente diapositiva.**
 
 5. **Coach Interactivo.** Analiza el fragmento y compara los seis indicadores con tu diagnóstico.
 
@@ -192,12 +192,12 @@ Esta sesión es **en vivo para las dos modalidades** (Zoom 60 min o presencial 7
 
 ## Tu entrega
 
-**Consigna:** Presenta tres minutos de tu proyecto final: apertura, mensaje central, historia o dato, objeción y cierre.
+**Consigna:** Examen final: tu proyecto final completo en una sola toma: apertura, mensaje central, historia o dato, objeción y cierre.
 
-**Duración:** de 2 min 30 s a 3 min.
+**Duración:** de 4 min a 8 min.
 
 **En esta clase se observa especialmente:** la integración de todo el curso y tu avance frente al diagnóstico.
 
 **Cómo entregarla:** la diapositiva que sigue al paso 4 del entrenamiento abre la grabadora con esta consigna. Si no la entregaste ahí, presiona **Siguiente** para hacerlo ahora. Ahí verás esta consigna; graba con la cámara del campus o sube tu video y presiona **Entregar grabación**. Puedes ensayar las veces que quieras, pero solo entregas una toma.
 
-**Cómo se revisa:** el Coach Interactivo analiza tu entrega al instante (ritmo, pausas, muletillas, mensaje y estructura). En autodidacta, tu instructor evalúa tu avance en vivo en las clases 1, 6 y 12; en la mentoría en vivo, además revisa cada entrega con la rúbrica del curso y te envía un informe. Entregar la práctica de cada clase es requisito para tu diploma.
+**Cómo se revisa:** es tu examen final. Al entregarlo, el Coach Interactivo prepara un dictamen detallado con los cinco criterios de la rúbrica, los momentos clave con su minuto y la comparación con tu diagnóstico de la clase 1. Tu instructor lo revisa, lo ajusta si hace falta y lo aprueba; lo recibes ya validado en tu práctica oral. El examen final aprobado es requisito para tu diploma. No usa tus análisis mensuales del Coach.

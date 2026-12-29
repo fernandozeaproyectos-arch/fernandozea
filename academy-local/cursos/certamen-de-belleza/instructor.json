@@ -3104,8 +3104,8 @@
     }
    ],
    "assignment": {
-    "prompt": "Simulación final: tu presentación de 45 segundos con la misma pregunta de tu diagnóstico de la clase 1.",
-    "duration": "de 40 a 50 segundos.",
+    "prompt": "Examen final: tu simulación completa de certamen en una sola toma: presentación de 45 segundos, tres preguntas de entrevista con jurado y tu respuesta a una pregunta final.",
+    "duration": "de 4 min a 8 min.",
     "focus": "tu avance frente al diagnóstico en todos los criterios."
    }
   }

@@ -14,6 +14,7 @@ import {
   youtubeId,
   youtubeWatch,
 } from "./campus-lab";
+import type { PreviewCourseSlug } from "./campus-preview-courses";
 import { practiceAction } from "./campus-practice";
 import { handleCoach } from "./coach.server";
 import { draftLabAnalysis, readAnalyses, withAnalyses, writeAnalysis } from "./lab-analysis.server";
@@ -27,6 +28,7 @@ import {
   voiceRequestSchema,
 } from "./campus-voice.server";
 import { handleCertificates } from "./certificates.server";
+import { handleFinalExam } from "./final-exam.server";
 import { canReadManual } from "./manual-access";
 import { courseSlides } from "../components/campus/course-fields";
 import { instructorGuide } from "./instructor-guides.server";
@@ -358,12 +360,13 @@ export async function handleCampus(request: Request, env: unknown): Promise<Resp
   const laboratory = endpoint === "/api/campus/lab";
   const coach = endpoint === "/api/campus/coach";
   const certificates = endpoint === "/api/campus/certificate";
+  const exam = endpoint === "/api/campus/exam";
   const method = request.method;
   // The administrator assigns each student's course through the course endpoint.
   const courseAssignment =
     endpoint === "/api/campus/course" && url.searchParams.get("view") === "course-assignment";
   const allowed =
-    admin || practice || laboratory || coach || certificates || courseAssignment
+    admin || practice || laboratory || coach || certificates || exam || courseAssignment
       ? ["GET", "POST"]
       : endpoint === "/api/campus/course" || endpoint === "/api/campus/manual"
         ? ["GET"]
@@ -393,6 +396,7 @@ export async function handleCampus(request: Request, env: unknown): Promise<Resp
       laboratory ||
       coach ||
       certificates ||
+      exam ||
       courseAssignment) &&
     !session.success
   )
@@ -563,6 +567,16 @@ export async function handleCampus(request: Request, env: unknown): Promise<Resp
     }
     if (coach) return await handleCoach(request, { rpc, reply, programId, bindings });
     if (certificates) return await handleCertificates(request, url, { rpc, reply, programId });
+    if (exam)
+      return await handleFinalExam(request, url, {
+        rpc,
+        reply,
+        programId,
+        bindings,
+        upstream,
+        publicKey,
+        sessionToken: session.data,
+      });
 
     if (laboratory) {
       const params = { target_program: programId };
@@ -761,8 +775,6 @@ export async function handleCampus(request: Request, env: unknown): Promise<Resp
         }
         case "assignment": {
           // The class assignment comes from the course on the server, never from the browser.
-          const assignment = liveAssignment(payload.lesson);
-          if (!assignment) return reply(400, { error: "assignment" });
           const lessons = await rpc("academy_my_lessons", params);
           if (!lessons.ok) return adminRpcError(lessons);
           const unlocked = z.array(z.number().int()).safeParse(await lessons.json());
@@ -778,6 +790,16 @@ export async function handleCampus(request: Request, env: unknown): Promise<Resp
             .min(1)
             .safeParse(bindings.SUPABASE_SERVICE_ROLE_KEY ?? bindings.ACADEMY_SUPABASE_SERVICE_KEY);
           if (!key.success) return reply(503, { error: "assignment-unavailable" });
+          // The prompt is the one of the course the student is enrolled in.
+          let enrolledCourse: PreviewCourseSlug | null = null;
+          try {
+            enrolledCourse =
+              (await readCourseAssignments(upstream, key.data, programId))[student]?.course ?? null;
+          } catch {
+            enrolledCourse = null;
+          }
+          const assignment = liveAssignment(payload.lesson, enrolledCourse);
+          if (!assignment) return reply(400, { error: "assignment" });
           const service = {
             ...(key.data.startsWith("sb_") ? {} : { Authorization: `Bearer ${key.data}` }),
             "Content-Type": "application/json",

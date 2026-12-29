@@ -71,11 +71,11 @@ Mientras lo ves, observa:
 
 1. **Prepara tu simulación (20 min).** Revisa tu ficha, tus temas, tus mensajes clave y tus frases de cierre. Prepara palabras clave, no guiones.
 
-2. **Graba tu presentación (45 s).** En el Estudio de Práctica, categoría de certamen, con la misma pregunta de tu diagnóstico de la clase 1. **Este ejercicio es tu entrega: grábalo y entrégalo en la siguiente diapositiva.**
+2. **Graba tu simulación final (de 4 a 8 min).** En el Estudio de Práctica, una sola toma de principio a fin: tu presentación de 45 segundos con la misma pregunta de tu diagnóstico de la clase 1, tus respuestas a tres preguntas de entrevista con jurado (elígelas de tus preguntas probables o de la Ruleta del Anexo A) y tu respuesta a una pregunta final. Si te equivocas, sigue: también se evalúa cómo te recuperas. **Este ejercicio es tu entrega: grábalo y entrégalo en la siguiente diapositiva.**
 
-3. **Entrevista simulada (5 min).** Pide a alguien que haga de jurado con tus preguntas probables y dos repreguntas. Grábala si es posible.
+3. **Entrevista con repreguntas (5 min).** Si tienes con quién, pide que haga de jurado con tus preguntas probables y dos repreguntas; si estudias sola, responde en voz alta dos repreguntas que te harías tú misma.
 
-4. **Pregunta final (45 s).** Responde una pregunta al azar del Anexo A con cronómetro y grábala en el Estudio de Práctica.
+4. **Pregunta final de reserva (45 s).** Responde otra pregunta al azar del Anexo A con cronómetro, para entrenar la sorpresa.
 
 5. **Coach Interactivo.** Analiza tu presentación y tu pregunta final.
 
@@ -179,12 +179,12 @@ Esta sesión es **en vivo para las dos modalidades** (autodidacta y mentoría), 
 
 ## Tu entrega
 
-**Consigna:** Simulación final: tu presentación de 45 segundos con la misma pregunta de tu diagnóstico de la clase 1.
+**Consigna:** Examen final: tu simulación completa de certamen en una sola toma: presentación de 45 segundos, tres preguntas de entrevista con jurado y tu respuesta a una pregunta final.
 
-**Duración:** de 40 a 50 segundos.
+**Duración:** de 4 min a 8 min.
 
 **En esta clase se observa especialmente:** tu avance frente al diagnóstico en todos los criterios.
 
 **Cómo entregarla:** la diapositiva que sigue al paso 2 del entrenamiento abre la grabadora con esta consigna. Si no la entregaste ahí, presiona **Siguiente** para hacerlo ahora. Ahí verás esta consigna; graba con la cámara del campus o sube tu video y presiona **Entregar grabación**. Puedes ensayar las veces que quieras, pero solo entregas una toma.
 
-**Cómo se revisa:** el Coach Interactivo analiza tu entrega al instante (ritmo, pausas, muletillas, mensaje y estructura). En autodidacta, tu instructor evalúa tu avance en vivo en las clases 1, 6 y 12; en la mentoría en vivo, además revisa cada entrega con la rúbrica del curso y te envía un informe. Entregar la práctica de cada clase es requisito para tu diploma.
+**Cómo se revisa:** es tu examen final. Al entregarlo, el Coach Interactivo prepara un dictamen detallado con los cinco criterios de la rúbrica, los momentos clave con su minuto y la comparación con tu diagnóstico de la clase 1. Tu instructor lo revisa, lo ajusta si hace falta y lo aprueba; lo recibes ya validado en tu práctica oral. El examen final aprobado es requisito para tu diploma. No usa tus análisis mensuales del Coach.

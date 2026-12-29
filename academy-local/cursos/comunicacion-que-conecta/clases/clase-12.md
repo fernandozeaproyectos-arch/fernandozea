@@ -87,7 +87,7 @@ Total aproximado: 60 minutos, en uno o dos días.
 1. **Elige y prepara (15 min).** Define la conversación, tu objetivo concreto y el mapa de las tres conversaciones. Escribe tu frase de apertura y tu mensaje de hecho, emoción, necesidad y petición. Dale a tu pareja de práctica una ficha breve: quién es, qué piensa y cómo suele reaccionar.
 2. **Graba la simulación (10 min).** Una sola toma de 6 a 8 minutos, de cuerpo medio y con buen audio. Si te equivocas, sigue: también se evalúa cómo te recuperas.
 3. **Autoevaluación con la rúbrica (10 min).** Califica de 1 a 5: claridad de la petición, escucha y paráfrasis, tono y cuerpo congruentes, manejo de la emoción, respeto por la otra persona, acuerdo o siguiente paso. Anota el minuto exacto de un acierto y de una mejora.
-4. **Graba tu mensaje de 3 minutos (8 min).** Con cronómetro. Sube ambas grabaciones al **Coach Interactivo** para revisar ritmo, pausas, muletillas y claridad, y compara su análisis con el de tu diagnóstico. **Este ejercicio es tu entrega: grábalo y entrégalo en la siguiente diapositiva.**
+4. **Graba tu examen final (de 4 a 8 min).** Una sola toma con tu mensaje final: qué cambió en tu forma de comunicarte, una conversación difícil que hoy llevarías distinto (con las frases exactas que usarías para pedir, escuchar y acordar) y lo que vas a sostener. Si te equivocas, sigue: también se evalúa cómo te recuperas. **Este ejercicio es tu entrega: grábalo y entrégalo en la siguiente diapositiva.**
 5. **Mapa final y comparación (7 min).** Califica de nuevo las 8 competencias. Después pon lado a lado el mapa de la clase 1 y el de hoy, y mira tu diagnóstico. Escribe tres diferencias observables.
 6. **Plan de práctica de por vida (10 min).** Elige tres hábitos semanales pequeños y concretos, con día y situación. Ejemplos: parafrasear antes de opinar en la junta de los lunes; una retroalimentación de reconocimiento con situación, conducta e impacto cada viernes; cinco minutos de respiración antes de una conversación tensa; revisar cada domingo qué conversación pospuse y ponerle fecha.
 
@@ -191,12 +191,12 @@ manera más sencilla de convertir tu plan de hábitos en práctica constante.
 
 ## Tu entrega
 
-**Consigna:** Tu mensaje final de tres minutos: lo que cambió en tu forma de comunicarte y lo que vas a sostener.
+**Consigna:** Examen final: tu mensaje final en una sola toma: qué cambió en tu forma de comunicarte, una conversación difícil que hoy llevarías distinto, con las frases exactas que usarías, y lo que vas a sostener.
 
-**Duración:** de 2 min 30 s a 3 min.
+**Duración:** de 4 min a 8 min.
 
 **En esta clase se observa especialmente:** la integración del curso y tu avance frente al diagnóstico.
 
 **Cómo entregarla:** la diapositiva que sigue al paso 4 del entrenamiento abre la grabadora con esta consigna. Si no la entregaste ahí, presiona **Siguiente** para hacerlo ahora. Ahí verás esta consigna; graba con la cámara del campus o sube tu video y presiona **Entregar grabación**. Puedes ensayar las veces que quieras, pero solo entregas una toma.
 
-**Cómo se revisa:** el Coach Interactivo analiza tu entrega al instante (ritmo, pausas, muletillas, mensaje y estructura). En autodidacta, tu instructor evalúa tu avance en vivo en las clases 1, 6 y 12; en la mentoría en vivo, además revisa cada entrega con la rúbrica del curso y te envía un informe. Entregar la práctica de cada clase es requisito para tu diploma.
+**Cómo se revisa:** es tu examen final. Al entregarlo, el Coach Interactivo prepara un dictamen detallado con los cinco criterios de la rúbrica, los momentos clave con su minuto y la comparación con tu diagnóstico de la clase 1. Tu instructor lo revisa, lo ajusta si hace falta y lo aprueba; lo recibes ya validado en tu práctica oral. El examen final aprobado es requisito para tu diploma. No usa tus análisis mensuales del Coach.

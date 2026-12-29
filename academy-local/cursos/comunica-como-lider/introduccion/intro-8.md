@@ -9,7 +9,7 @@ Lo recibes cuando cumples los cuatro requisitos:
 - Completaste tu ficha personal y tu autoevaluación inicial antes de la clase 2.
 - Entregaste en el campus las 12 prácticas orales, una por clase.
 - Asististe a las sesiones en vivo de tu modalidad: en autodidacta, las clases 1, 6 y 12; en mentoría, al menos 10 de las 12.
-- Presentaste tu proyecto final en la clase 12 y obtuviste un promedio mínimo de 3.5 de 5 en la rúbrica, sin ningún criterio por debajo de 3.
+- Presentaste tu examen final (proyecto final, de 4 a 8 minutos) en la clase 12, tu instructor aprobó su dictamen y obtuviste un promedio mínimo de 3.5 de 5 en la rúbrica, sin ningún criterio por debajo de 3.
 
 **Constancia de participación**
 
@@ -21,7 +21,7 @@ La práctica de la clase 1 empieza con tu autopresentación: quién eres, a qué
 
 **Cómo se revisan tus prácticas**
 
-Cada clase termina con **Tu entrega**: una grabación breve con una consigna, una duración y lo que se observa especialmente. La entregas en **Ir a la práctica oral**. El Coach Interactivo analiza cada entrega al instante. En autodidacta, tu instructor evalúa tu avance en vivo en las clases 1, 6 y 12; en la mentoría en vivo, además revisa cada entrega con la rúbrica y te envía un informe para trabajar justo lo que necesitas.
+Cada clase termina con **Tu entrega**: una grabación breve con una consigna, una duración y lo que se observa especialmente. La entregas en **Ir a la práctica oral**. El Coach Interactivo analiza cada entrega al instante. En autodidacta, tu instructor evalúa tu avance en vivo en las clases 1, 6 y 12; en la mentoría en vivo, además revisa cada entrega con la rúbrica y te envía un informe para trabajar justo lo que necesitas. Tu examen final de la clase 12 recibe un dictamen detallado: el Coach Interactivo lo prepara con la rúbrica, los momentos clave con su minuto y la comparación con tu diagnóstico, y tu instructor lo revisa y lo aprueba antes de que lo recibas.
 
 **La rúbrica del proyecto final**
 

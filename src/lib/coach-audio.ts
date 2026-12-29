@@ -139,3 +139,40 @@ export async function prepareCoachAudio(take: Blob): Promise<PreparedAudio> {
     );
   return { ...summary, wavBase64: toBase64(encodeWav(samples, coachSampleRate)) };
 }
+
+/**
+ * The final exam: up to eight minutes, decoded and rendered at 8 kHz so a phone does not hold the
+ * whole take at its original sample rate in memory.
+ */
+export async function prepareExamAudio(
+  take: Blob,
+  sampleRate: number,
+  maxSeconds: number,
+): Promise<PreparedAudio> {
+  if (typeof OfflineAudioContext === "undefined")
+    throw new CoachAudioError(
+      "Tu navegador no permite analizar audio. Prueba con Chrome, Edge o Safari actualizados.",
+    );
+  let decoded: AudioBuffer;
+  try {
+    decoded = await new OfflineAudioContext(1, 1, sampleRate).decodeAudioData(
+      await take.arrayBuffer(),
+    );
+  } catch {
+    throw new CoachAudioError("No se pudo leer el audio de tu examen. Intenta de nuevo.");
+  }
+  if (decoded.duration < 60)
+    throw new CoachAudioError("Tu examen debe durar al menos cuatro minutos.");
+  if (decoded.duration > maxSeconds + 5)
+    throw new CoachAudioError("Tu examen supera los ocho minutos.");
+  const offline = new OfflineAudioContext(1, Math.ceil(decoded.duration * sampleRate), sampleRate);
+  const source = offline.createBufferSource();
+  source.buffer = decoded;
+  source.connect(offline.destination);
+  source.start();
+  const samples = (await offline.startRendering()).getChannelData(0);
+  const summary = summarizePauses(samples, sampleRate);
+  if (summary.speakingSeconds < 30)
+    throw new CoachAudioError("No se detectó suficiente voz. Revisa que el micrófono esté activo.");
+  return { ...summary, wavBase64: toBase64(encodeWav(samples, sampleRate)) };
+}

@@ -2805,8 +2805,8 @@
     }
    ],
    "assignment": {
-    "prompt": "Tu mensaje final de tres minutos: lo que cambió en tu forma de comunicarte y lo que vas a sostener.",
-    "duration": "de 2 min 30 s a 3 min.",
+    "prompt": "Examen final: tu mensaje final en una sola toma: qué cambió en tu forma de comunicarte, una conversación difícil que hoy llevarías distinto, con las frases exactas que usarías, y lo que vas a sostener.",
+    "duration": "de 4 min a 8 min.",
     "focus": "la integración del curso y tu avance frente al diagnóstico."
    }
   }

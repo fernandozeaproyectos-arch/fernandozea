@@ -71,6 +71,13 @@
       "when": 1798518000000,
       "tag": "0009_academy_coach_self_paced_limit",
       "breakpoints": true
+    },
+    {
+      "idx": 10,
+      "version": "7",
+      "when": 1798604400000,
+      "tag": "0010_academy_final_exam",
+      "breakpoints": true
     }
   ]
 }
