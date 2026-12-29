@@ -17,7 +17,7 @@ import { PracticeStudio } from "./PracticeStudio";
 import { AnnexWorkspace } from "./AnnexTools";
 import { annexToolKind } from "./annex-tools";
 import { narrationSpeeds, SlideBody, slideSegments, useNarrator } from "./SlideBody";
-import { useEffect, useMemo, useRef, useState } from "react";
+import { useEffect, useMemo, useRef, useState, type CSSProperties } from "react";
 import {
   ArrowLeft,
   ArrowRight,
@@ -76,37 +76,42 @@ function eyebrow(unit: Course["units"][number], group: string) {
 /** Each part of the index has its own color and icon so the sections read apart at a glance. */
 const sectionStyles: Record<
   string,
-  { icon: typeof BookOpen; text: string; border: string; header: string }
+  { icon: typeof BookOpen; text: string; border: string; header: string; hex: string }
 > = {
   Bienvenida: {
     icon: BookOpen,
     text: "text-sky-300",
     border: "border-sky-400/25",
     header: "bg-sky-400/10",
+    hex: "#7dd3fc",
   },
   "Tu punto de partida": {
     icon: ClipboardList,
     text: "text-rose-300",
     border: "border-rose-400/25",
     header: "bg-rose-400/10",
+    hex: "#fda4af",
   },
   "Herramientas base": {
     icon: Compass,
     text: "text-violet-300",
     border: "border-violet-400/25",
     header: "bg-violet-400/10",
+    hex: "#c4b5fd",
   },
   Clases: {
     icon: GraduationCap,
     text: "text-amber-300",
     border: "border-amber-300/25",
     header: "bg-amber-300/10",
+    hex: "#fcd34d",
   },
   Anexos: {
     icon: FolderOpen,
     text: "text-emerald-300",
     border: "border-emerald-400/25",
     header: "bg-emerald-400/10",
+    hex: "#6ee7b7",
   },
 };
 
@@ -324,6 +329,7 @@ export function CourseReader({
   }
 
   const heading = useRef<HTMLHeadingElement>(null);
+  const stageRef = useRef<HTMLElement>(null);
   const assessmentIndex = course.units.findIndex(({ id }) => id === startingAssessmentUnit);
   const comparisonSlide =
     slidesByUnit[assessmentIndex]?.findIndex(
@@ -540,7 +546,10 @@ export function CourseReader({
   function focusStage() {
     requestAnimationFrame(() => {
       heading.current?.focus({ preventScroll: true });
-      heading.current?.scrollIntoView({ block: "start", behavior: "instant" });
+      // The whole stage header (eyebrow, title and stages) comes into view, below any sticky bar.
+      const top = stageRef.current?.getBoundingClientRect().top ?? 0;
+      if (top < 0 || top > window.innerHeight * 0.4)
+        stageRef.current?.scrollIntoView({ block: "start", behavior: "instant" });
     });
   }
 
@@ -919,7 +928,7 @@ export function CourseReader({
       )}
       <header
         data-campus-masthead
-        className="flex flex-wrap items-center justify-between gap-x-3 gap-y-2 border-b border-border px-3 py-2 sm:gap-4 sm:px-6 sm:py-6 lg:px-10"
+        className="flex flex-wrap items-center justify-between gap-x-3 gap-y-2 border-b border-slate-800 bg-slate-950/60 px-3 py-2 sm:gap-4 sm:px-6 sm:py-4 lg:px-10"
       >
         <div className="flex min-w-0 flex-1 items-center gap-2.5 sm:flex-none sm:gap-4">
           <img
@@ -930,7 +939,7 @@ export function CourseReader({
             className="h-8 w-auto shrink-0 object-contain sm:h-14"
           />
           <div className="min-w-0 sm:[overflow-wrap:anywhere]">
-            <p className="truncate font-display text-sm font-semibold sm:whitespace-normal sm:text-xl">
+            <p className="truncate font-editorial text-base font-semibold sm:whitespace-normal sm:text-2xl">
               {identity.name}
             </p>
             <p className="mt-0.5 truncate text-xs text-muted-foreground sm:mt-1 sm:whitespace-normal sm:text-sm">
@@ -956,7 +965,7 @@ export function CourseReader({
           onClick={(event) => {
             if ((event.target as HTMLElement).closest("button")) setMobileMenu(false);
           }}
-          className={`${mobileMenu ? "grid" : "hidden"} w-full grid-cols-3 gap-2 pb-1 sm:flex sm:w-auto sm:flex-wrap sm:items-center sm:gap-3 sm:pb-0`}
+          className={`${mobileMenu ? "grid" : "hidden"} w-full grid-cols-3 gap-2 pb-1 sm:flex sm:w-auto sm:flex-wrap sm:items-center sm:gap-2 sm:pb-0 [&>button]:rounded-full sm:[&>button]:h-10 sm:[&>button]:px-4`}
         >
           <Button
             variant="outline"
@@ -1012,7 +1021,14 @@ export function CourseReader({
         </div>
       </header>
       {showProfile && (
-        <ParticipantProfile accountId={accountId} preview={preview} onSaved={setSavedProfileName} />
+        <ParticipantProfile
+          accountId={accountId}
+          preview={preview}
+          pageant={course.courseSlug === "certamen-de-belleza"}
+          courseName={identity.name}
+          onSaved={setSavedProfileName}
+          onClose={() => setShowProfile(false)}
+        />
       )}
       {showProfile && !preview && <StudentCertificates />}
       {!preview && saving === "error" && (
@@ -1120,9 +1136,15 @@ export function CourseReader({
             </Button>
           )}
           <article
+            ref={stageRef}
             data-campus-stage
             data-campus-panel
-            className="mx-auto overflow-clip rounded-2xl border border-slate-700 bg-slate-950 text-slate-100 shadow-xl"
+            style={
+              {
+                "--seg": (sectionStyles[groups[selected]] ?? sectionStyles.Clases).hex,
+              } as CSSProperties
+            }
+            className={`mx-auto overflow-clip rounded-2xl border border-slate-700/80 bg-slate-950 text-slate-100 shadow-2xl shadow-black/40 ${preview ? "scroll-mt-14" : "scroll-mt-3"}`}
             aria-labelledby="course-unit-title"
             onKeyDown={(event) => {
               if (
@@ -1140,10 +1162,16 @@ export function CourseReader({
             }}
           >
             <div
-              className={`relative border-b border-slate-700 bg-slate-900 px-4 py-3 sm:px-10 ${narrator.supported && canNarrate ? "sm:pr-52" : ""}`}
+              className={`relative border-b border-slate-800 bg-slate-900 px-4 py-3.5 sm:px-10 sm:py-5 ${narrator.supported && canNarrate ? "sm:pr-52" : ""}`}
             >
+              <span
+                aria-hidden="true"
+                className="absolute inset-x-0 top-0 h-[3px] bg-[linear-gradient(90deg,var(--seg),transparent_85%)]"
+              />
               <div className="mb-1 flex items-center justify-between gap-2">
-                <p className="flex min-w-0 items-center gap-2 truncate text-xs font-semibold uppercase tracking-[0.14em] text-amber-200/90">
+                <p
+                  className={`flex min-w-0 items-center gap-2 truncate text-xs font-semibold uppercase tracking-[0.14em] ${(sectionStyles[groups[selected]] ?? sectionStyles.Clases).text}`}
+                >
                   {eyebrow(unit, groups[selected])}
                   {streak > 1 && (
                     <span className="hidden items-center gap-1 rounded-full border border-slate-700 px-2 py-0.5 text-[11px] normal-case tracking-normal text-slate-300 sm:inline-flex">
@@ -1470,12 +1498,10 @@ export function CourseReader({
                       <p className="text-sm font-semibold uppercase tracking-[0.18em] text-amber-200">
                         Academia de Oratoria Fernando Zea
                       </p>
-                      <h2
-                        className={`text-balance font-display text-4xl font-bold leading-[1.05] sm:text-6xl ${identity.accent}`}
-                      >
+                      <h2 className="text-balance font-editorial text-[2.6rem] font-semibold leading-[1.02] text-white sm:text-[4.4rem]">
                         {identity.name}
                       </h2>
-                      <p className="max-w-2xl text-lg text-slate-200 sm:text-2xl">
+                      <p className="max-w-2xl text-lg leading-relaxed text-slate-200 sm:text-2xl">
                         {identity.tagline}
                       </p>
                       <div className="flex flex-wrap gap-2 pt-2 text-sm text-slate-200">
@@ -1487,13 +1513,13 @@ export function CourseReader({
                         ].map((item) => (
                           <span
                             key={item}
-                            className="rounded-full border border-slate-500/80 bg-slate-900/60 px-3 py-1"
+                            className="rounded-full border border-amber-200/25 bg-amber-200/[0.06] px-3.5 py-1.5 text-amber-50"
                           >
                             {item}
                           </span>
                         ))}
                       </div>
-                      <p className="pt-4 font-display text-lg tracking-wide text-slate-300">
+                      <p className="pt-4 font-editorial text-xl italic text-amber-200 sm:text-2xl">
                         Pensar. Cuestionar. Comunicar.
                       </p>
                       <section
@@ -1512,7 +1538,9 @@ export function CourseReader({
                           <p className="text-xs font-semibold uppercase tracking-[0.14em] text-amber-200">
                             Quién te entrena
                           </p>
-                          <p className="font-display text-xl text-white">{INSTRUCTOR.name}</p>
+                          <p className="font-editorial text-2xl font-semibold text-white">
+                            {INSTRUCTOR.name}
+                          </p>
                           <p className="text-sm text-slate-300">{INSTRUCTOR.role}</p>
                           <p className="text-sm leading-relaxed text-slate-300">
                             {INSTRUCTOR.summary}

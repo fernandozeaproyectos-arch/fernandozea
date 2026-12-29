@@ -2,6 +2,7 @@ import { useEffect, useState, type FormEvent } from "react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
+import { Check, X } from "lucide-react";
 import {
   participantFields,
   participantProfileUnit,
@@ -9,14 +10,27 @@ import {
 } from "@/lib/academy-profile";
 import { supabase } from "@/integrations/supabase/client";
 
+const groups = [
+  { title: "Sobre ti", keys: ["nombre", "nombre-preferido", "edad", "certamen"] },
+  { title: "Tu camino", keys: ["estudios", "ocupacion", "meta-profesional"] },
+  { title: "Tu oratoria", keys: ["experiencia-certamen", "experiencia-oratoria"] },
+] as const;
+
 export function ParticipantProfile({
   accountId,
   preview,
   onSaved,
+  pageant = false,
+  courseName,
+  onClose,
 }: {
   accountId: string;
   preview: boolean;
   onSaved: (name: string) => void;
+  /** The pageant questions belong to the beauty-pageant course only. */
+  pageant?: boolean;
+  courseName?: string;
+  onClose?: () => void;
 }) {
   const [values, setValues] = useState<Record<string, string> | null>(() =>
     preview ? readParticipantProfile({}) : null,
@@ -104,60 +118,141 @@ export function ParticipantProfile({
     }
   }
 
+  const fields = participantFields.filter((field) => pageant || !("pageant" in field));
+  const name = values?.["nombre-preferido"]?.trim() || values?.nombre?.trim() || "";
+  const initials =
+    (values?.nombre?.trim() || name)
+      .split(/\s+/)
+      .filter(Boolean)
+      .slice(0, 2)
+      .map((word) => word[0]?.toUpperCase())
+      .join("") || "FZ";
+
   return (
     <section
       aria-labelledby="participant-profile-title"
-      className="mx-auto max-w-6xl px-4 py-5 sm:px-8"
+      className="mx-auto max-w-5xl px-3 py-5 sm:px-8 sm:py-8"
     >
-      <div className="space-y-5 rounded-xl border border-border bg-card p-5 sm:p-8">
-        <h2 id="participant-profile-title" className="font-display text-2xl">
-          Mi ficha de participante
-        </h2>
-        <p className="text-sm text-muted-foreground">
-          Puedes editar tu información cuando quieras. Tu instructor puede consultar tu ficha para
-          dar seguimiento al curso.
-        </p>
-        {!values && !error && <p role="status">Cargando tu ficha…</p>}
-        {values && (
-          <form className="space-y-5" onSubmit={(event) => void save(event)}>
-            <div className="grid gap-4 sm:grid-cols-2">
-              {participantFields.map(({ key, label }) => (
-                <div key={key} className="space-y-2">
-                  <Label htmlFor={`participant-${key}`}>{label}</Label>
-                  <Input
-                    id={`participant-${key}`}
-                    value={values[key] ?? ""}
-                    onChange={(event) => {
-                      const value = event.currentTarget.value;
-                      setValues((current) => ({ ...current, [key]: value }));
-                    }}
-                    disabled={busy}
-                    type={key === "edad" ? "number" : "text"}
-                    min={key === "edad" ? 1 : undefined}
-                    max={key === "edad" ? 120 : undefined}
-                    maxLength={300}
-                  />
-                </div>
-              ))}
-            </div>
-            <Button type="submit" disabled={busy}>
-              {busy ? "Guardando…" : "Guardar ficha"}
+      <div className="campus-rise overflow-hidden rounded-3xl border border-slate-700/80 bg-gradient-to-b from-slate-900 to-slate-950 text-slate-100 shadow-2xl">
+        <header className="relative flex flex-wrap items-center gap-4 border-b border-slate-800 px-5 py-6 sm:px-8">
+          <div
+            aria-hidden="true"
+            className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_10%_0%,rgb(252_211_77/0.14),transparent_60%)]"
+          />
+          <span className="relative grid size-16 shrink-0 place-items-center rounded-full bg-gradient-to-br from-amber-200 to-amber-500 font-editorial text-2xl font-semibold text-amber-950 shadow-lg shadow-amber-500/20">
+            {initials}
+          </span>
+          <div className="relative min-w-0 flex-1">
+            <p className="text-xs font-semibold uppercase tracking-[0.16em] text-amber-200">
+              Mi ficha de participante
+            </p>
+            <h2
+              id="participant-profile-title"
+              className="mt-1 truncate font-editorial text-2xl font-semibold sm:text-3xl"
+            >
+              {name || "Cuéntanos de ti"}
+            </h2>
+            {courseName && <p className="mt-0.5 text-sm text-slate-400">{courseName}</p>}
+          </div>
+          {onClose && (
+            <Button
+              variant="ghost"
+              size="icon"
+              className="relative shrink-0 text-slate-300 hover:bg-slate-800 hover:text-white"
+              aria-label="Cerrar mi ficha"
+              onClick={onClose}
+            >
+              <X aria-hidden="true" />
             </Button>
-          </form>
-        )}
-        {error && <p role="alert">{error}</p>}
-        {!values && error && (
-          <Button
-            variant="outline"
-            onClick={() => {
-              setError("");
-              setAttempt((current) => current + 1);
-            }}
-          >
-            Reintentar
-          </Button>
-        )}
-        {message && <p role="status">{message}</p>}
+          )}
+        </header>
+        <div className="space-y-6 px-5 py-6 sm:px-8 sm:py-8">
+          <p className="max-w-2xl text-sm leading-relaxed text-slate-300">
+            Tu instructor usa esta ficha para conocerte y dar seguimiento a tu avance. Puedes
+            editarla cuando quieras.
+          </p>
+          {!values && !error && (
+            <p role="status" className="text-sm text-slate-300">
+              Cargando tu ficha…
+            </p>
+          )}
+          {values && (
+            <form className="space-y-7" onSubmit={(event) => void save(event)}>
+              {groups.map((group) => {
+                const visible = fields.filter(({ key }) =>
+                  (group.keys as readonly string[]).includes(key),
+                );
+                if (!visible.length) return null;
+                return (
+                  <fieldset key={group.title} className="space-y-4">
+                    <legend className="mb-3 text-xs font-semibold uppercase tracking-[0.14em] text-slate-400">
+                      {group.title}
+                    </legend>
+                    <div className="grid gap-4 sm:grid-cols-2">
+                      {visible.map(({ key, label }) => (
+                        <div
+                          key={key}
+                          className={`space-y-2 ${key === "experiencia-oratoria" ? "sm:col-span-2" : ""}`}
+                        >
+                          <Label htmlFor={`participant-${key}`} className="text-slate-200">
+                            {label}
+                          </Label>
+                          <Input
+                            id={`participant-${key}`}
+                            value={values[key] ?? ""}
+                            onChange={(event) => {
+                              const value = event.currentTarget.value;
+                              setValues((current) => ({ ...current, [key]: value }));
+                            }}
+                            disabled={busy}
+                            type={key === "edad" ? "number" : "text"}
+                            min={key === "edad" ? 1 : undefined}
+                            max={key === "edad" ? 120 : undefined}
+                            maxLength={300}
+                            className="h-12 rounded-xl border-slate-700 bg-slate-950/70 px-4 text-base text-white placeholder:text-slate-500 focus-visible:border-amber-200/70 focus-visible:ring-amber-200/30"
+                          />
+                        </div>
+                      ))}
+                    </div>
+                  </fieldset>
+                );
+              })}
+              <div className="flex flex-wrap items-center gap-3 border-t border-slate-800 pt-6">
+                <Button
+                  type="submit"
+                  disabled={busy}
+                  className="h-11 rounded-full bg-amber-300 px-6 font-semibold text-slate-950 hover:bg-amber-200"
+                >
+                  {busy ? "Guardando…" : "Guardar ficha"}
+                </Button>
+                {message && (
+                  <p
+                    role="status"
+                    className="inline-flex items-center gap-1.5 text-sm text-emerald-200"
+                  >
+                    <Check aria-hidden="true" className="size-4" /> {message}
+                  </p>
+                )}
+              </div>
+            </form>
+          )}
+          {error && (
+            <p role="alert" className="text-sm text-amber-200">
+              {error}
+            </p>
+          )}
+          {!values && error && (
+            <Button
+              variant="outline"
+              onClick={() => {
+                setError("");
+                setAttempt((current) => current + 1);
+              }}
+            >
+              Reintentar
+            </Button>
+          )}
+        </div>
       </div>
     </section>
   );

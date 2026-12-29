@@ -5,11 +5,11 @@ export const participantFields = [
   { key: "nombre", label: "Nombre y apellidos", oldIndex: 1 },
   { key: "nombre-preferido", label: "¿Cómo te gusta que te llamen?", oldIndex: 2 },
   { key: "edad", label: "Edad (años)", oldIndex: 3 },
-  { key: "certamen", label: "Certamen para el que te preparas", oldIndex: 4 },
+  { key: "certamen", label: "Certamen para el que te preparas", oldIndex: 4, pageant: true },
   { key: "estudios", label: "Estudios o último grado de estudios", oldIndex: 5 },
   { key: "ocupacion", label: "¿A qué te dedicas actualmente?", oldIndex: 6 },
   { key: "meta-profesional", label: "¿A qué te gustaría dedicarte profesionalmente?", oldIndex: 7 },
-  { key: "experiencia-certamen", label: "Experiencia en certámenes", oldIndex: 11 },
+  { key: "experiencia-certamen", label: "Experiencia en certámenes", oldIndex: 11, pageant: true },
   {
     key: "experiencia-oratoria",
     label: "Experiencia o temas a reforzar en oratoria",
