@@ -45,6 +45,20 @@ type TestimonialEntry = {
 // (-16 LUFS), portada .webp del segundo 1 y subtítulos WebVTT de hasta dos líneas.
 const TESTIMONIALS: TestimonialEntry[] = [
   {
+    id: "testimonio-2",
+    name: "Mariana Cabrera",
+    title: "Seguridad y autenticidad al comunicar",
+    uploadDate: "2026-11-30",
+    photo: true,
+  },
+  {
+    id: "testimonio-4",
+    name: "Fedra Alpes",
+    title: "Más asertividad para conectar",
+    uploadDate: "2026-12-19",
+    photo: true,
+  },
+  {
     id: "testimonio-8",
     name: "Andrea Limón",
     title: "La comunicación como marca personal",
@@ -60,30 +74,16 @@ const TESTIMONIALS: TestimonialEntry[] = [
     photo: true,
   },
   {
-    id: "testimonio-2",
-    name: "Mariana Cabrera",
-    title: "Seguridad y autenticidad al comunicar",
+    id: "testimonio-1",
+    name: "Ana Sofi Álvarez",
+    title: "Mejorar la forma de expresarse",
     uploadDate: "2026-11-30",
-    photo: true,
-  },
-  {
-    id: "testimonio-4",
-    name: "Fedra Alpes",
-    title: "Más asertividad para conectar",
-    uploadDate: "2026-12-19",
     photo: true,
   },
   {
     id: "testimonio-6",
     name: "Odette Coronel",
     title: "Perder el miedo a hablar en público",
-    uploadDate: "2026-12-19",
-    photo: true,
-  },
-  {
-    id: "testimonio-5",
-    name: "Yessi Pérez",
-    title: "Una ayuda en todos los aspectos",
     uploadDate: "2026-12-19",
     photo: true,
   },
@@ -95,10 +95,10 @@ const TESTIMONIALS: TestimonialEntry[] = [
     photo: true,
   },
   {
-    id: "testimonio-1",
-    name: "Ana Sofi Álvarez",
-    title: "Mejorar la forma de expresarse",
-    uploadDate: "2026-11-30",
+    id: "testimonio-5",
+    name: "Yessi Pérez",
+    title: "Una ayuda en todos los aspectos",
+    uploadDate: "2026-12-19",
     photo: true,
   },
 ];
