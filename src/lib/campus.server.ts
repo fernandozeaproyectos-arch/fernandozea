@@ -1376,10 +1376,32 @@ export async function handleCampus(request: Request, env: unknown): Promise<Resp
     const { course, replaced } = previewCourse(liveCourse(authorized), requestedCourse);
     const rewritten = course.units.some((unit) => "editUnit" in unit);
     let unlockedLessons = Array.from({ length: 12 }, (_, index) => index + 1);
+    let access: { startsAt: string; practiceUntil: string | null; endsAt: string | null } | null =
+      null;
     if (!studentPreview) {
-      const grants = await rpc("academy_my_lessons", { target_program: programId });
+      const [grants, dates] = await Promise.all([
+        rpc("academy_my_lessons", { target_program: programId }),
+        rpc("academy_my_access", { target_program: programId }),
+      ]);
       if (!grants.ok) return adminRpcError(grants);
       unlockedLessons = z.array(z.number().int().min(1).max(12)).parse(await grants.json());
+      // Before migration 0013 the function does not exist: the campus simply shows no dates.
+      const parsed = dates.ok
+        ? z
+            .object({
+              starts_at: z.string(),
+              practice_until: z.string().nullable(),
+              ends_at: z.string().nullable(),
+            })
+            .nullable()
+            .safeParse(await dates.json().catch(() => null))
+        : null;
+      if (parsed?.success && parsed.data)
+        access = {
+          startsAt: parsed.data.starts_at,
+          practiceUntil: parsed.data.practice_until,
+          endsAt: parsed.data.ends_at,
+        };
     }
     const units = splitIntroductionSections(course.units).filter(
       (unit) =>
@@ -1451,6 +1473,7 @@ export async function handleCampus(request: Request, env: unknown): Promise<Resp
         };
       }),
       unlockedLessons,
+      access,
       questionEdits: projectedQuestionEdits(edits).filter(
         (edit) => unitIds.has(edit.unit_id) && !deleted.has(edit.unit_id),
       ),

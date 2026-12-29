@@ -376,7 +376,12 @@ export function CourseReader({
   }
   const firstPayment = preview || !!course.unlockedLessons?.length;
   const paymentLock = "Se abre con tu primer pago";
+  const practiceEnded =
+    !preview &&
+    !!course.access?.practiceUntil &&
+    new Date(course.access.practiceUntil).getTime() <= Date.now();
   const spaceLocks: Partial<Record<SpaceId, string>> = {
+    ...(practiceEnded ? { simulador: "Disponible durante tu periodo de práctica" } : {}),
     ...(firstPayment ? {} : { retorica: paymentLock, simulador: paymentLock }),
     ...(voiceReady(course.units) ? {} : { voz: paymentLock }),
     ...(repertoireReady(course.units) ? {} : { repertorio: paymentLock }),
@@ -1119,6 +1124,7 @@ export function CourseReader({
           onOpen={(next, tab) => openSpace(next, tab)}
           locked={spaceLocks}
           counts={spaceCounts}
+          access={preview ? null : course.access}
         />
       )}
       {space === "voz" && (

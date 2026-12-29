@@ -18,6 +18,7 @@ import {
   paymentAmount,
 } from "@/lib/academy-pricing";
 import {
+  ACCESS_POLICY,
   ACADEMY_DESCRIPTION,
   ACADEMY_FAQ,
   ACADEMY_MOTTO,
@@ -847,7 +848,7 @@ function Academia() {
             las clases 1 y 6, y cada bloque de clases se habilita al cubrir su pago. En presencial
             (solo en Guadalajara, Jalisco, México) puedes pagar en 3 parcialidades sin recargos.
             Todos los cursos son personalizados: empiezas cuando tú decides, sin esperar a que se
-            llene un grupo.
+            llene un grupo. {ACCESS_POLICY}
           </p>
           <div className="mt-8">
             <CoursePlans detailed />

@@ -29,6 +29,8 @@ export type Course = {
   sourcePageCount: number;
   units: CourseUnit[];
   unlockedLessons?: number[];
+  /** The student's access dates (ISO); absent in previews and before migration 0013. */
+  access?: { startsAt: string; practiceUntil: string | null; endsAt: string | null } | null;
   questionEdits?: QuestionEdit[];
 };
 

@@ -425,6 +425,7 @@ function isWav(base64: string) {
 async function simulatorRpcError(response: Response, reply: Reply) {
   const details: { code?: string } | null = await response.json().catch(() => null);
   if (details?.code === "54000") return reply(429, { error: "simulator-limit" });
+  if (details?.code === "FZ001") return reply(410, { error: "practice-ended" });
   if (details?.code === "22023") return reply(409, { error: "simulator-closed" });
   if (details?.code === "42501" || response.status === 403) return reply(403, { error: "access" });
   if (["PGRST202", "PGRST205", "42P01", "42883"].includes(details?.code ?? ""))

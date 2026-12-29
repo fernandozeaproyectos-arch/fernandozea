@@ -3,6 +3,7 @@ import {
   ArrowRight,
   AudioLines,
   BookMarked,
+  CalendarClock,
   Copy,
   Dices,
   Film,
@@ -19,7 +20,7 @@ import {
 } from "lucide-react";
 import { AnnexWorkspace } from "./AnnexTools";
 import { annexToolKind } from "./annex-tools";
-import type { CourseUnit } from "./types";
+import type { Course, CourseUnit } from "./types";
 import {
   bankUnits,
   repertoireEntries,
@@ -130,15 +131,59 @@ const cards: {
   },
 ];
 
+const longDate = new Intl.DateTimeFormat("es-MX", {
+  day: "numeric",
+  month: "long",
+  year: "numeric",
+  timeZone: "America/Mexico_City",
+});
+
+/** Practice and review dates of the student's course, when the enrollment has them. */
+function AccessDates({ access }: { access: NonNullable<Course["access"]> }) {
+  if (!access.practiceUntil || !access.endsAt) return null;
+  const practicing = new Date(access.practiceUntil).getTime() > Date.now();
+  return (
+    <div
+      role="note"
+      className={`campus-rise mt-5 flex items-start gap-3 rounded-2xl border p-4 text-[15px] leading-relaxed ${
+        practicing
+          ? "border-slate-700 bg-slate-900/60 text-slate-300"
+          : "border-amber-200/40 bg-amber-300/10 text-slate-200"
+      }`}
+    >
+      <CalendarClock aria-hidden="true" className="mt-0.5 size-5 shrink-0 text-amber-200" />
+      <p>
+        {practicing ? (
+          <>
+            <strong className="font-semibold text-white">Tu periodo de práctica:</strong> hasta el{" "}
+            {longDate.format(new Date(access.practiceUntil))}. Completa tus 12 clases y usa el Coach
+            Interactivo y el Simulador. Después tienes acceso al campus para repasar hasta el{" "}
+            {longDate.format(new Date(access.endsAt))}.
+          </>
+        ) : (
+          <>
+            <strong className="font-semibold text-white">Periodo de repaso:</strong> el campus está
+            abierto para que repases hasta el {longDate.format(new Date(access.endsAt))}. El Coach
+            Interactivo y el Simulador se cerraron al terminar tu periodo de práctica. Para seguir
+            practicando, pregunta por el Club de Oratoria.
+          </>
+        )}
+      </p>
+    </div>
+  );
+}
+
 export function SpacesHub({
   onOpen,
   locked,
   counts,
+  access,
 }: {
   onOpen: (space: SpaceId, tab?: string) => void;
   /** Spaces that wait for the first payment, with the reason shown on the card. */
   locked: Partial<Record<SpaceId, string>>;
   counts: Partial<Record<SpaceId, string>>;
+  access?: Course["access"];
 }) {
   const plan = todayPlan();
   const planCard = cards.find(({ id }) => id === plan.space)!;
@@ -152,10 +197,11 @@ export function SpacesHub({
           Entrena más allá de la clase
         </h2>
         <p className="mt-2 max-w-3xl text-[15px] leading-relaxed text-slate-300">
-          Estos espacios son tuyos durante todo el curso y te acompañan al terminarlo. Lo que
-          guardas aquí queda en tu cuenta.
+          Estos espacios son tuyos durante tu curso y tu periodo de repaso. Lo que guardas aquí
+          queda en tu cuenta.
         </p>
       </div>
+      {access && <AccessDates access={access} />}
       {!locked[plan.space] && (
         <button
           type="button"

@@ -10,6 +10,8 @@ import type {
 } from "./simulator";
 
 const messages: Record<string, string> = {
+  "practice-ended":
+    "Tus 3 meses de práctica terminaron, así que el Simulador ya no está disponible. El campus sigue abierto para que repases. Para seguir practicando, pregunta por el Club de Oratoria.",
   "simulator-limit": "Ya usaste tus simulaciones de este mes. Se renuevan el día 1 de cada mes.",
   "simulator-busy":
     "El simulador está atendiendo muchas conversaciones. Espera un minuto e intenta de nuevo.",

@@ -20,6 +20,10 @@ export type StudentExtras = {
   modality: CoachModality | null;
   program_title: string | null;
   enrolled_on: string | null;
+  /** Access dates (ISO); absent until the database has migration 0013. */
+  starts_at?: string | null;
+  practice_until?: string | null;
+  ends_at?: string | null;
   coach_used: number;
   /** The class 12 final exam; absent until the database has migration 0010. */
   final_exam?: {
@@ -50,6 +54,7 @@ export type CertificateAction =
       endsOn: string;
       competencies: string[];
     }
+  | { action: "dates"; student: string; practiceUntil: string | null; endsAt: string | null }
   | { action: "revoke"; folio: string };
 
 export type VerifiedCertificate = OwnCertificate & { revoked: boolean };

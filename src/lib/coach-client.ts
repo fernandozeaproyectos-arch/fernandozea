@@ -2,6 +2,8 @@ import { supabase } from "@/integrations/supabase/client";
 import type { CoachHistoryItem, CoachReport, CoachRequest, CoachStatus } from "./campus-coach";
 
 const messages: Record<string, string> = {
+  "practice-ended":
+    "Tus 3 meses de práctica terminaron, así que el Coach Interactivo ya no está disponible. El campus sigue abierto para que repases. Para seguir practicando con el Coach, pregunta por el Club de Oratoria.",
   "coach-limit": "Ya usaste todos los análisis del Coach de este mes. Se renuevan el día 1.",
   "coach-busy":
     "El Coach está atendiendo muchas solicitudes. Espera un minuto y vuelve a intentarlo.",

@@ -24,6 +24,129 @@ function localDate(value: Date) {
   return value.toLocaleDateString("en-CA", { timeZone: "America/Mexico_City" });
 }
 
+/** YYYY-MM-DD plus whole months, in Mexico City dates. */
+function addMonths(day: string, months: number) {
+  const [year, month, date] = day.split("-").map(Number);
+  const next = new Date(Date.UTC(year, month - 1 + months, date));
+  return next.toISOString().slice(0, 10);
+}
+
+/** Practice and access dates of an enrollment, editable by the administration. */
+function AccessDatesEditor({
+  student,
+  extras,
+  busy,
+  run,
+}: {
+  student: string;
+  extras: StudentExtras;
+  busy: boolean;
+  run: (action: CertificateAction, message: string) => Promise<void>;
+}) {
+  const savedPractice = extras.practice_until ? localDate(new Date(extras.practice_until)) : "";
+  const savedEnds = extras.ends_at ? localDate(new Date(extras.ends_at)) : "";
+  const [practice, setPractice] = useState(savedPractice);
+  const [ends, setEnds] = useState(savedEnds);
+  useEffect(() => {
+    setPractice(savedPractice);
+    setEnds(savedEnds);
+  }, [savedPractice, savedEnds]);
+  const start = extras.starts_at ? localDate(new Date(extras.starts_at)) : localDate(new Date());
+  const valid =
+    (!practice && !ends) || (!!practice && !!ends && start < practice && practice <= ends);
+  const changed = practice !== savedPractice || ends !== savedEnds;
+  return (
+    <div className="space-y-3 rounded-lg border border-border p-3">
+      <div>
+        <h4 className="font-medium">Plazos de acceso</h4>
+        <p className="text-sm text-muted-foreground">
+          {savedEnds
+            ? `Inicio ${issued(extras.starts_at ?? "")} · Práctica con Coach y Simulador hasta ${issued(extras.practice_until ?? "")} · Acceso al campus hasta ${issued(extras.ends_at ?? "")}.`
+            : "Sin vencimiento: el acceso no se cierra solo."}
+        </p>
+      </div>
+      <div className="flex flex-wrap items-end gap-3">
+        <div className="space-y-1">
+          <Label htmlFor={`practice-${student}`}>Práctica hasta</Label>
+          <Input
+            id={`practice-${student}`}
+            type="date"
+            value={practice}
+            onChange={(event) => setPractice(event.currentTarget.value)}
+          />
+        </div>
+        <div className="space-y-1">
+          <Label htmlFor={`ends-${student}`}>Acceso hasta</Label>
+          <Input
+            id={`ends-${student}`}
+            type="date"
+            value={ends}
+            onChange={(event) => setEnds(event.currentTarget.value)}
+          />
+        </div>
+        <Button
+          type="button"
+          size="sm"
+          disabled={busy || !valid || !changed}
+          onClick={() =>
+            void run(
+              { action: "dates", student, practiceUntil: practice || null, endsAt: ends || null },
+              "Plazos actualizados.",
+            )
+          }
+        >
+          Guardar plazos
+        </Button>
+      </div>
+      <div className="flex flex-wrap gap-2 text-sm">
+        <Button
+          type="button"
+          size="sm"
+          variant="outline"
+          disabled={busy}
+          onClick={() => {
+            setPractice(addMonths(start, 3));
+            setEnds(addMonths(start, 6));
+          }}
+        >
+          Curso: 3 + 3 meses desde el inicio
+        </Button>
+        <Button
+          type="button"
+          size="sm"
+          variant="outline"
+          disabled={busy}
+          onClick={() => {
+            const base = [ends, localDate(new Date())].sort().at(-1)!;
+            setPractice(addMonths(base, 1));
+            setEnds(addMonths(base, 1));
+          }}
+        >
+          Club: un mes más
+        </Button>
+        <Button
+          type="button"
+          size="sm"
+          variant="outline"
+          disabled={busy}
+          onClick={() => {
+            setPractice("");
+            setEnds("");
+          }}
+        >
+          Sin vencimiento
+        </Button>
+      </div>
+      {!valid && (
+        <p className="text-sm text-destructive">
+          La práctica debe terminar después del inicio y no después del acceso. Deja ambas fechas
+          vacías para no poner vencimiento.
+        </p>
+      )}
+    </div>
+  );
+}
+
 function issued(value: string) {
   return new Date(value).toLocaleDateString("es-MX", {
     day: "numeric",
@@ -203,10 +326,14 @@ export function StudentRecord({ student, name }: { student: string; name: string
               </select>
             </div>
             <p className="pb-2 text-sm text-muted-foreground">
-              Coach Interactivo: {extras.coach_used} de {extras.modality === "mentoria" ? 20 : 8}{" "}
+              Coach Interactivo: {extras.coach_used} de {extras.modality === "mentoria" ? 20 : 12}{" "}
               análisis usados este mes.
             </p>
           </div>
+
+          {"practice_until" in extras && (
+            <AccessDatesEditor student={student} extras={extras} busy={busy} run={run} />
+          )}
 
           <div className="space-y-3">
             <h4 className="font-medium">Certificado</h4>

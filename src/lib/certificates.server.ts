@@ -20,6 +20,19 @@ export const certificateAction = z.discriminatedUnion("action", [
     competencies: z.array(z.string().trim().min(1).max(80)).min(1).max(8),
   }),
   z.object({
+    action: z.literal("dates"),
+    student: z.string().uuid(),
+    // Dates in Mexico City (YYYY-MM-DD); both empty means no limit.
+    practiceUntil: z
+      .string()
+      .regex(/^\d{4}-\d{2}-\d{2}$/)
+      .nullable(),
+    endsAt: z
+      .string()
+      .regex(/^\d{4}-\d{2}-\d{2}$/)
+      .nullable(),
+  }),
+  z.object({
     action: z.literal("revoke"),
     folio: z.string().regex(/^FZ-\d{4}-[2-9A-HJ-NP-Z]{6}$/),
   }),
@@ -53,6 +66,17 @@ export async function handleCertificates(
       target_program,
       target_user: payload.student,
       new_modality: payload.modality,
+    });
+    return result.ok ? reply(200, { ok: true }) : rpcError(result, reply);
+  }
+  if (payload.action === "dates") {
+    // The access lasts until the end of the chosen day in Mexico City.
+    const endOfDay = (day: string | null) => (day ? `${day}T23:59:59-06:00` : null);
+    const result = await rpc("academy_admin_set_dates", {
+      target_program,
+      target_user: payload.student,
+      new_practice_until: endOfDay(payload.practiceUntil),
+      new_ends_at: endOfDay(payload.endsAt),
     });
     return result.ok ? reply(200, { ok: true }) : rpcError(result, reply);
   }

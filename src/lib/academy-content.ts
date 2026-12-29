@@ -8,6 +8,10 @@ import {
   paymentAmount,
 } from "./academy-pricing";
 
+/** Plazo de acceso de cada curso (también en la sección de precios y en llms.txt). */
+export const ACCESS_POLICY =
+  "Tienes 3 meses para completar tus 12 clases, con al menos una clase por semana, y durante ese periodo usas el Coach Interactivo y el Simulador. Después tienes 3 meses más de acceso al campus para repasar: 6 meses en total desde tu primera clase. Tu diploma con folio se puede verificar siempre.";
+
 export const ACADEMY_PHILOSOPHY =
   "Desarrolla una comunicación auténtica, segura y convincente a través de un entrenamiento que transforma tu manera de expresarte.";
 export const ACADEMY_MOTTO = "Pensar. Cuestionar. Comunicar.";
@@ -150,6 +154,10 @@ export const ACADEMY_FAQ = [
     question: "¿Qué pasa en las clases en vivo de la modalidad autodidacta?",
     answer:
       "En las clases 1, 6 y 12 tienes una sesión individual de 60 minutos por Zoom con Fernando Zea o con un instructor del método. En la clase 1 conoces la metodología y defines tus metas; en la 6 y en la 12 presentas tu discurso y recibes evaluación y guía sobre tu avance.",
+  },
+  {
+    question: "¿Por cuánto tiempo tengo acceso a la plataforma?",
+    answer: ACCESS_POLICY,
   },
   {
     question: "¿Cuánto dura cada clase?",

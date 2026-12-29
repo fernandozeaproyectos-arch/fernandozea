@@ -106,6 +106,12 @@ test("course is read only after verifying identity and the configured program", 
       return Response.json(enrolled);
     }
     if (path === "/rest/v1/rpc/academy_my_lessons") return Response.json([]);
+    if (path === "/rest/v1/rpc/academy_my_access")
+      return Response.json({
+        starts_at: "2027-01-04T10:00:00+00:00",
+        practice_until: "2027-04-04T10:00:00+00:00",
+        ends_at: "2027-07-04T10:00:00+00:00",
+      });
     if (path === "/rest/v1/academy_reading_edits")
       return Response.json({ code: "PGRST205" }, { status: 404 });
     if (path === "/rest/v1/rpc/academy_read_question_edits") {
@@ -131,6 +137,11 @@ test("course is read only after verifying identity and the configured program", 
     ...course,
     courseSlug: "certamen-de-belleza",
     unlockedLessons: [],
+    access: {
+      startsAt: "2027-01-04T10:00:00+00:00",
+      practiceUntil: "2027-04-04T10:00:00+00:00",
+      endsAt: "2027-07-04T10:00:00+00:00",
+    },
     questionEdits: [],
   });
   expect(reads).toBe(1);
@@ -165,6 +176,9 @@ test("account bearer sessions authorize course reads without iframe cookies", as
     }
     if (path === "/rest/v1/rpc/academy_can_access_program") return Response.json(true);
     if (path === "/rest/v1/rpc/academy_my_lessons") return Response.json([]);
+    // Before migration 0013 the dates function is missing: the course still loads, without dates.
+    if (path === "/rest/v1/rpc/academy_my_access")
+      return Response.json({ code: "PGRST202" }, { status: 404 });
     if (path === "/rest/v1/academy_reading_edits")
       return Response.json({ code: "PGRST205" }, { status: 404 });
     if (path === "/rest/v1/rpc/academy_read_question_edits") return Response.json([]);
@@ -182,6 +196,7 @@ test("account bearer sessions authorize course reads without iframe cookies", as
     ...course,
     courseSlug: "certamen-de-belleza",
     unlockedLessons: [],
+    access: null,
     questionEdits: [],
   });
   expect(reads).toBe(1);
