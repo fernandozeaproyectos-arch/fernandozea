@@ -26,7 +26,7 @@ export const ACADEMY_PHILOSOPHY =
 export const ACADEMY_MOTTO = "Pensar. Cuestionar. Comunicar.";
 
 /** Descripción para buscadores: cursos, modalidad autodidacta y filosofía. */
-export const ACADEMY_DESCRIPTION = `Cursos de oratoria y hablar en público del Método Fernando Zea: Habla con Impacto, Conversaciones que Conectan, El Arte de Convencer, Comunica como Líder, Comunicación que Vende y La Voz de una Reina (oratoria para certámenes de belleza). Autodidacta con clases en vivo desde ${paymentAmount(AUTODIDACTA_MXN, "mxn")} MXN (${paymentAmount(AUTODIDACTA_USD, "usd")}) o mentoría en vivo. ${ACADEMY_MOTTO}`;
+export const ACADEMY_DESCRIPTION = `Cursos de oratoria y hablar en público en línea, por Zoom desde cualquier país, del Método Fernando Zea: Habla con Impacto, Conversaciones que Conectan, El Arte de Convencer, Comunica como Líder, Comunicación que Vende y La Voz de una Reina (oratoria para certámenes de belleza). Autodidacta con clases en vivo desde ${paymentAmount(AUTODIDACTA_MXN, "mxn")} MXN (${paymentAmount(AUTODIDACTA_USD, "usd")}) o mentoría personalizada. ${ACADEMY_MOTTO}`;
 
 export const INSTRUCTOR = {
   name: "Fernando Zea",

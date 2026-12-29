@@ -84,6 +84,8 @@ export const Route = createFileRoute("/academia")({
       { property: "og:description", content: ACADEMY_DESCRIPTION },
       { property: "og:type", content: "website" },
       { property: "og:locale", content: "es_MX" },
+      { property: "og:locale:alternate", content: "es_US" },
+      { property: "og:locale:alternate", content: "es_ES" },
       { property: "og:url", content: ACADEMY_URL },
       { property: "og:image", content: academyImage },
       { property: "og:image:type", content: "image/jpeg" },
@@ -109,7 +111,14 @@ export const Route = createFileRoute("/academia")({
             slogan: ACADEMY_MOTTO,
             founder: { "@id": personId, "@type": "Person", name: INSTRUCTOR.name },
             address: GUADALAJARA.address,
-            areaServed: ["MX", "Latinoamérica"],
+            // En línea para hispanohablantes de cualquier país; el presencial es solo en Guadalajara.
+            areaServed: [
+              { "@type": "Place", name: "Mundo hispanohablante (en línea)" },
+              "MX",
+              "US",
+              "ES",
+              "Latinoamérica",
+            ],
             knowsAbout: [
               "Oratoria",
               "Hablar en público",
@@ -437,8 +446,8 @@ function Academia() {
                 </span>
               </p>
               <p className="mt-1 text-sm leading-relaxed text-foreground">
-                Cursos personalizados · Autodidacta con tres sesiones individuales en vivo ·
-                Mentoría de 12 clases en vivo desde{" "}
+                Cursos personalizados por Zoom desde cualquier país · Autodidacta con tres sesiones
+                individuales en vivo · Mentoría de 12 clases en vivo desde{" "}
                 {bothCurrencies(ZOOM_GROUP_FROM_MXN, ZOOM_GROUP_FROM_USD)} por persona en grupo
               </p>
             </div>

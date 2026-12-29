@@ -58,7 +58,7 @@ export const academyCourses = [
     label: "Habla con Impacto",
     title: "Habla con Impacto: curso de oratoria para hablar en público",
     description:
-      "Curso de oratoria y hablar en público del Método Fernando Zea para cualquier persona: confianza, mensaje, historias, estructura, voz, lenguaje corporal, persuasión, improvisación y comunicación en cámara y medios. 12 clases: autodidacta con tres sesiones individuales en vivo o mentoría personalizada por Zoom o presencial en Guadalajara (Zona Providencia).",
+      "Curso de oratoria y hablar en público del Método Fernando Zea para cualquier persona: confianza, mensaje, historias, estructura, voz, lenguaje corporal, persuasión, improvisación y comunicación en cámara y medios. 12 clases: autodidacta con tres sesiones individuales en vivo o mentoría personalizada por Zoom desde cualquier país o presencial en Guadalajara (Zona Providencia).",
     audience:
       "Cualquier persona que quiera perder el miedo a hablar en público y comunicarse con seguridad en su trabajo, sus estudios, su negocio o su vida cotidiana.",
     goal: "Graba un diagnóstico al inicio, entrena una habilidad por clase y presenta un discurso final que puedas comparar con tu punto de partida.",
@@ -91,7 +91,7 @@ export const academyCourses = [
     label: "La Voz de una Reina",
     title: "La Voz de una Reina: curso de oratoria para certámenes de belleza",
     description:
-      "Prepara tus entrevistas con el jurado, la pregunta final y tu presencia en el escenario. Curso de 12 clases: autodidacta con tres sesiones individuales en vivo o mentoría personalizada por Zoom o presencial en Guadalajara (Zona Providencia).",
+      "Prepara tus entrevistas con el jurado, la pregunta final y tu presencia en el escenario. Curso de 12 clases: autodidacta con tres sesiones individuales en vivo o mentoría personalizada por Zoom desde cualquier país o presencial en Guadalajara (Zona Providencia).",
     audience:
       "Aspirantes, candidatas y reinas de belleza que quieran comunicar sus ideas con claridad y seguridad ante un jurado, los medios o el público.",
     goal: "Ensaya una presentación personal y prepara respuestas que expliquen tu postura con una razón y un ejemplo, incluso si el jurado cambia la pregunta.",
@@ -124,7 +124,7 @@ export const academyCourses = [
     label: "Conversaciones que Conectan",
     title: "Conversaciones que Conectan: curso de comunicación asertiva y empática",
     description:
-      "Curso de comunicación asertiva, escucha activa, comunicación no violenta, inteligencia emocional y conversaciones difíciles del Método Fernando Zea. 12 clases: autodidacta con tres sesiones individuales en vivo o mentoría personalizada por Zoom o presencial en Guadalajara (Zona Providencia).",
+      "Curso de comunicación asertiva, escucha activa, comunicación no violenta, inteligencia emocional y conversaciones difíciles del Método Fernando Zea. 12 clases: autodidacta con tres sesiones individuales en vivo o mentoría personalizada por Zoom desde cualquier país o presencial en Guadalajara (Zona Providencia).",
     audience:
       "Cualquier persona que quiera expresar lo que piensa sin dañar sus relaciones: decir que no, pedir, escuchar, dar retroalimentación y resolver desacuerdos en el trabajo, la familia o el negocio.",
     goal: "Graba una conversación que hoy evitas, entrena una habilidad por clase y termina con una simulación que puedas comparar con tu punto de partida.",
@@ -157,7 +157,7 @@ export const academyCourses = [
     label: "El Arte de Convencer",
     title: "El Arte de Convencer: curso de persuasión, argumentación y storytelling",
     description:
-      "Curso de persuasión ética, argumentación, pensamiento crítico y storytelling del Método Fernando Zea: convence con evidencia e historias y aprende a detectar falacias y manipulación. 12 clases: autodidacta con tres sesiones individuales en vivo o mentoría personalizada por Zoom o presencial en Guadalajara (Zona Providencia).",
+      "Curso de persuasión ética, argumentación, pensamiento crítico y storytelling del Método Fernando Zea: convence con evidencia e historias y aprende a detectar falacias y manipulación. 12 clases: autodidacta con tres sesiones individuales en vivo o mentoría personalizada por Zoom desde cualquier país o presencial en Guadalajara (Zona Providencia).",
     audience:
       "Emprendedores, líderes, profesionales y estudiantes que necesitan convencer con integridad: presentar propuestas, vender una idea, debatir o movilizar a un equipo.",
     goal: "Graba un diagnóstico de 90 segundos defendiendo una idea y termina presentando el mismo tema en tres registros: inspirar, enseñar y proponer.",
@@ -190,7 +190,7 @@ export const academyCourses = [
     label: "Comunica como Líder",
     title: "Comunica como Líder: curso de comunicación ejecutiva y presentaciones efectivas",
     description:
-      "Curso de comunicación ejecutiva, presentaciones efectivas y liderazgo del Método Fernando Zea: presenta resultados, datos y propuestas, conduce reuniones, haz un pitch y responde preguntas difíciles. 12 clases: autodidacta con tres sesiones individuales en vivo o mentoría personalizada por Zoom o presencial en Guadalajara (Zona Providencia).",
+      "Curso de comunicación ejecutiva, presentaciones efectivas y liderazgo del Método Fernando Zea: presenta resultados, datos y propuestas, conduce reuniones, haz un pitch y responde preguntas difíciles. 12 clases: autodidacta con tres sesiones individuales en vivo o mentoría personalizada por Zoom desde cualquier país o presencial en Guadalajara (Zona Providencia).",
     audience:
       "Líderes, gerentes, directivos, emprendedores y profesionales que presentan ante comités, clientes, inversionistas o su equipo, en persona, en línea o en formato híbrido.",
     goal: "Graba una presentación de tu trabajo como punto de partida y termina con una presentación ejecutiva de 5 minutos con ronda de preguntas y un plan de liderazgo de 90 días.",
@@ -223,7 +223,7 @@ export const academyCourses = [
     label: "Comunicación que Vende",
     title: "Comunicación que Vende: curso de comunicación para ventas y técnicas de venta",
     description:
-      "Curso de comunicación para ventas, técnicas de venta y oratoria comercial del Método Fernando Zea: escucha al cliente, presenta tu propuesta de valor, responde objeciones, cierra sin presión, llena tus eventos y vende desde el escenario con ética. 12 clases: autodidacta con tres sesiones individuales en vivo o mentoría personalizada por Zoom o presencial en Guadalajara (Zona Providencia).",
+      "Curso de comunicación para ventas, técnicas de venta y oratoria comercial del Método Fernando Zea: escucha al cliente, presenta tu propuesta de valor, responde objeciones, cierra sin presión, llena tus eventos y vende desde el escenario con ética. 12 clases: autodidacta con tres sesiones individuales en vivo o mentoría personalizada por Zoom desde cualquier país o presencial en Guadalajara (Zona Providencia).",
     audience:
       "Profesionistas independientes, coaches, terapeutas, formadores, conferencistas, emprendedores, equipos comerciales y personas en venta directa que quieren vender lo que ofrecen sin presionar.",
     goal: "Graba tu presentación de venta como diagnóstico y termina con una presentación de 5 minutos con ronda de objeciones y un plan comercial de 90 días.",
@@ -257,7 +257,7 @@ export const academyCourses = [
     label: "Negocios y Liderazgo",
     title: "Oratoria para Negocios y Liderazgo · Comunica como Líder",
     description:
-      "Entrena presentaciones ejecutivas, reuniones, pitch, objeciones y comunicación con equipos en 12 clases, autodidacta con tres sesiones individuales en vivo o en mentoría personalizada por Zoom o presencial en Guadalajara (Zona Providencia).",
+      "Entrena presentaciones ejecutivas, reuniones, pitch, objeciones y comunicación con equipos en 12 clases, autodidacta con tres sesiones individuales en vivo o en mentoría personalizada por Zoom desde cualquier país o presencial en Guadalajara (Zona Providencia).",
     audience:
       "Empresarios, directivos, emprendedores y profesionales que presentan propuestas, lideran reuniones o negocian decisiones.",
     goal: "Llega a una reunión con una propuesta breve, un argumento que la sostenga y una petición clara para cerrar.",
@@ -372,7 +372,7 @@ export const academyCourses = [
     label: "Comunicación Pública",
     title: "Oratoria para Comunicación Pública · Habla con Impacto",
     description:
-      "Practica discursos, entrevistas, debate y vocería con argumentos verificables en 12 clases, autodidacta con tres sesiones individuales en vivo o en mentoría personalizada por Zoom o presencial en Guadalajara (Zona Providencia).",
+      "Practica discursos, entrevistas, debate y vocería con argumentos verificables en 12 clases, autodidacta con tres sesiones individuales en vivo o en mentoría personalizada por Zoom desde cualquier país o presencial en Guadalajara (Zona Providencia).",
     audience:
       "Personas del servicio público, voceros y líderes sociales que necesitan explicar decisiones y responder preguntas en espacios públicos.",
     goal: "Prepara una intervención con una postura clara, evidencia que puedas atribuir y una respuesta para la objeción más probable.",
@@ -485,7 +485,7 @@ export const academyCourses = [
     label: "Desarrollo Personal",
     title: "Oratoria para Desarrollo Personal · Habla con Impacto",
     description:
-      "Gana práctica para expresar tus ideas en conversaciones, entrevistas laborales y presentaciones cotidianas. 12 clases: autodidacta con tres sesiones individuales en vivo o mentoría personalizada por Zoom o presencial en Guadalajara (Zona Providencia).",
+      "Gana práctica para expresar tus ideas en conversaciones, entrevistas laborales y presentaciones cotidianas. 12 clases: autodidacta con tres sesiones individuales en vivo o mentoría personalizada por Zoom desde cualquier país o presencial en Guadalajara (Zona Providencia).",
     audience:
       "Personas que quieren hablar con más seguridad en el trabajo, el estudio o su vida cotidiana, desde su nivel actual.",
     goal: "Practica una intervención que necesites en tu vida diaria y compara dos versiones para identificar un avance en claridad, voz o presencia.",
@@ -659,40 +659,47 @@ export function academyCourseSchema(course: AcademyCourse) {
   };
 }
 
+/** El curso por Zoom está abierto a hispanohablantes de cualquier país. */
+const ONLINE_LOCATION = { "@type": "VirtualLocation", name: "Zoom y campus en línea" };
+
 function courseOffers(url: string) {
-  const plans = COURSE_MODALITIES.flatMap((mode) =>
-    mode.plans.map((plan) => ({
-      "@type": "Offer",
-      name: mode.plans.length > 1 ? `${mode.title} · ${plan.title}` : mode.title,
-      price: planTotal(plan, "mxn"),
-      priceCurrency: "MXN",
-      priceValidUntil: PRICES_VALID_UNTIL,
-      category:
-        mode.id === "autodidacta"
-          ? "Autodidacta con 3 sesiones individuales en vivo"
-          : "Mentoría personalizada",
-      availability: "https://schema.org/InStock",
-      url,
-    })),
-  );
-  const prices = plans.map(({ price }) => price);
-  return {
-    offers: {
+  const offersIn = (currency: "mxn" | "usd") =>
+    COURSE_MODALITIES.flatMap((mode) =>
+      mode.plans.map((plan) => ({
+        "@type": "Offer",
+        name: mode.plans.length > 1 ? `${mode.title} · ${plan.title}` : mode.title,
+        price: planTotal(plan, currency),
+        priceCurrency: currency.toUpperCase(),
+        priceValidUntil: PRICES_VALID_UNTIL,
+        category:
+          mode.id === "autodidacta"
+            ? "Autodidacta con 3 sesiones individuales en vivo"
+            : "Mentoría personalizada",
+        availability: "https://schema.org/InStock",
+        url,
+      })),
+    );
+  const aggregate = (currency: "mxn" | "usd") => {
+    const plans = offersIn(currency);
+    const prices = plans.map(({ price }) => price);
+    return {
       "@type": "AggregateOffer",
-      priceCurrency: "MXN",
+      priceCurrency: currency.toUpperCase(),
       lowPrice: Math.min(...prices),
       highPrice: Math.max(...prices),
       offerCount: plans.length,
       offers: plans,
-    },
+    };
+  };
+  return {
+    offers: [aggregate("mxn"), aggregate("usd")],
     hasCourseInstance: COURSE_MODALITIES.map((mode) => ({
       "@type": "CourseInstance",
       name: mode.title,
-      courseMode:
-        mode.id === "presencial" ? "Onsite" : mode.id === "autodidacta" ? "Blended" : "Online",
+      courseMode: mode.id === "presencial" ? "Onsite" : "Online",
       // Horas en vivo: 12 clases en mentoría, 3 en autodidacta.
       courseWorkload: `PT${((mode.id === "autodidacta" ? 3 : 12) * mode.minutes) / 60}H`,
-      ...(mode.id === "presencial" ? { location: GUADALAJARA } : {}),
+      location: mode.id === "presencial" ? GUADALAJARA : ONLINE_LOCATION,
       instructor: { "@id": personId },
     })),
   };
@@ -716,7 +723,7 @@ function continuousOffers(url: string) {
       "@type": "CourseInstance",
       name: mode.title,
       courseMode: mode.type === "online" ? "Online" : "Onsite",
-      ...(mode.type === "online" ? {} : { location: GUADALAJARA }),
+      location: mode.type === "online" ? ONLINE_LOCATION : GUADALAJARA,
       courseWorkload: "P1M",
     })),
   };
