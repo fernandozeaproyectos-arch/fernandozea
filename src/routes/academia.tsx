@@ -9,15 +9,21 @@ import {
 } from "@/lib/academy-courses";
 import {
   AUTODIDACTA_MXN,
+  AUTODIDACTA_PLAN,
   AUTODIDACTA_USD,
+  COURSE_MODALITIES,
   CONTINUOUS_FORMATS,
   CONTINUOUS_MODALITIES,
+  EXTRA_SESSION,
   ZOOM_GROUP_FROM_MXN,
+  ZOOM_GROUP_FROM_PLAN,
   ZOOM_GROUP_FROM_USD,
   ZOOM_PERSONAL_MXN,
+  ZOOM_PERSONAL_PLAN,
   ZOOM_PERSONAL_USD,
   bothCurrencies,
   paymentAmount,
+  planTotal,
 } from "@/lib/academy-pricing";
 import {
   ACADEMY_DESCRIPTION,
@@ -245,6 +251,57 @@ const COMPARISON: { label: string; self: string; live: string }[] = [
     label: "Inversión",
     self: bothCurrencies(AUTODIDACTA_MXN, AUTODIDACTA_USD),
     live: `1 a 1: ${bothCurrencies(ZOOM_PERSONAL_MXN, ZOOM_PERSONAL_USD)} · En grupo propio, desde ${paymentAmount(ZOOM_GROUP_FROM_MXN, "mxn")} MXN por persona`,
+  },
+];
+
+type Currency = "mxn" | "usd";
+const ZOOM_PAIR_PLAN = COURSE_MODALITIES[1].plans[1];
+/** Resumen de las dos modalidades en "Elige tu curso": qué incluye cada una, sin ambigüedad. */
+const PLAN_SUMMARIES: {
+  title: string;
+  fit: string;
+  featured?: boolean;
+  price: Record<Currency, number>;
+  payment: Record<Currency, number>;
+  includes: string[];
+  note?: (currency: Currency) => string;
+}[] = [
+  {
+    title: "Autodidacta",
+    fit: "Para avanzar a tu ritmo, en tu horario.",
+    price: { mxn: AUTODIDACTA_MXN, usd: AUTODIDACTA_USD },
+    payment: { mxn: AUTODIDACTA_PLAN.payments[0].mxn, usd: AUTODIDACTA_PLAN.payments[0].usd },
+    includes: [
+      "Las 12 clases en el campus interactivo, a tu ritmo",
+      "3 sesiones individuales en vivo con tu maestro (clases 1, 6 y 12), 60 min por Zoom",
+      "Coach Interactivo: 12 análisis al mes",
+      "Laboratorio de Retórica, Estudio de Voz, Mi Repertorio y Videoteca",
+      "Examen final y diploma con folio",
+      "6 meses de acceso: 3 para tus clases y 3 para repasar",
+    ],
+    note: (currency) =>
+      `¿Quieres más tiempo en vivo? Sesión individual adicional: ${paymentAmount(EXTRA_SESSION[currency], currency)}${currency === "mxn" ? " MXN + IVA" : ""}.`,
+  },
+  {
+    title: "Mentoría personalizada 1 a 1",
+    fit: "Para avanzar más rápido, con tu maestro en cada clase.",
+    featured: true,
+    price: { mxn: ZOOM_PERSONAL_MXN, usd: ZOOM_PERSONAL_USD },
+    payment: {
+      mxn: ZOOM_PERSONAL_PLAN.payments[0].mxn,
+      usd: ZOOM_PERSONAL_PLAN.payments[0].usd,
+    },
+    includes: [
+      "Las 12 clases en vivo con tu maestro, 60 min por Zoom (75 min presencial en Guadalajara)",
+      "Retroalimentación personal en cada clase",
+      "Todo el campus interactivo",
+      "Coach Interactivo: 20 análisis al mes",
+      "Laboratorio de Retórica, Estudio de Voz, Mi Repertorio y Videoteca",
+      "Examen final y diploma con folio",
+      "6 meses de acceso: 3 para tus clases y 3 para repasar",
+    ],
+    note: (currency) =>
+      `¿Vienen juntos? En pareja, ${paymentAmount(planTotal(ZOOM_PAIR_PLAN, currency), currency)} por persona; en grupo de 3 a 6, ${paymentAmount(planTotal(ZOOM_GROUP_FROM_PLAN, currency), currency)} por persona${currency === "mxn" ? " (MXN + IVA)" : ""}. El presencial tiene su propio precio.`,
   },
 ];
 
@@ -481,34 +538,53 @@ function Academia() {
             clases, las mismas modalidades y el mismo precio.
           </p>
           {/* Precio común a todos los cursos: se muestra una vez, no en cada tarjeta. */}
-          <div className="mt-6 flex flex-col gap-3 rounded-md border border-gold/40 bg-card p-4 sm:flex-row sm:flex-wrap sm:items-center sm:gap-x-8 sm:p-5">
-            <p className="text-sm">
-              <span className="block text-xs font-medium uppercase tracking-wide text-gold">
-                Autodidacta
-              </span>
-              <span className="font-display text-2xl text-gold">
-                {paymentAmount(AUTODIDACTA_MXN, "mxn")}
-              </span>{" "}
-              MXN · {paymentAmount(AUTODIDACTA_USD, "usd")} · tres sesiones individuales en vivo
-            </p>
-            <p className="text-sm">
-              <span className="block text-xs font-medium uppercase tracking-wide text-muted-foreground">
-                Mentoría personalizada
-              </span>
-              <span className="font-display text-2xl text-gold">
-                {paymentAmount(ZOOM_PERSONAL_MXN, "mxn")}
-              </span>{" "}
-              MXN · {paymentAmount(ZOOM_PERSONAL_USD, "usd")} · las 12 clases en vivo · en grupo,
-              hasta 50 % menos
-            </p>
-            <a
-              href="#modalidades"
-              className="inline-flex min-h-11 items-center gap-2 text-sm text-gold hover:underline sm:ml-auto"
-            >
-              Comparar modalidades
-              <ArrowRight aria-hidden="true" className="size-4 rotate-90" />
-            </a>
+          <div className="mt-6 grid gap-4 md:grid-cols-2">
+            {PLAN_SUMMARIES.map((plan) => (
+              <article
+                key={plan.title}
+                className={`flex flex-col rounded-md border bg-card p-5 sm:p-6 ${
+                  plan.featured ? "border-gold/60" : "border-border"
+                }`}
+              >
+                <p className="text-xs font-medium uppercase tracking-wide text-gold">
+                  {plan.title}
+                </p>
+                <p className="mt-1 text-sm text-muted-foreground">{plan.fit}</p>
+                <p className="mt-3 font-display leading-tight text-gold">
+                  <span className="text-3xl tabular-nums">
+                    {paymentAmount(plan.price[currency], currency)}
+                  </span>{" "}
+                  <span className="text-sm">
+                    {currency === "mxn" ? "MXN + IVA" : ""} · curso completo de 12 clases
+                  </span>
+                </p>
+                <p className="mt-1 text-sm text-muted-foreground">
+                  2 pagos de {paymentAmount(plan.payment[currency], currency)}, antes de las clases
+                  1 y 6
+                </p>
+                <ul className="mt-4 space-y-2 border-t border-border pt-4 text-sm">
+                  {plan.includes.map((item) => (
+                    <li key={item} className="flex gap-2 leading-relaxed">
+                      <Check aria-hidden="true" className="mt-1 size-4 shrink-0 text-gold" />
+                      {item}
+                    </li>
+                  ))}
+                </ul>
+                {plan.note && (
+                  <p className="mt-4 rounded-md bg-background/50 p-3 text-sm leading-relaxed text-muted-foreground">
+                    {plan.note(currency)}
+                  </p>
+                )}
+              </article>
+            ))}
           </div>
+          <a
+            href="#modalidades"
+            className="mt-2 inline-flex min-h-11 items-center gap-2 text-sm text-gold hover:underline"
+          >
+            Comparar modalidades en detalle
+            <ArrowRight aria-hidden="true" className="size-4 rotate-90" />
+          </a>
           <div className="mt-6 grid gap-5 lg:grid-cols-2">
             {realCourses.map((course) => {
               const approaches = academyApproaches.filter(
