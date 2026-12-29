@@ -299,7 +299,7 @@ const PLAN_SUMMARIES: {
       usd: ZOOM_PERSONAL_PLAN.payments[0].usd,
     },
     includes: [
-      "Las 12 clases en vivo con tu maestro, 60 min por Zoom (75 min presencial en Guadalajara)",
+      "Las 12 clases en vivo con tu maestro, 60 min por Zoom (75 min presencial en Guadalajara - Zona Providencia)",
       "Retroalimentación personal en cada clase",
       "Todo el campus interactivo",
       "Coach Interactivo: 20 análisis al mes",
