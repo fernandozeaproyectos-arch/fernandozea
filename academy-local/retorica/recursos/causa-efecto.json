@@ -1,0 +1,238 @@
+{
+  "id": "causa-efecto",
+  "level": "intermedio",
+  "pronunciation": null,
+  "alsoIn": ["claridad", "inspirar"],
+  "simple": "Es mostrar que una cosa provoca otra, explicando cómo sucede, para justificar una decisión o anticipar lo que va a pasar.",
+  "technical": "Tipo de argumento que sostiene que un hecho produce o producirá otro, y explica el mecanismo que los une. Puede ir de la causa al efecto (predecir consecuencias) o del efecto a la causa (diagnosticar un problema). En la retórica clásica corresponde al lugar o tópico de la causa; su conclusión es sólida cuando la relación está respaldada por evidencia y se han descartado otras explicaciones.",
+  "purpose": "Ayuda al público a entender por qué pasan las cosas y qué pasará si se actúa o no se actúa; da dirección a una decisión al conectar acciones con resultados.",
+  "when": "Úsalo para justificar un cambio, explicar un problema o mostrar las consecuencias de una decisión. Evítalo cuando solo tienes una coincidencia en el tiempo o en los datos: que dos cosas ocurran juntas no significa que una cause la otra.",
+  "how": [
+    "Define con precisión el efecto que quieres explicar o el resultado que quieres anticipar.",
+    "Identifica la causa y explica el mecanismo: cómo y por qué una lleva a la otra.",
+    "Respáldala con evidencia: cuándo ocurrió, qué cambió y qué se observó.",
+    "Pregúntate qué otras causas podrían explicar lo mismo y descártalas o reconócelas.",
+    "Cierra con la consecuencia práctica: qué conviene hacer a partir de esa relación."
+  ],
+  "formula": "Si [causa], entonces [efecto], porque [mecanismo que los une]. Por eso propongo [acción].",
+  "formulaNote": "Es una forma de construirlo, no la única. También puedes partir del efecto («Esto pasa porque…») o encadenar varias causas; lo esencial es explicar el mecanismo, no solo afirmar la relación.",
+  "ordinary": {
+    "before": "Deberíamos contestar los correos más rápido.",
+    "after": "Cuando tardamos más de un día en responder, el cliente busca otra opción, porque necesita resolver su problema ese mismo día. Este mes, los tres clientes que perdimos esperaron más de 24 horas. Por eso propongo responder en menos de cuatro horas."
+  },
+  "examples": [
+    {
+      "context": "liderazgo",
+      "text": "Cuando una reunión termina sin responsables ni fechas, cada quien supone que otra persona se encargará, y el pendiente se queda flotando. Por eso, a partir de hoy, ninguna reunión termina sin un nombre junto a cada acuerdo.",
+      "note": "Explica el mecanismo (cada quien supone que otro lo hará) y deriva una acción concreta."
+    },
+    {
+      "context": "cotidiano",
+      "text": "Si dejamos el celular en la mesa durante la cena, cada notificación interrumpe la conversación y terminamos hablando a medias. Te propongo dejarlo en la sala esta semana y ver qué pasa.",
+      "note": "Relación causal sencilla y cotidiana, con una propuesta para comprobarla."
+    },
+    {
+      "context": "negocios",
+      "text": "Las ventas no bajaron por la temporada: bajaron porque cambiamos el proveedor de envíos y los pedidos empezaron a llegar dos días tarde. Lo sabemos porque las cancelaciones se concentran en los pedidos con retraso, no en los que llegaron a tiempo.",
+      "note": "Descarta una causa alternativa (la temporada) y respalda la causa real con evidencia propia."
+    },
+    {
+      "context": "certamen",
+      "text": "Cuando una niña ve a una mujer de su comunidad dirigir un proyecto, empieza a imaginar que ella también puede hacerlo. Por eso mi causa no es dar discursos: es formar mentoras cerca de cada escuela.",
+      "note": "Une una causa (el ejemplo cercano) con un efecto (la aspiración) y con una propuesta."
+    },
+    {
+      "context": "conferencia",
+      "text": "Cuando el miedo a equivocarse es mayor que las ganas de aprender, las personas dejan de preguntar; y cuando nadie pregunta, los errores se repiten en silencio. Una cultura de aprendizaje empieza por hacer seguro preguntar.",
+      "note": "Encadena dos relaciones causales para llegar a una conclusión clara."
+    },
+    {
+      "context": "ventas",
+      "text": "El filtro del aire acondicionado sucio obliga al motor a trabajar más para enfriar lo mismo, y eso se nota en el recibo de luz y en la vida del equipo. Con el mantenimiento trimestral, el motor trabaja menos y usted paga menos.",
+      "note": "Explica el mecanismo técnico de forma sencilla para que el cliente entienda el beneficio."
+    },
+    {
+      "context": "redes",
+      "text": "No te cansas por publicar mucho; te cansas por publicar sin plan, porque cada día empiezas desde cero. Dedica una hora el domingo a planear la semana y verás la diferencia.",
+      "note": "Corrige una causa equivocada y propone una acción coherente con la causa real."
+    }
+  ],
+  "incorrect": [
+    {
+      "text": "Desde que contratamos a la nueva recepcionista, llueve todas las tardes. Algo tiene que ver ella.",
+      "why": "Falacia post hoc: que algo ocurra después de otro hecho no significa que sea su consecuencia. No hay ningún mecanismo que los conecte."
+    },
+    {
+      "text": "En las colonias donde se venden más helados también hay más quemaduras de sol; por lo tanto, los helados provocan quemaduras.",
+      "why": "Correlación no es causalidad: ambas cosas aumentan por una tercera causa, el calor y la exposición al sol."
+    },
+    {
+      "text": "Si permitimos que los empleados trabajen un viernes desde casa, después querrán no venir nunca, luego dejarán de trabajar y la empresa quebrará.",
+      "why": "Pendiente resbaladiza: encadena consecuencias cada vez más extremas sin evidencia de que una lleve necesariamente a la siguiente."
+    },
+    {
+      "text": "Los jóvenes leen menos solo por culpa de los celulares.",
+      "why": "Causa única: reduce un fenómeno complejo a una sola causa e ignora otras posibles. Además, afirma la relación sin explicarla ni respaldarla."
+    }
+  ],
+  "mistakes": [
+    "Concluir que una cosa causó otra solo porque ocurrió antes (post hoc).",
+    "Confundir correlación con causalidad: dos cosas que varían juntas pueden tener una tercera causa común o una relación inversa.",
+    "Reducir un problema complejo a una sola causa.",
+    "Exagerar las consecuencias en cadena para asustar al público (pendiente resbaladiza).",
+    "Afirmar la relación sin explicar el mecanismo ni ofrecer evidencia."
+  ],
+  "differences": [
+    {
+      "vs": "escenarios-futuros",
+      "text": "La proyección de escenarios futuros pinta cómo será el mañana para inspirar o advertir; el argumento de causa y efecto justifica por qué ese futuro ocurriría. Combinados, el escenario emociona y la causalidad lo hace creíble."
+    },
+    {
+      "vs": "argumento-deductivo",
+      "text": "El deductivo garantiza la conclusión si las premisas son verdaderas y la forma es válida; el causal, en la mayoría de los casos, ofrece una conclusión probable que depende de la evidencia. «Si…, entonces…» puede ser una regla lógica o una predicción causal: no es lo mismo."
+    },
+    {
+      "vs": "argumento-evidencias",
+      "text": "La evidencia muestra que algo ocurrió; el argumento causal explica por qué ocurrió y qué lo provocó. Una relación causal sin evidencia es una suposición; una evidencia sin explicación causal es solo un dato."
+    }
+  ],
+  "naturalness": [
+    "Usa conectores sencillos: «porque», «por eso», «como resultado», «cuando… entonces…».",
+    "Explica el mecanismo con un ejemplo concreto antes que con términos técnicos.",
+    "Reconoce cuando hay varias causas: «no es la única razón, pero sí la que podemos cambiar hoy».",
+    "Habla en condicional cuando predices: «es probable que…» suena más honesto que «seguro pasará».",
+    "Cierra siempre con lo que conviene hacer; la causalidad cobra sentido cuando lleva a una acción."
+  ],
+  "identify": [
+    {
+      "type": "single",
+      "prompt": "¿Cuál de estas frases presenta un argumento de causa y efecto bien construido?",
+      "options": [
+        "Cada vez que uso mi camisa azul, mi equipo gana el partido.",
+        "Las plantas de la oficina se secaron porque las movimos junto a la ventana, donde el sol directo de la tarde evapora el agua en pocas horas.",
+        "La puntualidad, la disciplina y el orden son fundamentales.",
+        "¿Te has preguntado por qué todo te sale mal?"
+      ],
+      "answers": [1],
+      "explanation": "Identifica una causa (el cambio de lugar), un efecto (las plantas secas) y explica el mecanismo (el sol directo evapora el agua).",
+      "optionNotes": [
+        "Es una coincidencia: no hay mecanismo que conecte la camisa con el resultado.",
+        "Correcta: causa, efecto y mecanismo explicados.",
+        "Es una enumeración de valores, no una relación causal.",
+        "Es una pregunta retórica, sin argumento causal."
+      ]
+    },
+    {
+      "type": "multi",
+      "prompt": "Selecciona las frases que cometen un error de razonamiento causal (post hoc, correlación tomada como causa o pendiente resbaladiza).",
+      "options": [
+        "Cambié de corte de cabello y al día siguiente me ofrecieron el empleo; el corte me consiguió el trabajo.",
+        "Si no damos mantenimiento al techo, el agua seguirá filtrándose y dañará la instalación eléctrica.",
+        "Las personas que tienen más libros en casa ganan más dinero; si compras libros, ganarás más.",
+        "Si dejo que mi hijo coma un dulce hoy, mañana querrá diez y terminará comiendo solo dulces toda su vida."
+      ],
+      "answers": [0, 2, 3],
+      "explanation": "La primera es post hoc, la tercera toma una correlación como causa (puede haber factores comunes, como la educación o el entorno) y la cuarta es una pendiente resbaladiza.",
+      "optionNotes": [
+        "Error post hoc: ocurrir antes no es causar.",
+        "Relación causal razonable con un mecanismo físico claro.",
+        "Error: correlación no es causalidad; comprar libros no causa ingresos.",
+        "Error: pendiente resbaladiza con consecuencias exageradas."
+      ]
+    },
+    {
+      "type": "single",
+      "prompt": "Un compañero dice: «Desde que llegó el nuevo gerente bajaron las ventas, así que él es el problema». ¿Qué respuesta evalúa mejor su argumento?",
+      "options": [
+        "Tienes razón, se nota que no sabe lo que hace.",
+        "Antes de culparlo, revisemos qué más cambió en esas fechas: precios, temporada, competencia o proveedores.",
+        "No me importa lo que digas, a mí me cae bien.",
+        "Mejor no hablemos de eso."
+      ],
+      "answers": [1],
+      "explanation": "Detecta el riesgo de post hoc y propone buscar otras causas posibles antes de concluir.",
+      "optionNotes": [
+        "Acepta la falacia sin examinarla.",
+        "Correcta: busca causas alternativas antes de aceptar la relación.",
+        "Responde con una preferencia personal, no con razones.",
+        "Evita la conversación sin evaluar el argumento."
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "type": "transform",
+      "instruction": "Transforma esta petición en un argumento de causa y efecto que explique el mecanismo.",
+      "original": "Necesitamos más capacitación para el equipo nuevo.",
+      "hints": [
+        "¿Qué efecto concreto estás viendo por la falta de capacitación?",
+        "Explica cómo una cosa lleva a la otra y qué cambiaría con la acción."
+      ],
+      "solutions": [
+        "Como el equipo nuevo no conoce el sistema de inventario, captura los pedidos a mano y comete errores que luego tenemos que corregir. Si los capacitamos dos horas esta semana, dejamos de perder ese tiempo cada día.",
+        "Cuando alguien no sabe a quién escalar una queja, la queja espera, y el cliente se molesta más mientras espera. Una capacitación corta sobre el proceso reduce esa espera desde el primer día."
+      ]
+    },
+    {
+      "type": "transform",
+      "instruction": "Corrige esta falacia post hoc: reescríbela como un argumento causal responsable que considere otras causas y proponga cómo comprobarla.",
+      "original": "Empezamos a poner música en la tienda y subieron las ventas. La música vende.",
+      "hints": [
+        "¿Qué otras cosas cambiaron en el mismo periodo?",
+        "Propón una forma sencilla de comprobar si la música influye."
+      ],
+      "solutions": [
+        "Las ventas subieron el mismo mes en que pusimos música, pero también empezó la temporada de regalos. Para saber si la música influye, probemos dos semanas con música y dos sin ella fuera de temporada, y comparemos.",
+        "Puede que la música ayude porque los clientes se quedan más tiempo, pero aún no lo sabemos. Propongo registrar cuánto tiempo permanecen en la tienda con y sin música antes de sacar conclusiones."
+      ]
+    },
+    {
+      "type": "construct",
+      "instruction": "Crea un argumento de causa y efecto para un discurso sobre un problema de tu comunidad: explica la causa, el mecanismo y la acción que propones.",
+      "original": null,
+      "hints": [
+        "Elige un efecto visible: basura en la calle, tráfico, poca participación vecinal.",
+        "Evita culpar a una sola causa sin explicación; muestra el mecanismo."
+      ],
+      "solutions": [
+        "En nuestra calle hay basura acumulada los lunes porque el camión pasa el domingo temprano y casi nadie lo sabe; las bolsas se sacan tarde y se quedan dos días afuera. Si avisamos el horario en el grupo vecinal, la basura saldrá a tiempo.",
+        "Pocos vecinos vienen a las juntas porque se hacen a las seis de la tarde, cuando la mayoría sigue en camino a casa. Si las movemos a las ocho, más personas podrán participar en las decisiones que nos afectan a todos."
+      ]
+    }
+  ],
+  "oral": [
+    {
+      "prompt": "Explica en 45 segundos por qué un hábito tuyo (bueno o malo) produce cierto resultado en tu día, describiendo el mecanismo.",
+      "context": "cotidiano",
+      "prepSeconds": 15,
+      "speakSeconds": 45,
+      "minUses": 1
+    },
+    {
+      "prompt": "En 60 segundos, diagnostica ante tu equipo la causa de un problema de trabajo: descarta al menos una causa alternativa y propone una acción.",
+      "context": "liderazgo",
+      "prepSeconds": 20,
+      "speakSeconds": 60,
+      "minUses": 2
+    },
+    {
+      "prompt": "Durante 90 segundos, defiende una propuesta en un debate encadenando dos relaciones causales y, después, señala con respeto un error causal (post hoc o correlación) en la postura contraria.",
+      "context": "debate",
+      "prepSeconds": 30,
+      "speakSeconds": 90,
+      "minUses": 3
+    }
+  ],
+  "professional": {
+    "context": "negocios",
+    "prompt": "La dirección te pregunta: «¿Por qué crees que bajaron los resultados de tu área?». Responde en 60 segundos con un argumento de causa y efecto honesto: causa, mecanismo, evidencia y acción."
+  },
+  "combinesWith": ["argumento-evidencias", "escenarios-futuros", "llamado-accion", "concesion"],
+  "selfCheck": [
+    "Puedo explicar el mecanismo que une una causa con su efecto.",
+    "Distingo una relación causal de una simple coincidencia o correlación.",
+    "Reconozco la falacia post hoc y la pendiente resbaladiza.",
+    "Considero otras causas posibles antes de sacar conclusiones.",
+    "Uso la causalidad para proponer acciones concretas al hablar."
+  ]
+}

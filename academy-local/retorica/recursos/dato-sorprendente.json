@@ -1,0 +1,161 @@
+{
+  "id": "dato-sorprendente",
+  "level": "principiante",
+  "pronunciation": null,
+  "alsoIn": ["argumentos"],
+  "simple": "Es comenzar o reforzar tu mensaje con un hecho real que el público no conocía y que le hace decir «no lo sabía». Ese hecho siempre debe ser verdadero y poder comprobarse.",
+  "technical": "Estrategia discursiva de apertura que presenta un hecho verificable, inesperado o poco conocido para captar la atención y dar peso al tema. Se apoya en el logos y su eficacia depende por completo de la exactitud de la información y de la claridad de su fuente.",
+  "purpose": "Despierta curiosidad, da relevancia inmediata al tema y, cuando la información es confiable, fortalece tu credibilidad.",
+  "when": "Funciona para abrir una presentación, justificar por qué importa un problema o cambiar la percepción del público. Úsalo solo si conoces la fuente y la puedes citar; si no estás seguro de un dato, no lo digas: un dato inventado o mal recordado destruye tu credibilidad en segundos.",
+  "how": [
+    "Busca un hecho real relacionado con tu mensaje: tus propios registros, tu experiencia o una fuente confiable que hayas consultado directamente.",
+    "Verifica el dato antes de usarlo y anota de dónde viene; si no puedes comprobarlo, descártalo.",
+    "Exprésalo de forma sencilla y concreta, con una comparación que el público pueda imaginar.",
+    "Menciona la fuente con naturalidad («en nuestros registros», «según el informe que publicó…»).",
+    "Conecta el dato con tu idea central: explica qué significa para tu público."
+  ],
+  "formula": "Te voy a contar algo que descubrí: X. Y eso significa Y.",
+  "formulaNote": "Es una manera de presentarlo. Lo indispensable no es la frase, sino que el dato sea verificable, que digas de dónde sale y que expliques por qué importa.",
+  "ordinary": {
+    "before": "Muchos clientes tienen problemas para usar nuestra aplicación.",
+    "after": "Revisé una por una las llamadas que recibimos este mes: casi todas eran de clientes que no encontraban el mismo botón."
+  },
+  "examples": [
+    { "context": "negocios", "text": "De los cuarenta clientes que visité este trimestre, solo tres conocían nuestro servicio de mantenimiento. No es un problema de producto, es un problema de comunicación.", "note": "Usa datos propios, concretos y comprobables, y explica su significado." },
+    { "context": "liderazgo", "text": "Revisé el calendario del equipo: la semana pasada tuvimos más horas de juntas que horas de trabajo enfocado.", "note": "Un dato que el propio equipo puede verificar provoca reflexión inmediata." },
+    { "context": "conferencia", "text": "La luz de algunas de las estrellas que ves esta noche salió de ellas mucho antes de que tú nacieras. Lo que miras en el cielo es, en parte, el pasado.", "note": "Un hecho científico conocido y no numérico, que sirve de puente a una reflexión." },
+    { "context": "ventas", "text": "Cuando revisé su factura del último año, encontré que pagó cada mes por dos servicios que nunca usó.", "note": "Un dato verificado en los documentos del propio cliente." },
+    { "context": "certamen", "text": "En mi comunidad, la biblioteca más cercana está a dos horas en camión. Por eso mi proyecto empieza con una biblioteca móvil.", "note": "Un hecho de su propia realidad, que el jurado no conocía, justifica su propuesta." },
+    { "context": "redes", "text": "Este año anoté cada libro que terminé. Descubrí que leí más en los trayectos del metro que en todo mi tiempo libre en casa.", "note": "Un dato personal, honesto y sorprendente que genera conversación." },
+    { "context": "presentacion", "text": "Cronometré el proceso de alta de un cliente nuevo: hoy le pedimos los mismos datos en cuatro pantallas distintas.", "note": "Un hallazgo propio y medible que hace evidente el problema." }
+  ],
+  "incorrect": [
+    { "text": "Está comprobado que casi nadie recuerda lo que escucha en una conferencia.", "why": "No menciona fuente ni se puede verificar. Decir «está comprobado» sin respaldo es una forma de inventar datos." },
+    { "text": "Dicen por ahí que los peces dorados solo recuerdan las cosas unos segundos.", "why": "Es una creencia popular que el hablante nunca comprobó, presentada como hecho. Repetir datos que «circulan» sin revisar su origen pone en riesgo tu credibilidad." },
+    { "text": "Hoy les voy a dar muchos datos, cifras y números muy interesantes sobre nuestro mercado.", "why": "Anunciar datos no es presentar un dato sorprendente; además, saturar de cifras diluye el impacto." }
+  ],
+  "mistakes": [
+    "Inventar, redondear a conveniencia o exagerar un dato para que impacte más.",
+    "Repetir datos que circulan en redes o en cadenas de mensajes sin revisar su origen.",
+    "Presentar demasiadas cifras seguidas, de modo que el público no retiene ninguna.",
+    "Dar el dato y no explicar qué significa ni por qué importa.",
+    "No poder responder cuando alguien pregunta de dónde viene la información."
+  ],
+  "differences": [
+    { "vs": "afirmacion-provocadora", "text": "La afirmación provocadora sorprende con una opinión que debes defender; el dato sorprendente sorprende con un hecho comprobable." },
+    { "vs": "argumento-evidencias", "text": "El argumento basado en evidencias usa datos para demostrar una conclusión; el dato sorprendente usa un hecho para captar la atención, aunque también puede servir de evidencia." },
+    { "vs": "hiperbole", "text": "La hipérbole exagera a propósito y nadie la toma literalmente; un dato nunca debe exagerarse, porque se presenta como verdad." }
+  ],
+  "naturalness": [
+    "Prefiere los datos que tú mismo obtuviste: tus registros, tus clientes, tu experiencia.",
+    "Cita la fuente en pocas palabras y sin solemnidad.",
+    "Traduce los números a algo que se pueda imaginar: una sala, un día, una persona.",
+    "Haz una pausa después del dato para que el público lo procese.",
+    "Si te preguntan algo que no sabes, dilo con honestidad y ofrece averiguarlo."
+  ],
+  "identify": [
+    {
+      "type": "single",
+      "prompt": "¿Cuál de estas aperturas usa correctamente un dato sorprendente?",
+      "options": [
+        "Todo el mundo sabe que la mayoría de la gente odia su trabajo.",
+        "Revisé las encuestas de salida de nuestra empresa: casi todas las personas que renunciaron mencionaron la falta de reconocimiento, no el sueldo.",
+        "¿Alguna vez te has preguntado por qué renuncia la gente?",
+        "El trabajo es un viaje que todos hacemos juntos."
+      ],
+      "answers": [1],
+      "explanation": "Presenta un hallazgo concreto, inesperado y verificable en los propios registros de la empresa.",
+      "optionNotes": [
+        "Es una generalización sin fuente, presentada como si fuera un hecho.",
+        "Correcta: dato propio, comprobable y relevante.",
+        "Es una pregunta retórica.",
+        "Es una metáfora."
+      ]
+    },
+    {
+      "type": "multi",
+      "prompt": "Selecciona las prácticas correctas al usar un dato sorprendente.",
+      "options": [
+        "Verificar el dato y saber de dónde viene antes de decirlo.",
+        "Redondear la cifra hacia arriba para que suene más impactante.",
+        "Explicar qué significa el dato para tu público.",
+        "Repetir un dato que leíste en una cadena de mensajes porque suena interesante."
+      ],
+      "answers": [0, 2],
+      "explanation": "Un dato sorprendente solo funciona si es verdadero y si el público entiende por qué importa.",
+      "optionNotes": [
+        "Correcta: la verificación es indispensable.",
+        "Alterar el dato es faltar a la verdad.",
+        "Correcta: el dato debe conectar con tu mensaje.",
+        "Un dato sin fuente confiable puede ser falso."
+      ]
+    },
+    {
+      "type": "single",
+      "prompt": "Quieres abrir una junta para proponer mejorar el servicio al cliente, pero no tienes estudios externos. ¿Qué opción es la más adecuada?",
+      "options": [
+        "Inventar una cifra creíble; nadie la va a revisar.",
+        "Decir «los expertos coinciden» sin mencionar a ninguno.",
+        "Compartir lo que encontraste al leer las quejas que recibió tu área el último mes.",
+        "No mencionar ningún hecho y hablar solo de lo que sientes."
+      ],
+      "answers": [2],
+      "explanation": "Tus propios registros son un dato real, verificable y cercano para tu público.",
+      "optionNotes": [
+        "Inventar datos es deshonesto y, si se descubre, destruye tu credibilidad.",
+        "Es una atribución vaga que no se puede comprobar.",
+        "Correcta: dato propio, comprobable y relevante.",
+        "Pierdes la oportunidad de apoyar tu propuesta con hechos."
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "type": "transform",
+      "instruction": "Transforma la frase en un dato sorprendente usando solo información que tú podrías comprobar.",
+      "original": "En mi escuela se desperdicia mucha comida.",
+      "hints": ["Piensa en algo que podrías observar o contar tú mismo: un día, una semana, un comedor.", "Hazlo concreto y explica por qué importa."],
+      "solutions": [
+        "Durante una semana me quedé al final del recreo junto a los botes de basura: conté cada día más de veinte tortas completas que nadie había mordido.",
+        "Le pregunté a la cocinera de la cafetería qué pasa con lo que sobra: todos los viernes tira una olla entera de comida que nadie llegó a probar."
+      ]
+    },
+    {
+      "type": "transform",
+      "instruction": "Convierte esta queja general en un dato sorprendente basado en tus propios registros de trabajo.",
+      "original": "Perdemos mucho tiempo en correos.",
+      "hints": ["¿Qué podrías medir tú mismo durante una semana?", "Presenta el hallazgo y su consecuencia."],
+      "solutions": [
+        "Durante una semana anoté cuánto tiempo pasé respondiendo correos: fue más tiempo del que dediqué a mi proyecto principal.",
+        "Conté los correos que recibí el lunes pasado: más de la mitad eran respuestas de «enterado» a mensajes en los que yo ni siquiera tenía que participar."
+      ]
+    },
+    {
+      "type": "construct",
+      "instruction": "Crea una apertura con un dato sorprendente para una charla sobre hábitos. Usa un dato personal o un hecho general no numérico que sepas que es cierto.",
+      "original": null,
+      "hints": ["Puedes registrar algo de tu propia rutina: cuántas veces revisas el celular, cuánto caminas, cuándo te duermes.", "Explica qué descubriste y por qué te hizo cambiar."],
+      "solutions": [
+        "Una semana activé el contador de uso de mi celular. Descubrí que lo desbloqueaba antes de terminar de despertarme y que la última cosa que veía cada noche era una pantalla.",
+        "Durante un mes anoté a qué hora me dormía. Descubrí que los días que mejor trabajaba no eran los que más horas dormía, sino los que me acostaba a la misma hora."
+      ]
+    }
+  ],
+  "oral": [
+    { "prompt": "Comparte en 40 segundos algo sorprendente que descubriste observando tu propia rutina y explica qué significa para ti.", "context": "cotidiano", "prepSeconds": 20, "speakSeconds": 40, "minUses": 1 },
+    { "prompt": "Abre una presentación de 60 segundos para tu equipo con un dato tomado de tus propios registros de trabajo y conviértelo en una propuesta de mejora.", "context": "presentacion", "prepSeconds": 30, "speakSeconds": 60, "minUses": 1 },
+    { "prompt": "Defiende durante 90 segundos un proyecto que te importe usando dos datos verificables (propios o de una fuente que puedas citar) y explica la fuente de cada uno.", "context": "negocios", "prepSeconds": 45, "speakSeconds": 90, "minUses": 2 }
+  ],
+  "professional": {
+    "context": "ventas",
+    "prompt": "Vas a presentar una propuesta a un cliente que ya conoces. Prepara una apertura de 45 segundos con un dato sorprendente obtenido de la información real de ese cliente (sus pedidos, sus tiempos o sus quejas) y explica qué significa para él."
+  },
+  "combinesWith": ["pregunta-retorica", "argumento-evidencias", "causa-efecto", "llamado-accion"],
+  "selfCheck": [
+    "Puedo explicar qué es un dato sorprendente y por qué debe ser verificable.",
+    "Nunca uso datos que no puedo comprobar ni citar.",
+    "Sé obtener datos de mi propia experiencia y mis propios registros.",
+    "Explico siempre qué significa el dato para mi público.",
+    "Sé responder con honestidad si me preguntan por una fuente que no conozco."
+  ]
+}

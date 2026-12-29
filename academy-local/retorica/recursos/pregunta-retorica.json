@@ -1,0 +1,160 @@
+{
+  "id": "pregunta-retorica",
+  "level": "principiante",
+  "pronunciation": null,
+  "alsoIn": ["emocion", "argumentos"],
+  "simple": "Es una pregunta que haces sin esperar que nadie te conteste, porque la respuesta ya está clara para todos. La usas para afirmar algo con más fuerza o para hacer pensar.",
+  "technical": "Figura de pensamiento, también llamada interrogación retórica o erotema, que formula una pregunta cuya respuesta se da por implícita o evidente. No busca información: funciona como una afirmación o negación enfática y como invitación a la reflexión.",
+  "purpose": "Involucra mentalmente al público, que responde en silencio, y hace que tu idea se sienta como una conclusión propia en lugar de una imposición.",
+  "when": "Funciona en aperturas, en el momento de sacar una conclusión y para remarcar algo que el público ya intuye. Evítala cuando la respuesta no sea obvia o pueda ser la contraria a la que esperas: alguien puede contestarte en voz alta y desarmar tu punto.",
+  "how": [
+    "Decide qué afirmación quieres reforzar.",
+    "Conviértela en una pregunta cuya única respuesta razonable sea esa afirmación.",
+    "Revisa que la respuesta sea evidente para tu público concreto, no solo para ti.",
+    "Formúlala con entonación de pregunta y haz una pausa breve para que la respondan en su mente.",
+    "Sigue adelante sin contestarla; si la contestas tú, ya es otra figura (hipófora)."
+  ],
+  "formula": "¿Quién de nosotros no ha… ? / ¿De verdad vale la pena… ?",
+  "formulaNote": "Son solo dos plantillas. También sirven estructuras como «¿Hasta cuándo…?», «¿Qué sentido tiene…?» o «¿Acaso no…?», siempre que la respuesta quede implícita.",
+  "ordinary": {
+    "before": "Todos hemos sentido miedo antes de hablar en público.",
+    "after": "¿Quién de los que estamos aquí no ha sentido que le tiemblan las manos antes de tomar el micrófono?"
+  },
+  "examples": [
+    { "context": "certamen", "text": "¿De qué sirve una corona si no la usas para abrir puertas a quienes nunca las han visto abiertas?", "note": "La respuesta implícita («de nada») refuerza su visión de servicio." },
+    { "context": "liderazgo", "text": "¿Cómo vamos a pedirle puntualidad al equipo si nosotros llegamos tarde a cada junta?", "note": "Nadie necesita contestar: la incoherencia queda expuesta y la conclusión la saca el grupo." },
+    { "context": "ventas", "text": "¿Cuántas horas más quiere seguir perdiendo cada semana en capturar datos a mano?", "note": "Hace que el cliente sienta el costo de no cambiar sin que el vendedor lo diga." },
+    { "context": "cotidiano", "text": "¿Acaso hay algo mejor que una comida con las personas que quieres después de una semana difícil?", "note": "Expresa una emoción compartida; la respuesta es un «no» que todos sienten." },
+    { "context": "debate", "text": "Si el proyecto realmente funciona, ¿por qué nadie ha querido mostrar sus resultados?", "note": "Siembra una duda razonable sin acusar directamente." },
+    { "context": "redes", "text": "¿Por qué esperamos a enero para empezar algo que podríamos empezar hoy?", "note": "Breve y directa, invita a comentar y a reflexionar." },
+    { "context": "conferencia", "text": "¿En qué momento dejamos de hacer preguntas como cuando éramos niños?", "note": "Abre la reflexión central de una charla sobre curiosidad." }
+  ],
+  "incorrect": [
+    { "text": "¿Alguien sabe a qué hora termina la reunión?", "why": "Es una pregunta real: busca un dato y espera una respuesta. No es retórica." },
+    { "text": "¿Será que la inteligencia artificial cambiará nuestro trabajo? Sí, y lo hará de tres maneras.", "why": "La pregunta se contesta enseguida; eso es una hipófora, no una pregunta retórica." },
+    { "text": "¿No creen que mi propuesta es la mejor de todas las que se han presentado hoy?", "why": "La respuesta no es evidente para el público y suena a pedir aprobación. Alguien puede responder que no." }
+  ],
+  "mistakes": [
+    "Hacer preguntas cuya respuesta no es obvia, con lo que el público se queda confundido o responde lo contrario.",
+    "Encadenar demasiadas preguntas seguidas hasta que el discurso parece un interrogatorio.",
+    "Decirla con tono de afirmación o sin pausa, de modo que nadie alcanza a pensar la respuesta.",
+    "Usarla para presionar o hacer sentir mal al público en lugar de invitarlo a reflexionar."
+  ],
+  "differences": [
+    { "vs": "hipofora", "text": "En la pregunta retórica la respuesta queda implícita y nadie la dice; en la hipófora tú mismo formulas la pregunta y la respondes de inmediato." },
+    { "vs": "exclamacion-retorica", "text": "Ambas expresan emoción e intensidad, pero la exclamación retórica afirma con énfasis («¡Cuánto hemos avanzado!») y la pregunta retórica lo hace con forma de interrogación." },
+    { "vs": "apostrofe", "text": "El apóstrofe consiste en dirigirse con vehemencia a alguien o algo; a veces usa preguntas, pero lo que lo define es la invocación, no la interrogación." }
+  ],
+  "naturalness": [
+    "Usa una o dos en toda la intervención; una pregunta bien colocada pesa más que diez.",
+    "Mira al público y deja un silencio corto después de formularla.",
+    "Pregunta sobre experiencias comunes: el público responde más rápido cuando lo ha vivido.",
+    "Ensaya la entonación: que suene a pregunta sincera, no a reproche."
+  ],
+  "identify": [
+    {
+      "type": "single",
+      "prompt": "¿Cuál de estas frases es una pregunta retórica?",
+      "options": [
+        "¿Me puedes pasar la presentación por correo?",
+        "¿Qué aprendí este año? Aprendí a pedir ayuda.",
+        "¿Quién no ha querido rendirse alguna vez a mitad del camino?",
+        "¡Qué orgullo verlos llegar hasta aquí!"
+      ],
+      "answers": [2],
+      "explanation": "Nadie espera respuesta: todos saben que la respuesta es «nadie», y la pregunta sirve para conectar con esa experiencia común.",
+      "optionNotes": [
+        "Es una petición real que espera respuesta.",
+        "Se pregunta y se responde: es una hipófora.",
+        "Correcta: la respuesta está implícita y el público la piensa en silencio.",
+        "Es una exclamación retórica."
+      ]
+    },
+    {
+      "type": "multi",
+      "prompt": "Selecciona todas las preguntas retóricas.",
+      "options": [
+        "¿Hasta cuándo vamos a posponer la conversación que todos sabemos que hace falta?",
+        "¿A qué hora sale tu vuelo mañana?",
+        "¿Qué tiene de malo equivocarse si de cada error sale una mejora?",
+        "¿Por qué elegí esta carrera? Porque quería entender a las personas."
+      ],
+      "answers": [0, 2],
+      "explanation": "Las dos preguntas correctas no buscan información: afirman algo («ya es momento», «equivocarse no tiene nada de malo») con forma de pregunta.",
+      "optionNotes": [
+        "Correcta: implica que la conversación ya no debe posponerse.",
+        "Pregunta informativa: espera una hora como respuesta.",
+        "Correcta: la respuesta implícita es «nada».",
+        "Hipófora: la pregunta se responde enseguida."
+      ]
+    },
+    {
+      "type": "single",
+      "prompt": "En una reunión de ventas, ¿qué intervención usa mejor una pregunta retórica?",
+      "options": [
+        "¿Cuántos usuarios tienen actualmente en el sistema?",
+        "¿Qué cliente quiere esperar tres semanas por una respuesta que podría tener en un día?",
+        "¿Qué incluye el paquete? Incluye instalación, capacitación y soporte.",
+        "¿Podríamos agendar la siguiente llamada para el jueves?"
+      ],
+      "answers": [1],
+      "explanation": "La respuesta es evidente («ninguno») y hace sentir el problema de la espera sin necesidad de explicarlo.",
+      "optionNotes": [
+        "Es una pregunta de diagnóstico: necesitas la respuesta.",
+        "Correcta: respuesta implícita y efecto de reflexión.",
+        "Es una hipófora que organiza la información.",
+        "Es una pregunta real para coordinar."
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "type": "transform",
+      "instruction": "Transforma esta afirmación en una pregunta retórica.",
+      "original": "Es importante cuidar la salud mental en el trabajo.",
+      "hints": ["Piensa en una situación que todos reconozcan: cansancio, estrés, desvelos.", "Formula la pregunta de manera que la única respuesta posible confirme tu idea."],
+      "solutions": [
+        "¿De qué sirve cumplir todas las metas del trimestre si terminamos sin ganas de levantarnos el lunes?",
+        "¿Quién puede dar lo mejor de sí cuando lleva semanas durmiendo mal y trabajando con miedo?",
+        "¿Cuánto talento estamos perdiendo por no preguntar a tiempo cómo está nuestra gente?"
+      ]
+    },
+    {
+      "type": "transform",
+      "instruction": "Convierte este argumento de un debate escolar en una pregunta retórica.",
+      "original": "No tiene sentido prohibir los celulares si nadie enseña a usarlos bien.",
+      "hints": ["Busca la contradicción que quieres que el público note.", "Prueba con «¿Qué sentido tiene…?» o «¿Cómo esperamos…?»."],
+      "solutions": [
+        "¿Cómo esperamos que los jóvenes usen bien una herramienta que nunca les enseñamos a usar?",
+        "¿Qué sentido tiene quitar algo que, tarde o temprano, van a volver a tener en la mano?"
+      ]
+    },
+    {
+      "type": "construct",
+      "instruction": "Crea una pregunta retórica para abrir una charla sobre la importancia de escuchar.",
+      "original": null,
+      "hints": ["Recuerda una experiencia común: hablar con alguien que mira su celular.", "Asegúrate de que nadie necesite contestarla en voz alta."],
+      "solutions": [
+        "¿Cuándo fue la última vez que alguien te escuchó sin interrumpirte ni mirar su teléfono?",
+        "¿Cuántas conversaciones importantes hemos perdido por estar pensando en lo que íbamos a responder?"
+      ]
+    }
+  ],
+  "oral": [
+    { "prompt": "Habla 40 segundos sobre por qué vale la pena aprender algo nuevo cada año. Incluye una pregunta retórica y haz una pausa después de ella.", "context": "cotidiano", "prepSeconds": 15, "speakSeconds": 40, "minUses": 1 },
+    { "prompt": "Convence en 60 segundos a tu equipo de reducir las reuniones innecesarias. Usa dos preguntas retóricas en momentos distintos.", "context": "liderazgo", "prepSeconds": 20, "speakSeconds": 60, "minUses": 2 },
+    { "prompt": "Abre y cierra una intervención de 90 segundos sobre la confianza con preguntas retóricas distintas, y desarrolla en medio un argumento claro.", "context": "conferencia", "prepSeconds": 30, "speakSeconds": 90, "minUses": 2 }
+  ],
+  "professional": {
+    "context": "certamen",
+    "prompt": "El jurado te pregunta: «¿Por qué deberías ser tú la ganadora o el ganador?». Responde en 45 segundos e incluye una pregunta retórica que conecte con los valores del certamen."
+  },
+  "combinesWith": ["anafora", "hipofora", "llamado-accion", "realidad-posibilidad"],
+  "selfCheck": [
+    "Puedo explicar qué es una pregunta retórica y por qué no espera respuesta.",
+    "Distingo una pregunta retórica de una hipófora.",
+    "Formulo preguntas cuya respuesta es evidente para mi público.",
+    "Hago una pausa después de la pregunta para que el público la piense.",
+    "Evito usarla como reproche o para presionar."
+  ]
+}

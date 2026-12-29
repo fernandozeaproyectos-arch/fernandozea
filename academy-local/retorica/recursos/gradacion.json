@@ -1,0 +1,159 @@
+{
+  "id": "gradacion",
+  "level": "intermedio",
+  "pronunciation": null,
+  "alsoIn": ["emocion", "inspirar"],
+  "simple": "Consiste en ordenar varias palabras o ideas como una escalera, de menos a más intensidad o de más a menos, para que el mensaje crezca o se concentre.",
+  "technical": "Figura de construcción que dispone una serie de elementos según una progresión de significado, intensidad o tamaño. Si avanza de menor a mayor es gradación ascendente o clímax; si avanza de mayor a menor es gradación descendente o anticlímax. En el uso actual, «anticlímax» también nombra el final que cae de forma inesperada, a veces con efecto humorístico.",
+  "purpose": "Conduce al público paso a paso hacia la idea más fuerte (o hacia la más esencial), genera expectativa y da sensación de movimiento al discurso.",
+  "when": "La ascendente funciona en cierres, llamados a la acción y momentos emotivos; la descendente sirve para enfocar, para mostrar humildad o para un toque de humor. Evítala si los elementos no tienen un orden real de intensidad.",
+  "how": [
+    "Reúne tres o más elementos relacionados con tu idea.",
+    "Decide la dirección: de menor a mayor (clímax) o de mayor a menor (anticlímax).",
+    "Ordénalos de modo que cada paso sea claramente más (o menos) intenso que el anterior.",
+    "Usa una estructura parecida en cada paso para que la progresión se note.",
+    "Acompaña la progresión con la voz: sube o baja la intensidad en cada escalón."
+  ],
+  "formula": "A, B (más que A), C (más que B).",
+  "formulaNote": "Es una forma de representarla, no la única. Puede construirse con palabras sueltas, con frases o con cifras propias, y en dirección ascendente o descendente.",
+  "ordinary": {
+    "before": "Este proyecto puede ayudar a mucha gente.",
+    "after": "Este proyecto puede ayudar a una familia, después a un barrio, luego a una ciudad entera."
+  },
+  "examples": [
+    { "context": "certamen", "text": "Primero lo soñé, después lo intenté, luego lo logré y hoy quiero que otras jóvenes lo logren también.", "note": "Clímax: cada paso avanza hasta la meta de servir a otras personas." },
+    { "context": "liderazgo", "text": "Una buena idea entusiasma a una persona, convence a un equipo y transforma a toda una organización.", "note": "Clímax por alcance: de una persona a toda la organización." },
+    { "context": "ventas", "text": "Le ahorra minutos al día, horas a la semana y días completos al año.", "note": "Clímax de tiempo que vuelve tangible el beneficio." },
+    { "context": "conferencia", "text": "Queríamos cambiar el mundo; luego, nuestro país; después, nuestra ciudad. Hoy sabemos que todo empieza por cambiar nuestra propia casa.", "note": "Anticlímax: de lo más grande a lo más cercano, para enfocar en lo esencial." },
+    { "context": "entrevista", "text": "Empecé archivando documentos, luego atendí clientes, después coordiné un área y hoy dirijo un equipo de doce personas.", "note": "Clímax de trayectoria con datos propios del hablante." },
+    { "context": "cotidiano", "text": "Me propuse correr un maratón, luego una carrera de diez kilómetros, después darle la vuelta al parque. Hoy me conformo con no apagar la alarma.", "note": "Anticlímax humorístico: la caída final genera una sonrisa." },
+    { "context": "redes", "text": "Una semana sin quejarte, un mes sin compararte, un año sin rendirte.", "note": "Clímax en tiempo y en exigencia, ideal para un reto en redes." }
+  ],
+  "incorrect": [
+    { "text": "Lograremos un cambio enorme, mediano y pequeño.", "why": "Va de mayor a menor sin intención clara: suena a error y no a anticlímax deliberado, porque enfría la idea que se quería destacar." },
+    { "text": "Queremos un país próspero, una casa limpia y un mundo en paz.", "why": "Los elementos no siguen ningún orden de intensidad ni de tamaño; saltan de lo grande a lo pequeño y vuelven a lo grande." }
+  ],
+  "mistakes": [
+    "Mezclar elementos sin un orden real de intensidad.",
+    "Usar un anticlímax sin querer y restar fuerza al cierre.",
+    "Hacer escalones demasiado parecidos, que no se perciben como progresión.",
+    "Decir toda la serie con el mismo volumen y ritmo."
+  ],
+  "differences": [
+    { "vs": "tricolon", "text": "El tricolon tiene exactamente tres miembros de forma parecida, que pueden tener el mismo peso; la gradación exige una progresión de intensidad y puede tener tres o más pasos." },
+    { "vs": "enumeracion", "text": "La enumeración lista elementos sin orden necesario; la gradación los ordena de menor a mayor o de mayor a menor." },
+    { "vs": "anadiplosis", "text": "La anadiplosis encadena frases repitiendo la última palabra al inicio de la siguiente; cuando esa cadena avanza en intensidad, se combina con la gradación." },
+    { "vs": "hiperbole", "text": "La hipérbole exagera un solo elemento; la gradación puede terminar en una exageración, pero su esencia es la progresión." }
+  ],
+  "naturalness": [
+    "Piensa en escalones fáciles de imaginar: tiempo, tamaño, número de personas.",
+    "Sube el volumen o la emoción con cada paso en el clímax; baja el ritmo en el anticlímax.",
+    "Usa el anticlímax humorístico solo cuando el ambiente lo permita.",
+    "Tres o cuatro escalones son suficientes para que se note la progresión."
+  ],
+  "identify": [
+    {
+      "type": "single",
+      "prompt": "¿Cuál de estas frases contiene una gradación ascendente (clímax)?",
+      "options": [
+        "Me gusta el café, el té y el chocolate.",
+        "Primero dudé, después me animé y al final me enamoré del proyecto.",
+        "El proyecto, a pesar de todo, salió bien.",
+        "¿Por qué no lo intentamos de nuevo?"
+      ],
+      "answers": [1],
+      "explanation": "Avanza de la duda al ánimo y del ánimo al enamoramiento: cada paso es más intenso.",
+      "optionNotes": [
+        "Enumeración sin orden de intensidad.",
+        "Correcta: progresión clara de menor a mayor.",
+        "Es una oración con inciso, sin progresión.",
+        "Es una pregunta retórica."
+      ]
+    },
+    {
+      "type": "multi",
+      "prompt": "Selecciona todas las frases que contienen una gradación (ascendente o descendente).",
+      "options": [
+        "Un aplauso, una ovación, un estadio entero de pie.",
+        "Prometió un palacio, luego una casa, después un cuarto; al final, un rincón.",
+        "Llegué tarde, comí rápido y me fui.",
+        "La tienda vende ropa, zapatos y accesorios."
+      ],
+      "answers": [0, 1],
+      "explanation": "La primera es un clímax (cada elemento supera al anterior) y la segunda un anticlímax (cada elemento es menor).",
+      "optionNotes": [
+        "Correcta: gradación ascendente.",
+        "Correcta: gradación descendente.",
+        "Es una secuencia de acciones sin progresión de intensidad.",
+        "Es una enumeración sin orden de intensidad."
+      ]
+    },
+    {
+      "type": "single",
+      "prompt": "¿Qué frase usa un anticlímax con intención humorística?",
+      "options": [
+        "Quería conquistar el mundo, luego el país, luego mi colonia. Hoy me conformo con encontrar las llaves.",
+        "Lo pensé, lo planeé y lo hice.",
+        "Mi meta es crecer, aprender y liderar.",
+        "Grande el reto, la recompensa mayor."
+      ],
+      "answers": [0],
+      "explanation": "Desciende de lo más ambicioso a lo más cotidiano y la caída final provoca humor.",
+      "optionNotes": [
+        "Correcta: gradación descendente con remate humorístico.",
+        "Es una secuencia de acciones con leve progresión, sin humor.",
+        "Es un tricolon con tendencia ascendente.",
+        "Es un quiasmo."
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "type": "transform",
+      "instruction": "Transforma la frase en una gradación ascendente.",
+      "original": "La lectura nos beneficia de muchas maneras.",
+      "hints": ["Piensa en escalones: entretiene, enseña, transforma.", "Haz que el último paso sea el más profundo."],
+      "solutions": [
+        "Un libro te entretiene, otro te enseña y, algún día, uno te cambia la vida.",
+        "Leer te informa, te hace pensar y, con el tiempo, te convierte en otra persona."
+      ]
+    },
+    {
+      "type": "transform",
+      "instruction": "Convierte la idea en una gradación descendente (anticlímax) que enfoque lo esencial.",
+      "original": "Para ayudar no hace falta hacer cosas enormes.",
+      "hints": ["Empieza por lo más grande que la gente imagina y baja paso a paso.", "Termina en lo más pequeño y cercano, que es el mensaje."],
+      "solutions": [
+        "No necesitas fundar una organización, ni organizar una campaña, ni siquiera donar dinero: a veces basta con escuchar.",
+        "Pensamos en cambiar el planeta, luego el país, luego la ciudad; el cambio real empieza con un saludo a tu vecino."
+      ]
+    },
+    {
+      "type": "construct",
+      "instruction": "Crea un clímax original para cerrar una presentación de un proyecto ambiental.",
+      "original": null,
+      "hints": ["Usa una progresión de alcance: una persona, una escuela, una ciudad.", "Haz que la voz suba en cada escalón."],
+      "solutions": [
+        "Empieza con una botella reutilizable, sigue con una escuela sin desechables y termina con una ciudad que respira mejor.",
+        "Un árbol da sombra, un parque da vida, un bosque da futuro."
+      ]
+    }
+  ],
+  "oral": [
+    { "prompt": "Cuenta en 40 segundos cómo aprendiste algo difícil, usando una gradación ascendente.", "context": "cotidiano", "prepSeconds": 15, "speakSeconds": 40, "minUses": 1 },
+    { "prompt": "En 60 segundos, presenta el impacto de una propuesta en tu empresa con un clímax de alcance (persona, equipo, organización).", "context": "negocios", "prepSeconds": 20, "speakSeconds": 60, "minUses": 1 },
+    { "prompt": "Durante 90 segundos, habla en una conferencia sobre las metas personales: usa un clímax para inspirar y un anticlímax para enfocar en el primer paso.", "context": "conferencia", "prepSeconds": 30, "speakSeconds": 90, "minUses": 2 }
+  ],
+  "professional": {
+    "context": "certamen",
+    "prompt": "Te preguntan: «¿Cómo vas a impactar a tu comunidad?». Construye una respuesta de 45 segundos con una gradación ascendente que vaya de lo personal a lo colectivo."
+  },
+  "combinesWith": ["tricolon", "anafora", "anadiplosis", "llamado-accion"],
+  "selfCheck": [
+    "Puedo explicar con mis palabras qué es una gradación.",
+    "Distingo el clímax del anticlímax.",
+    "Ordeno ideas en una progresión clara de intensidad.",
+    "Uso la voz para acompañar la progresión.",
+    "Sé cuándo un anticlímax ayuda y cuándo resta fuerza."
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "id": "polisindeton",
+  "level": "intermedio",
+  "pronunciation": "po-li-SÍN-de-ton",
+  "alsoIn": ["emocion"],
+  "simple": "Consiste en repetir una conjunción, como «y» o «ni», delante de cada elemento de una serie, aunque no haga falta, para dar énfasis o un ritmo más pausado.",
+  "technical": "Figura de construcción por adición que reitera las conjunciones coordinantes (sobre todo «y», «ni», «o») más veces de las que exige la gramática, normalmente ante cada miembro de una serie. Produce un efecto de acumulación, insistencia, solemnidad o lentitud.",
+  "purpose": "Subraya cada elemento por separado, transmite abundancia, esfuerzo o cansancio y da al discurso un ritmo solemne o envolvente.",
+  "when": "Úsalo para enfatizar todo lo que se acumuló, para narrar con emoción o para dar peso a un cierre. Evítalo cuando necesitas agilidad o cuando la serie es larga: puede volverse pesado o sonar a muletilla.",
+  "how": [
+    "Elige una serie de elementos que quieras que el público sienta como acumulación.",
+    "Coloca la misma conjunción delante de cada elemento, a veces incluso del primero.",
+    "Ordénalos para que crezcan en intensidad o en emoción.",
+    "Dilo un poco más despacio de lo normal, marcando cada «y» o cada «ni»."
+  ],
+  "formula": "Y A, y B, y C.",
+  "formulaNote": "Es una forma de construirlo, no la única. También funciona con «ni» («ni A, ni B, ni C») o con «o», y la conjunción puede no ir delante del primer elemento («A, y B, y C»).",
+  "ordinary": {
+    "before": "Para organizar la feria ayudaron padres, maestros y alumnos.",
+    "after": "Para organizar la feria llegaron los padres, y los maestros, y los alumnos, y hasta los abuelos con sus recetas."
+  },
+  "examples": [
+    { "context": "certamen", "text": "Y llegaron las mamás, y los abuelos, y los maestros, y hasta los niños más pequeños para pintar juntos su escuela.", "note": "Cada «y» suma una persona más y hace sentir la fuerza de la comunidad." },
+    { "context": "liderazgo", "text": "No importa si llueve, o si se cae el sistema, o si el cliente cambia de idea: este equipo entrega.", "note": "La repetición de «o» acumula obstáculos para resaltar la firmeza del equipo." },
+    { "context": "ventas", "text": "Se lleva el equipo, y la capacitación, y el soporte, y las actualizaciones del primer año.", "note": "Cada conjunción hace que el cliente perciba un beneficio más." },
+    { "context": "entrevista", "text": "Para sacar ese proyecto hubo que negociar, y rediseñar, y convencer a tres áreas, y empezar de nuevo dos veces.", "note": "Transmite el esfuerzo acumulado sin quejarse." },
+    { "context": "conferencia", "text": "Nos equivocamos, y aprendimos, y volvimos a intentarlo, y otra vez caímos, y otra vez nos levantamos.", "note": "El ritmo lento y repetido imita la perseverancia." },
+    { "context": "cotidiano", "text": "Y lavamos, y cocinamos, y ordenamos la casa, y todavía nos quedó tiempo para jugar.", "note": "La acumulación da sensación de día largo y bien aprovechado." },
+    { "context": "debate", "text": "Esta propuesta no tiene presupuesto, ni calendario, ni responsables, ni forma de medir resultados.", "note": "Cada «ni» señala una carencia distinta y la crítica gana peso." },
+    { "context": "redes", "text": "Y me dio miedo, y lo hice, y salió mal, y lo volví a hacer. Eso es emprender.", "note": "Una pequeña historia que avanza a golpes de «y»." }
+  ],
+  "incorrect": [
+    { "text": "Compré pan, leche y huevos.", "why": "Solo usa la conjunción que exige la gramática antes del último elemento. No hay repetición, así que no es polisíndeton." },
+    { "text": "Rápido, fácil, seguro.", "why": "Hace lo contrario: suprime las conjunciones. Es asíndeton." },
+    { "text": "Y entonces, y bueno, y este, y luego, y pues ya.", "why": "Las conjunciones se acumulan como muletillas al improvisar, no para enfatizar elementos con contenido. Suena a nervios, no a recurso." }
+  ],
+  "mistakes": [
+    "Confundir el polisíndeton con la muletilla «y… y… y…» que aparece al hablar sin estructura.",
+    "Usarlo en series largas hasta que el público se cansa.",
+    "Decirlo rápido; pierde el efecto de pausa y peso.",
+    "Acumular elementos de poca importancia que no merecen énfasis."
+  ],
+  "differences": [
+    { "vs": "asindeton", "text": "Son recursos opuestos: el polisíndeton añade y repite conjunciones para dar énfasis o lentitud; el asíndeton las suprime para dar rapidez." },
+    { "vs": "enumeracion", "text": "La enumeración es la serie en sí; el polisíndeton es una manera de unir sus elementos, repitiendo la conjunción ante cada uno." },
+    { "vs": "anafora", "text": "Ambos repiten al inicio de cada miembro, pero el polisíndeton repite solo una conjunción, mientras que la anáfora repite palabras con contenido («cada día…, cada día…»)." }
+  ],
+  "naturalness": [
+    "Úsalo al contar algo que te emocionó: la acumulación surge sola cuando hablas con el corazón.",
+    "Baja el ritmo y apoya ligeramente la voz en cada conjunción.",
+    "Termina con el elemento más fuerte o más sorprendente.",
+    "Grábate: si suena a muletilla, recorta la serie a tres o cuatro elementos."
+  ],
+  "identify": [
+    {
+      "type": "single",
+      "prompt": "¿Cuál de estas frases contiene un polisíndeton?",
+      "options": [
+        "Pensé, dudé, decidí.",
+        "Y reímos, y lloramos, y nos abrazamos al final.",
+        "Lo importante es el equipo. El equipo es lo primero.",
+        "Gracias, gracias, gracias."
+      ],
+      "answers": [1],
+      "explanation": "La conjunción «y» se repite delante de cada verbo, más de lo que exige la gramática.",
+      "optionNotes": [
+        "Es asíndeton: verbos sin conjunciones.",
+        "Correcta: repetición enfática de «y».",
+        "Es anadiplosis: «equipo» cierra una frase y abre la siguiente.",
+        "Es epizeuxis: repetición inmediata de una palabra."
+      ]
+    },
+    {
+      "type": "multi",
+      "prompt": "Selecciona todas las frases construidas con polisíndeton.",
+      "options": [
+        "No tenía mapa, ni brújula, ni señal, ni idea de dónde estaba.",
+        "Trajimos sillas, mesas y manteles.",
+        "Y estudiaste, y trabajaste, y nunca dejaste de ayudar en casa.",
+        "Llegué, vi el problema, lo resolví."
+      ],
+      "answers": [0, 2],
+      "explanation": "En la primera se repite «ni» y en la tercera «y», ante cada elemento de la serie.",
+      "optionNotes": [
+        "Correcta: repetición de «ni» para acumular carencias.",
+        "Usa una sola «y», la que exige la gramática.",
+        "Correcta: repetición enfática de «y».",
+        "Es asíndeton: no hay conjunciones."
+      ]
+    },
+    {
+      "type": "single",
+      "prompt": "Quieres que el jurado sienta todo lo que tu causa ha implicado. ¿Qué frase usa polisíndeton?",
+      "options": [
+        "Mi causa me ha dado aprendizaje, amigos y propósito.",
+        "Mi causa me ha dado noches sin dormir, y kilómetros de camino, y lágrimas, y la alegría más grande de mi vida.",
+        "Mi causa es mi motor, mi brújula, mi hogar.",
+        "¿Qué me ha dado mi causa? Todo."
+      ],
+      "answers": [1],
+      "explanation": "Repite «y» para acumular sacrificios y cerrar con el elemento más emotivo.",
+      "optionNotes": [
+        "Enumeración con la «y» habitual, sin repetición.",
+        "Correcta: acumulación con «y» repetida y cierre culminante.",
+        "Es una serie de metáforas en asíndeton.",
+        "Es una hipófora."
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "type": "transform",
+      "instruction": "Transforma la frase usando polisíndeton.",
+      "original": "Para abrir mi negocio tuve que ahorrar, aprender y arriesgarme.",
+      "hints": ["Pon «y» delante de cada verbo, incluso del primero si quieres más solemnidad.", "Añade un último elemento que sea el más fuerte."],
+      "solutions": [
+        "Para abrir mi negocio tuve que ahorrar, y aprender, y equivocarme, y arriesgarlo todo.",
+        "Y ahorré, y aprendí, y me arriesgué, y un día por fin abrí la puerta de mi negocio."
+      ]
+    },
+    {
+      "type": "transform",
+      "instruction": "Convierte esta crítica en una frase con polisíndeton usando la conjunción «ni».",
+      "original": "El plan no tiene objetivos claros, presupuesto ni fechas.",
+      "hints": ["Coloca «ni» antes de cada carencia.", "Ordena las carencias de menor a mayor gravedad."],
+      "solutions": [
+        "Este plan no tiene fechas, ni presupuesto, ni objetivos claros, ni nadie que se haga responsable.",
+        "Ni fechas, ni presupuesto, ni objetivos: así no podemos aprobarlo."
+      ]
+    },
+    {
+      "type": "construct",
+      "instruction": "Crea un polisíndeton original para agradecer a una persona que te apoyó en un momento difícil.",
+      "original": null,
+      "hints": ["Haz una lista de todo lo que esa persona hizo por ti.", "Únelas con «y» repetida y termina con lo que más te marcó."],
+      "solutions": [
+        "Y me escuchaste, y me prestaste tu tiempo, y creíste en mí cuando yo no podía.",
+        "Me llevaste a mis citas, y cuidaste de mi casa, y me hiciste reír, y nunca me hiciste sentir una carga."
+      ]
+    }
+  ],
+  "oral": [
+    { "prompt": "Cuenta en 45 segundos un día en el que pasaron muchas cosas a la vez. Usa un polisíndeton con «y».", "context": "cotidiano", "prepSeconds": 15, "speakSeconds": 45, "minUses": 1 },
+    { "prompt": "En 60 segundos, reconoce el esfuerzo de tu equipo durante un proyecto exigente. Usa dos polisíndeton, uno con «y» y otro con «ni».", "context": "liderazgo", "prepSeconds": 20, "speakSeconds": 60, "minUses": 2 },
+    { "prompt": "Habla 90 segundos sobre una causa social. Combina dos polisíndeton y un asíndeton para alternar momentos lentos y rápidos.", "context": "certamen", "prepSeconds": 30, "speakSeconds": 90, "minUses": 2 }
+  ],
+  "professional": {
+    "context": "conferencia",
+    "prompt": "Vas a cerrar una conferencia sobre perseverancia. Construye un cierre de 45 segundos que incluya un polisíndeton que acumule los obstáculos y termine con una idea de esperanza."
+  },
+  "combinesWith": ["gradacion", "asindeton", "storytelling", "anecdota-personal"],
+  "selfCheck": [
+    "Puedo explicar con mis palabras qué es el polisíndeton.",
+    "Lo distingo del asíndeton y de la muletilla «y… y…».",
+    "Construyo series con «y», «ni» u «o» que acumulan con intención.",
+    "Lo digo con un ritmo más pausado para que cada elemento pese.",
+    "Sé cuándo me conviene el polisíndeton y cuándo el asíndeton."
+  ]
+}

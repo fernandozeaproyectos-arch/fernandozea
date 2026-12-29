@@ -1,0 +1,162 @@
+{
+  "id": "definicion",
+  "level": "principiante",
+  "pronunciation": null,
+  "alsoIn": ["argumentos"],
+  "simple": "Es explicar con claridad qué significa una palabra o una idea antes de hablar de ella, para que tú y tu público entiendan lo mismo.",
+  "technical": "Estrategia explicativa que delimita el significado de un término señalando su clase general y lo que lo distingue de otros (género próximo y diferencia específica), o bien su función, sus rasgos o lo que no es. En la retórica clásica es además un lugar de argumentación (topos de la definición): quien define el concepto orienta la discusión.",
+  "purpose": "Evita malentendidos, ordena la conversación desde el inicio y te permite fijar el sentido en el que usarás una palabra clave, sobre todo si es abstracta o polémica.",
+  "when": "Úsala cuando un término clave puede entenderse de varias maneras (éxito, liderazgo, calidad, libertad) o cuando tu público no conoce un concepto técnico. Evítala si el término es obvio: definir lo que todos saben suena a relleno o a condescendencia.",
+  "how": [
+    "Elige la palabra clave de tu mensaje: la que, si se entiende mal, arruina todo lo demás.",
+    "Di a qué familia pertenece (es un tipo de hábito, de decisión, de relación…).",
+    "Agrega lo que la distingue de las demás de su familia, en una sola idea.",
+    "Si ayuda, añade lo que no es, para descartar la interpretación equivocada.",
+    "Cierra con una frase que conecte esa definición con lo que vas a decir después."
+  ],
+  "formula": "Para mí, X es [tipo de cosa] que [rasgo que la distingue].",
+  "formulaNote": "Es una forma sencilla de construirla, no la única. También puedes definir por lo que no es («X no es…, es…»), por su función («X sirve para…») o con un caso concreto seguido de la idea general.",
+  "ordinary": {
+    "before": "Hoy les voy a hablar de la resiliencia, que es algo muy importante.",
+    "after": "Hoy les voy a hablar de la resiliencia, que no es aguantar todo sin quejarse: es la capacidad de recuperarte después de un golpe y salir con algo aprendido."
+  },
+  "examples": [
+    { "context": "certamen", "text": "Para mí, la belleza es la coherencia entre lo que muestras y lo que haces cuando nadie te está viendo.", "note": "Redefine un concepto que el jurado espera escuchar de forma superficial." },
+    { "context": "liderazgo", "text": "Delegar no es quitarte trabajo de encima; es confiarle a alguien una responsabilidad junto con la autoridad para cumplirla.", "note": "Descarta la idea equivocada y precisa los dos rasgos esenciales." },
+    { "context": "negocios", "text": "Cuando en esta empresa decimos «cliente satisfecho», nos referimos a uno que vuelve a comprarnos sin que tengamos que llamarlo.", "note": "Convierte una frase vaga en un criterio observable para todo el equipo." },
+    { "context": "conferencia", "text": "Un hábito es una conducta que repites tantas veces en el mismo contexto que ya no necesitas decidirla.", "note": "Género (conducta) y diferencia (ya no requiere decisión), en lenguaje sencillo." },
+    { "context": "debate", "text": "Antes de discutir si las tareas escolares sirven, aclaremos qué entendemos por tarea: trabajo que el alumno hace fuera del horario de clase sin la guía directa del docente.", "note": "Fija el terreno de la discusión para que ambos lados hablen de lo mismo." },
+    { "context": "cotidiano", "text": "Cuando digo que necesito «un momento», me refiero a diez minutos en silencio, no a que me dejes de hablar el resto del día.", "note": "Una definición personal evita un conflicto en una conversación cercana." },
+    { "context": "entrevista", "text": "Entiendo la puntualidad como respetar el tiempo de los demás, y eso incluye avisar a tiempo cuando algo se va a retrasar.", "note": "Muestra criterio propio y amplía el concepto con un rasgo concreto." }
+  ],
+  "incorrect": [
+    { "text": "La motivación es estar motivado para hacer las cosas.", "why": "Es una definición circular: usa la misma palabra que pretende explicar y no aporta nada nuevo." },
+    { "text": "La comunicación es todo: es la vida, el amor, el trabajo, el universo entero.", "why": "No delimita nada. Una definición debe señalar qué sí entra en el concepto y qué no; si todo cabe, no define." },
+    { "text": "Según el diccionario, la palabra «equipo» significa…", "why": "Abrir con el diccionario suele sonar escolar y rara vez aporta tu punto de vista. Funciona mejor una definición propia, clara y útil para tu mensaje." }
+  ],
+  "mistakes": [
+    "Definir con la misma palabra o con una de su familia («el liderazgo es saber liderar»).",
+    "Dar definiciones tan amplias que cualquier cosa encaja en ellas.",
+    "Definir términos que todos conocen y alargar la introducción sin necesidad.",
+    "Acomodar la definición para ganar una discusión, cambiando el sentido común de la palabra sin avisarlo.",
+    "Leer una definición técnica larga en lugar de decirla con tus palabras."
+  ],
+  "differences": [
+    { "vs": "reformulacion", "text": "La definición explica qué es algo y delimita su significado; la reformulación vuelve a decir una idea ya expresada con otras palabras para aclararla o reforzarla. Muchas veces se usan juntas: defines y luego reformulas en lenguaje más cotidiano." },
+    { "vs": "ejemplificacion", "text": "La definición da la idea general; la ejemplificación muestra un caso concreto. Un ejemplo ilustra, pero no sustituye a la definición: un solo caso no dice dónde están los límites del concepto." },
+    { "vs": "perifrasis", "text": "La perífrasis también usa varias palabras para nombrar algo, pero su intención es expresiva o estética («el astro rey» por el sol); la definición busca exactitud y delimitación." },
+    { "vs": "metafora", "text": "Decir «la confianza es un puente» es una metáfora, no una definición: sugiere una semejanza, pero no delimita qué es la confianza. Puedes usar la metáfora después de definir, para que la idea se recuerde." }
+  ],
+  "naturalness": [
+    "Introdúcela con expresiones cercanas: «para mí…», «cuando digo X me refiero a…», «en esta charla, X significa…».",
+    "Prefiere una definición propia y breve a una cita de manual.",
+    "Define solo la palabra clave, no todas las palabras de tu intervención.",
+    "Después de definir, da un ejemplo rápido para aterrizarla."
+  ],
+  "identify": [
+    {
+      "type": "single",
+      "prompt": "¿Cuál de estas frases usa una definición como recurso?",
+      "options": [
+        "La disciplina es como un músculo: crece si la entrenas.",
+        "La disciplina es la capacidad de cumplir lo que decidiste aunque ya no tengas ganas.",
+        "¿Quién no ha dejado algo a medias alguna vez?",
+        "Disciplina, constancia y paciencia: eso pide cualquier meta."
+      ],
+      "answers": [1],
+      "explanation": "Señala qué es la disciplina (una capacidad) y lo que la distingue (cumplir aunque falten las ganas).",
+      "optionNotes": [
+        "Es un símil: compara la disciplina con un músculo, pero no la delimita.",
+        "Correcta: define el concepto con su clase y su rasgo distintivo.",
+        "Es una pregunta retórica.",
+        "Es una enumeración de tres elementos."
+      ]
+    },
+    {
+      "type": "multi",
+      "prompt": "Selecciona las frases que funcionan como definiciones bien construidas.",
+      "options": [
+        "Un presupuesto es un plan que asigna de antemano cuánto dinero irá a cada gasto durante un periodo.",
+        "La empatía es ser empático con los demás.",
+        "Escuchar no es esperar tu turno para hablar; es intentar entender lo que el otro quiere decir.",
+        "El éxito es lo máximo, lo mejor que te puede pasar en la vida."
+      ],
+      "answers": [0, 2],
+      "explanation": "Ambas delimitan el concepto: la primera con clase y rasgo distintivo; la tercera descartando lo que no es y diciendo lo que sí es.",
+      "optionNotes": [
+        "Correcta: clase (plan) y diferencia (asigna el dinero de antemano por periodo).",
+        "Es circular: explica «empatía» con «empático».",
+        "Correcta: definición por negación seguida de una definición positiva.",
+        "Es una valoración entusiasta, no una definición: no dice qué es el éxito."
+      ]
+    },
+    {
+      "type": "single",
+      "prompt": "En un debate sobre el trabajo remoto, ¿qué intervención usa la definición para ordenar la discusión?",
+      "options": [
+        "El trabajo remoto llegó para quedarse, nos guste o no.",
+        "Yo trabajé desde casa un año y fue la mejor etapa de mi carrera.",
+        "Propongo que entendamos «trabajo remoto» como cualquier empleo en el que la mayor parte de la jornada se hace fuera de la oficina.",
+        "¿De verdad alguien extraña el tráfico de cada mañana?"
+      ],
+      "answers": [2],
+      "explanation": "Fija qué se entenderá por el término clave antes de argumentar, para que ambas partes discutan lo mismo.",
+      "optionNotes": [
+        "Es una afirmación tajante, sin definir el término.",
+        "Es una anécdota personal.",
+        "Correcta: delimita el concepto que se va a debatir.",
+        "Es una pregunta retórica."
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "type": "transform",
+      "instruction": "Transforma la frase para que incluya una definición clara del término clave.",
+      "original": "Es importante tener inteligencia emocional en el trabajo.",
+      "hints": ["Pregúntate a qué tipo de cosa pertenece la inteligencia emocional: ¿una capacidad, un hábito, un conocimiento?", "Añade el rasgo que la distingue y conéctala con el trabajo."],
+      "solutions": [
+        "La inteligencia emocional es la capacidad de reconocer lo que sientes y lo que sienten los demás, y de actuar con eso en mente; en el trabajo marca la diferencia en cada conversación difícil.",
+        "En el trabajo no basta con saber hacer las cosas. La inteligencia emocional, entendida como la habilidad de manejar tus emociones sin que ellas te manejen a ti, es lo que te permite hacerlas con otros."
+      ]
+    },
+    {
+      "type": "transform",
+      "instruction": "Reescribe esta frase vaga con una definición por negación («no es…, es…»).",
+      "original": "Ser buen vendedor es muy valioso.",
+      "hints": ["Piensa en la idea equivocada que mucha gente tiene de un vendedor.", "Después de descartarla, di en una sola idea lo que sí es."],
+      "solutions": [
+        "Ser buen vendedor no es convencer a cualquiera de comprar cualquier cosa; es ayudar a cada cliente a encontrar lo que de verdad resuelve su problema.",
+        "Un buen vendedor no es el que más habla, es el que mejor entiende lo que su cliente necesita antes de ofrecerle algo."
+      ]
+    },
+    {
+      "type": "construct",
+      "instruction": "Crea una definición personal de «valentía» para abrir una respuesta en un certamen.",
+      "original": null,
+      "hints": ["Empieza con «Para mí, la valentía es…» y elige la familia: ¿una decisión, una actitud, un acto?", "Agrega el rasgo que la hace distinta de la simple osadía."],
+      "solutions": [
+        "Para mí, la valentía es la decisión de actuar con miedo, no la ausencia de miedo.",
+        "La valentía no es hacer ruido; es sostener lo que crees correcto cuando nadie te aplaude por hacerlo.",
+        "Entiendo la valentía como la disposición a equivocarte en público con tal de intentar algo que vale la pena."
+      ]
+    }
+  ],
+  "oral": [
+    { "prompt": "Explica en 40 segundos qué significa para ti la palabra «amistad». Empieza con una definición propia y cierra con un ejemplo.", "context": "cotidiano", "prepSeconds": 15, "speakSeconds": 40, "minUses": 1 },
+    { "prompt": "Presenta en 60 segundos un concepto de tu trabajo o tus estudios a alguien que no lo conoce. Defínelo, descarta una idea equivocada y da un caso.", "context": "presentacion", "prepSeconds": 20, "speakSeconds": 60, "minUses": 1 },
+    { "prompt": "En 90 segundos, defiende una postura sobre «¿qué hace a una persona exitosa?». Define al menos dos términos clave de forma distinta a como suelen entenderse.", "context": "debate", "prepSeconds": 30, "speakSeconds": 90, "minUses": 2 }
+  ],
+  "professional": {
+    "context": "entrevista",
+    "prompt": "Te preguntan en una entrevista: «¿Qué es para ti trabajar en equipo?». Responde en 45 segundos con una definición propia, un rasgo que la distinga y un ejemplo de tu experiencia."
+  },
+  "combinesWith": ["ejemplificacion", "antitesis", "metafora", "reformulacion"],
+  "selfCheck": [
+    "Puedo explicar qué es una definición y por qué ordena una intervención.",
+    "Construyo definiciones con una clase general y un rasgo distintivo.",
+    "Evito definiciones circulares o tan amplias que no delimitan nada.",
+    "Sé cuándo vale la pena definir un término y cuándo es innecesario.",
+    "Puedo definir un concepto con mis palabras sin sonar a diccionario."
+  ]
+}

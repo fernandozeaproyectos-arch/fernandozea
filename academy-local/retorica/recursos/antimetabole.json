@@ -1,0 +1,159 @@
+{
+  "id": "antimetabole",
+  "level": "avanzado",
+  "pronunciation": "an-ti-me-TÁ-bo-le",
+  "alsoIn": ["argumentos"],
+  "simple": "Consiste en repetir las mismas palabras de una frase, pero en orden inverso, para darle la vuelta a la idea y dejarla grabada.",
+  "technical": "Figura de repetición en la que dos o más palabras de un primer miembro reaparecen en el segundo en orden invertido (A-B / B-A), a veces con cambios de flexión (por ejemplo, de «decide» a «decidir»). Se considera un tipo de quiasmo: el que se forma con las mismas palabras.",
+  "purpose": "Invierte una relación para revelar una idea nueva, corrige un enfoque equivocado y produce frases breves que el público repite.",
+  "when": "Funciona para cerrar, para replantear un problema o para responder una objeción con una frase memorable. Evítala si la inversión no produce un sentido nuevo y verdadero; entonces solo es un juego de palabras.",
+  "how": [
+    "Escribe una frase con dos elementos clave en relación (A hace algo con B).",
+    "Invierte la relación: ahora B hace algo con A.",
+    "Comprueba que la versión invertida diga algo cierto y valioso, no solo ingenioso.",
+    "Une ambas partes con un contraste («no…, sino…») o una consecuencia («…y…»).",
+    "Deja la idea que defiendes en la segunda mitad."
+  ],
+  "formula": "No A para B, sino B para A.",
+  "formulaNote": "Es una forma de construirla, no la única. También funciona con «Si A…, B…; si B…, A…» o con dos frases que intercambian sujeto y complemento.",
+  "ordinary": {
+    "before": "No dejes que el miedo controle tus decisiones.",
+    "after": "No dejes que el miedo decida por ti; decide tú qué hacer con el miedo."
+  },
+  "examples": [
+    { "context": "liderazgo", "text": "Cuida a tu equipo y tu equipo cuidará los resultados; descuida los resultados y verás cómo se descuida el equipo.", "note": "Equipo-resultados / resultados-equipo muestra una relación de ida y vuelta." },
+    { "context": "certamen", "text": "No quiero una corona que me haga importante; quiero hacer importante a la causa que represento con esta corona.", "note": "Invierte quién da valor a quién: la corona a ella o ella a la causa." },
+    { "context": "ventas", "text": "No buscamos clientes para nuestros productos; creamos productos para nuestros clientes.", "note": "Clientes-productos / productos-clientes cambia el enfoque hacia el comprador." },
+    { "context": "conferencia", "text": "No se trata de encontrar tiempo para lo importante, sino de darle importancia al tiempo que ya tienes.", "note": "Tiempo-importante / importancia-tiempo, con un ligero cambio de forma." },
+    { "context": "cotidiano", "text": "En esta casa no se habla para discutir; se discute para hablar mejor.", "note": "Hablar-discutir / discutir-hablar replantea el sentido de una conversación difícil." },
+    { "context": "entrevista", "text": "No vengo a pedirle una oportunidad a la empresa; vengo a ofrecerle a la empresa una oportunidad de crecer conmigo.", "note": "Invierte quién da la oportunidad a quién, con seguridad pero sin arrogancia." },
+    { "context": "debate", "text": "No ajustemos los hechos a nuestra opinión; ajustemos nuestra opinión a los hechos.", "note": "Hechos-opinión / opinión-hechos expresa una postura de honestidad intelectual." }
+  ],
+  "incorrect": [
+    { "text": "Las ideas mueven al mundo y los proyectos lo transforman.", "why": "No repite las mismas palabras invertidas; es una construcción paralela." },
+    { "text": "No como para tener hambre; tengo hambre para comer.", "why": "Invierte las palabras, pero la segunda parte no aporta un sentido verdadero ni útil: es un juego vacío." },
+    { "text": "Cuando las personas que trabajan en el turno de la mañana sienten que sus supervisores de área realmente las respaldan en el día a día, esos supervisores, con el tiempo y casi sin darse cuenta, terminan sintiéndose respaldados por esas mismas personas.", "why": "La inversión existe (personas-supervisores / supervisores-personas), pero la frase es tan larga que el público no percibe el cruce. La antimetábole necesita brevedad." }
+  ],
+  "mistakes": [
+    "Invertir palabras sin comprobar que la nueva frase tenga sentido.",
+    "Copiar antimetáboles famosas en lugar de crear las propias.",
+    "Construir frases tan largas que el público no percibe la inversión.",
+    "Usarla para sonar ingenioso cuando el momento pide sencillez."
+  ],
+  "differences": [
+    { "vs": "quiasmo", "text": "La antimetábole es un tipo de quiasmo: ambas cruzan el orden A-B / B-A, pero la antimetábole repite las mismas palabras, mientras que el quiasmo puede cruzar ideas o funciones con palabras distintas." },
+    { "vs": "antitesis", "text": "La antítesis opone dos ideas contrarias; la antimetábole invierte el orden de las mismas palabras. A menudo se combinan, como en «No ajustemos los hechos a nuestra opinión; ajustemos nuestra opinión a los hechos»." },
+    { "vs": "paradoja", "text": "La paradoja une ideas que parecen contradictorias; la antimetábole puede producir un efecto sorprendente, pero su mecanismo es formal: la inversión de palabras." }
+  ],
+  "naturalness": [
+    "Construye la antimetábole a partir de las palabras que ya usas en tu tema.",
+    "Haz una pausa clara entre las dos mitades.",
+    "Acentúa con la voz las palabras que se invierten.",
+    "Úsala una sola vez por intervención y, de preferencia, cerca del cierre."
+  ],
+  "identify": [
+    {
+      "type": "single",
+      "prompt": "¿Cuál de estas frases es una antimetábole?",
+      "options": [
+        "No hablo porque sé; sé porque escucho.",
+        "No trabajes para tu agenda; haz que tu agenda trabaje para ti.",
+        "Rápido el servicio, la atención cálida.",
+        "Trabaja en silencio y deja que tus resultados hablen."
+      ],
+      "answers": [1],
+      "explanation": "Repite «trabajar» y «agenda» en orden inverso: tú-agenda / agenda-tú.",
+      "optionNotes": [
+        "Hay cruce parcial, pero no repite las mismas palabras («hablo» no vuelve; aparece «escucho»).",
+        "Correcta: «trabajes para tu agenda» / «tu agenda trabaje para ti».",
+        "Es un quiasmo con palabras distintas, no antimetábole.",
+        "Es una antítesis implícita entre silencio y hablar, sin inversión de palabras."
+      ]
+    },
+    {
+      "type": "multi",
+      "prompt": "Selecciona todas las antimetáboles.",
+      "options": [
+        "Si organizas tu tiempo, el tiempo te ayudará a organizarte.",
+        "Fácil la promesa, el cumplimiento difícil.",
+        "Escuchamos a los clientes para que los clientes nos escuchen.",
+        "Quien persevera llega; quien se rinde no."
+      ],
+      "answers": [0, 2],
+      "explanation": "En ambas se repiten las mismas palabras en orden inverso: organizar-tiempo / tiempo-organizar y escuchar-clientes / clientes-escuchar.",
+      "optionNotes": [
+        "Correcta: «organizas tu tiempo» / «el tiempo… a organizarte».",
+        "Es quiasmo de adjetivo y sustantivo con palabras distintas.",
+        "Correcta: nosotros escuchamos a los clientes / los clientes nos escuchan.",
+        "Es una antítesis con paralelismo."
+      ]
+    },
+    {
+      "type": "single",
+      "prompt": "¿Qué afirmación sobre la antimetábole es correcta?",
+      "options": [
+        "Es lo mismo que la antítesis.",
+        "Es un tipo de quiasmo que repite las mismas palabras en orden inverso.",
+        "Es cualquier repetición al final de varias frases.",
+        "Solo existe en la poesía."
+      ],
+      "answers": [1],
+      "explanation": "La antimetábole es el quiasmo que se forma con las mismas palabras invertidas.",
+      "optionNotes": [
+        "La antítesis opone ideas; no exige invertir palabras.",
+        "Correcta.",
+        "Eso describe la epífora.",
+        "Es muy común en discursos, entrevistas y publicidad."
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "type": "transform",
+      "instruction": "Transforma la frase en una antimetábole.",
+      "original": "Las personas deberían controlar la tecnología y no al revés.",
+      "hints": ["Identifica las dos palabras clave: «personas» y «tecnología».", "Escribe una frase con A sobre B y otra con B sobre A, unidas por «no…, sino…» o «que…, no…»."],
+      "solutions": [
+        "Que la tecnología sirva a las personas, no que las personas sirvan a la tecnología.",
+        "No uses la tecnología para olvidarte de las personas; usa a las personas como razón para mejorar la tecnología."
+      ]
+    },
+    {
+      "type": "transform",
+      "instruction": "Convierte este consejo de ventas en una antimetábole.",
+      "original": "Hay que pensar más en lo que el cliente necesita que en lo que queremos vender.",
+      "hints": ["Las palabras clave pueden ser «vender» y «necesitar», o «producto» y «cliente».", "Invierte el orden para poner al cliente en el centro."],
+      "solutions": [
+        "No busques clientes para lo que vendes; vende lo que buscan tus clientes.",
+        "No adaptes al cliente a tu producto; adapta tu producto al cliente."
+      ]
+    },
+    {
+      "type": "construct",
+      "instruction": "Crea una antimetábole original sobre el aprendizaje para cerrar una clase o taller.",
+      "original": null,
+      "hints": ["Prueba con pares como «enseñar-aprender», «preguntar-respuesta» o «error-lección».", "Comprueba que la segunda mitad diga algo verdadero."],
+      "solutions": [
+        "No esperes tener respuestas para hacer preguntas; haz preguntas para llegar a tener respuestas.",
+        "Quien enseña aprende de quien aprende lo que enseña."
+      ]
+    }
+  ],
+  "oral": [
+    { "prompt": "Explica en 40 segundos un hábito que te ha cambiado la vida y ciérralo con una antimetábole.", "context": "cotidiano", "prepSeconds": 30, "speakSeconds": 40, "minUses": 1 },
+    { "prompt": "Responde en 60 segundos a la objeción «Su producto es caro» y usa una antimetábole para replantear el valor.", "context": "ventas", "prepSeconds": 30, "speakSeconds": 60, "minUses": 1 },
+    { "prompt": "Durante 90 segundos, defiende una idea sobre el uso responsable de las redes sociales con dos antimetáboles distintas, una a la mitad y otra al cierre.", "context": "debate", "prepSeconds": 45, "speakSeconds": 90, "minUses": 2 }
+  ],
+  "professional": {
+    "context": "entrevista",
+    "prompt": "Un entrevistador te pregunta: «¿Por qué deberíamos contratarte a ti?». Construye una respuesta de 45 segundos que cierre con una antimetábole original."
+  },
+  "combinesWith": ["antitesis", "quiasmo", "llamado-accion", "refutacion"],
+  "selfCheck": [
+    "Puedo explicar con mis palabras qué es una antimetábole.",
+    "Explico por qué la antimetábole es un tipo de quiasmo.",
+    "Creo antimetáboles originales que dicen algo verdadero.",
+    "Distingo una antimetábole de una antítesis y de un juego de palabras vacío.",
+    "Sé usarla para replantear una objeción con respeto."
+  ]
+}

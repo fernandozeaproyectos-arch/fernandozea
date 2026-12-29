@@ -1,0 +1,223 @@
+{
+  "id": "anecdota-personal",
+  "level": "principiante",
+  "pronunciation": null,
+  "alsoIn": ["atencion", "claridad"],
+  "simple": "Es contar en pocas frases algo breve que te pasó a ti para ilustrar una idea y mostrar que hablas desde la experiencia.",
+  "technical": "Técnica narrativa que consiste en relatar un episodio breve, real y vivido por el propio hablante, con el fin de ilustrar, ejemplificar o humanizar una idea. A diferencia del relato estructurado, no requiere un arco completo de conflicto y transformación: basta un momento concreto y significativo.",
+  "purpose": "Humaniza tu mensaje, genera cercanía y credibilidad (hablas de lo que viviste) y vuelve concreta una idea abstracta en pocos segundos.",
+  "when": "Úsala para romper el hielo, ilustrar un punto en medio de una explicación o responder con autenticidad en una entrevista. Evítala si te desvía del tema, si te pone siempre como protagonista lucido o si revela datos privados de otras personas.",
+  "how": [
+    "Identifica la idea que quieres ilustrar.",
+    "Recuerda un momento concreto que viviste y que la muestre (un lugar, un día, una frase que escuchaste).",
+    "Cuéntalo en tres o cuatro frases: dónde estabas, qué pasó, qué notaste.",
+    "Enlaza de inmediato con tu idea: «Ese día entendí que…» o «Eso es justo lo que pasa cuando…»."
+  ],
+  "formula": "La semana pasada / Una vez me pasó que [episodio breve]… y ahí me di cuenta de que [idea].",
+  "formulaNote": "Es una forma sencilla de introducirla y enlazarla. También puedes empezar directamente por el momento («Estaba en la fila del banco cuando…») o dejar que el público saque la conclusión.",
+  "ordinary": {
+    "before": "La atención al cliente marca la diferencia.",
+    "after": "El otro día compré unos zapatos y, al llegar a casa, vi que me habían dado dos del mismo pie. Llamé molesto y la vendedora me dijo: «Voy para allá». Llegó en media hora con el par correcto. Desde entonces solo compro ahí. La atención al cliente marca la diferencia."
+  },
+  "examples": [
+    {
+      "context": "entrevista",
+      "text": "En mi primer día de prácticas me pidieron imprimir cien copias y la impresora se atascó en la copia diez. En lugar de esperar, le pregunté al encargado de sistemas cómo arreglarla. Desde ese día, cada vez que algo se descompone en la oficina, me buscan a mí. Me gusta resolver, aunque no sea mi función.",
+      "note": "Un episodio pequeño que muestra iniciativa sin presumir."
+    },
+    {
+      "context": "certamen",
+      "text": "Cuando me inscribí a este certamen, mi abuela me dio una libreta y me dijo: «Escribe aquí cada persona que te ayude». Hoy la libreta está llena. Por eso no siento que esté aquí sola.",
+      "note": "Breve, concreta y emotiva; transmite gratitud sin discursos largos."
+    },
+    {
+      "context": "cotidiano",
+      "text": "Ayer mi sobrina de cinco años me preguntó por qué siempre traigo el celular en la mano. No supe qué contestarle. Lo guardé el resto de la tarde y jugamos como no lo hacíamos en meses.",
+      "note": "Un momento cotidiano que ilustra la idea de estar presente."
+    },
+    {
+      "context": "presentacion",
+      "text": "Antes de preparar esta presentación le pedí a mi hermano, que no sabe nada de finanzas, que me dijera qué entendía de mi primera versión. Me contestó: «Que tienes muchas gráficas». Por eso hoy solo verán tres.",
+      "note": "Toque de humor que justifica la estructura de la presentación."
+    },
+    {
+      "context": "ventas",
+      "text": "Yo también dudé antes de cambiar de proveedor de internet. Me pasé una semana trabajando desde una cafetería porque en casa se caía la señal. Cuando por fin cambié, me arrepentí de no haberlo hecho antes. Por eso entiendo perfecto su duda.",
+      "note": "Genera empatía: el vendedor vivió lo mismo que el cliente."
+    },
+    {
+      "context": "liderazgo",
+      "text": "Cuando empecé como coordinador, un compañero me corrigió frente a todos un error en un informe. Me dolió, pero tenía razón. Esa tarde decidí que en mi equipo las correcciones se harían en privado y los reconocimientos en público.",
+      "note": "Revela el origen de un principio de liderazgo en pocas frases."
+    }
+  ],
+  "incorrect": [
+    {
+      "text": "Dicen que una vez un empresario muy famoso perdió todo y luego se recuperó.",
+      "why": "No es personal ni verificable: no lo viviste tú y además es un rumor vago. Una anécdota personal parte de tu propia experiencia."
+    },
+    {
+      "text": "Me pasó algo que les va a encantar. Bueno, primero tienen que saber que yo vivía en otra colonia, que me cambié tres veces, que mi primer coche era azul, y bueno, la cosa es que un día…",
+      "why": "Se alarga con detalles irrelevantes antes de llegar al punto. La anécdota funciona por ser breve y estar al servicio de una idea."
+    }
+  ],
+  "mistakes": [
+    "Contar una anécdota que no tiene relación con la idea que estás explicando.",
+    "Alargarla tanto que el público olvida para qué la contaste.",
+    "Usarla para presumir logros en lugar de para ilustrar algo útil para el público.",
+    "Contar detalles privados de otras personas que aparecen en ella sin su permiso.",
+    "Adornarla hasta volverla falsa; si suena inverosímil, pierdes credibilidad."
+  ],
+  "differences": [
+    {
+      "vs": "storytelling",
+      "text": "La anécdota personal es un episodio breve que viviste, útil para ilustrar en segundos; no necesita conflicto ni transformación. El storytelling es una estructura narrativa completa, con personaje, conflicto, giro y transformación, y puede tratar de otras personas. Una anécdota es la materia prima; el storytelling es la historia construida."
+    },
+    {
+      "vs": "testimonio",
+      "text": "La anécdota cuenta algo que te pasó para ilustrar una idea; el testimonio presenta una experiencia (tuya o de otra persona) como respaldo o prueba de lo que afirmas, por ejemplo, los resultados que tuvo un cliente."
+    },
+    {
+      "vs": "ejemplificacion",
+      "text": "Un ejemplo puede ser hipotético o general («si un cliente llama molesto…»); la anécdota personal es siempre un hecho real que tú viviste."
+    }
+  ],
+  "naturalness": [
+    "Ten un repertorio de cinco o seis anécdotas propias listas para distintos temas.",
+    "Cuéntalas en tiempo pasado y con un detalle concreto (un lugar, una frase, un objeto).",
+    "Ríete de ti cuando corresponda; la autoironía amable genera cercanía.",
+    "Termina con la conexión a tu idea en una frase, sin explicar de más."
+  ],
+  "identify": [
+    {
+      "type": "single",
+      "prompt": "¿Cuál de estas frases es una anécdota personal?",
+      "options": [
+        "Imagina que tu equipo cumple todas sus metas este año.",
+        "La semana pasada me equivoqué de sala y presenté mi proyecto ante otro departamento; al final, ellos fueron los primeros en apoyarlo.",
+        "Un buen líder escucha más de lo que habla.",
+        "Mil veces te lo he dicho: ¡revisa antes de enviar!"
+      ],
+      "answers": [1],
+      "explanation": "Relata un episodio breve y real que vivió el propio hablante.",
+      "optionNotes": [
+        "Es una visualización: invita a imaginar un futuro.",
+        "Correcta: episodio breve, propio y concreto.",
+        "Es una afirmación general, sin relato.",
+        "Es una hipérbole con exclamación."
+      ]
+    },
+    {
+      "type": "multi",
+      "prompt": "Selecciona las características propias de una anécdota personal.",
+      "options": [
+        "Es breve.",
+        "La vivió quien la cuenta.",
+        "Siempre tiene un arco completo de conflicto y transformación.",
+        "Ilustra una idea concreta."
+      ],
+      "answers": [0, 1, 3],
+      "explanation": "Brevedad, experiencia propia y conexión con una idea definen la anécdota. El arco completo es propio del storytelling.",
+      "optionNotes": [
+        "Correcta: funciona en pocas frases.",
+        "Correcta: es personal.",
+        "No es obligatorio; eso caracteriza al storytelling.",
+        "Correcta: está al servicio de un punto."
+      ]
+    },
+    {
+      "type": "single",
+      "prompt": "En una reunión de ventas, el cliente duda en cambiar de sistema. ¿Qué respuesta usa una anécdota personal?",
+      "options": [
+        "Nuestro sistema es el mejor del mercado.",
+        "Le aseguro que no se va a arrepentir.",
+        "A mí me pasó igual: tardé meses en cambiar mi agenda de papel por una digital y la primera semana ya no sabía cómo había trabajado sin ella.",
+        "¿Usted cree que puede seguir trabajando como hace diez años?"
+      ],
+      "answers": [2],
+      "explanation": "El vendedor comparte un episodio breve que vivió y que conecta con la duda del cliente.",
+      "optionNotes": [
+        "Es una afirmación sin respaldo.",
+        "Es una promesa, no un relato.",
+        "Correcta: experiencia propia, breve y pertinente.",
+        "Es una pregunta retórica."
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "type": "transform",
+      "instruction": "Ilustra esta idea con una anécdota personal de máximo cuatro frases.",
+      "original": "Prepararse es la mejor manera de controlar los nervios.",
+      "hints": [
+        "Recuerda una vez en la que estabas nervioso: un examen, una entrevista, una presentación.",
+        "Cuenta qué hiciste para prepararte y qué notaste ese día; cierra con la idea."
+      ],
+      "solutions": [
+        "La primera vez que hablé en una boda, improvisé y olvidé hasta el nombre de los novios. La segunda vez ensayé frente al espejo durante una semana. Seguía nervioso, pero las palabras salían solas. Ahí entendí que prepararse no quita los nervios: los pone a trabajar a tu favor.",
+        "Antes de mi examen profesional, mi asesora me hizo responder sus preguntas más difíciles tres días seguidos. El día del examen, cuando el sinodal me hizo una de esas preguntas, sonreí. Ya la había contestado."
+      ]
+    },
+    {
+      "type": "transform",
+      "instruction": "Reescribe esta respuesta de entrevista agregando una anécdota personal que la haga creíble.",
+      "original": "Soy una persona muy organizada.",
+      "hints": [
+        "Muestra, no digas: piensa en un momento concreto en el que tu organización ayudó a alguien.",
+        "Usa un detalle específico (una lista, un calendario, una fecha límite)."
+      ],
+      "solutions": [
+        "Cuando organizamos la graduación de mi generación, el salón canceló dos semanas antes. Como yo llevaba una lista con todos los contactos y cotizaciones, en una tarde conseguimos otro lugar. Desde entonces mis compañeros me dicen «la del plan B».",
+        "En mi trabajo anterior, el día que el sistema se cayó en pleno cierre, yo tenía respaldado todo en una hoja que actualizaba cada viernes. Ese día seguimos facturando mientras otros esperaban."
+      ]
+    },
+    {
+      "type": "construct",
+      "instruction": "Crea una anécdota personal breve para iniciar una plática con jóvenes sobre la importancia de equivocarse.",
+      "original": null,
+      "hints": [
+        "Elige un error real, pequeño y con un toque de humor.",
+        "Termina con una frase que conecte con ellos."
+      ],
+      "solutions": [
+        "En mi primera clase de cocina confundí la sal con el azúcar y le di a probar un pastel salado a toda mi familia. Todavía se ríen. Pero desde ese día pruebo todo antes de servirlo, y esa costumbre me ha salvado más de una vez en el trabajo.",
+        "A los dieciséis me presenté a una audición de teatro sin haberme aprendido el texto; pensé que improvisaría. No me quedé. Al año siguiente llegué con todo memorizado y me dieron el papel. Ese «no» me enseñó más que cualquier «sí»."
+      ]
+    }
+  ],
+  "oral": [
+    {
+      "prompt": "Preséntate en 30 segundos con una anécdota personal que diga algo de quién eres.",
+      "context": "cotidiano",
+      "prepSeconds": 15,
+      "speakSeconds": 30,
+      "minUses": 1
+    },
+    {
+      "prompt": "Responde en 60 segundos: «¿Por qué elegiste tu profesión?», incluyendo una anécdota personal concreta.",
+      "context": "entrevista",
+      "prepSeconds": 20,
+      "speakSeconds": 60,
+      "minUses": 1
+    },
+    {
+      "prompt": "Explica en 90 segundos una idea que defiendas usando dos anécdotas personales distintas que la ilustren.",
+      "context": "presentacion",
+      "prepSeconds": 30,
+      "speakSeconds": 90,
+      "minUses": 2
+    }
+  ],
+  "professional": {
+    "context": "certamen",
+    "prompt": "Un jurado te pregunta: «¿Quién ha sido la persona más importante en tu vida?». Responde en 45 segundos con una anécdota personal breve que lo muestre, sin revelar datos privados."
+  },
+  "combinesWith": ["lenguaje-sensorial", "ejemplificacion", "pregunta-retorica"],
+  "selfCheck": [
+    "Puedo explicar qué es una anécdota personal y en qué se distingue del storytelling.",
+    "Tengo varias anécdotas propias listas para distintos temas.",
+    "Cuento mis anécdotas en pocas frases y las conecto con una idea clara.",
+    "Cuido la privacidad de las personas que aparecen en mis anécdotas.",
+    "Uso anécdotas para ilustrar, no para presumir."
+  ]
+}

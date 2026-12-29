@@ -1,0 +1,1630 @@
+[
+  {
+    "id": "p001",
+    "scenario": "trabajo",
+    "profiles": [
+      "empresarial",
+      "general"
+    ],
+    "question": "Háblame de ti en un minuto.",
+    "tip": "Usa un tricolon: quién eres, qué has logrado y qué buscas."
+  },
+  {
+    "id": "p002",
+    "scenario": "trabajo",
+    "profiles": [
+      "empresarial",
+      "general"
+    ],
+    "question": "¿Por qué deberíamos contratarte a ti y no a otro candidato?",
+    "tip": "Conecta tu fortaleza con su necesidad y cierra con un ejemplo concreto."
+  },
+  {
+    "id": "p003",
+    "scenario": "trabajo",
+    "profiles": [
+      "empresarial",
+      "general"
+    ],
+    "question": "¿Cuál es tu mayor debilidad?",
+    "tip": "Admítela con honestidad y muestra qué haces para mejorarla: concesión + acción."
+  },
+  {
+    "id": "p004",
+    "scenario": "trabajo",
+    "profiles": [
+      "empresarial",
+      "general"
+    ],
+    "question": "Cuéntame de un conflicto con un compañero y cómo lo resolviste.",
+    "tip": "Usa una anécdota breve: situación, acción y resultado."
+  },
+  {
+    "id": "p005",
+    "scenario": "trabajo",
+    "profiles": [
+      "empresarial",
+      "general"
+    ],
+    "question": "¿Dónde te ves en cinco años?",
+    "tip": "Visualización breve que conecte tu crecimiento con el de la empresa."
+  },
+  {
+    "id": "p006",
+    "scenario": "trabajo",
+    "profiles": [
+      "empresarial",
+      "general"
+    ],
+    "question": "¿Por qué dejaste tu último empleo?",
+    "tip": "Mira hacia adelante: no hables mal del pasado; usa una antítesis «no huía de…, buscaba…»."
+  },
+  {
+    "id": "p007",
+    "scenario": "trabajo",
+    "profiles": [
+      "empresarial",
+      "general"
+    ],
+    "question": "¿Qué harías si no estás de acuerdo con una decisión de tu jefe?",
+    "tip": "Estructura en tres pasos: escuchar, preguntar y proponer."
+  },
+  {
+    "id": "p008",
+    "scenario": "trabajo",
+    "profiles": [
+      "empresarial",
+      "general"
+    ],
+    "question": "Describe un fracaso profesional.",
+    "tip": "Cuenta el fracaso en una frase y dedica el resto a lo que aprendiste."
+  },
+  {
+    "id": "p009",
+    "scenario": "trabajo",
+    "profiles": [
+      "empresarial",
+      "general"
+    ],
+    "question": "¿Cuál es tu expectativa salarial?",
+    "tip": "Responde con una pregunta sobre el alcance del puesto y luego ofrece un rango razonado."
+  },
+  {
+    "id": "p010",
+    "scenario": "trabajo",
+    "profiles": [
+      "empresarial",
+      "general"
+    ],
+    "question": "¿Qué sabes de nuestra empresa?",
+    "tip": "Menciona algo específico que observaste y conéctalo con por qué te interesa."
+  },
+  {
+    "id": "p011",
+    "scenario": "trabajo",
+    "profiles": [
+      "empresarial",
+      "general",
+      "comercial"
+    ],
+    "question": "Véndeme esta pluma.",
+    "tip": "Antes de describir, pregunta para qué la necesitaría: hipófora + beneficio."
+  },
+  {
+    "id": "p012",
+    "scenario": "trabajo",
+    "profiles": [
+      "empresarial",
+      "general"
+    ],
+    "question": "¿Cómo manejas la presión?",
+    "tip": "Da un ejemplo real con un dato propio, no una lista de adjetivos."
+  },
+  {
+    "id": "p013",
+    "scenario": "trabajo",
+    "profiles": [
+      "empresarial",
+      "general"
+    ],
+    "question": "¿Prefieres trabajar solo o en equipo?",
+    "tip": "Evita el falso dilema: concede el valor de ambos y di cuándo eliges cada uno."
+  },
+  {
+    "id": "p014",
+    "scenario": "trabajo",
+    "profiles": [
+      "empresarial",
+      "general"
+    ],
+    "question": "Si pudieras cambiar algo de tu trayectoria, ¿qué sería?",
+    "tip": "Responde con una paradoja sincera: lo que cambiarías también te enseñó algo."
+  },
+  {
+    "id": "p015",
+    "scenario": "trabajo",
+    "profiles": [
+      "empresarial",
+      "general"
+    ],
+    "question": "¿Qué te motiva a levantarte cada mañana?",
+    "tip": "Una imagen concreta vale más que un concepto abstracto: usa lenguaje sensorial."
+  },
+  {
+    "id": "p016",
+    "scenario": "trabajo",
+    "profiles": [
+      "empresarial",
+      "general"
+    ],
+    "question": "Tienes muy poca experiencia para este puesto, ¿no crees?",
+    "tip": "Concede primero y luego aclara: concesión + antítesis."
+  },
+  {
+    "id": "p017",
+    "scenario": "trabajo",
+    "profiles": [
+      "empresarial",
+      "general"
+    ],
+    "question": "¿Qué aportarías en tus primeros noventa días?",
+    "tip": "Ordena en tres etapas: aprender, aportar y mejorar."
+  },
+  {
+    "id": "p018",
+    "scenario": "trabajo",
+    "profiles": [
+      "empresarial",
+      "general"
+    ],
+    "question": "Si tus excompañeros te describieran en tres palabras, ¿cuáles serían?",
+    "tip": "Tricolon y una evidencia breve por cada palabra."
+  },
+  {
+    "id": "p019",
+    "scenario": "trabajo",
+    "profiles": [
+      "empresarial",
+      "general"
+    ],
+    "question": "¿Qué pregunta te gustaría hacernos?",
+    "tip": "Ten lista una pregunta genuina sobre el equipo o los retos del puesto."
+  },
+  {
+    "id": "p020",
+    "scenario": "trabajo",
+    "profiles": [
+      "empresarial",
+      "general"
+    ],
+    "question": "Explícame un logro tuyo como si yo no supiera nada de tu área.",
+    "tip": "Usa una analogía cotidiana para traducir lo técnico."
+  },
+  {
+    "id": "p021",
+    "scenario": "periodistica",
+    "profiles": [
+      "medios",
+      "general"
+    ],
+    "question": "¿Qué responde a quienes dicen que su proyecto es solo una moda?",
+    "tip": "Concede lo que tenga de cierto y contrasta con un resultado propio."
+  },
+  {
+    "id": "p022",
+    "scenario": "periodistica",
+    "profiles": [
+      "medios",
+      "general"
+    ],
+    "question": "¿Cuál es el error más grande que ha cometido en su carrera?",
+    "tip": "Sé breve con el error y generoso con el aprendizaje."
+  },
+  {
+    "id": "p023",
+    "scenario": "periodistica",
+    "profiles": [
+      "medios",
+      "general"
+    ],
+    "question": "Si tuviera que resumir su trabajo en una frase, ¿cuál sería?",
+    "tip": "Prepara una frase memorable de no más de doce palabras."
+  },
+  {
+    "id": "p024",
+    "scenario": "periodistica",
+    "profiles": [
+      "medios",
+      "general"
+    ],
+    "question": "¿Qué la hace diferente de los demás en su ramo?",
+    "tip": "Antítesis: «otros se enfocan en…, nosotros en…»."
+  },
+  {
+    "id": "p025",
+    "scenario": "periodistica",
+    "profiles": [
+      "medios",
+      "general"
+    ],
+    "question": "¿Por qué deberían creerle?",
+    "tip": "Ethos: muestra trayectoria y un ejemplo verificable de tu propia experiencia."
+  },
+  {
+    "id": "p026",
+    "scenario": "periodistica",
+    "profiles": [
+      "medios",
+      "general",
+      "conferencias"
+    ],
+    "question": "¿Qué le diría a alguien que está empezando en su profesión?",
+    "tip": "Un consejo, una razón y una imagen que se recuerde."
+  },
+  {
+    "id": "p027",
+    "scenario": "periodistica",
+    "profiles": [
+      "medios",
+      "general"
+    ],
+    "question": "¿Tiene algún arrepentimiento?",
+    "tip": "Responde con honestidad y cierra con lo que harías distinto hoy."
+  },
+  {
+    "id": "p028",
+    "scenario": "periodistica",
+    "profiles": [
+      "medios",
+      "general"
+    ],
+    "question": "¿Cuál ha sido el momento más difícil de su trayectoria?",
+    "tip": "Usa una apertura narrativa: lugar, momento y emoción en una frase."
+  },
+  {
+    "id": "p029",
+    "scenario": "periodistica",
+    "profiles": [
+      "medios",
+      "general"
+    ],
+    "question": "¿No le parece que su propuesta es demasiado ambiciosa?",
+    "tip": "Reformula: «más que ambiciosa, es necesaria» y explica por qué."
+  },
+  {
+    "id": "p030",
+    "scenario": "periodistica",
+    "profiles": [
+      "medios",
+      "general"
+    ],
+    "question": "¿Quién ha sido su mayor influencia?",
+    "tip": "Habla de alguien de tu entorno y de lo que te enseñó, no de una celebridad."
+  },
+  {
+    "id": "p031",
+    "scenario": "periodistica",
+    "profiles": [
+      "medios",
+      "general"
+    ],
+    "question": "¿Qué la mantiene despierta por las noches?",
+    "tip": "Convierte la preocupación en propósito: problema + compromiso."
+  },
+  {
+    "id": "p032",
+    "scenario": "periodistica",
+    "profiles": [
+      "medios",
+      "general"
+    ],
+    "question": "Muchos dicen que su sector está en crisis. ¿Usted qué opina?",
+    "tip": "Puente: reconoce la percepción y lleva la respuesta a tu mensaje clave."
+  },
+  {
+    "id": "p033",
+    "scenario": "periodistica",
+    "profiles": [
+      "medios",
+      "general"
+    ],
+    "question": "¿Qué la hace levantarse a trabajar cada día?",
+    "tip": "Anécdota mínima con un detalle concreto."
+  },
+  {
+    "id": "p034",
+    "scenario": "periodistica",
+    "profiles": [
+      "medios",
+      "general"
+    ],
+    "question": "¿Cuánto tiempo más piensa dedicarse a esto?",
+    "tip": "Responde con propósito, no con fechas: «mientras…»."
+  },
+  {
+    "id": "p035",
+    "scenario": "periodistica",
+    "profiles": [
+      "medios",
+      "general"
+    ],
+    "question": "¿Qué crítica le ha dolido más?",
+    "tip": "Admite el impacto y muestra qué hiciste con ella."
+  },
+  {
+    "id": "p036",
+    "scenario": "periodistica",
+    "profiles": [
+      "medios",
+      "general"
+    ],
+    "question": "¿Cómo describiría su estilo de trabajo?",
+    "tip": "Usa una metáfora sencilla y luego explícala en una frase."
+  },
+  {
+    "id": "p037",
+    "scenario": "periodistica",
+    "profiles": [
+      "medios",
+      "general"
+    ],
+    "question": "¿Qué opina de quienes lo consideran polémico?",
+    "tip": "No repitas la etiqueta; define tú cómo te ves y por qué."
+  },
+  {
+    "id": "p038",
+    "scenario": "periodistica",
+    "profiles": [
+      "medios",
+      "general"
+    ],
+    "question": "¿Qué sacrificios ha hecho para llegar hasta aquí?",
+    "tip": "Equilibra emoción y sobriedad: un ejemplo concreto basta."
+  },
+  {
+    "id": "p039",
+    "scenario": "periodistica",
+    "profiles": [
+      "medios",
+      "general"
+    ],
+    "question": "Si mañana todo saliera mal, ¿qué haría?",
+    "tip": "Hipófora: plantea la pregunta tú mismo y responde con calma."
+  },
+  {
+    "id": "p040",
+    "scenario": "periodistica",
+    "profiles": [
+      "medios",
+      "general"
+    ],
+    "question": "¿Cuál es la pregunta que nunca le hacen y le gustaría responder?",
+    "tip": "Aprovecha para tu mensaje clave con una apertura provocadora."
+  },
+  {
+    "id": "p041",
+    "scenario": "prensa",
+    "profiles": [
+      "medios",
+      "liderazgo",
+      "empresarial"
+    ],
+    "question": "¿Por qué se retrasó el lanzamiento?",
+    "tip": "Reconoce el hecho, explica la causa en una frase y di qué sigue."
+  },
+  {
+    "id": "p042",
+    "scenario": "prensa",
+    "profiles": [
+      "medios",
+      "liderazgo",
+      "empresarial"
+    ],
+    "question": "¿Puede garantizar que esto no volverá a pasar?",
+    "tip": "No prometas lo imposible: compromete acciones concretas."
+  },
+  {
+    "id": "p043",
+    "scenario": "prensa",
+    "profiles": [
+      "medios",
+      "liderazgo",
+      "empresarial"
+    ],
+    "question": "¿Quién es el responsable de lo ocurrido?",
+    "tip": "Asume la responsabilidad institucional sin señalar culpables."
+  },
+  {
+    "id": "p044",
+    "scenario": "prensa",
+    "profiles": [
+      "medios",
+      "liderazgo",
+      "empresarial"
+    ],
+    "question": "¿Qué les dice a los clientes afectados?",
+    "tip": "Empieza por la empatía y termina con un paso concreto."
+  },
+  {
+    "id": "p045",
+    "scenario": "prensa",
+    "profiles": [
+      "medios",
+      "liderazgo",
+      "empresarial",
+      "digital"
+    ],
+    "question": "¿Es cierto el rumor que circula en redes?",
+    "tip": "Separa hechos de rumores: «lo que sabemos es…, lo que no sabemos es…»."
+  },
+  {
+    "id": "p046",
+    "scenario": "prensa",
+    "profiles": [
+      "medios",
+      "liderazgo",
+      "empresarial"
+    ],
+    "question": "¿Por qué no hablaron antes del problema?",
+    "tip": "Concede el punto y explica qué cambiarás en la comunicación."
+  },
+  {
+    "id": "p047",
+    "scenario": "prensa",
+    "profiles": [
+      "medios",
+      "liderazgo",
+      "empresarial"
+    ],
+    "question": "Una sola palabra: ¿éxito o fracaso?",
+    "tip": "No aceptes el falso dilema: elige un término propio y justifícalo."
+  },
+  {
+    "id": "p048",
+    "scenario": "prensa",
+    "profiles": [
+      "medios",
+      "liderazgo",
+      "empresarial"
+    ],
+    "question": "¿Cuánto dinero perdió la empresa?",
+    "tip": "Si no puedes dar la cifra, dilo con transparencia y ofrece cuándo la tendrás."
+  },
+  {
+    "id": "p049",
+    "scenario": "prensa",
+    "profiles": [
+      "medios",
+      "liderazgo",
+      "empresarial"
+    ],
+    "question": "¿Va a renunciar?",
+    "tip": "Responde de forma directa y breve; luego vuelve a tu mensaje central."
+  },
+  {
+    "id": "p050",
+    "scenario": "prensa",
+    "profiles": [
+      "medios",
+      "liderazgo",
+      "empresarial"
+    ],
+    "question": "¿Qué tienen que decir sobre las críticas de sus competidores?",
+    "tip": "No ataques: lleva la conversación a tus resultados."
+  },
+  {
+    "id": "p051",
+    "scenario": "prensa",
+    "profiles": [
+      "medios",
+      "liderazgo",
+      "empresarial"
+    ],
+    "question": "¿Por qué deberíamos creer en este nuevo anuncio?",
+    "tip": "Ethos: menciona lo que ya cumpliste antes."
+  },
+  {
+    "id": "p052",
+    "scenario": "prensa",
+    "profiles": [
+      "medios",
+      "liderazgo",
+      "empresarial"
+    ],
+    "question": "¿Cuál es su mensaje principal de hoy?",
+    "tip": "Mensaje en una frase y tres puntos de apoyo."
+  },
+  {
+    "id": "p053",
+    "scenario": "prensa",
+    "profiles": [
+      "medios",
+      "liderazgo",
+      "empresarial"
+    ],
+    "question": "¿No es esta una estrategia para distraer la atención?",
+    "tip": "Reconoce la preocupación y responde con hechos concretos."
+  },
+  {
+    "id": "p054",
+    "scenario": "prensa",
+    "profiles": [
+      "medios",
+      "liderazgo",
+      "empresarial"
+    ],
+    "question": "¿Qué pasará con los empleados?",
+    "tip": "Pon a las personas primero: emoción + acciones claras."
+  },
+  {
+    "id": "p055",
+    "scenario": "prensa",
+    "profiles": [
+      "medios",
+      "liderazgo",
+      "empresarial"
+    ],
+    "question": "¿Se arrepiente de sus declaraciones anteriores?",
+    "tip": "Corrige con humildad: «lo dije mal; lo que quería decir es…»."
+  },
+  {
+    "id": "p056",
+    "scenario": "prensa",
+    "profiles": [
+      "medios",
+      "liderazgo",
+      "empresarial"
+    ],
+    "question": "¿Cómo piensa recuperar la confianza?",
+    "tip": "Tricolon de acciones verificables."
+  },
+  {
+    "id": "p057",
+    "scenario": "prensa",
+    "profiles": [
+      "medios",
+      "liderazgo",
+      "empresarial"
+    ],
+    "question": "¿Hay algo que no nos esté diciendo?",
+    "tip": "Transparencia con límites: di qué puedes compartir y por qué no todo."
+  },
+  {
+    "id": "p058",
+    "scenario": "prensa",
+    "profiles": [
+      "medios",
+      "liderazgo",
+      "empresarial"
+    ],
+    "question": "¿Cuándo tendremos una solución definitiva?",
+    "tip": "Da un horizonte realista y un siguiente punto de comunicación."
+  },
+  {
+    "id": "p059",
+    "scenario": "prensa",
+    "profiles": [
+      "medios",
+      "liderazgo",
+      "empresarial"
+    ],
+    "question": "Sus palabras dicen una cosa y sus acciones otra. ¿Por qué?",
+    "tip": "No te defiendas de golpe: concede la percepción y muestra la acción."
+  },
+  {
+    "id": "p060",
+    "scenario": "prensa",
+    "profiles": [
+      "medios",
+      "liderazgo",
+      "empresarial"
+    ],
+    "question": "Resuma en diez segundos qué está haciendo para resolverlo.",
+    "tip": "Frase memorable + una acción concreta."
+  },
+  {
+    "id": "p061",
+    "scenario": "certamen",
+    "profiles": [
+      "certamen"
+    ],
+    "question": "¿Qué significa para ti la belleza?",
+    "tip": "Antítesis: lo que se ve frente a lo que se siente, con un ejemplo propio."
+  },
+  {
+    "id": "p062",
+    "scenario": "certamen",
+    "profiles": [
+      "certamen"
+    ],
+    "question": "Si ganaras esta noche, ¿cuál sería tu primera acción?",
+    "tip": "Visualización concreta: qué, con quién y por qué."
+  },
+  {
+    "id": "p063",
+    "scenario": "certamen",
+    "profiles": [
+      "certamen"
+    ],
+    "question": "¿Cuál es tu propósito de vida?",
+    "tip": "Una frase memorable y una anécdota que la respalde."
+  },
+  {
+    "id": "p064",
+    "scenario": "certamen",
+    "profiles": [
+      "certamen"
+    ],
+    "question": "¿Qué le dirías a una joven que no se siente suficiente?",
+    "tip": "Apóstrofe: háblale directamente a ella con calidez."
+  },
+  {
+    "id": "p065",
+    "scenario": "certamen",
+    "profiles": [
+      "certamen"
+    ],
+    "question": "¿Por qué deberías ser tú la ganadora?",
+    "tip": "Evita compararte; habla de tu propósito y tu preparación."
+  },
+  {
+    "id": "p066",
+    "scenario": "certamen",
+    "profiles": [
+      "certamen"
+    ],
+    "question": "¿Qué es más importante: la belleza exterior o la interior?",
+    "tip": "Supera el dilema: muestra cómo se complementan."
+  },
+  {
+    "id": "p067",
+    "scenario": "certamen",
+    "profiles": [
+      "certamen"
+    ],
+    "question": "¿Qué causa social representas y por qué?",
+    "tip": "Storytelling breve: el momento en que esa causa se volvió tuya."
+  },
+  {
+    "id": "p068",
+    "scenario": "certamen",
+    "profiles": [
+      "certamen"
+    ],
+    "question": "¿Cuál ha sido tu mayor reto personal?",
+    "tip": "Estructura: reto, decisión y aprendizaje."
+  },
+  {
+    "id": "p069",
+    "scenario": "certamen",
+    "profiles": [
+      "certamen",
+      "digital"
+    ],
+    "question": "¿Cómo usarías las redes sociales durante tu reinado?",
+    "tip": "Tricolon de acciones concretas y positivas."
+  },
+  {
+    "id": "p070",
+    "scenario": "certamen",
+    "profiles": [
+      "certamen",
+      "liderazgo"
+    ],
+    "question": "¿Qué es para ti una mujer líder?",
+    "tip": "Define con una metáfora y ejemplifícala con alguien de tu entorno."
+  },
+  {
+    "id": "p071",
+    "scenario": "certamen",
+    "profiles": [
+      "certamen"
+    ],
+    "question": "Si pudieras cambiar una sola cosa en el mundo, ¿qué sería?",
+    "tip": "Elige algo concreto y alcanzable; termina con tu compromiso."
+  },
+  {
+    "id": "p072",
+    "scenario": "certamen",
+    "profiles": [
+      "certamen"
+    ],
+    "question": "¿Qué opinas de quienes dicen que los certámenes son superficiales?",
+    "tip": "Concede primero y luego aclara: concesión + antítesis."
+  },
+  {
+    "id": "p073",
+    "scenario": "certamen",
+    "profiles": [
+      "certamen"
+    ],
+    "question": "¿Qué valor te enseñó tu familia que te define?",
+    "tip": "Anécdota familiar con un detalle sensorial."
+  },
+  {
+    "id": "p074",
+    "scenario": "certamen",
+    "profiles": [
+      "certamen"
+    ],
+    "question": "¿Qué significa para ti ser auténtica?",
+    "tip": "Paradoja: ser auténtica también es mostrarte vulnerable."
+  },
+  {
+    "id": "p075",
+    "scenario": "certamen",
+    "profiles": [
+      "certamen",
+      "liderazgo"
+    ],
+    "question": "¿Cuál es el mayor desafío de los jóvenes hoy?",
+    "tip": "Nombra el reto, una causa y una propuesta positiva."
+  },
+  {
+    "id": "p076",
+    "scenario": "certamen",
+    "profiles": [
+      "certamen"
+    ],
+    "question": "Si tuvieras que describirte con un objeto, ¿cuál sería?",
+    "tip": "Analogía: elige el objeto y desarrolla dos semejanzas."
+  },
+  {
+    "id": "p077",
+    "scenario": "certamen",
+    "profiles": [
+      "certamen"
+    ],
+    "question": "¿Qué harías si no ganas esta corona?",
+    "tip": "Muestra que tu propósito no depende del resultado: antítesis."
+  },
+  {
+    "id": "p078",
+    "scenario": "certamen",
+    "profiles": [
+      "certamen"
+    ],
+    "question": "¿Cómo inspirarías a alguien que se ha rendido?",
+    "tip": "Pregunta retórica inicial y un mensaje de esperanza concreto."
+  },
+  {
+    "id": "p079",
+    "scenario": "certamen",
+    "profiles": [
+      "certamen"
+    ],
+    "question": "¿Qué legado quieres dejar al terminar tu año?",
+    "tip": "Visualización del futuro: qué verán las personas que acompañaste."
+  },
+  {
+    "id": "p080",
+    "scenario": "certamen",
+    "profiles": [
+      "certamen"
+    ],
+    "question": "En una palabra, ¿cómo te defines? Explícala.",
+    "tip": "Elige una palabra precisa y sostenla con un tricolon."
+  },
+  {
+    "id": "p081",
+    "scenario": "comercial",
+    "profiles": [
+      "comercial",
+      "empresarial"
+    ],
+    "question": "Está muy caro, ¿no?",
+    "tip": "Lleva la conversación del precio al valor con un ejemplo concreto."
+  },
+  {
+    "id": "p082",
+    "scenario": "comercial",
+    "profiles": [
+      "comercial",
+      "empresarial"
+    ],
+    "question": "Ya trabajo con otro proveedor, ¿por qué cambiaría?",
+    "tip": "No critiques al otro: pregunta qué le gustaría mejorar."
+  },
+  {
+    "id": "p083",
+    "scenario": "comercial",
+    "profiles": [
+      "comercial",
+      "empresarial"
+    ],
+    "question": "Déjame pensarlo y te aviso.",
+    "tip": "Respeta la pausa y pregunta qué información le ayudaría a decidir."
+  },
+  {
+    "id": "p084",
+    "scenario": "comercial",
+    "profiles": [
+      "comercial",
+      "empresarial"
+    ],
+    "question": "¿Qué pasa si no funciona?",
+    "tip": "Reduce el riesgo: explica garantías y pasos de acompañamiento."
+  },
+  {
+    "id": "p085",
+    "scenario": "comercial",
+    "profiles": [
+      "comercial",
+      "empresarial"
+    ],
+    "question": "Envíame la información por correo.",
+    "tip": "Acepta y propone una cita breve para resolver dudas."
+  },
+  {
+    "id": "p086",
+    "scenario": "comercial",
+    "profiles": [
+      "comercial",
+      "empresarial"
+    ],
+    "question": "¿Por qué debería confiar en ti si apenas te conozco?",
+    "tip": "Ethos: comparte un caso de tus propios clientes."
+  },
+  {
+    "id": "p087",
+    "scenario": "comercial",
+    "profiles": [
+      "comercial",
+      "empresarial"
+    ],
+    "question": "No tengo tiempo ahora.",
+    "tip": "Pide un minuto y ve directo al beneficio principal."
+  },
+  {
+    "id": "p088",
+    "scenario": "comercial",
+    "profiles": [
+      "comercial",
+      "empresarial"
+    ],
+    "question": "Tu competencia me ofrece lo mismo más barato.",
+    "tip": "Concede y diferencia: «puede ser; la diferencia está en…»."
+  },
+  {
+    "id": "p089",
+    "scenario": "comercial",
+    "profiles": [
+      "comercial",
+      "empresarial"
+    ],
+    "question": "No estoy seguro de necesitarlo.",
+    "tip": "Haz preguntas que ayuden al cliente a descubrir su necesidad."
+  },
+  {
+    "id": "p090",
+    "scenario": "comercial",
+    "profiles": [
+      "comercial",
+      "empresarial"
+    ],
+    "question": "¿Qué incluye exactamente el servicio?",
+    "tip": "Responde en tres bloques claros y pregunta cuál le interesa más."
+  },
+  {
+    "id": "p091",
+    "scenario": "comercial",
+    "profiles": [
+      "comercial",
+      "empresarial",
+      "interpersonal"
+    ],
+    "question": "Tuve una mala experiencia con un producto parecido.",
+    "tip": "Empatía primero y luego muestra en qué es distinto."
+  },
+  {
+    "id": "p092",
+    "scenario": "comercial",
+    "profiles": [
+      "comercial",
+      "empresarial"
+    ],
+    "question": "Tengo que consultarlo con mi socio.",
+    "tip": "Ofrece ayudarle a presentar la propuesta: resume en tres puntos."
+  },
+  {
+    "id": "p093",
+    "scenario": "comercial",
+    "profiles": [
+      "comercial",
+      "empresarial"
+    ],
+    "question": "¿Me puedes hacer un descuento?",
+    "tip": "Pregunta qué valor busca y negocia condiciones, no solo precio."
+  },
+  {
+    "id": "p094",
+    "scenario": "comercial",
+    "profiles": [
+      "comercial",
+      "empresarial"
+    ],
+    "question": "Explícame tu producto en treinta segundos.",
+    "tip": "Problema, solución y beneficio en tres frases."
+  },
+  {
+    "id": "p095",
+    "scenario": "comercial",
+    "profiles": [
+      "comercial",
+      "empresarial"
+    ],
+    "question": "¿Qué te hace mejor que los demás?",
+    "tip": "Habla de un resultado concreto con un cliente propio."
+  },
+  {
+    "id": "p096",
+    "scenario": "comercial",
+    "profiles": [
+      "comercial",
+      "empresarial"
+    ],
+    "question": "¿Cuál es la letra pequeña?",
+    "tip": "Transparencia total: menciona las condiciones antes de que las busque."
+  },
+  {
+    "id": "p097",
+    "scenario": "comercial",
+    "profiles": [
+      "comercial",
+      "empresarial"
+    ],
+    "question": "Ahora no es buen momento para invertir.",
+    "tip": "Kairos: muestra por qué este momento puede ser oportuno, sin presionar."
+  },
+  {
+    "id": "p098",
+    "scenario": "comercial",
+    "profiles": [
+      "comercial",
+      "empresarial"
+    ],
+    "question": "¿Y si me arrepiento después de comprar?",
+    "tip": "Explica la política con claridad y calma."
+  },
+  {
+    "id": "p099",
+    "scenario": "comercial",
+    "profiles": [
+      "comercial",
+      "empresarial"
+    ],
+    "question": "Tu producto parece complicado de usar.",
+    "tip": "Usa una analogía sencilla y ofrece una demostración."
+  },
+  {
+    "id": "p100",
+    "scenario": "comercial",
+    "profiles": [
+      "comercial",
+      "empresarial"
+    ],
+    "question": "¿Por qué debería comprarte hoy y no el próximo mes?",
+    "tip": "Beneficio inmediato y honesto, nunca urgencia falsa."
+  },
+  {
+    "id": "p101",
+    "scenario": "reunion",
+    "profiles": [
+      "empresarial",
+      "liderazgo"
+    ],
+    "question": "¿Por qué no se cumplió la meta del trimestre?",
+    "tip": "Asume, explica la causa en una frase y presenta el plan."
+  },
+  {
+    "id": "p102",
+    "scenario": "reunion",
+    "profiles": [
+      "empresarial",
+      "liderazgo"
+    ],
+    "question": "¿Cuál es tu propuesta concreta?",
+    "tip": "Mensaje principal primero y luego dos razones."
+  },
+  {
+    "id": "p103",
+    "scenario": "reunion",
+    "profiles": [
+      "empresarial",
+      "liderazgo"
+    ],
+    "question": "No estoy de acuerdo con tu análisis. ¿Qué respondes?",
+    "tip": "Agradece la objeción, pregunta en qué punto difiere y responde ahí."
+  },
+  {
+    "id": "p104",
+    "scenario": "reunion",
+    "profiles": [
+      "empresarial",
+      "liderazgo"
+    ],
+    "question": "¿Qué necesitas de nosotros para lograrlo?",
+    "tip": "Pide con claridad: recurso, plazo y resultado esperado."
+  },
+  {
+    "id": "p105",
+    "scenario": "reunion",
+    "profiles": [
+      "empresarial",
+      "liderazgo"
+    ],
+    "question": "¿Puedes resumir tu presentación en un minuto?",
+    "tip": "Estructura: situación, propuesta y siguiente paso."
+  },
+  {
+    "id": "p106",
+    "scenario": "reunion",
+    "profiles": [
+      "empresarial",
+      "liderazgo"
+    ],
+    "question": "¿Qué riesgos ves en este plan?",
+    "tip": "Reconoce dos riesgos y una medida para cada uno."
+  },
+  {
+    "id": "p107",
+    "scenario": "reunion",
+    "profiles": [
+      "empresarial",
+      "liderazgo"
+    ],
+    "question": "¿Por qué deberíamos priorizar tu proyecto sobre los demás?",
+    "tip": "Conecta tu proyecto con el objetivo común del equipo."
+  },
+  {
+    "id": "p108",
+    "scenario": "reunion",
+    "profiles": [
+      "empresarial",
+      "liderazgo"
+    ],
+    "question": "¿Quién se hace responsable si esto falla?",
+    "tip": "Responde con firmeza: «yo lidero esto, y este es el plan B»."
+  },
+  {
+    "id": "p109",
+    "scenario": "reunion",
+    "profiles": [
+      "empresarial",
+      "liderazgo"
+    ],
+    "question": "Esto ya lo intentamos antes y no funcionó. ¿Qué cambia ahora?",
+    "tip": "Antítesis: qué fue diferente entonces y qué es diferente hoy."
+  },
+  {
+    "id": "p110",
+    "scenario": "reunion",
+    "profiles": [
+      "empresarial",
+      "liderazgo"
+    ],
+    "question": "¿Tienes datos que respalden lo que dices?",
+    "tip": "Usa datos propios del equipo o reconoce lo que falta y cómo lo obtendrás."
+  },
+  {
+    "id": "p111",
+    "scenario": "reunion",
+    "profiles": [
+      "empresarial",
+      "liderazgo"
+    ],
+    "question": "¿Cómo vas a medir el éxito?",
+    "tip": "Define un indicador claro y una fecha de revisión."
+  },
+  {
+    "id": "p112",
+    "scenario": "reunion",
+    "profiles": [
+      "empresarial",
+      "liderazgo"
+    ],
+    "question": "Explícalo para alguien que no es de tu área.",
+    "tip": "Analogía cotidiana y cero tecnicismos."
+  },
+  {
+    "id": "p113",
+    "scenario": "reunion",
+    "profiles": [
+      "empresarial",
+      "liderazgo"
+    ],
+    "question": "¿No crees que esto va a generar más trabajo al equipo?",
+    "tip": "Concede y muestra qué carga se elimina a cambio."
+  },
+  {
+    "id": "p114",
+    "scenario": "reunion",
+    "profiles": [
+      "empresarial",
+      "liderazgo"
+    ],
+    "question": "¿Qué harías con la mitad del presupuesto?",
+    "tip": "Prioriza: di qué se mantiene, qué se pospone y por qué."
+  },
+  {
+    "id": "p115",
+    "scenario": "reunion",
+    "profiles": [
+      "empresarial",
+      "liderazgo"
+    ],
+    "question": "¿Por qué no nos avisaste antes?",
+    "tip": "Reconoce sin excusas y propone un mejor canal de aviso."
+  },
+  {
+    "id": "p116",
+    "scenario": "reunion",
+    "profiles": [
+      "empresarial",
+      "liderazgo"
+    ],
+    "question": "¿Cuál es la decisión que necesitas hoy?",
+    "tip": "Sé directo: una decisión, una fecha y una consecuencia."
+  },
+  {
+    "id": "p117",
+    "scenario": "reunion",
+    "profiles": [
+      "empresarial",
+      "liderazgo"
+    ],
+    "question": "¿Qué aprendiste del último proyecto?",
+    "tip": "Tres lecciones breves aplicadas al proyecto actual."
+  },
+  {
+    "id": "p118",
+    "scenario": "reunion",
+    "profiles": [
+      "empresarial",
+      "liderazgo"
+    ],
+    "question": "Tenemos cinco minutos, ¿qué es lo más importante?",
+    "tip": "Una sola idea, dicha con claridad y repetida al final."
+  },
+  {
+    "id": "p119",
+    "scenario": "reunion",
+    "profiles": [
+      "empresarial",
+      "liderazgo"
+    ],
+    "question": "¿Por qué el cliente debería preferir esta opción?",
+    "tip": "Ponte en los zapatos del cliente y habla de su beneficio."
+  },
+  {
+    "id": "p120",
+    "scenario": "reunion",
+    "profiles": [
+      "empresarial",
+      "liderazgo"
+    ],
+    "question": "Si fueras el director, ¿qué decidirías?",
+    "tip": "Toma una postura clara y justifícala con dos razones."
+  },
+  {
+    "id": "p121",
+    "scenario": "conferencia",
+    "profiles": [
+      "conferencias",
+      "general"
+    ],
+    "question": "¿No es su idea demasiado simple para un problema tan complejo?",
+    "tip": "Paradoja: lo simple bien hecho resuelve más de lo que parece."
+  },
+  {
+    "id": "p122",
+    "scenario": "conferencia",
+    "profiles": [
+      "conferencias",
+      "general"
+    ],
+    "question": "¿Qué haría usted en mi lugar?",
+    "tip": "Pide un dato del contexto antes de aconsejar y responde con pasos."
+  },
+  {
+    "id": "p123",
+    "scenario": "conferencia",
+    "profiles": [
+      "conferencias",
+      "general"
+    ],
+    "question": "¿Cómo aplico esto si trabajo en un lugar muy pequeño?",
+    "tip": "Adapta con un ejemplo a escala menor."
+  },
+  {
+    "id": "p124",
+    "scenario": "conferencia",
+    "profiles": [
+      "conferencias",
+      "general",
+      "medios"
+    ],
+    "question": "Disculpe, pero no estoy de acuerdo con lo que dijo.",
+    "tip": "Agradece, encuentra el punto en común y aclara la diferencia."
+  },
+  {
+    "id": "p125",
+    "scenario": "conferencia",
+    "profiles": [
+      "conferencias",
+      "general"
+    ],
+    "question": "¿Tiene pruebas de lo que afirma?",
+    "tip": "Distingue entre tu experiencia y lo general; no inventes cifras."
+  },
+  {
+    "id": "p126",
+    "scenario": "conferencia",
+    "profiles": [
+      "conferencias",
+      "general"
+    ],
+    "question": "¿Cuál es la idea que debemos llevarnos hoy?",
+    "tip": "Frase memorable y una acción para mañana."
+  },
+  {
+    "id": "p127",
+    "scenario": "conferencia",
+    "profiles": [
+      "conferencias",
+      "general"
+    ],
+    "question": "¿Qué hace cuando nada de esto funciona?",
+    "tip": "Honestidad: admite límites y ofrece una alternativa."
+  },
+  {
+    "id": "p128",
+    "scenario": "conferencia",
+    "profiles": [
+      "conferencias",
+      "general"
+    ],
+    "question": "¿Por qué deberíamos escucharlo a usted?",
+    "tip": "Ethos con humildad: tu experiencia y lo que aprendiste de ella."
+  },
+  {
+    "id": "p129",
+    "scenario": "conferencia",
+    "profiles": [
+      "conferencias",
+      "general"
+    ],
+    "question": "¿Cómo empiezo si no tengo tiempo para nada?",
+    "tip": "Propón un primer paso de cinco minutos."
+  },
+  {
+    "id": "p130",
+    "scenario": "conferencia",
+    "profiles": [
+      "conferencias",
+      "general"
+    ],
+    "question": "Lo que dice suena bien en teoría, ¿pero en la práctica?",
+    "tip": "Cuenta un caso concreto de tu propia experiencia."
+  },
+  {
+    "id": "p131",
+    "scenario": "conferencia",
+    "profiles": [
+      "conferencias",
+      "general"
+    ],
+    "question": "¿Qué opina de quienes enseñan lo contrario?",
+    "tip": "No descalifiques; explica en qué contextos funciona cada enfoque."
+  },
+  {
+    "id": "p132",
+    "scenario": "conferencia",
+    "profiles": [
+      "conferencias",
+      "general"
+    ],
+    "question": "Me perdí en la parte central, ¿puede repetirla?",
+    "tip": "Reformula con otras palabras y una analogía."
+  },
+  {
+    "id": "p133",
+    "scenario": "conferencia",
+    "profiles": [
+      "conferencias",
+      "general"
+    ],
+    "question": "¿Cuál fue su mayor error al empezar?",
+    "tip": "Anécdota breve con humor sano y aprendizaje claro."
+  },
+  {
+    "id": "p134",
+    "scenario": "conferencia",
+    "profiles": [
+      "conferencias",
+      "general"
+    ],
+    "question": "¿Esto sirve también para los jóvenes?",
+    "tip": "Adapta el mensaje con un ejemplo de la vida escolar."
+  },
+  {
+    "id": "p135",
+    "scenario": "conferencia",
+    "profiles": [
+      "conferencias",
+      "general"
+    ],
+    "question": "¿Qué libro o recurso recomienda?",
+    "tip": "Recomienda un tipo de recurso y explica qué buscar en él."
+  },
+  {
+    "id": "p136",
+    "scenario": "conferencia",
+    "profiles": [
+      "conferencias",
+      "general"
+    ],
+    "question": "¿Cómo mantener la motivación después de esta conferencia?",
+    "tip": "Tricolon de hábitos sencillos."
+  },
+  {
+    "id": "p137",
+    "scenario": "conferencia",
+    "profiles": [
+      "conferencias",
+      "general"
+    ],
+    "question": "Si solo pudiera hacer una cosa de todo lo que dijo, ¿cuál sería?",
+    "tip": "Elige una y justifica por qué tiene más impacto."
+  },
+  {
+    "id": "p138",
+    "scenario": "conferencia",
+    "profiles": [
+      "conferencias",
+      "general"
+    ],
+    "question": "¿Qué le diría a alguien que cree que ya es tarde para cambiar?",
+    "tip": "Pregunta retórica + ejemplo de un cambio tardío de tu entorno."
+  },
+  {
+    "id": "p139",
+    "scenario": "conferencia",
+    "profiles": [
+      "conferencias",
+      "general"
+    ],
+    "question": "¿Cómo convenzo a mi equipo de aplicar esto?",
+    "tip": "Empieza por el beneficio para ellos, no por la teoría."
+  },
+  {
+    "id": "p140",
+    "scenario": "conferencia",
+    "profiles": [
+      "conferencias",
+      "general"
+    ],
+    "question": "¿Qué pregunta le hubiera gustado que le hiciéramos?",
+    "tip": "Aprovecha para reforzar tu mensaje central con una hipófora."
+  },
+  {
+    "id": "p141",
+    "scenario": "dificil",
+    "profiles": [
+      "general",
+      "interpersonal",
+      "liderazgo"
+    ],
+    "question": "¿Y tú quién eres para decirme eso?",
+    "tip": "Mantén la calma: reconoce la pregunta y explica desde dónde hablas."
+  },
+  {
+    "id": "p142",
+    "scenario": "dificil",
+    "profiles": [
+      "general",
+      "interpersonal",
+      "liderazgo"
+    ],
+    "question": "Eso que dices no tiene ningún sentido.",
+    "tip": "Pregunta qué parte no tiene sentido y aclara solo esa."
+  },
+  {
+    "id": "p143",
+    "scenario": "dificil",
+    "profiles": [
+      "general",
+      "interpersonal",
+      "liderazgo"
+    ],
+    "question": "¿No te da vergüenza equivocarte en público?",
+    "tip": "Responde con serenidad y humor sano: equivocarse es parte de aprender."
+  },
+  {
+    "id": "p144",
+    "scenario": "dificil",
+    "profiles": [
+      "general",
+      "interpersonal",
+      "liderazgo"
+    ],
+    "question": "¿Por qué siempre llegas tarde?",
+    "tip": "Evita el «siempre»: reconoce el hecho y comprométete con algo concreto."
+  },
+  {
+    "id": "p145",
+    "scenario": "dificil",
+    "profiles": [
+      "general",
+      "interpersonal",
+      "liderazgo"
+    ],
+    "question": "Nadie te pidió tu opinión.",
+    "tip": "No subas el tono: agradece el límite y ofrece retomar después."
+  },
+  {
+    "id": "p146",
+    "scenario": "dificil",
+    "profiles": [
+      "general",
+      "interpersonal",
+      "liderazgo"
+    ],
+    "question": "¿De verdad crees que vas a lograrlo?",
+    "tip": "Responde con convicción y un primer paso que ya diste."
+  },
+  {
+    "id": "p147",
+    "scenario": "dificil",
+    "profiles": [
+      "general",
+      "interpersonal",
+      "liderazgo"
+    ],
+    "question": "Te equivocaste y todos lo vimos. ¿Qué tienes que decir?",
+    "tip": "Reconoce sin dramatizar y di qué harás para corregirlo."
+  },
+  {
+    "id": "p148",
+    "scenario": "dificil",
+    "profiles": [
+      "general",
+      "interpersonal",
+      "liderazgo"
+    ],
+    "question": "¿Me estás llamando mentiroso?",
+    "tip": "Separa a la persona del hecho: «no hablo de ti, hablo de este dato»."
+  },
+  {
+    "id": "p149",
+    "scenario": "dificil",
+    "profiles": [
+      "general",
+      "interpersonal",
+      "liderazgo"
+    ],
+    "question": "Esto es una pérdida de tiempo.",
+    "tip": "Pregunta qué esperaba obtener y ajusta el rumbo."
+  },
+  {
+    "id": "p150",
+    "scenario": "dificil",
+    "profiles": [
+      "general",
+      "interpersonal",
+      "liderazgo"
+    ],
+    "question": "¿Por qué debería importarme lo que dices?",
+    "tip": "Conecta tu mensaje con algo que sí le importe a esa persona."
+  },
+  {
+    "id": "p151",
+    "scenario": "dificil",
+    "profiles": [
+      "general",
+      "interpersonal",
+      "liderazgo"
+    ],
+    "question": "Explícame por qué fallaste otra vez.",
+    "tip": "Asume, explica en una frase y presenta tu plan de mejora."
+  },
+  {
+    "id": "p152",
+    "scenario": "dificil",
+    "profiles": [
+      "general",
+      "interpersonal",
+      "liderazgo"
+    ],
+    "question": "¿No crees que eres demasiado joven para esto?",
+    "tip": "Concede primero y luego aclara: concesión + antítesis."
+  },
+  {
+    "id": "p153",
+    "scenario": "dificil",
+    "profiles": [
+      "general",
+      "interpersonal",
+      "liderazgo"
+    ],
+    "question": "¿No crees que tienes demasiada experiencia para este puesto?",
+    "tip": "Muestra entusiasmo por aprender y lo que aportas."
+  },
+  {
+    "id": "p154",
+    "scenario": "dificil",
+    "profiles": [
+      "general",
+      "interpersonal",
+      "liderazgo"
+    ],
+    "question": "Respóndeme sí o no.",
+    "tip": "Si un sí o un no resultaría injusto, dilo y da una respuesta breve con matiz."
+  },
+  {
+    "id": "p155",
+    "scenario": "dificil",
+    "profiles": [
+      "general",
+      "interpersonal",
+      "liderazgo"
+    ],
+    "question": "¿Por qué cambiaste de opinión?",
+    "tip": "Cambiar con buenas razones es coherencia: explica qué aprendiste."
+  },
+  {
+    "id": "p156",
+    "scenario": "dificil",
+    "profiles": [
+      "general",
+      "interpersonal",
+      "liderazgo"
+    ],
+    "question": "¿Tú qué sabes de esto si nunca lo has vivido?",
+    "tip": "Reconoce el límite de tu experiencia y comparte lo que sí conoces."
+  },
+  {
+    "id": "p157",
+    "scenario": "dificil",
+    "profiles": [
+      "general",
+      "interpersonal",
+      "liderazgo"
+    ],
+    "question": "Todos piensan lo contrario que tú.",
+    "tip": "Respeta la mayoría y explica tu razonamiento sin descalificar."
+  },
+  {
+    "id": "p158",
+    "scenario": "dificil",
+    "profiles": [
+      "general",
+      "interpersonal",
+      "liderazgo"
+    ],
+    "question": "¿Me vas a dar una respuesta o vas a seguir dando vueltas?",
+    "tip": "Ve al punto: respuesta en una frase y luego el contexto."
+  },
+  {
+    "id": "p159",
+    "scenario": "dificil",
+    "profiles": [
+      "general",
+      "interpersonal",
+      "liderazgo"
+    ],
+    "question": "Eso ya lo dijo otra persona antes, ¿no tienes nada original?",
+    "tip": "Reconoce la coincidencia y aporta tu ejemplo propio."
+  },
+  {
+    "id": "p160",
+    "scenario": "dificil",
+    "profiles": [
+      "general",
+      "interpersonal",
+      "liderazgo"
+    ],
+    "question": "Si eres tan bueno, ¿por qué no te ha ido mejor?",
+    "tip": "Redefine el éxito con una antítesis y muestra tu camino."
+  }
+]

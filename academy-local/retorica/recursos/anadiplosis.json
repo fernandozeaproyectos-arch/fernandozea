@@ -1,0 +1,162 @@
+{
+  "id": "anadiplosis",
+  "level": "intermedio",
+  "pronunciation": "a-na-di-PLO-sis",
+  "alsoIn": ["claridad"],
+  "simple": "Consiste en terminar una frase con una palabra y empezar la siguiente con esa misma palabra, como si las frases se tomaran de la mano.",
+  "technical": "Figura de repetición que consiste en repetir al inicio de un verso, frase u oración la misma palabra o grupo de palabras con que terminó el anterior (… X / X …). Cuando el encadenamiento se prolonga a lo largo de varios miembros seguidos (… A / A … B / B … C) se llama concatenación.",
+  "purpose": "Enlaza ideas de forma lógica y visible, guía al público paso a paso y subraya la palabra que se repite, que queda como eje del mensaje.",
+  "when": "Funciona para explicar procesos, mostrar consecuencias en cadena o retomar una palabra clave para desarrollarla. Evítala si la palabra repetida no aporta nada o si el encadenamiento se vuelve tan largo que el público pierde el hilo.",
+  "how": [
+    "Elige la palabra clave que quieres subrayar o el paso que conecta dos ideas.",
+    "Termina tu primera frase justo con esa palabra.",
+    "Empieza la siguiente frase con la misma palabra y úsala para ampliar, explicar o avanzar.",
+    "Si quieres una concatenación, repite el mecanismo dos o tres veces, sin pasar de ahí.",
+    "Al decirla, haz una pausa breve entre la palabra final y su repetición para que se escuche el enlace."
+  ],
+  "formula": "… X. X …",
+  "formulaNote": "Es una forma de construirla, no la única. Puedes repetir una sola palabra o un grupo breve («… escucha más. Escucha más y…»), y puedes encadenar varios eslabones: «A lleva a B; B lleva a C».",
+  "ordinary": {
+    "before": "La práctica constante te da confianza para hablar en público.",
+    "after": "Hablar en público se aprende con práctica. Práctica que, día con día, se convierte en confianza."
+  },
+  "examples": [
+    { "context": "certamen", "text": "Todo empezó con una carta. Una carta que una niña de mi comunidad escribió para pedir una biblioteca en su escuela.", "note": "La palabra «carta» cierra la primera frase y abre la segunda, que la desarrolla con emoción." },
+    { "context": "liderazgo", "text": "Un equipo no funciona sin confianza. Confianza que se gana cumpliendo lo que prometes en las cosas pequeñas.", "note": "Retoma la palabra clave para explicar de dónde nace." },
+    { "context": "ventas", "text": "Lo que usted busca es tranquilidad. Tranquilidad es saber que, si algo falla, alguien contesta el teléfono.", "note": "Toma la necesidad del cliente y la convierte en una definición concreta." },
+    { "context": "conferencia", "text": "Practicar te da soltura; la soltura, confianza; la confianza, una voz propia.", "note": "Concatenación: cada eslabón termina con la palabra que inicia el siguiente." },
+    { "context": "entrevista", "text": "Lo que me trajo hasta aquí fue la constancia. Constancia para estudiar de noche mientras trabajaba de día.", "note": "La repetición convierte una cualidad abstracta en una historia concreta." },
+    { "context": "redes", "text": "Publica menos y escucha más. Escucha más, y sabrás exactamente qué publicar.", "note": "Repite un grupo de dos palabras y cierra el círculo con la idea inicial." },
+    { "context": "cotidiano", "text": "Ya sé que estás cansado. Cansado estoy yo también, y aun así vamos a terminar esto juntos.", "note": "El encadenamiento crea empatía: toma la palabra del otro y la hace propia." },
+    { "context": "debate", "text": "La propuesta exige una inversión. Una inversión que podemos medir, vigilar y ajustar cada mes.", "note": "Recoge la objeción del contrario y la redefine en sus propios términos." }
+  ],
+  "incorrect": [
+    { "text": "La confianza es importante. En este equipo todos necesitamos confianza.", "why": "La palabra se repite, pero no al final de una frase y al inicio de la siguiente. Falta el enlace que define la anadiplosis." },
+    { "text": "Confianza, confianza, confianza: eso es lo que pido.", "why": "Es una repetición inmediata de la misma palabra (epizeuxis), no un encadenamiento entre el final y el inicio de dos frases." },
+    { "text": "El cliente quiere calidad; calidad quiere el cliente; el cliente quiere calidad que el cliente quiere.", "why": "Técnicamente hay encadenamiento, pero no avanza ninguna idea. La repetición vacía suena a juego de palabras y confunde." }
+  ],
+  "mistakes": [
+    "Repetir la palabra sin desarrollarla: la segunda frase debe añadir algo nuevo.",
+    "Encadenar demasiados eslabones; más de tres o cuatro cansan y suenan a trabalenguas.",
+    "Elegir una palabra sin importancia (un artículo, un verbo vacío) como eslabón.",
+    "Confundirla con la anáfora, que repite al inicio de varias frases, no del final al inicio."
+  ],
+  "differences": [
+    { "vs": "anafora", "text": "La anáfora repite una palabra al inicio de varias frases seguidas; la anadiplosis repite la última palabra de una frase al comienzo de la siguiente, creando un eslabón." },
+    { "vs": "epizeuxis", "text": "La epizeuxis repite una palabra de forma inmediata y seguida («ahora, ahora»); la anadiplosis la repite en la frontera entre dos frases para encadenarlas." },
+    { "vs": "gradacion", "text": "La concatenación (anadiplosis en cadena) suele producir una gradación, porque cada eslabón sube un escalón. Pero puede haber gradación sin repetición y anadiplosis sin progresión." },
+    { "vs": "epifora", "text": "La epífora repite una palabra al final de varias frases; la anadiplosis toma la palabra final y la coloca al principio de la frase siguiente." }
+  ],
+  "naturalness": [
+    "Úsala cuando de verdad quieras retomar una palabra para explicarla; así suena a razonamiento, no a adorno.",
+    "Baja un poco el ritmo en el eslabón: final de frase, pausa breve, misma palabra con más energía.",
+    "En la conversación, sirve para responder: toma la palabra que usó tu interlocutor y empieza con ella tu respuesta.",
+    "Con un eslabón basta casi siempre; reserva la concatenación para un momento culminante."
+  ],
+  "identify": [
+    {
+      "type": "single",
+      "prompt": "¿Cuál de estas frases contiene una anadiplosis?",
+      "options": [
+        "Cada día, cada hora, cada minuto cuenta.",
+        "Lo que necesitamos es tiempo. Tiempo para pensar antes de decidir.",
+        "Gracias, gracias de corazón.",
+        "Trabajamos, aprendimos, crecimos."
+      ],
+      "answers": [1],
+      "explanation": "La palabra «tiempo» cierra la primera frase y abre la segunda, que la desarrolla.",
+      "optionNotes": [
+        "Es anáfora: «cada» se repite al inicio de varios miembros.",
+        "Correcta: «tiempo» hace de eslabón entre el final y el inicio.",
+        "Es una repetición cercana de «gracias» (epizeuxis con un complemento), no un encadenamiento.",
+        "Es asíndeton: una serie de verbos sin conjunciones."
+      ]
+    },
+    {
+      "type": "multi",
+      "prompt": "Selecciona todas las frases que usan anadiplosis o concatenación.",
+      "options": [
+        "Quiero hablarte de respeto. Respeto por quien piensa distinto.",
+        "La lectura despierta la curiosidad; la curiosidad, la pregunta; la pregunta, el aprendizaje.",
+        "Escuchar es difícil, pero escuchar es necesario.",
+        "Ni prisa ni pausa: solo constancia."
+      ],
+      "answers": [0, 1],
+      "explanation": "En la primera, «respeto» enlaza las dos frases. En la segunda, cada miembro empieza con la palabra con que terminó el anterior: es una concatenación.",
+      "optionNotes": [
+        "Correcta: anadiplosis con la palabra «respeto».",
+        "Correcta: concatenación de tres eslabones (curiosidad, pregunta, aprendizaje).",
+        "Repite «escuchar» al inicio de cada parte: es anáfora, combinada con antítesis.",
+        "Contrapone dos ideas en una frase breve; ninguna palabra enlaza el final de una frase con el inicio de otra."
+      ]
+    },
+    {
+      "type": "single",
+      "prompt": "En una reunión te dicen: «Esto nos va a costar mucho esfuerzo». ¿Qué respuesta usa anadiplosis?",
+      "options": [
+        "Esfuerzo, esfuerzo y más esfuerzo: así se construye todo.",
+        "Sí, va a costar esfuerzo. Esfuerzo que vamos a repartir entre todos para que nadie cargue solo.",
+        "¿Y qué gran logro no ha costado esfuerzo?",
+        "No es un gasto de esfuerzo, es una inversión de esfuerzo."
+      ],
+      "answers": [1],
+      "explanation": "Retoma «esfuerzo» al final de una frase y lo usa para empezar la siguiente, que añade una solución.",
+      "optionNotes": [
+        "Repetición inmediata (epizeuxis) con adición; no hay eslabón entre frases.",
+        "Correcta: el eslabón «esfuerzo» enlaza la aceptación con la propuesta.",
+        "Es una pregunta retórica.",
+        "Es una antítesis entre gasto e inversión."
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "type": "transform",
+      "instruction": "Transforma la frase usando una anadiplosis.",
+      "original": "Necesitamos un plan claro para lograr el objetivo.",
+      "hints": ["Termina la primera frase con la palabra «plan».", "Empieza la segunda con «Plan…» o «Un plan…» y explica cómo debe ser."],
+      "solutions": [
+        "Para lograr el objetivo necesitamos un plan. Un plan tan claro que cualquiera del equipo pueda explicarlo en un minuto.",
+        "Lo que nos falta no es talento, es un plan. Plan con fechas, responsables y una sola prioridad.",
+        "Todo objetivo empieza con un plan; el plan, con una decisión; la decisión, con valor."
+      ]
+    },
+    {
+      "type": "transform",
+      "instruction": "Convierte esta idea en una concatenación de tres eslabones.",
+      "original": "Escuchar a los clientes nos ayuda a mejorar y a vender más.",
+      "hints": ["Ordena la idea como una cadena de causas: escuchar → entender → mejorar → vender.", "Cada eslabón debe empezar con la palabra con que terminó el anterior."],
+      "solutions": [
+        "Escuchar al cliente nos lleva a entenderlo; entenderlo, a mejorar; mejorar, a que vuelva.",
+        "Quien escucha descubre necesidades; las necesidades se vuelven ideas; las ideas, productos que la gente sí quiere."
+      ]
+    },
+    {
+      "type": "construct",
+      "instruction": "Crea una anadiplosis original para responder en una entrevista: «¿Cuál es tu mayor fortaleza?».",
+      "original": null,
+      "hints": ["Cierra tu primera frase con el nombre de la fortaleza.", "Empieza la segunda con esa palabra y da una prueba concreta de tu propia experiencia."],
+      "solutions": [
+        "Mi mayor fortaleza es la paciencia. Paciencia para enseñar a alguien nuevo sin que se sienta torpe.",
+        "Creo que es la organización. Organización que me permitió coordinar dos proyectos a la vez sin perder fechas."
+      ]
+    }
+  ],
+  "oral": [
+    { "prompt": "Habla 45 segundos sobre un hábito que te cambió la vida. Usa al menos dos anadiplosis para enlazar tus ideas.", "context": "cotidiano", "prepSeconds": 15, "speakSeconds": 45, "minUses": 2 },
+    { "prompt": "Explica en 60 segundos a tu equipo por qué un pequeño cambio puede tener grandes consecuencias. Incluye una concatenación de al menos tres eslabones.", "context": "liderazgo", "prepSeconds": 20, "speakSeconds": 60, "minUses": 1 },
+    { "prompt": "Responde durante 90 segundos a la objeción «Eso es muy arriesgado», retomando la palabra «riesgo» con anadiplosis y usando el recurso al menos tres veces de forma natural.", "context": "debate", "prepSeconds": 30, "speakSeconds": 90, "minUses": 3 }
+  ],
+  "professional": {
+    "context": "conferencia",
+    "prompt": "Vas a abrir una charla sobre el aprendizaje continuo. Construye una apertura de 45 segundos que incluya una concatenación que lleve al público de la curiosidad a la acción."
+  },
+  "combinesWith": ["gradacion", "causa-efecto", "cierre-circular", "anafora"],
+  "selfCheck": [
+    "Puedo explicar con mis palabras qué es una anadiplosis y qué es una concatenación.",
+    "Distingo la anadiplosis de la anáfora, la epífora y la epizeuxis.",
+    "Construyo encadenamientos donde cada eslabón aporta una idea nueva.",
+    "Uso la anadiplosis para retomar la palabra de mi interlocutor al responder.",
+    "Sé cuándo un encadenamiento empieza a ser demasiado largo."
+  ]
+}

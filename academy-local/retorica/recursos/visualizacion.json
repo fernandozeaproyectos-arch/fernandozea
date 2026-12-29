@@ -1,0 +1,225 @@
+{
+  "id": "visualizacion",
+  "level": "intermedio",
+  "pronunciation": null,
+  "alsoIn": ["inspirar"],
+  "simple": "Es invitar a tu público a imaginar una escena, como si la estuviera viviendo, para que sienta tu mensaje en lugar de solo escucharlo.",
+  "technical": "Estrategia discursiva en la que el orador guía al público, generalmente en segunda persona y con verbos como «imagina» o «piensa en», a construir mentalmente una escena concreta (presente, futura o hipotética) y a situarse dentro de ella. Se relaciona con la hipotiposis o evidentia de la retórica clásica, que describe algo con tal viveza que parece estar ante los ojos.",
+  "purpose": "Activa la imaginación y la emoción del público, lo hace protagonista de tu mensaje y le permite experimentar por anticipado un beneficio, un riesgo o una meta.",
+  "when": "Funciona para abrir una conferencia, presentar una visión, mostrar el beneficio de una propuesta o motivar a un equipo. Evítala cuando el tiempo es muy corto, cuando la audiencia espera datos duros sin rodeos o cuando la escena podría resultar dolorosa para alguien del público.",
+  "how": [
+    "Decide qué quieres que el público sienta o desee al final de la escena.",
+    "Invita a imaginar en segunda persona: «Imagina que…», «Piensa por un momento en…».",
+    "Construye la escena paso a paso con pocos detalles concretos: dónde estás, qué ocurre, quién está contigo.",
+    "Haz pausas breves para dar tiempo a que cada persona la imagine.",
+    "Regresa al presente y conecta la escena con tu propuesta: «Eso es lo que podemos lograr si…»."
+  ],
+  "formula": "Imagina que [situación concreta]… [detalle] … [detalle]. Ahora vuelve aquí: [conexión con el mensaje].",
+  "formulaNote": "Es una forma de guiarla, no la única. También puedes usar «Piensa en la última vez que…», «Cierra los ojos un momento» (solo si el contexto lo permite) o una pregunta que invite a imaginar.",
+  "ordinary": {
+    "before": "Con este plan de ahorro tendrás tranquilidad en el futuro.",
+    "after": "Imagina que es un martes cualquiera dentro de diez años. Recibes una llamada inesperada: hay que arreglar el techo de tu casa. Respiras, abres tu cuenta de ahorro y resuelves sin pedir prestado a nadie. Eso es lo que empieza hoy con este plan."
+  },
+  "examples": [
+    {
+      "context": "liderazgo",
+      "text": "Imaginen que es diciembre y estamos todos en esta misma sala. En la pantalla aparece el proyecto terminado, el cliente nos escribe para agradecer y cada uno sabe exactamente qué parte del logro le pertenece. Ese diciembre empieza a construirse este lunes.",
+      "note": "Lleva al equipo al futuro deseado para darle sentido al esfuerzo presente."
+    },
+    {
+      "context": "ventas",
+      "text": "Piense en su próximo lunes por la mañana: llega a la oficina, abre una sola pantalla y ahí están todos sus pedidos ordenados, sin correos perdidos ni hojas sueltas. Se sirve un café y empieza a decidir en lugar de buscar.",
+      "note": "El cliente se ve disfrutando el beneficio antes de comprar."
+    },
+    {
+      "context": "certamen",
+      "text": "Imaginen a una niña en una comunidad donde la escuela más cercana está a dos horas. Imagínenla caminando antes del amanecer con un cuaderno bajo el brazo. Ahora imagínenla con una biblioteca a cinco minutos de su casa. Por esa segunda imagen trabajo cada día.",
+      "note": "Contrasta dos escenas imaginadas para presentar la causa."
+    },
+    {
+      "context": "conferencia",
+      "text": "Piensen en la última vez que alguien les habló con total atención: sin mirar el reloj, sin revisar el celular, solo escuchándolos. ¿Recuerdan cómo se sintieron? Eso es lo que podemos regalarle a cada persona con la que hablamos hoy.",
+      "note": "Visualización de un recuerdo propio del público, no del futuro."
+    },
+    {
+      "context": "cotidiano",
+      "text": "Imagina que llegas a casa y la cocina ya está limpia porque cada quien lavó lo suyo. Te sientas a platicar en vez de ponerte a tallar trastes. ¿Qué tal si lo intentamos esta semana?",
+      "note": "Propuesta familiar que se vuelve atractiva al imaginarla."
+    },
+    {
+      "context": "presentacion",
+      "text": "Imaginen que un cliente nuevo entra a nuestra página y en menos de un minuto encuentra lo que busca, lo compra y recibe un mensaje de bienvenida con su nombre. Esa experiencia es exactamente lo que proponemos construir en este trimestre.",
+      "note": "Hace tangible un proyecto técnico."
+    }
+  ],
+  "incorrect": [
+    {
+      "text": "Imagina que tienes éxito.",
+      "why": "Es demasiado abstracta: no hay escena, ni lugar, ni detalles. La visualización necesita algo concreto que el público pueda «ver»."
+    },
+    {
+      "text": "El café tenía un aroma intenso, la taza estaba tibia y el pan crujía.",
+      "why": "Es lenguaje sensorial descriptivo, pero no invita al público a imaginarse dentro de la escena. Sin esa invitación, no es visualización."
+    }
+  ],
+  "mistakes": [
+    "Describir una escena tan larga que el público se pierde o se aburre.",
+    "Pedir que cierren los ojos en contextos donde resulta incómodo o poco profesional.",
+    "Olvidar regresar al presente y conectar la escena con el mensaje.",
+    "Proponer escenas negativas intensas que generan angustia en lugar de motivación.",
+    "Hablar rápido: sin pausas, nadie alcanza a imaginar."
+  ],
+  "differences": [
+    {
+      "vs": "lenguaje-sensorial",
+      "text": "La visualización es una invitación a imaginar una escena y situarse en ella («Imagina que…»). El lenguaje sensorial es la elección de palabras que evocan los cinco sentidos (vista, oído, olfato, gusto, tacto). Una buena visualización suele usar lenguaje sensorial, pero puedes usar lenguaje sensorial sin pedirle a nadie que imagine nada."
+    },
+    {
+      "vs": "escenarios-futuros",
+      "text": "La proyección de escenarios futuros plantea qué pasará si se toma o no una decisión, y puede hacerse con argumentos; la visualización es la técnica de hacer que el público imagine vívidamente una escena, sea futura, pasada o hipotética."
+    },
+    {
+      "vs": "storytelling",
+      "text": "En el storytelling el público escucha la historia de alguien más; en la visualización el protagonista es el propio público."
+    }
+  ],
+  "naturalness": [
+    "Baja un poco el ritmo y el volumen cuando guíes la escena.",
+    "Usa tres o cuatro detalles bien elegidos; no describas todo.",
+    "Elige escenas cercanas a la vida real de tu audiencia.",
+    "Mira al público mientras lo guías; tu expresión también ayuda a imaginar.",
+    "Deja un silencio corto al final antes de conectar con tu mensaje."
+  ],
+  "identify": [
+    {
+      "type": "single",
+      "prompt": "¿Cuál de estas frases usa la visualización?",
+      "options": [
+        "Nuestro servicio es rápido, confiable y accesible.",
+        "Imagina que sales de la reunión más importante del año y tu jefa te dice: «Lo hiciste perfecto».",
+        "El pan recién horneado olía a mantequilla y a canela.",
+        "Te lo he dicho un millón de veces."
+      ],
+      "answers": [1],
+      "explanation": "Invita al público a imaginarse dentro de una escena concreta.",
+      "optionNotes": [
+        "Es una enumeración de cualidades.",
+        "Correcta: «Imagina que…» con una escena concreta en la que el oyente es protagonista.",
+        "Es lenguaje sensorial, pero no invita a imaginarse en la escena.",
+        "Es una hipérbole."
+      ]
+    },
+    {
+      "type": "multi",
+      "prompt": "Selecciona las frases que son visualizaciones.",
+      "options": [
+        "Piensa en la última vez que reíste hasta llorar con tus amigos.",
+        "Imagina tu negocio dentro de un año, con clientes que regresan y te recomiendan.",
+        "Ese verano el mar estaba frío y la arena quemaba.",
+        "Más vale prevenir que lamentar."
+      ],
+      "answers": [0, 1],
+      "explanation": "Ambas guían al oyente a construir una escena mental en la que él participa.",
+      "optionNotes": [
+        "Correcta: invita a evocar un recuerdo vivido.",
+        "Correcta: invita a imaginar un futuro deseado.",
+        "Es una descripción sensorial narrada, sin invitación a imaginar.",
+        "Es un refrán."
+      ]
+    },
+    {
+      "type": "single",
+      "prompt": "En una presentación de un nuevo sistema de trabajo, ¿qué frase aprovecha mejor la visualización?",
+      "options": [
+        "El nuevo sistema mejora la productividad.",
+        "Imaginen un viernes a las cinco: cierran la computadora sabiendo que todo quedó listo y nadie les escribirá el fin de semana.",
+        "¿Quién no quiere trabajar mejor?",
+        "Trabajo, trabajo y más trabajo."
+      ],
+      "answers": [1],
+      "explanation": "Lleva al equipo a vivir mentalmente el beneficio concreto del cambio.",
+      "optionNotes": [
+        "Es una afirmación abstracta.",
+        "Correcta: escena concreta, cercana y deseable.",
+        "Es una pregunta retórica.",
+        "Es una repetición enfática."
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "type": "transform",
+      "instruction": "Transforma esta frase en una visualización que el público pueda imaginar.",
+      "original": "Hacer ejercicio mejora tu calidad de vida.",
+      "hints": [
+        "Empieza con «Imagina que…» y sitúa al oyente en un momento concreto.",
+        "Muestra un beneficio que se pueda ver o sentir, no una idea general."
+      ],
+      "solutions": [
+        "Imagina que dentro de unos años subes las escaleras de tu casa cargando las bolsas del mandado, sin detenerte y sin que te falte el aire, y al llegar todavía tienes ganas de salir a caminar.",
+        "Piensa en un domingo en el parque con tus hijos o tus sobrinos: ellos corren y tú corres detrás, riéndote, sin tener que sentarte a descansar a los cinco minutos."
+      ]
+    },
+    {
+      "type": "transform",
+      "instruction": "Convierte esta propuesta comercial en una visualización centrada en el cliente.",
+      "original": "Nuestro servicio de limpieza le ahorra tiempo.",
+      "hints": [
+        "Coloca al cliente en el momento en que ya disfruta el beneficio.",
+        "Agrega uno o dos detalles concretos de ese momento."
+      ],
+      "solutions": [
+        "Imagine que es sábado por la mañana: abre los ojos, la casa ya está impecable y lo único que tiene que decidir es a dónde van a desayunar.",
+        "Piense en llegar del trabajo el jueves, abrir la puerta y encontrar todo ordenado y oliendo a limpio, con la tarde entera libre para usted."
+      ]
+    },
+    {
+      "type": "construct",
+      "instruction": "Crea una visualización original para motivar a un grupo de estudiantes antes de un examen final.",
+      "original": null,
+      "hints": [
+        "Llévalos al momento posterior al examen, cuando ya lograron su objetivo.",
+        "Usa detalles cercanos: la calificación en la pantalla, el mensaje a la familia, la sensación de alivio."
+      ],
+      "solutions": [
+        "Imaginen que salen del salón el viernes, revisan el celular y ven su calificación aprobatoria. Le mandan un mensaje a su familia y, por primera vez en semanas, se van a dormir sin pendientes. Ese viernes se gana con las horas de estudio de hoy.",
+        "Piensen en las vacaciones que empiezan justo después del examen: sin nada que recuperar, sin libros en la mochila. Cada página que repasen esta noche es un día libre de verdad."
+      ]
+    }
+  ],
+  "oral": [
+    {
+      "prompt": "Durante 45 segundos, invita a tu público a imaginar su día ideal de descanso. Usa al menos una visualización con detalles concretos.",
+      "context": "cotidiano",
+      "prepSeconds": 15,
+      "speakSeconds": 45,
+      "minUses": 1
+    },
+    {
+      "prompt": "Presenta en 60 segundos un producto o servicio que conozcas guiando al cliente a imaginarse disfrutando su beneficio.",
+      "context": "ventas",
+      "prepSeconds": 20,
+      "speakSeconds": 60,
+      "minUses": 1
+    },
+    {
+      "prompt": "En 90 segundos, comparte la visión de un proyecto con dos visualizaciones contrastantes: cómo es hoy y cómo será si lo logramos.",
+      "context": "liderazgo",
+      "prepSeconds": 30,
+      "speakSeconds": 90,
+      "minUses": 2
+    }
+  ],
+  "professional": {
+    "context": "conferencia",
+    "prompt": "Abre una conferencia sobre el cuidado del medio ambiente con una visualización de 30 segundos y luego explica en un minuto qué puede hacer el público para que esa escena se haga realidad."
+  },
+  "combinesWith": ["lenguaje-sensorial", "escenarios-futuros", "realidad-posibilidad", "llamado-accion"],
+  "selfCheck": [
+    "Puedo explicar qué es una visualización y en qué se distingue del lenguaje sensorial.",
+    "Construyo escenas concretas en las que el público es protagonista.",
+    "Hago pausas para que el público alcance a imaginar.",
+    "Conecto la escena imaginada con mi mensaje o mi propuesta.",
+    "Sé cuándo una visualización es adecuada y cuándo no para mi audiencia."
+  ]
+}

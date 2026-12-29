@@ -1,0 +1,160 @@
+{
+  "id": "simil",
+  "level": "principiante",
+  "pronunciation": null,
+  "alsoIn": ["emocion"],
+  "simple": "Es comparar dos cosas diciendo abiertamente que se parecen, con palabras como «como», «cual», «parece» o «igual que»: «escuchar es como abrir una ventana».",
+  "technical": "Figura retórica, también llamada comparación, que relaciona un término real con otro imaginario o de distinto ámbito mediante un nexo comparativo explícito («como», «cual», «tal como», «igual que», «parece», «se asemeja a») para destacar una cualidad compartida. A diferencia de la metáfora, ambos términos conservan su sentido propio y la semejanza se declara, no se identifica.",
+  "purpose": "Hace visible una cualidad de forma clara y suave, sin exigir al público que descifre la imagen; ideal para explicar o describir con rapidez.",
+  "when": "Úsalo cuando quieres una imagen clara para un público diverso o cuando una metáfora directa sonaría demasiado fuerte. Evítalo si la comparación es obvia («blanco como la nieve») o si el segundo término no aporta nada nuevo.",
+  "how": [
+    "Define qué cualidad quieres destacar: rapidez, calma, fragilidad, importancia.",
+    "Busca algo cotidiano en lo que esa cualidad sea evidente.",
+    "Une ambos términos con un nexo: «como», «igual que», «parece», «cual».",
+    "Si quieres, agrega una breve aclaración del rasgo compartido: «…como una vela: si no la cuidas, se apaga».",
+    "Revisa que la comparación no sea un lugar común; si lo es, busca una imagen más fresca."
+  ],
+  "formula": "A es como B (en el rasgo X).",
+  "formulaNote": "Es la estructura básica. También funcionan «A, igual que B, …», «A parece B», «A, cual B, …» o «Tan X como B».",
+  "ordinary": {
+    "before": "Si no practicas tus discursos, olvidas lo que aprendiste.",
+    "after": "Hablar en público es como un idioma: si dejas de practicarlo, se te empieza a olvidar."
+  },
+  "examples": [
+    { "context": "certamen", "text": "Para mí, el servicio social es como una semilla: no la siembras para ti, la siembras para quien vendrá después.", "note": "El nexo «como» y la aclaración tras los dos puntos hacen explícito el rasgo compartido." },
+    { "context": "entrevista", "text": "Me adapto a los cambios igual que el agua al recipiente: cambio de forma, pero no de esencia.", "note": "«Igual que» marca la comparación y la segunda parte la matiza." },
+    { "context": "ventas", "text": "Contratar un seguro es como poner cinturón de seguridad: esperas no necesitarlo, pero agradeces tenerlo.", "note": "Compara algo abstracto con un hábito que el cliente ya valora." },
+    { "context": "liderazgo", "text": "Un equipo sin metas claras es como una orquesta sin partitura: todos tocan, pero nadie sabe qué canción.", "note": "Describe el problema con una imagen sonora inmediata." },
+    { "context": "cotidiano", "text": "Esa noticia me cayó como agua fría en pleno invierno.", "note": "Símil coloquial que transmite sorpresa desagradable." },
+    { "context": "presentacion", "text": "Nuestro proceso de compras parece una carrera de relevos en la que nadie quiere soltar la estafeta.", "note": "Con «parece», la comparación describe un cuello de botella con humor." },
+    { "context": "redes", "text": "Publicar sin estrategia es como gritar en un estadio vacío.", "note": "Corto, visual y fácil de compartir." }
+  ],
+  "incorrect": [
+    { "text": "Mi equipo es una orquesta.", "why": "No hay nexo comparativo: es una metáfora, no un símil." },
+    { "text": "Su casa es como la casa de mi vecino.", "why": "Es una comparación literal entre dos cosas del mismo tipo; no hay traslado a otro ámbito ni cualidad destacada, así que no es figura retórica." },
+    { "text": "Estaba tan nervioso como un flan.", "why": "Es un símil, pero tan gastado que no genera imagen; además, mezcla «nervioso» con una imagen de temblor sin aportar nada nuevo." }
+  ],
+  "mistakes": [
+    "Confundir cualquier comparación literal («más alto que su hermano») con un símil retórico.",
+    "Recurrir a frases hechas que ya nadie visualiza («rápido como un rayo»).",
+    "Elegir un segundo término más difícil de entender que el primero.",
+    "Alargar la comparación hasta perder el hilo de la idea principal."
+  ],
+  "differences": [
+    { "vs": "metafora", "text": "El símil declara la semejanza con un nexo («como», «cual», «parece»): «el tiempo es como el agua entre los dedos». La metáfora identifica sin nexo: «el tiempo es agua entre los dedos». El símil es más claro y suave; la metáfora, más directa e intensa." },
+    { "vs": "analogia", "text": "El símil resalta una cualidad compartida en una frase. La analogía establece una correspondencia de relaciones o de funcionamiento entre dos situaciones y suele desarrollarse en varias frases para explicar algo complejo. Muchas analogías empiezan con un símil y luego lo desarrollan punto por punto." },
+    { "vs": "argumento-analogia", "text": "El símil adorna o aclara; no pretende probar nada. El argumento por analogía usa la semejanza como razón para una conclusión («si funcionó en A y B se parece a A, funcionará en B»)." }
+  ],
+  "naturalness": [
+    "Usa símiles con objetos y escenas de la vida diaria de tu público.",
+    "Agrega a veces la aclaración tras dos puntos para que la imagen trabaje por ti.",
+    "Cambia el nexo para no repetir siempre «como»: «igual que», «parece», «se parece a».",
+    "Practica describiendo tu día con un símil fresco por cada frase hecha que normalmente dirías."
+  ],
+  "identify": [
+    {
+      "type": "single",
+      "prompt": "¿Cuál de estas frases es un símil?",
+      "options": [
+        "La disciplina es un músculo.",
+        "Su mirada brillaba como un faro en la niebla.",
+        "Hoy hicimos tres juntas y dos llamadas.",
+        "¿De verdad crees que el talento basta?"
+      ],
+      "answers": [1],
+      "explanation": "Compara la mirada con un faro mediante el nexo «como», destacando la cualidad de brillar y orientar.",
+      "optionNotes": [
+        "Identificación sin nexo: es una metáfora.",
+        "Correcta: hay nexo comparativo explícito.",
+        "Es una enumeración literal.",
+        "Es una pregunta retórica."
+      ]
+    },
+    {
+      "type": "multi",
+      "prompt": "Selecciona todas las frases que son símiles.",
+      "options": [
+        "El rumor corrió por la oficina igual que el fuego en un pastizal seco.",
+        "Tu proyecto es una joya.",
+        "Este mes vendí más que el mes pasado.",
+        "La sala quedó callada, cual biblioteca a medianoche."
+      ],
+      "answers": [0, 3],
+      "explanation": "«Igual que» y «cual» son nexos comparativos que unen términos de ámbitos distintos para destacar una cualidad.",
+      "optionNotes": [
+        "Correcta: nexo «igual que» y comparación con otro ámbito.",
+        "Metáfora: no hay nexo.",
+        "Comparación literal de cantidades, no figura retórica.",
+        "Correcta: nexo «cual», menos frecuente pero válido."
+      ]
+    },
+    {
+      "type": "single",
+      "prompt": "¿Qué opción convierte correctamente la metáfora «la crítica constructiva es un espejo» en un símil?",
+      "options": [
+        "La crítica constructiva es un espejo que nadie quiere ver.",
+        "La crítica constructiva funciona como un espejo: te muestra lo que tú solo no alcanzas a ver.",
+        "La crítica constructiva es importante.",
+        "Espejo, espejo: la crítica constructiva."
+      ],
+      "answers": [1],
+      "explanation": "Agrega el nexo «como» y aclara el rasgo compartido, que es lo propio del símil.",
+      "optionNotes": [
+        "Sigue siendo metáfora, solo más larga.",
+        "Correcta: nexo comparativo explícito y rasgo aclarado.",
+        "Elimina la imagen: queda una frase literal.",
+        "Repetición sin comparación."
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "type": "transform",
+      "instruction": "Transforma la frase usando un símil fresco (evita frases hechas).",
+      "original": "Las primeras impresiones son difíciles de cambiar.",
+      "hints": ["Piensa en algo que, una vez hecho, cuesta mucho deshacer: tinta, cemento, una mancha.", "Usa «como» o «igual que» y, si quieres, aclara el rasgo tras dos puntos."],
+      "solutions": [
+        "Una primera impresión es como el cemento fresco: tienes unos minutos para darle forma y luego se endurece.",
+        "La primera impresión se queda igual que la tinta en una camisa blanca: se puede tratar, pero cuesta.",
+        "Una primera impresión es como la primera página de un libro: muchos deciden ahí si siguen leyendo."
+      ]
+    },
+    {
+      "type": "transform",
+      "instruction": "Convierte esta metáfora en un símil agregando nexo y aclaración.",
+      "original": "Mi agenda es un rompecabezas.",
+      "hints": ["Introduce «como» o «parece».", "Explica qué tienen en común: piezas, encajar, ver el panorama completo."],
+      "solutions": [
+        "Mi agenda es como un rompecabezas: cada pendiente encaja solo si muevo otro.",
+        "Mi semana parece un rompecabezas al que siempre le sobra una pieza."
+      ]
+    },
+    {
+      "type": "construct",
+      "instruction": "Crea un símil para explicarle a un cliente por qué conviene dar mantenimiento preventivo a su equipo.",
+      "original": null,
+      "hints": ["Busca un hábito de cuidado que todos entienden: dentista, auto, plantas.", "Destaca el rasgo clave: pequeño costo hoy, gran ahorro mañana."],
+      "solutions": [
+        "El mantenimiento preventivo es como ir al dentista: una limpieza hoy evita una endodoncia mañana.",
+        "Darle mantenimiento a su equipo es igual que cambiarle el aceite al auto: nadie lo nota cuando se hace, todos lo notan cuando se olvida."
+      ]
+    }
+  ],
+  "oral": [
+    { "prompt": "Describe durante 40 segundos tu ciudad o tu barrio a alguien que nunca lo ha visitado, usando al menos dos símiles.", "context": "cotidiano", "prepSeconds": 10, "speakSeconds": 40, "minUses": 2 },
+    { "prompt": "Presenta en 60 segundos un producto o servicio que conozcas bien y explica su principal beneficio con un símil claro.", "context": "ventas", "prepSeconds": 20, "speakSeconds": 60, "minUses": 1 },
+    { "prompt": "Responde durante 90 segundos «¿cómo describirías tu forma de trabajar?» usando tres símiles distintos, con nexos variados (como, igual que, parece).", "context": "entrevista", "prepSeconds": 25, "speakSeconds": 90, "minUses": 3 }
+  ],
+  "professional": {
+    "context": "presentacion",
+    "prompt": "Debes explicar a directivos sin formación técnica un problema complejo de tu área. Prepara una intervención de 60 segundos con un símil central que lo haga comprensible."
+  },
+  "combinesWith": ["metafora", "analogia", "ejemplificacion", "lenguaje-sensorial"],
+  "selfCheck": [
+    "Puedo explicar qué es un símil y nombrar al menos tres nexos comparativos.",
+    "Distingo un símil de una metáfora y de una comparación literal.",
+    "Evito los símiles gastados y busco imágenes frescas.",
+    "Uso símiles para explicar ideas complejas con claridad.",
+    "Incorporo símiles al hablar sin forzarlos."
+  ]
+}

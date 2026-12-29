@@ -1,0 +1,160 @@
+{
+  "id": "afirmacion-provocadora",
+  "level": "intermedio",
+  "pronunciation": null,
+  "alsoIn": ["argumentos"],
+  "simple": "Es empezar con una frase atrevida que contradice lo que la mayoría piensa, para que el público diga «¿cómo que no?» y quiera escuchar tu explicación.",
+  "technical": "Estrategia discursiva de apertura que consiste en enunciar una tesis contraintuitiva o que desafía una creencia extendida, con el fin de generar tensión cognitiva y obligar al auditorio a seguir el desarrollo que la justifica. No es una figura retórica: su eficacia depende de que el orador sustente después lo que afirmó.",
+  "purpose": "Rompe la inercia del público, genera curiosidad inmediata y te posiciona como alguien que piensa por cuenta propia.",
+  "when": "Funciona al inicio de una charla, una publicación o una respuesta en la que quieres replantear un tema. Evítala si no puedes respaldarla con argumentos, si puede ofender o ridiculizar a alguien, o si el contexto exige prudencia, como una situación de duelo.",
+  "how": [
+    "Identifica una creencia común sobre tu tema que, según tu experiencia, es incompleta o equivocada.",
+    "Formula lo contrario en una frase corta, clara y segura.",
+    "Comprueba que puedes defenderla con razones, ejemplos o experiencias propias.",
+    "Dila sin suavizarla y haz una pausa.",
+    "Matiza y explica enseguida: la provocación abre la puerta, el argumento es lo que convence."
+  ],
+  "formula": "Lo que te dijeron sobre X está incompleto: Y.",
+  "formulaNote": "Es una manera de construirla. También puedes afirmar lo contrario de un consejo popular («Deja de seguir tu pasión») o negar algo que todos dan por hecho («La motivación no sirve para nada»).",
+  "ordinary": {
+    "before": "Es importante prepararse bien antes de una entrevista de trabajo.",
+    "after": "Memorizar respuestas es la forma más segura de hacer una mala entrevista."
+  },
+  "examples": [
+    { "context": "conferencia", "text": "La motivación está sobrevalorada. Lo que te saca de la cama los lunes no es la motivación, es el hábito.", "note": "Contradice una idea muy repetida y la explica de inmediato." },
+    { "context": "ventas", "text": "Yo no quiero que usted compre hoy. Quiero que compre cuando esté seguro de que esto le sirve.", "note": "Desarma la desconfianza al decir lo contrario de lo que se espera de un vendedor." },
+    { "context": "liderazgo", "text": "Las juntas de los lunes no nos están organizando: nos están quitando la mañana más productiva de la semana.", "note": "Cuestiona una costumbre del equipo con una frase directa." },
+    { "context": "certamen", "text": "Para mí, la belleza no es lo más importante de este certamen. Lo más importante es lo que haré con la voz que me da.", "note": "Sorprende al jurado y abre paso a su proyecto." },
+    { "context": "redes", "text": "Deja de buscar tu pasión. Empieza por algo que sepas hacer bien y la pasión llegará después.", "note": "Contradice un consejo popular y ofrece una alternativa." },
+    { "context": "debate", "text": "Aprobar esta propuesta no resolverá el problema; lo hará más difícil de ver.", "note": "Plantea una postura fuerte que luego deberá argumentarse." },
+    { "context": "cotidiano", "text": "Creo que pedir perdón demasiado rápido también es una forma de no escuchar.", "note": "Provoca reflexión en una conversación íntima sin atacar a nadie." }
+  ],
+  "incorrect": [
+    { "text": "Todos los que estudian esa carrera son unos flojos.", "why": "No desafía una idea, ataca a un grupo de personas. Es una generalización ofensiva, no una afirmación provocadora." },
+    { "text": "La puntualidad no importa. Bueno, sí importa, pero a veces no tanto, depende.", "why": "Se retracta antes de sostenerla; pierde toda la fuerza y la credibilidad." },
+    { "text": "Hoy les voy a hablar sobre la importancia del trabajo en equipo.", "why": "Es una presentación de tema previsible; no contradice ninguna creencia ni genera tensión." }
+  ],
+  "mistakes": [
+    "Provocar por provocar, sin tener argumentos para sostener la afirmación.",
+    "Confundir provocación con agresividad u ofender a alguien del público.",
+    "No volver a la afirmación inicial, dejando al público con la sensación de un truco.",
+    "Usar exageraciones o datos dudosos para que la frase impacte más."
+  ],
+  "differences": [
+    { "vs": "paradoja", "text": "La paradoja contiene una contradicción aparente dentro de sí misma; la afirmación provocadora contradice una creencia del público y luego se justifica con argumentos." },
+    { "vs": "dato-sorprendente", "text": "El dato sorprendente impacta con un hecho verificable; la afirmación provocadora impacta con una opinión o tesis que tendrás que defender." },
+    { "vs": "hiperbole", "text": "La hipérbole exagera a propósito y no se toma literalmente; la afirmación provocadora sí se dice en serio y debe sostenerse." }
+  ],
+  "naturalness": [
+    "Provoca solo con ideas en las que realmente crees.",
+    "Dila con calma y seguridad; no necesitas subir el volumen para que impacte.",
+    "Ten listos al menos dos argumentos o una experiencia que la respalde.",
+    "Reconoce lo que sí es cierto de la creencia contraria: te hace ver justo, no arrogante."
+  ],
+  "identify": [
+    {
+      "type": "single",
+      "prompt": "¿Cuál de estas aperturas usa una afirmación provocadora?",
+      "options": [
+        "Buenas tardes, gracias por estar aquí.",
+        "Hablar en público no da miedo. Lo que da miedo es hacer el ridículo, y eso se puede entrenar.",
+        "¿Quién no ha sentido nervios antes de hablar?",
+        "Hace tres años, en una sala vacía, ensayé mi primer discurso."
+      ],
+      "answers": [1],
+      "explanation": "Contradice una creencia común (hablar en público da miedo) y abre la puerta a una explicación.",
+      "optionNotes": [
+        "Es un saludo convencional.",
+        "Correcta: desafía una idea extendida y luego la matiza.",
+        "Es una pregunta retórica.",
+        "Es una apertura narrativa."
+      ]
+    },
+    {
+      "type": "multi",
+      "prompt": "Selecciona las afirmaciones provocadoras bien construidas.",
+      "options": [
+        "Tener muchas metas es la mejor manera de no cumplir ninguna.",
+        "Las personas que piensan distinto a mí no saben nada.",
+        "Escuchar es más difícil que hablar, y por eso casi nadie lo hace bien.",
+        "Mañana hay junta a las diez."
+      ],
+      "answers": [0, 2],
+      "explanation": "Ambas contradicen ideas comunes y pueden defenderse con argumentos, sin atacar a nadie.",
+      "optionNotes": [
+        "Correcta: contraintuitiva y defendible.",
+        "Es una descalificación, no una tesis defendible.",
+        "Correcta: desafía la idea de que hablar es lo difícil.",
+        "Es un aviso informativo."
+      ]
+    },
+    {
+      "type": "single",
+      "prompt": "Después de decir «Las reuniones largas no generan compromiso», ¿qué es lo más adecuado?",
+      "options": [
+        "Cambiar de tema enseguida para que la frase quede en el aire.",
+        "Disculparse por haberlo dicho.",
+        "Explicar con un ejemplo concreto por qué lo afirmas y qué propones a cambio.",
+        "Repetir la frase más fuerte varias veces."
+      ],
+      "answers": [2],
+      "explanation": "La afirmación provocadora abre la atención; el argumento y la propuesta son los que convencen.",
+      "optionNotes": [
+        "Deja la provocación sin sustento y parece un truco.",
+        "Retractarte destruye tu credibilidad.",
+        "Correcta: sostienes lo que dijiste con razones.",
+        "Repetir no sustituye a un argumento."
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "type": "transform",
+      "instruction": "Transforma esta apertura previsible en una afirmación provocadora.",
+      "original": "Hoy hablaremos sobre la importancia de leer.",
+      "hints": ["¿Qué creencia común sobre la lectura podrías cuestionar?", "Formula lo contrario en una frase corta y luego piensa cómo la defenderías."],
+      "solutions": [
+        "Leer muchos libros no te hace más sabio. Lo que te cambia es lo que haces con lo que lees.",
+        "No necesitas leer más; necesitas leer mejor.",
+        "Terminar un libro que no te está aportando nada es una pérdida de tiempo."
+      ]
+    },
+    {
+      "type": "transform",
+      "instruction": "Convierte esta idea comercial en una afirmación provocadora para iniciar una reunión con un cliente.",
+      "original": "Nuestro servicio de consultoría le ayudará a mejorar sus procesos.",
+      "hints": ["Piensa en lo que el cliente cree que necesita y contradícelo con respeto.", "Debe sonar seguro, no arrogante."],
+      "solutions": [
+        "Su empresa no necesita más procesos; necesita eliminar la mitad de los que ya tiene.",
+        "El problema de su operación no es la falta de personal, es el exceso de pasos."
+      ]
+    },
+    {
+      "type": "construct",
+      "instruction": "Crea una afirmación provocadora para abrir una charla dirigida a jóvenes sobre el fracaso.",
+      "original": null,
+      "hints": ["Contradice la idea de que fracasar es malo o vergonzoso.", "Asegúrate de poder sostenerla con una experiencia real."],
+      "solutions": [
+        "Si nunca has fracasado, todavía no has intentado nada que valga la pena.",
+        "El fracaso no es lo contrario del éxito: es parte del camino para llegar a él."
+      ]
+    }
+  ],
+  "oral": [
+    { "prompt": "Elige un consejo popular con el que no estés de acuerdo. Contradícelo con una afirmación provocadora y defiéndelo durante 40 segundos.", "context": "cotidiano", "prepSeconds": 20, "speakSeconds": 40, "minUses": 1 },
+    { "prompt": "Abre una presentación de 60 segundos para tu equipo con una afirmación provocadora sobre una costumbre de trabajo y propón una alternativa.", "context": "liderazgo", "prepSeconds": 25, "speakSeconds": 60, "minUses": 1 },
+    { "prompt": "En un debate de 90 segundos, plantea una afirmación provocadora, reconoce lo que tiene de cierto la postura contraria y cierra con dos argumentos sólidos.", "context": "debate", "prepSeconds": 30, "speakSeconds": 90, "minUses": 1 }
+  ],
+  "professional": {
+    "context": "conferencia",
+    "prompt": "Te invitan a dar una charla breve sobre comunicación en tu comunidad. Prepara los primeros 45 segundos con una afirmación provocadora y la explicación que la sostiene."
+  },
+  "combinesWith": ["concesion", "argumento-evidencias", "hipofora", "anecdota-personal"],
+  "selfCheck": [
+    "Puedo explicar qué es una afirmación provocadora y por qué es una estrategia, no una figura.",
+    "Construyo afirmaciones que desafían ideas sin atacar a personas.",
+    "Siempre tengo argumentos listos para sostener lo que afirmo.",
+    "La distingo de una paradoja y de una hipérbole.",
+    "Sé cuándo el contexto exige no usarla."
+  ]
+}

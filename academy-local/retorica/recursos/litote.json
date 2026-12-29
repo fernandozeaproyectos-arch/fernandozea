@@ -1,0 +1,161 @@
+{
+  "id": "litote",
+  "level": "intermedio",
+  "pronunciation": null,
+  "alsoIn": ["claridad"],
+  "simple": "Es decir algo negando lo contrario: en vez de «es mucho», dices «no es poca cosa». Suena más modesto, pero muchas veces dice más.",
+  "technical": "Figura de pensamiento que consiste en afirmar una idea mediante la negación de su contraria («no es poca cosa» por «es mucho»; «no me desagrada» por «me gusta»). Suele atenuar la expresión por cortesía o modestia, aunque, según el tono, también puede intensificarla. La RAE admite las formas «litote» y «lítote».",
+  "purpose": "Permite valorar algo con elegancia y mesura, evitar sonar exagerado o presumido y suavizar críticas sin dejar de expresarlas.",
+  "when": "Funciona para reconocer logros sin exagerar, hablar de ti con modestia, conceder un punto al otro o dar una crítica con tacto. Evítala cuando necesitas máxima claridad (instrucciones, datos, decisiones urgentes) o si acumulas negaciones que confunden.",
+  "how": [
+    "Identifica lo que quieres afirmar: «es importante», «es difícil», «lo hizo bien».",
+    "Busca la palabra contraria: «menor», «fácil», «mal».",
+    "Niega esa palabra contraria: «no es menor», «no fue nada fácil», «no lo hizo nada mal».",
+    "Usa el tono para indicar si quieres suavizar o, al contrario, subrayar la idea.",
+    "Evita la doble o triple negación que obligue al público a hacer cuentas."
+  ],
+  "formula": "No es + lo contrario de lo que quieres decir",
+  "formulaNote": "Es una forma de construirla, no la única. También funciona con verbos («no me desagrada», «no le falta razón») y con expresiones como «no deja de ser», «nada despreciable» o «no fue ningún secreto».",
+  "ordinary": {
+    "before": "Lo que lograron este trimestre es muy importante.",
+    "after": "Lo que lograron este trimestre no es poca cosa."
+  },
+  "examples": [
+    { "context": "certamen", "text": "Representar a mi estado no es un compromiso menor; es una responsabilidad que asumo con orgullo.", "note": "La litote da peso al compromiso sin sonar grandilocuente." },
+    { "context": "entrevista", "text": "No me es ajeno trabajar bajo presión: durante dos años coordiné los cierres mensuales de mi área.", "note": "Afirma experiencia con modestia y la respalda con un dato propio." },
+    { "context": "liderazgo", "text": "Sacar adelante ese proyecto con la mitad del equipo no es poca cosa. Gracias.", "note": "Reconocimiento sobrio que, por su mesura, suena sincero." },
+    { "context": "ventas", "text": "No es un detalle menor que la garantía cubra también la instalación.", "note": "Destaca un beneficio sin el tono exagerado de la publicidad." },
+    { "context": "negocios", "text": "Abrir una segunda sucursal en nuestro primer año no fue nada sencillo, y aquí estamos.", "note": "Transmite el esfuerzo sin dramatizar." },
+    { "context": "cotidiano", "text": "Oye, tu sopa no está nada mal.", "note": "Elogio cálido y desenfadado, típico de la conversación diaria." },
+    { "context": "debate", "text": "A mi compañera no le falta razón: el costo inicial es alto. Pero veamos lo que cuesta no hacer nada.", "note": "Concede un punto con elegancia antes de refutar." },
+    { "context": "redes", "text": "Llegar a cien publicaciones sin saltarme una semana no ha sido cualquier cosa. Gracias por leerme.", "note": "Celebra un logro propio sin presumir." }
+  ],
+  "incorrect": [
+    { "text": "No vino nadie a la junta.", "why": "Es una negación literal que informa un hecho. No afirma algo negando su contrario, así que no es litote." },
+    { "text": "No es que no me deje de parecer poco conveniente.", "why": "Acumula negaciones hasta volver la frase incomprensible. La litote necesita una sola negación clara." },
+    { "text": "Este proyecto no es fácil, es dificilísimo e imposible.", "why": "Empieza como litote pero la anula con una exageración inmediata. Mezcla atenuación e hipérbole y pierde la mesura que da fuerza a la litote." }
+  ],
+  "mistakes": [
+    "Encadenar negaciones que obligan al público a descifrar el sentido.",
+    "Usarla para evitar comprometerse con una opinión clara.",
+    "Decirla con un tono tan plano que el público la toma como poco entusiasmo.",
+    "Abusar de ella hasta sonar siempre distante o tibio."
+  ],
+  "differences": [
+    { "vs": "ironia", "text": "La litote afirma lo que de verdad piensas, solo que negando lo contrario («no está nada mal» = está bien); la ironía dice algo para dar a entender lo opuesto. Con un tono burlón, una litote puede volverse irónica." },
+    { "vs": "hiperbole", "text": "Son casi opuestas: la hipérbole exagera para intensificar; la litote atenúa, aunque esa mesura muchas veces subraya la idea con más elegancia." },
+    { "vs": "perifrasis", "text": "La perífrasis dice algo con más palabras de las necesarias, dando un rodeo; la litote también es indirecta, pero su mecanismo concreto es negar lo contrario." }
+  ],
+  "naturalness": [
+    "Úsala para hablar de tus logros: suena segura sin sonar presumida.",
+    "Acompáñala de una pausa o una leve sonrisa para que se note que valoras lo que dices.",
+    "Úsala al conceder un punto en una discusión: «no le falta razón» abre el diálogo.",
+    "Una sola negación clara; si tienes que pensar la frase dos veces, simplifícala."
+  ],
+  "identify": [
+    {
+      "type": "single",
+      "prompt": "¿Cuál de estas frases contiene una litote?",
+      "options": [
+        "Este logro es enorme, gigantesco, histórico.",
+        "Este logro no es poca cosa.",
+        "¡Qué logro tan pequeño!, dijo sonriendo después de ganar el campeonato.",
+        "Logro tras logro, seguimos creciendo."
+      ],
+      "answers": [1],
+      "explanation": "Afirma que el logro es grande negando lo contrario («poca cosa»).",
+      "optionNotes": [
+        "Es una hipérbole con gradación.",
+        "Correcta: litote clásica.",
+        "Es ironía: dice «pequeño» queriendo decir «grande».",
+        "Es una repetición expresiva sin negación."
+      ]
+    },
+    {
+      "type": "multi",
+      "prompt": "Selecciona todas las frases que usan litote.",
+      "options": [
+        "Tu propuesta no me desagrada.",
+        "No tengo tiempo hoy.",
+        "No fue nada fácil llegar hasta aquí.",
+        "No quiero café, gracias."
+      ],
+      "answers": [0, 2],
+      "explanation": "«No me desagrada» significa «me gusta» y «no fue nada fácil» significa «fue difícil»: afirman negando lo contrario.",
+      "optionNotes": [
+        "Correcta: afirma agrado negando el desagrado.",
+        "Negación literal; informa un hecho.",
+        "Correcta: afirma la dificultad negando la facilidad.",
+        "Negación literal; rechaza algo."
+      ]
+    },
+    {
+      "type": "single",
+      "prompt": "En una entrevista quieres mostrar que dominas un idioma sin sonar presumido. ¿Qué respuesta usa una litote?",
+      "options": [
+        "Hablo inglés perfectamente, mejor que casi cualquiera.",
+        "El inglés no me es nada extraño: lo uso a diario con los clientes que atiendo.",
+        "¿Inglés? Inglés, inglés, inglés todo el día.",
+        "Hablo inglés y francés, y además estudio italiano."
+      ],
+      "answers": [1],
+      "explanation": "«No me es nada extraño» afirma familiaridad negando lo contrario, con modestia y una prueba concreta.",
+      "optionNotes": [
+        "Es una hipérbole que puede sonar arrogante.",
+        "Correcta: litote respaldada por experiencia propia.",
+        "Es una hipófora con epizeuxis.",
+        "Es una enumeración literal."
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "type": "transform",
+      "instruction": "Transforma la frase usando una litote.",
+      "original": "Mi equipo hizo un trabajo excelente este año.",
+      "hints": ["¿Cuál es el contrario de «excelente»? Malo, menor, cualquier cosa…", "Niega ese contrario: «no fue…», «nada…»."],
+      "solutions": [
+        "Lo que hizo mi equipo este año no fue cualquier cosa.",
+        "El trabajo de mi equipo este año no ha estado nada mal, y lo digo con mucho orgullo.",
+        "No es poca cosa lo que este equipo construyó en doce meses."
+      ]
+    },
+    {
+      "type": "transform",
+      "instruction": "Suaviza esta crítica usando una litote, sin dejar de expresarla.",
+      "original": "Tu presentación fue confusa.",
+      "hints": ["Niega la cualidad positiva contraria: «clara».", "Añade una sugerencia concreta para que la crítica sea útil."],
+      "solutions": [
+        "Tu presentación no fue del todo clara; quizá ayudaría empezar por la conclusión.",
+        "La estructura no me quedó muy clara. ¿Y si ordenamos las ideas en tres bloques?"
+      ]
+    },
+    {
+      "type": "construct",
+      "instruction": "Crea una litote original para reconocer públicamente el esfuerzo de un compañero sin sonar exagerado.",
+      "original": null,
+      "hints": ["Elige qué hizo y qué tan difícil era.", "Niega lo contrario de lo que quieres destacar y añade un dato propio del trabajo compartido."],
+      "solutions": [
+        "Coordinar tres sedes en una semana no fue tarea menor, y Andrea lo hizo sin perder la sonrisa.",
+        "No es poca cosa responder cuarenta solicitudes en un día sin un solo error."
+      ]
+    }
+  ],
+  "oral": [
+    { "prompt": "Cuenta en 30 segundos algo de lo que te sientas orgulloso usando una litote para no sonar presumido.", "context": "cotidiano", "prepSeconds": 10, "speakSeconds": 30, "minUses": 1 },
+    { "prompt": "Da en 60 segundos retroalimentación a un colaborador: reconoce un logro con una litote y suaviza una crítica con otra.", "context": "liderazgo", "prepSeconds": 20, "speakSeconds": 60, "minUses": 2 },
+    { "prompt": "Durante 90 segundos, responde a un argumento contrario: concede un punto con una litote, refuta con claridad y cierra valorando tu propuesta con otra litote.", "context": "debate", "prepSeconds": 30, "speakSeconds": 90, "minUses": 2 }
+  ],
+  "professional": {
+    "context": "entrevista",
+    "prompt": "Te preguntan: «¿Qué te hace un buen candidato para este puesto?». Construye una respuesta de 45 segundos que incluya una litote para hablar de tu experiencia con seguridad y modestia."
+  },
+  "combinesWith": ["concesion", "refutacion", "anecdota-personal", "ironia"],
+  "selfCheck": [
+    "Puedo explicar con mis palabras qué es una litote.",
+    "La distingo de una negación literal, de la ironía y de la hipérbole.",
+    "Construyo litotes con una sola negación clara.",
+    "Uso la litote para hablar de mis logros con modestia y seguridad.",
+    "Sé suavizar una crítica con una litote sin dejar de ser claro."
+  ]
+}

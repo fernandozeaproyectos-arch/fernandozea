@@ -1,0 +1,252 @@
+{
+  "id": "analogia",
+  "level": "intermedio",
+  "pronunciation": null,
+  "alsoIn": [
+    "argumentos"
+  ],
+  "simple": "Es explicar algo difícil o desconocido mostrando que funciona de manera parecida a algo que tu público ya conoce, punto por punto.",
+  "technical": "Estrategia explicativa basada en una correspondencia de relaciones entre dos dominios: un dominio fuente, familiar, y un dominio meta, el que se quiere explicar. No compara solo una cualidad, sino una estructura o un funcionamiento («A es a B lo que C es a D») y suele desarrollarse en varias frases, haciendo corresponder elementos y relaciones de ambos dominios.",
+  "purpose": "Hace comprensible lo complejo, técnico o abstracto aprovechando lo que el público ya sabe, y facilita que recuerde cómo funciona algo, no solo cómo se ve.",
+  "when": "Úsala para explicar procesos, sistemas, conceptos técnicos o cambios a públicos no especializados. Evítala si las diferencias entre los dos dominios son tan grandes que la comparación induce a error, o cuando el público ya domina el tema y la analogía le resultaría condescendiente.",
+  "how": [
+    "Identifica el concepto o proceso que tu público no entiende (dominio meta).",
+    "Elige una situación cotidiana con una estructura parecida (dominio fuente): cocina, tráfico, deporte, casa, cuerpo humano.",
+    "Haz corresponder los elementos: quién es quién y qué hace qué en cada lado.",
+    "Explica la relación clave en el dominio fuente y luego trasládala al dominio meta.",
+    "Señala, si hace falta, dónde termina la semejanza para no inducir a error."
+  ],
+  "formula": "A es para B lo que C es para D. / Piensa en [situación conocida]: … Pues con [tema] pasa lo mismo: …",
+  "formulaNote": "Son dos formas frecuentes: la proporcional, breve, y la desarrollada, que explica primero la situación conocida y luego la traslada. Puedes construirla también con «Imagina que…» o «Funciona igual que…» siempre que hagas corresponder las partes.",
+  "ordinary": {
+    "before": "Una presentación necesita una estructura clara para que el público no se pierda.",
+    "after": "Una presentación es como un viaje en carretera: tu introducción es el mapa, los temas son las ciudades por las que pasas y las transiciones son los letreros que avisan cuánto falta. Si quitas los letreros, el público sigue en el auto, pero ya no sabe dónde está."
+  },
+  "examples": [
+    {
+      "context": "presentacion",
+      "text": "Un servidor de respaldo es la llanta de refacción de tu empresa: no la usas a diario, ocupa espacio y cuesta dinero, pero el día que se poncha la principal, es lo único que te permite seguir en camino.",
+      "note": "Hace corresponder servidor/llanta, falla/ponchadura y continuidad/seguir el camino."
+    },
+    {
+      "context": "liderazgo",
+      "text": "Delegar es como enseñar a alguien a manejar: al principio vas de copiloto, luego solo das indicaciones y, al final, te bajas del auto. Si nunca sueltas el volante, esa persona nunca aprende.",
+      "note": "Desarrolla etapas paralelas entre manejar y delegar."
+    },
+    {
+      "context": "certamen",
+      "text": "Mi causa social funciona como un huerto comunitario: nadie lo cosecha solo, cada quien riega un poco y lo que crece alcanza para todos. Si una persona deja de regar, se nota; si todos riegan, sobra.",
+      "note": "Explica la lógica de la colaboración mediante una estructura conocida."
+    },
+    {
+      "context": "conferencia",
+      "text": "Tu atención funciona como la batería de tu teléfono: cada notificación consume un poco, aunque no lo notes. Al final del día no estás cansado por una gran tarea, sino por cien pequeñas descargas.",
+      "note": "Traslada la relación consumo/batería a la relación distracción/energía mental."
+    },
+    {
+      "context": "ventas",
+      "text": "Una buena estrategia de precios es como el sazón en una receta: si te pasas, el cliente no regresa; si te quedas corto, el platillo no luce. El punto exacto depende de quién se va a sentar a la mesa.",
+      "note": "Explica el equilibrio de precios con una lógica que el cliente reconoce."
+    },
+    {
+      "context": "cotidiano",
+      "text": "Una amistad es como una planta: no basta con regarla una vez al año en su cumpleaños; necesita un poco de agua seguido.",
+      "note": "Corresponde cuidado constante/riego y relación/planta."
+    },
+    {
+      "context": "entrevista",
+      "text": "En mi rol de coordinación soy algo así como el controlador aéreo: no piloteo ningún avión, pero me aseguro de que todos aterricen sin chocar entre sí.",
+      "note": "Explica una función abstracta mediante roles concretos."
+    }
+  ],
+  "incorrect": [
+    {
+      "text": "El liderazgo es como el café.",
+      "why": "No desarrolla ninguna correspondencia: ¿en qué se parecen? Es un símil vacío, no una analogía explicativa."
+    },
+    {
+      "text": "Si el horario flexible funcionó en la oficina de Monterrey, también funcionará en nuestra planta de producción, porque las dos son parte de la misma empresa.",
+      "why": "Usa la semejanza como prueba para concluir algo (argumento por analogía) y además ignora una diferencia relevante: una planta tiene turnos y líneas que no pueden detenerse. La analogía explicativa busca aclarar, no demostrar."
+    },
+    {
+      "text": "Una empresa es como un barco: tiene muchas personas.",
+      "why": "La semejanza es superficial y no explica ningún funcionamiento. La analogía debe hacer corresponder relaciones, no solo un rasgo trivial."
+    }
+  ],
+  "mistakes": [
+    "Quedarse en una semejanza superficial sin explicar el funcionamiento compartido.",
+    "Elegir un dominio fuente que el público tampoco conoce.",
+    "Estirar la analogía hasta puntos donde ya no se sostiene.",
+    "Presentar la analogía como si fuera una prueba, cuando solo es una explicación.",
+    "Hacerla tan larga que el público olvida qué se estaba explicando."
+  ],
+  "differences": [
+    {
+      "vs": "argumento-analogia",
+      "text": "La analogía explicativa sirve para aclarar cómo funciona algo y no afirma nada nuevo sobre él. El argumento por analogía usa la semejanza como razón para concluir algo («si esta medida funcionó en una ciudad parecida, funcionará aquí»), y por eso debe demostrar que las semejanzas son relevantes y las diferencias no lo son."
+    },
+    {
+      "vs": "metafora",
+      "text": "La metáfora condensa una semejanza en una imagen breve, sin nexo («la confianza es un puente»). La analogía desarrolla una correspondencia de relaciones entre dos situaciones y suele ocupar varias frases. Una metáfora puede ser la semilla de una analogía."
+    },
+    {
+      "vs": "simil",
+      "text": "El símil destaca una cualidad compartida con un nexo («como», «parece»). La analogía puede usar ese nexo, pero va más allá: hace corresponder elementos y relaciones para explicar un proceso o una estructura."
+    },
+    {
+      "vs": "ejemplificacion",
+      "text": "El ejemplo muestra un caso del mismo tipo que la idea («la puntualidad: llegar cinco minutos antes a la junta»). La analogía trae un caso de otro ámbito, de estructura parecida, para iluminar el tema."
+    }
+  ],
+  "naturalness": [
+    "Empieza con «Imagina que…» o «Piensa en…» y deja que el público construya la imagen.",
+    "Elige el dominio fuente pensando en la vida diaria de tu audiencia, no en la tuya.",
+    "Haz corresponder solo dos o tres elementos clave; no necesitas cubrirlo todo.",
+    "Si alguien la lleva demasiado lejos, reconoce el límite con calma: «ahí la comparación ya no aplica».",
+    "Prueba tus analogías con alguien ajeno al tema antes de usarlas en público."
+  ],
+  "identify": [
+    {
+      "type": "single",
+      "prompt": "¿Cuál de estas frases es una analogía explicativa?",
+      "options": [
+        "Tu sonrisa es como el sol.",
+        "El sistema inmunológico funciona como el equipo de seguridad de un edificio: identifica a quién no pertenece y actúa antes de que cause daño.",
+        "La medida funcionó en la escuela vecina, así que funcionará en la nuestra.",
+        "La vida es una montaña."
+      ],
+      "answers": [
+        1
+      ],
+      "explanation": "Hace corresponder elementos y funciones (identificar intrusos, actuar a tiempo) entre dos sistemas para explicar uno de ellos.",
+      "optionNotes": [
+        "Símil sencillo: destaca una cualidad, no explica un funcionamiento.",
+        "Correcta: correspondencia de relaciones con fin explicativo.",
+        "Es un argumento por analogía: usa la semejanza para concluir.",
+        "Metáfora breve sin desarrollo."
+      ]
+    },
+    {
+      "type": "multi",
+      "prompt": "Selecciona las frases que usan analogía para explicar (no para demostrar).",
+      "options": [
+        "La memoria de trabajo es como la mesa de tu escritorio: entre más cosas pones encima, más difícil es encontrar la que necesitas.",
+        "Como el plan funcionó con el equipo de ventas, también funcionará con el de soporte.",
+        "Un presupuesto mensual es como el mapa de un viaje: no evita los imprevistos, pero te dice cuánto te puedes desviar.",
+        "Mi jefa es un sol."
+      ],
+      "answers": [
+        0,
+        2
+      ],
+      "explanation": "Las opciones correctas trasladan una relación conocida para aclarar cómo funciona algo, sin usarla como prueba.",
+      "optionNotes": [
+        "Correcta: correspondencia entre objetos en la mesa y datos en la memoria.",
+        "Argumento por analogía: infiere un resultado a partir de la semejanza.",
+        "Correcta: hace corresponder mapa/presupuesto y desvío/gasto.",
+        "Metáfora breve, sin correspondencia desarrollada."
+      ]
+    },
+    {
+      "type": "single",
+      "prompt": "Una analogía dice: «El cerebro es una computadora». ¿Qué riesgo conviene señalar al usarla?",
+      "options": [
+        "Que no tiene nexo comparativo.",
+        "Que es demasiado larga.",
+        "Que ayuda a explicar algunas funciones, pero deja de ser válida si se lleva a todo, porque las personas sienten, olvidan y aprenden de forma distinta.",
+        "Que es una pregunta retórica."
+      ],
+      "answers": [
+        2
+      ],
+      "explanation": "Toda analogía tiene un límite: es útil mientras la correspondencia se sostiene y engañosa cuando se estira de más.",
+      "optionNotes": [
+        "La presencia o ausencia de nexo no determina si la analogía es útil.",
+        "Es breve; el problema no es la extensión.",
+        "Correcta: reconocer los límites evita conclusiones falsas.",
+        "No es una pregunta."
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "type": "transform",
+      "instruction": "Transforma esta explicación técnica en una analogía para un público no especializado.",
+      "original": "Las contraseñas débiles y repetidas permiten que, si una cuenta es vulnerada, las demás también lo sean.",
+      "hints": [
+        "Busca algo cotidiano en lo que una misma llave abre varias puertas.",
+        "Haz corresponder: contraseña = llave, cuenta = puerta, ataque = robo."
+      ],
+      "solutions": [
+        "Usar la misma contraseña en todo es como tener una sola llave para tu casa, tu auto y tu oficina: si alguien la copia, no pierdes una puerta, pierdes todas.",
+        "Una contraseña repetida es como un llavero que dejas colgado en la entrada: basta con que alguien lo tome una vez para que tenga acceso a todo lo que guardas."
+      ]
+    },
+    {
+      "type": "transform",
+      "instruction": "Desarrolla este símil hasta convertirlo en una analogía explicativa de al menos dos correspondencias.",
+      "original": "Aprender un idioma es como ir al gimnasio.",
+      "hints": [
+        "¿Qué pasa en el gimnasio si dejas de ir? ¿Qué pasa si vas solo un día muy intenso?",
+        "Traslada esas relaciones al aprendizaje: constancia, descanso, progreso."
+      ],
+      "solutions": [
+        "Aprender un idioma es como ir al gimnasio: diez minutos diarios rinden más que tres horas el domingo, y si dejas de ir un mes, notas cuánto se perdió.",
+        "Un idioma se entrena como un músculo: el vocabulario es el peso, la conversación es el ejercicio y el descanso es dormir sobre lo aprendido. Sin ejercicio, el peso solo se queda en el piso."
+      ]
+    },
+    {
+      "type": "construct",
+      "instruction": "Crea una analogía original para explicar a tu equipo por qué es importante documentar los procesos.",
+      "original": null,
+      "hints": [
+        "Piensa en situaciones donde alguien sigue instrucciones escritas: recetas, mapas, manuales.",
+        "Incluye qué pasa cuando esas instrucciones faltan."
+      ],
+      "solutions": [
+        "Documentar un proceso es como escribir la receta de la abuela: mientras ella cocina, nadie la necesita; el día que falta, la familia se da cuenta de que nadie sabía las cantidades.",
+        "Un proceso sin documentar es como un camino sin señales: quien lo conoce llega sin problema, pero cada persona nueva se pierde en el mismo cruce."
+      ]
+    }
+  ],
+  "oral": [
+    {
+      "prompt": "Explica en 45 segundos a un niño de diez años qué es el ahorro usando una analogía cotidiana.",
+      "context": "cotidiano",
+      "prepSeconds": 15,
+      "speakSeconds": 45,
+      "minUses": 1
+    },
+    {
+      "prompt": "Presenta durante 75 segundos un concepto técnico de tu área a personas que no lo conocen, con una analogía desarrollada de al menos tres correspondencias, y señala dónde termina la semejanza.",
+      "context": "presentacion",
+      "prepSeconds": 30,
+      "speakSeconds": 75,
+      "minUses": 1
+    },
+    {
+      "prompt": "Improvisa 2 minutos sobre por qué el trabajo en equipo supera al esfuerzo individual. Usa dos analogías de ámbitos distintos (por ejemplo, deporte y cocina).",
+      "context": "conferencia",
+      "prepSeconds": 30,
+      "speakSeconds": 120,
+      "minUses": 2
+    }
+  ],
+  "professional": {
+    "context": "negocios",
+    "prompt": "Un posible inversionista sin formación técnica te pregunta: «¿Qué hace exactamente tu empresa?». Responde en 60 segundos con una analogía clara y desarrollada."
+  },
+  "combinesWith": [
+    "metafora",
+    "ejemplificacion",
+    "storytelling",
+    "argumento-analogia"
+  ],
+  "selfCheck": [
+    "Puedo explicar qué es una analogía y en qué se distingue de una metáfora y de un símil.",
+    "Distingo la analogía explicativa del argumento por analogía.",
+    "Construyo analogías que hacen corresponder relaciones, no solo rasgos superficiales.",
+    "Reconozco y señalo los límites de una analogía.",
+    "Improviso analogías comprensibles para públicos no especializados."
+  ]
+}

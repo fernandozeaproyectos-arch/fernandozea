@@ -1,0 +1,161 @@
+{
+  "id": "suspenso-narrativo",
+  "level": "intermedio",
+  "pronunciation": null,
+  "alsoIn": ["emocion"],
+  "simple": "Es retrasar a propósito una información importante (cómo terminó algo, qué decidiste, qué descubriste) para que el público quiera seguir escuchando hasta saberlo.",
+  "technical": "Técnica narrativa que consiste en generar y sostener una expectativa en el auditorio dosificando la información: se plantea una pregunta o una tensión y se aplaza su resolución mediante pausas, detalles o desvíos controlados. En la retórica clásica se emparenta con la sustentación (suspensión), figura que mantiene en vilo al oyente antes de revelar el desenlace.",
+  "purpose": "Mantiene la atención durante más tiempo, aumenta la carga emocional del momento clave y hace que la revelación final se recuerde.",
+  "when": "Funciona en relatos, testimonios, presentaciones de resultados y cierres de discurso. Evítalo cuando el público necesita la información de inmediato (una emergencia, un dato operativo) o cuando lo que revelas no está a la altura de la expectativa creada.",
+  "how": [
+    "Identifica el momento o la información que quieres revelar.",
+    "Plantea pronto la pregunta o la tensión: qué estaba en juego.",
+    "Retrasa la respuesta con uno o dos detalles relevantes, no con relleno.",
+    "Usa pausas y frases cortas cuando te acerques a la revelación.",
+    "Revela con claridad y conecta el desenlace con tu mensaje."
+  ],
+  "formula": "Lo que pasó después nadie lo esperaba… [detalles] …y entonces X.",
+  "formulaNote": "Es una forma de anunciar la tensión. También puedes crear suspenso con una pregunta que dejas abierta («Esa noche tomé una decisión. Les diré cuál al final») o con una pausa larga antes del desenlace.",
+  "ordinary": {
+    "before": "Me rechazaron en dos trabajos y en el tercero me contrataron.",
+    "after": "Dos rechazos en un mes. La tercera entrevista era mi última oportunidad. Entré, saludé… y la primera pregunta fue justo la que había fallado las dos veces anteriores."
+  },
+  "examples": [
+    { "context": "conferencia", "text": "Esa mañana recibí una llamada que cambió todo lo que tenía planeado. Pero antes de decirles quién llamó, necesitan saber dónde estaba yo en ese momento.", "note": "Plantea la pregunta (quién llamó) y la aplaza con un dato necesario." },
+    { "context": "certamen", "text": "Había ensayado mi respuesta durante semanas. Subí al escenario, escuché la pregunta… y no era ninguna de las que había preparado. Lo que hice en ese momento es la razón por la que hoy estoy aquí.", "note": "La tensión del escenario mantiene al jurado atento." },
+    { "context": "negocios", "text": "Cerramos el trimestre con un número que nadie en esta sala se imagina. Antes de mostrarlo, déjenme contarles lo que tuvimos que cambiar para llegar a él.", "note": "Aplaza un resultado para que el proceso se escuche con interés." },
+    { "context": "liderazgo", "text": "Le pregunté a cada persona del equipo qué cambiaría si fuera la directora por un día. Una respuesta se repitió en casi todas las hojas. Se las comparto al final de esta reunión.", "note": "Una pregunta abierta mantiene la atención durante toda la junta." },
+    { "context": "cotidiano", "text": "Abrí la puerta del departamento, prendí la luz… y ahí estaban todos, en silencio, mirándome.", "note": "Las pausas y los detalles breves dosifican la sorpresa." },
+    { "context": "redes", "text": "Llevo un año haciendo lo mismo cada mañana antes de las siete. Al principio me parecía ridículo. Hoy es lo único que no negocio. Te cuento qué es en el siguiente video.", "note": "Genera intriga para que la audiencia siga la serie." },
+    { "context": "ventas", "text": "Cuando el cliente vio la propuesta, guardó silencio un minuto entero. Luego dijo algo que nunca me habían dicho en una reunión.", "note": "Una anécdota con tensión sostiene la atención del prospecto." }
+  ],
+  "incorrect": [
+    { "text": "Les voy a contar algo increíble… algo que nunca imaginarán… algo que los va a sorprender muchísimo… bueno, me encontré un billete en la calle.", "why": "La expectativa es enorme y la revelación es trivial; el público se siente engañado." },
+    { "text": "Al final ganamos el concurso. Les cuento cómo empezó todo.", "why": "Revela el desenlace al principio sin plantear otra tensión; no hay suspenso que sostenga la atención." },
+    { "text": "Y entonces pasó algo… pero primero déjenme hablar de mi infancia, de mis estudios, de mi primer trabajo y de mis vacaciones.", "why": "El retraso se llena con desvíos irrelevantes; el público pierde el hilo en lugar de sentir tensión." }
+  ],
+  "mistakes": [
+    "Prometer una revelación espectacular que no está a la altura.",
+    "Alargar tanto la espera que el público se desconecta.",
+    "Olvidar resolver el suspenso o resolverlo de forma confusa.",
+    "Rellenar la espera con detalles que no tienen relación con la historia.",
+    "Usar suspenso en información que el público necesita de inmediato."
+  ],
+  "differences": [
+    { "vs": "apertura-narrativa", "text": "La apertura narrativa es una forma de empezar con una escena; el suspenso narrativo es una forma de dosificar la información y puede aparecer en cualquier parte del discurso." },
+    { "vs": "hipofora", "text": "La hipófora crea una expectación breve con una pregunta que se responde enseguida; el suspenso sostiene la tensión durante más tiempo antes de resolverla." },
+    { "vs": "storytelling", "text": "El storytelling es la historia completa; el suspenso es una de las técnicas que usa una buena historia para mantener la atención." }
+  ],
+  "naturalness": [
+    "Baja el ritmo y usa frases cortas al acercarte a la revelación.",
+    "Usa el silencio: una pausa de dos segundos crea más tensión que cualquier adjetivo.",
+    "Asegúrate de que el desenlace merezca la espera antes de construir el suspenso.",
+    "Si prometes revelar algo al final, cúmplelo siempre.",
+    "Mantén contacto visual en el momento de la revelación."
+  ],
+  "identify": [
+    {
+      "type": "single",
+      "prompt": "¿Cuál de estos fragmentos usa suspenso narrativo?",
+      "options": [
+        "Ganamos el campeonato y fue el mejor día de mi vida.",
+        "Faltaban diez segundos. El balón estaba en mis manos. Miré la portería, miré al portero… y tomé una decisión que nadie esperaba.",
+        "El deporte enseña disciplina, trabajo en equipo y constancia.",
+        "¿Quién no ha soñado con ganar un campeonato?"
+      ],
+      "answers": [1],
+      "explanation": "Dosifica la información con frases cortas y retrasa el desenlace en el momento de máxima tensión.",
+      "optionNotes": [
+        "Revela el desenlace de inmediato.",
+        "Correcta: tensión creciente y revelación aplazada.",
+        "Es una enumeración de valores.",
+        "Es una pregunta retórica."
+      ]
+    },
+    {
+      "type": "multi",
+      "prompt": "Selecciona los fragmentos que crean suspenso de forma adecuada.",
+      "options": [
+        "Esa carta tardó tres semanas en llegar. Cuando por fin la abrí, la primera palabra me hizo sentarme.",
+        "El informe está listo y lo pueden consultar en la carpeta compartida.",
+        "Hay una pregunta que me hicieron hace años y que todavía no he podido olvidar. Al final de esta charla les diré cuál fue y qué respondí.",
+        "Fui al súper, compré pan y regresé a casa."
+      ],
+      "answers": [0, 2],
+      "explanation": "Ambos plantean una incógnita y aplazan su resolución de forma controlada.",
+      "optionNotes": [
+        "Correcta: crea intriga sobre el contenido de la carta.",
+        "Es información operativa, sin tensión.",
+        "Correcta: deja una pregunta abierta que se resolverá al final.",
+        "Relato lineal sin incógnita."
+      ]
+    },
+    {
+      "type": "single",
+      "prompt": "Estás presentando un resultado importante a tu equipo. ¿Qué uso del suspenso es el más adecuado?",
+      "options": [
+        "Prometer una sorpresa enorme aunque el resultado sea modesto.",
+        "No revelar nunca el resultado para que la gente se quede con la duda.",
+        "Anunciar que el resultado superó la meta, contar brevemente qué lo hizo posible y revelar la cifra al final.",
+        "Hablar veinte minutos de otros temas antes de mencionar el resultado."
+      ],
+      "answers": [2],
+      "explanation": "El suspenso es breve, honesto, se cumple y el desvío aporta información relevante.",
+      "optionNotes": [
+        "Genera decepción y pérdida de credibilidad.",
+        "Un suspenso sin resolver frustra al público.",
+        "Correcta: tensión breve, relevante y resuelta.",
+        "La espera es excesiva y el público se desconecta."
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "type": "transform",
+      "instruction": "Transforma este relato lineal usando suspenso narrativo.",
+      "original": "Me perdí en una ciudad desconocida y un desconocido me ayudó a llegar al hotel.",
+      "hints": ["Empieza por la tensión: estar perdido, sin batería, de noche.", "Retrasa la aparición de quien te ayudó y usa frases cortas antes de revelarla."],
+      "solutions": [
+        "Eran las once de la noche, mi celular se había apagado y no hablaba el idioma. Caminé tres calles, luego otras tres. Entonces sentí que alguien me tocaba el hombro.",
+        "No sabía dónde estaba. Cada esquina parecía la misma. Estaba a punto de sentarme en una banca a esperar el amanecer cuando escuché una voz detrás de mí que decía mi nombre."
+      ]
+    },
+    {
+      "type": "transform",
+      "instruction": "Reescribe este anuncio de resultados con suspenso, sin exagerar.",
+      "original": "Este semestre logramos reducir los tiempos de entrega gracias al nuevo sistema de rutas.",
+      "hints": ["Plantea primero la pregunta: ¿qué pasó con los tiempos de entrega?", "Retrasa el resultado con un detalle del proceso y luego revélalo."],
+      "solutions": [
+        "Al inicio del semestre nos pusimos una meta que a varios les pareció imposible. Cambiamos las rutas, probamos, fallamos dos veces… y hoy puedo decirles cómo terminó.",
+        "Hay un número que quiero mostrarles al final de esta presentación. Para entenderlo, primero tienen que ver cómo era un día de entregas hace seis meses."
+      ]
+    },
+    {
+      "type": "construct",
+      "instruction": "Crea un fragmento con suspenso para contar en una entrevista cómo resolviste un problema difícil.",
+      "original": null,
+      "hints": ["Plantea qué estaba en juego.", "Haz una pausa antes de contar tu decisión y luego revélala con claridad."],
+      "solutions": [
+        "El cliente más importante de la empresa amenazó con irse un viernes por la tarde. Mi jefe estaba de viaje. Tenía dos opciones, y ninguna era fácil. Elegí la que nadie esperaba: llamarlo y pedirle que me contara todo lo que habíamos hecho mal.",
+        "Faltaba un día para la entrega y descubrí un error en el proyecto que nadie había visto. Podía callarlo o decirlo. Respiré, escribí un correo… y lo envié a todo el equipo."
+      ]
+    }
+  ],
+  "oral": [
+    { "prompt": "Cuenta en 45 segundos una sorpresa que hayas vivido, retrasando el desenlace hasta el final.", "context": "cotidiano", "prepSeconds": 15, "speakSeconds": 45, "minUses": 1 },
+    { "prompt": "Presenta en 60 segundos un logro de tu equipo creando suspenso antes de revelar el resultado, sin exagerar.", "context": "liderazgo", "prepSeconds": 25, "speakSeconds": 60, "minUses": 1 },
+    { "prompt": "Narra durante 120 segundos una decisión difícil que tomaste. Deja una pregunta abierta al inicio, crea un segundo momento de tensión en medio y resuelve ambos al final.", "context": "conferencia", "prepSeconds": 45, "speakSeconds": 120, "minUses": 2 }
+  ],
+  "professional": {
+    "context": "certamen",
+    "prompt": "En tu presentación final ante el jurado tienes 60 segundos. Cuenta el momento que te hizo elegir tu causa social usando suspenso narrativo y revela al final qué decidiste hacer."
+  },
+  "combinesWith": ["apertura-narrativa", "storytelling", "cierre-circular", "lenguaje-sensorial"],
+  "selfCheck": [
+    "Puedo explicar qué es el suspenso narrativo y cómo se construye.",
+    "Retraso la información con detalles relevantes, no con relleno.",
+    "Me aseguro de que la revelación esté a la altura de la expectativa.",
+    "Siempre resuelvo el suspenso que planteo.",
+    "Uso pausas y ritmo para sostener la tensión."
+  ]
+}

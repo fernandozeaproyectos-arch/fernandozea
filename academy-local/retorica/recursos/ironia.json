@@ -1,0 +1,163 @@
+{
+  "id": "ironia",
+  "level": "avanzado",
+  "pronunciation": null,
+  "alsoIn": ["atencion", "argumentos"],
+  "simple": "Es decir lo contrario de lo que piensas, pero dejando pistas (el tono, el gesto, la situación) para que el público entienda lo que de verdad quieres decir.",
+  "technical": "Figura de pensamiento que consiste en dar a entender lo contrario, o algo distinto, de lo que se expresa literalmente. Depende de señales que permiten descubrir la intención real: el contexto, la entonación, el gesto, la exageración o la evidente falsedad de lo dicho. Cuando se vuelve hiriente o burlona hacia alguien se llama sarcasmo.",
+  "purpose": "Genera complicidad y humor, señala una contradicción de forma ingeniosa y hace que el público llegue por sí mismo a la conclusión.",
+  "when": "Funciona con públicos que comparten tu contexto, para criticar situaciones o ideas y, sobre todo, para reírte de ti mismo. Evítala por escrito sin señales claras, con públicos de otras culturas o idiomas, en temas delicados y nunca para humillar o ridiculizar a una persona: el riesgo de malentendido o de herir es alto.",
+  "how": [
+    "Identifica la situación o idea que quieres señalar y lo que realmente piensas de ella.",
+    "Formula lo contrario de forma literal: «qué maravilla…», «justo lo que necesitábamos…».",
+    "Asegura las señales: una situación que todos conocen, un tono o una pausa que delaten la intención.",
+    "Dirige la ironía hacia una situación, una idea o hacia ti, nunca contra alguien presente o ausente.",
+    "Cierra diciendo con claridad lo que piensas, para que nadie se quede con el sentido literal."
+  ],
+  "formula": null,
+  "formulaNote": null,
+  "ordinary": {
+    "before": "Mi primera presentación salió muy mal.",
+    "after": "Mi primera presentación fue un éxito rotundo: se me cayeron las tarjetas, olvidé mi nombre y el proyector decidió tomarse el día libre."
+  },
+  "examples": [
+    { "context": "conferencia", "text": "Mi primera presentación fue un éxito rotundo: se me cayeron las tarjetas, olvidé mi nombre y el proyector decidió tomarse el día libre. Hoy vengo a contarles qué aprendí de ese desastre.", "note": "Autoironía: el público entiende lo contrario por los detalles, y el orador gana cercanía." },
+    { "context": "liderazgo", "text": "Claro, cerrar el reporte un viernes a las once de la noche es justo lo que todos soñamos. Por eso, desde este mes, cerramos los jueves.", "note": "Ironía sobre una situación compartida, no sobre una persona; luego la propuesta es literal." },
+    { "context": "ventas", "text": "Si le encanta esperar media hora escuchando la misma canción en el teléfono, nuestro servicio no es para usted: aquí le contesta una persona.", "note": "Señala con humor un problema que el cliente conoce bien." },
+    { "context": "cotidiano", "text": "¡Qué buen día para dejar el paraguas en casa!", "note": "Dicho bajo la lluvia: la situación es la señal que revela la ironía." },
+    { "context": "certamen", "text": "Me dijeron que caminar en tacones era facilísimo; lo comprobé ensayando esta pasarela con más caídas que pasos. Por eso hoy cada paso tiene historia.", "note": "Autoironía ligera que humaniza y conecta con el jurado." },
+    { "context": "redes", "text": "Nada más relajante que revisar el correo del trabajo en plenas vacaciones, ¿verdad? Hoy te cuento cómo aprendí a desconectarme.", "note": "El «¿verdad?» y la experiencia común funcionan como señales." },
+    { "context": "debate", "text": "Qué tranquilidad saber que el plan no tiene ningún riesgo… sobre todo porque nadie se tomó la molestia de buscarlos.", "note": "La ironía apunta a la falta de análisis, no a las personas del otro equipo." },
+    { "context": "entrevista", "text": "Al empezar, mi gran talento era convertir una tarea de una hora en una de tres. Por eso aprendí a planear mis días.", "note": "Llama «talento» a un defecto; muestra autocrítica con humor y cierra con el aprendizaje." }
+  ],
+  "incorrect": [
+    { "text": "Uy, qué idea tan brillante la de mi compañero, como siempre.", "why": "Es sarcasmo dirigido a una persona: la ridiculiza frente a otros. Además de dañar la relación, te resta credibilidad a ti." },
+    { "text": "Perfecto, nos encanta que cambien el proyecto a última hora. Saludos.", "why": "Por escrito y sin tono, el cliente puede tomarlo literal o leerlo como un reproche pasivo-agresivo. En mensajes formales, di lo que piensas de forma directa y respetuosa." },
+    { "text": "Hoy hace mucho frío.", "why": "Si de verdad hace frío, es una afirmación literal. Sin contraste entre lo dicho y lo que se quiere decir, no hay ironía." }
+  ],
+  "mistakes": [
+    "Usar la ironía para burlarse de alguien; se convierte en sarcasmo y genera rechazo.",
+    "No dar señales suficientes y que el público tome la frase al pie de la letra.",
+    "Usarla por escrito, en mensajes formales o con públicos de otras culturas, donde se malinterpreta con facilidad.",
+    "Abusar de ella hasta parecer una persona cínica o que nunca habla en serio.",
+    "No aclarar después lo que realmente piensas."
+  ],
+  "differences": [
+    { "vs": "litote", "text": "La litote afirma algo negando su contrario («no es poca cosa» = es mucho) y su sentido es directo; la ironía da a entender lo opuesto de lo que dice literalmente." },
+    { "vs": "hiperbole", "text": "La hipérbole exagera, pero lo dicho va en la misma dirección que lo pensado; la ironía puede apoyarse en la exageración como señal, pero invierte el sentido." },
+    { "vs": "oximoron", "text": "El oxímoron une dos términos opuestos que se dicen en serio para crear una idea nueva; la ironía no une opuestos, sino que dice uno para significar el otro." },
+    { "vs": "pregunta-retorica", "text": "Una pregunta retórica puede ser irónica («¿quién no ama hacer filas?»), pero no toda pregunta retórica lo es: muchas son literales y solo invitan a pensar." }
+  ],
+  "naturalness": [
+    "Empieza por la autoironía: reírte de ti es la forma más segura y cálida de usarla.",
+    "Apóyate en tu voz y tu rostro: una pausa, una sonrisa o un tono exagerado son las señales.",
+    "Elige situaciones que tu público conoce bien; si tienen que explicarse, la ironía se pierde.",
+    "Después de la ironía, di en serio tu idea: así el humor abre la puerta y el mensaje queda claro.",
+    "Si dudas de que se entienda o de que pueda herir a alguien, no la uses."
+  ],
+  "identify": [
+    {
+      "type": "single",
+      "prompt": "Llegas a una oficina donde la impresora lleva semanas descompuesta. ¿Qué frase es irónica?",
+      "options": [
+        "La impresora lleva semanas descompuesta.",
+        "Esta impresora es un monstruo que se come el papel.",
+        "Qué gusto ver que la impresora sigue tan puntual como siempre.",
+        "No es poca cosa tener una impresora que funcione."
+      ],
+      "answers": [2],
+      "explanation": "Se dice que es «puntual» cuando todos saben que no funciona: la situación compartida revela el sentido contrario.",
+      "optionNotes": [
+        "Es una afirmación literal.",
+        "Es una metáfora con hipérbole.",
+        "Correcta: dice lo contrario de lo que piensa y la situación lo delata.",
+        "Es una litote: afirma algo negando su contrario."
+      ]
+    },
+    {
+      "type": "multi",
+      "prompt": "Selecciona las frases que usan la ironía de forma adecuada, sin humillar a nadie.",
+      "options": [
+        "Mi sentido de la orientación es impecable: hoy solo me perdí tres veces para llegar aquí.",
+        "Claro, porque Laura siempre tiene las mejores ideas, ¿no?",
+        "Qué maravilla de tráfico hoy; por eso propongo que la reunión del lunes sea en línea.",
+        "Seguro el cliente que se quejó es un genio."
+      ],
+      "answers": [0, 2],
+      "explanation": "Ambas dirigen la ironía a uno mismo o a una situación compartida, con señales claras, y no ridiculizan a nadie.",
+      "optionNotes": [
+        "Adecuada: autoironía con una señal clara (perderse tres veces).",
+        "Inadecuada: es sarcasmo contra una persona concreta.",
+        "Adecuada: ironía sobre una situación y luego una propuesta literal.",
+        "Inadecuada: se burla de un cliente; es sarcasmo."
+      ]
+    },
+    {
+      "type": "single",
+      "prompt": "¿En cuál de estas situaciones conviene MÁS evitar la ironía?",
+      "options": [
+        "Al contar en una charla una anécdota graciosa sobre ti.",
+        "En un correo formal a un cliente de otro país que está molesto.",
+        "En una reunión de equipo, sobre el calor que hace en la oficina.",
+        "En una publicación de redes sobre tus errores de principiante."
+      ],
+      "answers": [1],
+      "explanation": "Por escrito, en un tono formal, con alguien molesto y de otra cultura, faltan las señales del tono y el riesgo de malentendido es muy alto.",
+      "optionNotes": [
+        "La autoironía en una anécdota suele funcionar bien.",
+        "Correcta: es el contexto de mayor riesgo de malentendido.",
+        "Una ironía ligera sobre una situación compartida suele entenderse.",
+        "La autoironía en redes puede funcionar si las señales son claras."
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "type": "transform",
+      "instruction": "Transforma la frase en una autoironía y cierra con tu idea literal.",
+      "original": "Me cuesta mucho levantarme temprano.",
+      "hints": ["Presenta tu dificultad como si fuera una gran habilidad.", "Añade un detalle que delate el sentido contrario y luego di qué estás haciendo para mejorar."],
+      "solutions": [
+        "Soy un experto en madrugar: mi alarma suena cinco veces y yo la convenzo cinco veces de que no era para tanto. Por eso ahora dejo el celular lejos de la cama.",
+        "Las mañanas y yo tenemos una relación preciosa: ellas llegan y yo las ignoro. Este mes estoy probando dormir una hora antes."
+      ]
+    },
+    {
+      "type": "transform",
+      "instruction": "Reescribe esta queja como una ironía dirigida a la situación (no a una persona) y después haz una propuesta clara.",
+      "original": "Las reuniones de los lunes duran demasiado y no sirven de mucho.",
+      "hints": ["Elogia exageradamente algo que todos saben que no funciona.", "Termina con una propuesta literal y respetuosa."],
+      "solutions": [
+        "Nada nos llena de energía como una reunión de dos horas para decidir la fecha de la siguiente reunión. Propongo que los lunes sean de quince minutos y con agenda.",
+        "Qué afortunados somos de empezar la semana con reuniones tan largas que ya parecen tradición. ¿Y si probamos un mes con un resumen por escrito?"
+      ]
+    },
+    {
+      "type": "construct",
+      "instruction": "Crea una ironía original para abrir una presentación sobre manejo del tiempo, usando una experiencia tuya.",
+      "original": null,
+      "hints": ["Piensa en un error propio con el tiempo y preséntalo como un logro.", "Asegúrate de que el detalle delate la ironía y de no apuntar a nadie más."],
+      "solutions": [
+        "Durante años fui un maestro de la planeación: hacía listas de pendientes tan perfectas que no me quedaba tiempo para hacer los pendientes.",
+        "Mi récord personal de puntualidad es impresionante: llegué a tiempo a una reunión… que era la semana siguiente."
+      ]
+    }
+  ],
+  "oral": [
+    { "prompt": "Cuenta en 45 segundos una situación cotidiana que te desespera, usando una ironía sobre la situación y cerrando con lo que realmente piensas.", "context": "cotidiano", "prepSeconds": 20, "speakSeconds": 45, "minUses": 1 },
+    { "prompt": "Abre una presentación de 60 segundos con una autoironía sobre un error tuyo y conviértela en una lección para el público.", "context": "presentacion", "prepSeconds": 30, "speakSeconds": 60, "minUses": 1 },
+    { "prompt": "Durante 90 segundos, responde a una propuesta que consideras débil usando dos ironías dirigidas a la idea, nunca a las personas, y termina con un argumento literal y respetuoso.", "context": "debate", "prepSeconds": 30, "speakSeconds": 90, "minUses": 2 }
+  ],
+  "professional": {
+    "context": "conferencia",
+    "prompt": "Vas a dar una charla sobre resiliencia. Construye una apertura de 45 segundos con una autoironía sobre un fracaso propio que genere sonrisas y conduzca a tu mensaje principal dicho en serio."
+  },
+  "combinesWith": ["anecdota-personal", "hiperbole", "pregunta-retorica", "refutacion"],
+  "selfCheck": [
+    "Puedo explicar con mis palabras qué es la ironía y en qué se diferencia del sarcasmo.",
+    "Doy señales claras para que mi ironía se entienda.",
+    "Dirijo la ironía a situaciones, ideas o a mí, nunca para humillar a alguien.",
+    "Reconozco los contextos donde la ironía puede malinterpretarse y la evito.",
+    "Después de una ironía, digo con claridad lo que realmente pienso."
+  ]
+}

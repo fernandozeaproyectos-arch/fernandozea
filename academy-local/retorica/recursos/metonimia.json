@@ -1,0 +1,163 @@
+{
+  "id": "metonimia",
+  "level": "intermedio",
+  "pronunciation": null,
+  "alsoIn": ["impacto", "emocion"],
+  "simple": "Es nombrar una cosa con el nombre de otra que está muy ligada a ella en la realidad: el lugar por lo que se produce ahí, el recipiente por lo que contiene, el efecto por su causa.",
+  "technical": "Tropo que sustituye un término por otro con el que mantiene una relación de contigüidad o proximidad real (no de semejanza): causa por efecto y efecto por causa, autor por obra, continente por contenido, lugar por producto o por quienes lo ocupan, instrumento por quien lo usa, símbolo por lo simbolizado. Muchos manuales consideran la sinécdoque un tipo particular de metonimia, basado en la inclusión.",
+  "purpose": "Condensa una idea en una imagen concreta y cercana, da energía a la frase y permite aludir a algo grande (un esfuerzo, una institución, un título) a través de un objeto que el público puede ver.",
+  "when": "Funciona cuando la relación entre las dos cosas es evidente para tu público: si tienen que adivinarla, la frase se vuelve confusa. Evítala en instrucciones técnicas o contratos, donde importa nombrar las cosas de forma literal.",
+  "how": [
+    "Identifica la idea que quieres expresar (el público, el trabajo, el título, la bebida).",
+    "Busca algo que esté pegado a ella en la realidad: su lugar, su recipiente, su causa, su efecto, su símbolo o su instrumento.",
+    "Comprueba que la relación sea de cercanía real y no de parecido; si es parecido, estás haciendo una metáfora.",
+    "Sustituye el nombre literal por el elemento cercano.",
+    "Di la frase en voz alta y verifica que cualquiera la entienda a la primera."
+  ],
+  "formula": "En lugar de nombrar X, nombra lo que siempre está junto a X (su lugar, su causa, su efecto, su recipiente o su símbolo).",
+  "formulaNote": "Es una guía para construirla, no una plantilla fija. Lo esencial es la relación de cercanía real entre lo que dices y lo que quieres decir.",
+  "ordinary": {
+    "before": "Todas las personas que estaban en el auditorio aplaudieron de pie.",
+    "after": "El auditorio entero se puso de pie."
+  },
+  "examples": [
+    { "context": "certamen", "text": "Si me eligen, esta banda va a recorrer cada escuela de mi estado.", "note": "Símbolo por lo simbolizado: la banda representa a la ganadora y su compromiso." },
+    { "context": "liderazgo", "text": "Este proyecto lleva el sudor de todo el equipo, y así lo vamos a presentar.", "note": "Efecto por causa: el sudor nombra el esfuerzo que lo produjo." },
+    { "context": "negocios", "text": "Las oficinas centrales aprobaron el presupuesto esta mañana.", "note": "Lugar por quienes lo ocupan: las oficinas nombran a las personas que deciden." },
+    { "context": "cotidiano", "text": "Llegamos con hambre y en diez minutos nos acabamos la olla.", "note": "Continente por contenido: nadie se comió la olla, sino lo que había en ella." },
+    { "context": "conferencia", "text": "El aula te enseña las respuestas; la calle te enseña las preguntas.", "note": "Lugar por la experiencia que se vive en él, combinado con una antítesis." },
+    { "context": "ventas", "text": "Para la cena de fin de año, le recomiendo un tequila reposado de la región.", "note": "Lugar por producto: el nombre de la población pasó a nombrar la bebida." },
+    { "context": "entrevista", "text": "Pasé seis años detrás de un mostrador y ahí aprendí a escuchar a la gente.", "note": "El mostrador nombra todo el trabajo de atención al público." },
+    { "context": "redes", "text": "Gracias a todas las pantallas que me acompañan cada mañana en esta transmisión.", "note": "Instrumento por quien lo usa: las pantallas nombran a las personas que miran." }
+  ],
+  "incorrect": [
+    { "text": "Mi jefa es una leona cuando defiende al equipo.", "why": "Es una metáfora: la relación entre la jefa y una leona es de semejanza (las dos defienden con fuerza), no de cercanía real." },
+    { "text": "Ayer firmé el contrato del departamento.", "why": "Es una frase literal: se firmó, efectivamente, un contrato. No hay sustitución de un término por otro." },
+    { "text": "(Ante clientes que no conocen la empresa) Les confirmo que el tercer piso ya revisó su propuesta.", "why": "La estructura es de metonimia (lugar por personas), pero está mal usada: el público no sabe quién trabaja en el tercer piso. La relación debe ser evidente para quien escucha." }
+  ],
+  "mistakes": [
+    "Confundirla con la metáfora: si la relación es de parecido y no de cercanía real, no es metonimia.",
+    "Usar relaciones tan rebuscadas que el público no sabe a qué te refieres.",
+    "Abusar de ella en un mismo párrafo, de modo que nada se nombra de forma directa.",
+    "Usarla en contextos donde se necesita precisión literal, como instrucciones o acuerdos formales.",
+    "Creer que toda metonimia es un adorno literario: muchas viven en el habla diaria y ahí es donde mejor funcionan."
+  ],
+  "differences": [
+    { "vs": "sinecdoque", "text": "La metonimia se basa en la contigüidad (dos cosas distintas que están juntas en la realidad: causa y efecto, lugar y producto, recipiente y contenido); la sinécdoque se basa en la inclusión (una parte por el todo, el todo por la parte, la especie por el género). Muchos manuales tratan la sinécdoque como una clase de metonimia y en algunos ejemplos la frontera se discute." },
+    { "vs": "metafora", "text": "La metáfora une dos cosas por semejanza («eres un sol»); la metonimia, por cercanía real («el aula te enseña»). Pregúntate: ¿se parecen o están juntas? Si se parecen, es metáfora; si están juntas, metonimia." },
+    { "vs": "perifrasis", "text": "La perífrasis usa varias palabras para nombrar algo con un rodeo («el astro rey»); la metonimia sustituye un nombre por otro, normalmente más breve y concreto («brindamos con un tequila»)." }
+  ],
+  "naturalness": [
+    "Apóyate en las metonimias que ya usa tu público («tomarse una copa», «el auditorio aplaudió»): suenan naturales.",
+    "Usa objetos concretos y visibles; la fuerza está en que el público vea la imagen.",
+    "Una metonimia bien puesta en una frase clave vale más que cinco repartidas al azar.",
+    "Si dudas de que se entienda, nombra primero la cosa de forma literal y luego usa la metonimia."
+  ],
+  "identify": [
+    {
+      "type": "single",
+      "prompt": "¿Cuál de estas frases contiene una metonimia?",
+      "options": [
+        "Tu sonrisa es un amanecer.",
+        "Toda la sala se puso de pie para aplaudir.",
+        "Corre como el viento.",
+        "Te lo he dicho un millón de veces."
+      ],
+      "answers": [1],
+      "explanation": "«La sala» nombra a las personas que están en ella: lugar (o continente) por quienes lo ocupan, una relación de cercanía real.",
+      "optionNotes": [
+        "Es una metáfora: compara la sonrisa con un amanecer por semejanza.",
+        "Correcta: el lugar sustituye a las personas que lo llenan.",
+        "Es un símil: compara con «como».",
+        "Es una hipérbole: exagera la cantidad."
+      ]
+    },
+    {
+      "type": "multi",
+      "prompt": "Selecciona las frases que contienen metonimia en sentido estricto (relación de contigüidad).",
+      "options": [
+        "Brindemos con un tequila por los novios.",
+        "Ese examen fue una montaña imposible de escalar.",
+        "En la cocina hacen falta más manos este fin de semana.",
+        "Nos acabamos la olla en menos de una hora."
+      ],
+      "answers": [0, 3],
+      "explanation": "En «un tequila» el lugar nombra al producto, y en «la olla» el recipiente nombra a su contenido: ambas son relaciones de cercanía entre cosas distintas.",
+      "optionNotes": [
+        "Correcta: lugar por producto.",
+        "Es una metáfora: el examen se parece a una montaña por su dificultad.",
+        "Es una sinécdoque (parte por todo: las manos por las personas que trabajan). Algunos manuales la clasifican también como metonimia, pero aquí se pide la relación de contigüidad.",
+        "Correcta: continente por contenido."
+      ]
+    },
+    {
+      "type": "single",
+      "prompt": "En un certamen te preguntan qué harías con el título. ¿Qué respuesta usa una metonimia?",
+      "options": [
+        "Si me eligen, visitaré cada escuela de mi estado.",
+        "Si me eligen, esta corona va a tocar la puerta de cada escuela de mi estado.",
+        "Si me eligen, seré como una semilla que crece en cada escuela.",
+        "Si me eligen, visitaré escuelas, escuelas y más escuelas."
+      ],
+      "answers": [1],
+      "explanation": "«Esta corona» nombra a la ganadora y a su labor por medio de su símbolo: símbolo por lo simbolizado.",
+      "optionNotes": [
+        "Es una respuesta literal, sin figura.",
+        "Correcta: la corona, símbolo del título, sustituye a quien lo porta.",
+        "Es un símil: se compara con una semilla mediante «como».",
+        "Es una repetición enfática, no una metonimia."
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "type": "transform",
+      "instruction": "Transforma la frase usando una metonimia de efecto por causa.",
+      "original": "Mi papá trabajó con mucho esfuerzo durante años para sacarnos adelante.",
+      "hints": ["¿Qué huella física deja el esfuerzo en una persona?", "Sustituye «esfuerzo» o «trabajo» por esa huella."],
+      "solutions": [
+        "Mi papá nos sacó adelante con el sudor de su frente.",
+        "Cada cosa que tenemos en casa lleva los callos de las manos de mi papá.",
+        "Las canas de mi papá cuentan todo lo que trabajó para sacarnos adelante."
+      ]
+    },
+    {
+      "type": "transform",
+      "instruction": "Reescribe la frase usando una metonimia de lugar por las personas que lo ocupan.",
+      "original": "Todos los vecinos de la colonia se organizaron para limpiar el parque.",
+      "hints": ["¿Qué lugar agrupa a todos esos vecinos?", "Haz que el lugar sea el sujeto de la frase."],
+      "solutions": [
+        "La colonia entera se organizó para limpiar el parque.",
+        "Toda la cuadra salió el domingo con escobas a limpiar el parque."
+      ]
+    },
+    {
+      "type": "construct",
+      "instruction": "Crea una frase con metonimia (símbolo por lo simbolizado o instrumento por quien lo usa) para abrir una presentación sobre tu equipo.",
+      "original": null,
+      "hints": ["Piensa en un objeto que represente lo que hace tu equipo: un casco, una bata, un teclado, un micrófono.", "Haz que ese objeto actúe en la frase en lugar de las personas."],
+      "solutions": [
+        "Detrás de este informe hay doce teclados que no se apagaron en toda la semana.",
+        "Las batas de este hospital no descansan ni en días festivos.",
+        "Los cascos de esta obra llegaron antes que el sol todos los días del mes."
+      ]
+    }
+  ],
+  "oral": [
+    { "prompt": "Describe en 40 segundos una comida familiar usando al menos dos metonimias naturales (por ejemplo, recipiente por contenido o lugar por personas).", "context": "cotidiano", "prepSeconds": 15, "speakSeconds": 40, "minUses": 2 },
+    { "prompt": "Agradece en 60 segundos el trabajo de tu equipo al cerrar un proyecto. Usa una metonimia de efecto por causa para hablar del esfuerzo y otra de instrumento por quien lo usa.", "context": "liderazgo", "prepSeconds": 20, "speakSeconds": 60, "minUses": 2 },
+    { "prompt": "Habla 90 segundos sobre lo que significa representar a tu comunidad. Usa tres metonimias distintas (símbolo, lugar y efecto) sin que suenen forzadas.", "context": "certamen", "prepSeconds": 30, "speakSeconds": 90, "minUses": 3 }
+  ],
+  "professional": {
+    "context": "presentacion",
+    "prompt": "Vas a presentar los resultados del año ante la dirección. Prepara una apertura de 45 segundos que incluya una metonimia para reconocer el trabajo de las personas detrás de los números."
+  },
+  "combinesWith": ["antitesis", "anecdota-personal", "lenguaje-sensorial", "sinecdoque"],
+  "selfCheck": [
+    "Puedo explicar qué es una metonimia y la relación de contigüidad en la que se basa.",
+    "Distingo la metonimia de la metáfora preguntándome si las cosas se parecen o están juntas.",
+    "Conozco la diferencia entre metonimia y sinécdoque, y sé que muchos manuales las agrupan.",
+    "Construyo metonimias que mi público entiende a la primera.",
+    "Uso metonimias al hablar sin que suenen rebuscadas."
+  ]
+}

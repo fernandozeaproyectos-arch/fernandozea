@@ -1,0 +1,160 @@
+{
+  "id": "refutacion",
+  "level": "intermedio",
+  "pronunciation": null,
+  "alsoIn": [],
+  "simple": "Es demostrar, con razones, que un argumento contrario es falso, débil o no aplica, sin atacar a la persona que lo dijo.",
+  "technical": "Estrategia argumentativa (la refutatio o confutatio de la retórica clásica, una de las partes del discurso) que consiste en rebatir los argumentos de la postura contraria. Puede cuestionar la verdad de las premisas, la validez del razonamiento, la relevancia del argumento o la suficiencia de las pruebas. Se dirige siempre a las ideas, nunca a quien las sostiene.",
+  "purpose": "Despeja las dudas que el público tiene en la cabeza, demuestra que tu postura resiste la crítica y aumenta tu credibilidad cuando lo haces con respeto.",
+  "when": "Úsala en debates, preguntas difíciles, críticas a tu proyecto o cuando circula una creencia equivocada. Evítala si el otro tiene razón (en ese caso concede) o si la discusión se ha vuelto personal: primero baja la tensión, luego argumenta.",
+  "how": [
+    "Reformula el argumento contrario de forma justa, en su versión más fuerte, para que la otra parte se sienta bien entendida.",
+    "Identifica dónde falla: un dato equivocado, un razonamiento que no se sigue, un caso que no aplica o una prueba insuficiente.",
+    "Presenta tu razón o evidencia de manera concreta y breve.",
+    "Explica qué cambia con eso: por qué la conclusión contraria ya no se sostiene.",
+    "Regresa a tu tesis con un tono sereno."
+  ],
+  "formula": "Se dice que X. Sin embargo, Y, por lo tanto Z.",
+  "formulaNote": "Es una forma de construirla, no la única. También puedes refutar con una pregunta que muestre la falla, con un contraejemplo o separando lo que es cierto de lo que no lo es. Lo indispensable es que ataques el argumento, no a la persona.",
+  "ordinary": {
+    "before": "No, eso que dices está mal.",
+    "after": "Entiendo tu punto: si contratamos a alguien más, gastamos más. Pero en los últimos tres meses pagamos en horas extra casi lo mismo que costaría ese sueldo, y con el equipo agotado. Contratar no aumenta el gasto; lo ordena."
+  },
+  "examples": [
+    { "context": "debate", "text": "Mi compañero sostiene que los uniformes escolares eliminan las diferencias económicas. Pero las diferencias no desaparecen: se trasladan a los zapatos, las mochilas y los teléfonos. El uniforme puede tener otras ventajas, pero no resuelve ese problema.", "note": "Reformula con justicia, muestra el fallo y reconoce lo que sí puede ser cierto." },
+    { "context": "negocios", "text": "Se dice que abrir una segunda sucursal duplicaría las ventas. Sin embargo, la mitad de nuestros clientes actuales viene de esa misma zona; podríamos estar repartiendo los mismos clientes en dos locales.", "note": "Cuestiona el razonamiento con un dato propio del negocio." },
+    { "context": "entrevista", "text": "Entiendo la preocupación de que haber cambiado de empleo tres veces indique poca estabilidad. En cada cambio asumí más responsabilidades y me fui con una buena referencia; más que inestabilidad, muestra una trayectoria de crecimiento.", "note": "Rebate una interpretación sobre su propia historia con hechos verificables." },
+    { "context": "cotidiano", "text": "Dices que no vale la pena aprender a cocinar porque comprar comida es más práctico. Práctico, sí, cuando tienes prisa. Pero esta semana cociné tres veces y gasté menos que en un solo día de comida para llevar.", "note": "Separa lo que es cierto de lo que no y refuta con su propia experiencia." },
+    { "context": "certamen", "text": "Hay quien piensa que los certámenes solo premian la apariencia. Si eso fuera cierto, nadie nos preguntaría sobre nuestra causa, ni nos pediría proyectos, ni nos evaluaría frente al público. Hoy estoy aquí respondiendo una pregunta, no posando.", "note": "Refuta con hechos del propio certamen y con serenidad." },
+    { "context": "conferencia", "text": "Existe la creencia de que quien habla bien en público nació con ese talento. Pero cualquiera de ustedes puede recordar a alguien que temblaba en su primera exposición y años después la disfrutaba. Lo que cambió no fue su naturaleza, fue su práctica.", "note": "Usa un contraejemplo que el público puede verificar en su propia memoria." },
+    { "context": "redes", "text": "Leí comentarios que dicen que reciclar no sirve porque «al final todo se mezcla». En mi colonia, el centro de acopio separa el material y nos lo muestra cada mes. Antes de descartar algo, vale la pena preguntar cómo funciona donde vives.", "note": "Rebate con algo que el propio hablante comprobó y propone verificar." }
+  ],
+  "incorrect": [
+    { "text": "No le hagan caso; él ni siquiera terminó la universidad.", "why": "Es un ataque personal (falacia ad hominem): descalifica a la persona en lugar de rebatir su argumento. Lo que alguien estudió no vuelve falsa su idea." },
+    { "text": "Mi oponente quiere que dejemos a los niños sin recreo. — (El oponente había propuesto reducir el recreo cinco minutos.)", "why": "Es una falacia del hombre de paja: deforma el argumento contrario para que sea más fácil de atacar. Una refutación honesta empieza por reformular la postura con justicia." },
+    { "text": "Eso que dices es absurdo y punto.", "why": "No ofrece ninguna razón. Negar o calificar no es refutar; refutar es mostrar por qué falla el argumento." }
+  ],
+  "mistakes": [
+    "Atacar a la persona (su edad, su apariencia, su pasado) en lugar de su argumento.",
+    "Deformar la postura contraria para que parezca absurda (hombre de paja).",
+    "Responder con tono burlón o agresivo: aunque tengas razón, pierdes al público.",
+    "Refutar un detalle sin importancia y dejar intacto el argumento principal.",
+    "Negar sin aportar razones ni evidencia."
+  ],
+  "differences": [
+    { "vs": "concesion", "text": "La concesión admite como válida una parte de la postura contraria; la refutación muestra que un argumento es falso o insuficiente. Una respuesta madura suele conceder lo razonable y refutar lo que no se sostiene." },
+    { "vs": "procatalepsis", "text": "La procatalepsis anticipa una objeción antes de que alguien la plantee y la responde; la refutación responde a un argumento que ya fue dicho o que circula. La procatalepsis es, en cierto modo, una refutación por adelantado." },
+    { "vs": "ironia", "text": "La ironía dice lo contrario de lo que quiere dar a entender; usada contra un oponente puede sonar a burla. La refutación se apoya en razones explícitas, no en el sarcasmo." }
+  ],
+  "naturalness": [
+    "Empieza diciendo en voz alta el argumento contrario con tus palabras: «Si entiendo bien, tu punto es…».",
+    "Baja el volumen y el ritmo cuando refutes; la calma comunica seguridad.",
+    "Habla de «el argumento» o «la idea», no de «tú» ni de «él».",
+    "Reconoce lo que sí es cierto; refutar no obliga a negarlo todo."
+  ],
+  "identify": [
+    {
+      "type": "single",
+      "prompt": "¿Cuál de estas respuestas es una refutación bien construida?",
+      "options": [
+        "Eso lo dice porque nunca ha tenido un negocio.",
+        "Se dice que trabajar de noche rinde más; sin embargo, en nuestro equipo los errores de captura aumentaron en el turno nocturno, así que conviene revisar esa idea.",
+        "Usted quiere que todos trabajemos gratis.",
+        "¡Qué idea tan ridícula!"
+      ],
+      "answers": [1],
+      "explanation": "Reformula el argumento, aporta una evidencia propia y explica qué cambia con ella, sin atacar a nadie.",
+      "optionNotes": [
+        "Ataque personal: descalifica a quien habla.",
+        "Correcta: rebate la idea con una razón concreta.",
+        "Hombre de paja: exagera la postura contraria.",
+        "Calificación sin argumento."
+      ]
+    },
+    {
+      "type": "multi",
+      "prompt": "Selecciona las respuestas que caen en una falacia en lugar de refutar el argumento.",
+      "options": [
+        "No podemos confiar en su propuesta: siempre llega tarde a las juntas.",
+        "Entiendo que propones bajar precios; pero con nuestros costos actuales perderíamos dinero en cada venta.",
+        "Ella dice que hay que revisar el reglamento; o sea, quiere que no haya reglas.",
+        "Tu dato es del año pasado; este año el proveedor cambió sus tarifas, así que la comparación ya no aplica."
+      ],
+      "answers": [0, 2],
+      "explanation": "La primera ataca a la persona (ad hominem) y la tercera deforma la propuesta (hombre de paja). Las otras dos rebaten el argumento con razones.",
+      "optionNotes": [
+        "Correcta: llegar tarde no vuelve falsa una propuesta; es ataque personal.",
+        "Refutación válida: muestra una consecuencia concreta.",
+        "Correcta: «revisar» no es «eliminar»; deforma la postura.",
+        "Refutación válida: muestra que la evidencia ya no aplica."
+      ]
+    },
+    {
+      "type": "single",
+      "prompt": "En una entrevista te dicen: «Su perfil es demasiado creativo para un puesto administrativo». ¿Qué respuesta refuta mejor la objeción?",
+      "options": [
+        "Usted no conoce mi trabajo.",
+        "La creatividad me ha servido para ordenar procesos: en mi empleo anterior rediseñé el archivo del área y redujimos a la mitad el tiempo de búsqueda.",
+        "Bueno, si piensa eso, no hay nada que hacer.",
+        "Lo creativo y lo administrativo son como el agua y el aceite."
+      ],
+      "answers": [1],
+      "explanation": "Rebate la idea de que creatividad y administración no se llevan, con un hecho de su propia experiencia.",
+      "optionNotes": [
+        "Responde a la persona, no al argumento, y suena a defensa.",
+        "Correcta: contraejemplo propio que desmonta la objeción.",
+        "Abandona la discusión sin refutar.",
+        "Es un símil que, además, le da la razón a la objeción."
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "type": "transform",
+      "instruction": "Convierte este ataque personal en una refutación que se dirija al argumento.",
+      "original": "No le crean a ese vendedor; solo quiere su comisión.",
+      "hints": ["Olvida las intenciones de la persona: ¿qué afirma exactamente?", "Busca qué dato o razonamiento de su afirmación puedes revisar."],
+      "solutions": [
+        "El vendedor dice que este plan es el más económico. Comparemos: el otro plan cuesta menos al mes y no tiene cargo por cancelación, así que en un año resulta más barato.",
+        "La propuesta dice que el equipo se paga solo en seis meses. Con nuestro consumo actual, ese cálculo no se cumple; necesitaríamos casi el doble de tiempo."
+      ]
+    },
+    {
+      "type": "transform",
+      "instruction": "Refuta esta creencia sin burlarte de quien la tiene, usando un contraejemplo.",
+      "original": "Las personas tímidas nunca podrán dar una buena conferencia.",
+      "hints": ["Reformula la creencia con respeto antes de rebatirla.", "Un solo contraejemplo sólido basta para desmentir un «nunca»."],
+      "solutions": [
+        "Se suele pensar que la timidez impide hablar en público. Pero yo misma me consideraba tímida y hoy doy talleres cada mes; la timidez cambió la forma en que me preparo, no lo que puedo lograr.",
+        "Entiendo de dónde viene esa idea: hablar en público asusta más a quien es reservado. Sin embargo, muchas personas reservadas preparan con más cuidado y escuchan mejor al público, y eso las vuelve excelentes conferencistas."
+      ]
+    },
+    {
+      "type": "construct",
+      "instruction": "Crea una refutación para un debate escolar o de trabajo sobre la frase «la tecnología nos está aislando». Reformula primero la postura con justicia.",
+      "original": null,
+      "hints": ["Empieza con «Si entiendo bien, el argumento es…».", "Señala dónde falla y aporta una razón o un caso concreto."],
+      "solutions": [
+        "Si entiendo bien, el argumento es que pasamos tanto tiempo frente a pantallas que dejamos de convivir. Es una preocupación real, pero la conclusión no se sigue: mi abuela habla con sus nietos todas las semanas gracias a una videollamada. El aislamiento depende del uso, no de la herramienta.",
+        "Se afirma que la tecnología nos aísla. Sin embargo, en mi escuela el grupo de estudio que más se reúne en persona se formó en un chat. La tecnología puede aislar o acercar; culparla a ella nos distrae de revisar cómo la usamos."
+      ]
+    }
+  ],
+  "oral": [
+    { "prompt": "Habla 45 segundos para refutar con respeto un mito cotidiano que hayas escuchado. Reformúlalo primero y luego explica por qué no se sostiene.", "context": "cotidiano", "prepSeconds": 20, "speakSeconds": 45, "minUses": 1 },
+    { "prompt": "En 60 segundos, responde a la crítica «tu proyecto es demasiado arriesgado» refutando el argumento sin ponerte a la defensiva.", "context": "negocios", "prepSeconds": 30, "speakSeconds": 60, "minUses": 1 },
+    { "prompt": "En un debate de 120 segundos, refuta dos argumentos distintos de la postura contraria. Reformula cada uno con justicia y no menciones a ninguna persona.", "context": "debate", "prepSeconds": 45, "speakSeconds": 120, "minUses": 2 }
+  ],
+  "professional": {
+    "context": "debate",
+    "prompt": "Tu oponente acaba de afirmar que tu propuesta «solo beneficia a unos cuantos». Construye una refutación de 60 segundos: reformula su argumento, muestra dónde falla y regresa a tu tesis sin aludir a su persona."
+  },
+  "combinesWith": ["concesion", "argumento-evidencias", "pregunta-retorica", "ejemplificacion"],
+  "selfCheck": [
+    "Puedo explicar con mis palabras qué es una refutación.",
+    "Reformulo el argumento contrario con justicia antes de rebatirlo.",
+    "Reconozco y evito el ataque personal y el hombre de paja.",
+    "Refuto con razones o evidencia, no con calificativos.",
+    "Mantengo un tono sereno y respetuoso cuando rebato una idea."
+  ]
+}

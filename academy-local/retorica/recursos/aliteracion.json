@@ -1,0 +1,160 @@
+{
+  "id": "aliteracion",
+  "level": "intermedio",
+  "pronunciation": null,
+  "alsoIn": ["atencion"],
+  "simple": "Es repetir un mismo sonido en varias palabras cercanas para que la frase suene bien, tenga ritmo y se quede en la memoria.",
+  "technical": "Figura de dicción que consiste en la repetición de uno o varios sonidos (fonemas) iguales o semejantes en palabras próximas, ya sea al inicio o dentro de ellas, con fines rítmicos, expresivos o mnemotécnicos. Lo que cuenta es el sonido, no la letra escrita.",
+  "purpose": "Da musicalidad al mensaje, facilita que una frase se recuerde y puede evocar sensaciones a través del sonido.",
+  "when": "Funciona en lemas, cierres, títulos, nombres de proyectos y frases clave. Evítala si fuerza palabras raras o rebuscadas, o si la frase suena a trabalenguas: el sonido nunca debe estar por encima del sentido.",
+  "how": [
+    "Escribe tu idea en una frase sencilla.",
+    "Elige un sonido presente en la palabra más importante (por ejemplo, /p/, /m/ o /s/).",
+    "Busca dos o tres palabras cercanas, naturales y con sentido, que compartan ese sonido.",
+    "Lee la frase en voz alta: si se traba o suena forzada, cambia una palabra.",
+    "Recuerda que es el sonido lo que se repite: «casa» y «queso» comparten /k/; «casa» y «cena», no."
+  ],
+  "formula": null,
+  "formulaNote": null,
+  "ordinary": {
+    "before": "Nuestro servicio es rápido y funciona bien.",
+    "after": "Nuestro servicio es rápido, real y rentable."
+  },
+  "examples": [
+    { "context": "certamen", "text": "Sueño con una comunidad con más manos, más mentes y más memoria.", "note": "El sonido /m/ une las tres ideas y crea un cierre musical." },
+    { "context": "ventas", "text": "Rápido, real y rentable: así trabajamos.", "note": "El sonido /r/ al inicio de cada palabra convierte la propuesta en un lema." },
+    { "context": "liderazgo", "text": "Pocas palabras, pasos precisos y paciencia: eso pido esta semana.", "note": "La /p/ marca un ritmo firme, como de instrucciones claras." },
+    { "context": "redes", "text": "Café, calma y constancia: mi receta para empezar el lunes.", "note": "Repite el sonido /k/ aunque se escriba con «c»; fácil de recordar y compartir." },
+    { "context": "conferencia", "text": "El silencio sereno de quien sabe lo que va a decir es su mejor presentación.", "note": "La /s/ suave evoca calma, justo lo que describe la frase." },
+    { "context": "presentacion", "text": "Nuestro plan es claro, concreto y cuantificable.", "note": "El sonido /k/ da un tono técnico y seguro." },
+    { "context": "cotidiano", "text": "Poco a poco, paso a paso, pintamos la pared del patio.", "note": "La /p/ repetida transmite el trabajo constante y paciente." }
+  ],
+  "incorrect": [
+    { "text": "Perfectos productos propios para públicos perspicaces, puntuales y pudientes.", "why": "La repetición del sonido es tan forzada que la frase se vuelve un trabalenguas y obliga a usar palabras rebuscadas." },
+    { "text": "Cecilia comió queso con cebolla.", "why": "Visualmente parece repetir la «c», pero en «Cecilia» y «cebolla» suena /s/ (o /θ/) y en «comió», «queso» y «con» suena /k/. La aliteración depende del sonido, no de la letra." },
+    { "text": "Trabajo, trabajo, trabajo.", "why": "Repite la palabra completa, no un sonido en palabras distintas. Es epizeuxis." }
+  ],
+  "mistakes": [
+    "Guiarse por la letra escrita y no por el sonido.",
+    "Sacrificar el sentido por el sonido, usando palabras que nadie diría.",
+    "Abusar del recurso en todo un discurso; queda empalagoso.",
+    "Pronunciar la frase con prisa, de modo que el sonido repetido no se escucha."
+  ],
+  "differences": [
+    { "vs": "epizeuxis", "text": "La epizeuxis repite la palabra completa seguida («ya, ya»); la aliteración repite un sonido en palabras distintas («rápido, real y rentable»)." },
+    { "vs": "anafora", "text": "La anáfora repite una palabra o grupo al inicio de varias frases; la aliteración repite sonidos, que pueden estar al principio o en medio de palabras diferentes." },
+    { "vs": "lenguaje-sensorial", "text": "La aliteración puede reforzar una sensación con el sonido («el susurro suave»), pero el lenguaje sensorial evoca sensaciones por el significado de las palabras. Se combinan muy bien." }
+  ],
+  "naturalness": [
+    "Busca la aliteración para tu frase principal o tu lema, no para cada oración.",
+    "Prefiere palabras cotidianas; si tienes que buscar en el diccionario, no la uses.",
+    "Pronuncia con claridad el sonido repetido, sin exagerarlo.",
+    "Las series de tres palabras con el mismo sonido inicial suelen ser las más fáciles de recordar."
+  ],
+  "identify": [
+    {
+      "type": "single",
+      "prompt": "¿Cuál de estas frases contiene una aliteración?",
+      "options": [
+        "Hoy es un gran día para aprender.",
+        "Con calma, cariño y constancia, todo se construye.",
+        "Juntos, juntos, siempre juntos.",
+        "El que no arriesga no gana."
+      ],
+      "answers": [1],
+      "explanation": "Repite el sonido /k/ en «con», «calma», «cariño», «constancia» y «construye».",
+      "optionNotes": [
+        "No hay repetición intencional de sonidos.",
+        "Correcta: el sonido /k/ se repite en palabras cercanas.",
+        "Es epizeuxis: repite la palabra completa.",
+        "Es una frase sentenciosa sin repetición sonora destacada."
+      ]
+    },
+    {
+      "type": "multi",
+      "prompt": "Selecciona todas las frases con aliteración.",
+      "options": [
+        "Mucho mejor, más mío.",
+        "Gracias por venir hoy.",
+        "Ser sencillo sin ser simple.",
+        "No es el fin, es el comienzo."
+      ],
+      "answers": [0, 2],
+      "explanation": "La primera repite el sonido /m/ y la tercera el sonido /s/ en palabras cercanas.",
+      "optionNotes": [
+        "Correcta: /m/ en «mucho», «mejor», «más» y «mío».",
+        "No hay repetición sonora intencional.",
+        "Correcta: /s/ en «ser», «sencillo», «sin» y «simple».",
+        "Es una antítesis entre fin y comienzo."
+      ]
+    },
+    {
+      "type": "single",
+      "prompt": "Buscas un lema para un club de lectura juvenil. ¿Cuál usa mejor la aliteración sin forzarla?",
+      "options": [
+        "Libros que liberan, letras que laten.",
+        "Lectores lúcidos leyendo libros lustrosos largamente.",
+        "Leer es importante para todos.",
+        "¿Y si un libro cambiara tu vida?"
+      ],
+      "answers": [0],
+      "explanation": "Repite el sonido /l/ con palabras naturales y con sentido, en dos partes paralelas.",
+      "optionNotes": [
+        "Correcta: aliteración en /l/ natural y memorable.",
+        "También repite /l/, pero de forma tan forzada que suena a trabalenguas.",
+        "Frase informativa sin aliteración.",
+        "Es una pregunta retórica."
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "type": "transform",
+      "instruction": "Transforma esta frase en un lema con aliteración.",
+      "original": "Nuestro restaurante ofrece comida fresca, sabrosa y hecha en casa.",
+      "hints": ["Elige un sonido de la palabra clave: «fresca» (/f/) o «sabrosa» (/s/).", "Busca otras dos palabras naturales con ese sonido."],
+      "solutions": [
+        "Sabor, sazón y sencillez, como en casa.",
+        "Fresco, fácil y familiar.",
+        "Cocina casera, cálida y cercana."
+      ]
+    },
+    {
+      "type": "transform",
+      "instruction": "Reescribe el cierre de esta presentación usando aliteración.",
+      "original": "Les pido que mantengan el compromiso y que sigan trabajando con ánimo.",
+      "hints": ["Prueba con el sonido /p/ o /m/.", "Una serie de tres palabras breves suele funcionar mejor."],
+      "solutions": [
+        "Les pido paciencia, pasión y paso firme.",
+        "Más manos, más mente y más motivación para el mes que viene."
+      ]
+    },
+    {
+      "type": "construct",
+      "instruction": "Crea una frase original con aliteración para presentarte en redes sociales en una sola línea.",
+      "original": null,
+      "hints": ["Piensa en tres cualidades o actividades tuyas.", "Elige las que compartan un sonido y ordénalas por ritmo."],
+      "solutions": [
+        "Café, cuadernos y conversaciones: así comparto lo que aprendo.",
+        "Viajo, veo y vuelvo para contarte."
+      ]
+    }
+  ],
+  "oral": [
+    { "prompt": "Preséntate en 30 segundos e incluye una frase con aliteración sobre lo que te define.", "context": "cotidiano", "prepSeconds": 15, "speakSeconds": 30, "minUses": 1 },
+    { "prompt": "Presenta en 60 segundos un producto inventado y crea en el momento un lema con aliteración para cerrarlo.", "context": "ventas", "prepSeconds": 20, "speakSeconds": 60, "minUses": 1 },
+    { "prompt": "Habla 90 segundos sobre un valor que te guía. Incluye dos aliteraciones distintas y una de ellas como frase de cierre.", "context": "certamen", "prepSeconds": 30, "speakSeconds": 90, "minUses": 2 }
+  ],
+  "professional": {
+    "context": "negocios",
+    "prompt": "Tu equipo lanza un programa interno de bienestar y necesita un nombre y un lema. Propón en 45 segundos un lema con aliteración y explica por qué representa al programa."
+  },
+  "combinesWith": ["tricolon", "paralelismo", "llamado-accion", "metafora"],
+  "selfCheck": [
+    "Puedo explicar con mis palabras qué es la aliteración.",
+    "Identifico la repetición por el sonido, no por la letra escrita.",
+    "Creo aliteraciones con palabras naturales y con sentido.",
+    "Sé reconocer cuándo una aliteración se vuelve trabalenguas.",
+    "Uso la aliteración para que mi frase clave sea más fácil de recordar."
+  ]
+}

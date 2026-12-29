@@ -1,0 +1,1231 @@
+[
+  {
+    "id": "d01",
+    "title": "Mi causa: leer para imaginar",
+    "context": "certamen",
+    "profiles": [
+      "certamen",
+      "medios"
+    ],
+    "parts": [
+      {
+        "kind": "gap",
+        "gap": "apertura",
+        "instruction": "Escribe una apertura que capte la atención del jurado con una pregunta retórica o una imagen vívida relacionada con la lectura.",
+        "sample": "¿Recuerdan la primera vez que un libro los llevó a un lugar donde nunca habían estado?"
+      },
+      {
+        "kind": "text",
+        "text": "Yo sí lo recuerdo. Tenía nueve años y una biblioteca pública a dos cuadras de mi casa. Ahí descubrí que una página podía abrir una puerta. Hoy represento a mi estado con una causa sencilla y urgente: que cada niña y cada niño de mi comunidad tenga un libro en las manos y alguien que lo acompañe a leerlo. Durante el último año, junto con un grupo de voluntarias, organizamos círculos de lectura en tres escuelas de mi municipio. Empezamos con doce niños; al cierre del ciclo ya eran más de cuarenta los que llegaban cada sábado."
+      },
+      {
+        "kind": "gap",
+        "gap": "argumento",
+        "instruction": "Agrega un argumento de causa y efecto que explique por qué la lectura cambia la vida de un niño.",
+        "sample": "Cuando un niño lee, amplía su vocabulario; cuando amplía su vocabulario, puede expresar lo que siente; y cuando puede expresarlo, deja de sentirse solo frente a sus problemas."
+      },
+      {
+        "kind": "text",
+        "text": "No les pido que me imaginen con una corona. Les pido que imaginen un salón lleno de niños que levantan la mano porque quieren contar lo que leyeron. Ese es el reinado que me interesa construir, con su confianza y con el trabajo de muchas manos."
+      },
+      {
+        "kind": "gap",
+        "gap": "cierre",
+        "instruction": "Escribe un cierre circular que regrese a la imagen de la apertura.",
+        "sample": "Y ojalá que dentro de unos años, alguno de esos niños recuerde, como yo, la primera vez que un libro lo llevó lejos… y decida regresar para abrirle la puerta a alguien más."
+      }
+    ]
+  },
+  {
+    "id": "d02",
+    "title": "Junta de arranque: un trimestre con foco",
+    "context": "liderazgo",
+    "profiles": [
+      "liderazgo",
+      "empresarial"
+    ],
+    "parts": [
+      {
+        "kind": "text",
+        "text": "Buenos días a todos. Gracias por estar aquí puntuales; sé que el cierre del trimestre pasado fue intenso y que muchos de ustedes se quedaron hasta tarde para entregar a tiempo. Quiero empezar reconociendo eso, porque sin ese esfuerzo no estaríamos hoy en esta posición."
+      },
+      {
+        "kind": "gap",
+        "gap": "transicion",
+        "instruction": "Escribe una transición que lleve del reconocimiento al reto del nuevo trimestre.",
+        "sample": "Ahora bien, lo que nos trajo hasta aquí no es exactamente lo que nos llevará al siguiente nivel."
+      },
+      {
+        "kind": "text",
+        "text": "Este trimestre tenemos tres prioridades: reducir el tiempo de respuesta a clientes, terminar la migración del sistema de inventarios y capacitar a las cuatro personas que se suman al equipo. Son tres, no diez. Y esa es justamente la idea: decir que sí a lo importante significa decir que no a muchas cosas que también parecen urgentes."
+      },
+      {
+        "kind": "gap",
+        "gap": "analogia",
+        "instruction": "Escribe una analogía que explique por qué conviene concentrarse en pocas prioridades.",
+        "sample": "Es como una lupa bajo el sol: la luz es la misma, pero cuando la concentras en un solo punto, enciende."
+      },
+      {
+        "kind": "text",
+        "text": "Cada lunes revisaremos en quince minutos cómo vamos en esas tres prioridades. Si algo nos desvía, lo hablamos ahí mismo. Mi compromiso es quitarles obstáculos, no agregarles juntas."
+      },
+      {
+        "kind": "gap",
+        "gap": "cierre",
+        "instruction": "Escribe un llamado a la acción breve y concreto para el equipo.",
+        "sample": "Así que hoy, antes de irnos, cada quien elija la prioridad en la que va a aportar más y escríbala en el tablero. Empezamos ahora."
+      }
+    ]
+  },
+  {
+    "id": "d03",
+    "title": "Presentación de un servicio de limpieza para oficinas",
+    "context": "ventas",
+    "profiles": [
+      "comercial",
+      "empresarial"
+    ],
+    "parts": [
+      {
+        "kind": "gap",
+        "gap": "apertura",
+        "instruction": "Escribe una apertura que conecte con un problema cotidiano del cliente.",
+        "sample": "¿Cuántas veces ha recibido a un cliente importante y lo primero que nota usted es el polvo en la mesa de juntas?"
+      },
+      {
+        "kind": "text",
+        "text": "Nosotros nos dedicamos a que eso no vuelva a pasar. Somos un equipo local con seis años atendiendo oficinas de tamaño medio en la ciudad. No le vamos a ofrecer milagros; le vamos a ofrecer constancia. Cada visita incluye una lista de verificación que usted puede revisar en su teléfono, con fotografías del antes y el después. Si algo no queda como lo acordamos, regresamos el mismo día sin costo adicional. Además, trabajamos fuera de su horario de oficina, para que su equipo nunca tenga que interrumpir una llamada por el ruido de una aspiradora."
+      },
+      {
+        "kind": "gap",
+        "gap": "argumento",
+        "instruction": "Agrega un argumento basado en evidencias propias del negocio (sin inventar estadísticas externas).",
+        "sample": "De los clientes que empezaron con nosotros el año pasado, todos renovaron su contrato, y varios nos recomendaron con otras oficinas de su mismo edificio."
+      },
+      {
+        "kind": "text",
+        "text": "Sé que tal vez está pensando en el precio. Es una pregunta válida. Nuestro servicio no es el más barato del mercado, pero sí es el que le ahorra tiempo de supervisión, llamadas de reclamo y malas impresiones frente a sus visitantes."
+      },
+      {
+        "kind": "gap",
+        "gap": "cierre",
+        "instruction": "Cierra con un llamado a la acción claro y de bajo riesgo para el cliente.",
+        "sample": "Le propongo algo sencillo: una primera semana de prueba. Si al viernes no nota la diferencia, no tiene que firmar nada."
+      }
+    ]
+  },
+  {
+    "id": "d04",
+    "title": "Conferencia: el poder de las pausas",
+    "context": "conferencia",
+    "profiles": [
+      "conferencias",
+      "general"
+    ],
+    "parts": [
+      {
+        "kind": "gap",
+        "gap": "apertura",
+        "instruction": "Abre con una afirmación provocadora sobre el silencio al hablar.",
+        "sample": "El momento más poderoso de un discurso puede ser aquel en que no dices nada."
+      },
+      {
+        "kind": "text",
+        "text": "Durante años pensé que hablar bien era hablar sin detenerse. Llenaba cada segundo con palabras, con muletillas, con explicaciones que nadie me había pedido. Creía que el silencio delataba inseguridad. Hasta que, en una presentación importante, perdí el hilo y no me quedó más remedio que callar unos segundos. Respiré, miré al público y continué. Al terminar, varias personas se acercaron a decirme que ese momento había sido el más impactante de mi exposición."
+      },
+      {
+        "kind": "gap",
+        "gap": "transicion",
+        "instruction": "Escribe una transición que pase de la anécdota a la enseñanza general.",
+        "sample": "Esa tarde entendí algo que hoy quiero compartir con ustedes:"
+      },
+      {
+        "kind": "text",
+        "text": "la pausa no es un hueco, es un recurso. Le da tiempo al público para procesar lo que dijiste, le da peso a la idea que viene y te da a ti un instante para pensar con claridad."
+      },
+      {
+        "kind": "gap",
+        "gap": "frase",
+        "instruction": "Escribe una frase memorable sobre la pausa, usando una antítesis o un quiasmo.",
+        "sample": "No hables para llenar el silencio; usa el silencio para que tus palabras se escuchen."
+      },
+      {
+        "kind": "text",
+        "text": "Esta semana les propongo un experimento: antes de su idea más importante, deténganse dos segundos. Solo dos. Y observen qué pasa con la atención de quienes los escuchan."
+      }
+    ]
+  },
+  {
+    "id": "d05",
+    "title": "Brindis en la boda de mi hermana",
+    "context": "cotidiano",
+    "profiles": [
+      "interpersonal",
+      "general"
+    ],
+    "parts": [
+      {
+        "kind": "gap",
+        "gap": "apertura",
+        "instruction": "Escribe una apertura cálida y con un toque de humor para el brindis.",
+        "sample": "Buenas noches a todos. Para quienes no me conocen, soy la persona que durante quince años compartió cuarto, ropa y discusiones con la novia."
+      },
+      {
+        "kind": "text",
+        "text": "Crecer con Mariana fue una escuela. Ella me enseñó a andar en bicicleta, a defender mis ideas y, sobre todo, a pedir perdón cuando me equivocaba, aunque eso último le tomó varios intentos conmigo. Siempre fue la que organizaba los cumpleaños, la que recordaba las fechas importantes, la que llegaba con sopa cuando alguien estaba enfermo. Por eso no me sorprendió cuando conoció a Daniel y nos dijo, muy segura, que había encontrado a alguien que cuidaba a los demás igual que ella. Confieso que al principio lo pusimos a prueba: le hicimos preguntas incómodas, lo invitamos a ayudar en una mudanza y hasta lo sentamos junto a mi tío en la cena de Navidad. Pasó todas las pruebas con una sonrisa."
+      },
+      {
+        "kind": "gap",
+        "gap": "frase",
+        "instruction": "Escribe una frase que describa con lenguaje sensorial un recuerdo de la pareja.",
+        "sample": "Todavía recuerdo la primera comida familiar con Daniel: el olor a pan recién hecho, las risas en la cocina y él lavando los platos sin que nadie se lo pidiera."
+      },
+      {
+        "kind": "text",
+        "text": "Daniel, bienvenido oficialmente a una familia ruidosa, cariñosa y un poco impuntual. Mariana, gracias por ser mi primera maestra de vida."
+      },
+      {
+        "kind": "gap",
+        "gap": "cierre",
+        "instruction": "Cierra con una invitación a levantar las copas y una frase final emotiva.",
+        "sample": "Los invito a levantar sus copas: por Mariana y Daniel, para que su casa siempre huela a pan recién hecho y suene a risa. ¡Salud!"
+      }
+    ]
+  },
+  {
+    "id": "d06",
+    "title": "Exposición escolar: el ciclo del agua",
+    "context": "presentacion",
+    "profiles": [
+      "general"
+    ],
+    "parts": [
+      {
+        "kind": "gap",
+        "gap": "apertura",
+        "instruction": "Escribe una apertura que despierte la curiosidad de tus compañeros con una pregunta.",
+        "sample": "¿Sabían que el agua que tomaron esta mañana ha viajado por el cielo, la tierra y el mar muchísimas veces antes de llegar a su vaso?"
+      },
+      {
+        "kind": "text",
+        "text": "El ciclo del agua es el recorrido continuo que hace el agua en nuestro planeta. Primero, el calor del sol evapora el agua de ríos, lagos y océanos. Ese vapor sube, se enfría y se condensa en pequeñas gotas que forman las nubes. Cuando las gotas se juntan y pesan demasiado, caen como lluvia, granizo o nieve: a esto se le llama precipitación. Después, el agua corre por la superficie o se filtra bajo tierra, y tarde o temprano vuelve a ríos y mares para empezar otra vez."
+      },
+      {
+        "kind": "gap",
+        "gap": "analogia",
+        "instruction": "Escribe una analogía que ayude a entender el ciclo del agua con algo cotidiano.",
+        "sample": "Es como cuando hierves agua con la tapa puesta: el vapor sube, choca con la tapa fría y vuelve a caer en gotitas a la olla."
+      },
+      {
+        "kind": "text",
+        "text": "Entender este ciclo nos ayuda a valorar algo importante: el agua del planeta no se crea de nuevo, se recicla. Por eso, lo que tiramos al drenaje o al río también forma parte del viaje."
+      },
+      {
+        "kind": "gap",
+        "gap": "cierre",
+        "instruction": "Cierra con un llamado a la acción sencillo para tus compañeros.",
+        "sample": "Así que la próxima vez que se laven los dientes, cierren la llave: esa agua también tiene un largo viaje por delante."
+      }
+    ]
+  },
+  {
+    "id": "d07",
+    "title": "Video para redes: aprende a decir que no",
+    "context": "redes",
+    "profiles": [
+      "digital",
+      "interpersonal"
+    ],
+    "parts": [
+      {
+        "kind": "gap",
+        "gap": "apertura",
+        "instruction": "Escribe una apertura breve y directa, pensada para los primeros tres segundos de un video.",
+        "sample": "Si te cuesta decir que no, este video es para ti."
+      },
+      {
+        "kind": "text",
+        "text": "Durante mucho tiempo dije que sí a todo: al favor de último minuto, a la reunión que no me correspondía, al plan que no tenía ganas de hacer. Pensaba que así me iban a querer más. Lo único que logré fue estar cansado y de mal humor con la gente que más me importaba. Un día entendí que cada sí que doy sin querer es un no que le doy a algo mío: mi descanso, mis metas o mi familia. No se trata de cerrar puertas a todo el mundo, sino de abrirlas con intención. Y como cualquier habilidad, decir que no se practica: uno se equivoca, ajusta y lo vuelve a intentar."
+      },
+      {
+        "kind": "gap",
+        "gap": "argumento",
+        "instruction": "Agrega tres consejos prácticos en forma de enumeración breve.",
+        "sample": "Primero, no respondas de inmediato: di «déjame revisarlo». Segundo, agradece la invitación antes de declinar. Y tercero, no inventes excusas: un «esta vez no puedo» es suficiente."
+      },
+      {
+        "kind": "text",
+        "text": "Decir que no con respeto no te hace egoísta. Te hace honesto. Y las personas que te valoran lo van a entender."
+      },
+      {
+        "kind": "gap",
+        "gap": "cierre",
+        "instruction": "Cierra con un llamado a la acción típico de redes, que invite a participar.",
+        "sample": "Cuéntame en los comentarios: ¿a qué le vas a decir que no esta semana para decirte que sí a ti?"
+      }
+    ]
+  },
+  {
+    "id": "d08",
+    "title": "Bienvenida a nuevos estudiantes",
+    "context": "liderazgo",
+    "profiles": [
+      "liderazgo",
+      "general"
+    ],
+    "parts": [
+      {
+        "kind": "gap",
+        "gap": "apertura",
+        "instruction": "Escribe una apertura que dé la bienvenida usando un apóstrofe dirigido a los estudiantes.",
+        "sample": "Queridos estudiantes de nuevo ingreso: hoy no solo cruzaron una puerta, empezaron una historia."
+      },
+      {
+        "kind": "text",
+        "text": "Sé que algunos llegaron con emoción y otros con nervios. Es normal. Hace algunos años yo estuve sentado exactamente donde ustedes están ahora, preguntándome si iba a encontrar amigos, si las materias serían demasiado difíciles, si había elegido bien. Les adelanto algo: no todo será sencillo. Habrá exámenes que les quiten el sueño y proyectos que parezcan imposibles. Pero también habrá descubrimientos, amistades que duran toda la vida y maestros que van a creer en ustedes incluso antes de que ustedes mismos lo hagan. Aprovechen cada espacio: la biblioteca, los talleres, los clubes y, sobre todo, las conversaciones en los pasillos. Muchas de las mejores lecciones ocurren fuera del salón."
+      },
+      {
+        "kind": "gap",
+        "gap": "frase",
+        "instruction": "Escribe una frase memorable sobre el aprendizaje, usando un paralelismo o una anáfora.",
+        "sample": "Aquí van a aprender a preguntar sin miedo, a equivocarse sin vergüenza y a levantarse sin pedir permiso."
+      },
+      {
+        "kind": "text",
+        "text": "Esta escuela no espera que lleguen sabiéndolo todo. Espera que lleguen con ganas de aprender, de colaborar y de aportar algo a quienes los rodean."
+      },
+      {
+        "kind": "gap",
+        "gap": "cierre",
+        "instruction": "Cierra con una bienvenida final que invite a la acción en el primer día.",
+        "sample": "Así que hoy, antes de que termine el día, preséntense con alguien que no conozcan. Ese puede ser el primer capítulo de su mejor historia. ¡Bienvenidos!"
+      }
+    ]
+  },
+  {
+    "id": "d09",
+    "title": "Entrevista: ¿por qué deberíamos contratarte?",
+    "context": "entrevista",
+    "profiles": [
+      "empresarial",
+      "interpersonal"
+    ],
+    "parts": [
+      {
+        "kind": "text",
+        "text": "Gracias por la pregunta. Creo que la respuesta tiene que ver con tres cosas: lo que sé hacer, cómo lo hago y por qué me importa. En mis últimos dos años coordiné la atención a clientes de una tienda en línea pequeña. Empecé respondiendo correos y terminé diseñando el proceso completo de devoluciones, que redujo bastante las quejas de nuestros clientes."
+      },
+      {
+        "kind": "gap",
+        "gap": "argumento",
+        "instruction": "Agrega un ejemplo concreto de un logro, con datos del propio candidato.",
+        "sample": "Por ejemplo, cuando empecé, una devolución tardaba en resolverse cerca de dos semanas; al terminar mi proyecto, la mayoría se resolvía en tres días."
+      },
+      {
+        "kind": "text",
+        "text": "En cuanto a cómo trabajo, me gusta entender primero el problema antes de proponer soluciones. Escucho, pregunto y luego actúo. No siempre acierto a la primera, pero aprendo rápido y lo reconozco cuando me equivoco."
+      },
+      {
+        "kind": "gap",
+        "gap": "transicion",
+        "instruction": "Escribe una transición que conecte la experiencia con la motivación personal.",
+        "sample": "Y eso me lleva a la parte más importante, que es el porqué."
+      },
+      {
+        "kind": "text",
+        "text": "Me interesa este puesto porque su empresa pone al cliente en el centro, y es justo lo que más disfruto: convertir una mala experiencia en una razón para quedarse."
+      },
+      {
+        "kind": "gap",
+        "gap": "cierre",
+        "instruction": "Cierra con una frase breve y segura que resuma tu propuesta de valor.",
+        "sample": "Si buscan a alguien que escuche, resuelva y aprenda todos los días, me encantaría ser parte de su equipo."
+      }
+    ]
+  },
+  {
+    "id": "d10",
+    "title": "Debate: la tarea escolar sí tiene sentido",
+    "context": "debate",
+    "profiles": [
+      "general",
+      "conferencias"
+    ],
+    "parts": [
+      {
+        "kind": "gap",
+        "gap": "apertura",
+        "instruction": "Escribe una apertura que presente tu postura con claridad y una pregunta retórica.",
+        "sample": "¿Aprenderíamos a tocar un instrumento si solo lo tocáramos una hora a la semana en clase? Nuestra postura es clara: la tarea bien diseñada sí tiene sentido."
+      },
+      {
+        "kind": "text",
+        "text": "Nuestros oponentes afirman que la tarea quita tiempo de juego y descanso. Tienen razón en algo: la tarea excesiva y repetitiva no ayuda a nadie. Pero de ahí no se sigue que toda tarea deba desaparecer. Una práctica breve en casa consolida lo aprendido, fomenta la responsabilidad y le permite a la familia saber qué se está estudiando. Pensemos en cualquier habilidad que valoremos: escribir con soltura, resolver problemas, leer con comprensión. Ninguna se consolida con una sola explicación; todas requieren repetición y un poco de esfuerzo autónomo. La tarea, cuando es breve y está bien pensada, es justamente el puente entre lo que se explica en el aula y lo que el estudiante logra hacer por sí mismo."
+      },
+      {
+        "kind": "gap",
+        "gap": "argumento",
+        "instruction": "Agrega una refutación directa al argumento de la desigualdad entre familias.",
+        "sample": "Se dice también que la tarea profundiza desigualdades porque no todos tienen ayuda en casa. La solución no es eliminarla, sino diseñarla para que el estudiante pueda hacerla solo y ofrecer espacios en la escuela para quien lo necesite."
+      },
+      {
+        "kind": "text",
+        "text": "Lo que defendemos no es más tarea, sino mejor tarea: corta, significativa y conectada con la vida del estudiante."
+      },
+      {
+        "kind": "gap",
+        "gap": "cierre",
+        "instruction": "Cierra con una antítesis que resuma tu postura.",
+        "sample": "No pedimos tareas que llenen el tiempo; pedimos tareas que llenen de sentido lo aprendido."
+      }
+    ]
+  },
+  {
+    "id": "d11",
+    "title": "Lanzamiento de una cafetería de barrio",
+    "context": "negocios",
+    "profiles": [
+      "comercial",
+      "empresarial"
+    ],
+    "parts": [
+      {
+        "kind": "gap",
+        "gap": "apertura",
+        "instruction": "Escribe una apertura con lenguaje sensorial que haga sentir la experiencia del lugar.",
+        "sample": "Imaginen el aroma del café recién molido mezclado con pan dulce saliendo del horno a las siete de la mañana."
+      },
+      {
+        "kind": "text",
+        "text": "Eso es lo que queremos traer a esta colonia. Somos tres amigos que crecimos aquí y que durante años tuvimos que caminar quince minutos para tomar un buen café. Este proyecto nace de una necesidad que vivimos nosotros mismos. Nuestro plan es sencillo: café de productores locales, pan hecho en casa y un espacio tranquilo para trabajar, estudiar o simplemente conversar. Ya tenemos el local, un horno usado en buen estado y una pequeña lista de productores de café de la región con quienes hablamos directamente. Lo que nos falta es capital para terminar la remodelación y comprar el equipo de cocina."
+      },
+      {
+        "kind": "gap",
+        "gap": "argumento",
+        "instruction": "Agrega un argumento que demuestre la demanda, usando información recogida por los propios emprendedores.",
+        "sample": "Durante un mes preguntamos a nuestros vecinos qué les hacía falta en la zona, y la respuesta más repetida fue justamente un lugar así."
+      },
+      {
+        "kind": "text",
+        "text": "Buscamos socios que crean en los negocios de barrio, en el trato cercano y en el crecimiento paso a paso. No prometemos ganancias rápidas; prometemos trabajo serio, cuentas claras y un lugar del que todos estemos orgullosos."
+      },
+      {
+        "kind": "gap",
+        "gap": "cierre",
+        "instruction": "Cierra con un llamado a la acción concreto para los posibles socios.",
+        "sample": "Los invitamos a visitar nuestro local en obra este sábado, tomar un café con nosotros y revisar juntos el plan de negocio."
+      }
+    ]
+  },
+  {
+    "id": "d12",
+    "title": "Discurso de graduación de secundaria",
+    "context": "cotidiano",
+    "profiles": [
+      "general",
+      "interpersonal"
+    ],
+    "parts": [
+      {
+        "kind": "gap",
+        "gap": "apertura",
+        "instruction": "Escribe una apertura emotiva que nombre a los presentes con una enumeración.",
+        "sample": "Maestras, maestros, familias, compañeras y compañeros: hoy cerramos un capítulo que escribimos todos juntos."
+      },
+      {
+        "kind": "text",
+        "text": "Hace tres años llegamos a esta escuela con mochilas demasiado grandes y muchas dudas. Algunos no sabíamos dónde quedaba el laboratorio; otros no sabíamos ni con quién sentarnos. Con el tiempo aprendimos fórmulas y fechas, sí, pero también aprendimos a trabajar en equipo, a defender nuestras ideas y a apoyarnos cuando algo salía mal. Recuerdo la feria de ciencias en la que nuestro volcán no hizo erupción y todos terminamos riéndonos, y recuerdo también el día en que el grupo entero estudió junto para que nadie reprobara. Esos momentos, más que cualquier calificación, son los que nos vamos a llevar cuando crucemos esta puerta por última vez."
+      },
+      {
+        "kind": "gap",
+        "gap": "transicion",
+        "instruction": "Escribe una transición que pase de los recuerdos al agradecimiento.",
+        "sample": "Nada de eso habría sido posible sin las personas que nos acompañaron."
+      },
+      {
+        "kind": "text",
+        "text": "Gracias a nuestros maestros por su paciencia infinita. Gracias a nuestras familias por las desveladas, los desayunos y la confianza."
+      },
+      {
+        "kind": "gap",
+        "gap": "cierre",
+        "instruction": "Cierra con una frase inspiradora sobre el futuro, usando un contraste entre realidad y posibilidad.",
+        "sample": "Hoy somos estudiantes que se despiden de su escuela; mañana podemos ser las personas que transformen su comunidad. Felicidades, generación."
+      }
+    ]
+  },
+  {
+    "id": "d13",
+    "title": "Propuesta en junta: reuniones sin celulares",
+    "context": "negocios",
+    "profiles": [
+      "liderazgo",
+      "empresarial"
+    ],
+    "parts": [
+      {
+        "kind": "text",
+        "text": "Gracias por el espacio. Quiero proponer un pequeño cambio que, creo, puede tener un gran efecto en la calidad de nuestras reuniones. Durante las últimas semanas noté algo en mí misma: en cada junta revisaba el teléfono varias veces, y al salir no recordaba bien los acuerdos. Pregunté a varios de ustedes y muchos me dijeron que les pasaba lo mismo. Incluso hice una prueba sencilla: durante una semana anoté cuántas veces alguien pedía repetir un punto que ya se había explicado. Fueron muchas más de las que imaginaba."
+      },
+      {
+        "kind": "gap",
+        "gap": "argumento",
+        "instruction": "Agrega un argumento de causa y efecto que explique el problema.",
+        "sample": "Cuando revisamos el teléfono, perdemos el hilo; cuando perdemos el hilo, repetimos temas; y cuando repetimos temas, las reuniones se alargan para todos."
+      },
+      {
+        "kind": "text",
+        "text": "Mi propuesta es simple: dejar los celulares en una caja a la entrada durante las reuniones de equipo, salvo que alguien espere una llamada urgente."
+      },
+      {
+        "kind": "gap",
+        "gap": "argumento",
+        "instruction": "Anticipa una objeción del equipo y respóndela (procatalepsis).",
+        "sample": "Sé que algunos pensarán que podrían perderse algo importante. Por eso proponemos que quien espere algo urgente lo avise al inicio y conserve su teléfono en silencio."
+      },
+      {
+        "kind": "text",
+        "text": "Podemos probarlo durante un mes y luego evaluar juntos si las reuniones son más cortas y más claras."
+      },
+      {
+        "kind": "gap",
+        "gap": "cierre",
+        "instruction": "Cierra pidiendo una decisión concreta al equipo.",
+        "sample": "¿Les parece si empezamos con la reunión del próximo lunes y lo revisamos al final del mes?"
+      }
+    ]
+  },
+  {
+    "id": "d14",
+    "title": "Conferencia: la curiosidad como superpoder",
+    "context": "conferencia",
+    "profiles": [
+      "conferencias",
+      "general"
+    ],
+    "parts": [
+      {
+        "kind": "gap",
+        "gap": "apertura",
+        "instruction": "Escribe una apertura narrativa que empiece en medio de una escena.",
+        "sample": "Tenía seis años y acababa de desarmar el radio de mi abuelo. Las piezas estaban regadas por el suelo cuando él entró a la sala."
+      },
+      {
+        "kind": "text",
+        "text": "Esperaba un regaño. En cambio, se sentó a mi lado y me preguntó qué había descubierto. Esa pregunta cambió mi forma de ver el mundo. Desde entonces aprendí que la curiosidad no es un defecto que hay que controlar, sino una energía que hay que orientar. La curiosidad nos lleva a preguntar por qué las cosas funcionan como funcionan, a imaginar cómo podrían funcionar mejor y a acercarnos a personas que piensan distinto. Por supuesto, la curiosidad incomoda: hace preguntas cuando todos quieren avanzar y cuestiona lo que siempre se ha hecho de cierta manera. Justo por eso es valiosa."
+      },
+      {
+        "kind": "gap",
+        "gap": "analogia",
+        "instruction": "Escribe una analogía que explique la curiosidad con una imagen sencilla.",
+        "sample": "La curiosidad es como una linterna en una casa oscura: no ilumina todo de golpe, pero cada habitación que alumbra te invita a abrir la siguiente puerta."
+      },
+      {
+        "kind": "text",
+        "text": "En el trabajo, en la escuela y en la familia, las personas curiosas aprenden más rápido y se adaptan mejor a los cambios. No porque sepan más, sino porque preguntan más."
+      },
+      {
+        "kind": "gap",
+        "gap": "cierre",
+        "instruction": "Cierra con un cierre circular que regrese a la escena del abuelo.",
+        "sample": "Hoy, cada vez que alguien de mi equipo desarma una idea para entenderla, hago lo que mi abuelo hizo conmigo: me siento a su lado y le pregunto qué descubrió."
+      }
+    ]
+  },
+  {
+    "id": "d15",
+    "title": "Presentación de proyecto escolar: huerto en la escuela",
+    "context": "presentacion",
+    "profiles": [
+      "general",
+      "liderazgo"
+    ],
+    "parts": [
+      {
+        "kind": "gap",
+        "gap": "apertura",
+        "instruction": "Escribe una apertura con un dato sorprendente obtenido por el propio equipo.",
+        "sample": "Al revisar la basura de la cafetería durante una semana, nuestro equipo encontró que casi la mitad eran restos de frutas y verduras."
+      },
+      {
+        "kind": "text",
+        "text": "Ese descubrimiento nos dio una idea: ¿y si esos restos se convirtieran en abono para un huerto escolar? Nuestro proyecto propone usar el terreno vacío detrás de la cancha para sembrar hortalizas sencillas, como lechuga, rábano y cilantro. Cada grupo se encargaría de una parcela, y la composta se haría con los residuos orgánicos de la cafetería. Hicimos un plano del terreno, calculamos cuánta agua necesitaríamos y propusimos un calendario de riego para que ningún grupo cargue con todo el trabajo, incluso durante los periodos de exámenes."
+      },
+      {
+        "kind": "gap",
+        "gap": "argumento",
+        "instruction": "Agrega una enumeración de beneficios del proyecto.",
+        "sample": "El huerto nos permitiría aprender ciencias de forma práctica, reducir la basura de la escuela, comer alimentos frescos y trabajar en equipo con otros grados."
+      },
+      {
+        "kind": "text",
+        "text": "Ya hablamos con el maestro de biología, que aceptó asesorarnos, y con algunos padres de familia que ofrecieron donar herramientas. Lo que necesitamos ahora es el permiso de la dirección y un pequeño presupuesto para semillas y tierra."
+      },
+      {
+        "kind": "gap",
+        "gap": "cierre",
+        "instruction": "Cierra con una proyección de escenarios futuros y una petición clara.",
+        "sample": "Imaginen que dentro de un año la ensalada de la cafetería venga de nuestro propio huerto. Para lograrlo, solo necesitamos su autorización hoy."
+      }
+    ]
+  },
+  {
+    "id": "d16",
+    "title": "Video para redes: mi rutina antes de hablar en público",
+    "context": "redes",
+    "profiles": [
+      "digital",
+      "conferencias"
+    ],
+    "parts": [
+      {
+        "kind": "gap",
+        "gap": "apertura",
+        "instruction": "Escribe una apertura que genere suspenso sobre el tema del video.",
+        "sample": "Hay algo que hago cinco minutos antes de cualquier presentación, y casi nadie lo sabe."
+      },
+      {
+        "kind": "text",
+        "text": "Antes de subir al escenario, me pongo nervioso como cualquier persona. Las manos frías, el corazón rápido, la mente en blanco. Durante años intenté que esos nervios desaparecieran, hasta que entendí que no se trata de eliminarlos, sino de darles una dirección. Mi rutina tiene pasos muy sencillos que cualquiera puede hacer en un pasillo o en el baño. Antes de compartirla, quiero aclarar algo: no nací sin miedo al escenario. Mi primera exposición en la escuela terminó con la voz temblorosa y las hojas arrugadas de tanto apretarlas. Lo que cambió no fue mi personalidad, fue mi preparación. Y esa preparación empieza unos minutos antes de hablar."
+      },
+      {
+        "kind": "gap",
+        "gap": "argumento",
+        "instruction": "Explica la rutina en tres pasos breves (tricolon).",
+        "sample": "Primero, respiro lento contando hasta cuatro. Segundo, repito en voz baja mi primera frase. Tercero, recuerdo para quién hablo y qué quiero que se lleve."
+      },
+      {
+        "kind": "text",
+        "text": "No es magia. Es preparación. Y la diferencia se nota desde la primera palabra. Los nervios no desaparecen, pero dejan de mandar."
+      },
+      {
+        "kind": "gap",
+        "gap": "cierre",
+        "instruction": "Cierra con una frase breve y memorable, seguida de una invitación a compartir el video.",
+        "sample": "Los nervios no son tu enemigo: son tu energía buscando un camino. Guarda este video para tu próxima presentación."
+      }
+    ]
+  },
+  {
+    "id": "d17",
+    "title": "Venta de un curso de finanzas personales",
+    "context": "ventas",
+    "profiles": [
+      "comercial",
+      "digital"
+    ],
+    "parts": [
+      {
+        "kind": "gap",
+        "gap": "apertura",
+        "instruction": "Escribe una apertura con una pregunta retórica que conecte con una preocupación común.",
+        "sample": "¿Alguna vez llegaste a mitad de mes preguntándote en qué se te fue el dinero?"
+      },
+      {
+        "kind": "text",
+        "text": "A mí me pasaba todo el tiempo. Ganaba bien, pero nunca me alcanzaba. No era falta de ingresos; era falta de un sistema. Por eso diseñé este curso: seis sesiones prácticas en las que aprenderás a registrar tus gastos sin complicarte, a crear un presupuesto realista y a empezar un fondo para emergencias, aunque sea con poco. Cada sesión dura una hora y termina con un ejercicio que aplicas esa misma semana con tus propios números. No hay teoría de más: todo lo que aprendes lo usas. Además, tendrás acceso a un grupo de alumnos donde compartimos dudas, avances y pequeños logros, porque ordenar el dinero es más fácil cuando no lo haces solo."
+      },
+      {
+        "kind": "gap",
+        "gap": "argumento",
+        "instruction": "Agrega un testimonio breve de un participante, sin usar nombres de personas reales famosas.",
+        "sample": "Una alumna del grupo anterior me escribió al terminar: «Por primera vez en años llegué a fin de mes con algo ahorrado»."
+      },
+      {
+        "kind": "text",
+        "text": "No necesitas saber de economía ni usar programas complicados. Solo necesitas una libreta, tu teléfono y una hora a la semana."
+      },
+      {
+        "kind": "gap",
+        "gap": "cierre",
+        "instruction": "Cierra con un llamado a la acción con un beneficio claro.",
+        "sample": "Las inscripciones cierran el viernes. Aparta tu lugar hoy y empieza el próximo mes sabiendo exactamente a dónde va cada peso."
+      }
+    ]
+  },
+  {
+    "id": "d18",
+    "title": "Discurso de despedida de un compañero de trabajo",
+    "context": "liderazgo",
+    "profiles": [
+      "liderazgo",
+      "interpersonal"
+    ],
+    "parts": [
+      {
+        "kind": "text",
+        "text": "Buenas tardes a todos. Hoy nos reunimos para despedir a Jorge, quien después de ocho años con nosotros empieza una nueva etapa en otra ciudad. Cuando llegué a esta empresa, Jorge fue la primera persona que me explicó cómo funcionaba todo, desde el sistema de pedidos hasta la cafetera que siempre se descompone. Desde ese día supe que podía contar con él."
+      },
+      {
+        "kind": "gap",
+        "gap": "frase",
+        "instruction": "Escribe una frase que describa a Jorge usando una metáfora.",
+        "sample": "Jorge ha sido la brújula de este equipo: cuando no sabíamos hacia dónde ir, bastaba con preguntarle."
+      },
+      {
+        "kind": "text",
+        "text": "En estos años lo vimos resolver crisis con calma, enseñar a cada persona nueva con paciencia y celebrar los logros de los demás como si fueran propios. Nunca buscó reflectores, pero siempre estuvo cuando lo necesitamos."
+      },
+      {
+        "kind": "gap",
+        "gap": "transicion",
+        "instruction": "Escribe una transición que pase del reconocimiento a los buenos deseos.",
+        "sample": "Por eso, aunque nos duela verlo partir, hoy queremos hablar más de lo que viene que de lo que se va."
+      },
+      {
+        "kind": "text",
+        "text": "Jorge, te vas a una ciudad nueva, a un equipo nuevo y a retos nuevos. Estamos seguros de que vas a dejar la misma huella que dejaste aquí."
+      },
+      {
+        "kind": "gap",
+        "gap": "cierre",
+        "instruction": "Cierra con una despedida emotiva y una invitación al aplauso.",
+        "sample": "Gracias por todo lo que nos enseñaste. Te vamos a extrañar. Démosle a Jorge el aplauso que se merece."
+      }
+    ]
+  },
+  {
+    "id": "d19",
+    "title": "Pregunta final de certamen: ¿qué cambiarías del mundo?",
+    "context": "certamen",
+    "profiles": [
+      "certamen"
+    ],
+    "parts": [
+      {
+        "kind": "gap",
+        "gap": "apertura",
+        "instruction": "Escribe una apertura breve que agradezca y retome la pregunta con seguridad.",
+        "sample": "Gracias por la pregunta. Si pudiera cambiar una sola cosa del mundo, sería la forma en que nos escuchamos."
+      },
+      {
+        "kind": "text",
+        "text": "Vivimos rodeados de mensajes, opiniones y pantallas, y sin embargo muchas personas se sienten solas. Creo que no nos falta información; nos falta atención. En mi comunidad he visto cómo un adulto mayor se ilumina cuando alguien se sienta a escuchar sus historias, y cómo un adolescente cambia de actitud cuando un maestro le pregunta, de verdad, cómo está. Escuchar de verdad significa dejar el teléfono, mirar a los ojos y resistir la tentación de dar un consejo antes de entender. Es un gesto sencillo que no cuesta dinero, que no necesita tecnología y que, sin embargo, puede cambiarle el día, o incluso la vida, a otra persona."
+      },
+      {
+        "kind": "gap",
+        "gap": "frase",
+        "instruction": "Escribe una frase memorable con una antítesis sobre escuchar.",
+        "sample": "Escuchar no es esperar tu turno para hablar; es abrirle un espacio al otro para que exista."
+      },
+      {
+        "kind": "text",
+        "text": "Si aprendiéramos a escuchar mejor en casa, en la escuela y en el trabajo, muchos conflictos se resolverían antes de empezar."
+      },
+      {
+        "kind": "gap",
+        "gap": "cierre",
+        "instruction": "Cierra con una frase final que conecte tu respuesta con tu rol como representante.",
+        "sample": "Y ese es el compromiso que asumo: ser una representante que habla con firmeza, pero que escucha todavía más."
+      }
+    ]
+  },
+  {
+    "id": "d20",
+    "title": "Inauguración de una feria de emprendimiento juvenil",
+    "context": "conferencia",
+    "profiles": [
+      "conferencias",
+      "comercial"
+    ],
+    "parts": [
+      {
+        "kind": "gap",
+        "gap": "apertura",
+        "instruction": "Escribe una apertura con una exclamación retórica que transmita entusiasmo.",
+        "sample": "¡Qué alegría ver este patio lleno de ideas, de mesas, de carteles y de jóvenes con ganas de construir algo propio!"
+      },
+      {
+        "kind": "text",
+        "text": "Hace apenas unos meses, muchos de ustedes solo tenían una idea escrita en una libreta. Hoy tienen un producto, una marca y, sobre todo, la valentía de mostrarlo al público. Aquí hay mermeladas artesanales, aplicaciones para organizar tareas, ropa reciclada y servicios de diseño. Cada puesto es una prueba de que la creatividad no tiene edad. Detrás de cada mesa hay noches de prueba y error, recetas que no salieron a la primera, prototipos que se rompieron y presupuestos hechos en una hoja de cuaderno. Hay familias que prestaron su cocina, maestros que revisaron planes de negocio y amigos que fueron los primeros clientes. Todo eso también se exhibe hoy."
+      },
+      {
+        "kind": "gap",
+        "gap": "transicion",
+        "instruction": "Escribe una transición que lleve de los emprendedores al público visitante.",
+        "sample": "Y a ustedes, visitantes, quiero pedirles algo muy especial."
+      },
+      {
+        "kind": "text",
+        "text": "Acérquense a cada puesto. Pregunten, prueben, opinen. Para estos jóvenes, un comentario honesto vale tanto como una venta."
+      },
+      {
+        "kind": "gap",
+        "gap": "argumento",
+        "instruction": "Escribe una frase que explique por qué apoyar a emprendedores jóvenes beneficia a la comunidad.",
+        "sample": "Cuando apoyamos a un joven que emprende, no solo compramos un producto: sembramos confianza, empleo y orgullo en nuestra propia comunidad."
+      },
+      {
+        "kind": "text",
+        "text": "Que esta feria sea el primer escaparate de muchos."
+      },
+      {
+        "kind": "gap",
+        "gap": "cierre",
+        "instruction": "Cierra declarando inaugurada la feria con una frase memorable.",
+        "sample": "Con mucho gusto, y con más esperanza, declaro inaugurada esta feria. ¡A emprender!"
+      }
+    ]
+  },
+  {
+    "id": "d21",
+    "title": "Reunión con un cliente molesto",
+    "context": "ventas",
+    "profiles": [
+      "comercial",
+      "interpersonal"
+    ],
+    "parts": [
+      {
+        "kind": "text",
+        "text": "Gracias por darnos la oportunidad de hablar en persona. Antes que nada, quiero reconocer que el retraso en la entrega de su pedido no fue aceptable. Usted confió en nosotros para una fecha importante y no cumplimos. Entiendo su molestia y, en su lugar, yo también estaría molesto. Una entrega tarde no es solo un paquete que llega después: es un compromiso suyo con sus propios clientes que quedó en riesgo por nuestra culpa."
+      },
+      {
+        "kind": "gap",
+        "gap": "transicion",
+        "instruction": "Escribe una transición que pase de la disculpa a la explicación, sin justificarse.",
+        "sample": "No quiero usar esta reunión para dar excusas, sino para explicarle qué pasó y, sobre todo, qué vamos a hacer."
+      },
+      {
+        "kind": "text",
+        "text": "El retraso se debió a un error en nuestro sistema de programación de entregas que no detectamos a tiempo. Ya lo corregimos y asignamos a una persona que revisa diariamente los pedidos con fecha comprometida."
+      },
+      {
+        "kind": "gap",
+        "gap": "argumento",
+        "instruction": "Agrega una propuesta concreta de compensación al cliente.",
+        "sample": "Como compensación, le ofrecemos el envío sin costo en sus próximos tres pedidos y un contacto directo conmigo para cualquier urgencia."
+      },
+      {
+        "kind": "text",
+        "text": "Valoramos mucho la relación que hemos construido con su empresa y queremos recuperar su confianza con hechos, no con palabras."
+      },
+      {
+        "kind": "gap",
+        "gap": "cierre",
+        "instruction": "Cierra con una pregunta que invite al cliente a continuar la relación.",
+        "sample": "¿Le parece si agendamos su siguiente pedido juntos, para que usted mismo vea el nuevo proceso funcionando?"
+      }
+    ]
+  },
+  {
+    "id": "d22",
+    "title": "Presentación escolar: por qué dormir bien importa",
+    "context": "presentacion",
+    "profiles": [
+      "general"
+    ],
+    "parts": [
+      {
+        "kind": "gap",
+        "gap": "apertura",
+        "instruction": "Escribe una apertura con una hipófora (pregunta que tú mismo respondes).",
+        "sample": "¿Qué tienen en común un mal examen, un mal humor y un mal partido de futbol? Muchas veces, una mala noche de sueño."
+      },
+      {
+        "kind": "text",
+        "text": "Dormir no es perder el tiempo. Mientras dormimos, el cuerpo repara los músculos, el cerebro organiza lo que aprendimos durante el día y recuperamos energía. Cuando dormimos poco, nos cuesta concentrarnos, nos enojamos con más facilidad y hasta se nos antoja comer más dulces. En mi grupo hicimos una pequeña encuesta y descubrimos que muchos compañeros se duermen después de medianoche por estar en el celular. También notamos que esos mismos compañeros eran los que más bostezaban en la primera clase y los que decían sentirse cansados toda la mañana. No es casualidad: la luz de la pantalla y los videos interminables nos mantienen despiertos justo cuando el cuerpo pide descanso."
+      },
+      {
+        "kind": "gap",
+        "gap": "argumento",
+        "instruction": "Agrega tres hábitos sencillos para dormir mejor, en forma de enumeración.",
+        "sample": "Para dormir mejor podemos dejar el celular fuera de la cama, acostarnos a la misma hora cada noche y evitar el refresco y el café por la tarde."
+      },
+      {
+        "kind": "text",
+        "text": "No se trata de dormir todo el día, sino de darle al cuerpo el descanso que necesita para rendir."
+      },
+      {
+        "kind": "gap",
+        "gap": "cierre",
+        "instruction": "Cierra con una frase memorable usando un juego de palabras o una antítesis.",
+        "sample": "Esta noche, en lugar de ver un video más, regálate una hora más de sueño: tu mañana te lo va a agradecer."
+      }
+    ]
+  },
+  {
+    "id": "d23",
+    "title": "Charla motivacional para un equipo deportivo",
+    "context": "liderazgo",
+    "profiles": [
+      "liderazgo",
+      "general"
+    ],
+    "parts": [
+      {
+        "kind": "gap",
+        "gap": "apertura",
+        "instruction": "Escribe una apertura con epizeuxis o repetición enfática para encender al equipo.",
+        "sample": "¡Escuchen, escuchen! Hoy no es un partido más."
+      },
+      {
+        "kind": "text",
+        "text": "Llevamos meses entrenando bajo el sol, con lluvia y hasta en días en que nadie quería levantarse temprano. Perdimos partidos que nos dolieron y ganamos otros que celebramos hasta quedarnos sin voz. Pero todo eso nos trajo hasta aquí: a la final. Sé que enfrente tenemos a un equipo fuerte. No voy a mentirles. Pero también sé lo que hay en este vestidor: disciplina, compañerismo y un corazón que no se rinde. Recuerden el partido de octubre, cuando íbamos perdiendo por dos goles al medio tiempo. Nadie bajó los brazos. Nos miramos, ajustamos la marca y regresamos a la cancha con otra actitud. Ese es el equipo que quiero ver hoy."
+      },
+      {
+        "kind": "gap",
+        "gap": "frase",
+        "instruction": "Escribe una frase con anáfora que refuerce la identidad del equipo.",
+        "sample": "Somos el equipo que entrena cuando nadie mira, somos el equipo que se levanta cuando cae, somos el equipo que juega por el de al lado."
+      },
+      {
+        "kind": "text",
+        "text": "Hoy no les pido que sean perfectos. Les pido que se cuiden entre ustedes, que no dejen de correr y que disfruten cada minuto."
+      },
+      {
+        "kind": "gap",
+        "gap": "cierre",
+        "instruction": "Cierra con un llamado a la acción breve y enérgico.",
+        "sample": "Así que salgan, jueguen con el alma y, pase lo que pase, salgan de esa cancha con la cabeza en alto. ¡Vamos!"
+      }
+    ]
+  },
+  {
+    "id": "d24",
+    "title": "Presentación de resultados ante dirección",
+    "context": "negocios",
+    "profiles": [
+      "empresarial",
+      "liderazgo"
+    ],
+    "parts": [
+      {
+        "kind": "text",
+        "text": "Buenos días. En los próximos minutos les presentaré los resultados del área de atención a clientes durante el semestre y la propuesta para el siguiente periodo. Empiezo por lo más importante: cumplimos la meta de tiempo de respuesta, pero no la de satisfacción. No vengo a maquillar los números; vengo a explicar qué aprendimos de ellos y qué haremos distinto."
+      },
+      {
+        "kind": "gap",
+        "gap": "transicion",
+        "instruction": "Escribe una transición que lleve de los resultados al análisis de las causas.",
+        "sample": "Para entender por qué ocurrió esta diferencia, vale la pena mirar con detalle qué cambió en nuestra forma de atender."
+      },
+      {
+        "kind": "text",
+        "text": "Al reducir los tiempos, el equipo empezó a responder más rápido, pero con mensajes más genéricos. Los clientes recibían respuesta pronto, pero no siempre la solución que esperaban. Lo detectamos al revisar los comentarios de las encuestas de nuestros propios clientes."
+      },
+      {
+        "kind": "gap",
+        "gap": "analogia",
+        "instruction": "Escribe una analogía que ilustre la diferencia entre rapidez y calidad en la atención.",
+        "sample": "Es como un restaurante que sirve en cinco minutos, pero con el platillo equivocado: llegó rápido, pero nadie quedó satisfecho."
+      },
+      {
+        "kind": "text",
+        "text": "Por eso proponemos dos cambios: capacitar al equipo en respuestas personalizadas y medir, además del tiempo, si el problema quedó resuelto en el primer contacto."
+      },
+      {
+        "kind": "gap",
+        "gap": "cierre",
+        "instruction": "Cierra con una solicitud concreta a la dirección.",
+        "sample": "Para ponerlo en marcha necesitamos aprobar dos sesiones de capacitación este mes. Con su visto bueno, empezamos la próxima semana."
+      }
+    ]
+  },
+  {
+    "id": "d25",
+    "title": "Video para redes: reseña honesta de un libro",
+    "context": "redes",
+    "profiles": [
+      "digital",
+      "medios"
+    ],
+    "parts": [
+      {
+        "kind": "gap",
+        "gap": "apertura",
+        "instruction": "Escribe una apertura que genere curiosidad usando una paradoja.",
+        "sample": "Este libro me aburrió durante cincuenta páginas y luego no pude soltarlo."
+      },
+      {
+        "kind": "text",
+        "text": "Hoy te quiero hablar de una novela que encontré por casualidad en una librería de viejo. Cuenta la historia de una mujer que, después de perder su trabajo, decide recorrer en bicicleta los pueblos de su región para entregar cartas que nunca llegaron a su destino. Al principio la historia avanza lento y hay demasiadas descripciones. Pero cuando empiezan a aparecer las personas que reciben esas cartas, el libro se transforma. Cada carta abre una pequeña historia dentro de la historia: un hermano que pide perdón, una vecina que agradece un favor de hace décadas, un niño que escribe a su abuela. La protagonista, que empezó el viaje para escapar de su propia tristeza, termina encontrando un nuevo propósito."
+      },
+      {
+        "kind": "gap",
+        "gap": "argumento",
+        "instruction": "Agrega una opinión equilibrada con una concesión (lo que no te gustó y por qué igual lo recomiendas).",
+        "sample": "Es cierto que el inicio pide paciencia y que algunos personajes se quedan a medias; aun así, lo recomiendo porque pocas historias hablan tan bien de las segundas oportunidades."
+      },
+      {
+        "kind": "text",
+        "text": "Si te gustan las historias tranquilas, con personajes entrañables y un final que te deja pensando, este libro es para ti."
+      },
+      {
+        "kind": "gap",
+        "gap": "cierre",
+        "instruction": "Cierra con una invitación a interactuar con el video.",
+        "sample": "¿Tú también tienes un libro que empezó lento y terminó encantándote? Déjamelo en los comentarios y armamos juntos una lista."
+      }
+    ]
+  },
+  {
+    "id": "d26",
+    "title": "Discurso en la inauguración de una biblioteca comunitaria",
+    "context": "cotidiano",
+    "profiles": [
+      "general",
+      "liderazgo"
+    ],
+    "parts": [
+      {
+        "kind": "gap",
+        "gap": "apertura",
+        "instruction": "Escribe una apertura con prosopopeya, dando voz o vida a los libros.",
+        "sample": "Estos libros llevaban años esperando en cajas, guardando historias en silencio. Hoy, por fin, despiertan."
+      },
+      {
+        "kind": "text",
+        "text": "Esta biblioteca es el resultado del esfuerzo de muchas personas. Vecinos que donaron libros, jóvenes que pintaron las paredes, una carpintera que hizo los estantes sin cobrar y niñas y niños que ayudaron a clasificar cada ejemplar. Durante seis meses, este salón que antes estaba vacío se llenó de manos, de ideas y de compromiso. Hubo tardes en que parecía que no terminaríamos a tiempo: faltaban estantes, sobraban cajas y la pintura no alcanzaba. Pero cada vez que algo faltaba, alguien llegaba con una solución, con una herramienta o con agua fresca para quienes estaban trabajando. Así, poco a poco, este sueño colectivo tomó forma."
+      },
+      {
+        "kind": "gap",
+        "gap": "argumento",
+        "instruction": "Agrega una frase que explique por qué una biblioteca transforma una comunidad.",
+        "sample": "Una biblioteca no solo presta libros: ofrece un lugar seguro para estudiar, para encontrarse y para descubrir que el mundo es más grande que nuestra calle."
+      },
+      {
+        "kind": "text",
+        "text": "A partir de hoy, este espacio estará abierto todas las tardes. Habrá lectura en voz alta para los pequeños, círculos de conversación para adultos y ayuda con tareas para quien la necesite."
+      },
+      {
+        "kind": "gap",
+        "gap": "cierre",
+        "instruction": "Cierra con un llamado a la acción para la comunidad.",
+        "sample": "Les pido una sola cosa: vuelvan. Traigan a sus hijos, a sus vecinos, a sus abuelos. Una biblioteca vive mientras alguien la visita."
+      }
+    ]
+  },
+  {
+    "id": "d27",
+    "title": "Debate: las redes sociales sí ayudan a los negocios pequeños",
+    "context": "debate",
+    "profiles": [
+      "digital",
+      "comercial"
+    ],
+    "parts": [
+      {
+        "kind": "gap",
+        "gap": "apertura",
+        "instruction": "Escribe una apertura con una afirmación provocadora que fije tu postura.",
+        "sample": "Hoy, un negocio pequeño sin presencia en redes es como una tienda con la cortina abajo."
+      },
+      {
+        "kind": "text",
+        "text": "Nuestros oponentes sostienen que las redes consumen tiempo y no generan ventas reales. Entendemos la preocupación. Publicar sin estrategia es, efectivamente, una pérdida de tiempo. Pero el problema no son las redes, sino cómo se usan. Un negocio pequeño puede mostrar sus productos, responder dudas, recibir pedidos y construir comunidad sin pagar un anuncio en televisión. Además, las redes permiten algo que antes estaba reservado para las grandes empresas: escuchar al cliente en tiempo real. Un comentario, una pregunta o incluso una queja pública se convierten en información valiosa para mejorar el producto. Y abrir un perfil no cuesta nada; lo que exige es constancia, creatividad y conocer bien a tu público."
+      },
+      {
+        "kind": "gap",
+        "gap": "argumento",
+        "instruction": "Agrega un argumento inductivo basado en ejemplos cercanos al orador.",
+        "sample": "En mi colonia, la panadería, la estética y el taller de bicicletas empezaron a recibir pedidos por mensajes después de abrir sus perfiles. Tres negocios distintos, una misma conclusión: estar presentes les abrió puertas."
+      },
+      {
+        "kind": "text",
+        "text": "No decimos que las redes sustituyan el buen servicio. Decimos que lo hacen visible."
+      },
+      {
+        "kind": "gap",
+        "gap": "cierre",
+        "instruction": "Cierra con una antítesis o quiasmo que resuma la postura.",
+        "sample": "Un buen negocio sin redes se queda escondido; un buen negocio con redes se vuelve visible. Y lo que se ve, se puede elegir."
+      }
+    ]
+  },
+  {
+    "id": "d28",
+    "title": "Presentación personal en un curso de liderazgo",
+    "context": "presentacion",
+    "profiles": [
+      "liderazgo",
+      "interpersonal"
+    ],
+    "parts": [
+      {
+        "kind": "gap",
+        "gap": "apertura",
+        "instruction": "Escribe una apertura original para presentarte, evitando el clásico «Hola, mi nombre es».",
+        "sample": "Si me tuvieran que describir con un objeto, sería una agenda llena de notas al margen."
+      },
+      {
+        "kind": "text",
+        "text": "Me llamo Andrea, coordino un equipo de seis personas en el área de compras y llevo dos años en este puesto. Llegué al liderazgo casi por accidente: mi jefa se cambió de ciudad y me pidieron cubrir su lugar mientras encontraban a alguien. Ese «mientras» ya lleva dos años. Al principio intenté hacerlo todo yo misma, revisar cada detalle y resolver cada problema. Terminé agotada y mi equipo, frustrado. Con el tiempo entendí que mi trabajo no era tener todas las respuestas, sino ayudar a que el equipo las encontrara. He mejorado, pero todavía me cuesta soltar ciertas tareas y dar retroalimentación difícil sin darle demasiadas vueltas."
+      },
+      {
+        "kind": "gap",
+        "gap": "transicion",
+        "instruction": "Escribe una transición que conecte la experiencia con lo que esperas del curso.",
+        "sample": "Por eso estoy aquí."
+      },
+      {
+        "kind": "text",
+        "text": "Quiero aprender a delegar sin perder el control, a dar retroalimentación sin herir y a tomar decisiones difíciles con más seguridad."
+      },
+      {
+        "kind": "gap",
+        "gap": "cierre",
+        "instruction": "Cierra con una frase memorable sobre tu propósito de aprendizaje.",
+        "sample": "Llegué al liderazgo por accidente, pero quiero quedarme en él por decisión."
+      }
+    ]
+  },
+  {
+    "id": "d29",
+    "title": "Brindis de fin de año con el equipo",
+    "context": "liderazgo",
+    "profiles": [
+      "liderazgo",
+      "empresarial"
+    ],
+    "parts": [
+      {
+        "kind": "gap",
+        "gap": "apertura",
+        "instruction": "Escribe una apertura breve con una pregunta retórica que invite a recordar el año.",
+        "sample": "¿Se acuerdan de cómo estábamos en enero?"
+      },
+      {
+        "kind": "text",
+        "text": "Teníamos un proyecto atrasado, dos vacantes sin cubrir y una lista de pendientes que parecía no tener fin. Hoy, doce meses después, entregamos ese proyecto, dimos la bienvenida a dos compañeras extraordinarias y aprendimos a trabajar de una forma más ordenada. No todo salió perfecto. Hubo semanas pesadas, cambios de última hora y alguna que otra discusión. Pero cada vez que algo se complicaba, alguien de este equipo levantaba la mano para ayudar. Recuerdo especialmente la semana de la auditoría, cuando medio equipo se quedó tarde sin que nadie se lo pidiera, y la mañana en que llegamos con tamales para celebrar la entrega del proyecto."
+      },
+      {
+        "kind": "gap",
+        "gap": "frase",
+        "instruction": "Escribe una frase de reconocimiento al equipo usando una gradación.",
+        "sample": "Empezamos como compañeros, nos volvimos un equipo y terminamos el año como algo muy parecido a una familia."
+      },
+      {
+        "kind": "text",
+        "text": "Gracias por su esfuerzo, su paciencia y su buen humor. Gracias también a sus familias, que nos prestaron su tiempo en las noches largas."
+      },
+      {
+        "kind": "gap",
+        "gap": "cierre",
+        "instruction": "Cierra con un brindis que proyecte el año siguiente.",
+        "sample": "Levantemos las copas: por lo que logramos juntos este año y por todo lo que todavía nos falta construir. ¡Salud!"
+      }
+    ]
+  },
+  {
+    "id": "d30",
+    "title": "Conferencia: comunicar en tiempos de cambio",
+    "context": "conferencia",
+    "profiles": [
+      "conferencias",
+      "liderazgo"
+    ],
+    "parts": [
+      {
+        "kind": "gap",
+        "gap": "apertura",
+        "instruction": "Escribe una apertura con una metáfora sobre el cambio en las organizaciones.",
+        "sample": "El cambio en una organización es como un río crecido: no lo puedes detener, pero sí puedes aprender a navegarlo."
+      },
+      {
+        "kind": "text",
+        "text": "Cuando una empresa cambia de sistema, de estructura o de dirección, lo primero que aparece no es la resistencia, sino la incertidumbre. Las personas se preguntan qué pasará con su puesto, con su equipo y con su rutina. Si los líderes guardan silencio, los rumores ocupan ese espacio. Por eso, en tiempos de cambio, comunicar no es opcional: es parte central del trabajo de liderar. Lo he visto de cerca en mi propia trayectoria: el mismo cambio, comunicado de dos maneras distintas, produjo resultados opuestos. En un equipo, la directora explicó desde el principio el porqué, el cómo y el cuándo; en otro, la noticia llegó en un correo breve un viernes por la tarde. Ya imaginarán cuál de los dos se adaptó mejor."
+      },
+      {
+        "kind": "gap",
+        "gap": "argumento",
+        "instruction": "Agrega tres principios para comunicar el cambio, en forma de tricolon.",
+        "sample": "Comunica pronto, aunque no tengas todas las respuestas; comunica claro, sin rodeos ni tecnicismos; y comunica seguido, porque una sola junta nunca es suficiente."
+      },
+      {
+        "kind": "text",
+        "text": "Las personas pueden aceptar una mala noticia; lo que difícilmente perdonan es enterarse por otros."
+      },
+      {
+        "kind": "gap",
+        "gap": "cierre",
+        "instruction": "Cierra con una frase memorable sobre la confianza.",
+        "sample": "En tiempos de cambio, la información es útil, pero la confianza es indispensable. Y la confianza se construye conversación por conversación."
+      }
+    ]
+  },
+  {
+    "id": "d31",
+    "title": "Certamen de oratoria: la palabra que construye",
+    "context": "certamen",
+    "profiles": [
+      "certamen",
+      "conferencias"
+    ],
+    "parts": [
+      {
+        "kind": "gap",
+        "gap": "apertura",
+        "instruction": "Escribe una apertura con una paradoja sobre el poder de las palabras.",
+        "sample": "Las palabras no pesan nada y, sin embargo, pueden levantar a una persona o dejarla en el suelo."
+      },
+      {
+        "kind": "text",
+        "text": "Todos tenemos una frase que nos acompaña desde la infancia. A veces es un «tú puedes» que alguien nos dijo antes de un examen; otras veces es un comentario que nos hizo dudar durante años. Yo recuerdo a una maestra de cuarto grado que, al leer mi primera redacción, escribió en el margen: «Tienes algo que decir». Tres palabras. Ninguna calificación, ningún premio. Solo tres palabras que me hicieron creer que mi voz valía la pena. Hoy estoy aquí, frente a ustedes, porque alguien decidió usar su palabra para construir."
+      },
+      {
+        "kind": "gap",
+        "gap": "transicion",
+        "instruction": "Escribe una transición que lleve de la historia personal a la responsabilidad de todos.",
+        "sample": "Y si unas cuantas palabras pudieron hacer eso por mí, ¿qué podrían hacer las nuestras por quienes nos rodean?"
+      },
+      {
+        "kind": "text",
+        "text": "Cada día hablamos con compañeros, familiares, clientes y desconocidos. Cada conversación es una oportunidad para construir o para derribar, y casi nunca nos damos cuenta de cuál de las dos estamos eligiendo."
+      },
+      {
+        "kind": "gap",
+        "gap": "argumento",
+        "instruction": "Agrega un argumento por analogía que compare las palabras con una herramienta.",
+        "sample": "Las palabras son como un martillo: con él puedes levantar una casa o romper una ventana. La herramienta es la misma; lo que cambia es la intención de quien la usa."
+      },
+      {
+        "kind": "gap",
+        "gap": "cierre",
+        "instruction": "Cierra con un llamado a la acción que retome la imagen de las tres palabras.",
+        "sample": "Hoy les propongo un reto: antes de que termine la semana, escríbanle a alguien tres palabras que lo hagan creer en sí mismo. Puede que, sin saberlo, estén cambiando una vida."
+      }
+    ]
+  },
+  {
+    "id": "d32",
+    "title": "Entrevista con medios: vocería de una campaña de reciclaje",
+    "context": "entrevista",
+    "profiles": [
+      "medios",
+      "liderazgo"
+    ],
+    "parts": [
+      {
+        "kind": "text",
+        "text": "Gracias por la invitación. Esta campaña nació de algo muy sencillo: un grupo de vecinos nos dimos cuenta de que muchas personas querían separar su basura, pero no sabían cómo ni a dónde llevarla. Así que decidimos organizarnos. Durante los últimos cuatro meses instalamos puntos de acopio en dos mercados y en la explanada de la colonia, y cada sábado hay voluntarios explicando qué se puede reciclar y qué no."
+      },
+      {
+        "kind": "gap",
+        "gap": "frase",
+        "instruction": "Escribe una frase clave breve y fácil de citar que resuma el mensaje de la campaña.",
+        "sample": "Reciclar no empieza en el contenedor: empieza en la cocina de tu casa."
+      },
+      {
+        "kind": "text",
+        "text": "Lo que más nos ha sorprendido es la respuesta de las niñas y los niños. Ellos aprenden rápido y luego les enseñan a sus papás. Hemos visto familias completas llegar con sus bolsas bien separadas, orgullosas de participar."
+      },
+      {
+        "kind": "gap",
+        "gap": "argumento",
+        "instruction": "Responde con una concesión a la crítica de que el reciclaje en casa no basta.",
+        "sample": "Es cierto que el reciclaje doméstico no resuelve por sí solo el problema de la basura; también se necesitan decisiones de las empresas y de las autoridades. Pero cada bolsa bien separada demuestra que la comunidad está lista para dar el siguiente paso."
+      },
+      {
+        "kind": "text",
+        "text": "Nuestra meta para el próximo año es llegar a más colonias y capacitar a nuevos grupos de voluntarios."
+      },
+      {
+        "kind": "gap",
+        "gap": "cierre",
+        "instruction": "Cierra con una invitación concreta para la audiencia del medio.",
+        "sample": "A quien nos esté escuchando: este sábado los esperamos de nueve a una en la explanada. Traigan sus envases limpios, sus dudas y a su familia."
+      }
+    ]
+  }
+]

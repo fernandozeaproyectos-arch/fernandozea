@@ -1,0 +1,159 @@
+{
+  "id": "oximoron",
+  "level": "intermedio",
+  "pronunciation": null,
+  "alsoIn": ["atencion"],
+  "simple": "Es juntar en una sola expresión dos palabras de significado opuesto, como «calma urgente» o «soledad acompañada», para crear una idea nueva que sorprende.",
+  "technical": "Figura de pensamiento que une, dentro de un mismo sintagma (habitualmente sustantivo y adjetivo, o verbo y adverbio), dos términos de significado contrario o incompatible. La contradicción aparente se resuelve en un sentido nuevo y más preciso.",
+  "purpose": "Capta la atención, condensa una idea compleja en dos palabras y describe experiencias que tienen dos caras al mismo tiempo.",
+  "when": "Úsalo para nombrar una emoción mezclada, un concepto central o el título de una idea. Evítalo si la combinación no se entiende o si ya es un cliché gastado; también si el contexto pide una explicación literal y precisa.",
+  "how": [
+    "Identifica la experiencia o idea que quieres describir y que tiene dos caras.",
+    "Nombra cada cara con una palabra: una como sustantivo y otra como adjetivo (o verbo y adverbio).",
+    "Comprueba que los dos términos sean realmente opuestos y que, juntos, tengan sentido.",
+    "Explica la expresión en la frase siguiente si el público podría no captarla."
+  ],
+  "formula": "Sustantivo + adjetivo opuesto",
+  "formulaNote": "Es una forma de construirlo, no la única. También puede ser verbo + adverbio («avanzar retrocediendo») o dos adjetivos opuestos aplicados a lo mismo («dulcemente firme»).",
+  "ordinary": {
+    "before": "En la crisis necesitábamos actuar rápido, pero sin perder la tranquilidad.",
+    "after": "En la crisis necesitábamos una calma urgente: actuar ya, sin perder la cabeza."
+  },
+  "examples": [
+    { "context": "certamen", "text": "Mi abuela me educó con una dulce firmeza: nunca alzaba la voz y nunca cedía en lo importante.", "note": "«Dulce» y «firmeza» se oponen y juntos describen un estilo de crianza." },
+    { "context": "liderazgo", "text": "Este cierre de mes nos pide una calma urgente: decidir hoy, sin atropellarnos.", "note": "Condensa en dos palabras el tono que el líder espera del equipo." },
+    { "context": "conferencia", "text": "Muchos vivimos una soledad acompañada: rodeados de gente y sin nadie que nos escuche de verdad.", "note": "La contradicción aparente nombra una experiencia común." },
+    { "context": "cotidiano", "text": "La cena de Año Nuevo fue un caos ordenado: todos gritaban, pero cada quien sabía qué plato llevar.", "note": "Describe con humor una situación familiar." },
+    { "context": "entrevista", "text": "Me describiría con una humildad ambiciosa: sé lo que me falta y voy por ello.", "note": "Une dos cualidades que parecen chocar y muestra madurez." },
+    { "context": "redes", "text": "Hoy te cuento mi fracaso más exitoso: el negocio cerró, pero aprendí a vender.", "note": "Funciona como gancho para invitar a leer la historia." },
+    { "context": "debate", "text": "Lo que propone mi compañero es un ahorro carísimo: lo que no pagamos hoy lo pagaremos con intereses.", "note": "Critica la idea, no a la persona, y la resume en dos palabras." }
+  ],
+  "incorrect": [
+    { "text": "Es un silencio silencioso.", "why": "Los términos no se oponen, se repiten. Es una redundancia, no un oxímoron." },
+    { "text": "Ganar no siempre es triunfar, y perder no siempre es fracasar.", "why": "Las ideas opuestas están en frases distintas que se contraponen. Es antítesis, no un oxímoron dentro de una sola expresión." },
+    { "text": "Viví una tristeza verde oscura.", "why": "«Verde oscura» no es lo contrario de «tristeza»; la combinación es extraña pero no opone significados, y el público no entiende qué se quiere decir." }
+  ],
+  "mistakes": [
+    "Unir palabras que no son opuestas y creer que basta con que suenen raras juntas.",
+    "Usar oxímoros muy gastados sin aportar nada propio.",
+    "Encadenar varios oxímoros seguidos; el mensaje se vuelve confuso.",
+    "No explicar la expresión cuando el público podría no entenderla."
+  ],
+  "differences": [
+    { "vs": "paradoja", "text": "El oxímoron une dos palabras opuestas dentro de una sola expresión («calma urgente»); la paradoja es un enunciado o idea completa que parece contradictoria pero esconde una verdad («cuanto más compartes lo que sabes, más aprendes»)." },
+    { "vs": "antitesis", "text": "La antítesis enfrenta dos ideas opuestas en partes distintas de la frase; el oxímoron las funde en una sola expresión, sin separarlas." },
+    { "vs": "ironia", "text": "En la ironía se dice una cosa para dar a entender la contraria; en el oxímoron ambos términos se dicen en serio y su unión crea un sentido nuevo." }
+  ],
+  "naturalness": [
+    "Crea tus propios oxímoros a partir de experiencias reales; suenan más auténticos que los conocidos.",
+    "Haz una pausa breve después de decirlo y explícalo con una frase sencilla.",
+    "Úsalo como título o idea central y retómalo al final de tu intervención.",
+    "Uno por intervención es suficiente para que destaque."
+  ],
+  "identify": [
+    {
+      "type": "single",
+      "prompt": "¿Cuál de estas frases contiene un oxímoron?",
+      "options": [
+        "Fue un silencio que lo dijo todo.",
+        "Aprendí más de mis errores que de mis aciertos.",
+        "Lo que vivimos fue una alegre despedida.",
+        "Rápido, fácil y seguro."
+      ],
+      "answers": [2],
+      "explanation": "«Alegre» y «despedida» chocan en una misma expresión: la despedida suele ser triste, y aquí se presenta con alegría.",
+      "optionNotes": [
+        "Es una paradoja o prosopopeya: el silencio «dice», pero no hay dos palabras opuestas unidas en un sintagma.",
+        "Es una antítesis entre errores y aciertos.",
+        "Correcta: dos términos opuestos en una sola expresión.",
+        "Es un asíndeton con tres cualidades."
+      ]
+    },
+    {
+      "type": "multi",
+      "prompt": "Selecciona todas las expresiones que son oxímoros.",
+      "options": [
+        "Un ruido silencioso.",
+        "Una noche oscura.",
+        "Una prisa paciente.",
+        "Un trabajo bien hecho."
+      ],
+      "answers": [0, 2],
+      "explanation": "«Ruido» y «silencioso», «prisa» y «paciente» se oponen dentro de la misma expresión.",
+      "optionNotes": [
+        "Correcta: términos opuestos unidos.",
+        "No hay oposición: la noche suele ser oscura (es un epíteto).",
+        "Correcta: prisa y paciencia son contrarias.",
+        "Expresión común sin oposición."
+      ]
+    },
+    {
+      "type": "single",
+      "prompt": "¿Qué frase es una paradoja y NO un oxímoron?",
+      "options": [
+        "Fue una derrota victoriosa.",
+        "Sentí una tristeza luminosa al cerrar esa etapa.",
+        "Cuanto más rápido quise terminar, más tarde acabé.",
+        "Es un orden caótico."
+      ],
+      "answers": [2],
+      "explanation": "La contradicción aparente está en la idea completa (rapidez que produce retraso), no en dos palabras unidas en una expresión.",
+      "optionNotes": [
+        "Es un oxímoron: derrota y victoriosa en un mismo sintagma.",
+        "Es un oxímoron: tristeza y luminosa.",
+        "Correcta: es una paradoja, una idea que parece contradictoria pero tiene sentido.",
+        "Es un oxímoron: orden y caótico."
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "type": "transform",
+      "instruction": "Transforma la frase usando un oxímoron.",
+      "original": "Cuando mi hija se fue a estudiar a otra ciudad, me sentí triste y orgulloso al mismo tiempo.",
+      "hints": ["Une las dos emociones en una sola expresión: sustantivo + adjetivo.", "Prueba con «tristeza orgullosa», «orgullo triste» o una imagen similar."],
+      "solutions": [
+        "Cuando mi hija se fue a estudiar lejos, sentí una tristeza orgullosa.",
+        "Despedir a mi hija fue un dolor feliz: la extrañaba y, a la vez, la veía volar."
+      ]
+    },
+    {
+      "type": "transform",
+      "instruction": "Convierte esta descripción de un estilo de liderazgo en una frase con oxímoron.",
+      "original": "Nuestra jefa es exigente, pero siempre amable.",
+      "hints": ["Busca un sustantivo para una cualidad y un adjetivo para la opuesta.", "Después del oxímoron, añade una frase que lo explique."],
+      "solutions": [
+        "Nuestra jefa tiene una exigencia amable: pide mucho y nunca humilla.",
+        "Su estilo es una ternura implacable: te escucha con paciencia y no te deja conformarte."
+      ]
+    },
+    {
+      "type": "construct",
+      "instruction": "Crea un oxímoron original que sirva de título para una charla sobre aprender de los errores.",
+      "original": null,
+      "hints": ["Piensa en lo que se pierde y lo que se gana al equivocarse.", "Une dos términos opuestos y comprueba que juntos tengan sentido."],
+      "solutions": [
+        "Fracasos fértiles: lo que crece después de equivocarse.",
+        "El tropiezo que impulsa.",
+        "Pérdidas que suman."
+      ]
+    }
+  ],
+  "oral": [
+    { "prompt": "Describe en 30 segundos una emoción mezclada que hayas vivido y nómbrala con un oxímoron.", "context": "cotidiano", "prepSeconds": 15, "speakSeconds": 30, "minUses": 1 },
+    { "prompt": "Preséntate en 60 segundos como si fuera una entrevista de trabajo y define tu estilo con un oxímoron que luego expliques con un ejemplo propio.", "context": "entrevista", "prepSeconds": 20, "speakSeconds": 60, "minUses": 1 },
+    { "prompt": "Abre y cierra una charla de 90 segundos sobre el cambio con dos oxímoros distintos, y explica el sentido de cada uno sin que suenen rebuscados.", "context": "conferencia", "prepSeconds": 30, "speakSeconds": 90, "minUses": 2 }
+  ],
+  "professional": {
+    "context": "certamen",
+    "prompt": "El jurado te pregunta: «¿Cómo describirías tu preparación para este certamen?». Construye una respuesta de 45 segundos que incluya un oxímoron y lo explique con una experiencia propia."
+  },
+  "combinesWith": ["paradoja", "antitesis", "anecdota-personal", "cierre-circular"],
+  "selfCheck": [
+    "Puedo explicar con mis palabras qué es un oxímoron.",
+    "Distingo con claridad el oxímoron de la paradoja y de la antítesis.",
+    "Creo oxímoros propios con términos realmente opuestos.",
+    "Explico el sentido del oxímoron cuando el público lo necesita.",
+    "Uso el oxímoron para nombrar experiencias complejas de forma memorable."
+  ]
+}

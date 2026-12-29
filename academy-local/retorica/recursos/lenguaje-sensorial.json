@@ -1,0 +1,224 @@
+{
+  "id": "lenguaje-sensorial",
+  "level": "principiante",
+  "pronunciation": null,
+  "alsoIn": ["claridad"],
+  "simple": "Es usar palabras que hacen ver, oír, oler, saborear o tocar lo que cuentas, para que el público lo perciba casi como si estuviera ahí.",
+  "technical": "Estrategia discursiva basada en la selección de vocabulario y detalles concretos que apelan a las percepciones de los cinco sentidos (visuales, auditivas, olfativas, gustativas y táctiles), en lugar de términos abstractos o valorativos. Está emparentada con figuras descriptivas como la imagen sensorial y, cuando mezcla sentidos («voz dulce»), con la sinestesia.",
+  "purpose": "Vuelve concretas y memorables tus descripciones, despierta emociones y recuerdos en el público y hace que tus historias se sientan reales.",
+  "when": "Úsalo al narrar, describir un lugar, un producto o un momento clave. Evítalo en exceso en contextos técnicos o cuando el público necesita una respuesta breve: demasiados adjetivos cansan.",
+  "how": [
+    "Detecta las palabras abstractas o genéricas de tu mensaje («bonito», «agradable», «difícil»).",
+    "Pregúntate qué se veía, se oía, se olía, se saboreaba o se sentía en la piel en ese momento.",
+    "Elige uno o dos detalles sensoriales concretos y específicos, no una lista larga.",
+    "Prefiere verbos y sustantivos precisos («crujía», «olor a tierra mojada») sobre acumular adjetivos.",
+    "Combina al menos dos sentidos distintos en los momentos más importantes."
+  ],
+  "formula": null,
+  "formulaNote": null,
+  "ordinary": {
+    "before": "Mi primer día de trabajo estaba muy nervioso.",
+    "after": "Mi primer día de trabajo me sudaban las manos, el gafete me rozaba el cuello y escuchaba mi propio corazón más fuerte que el teclado de mis compañeros."
+  },
+  "examples": [
+    {
+      "context": "ventas",
+      "text": "Al abrir la caja escuchas un crujido suave del papel, y el cuero de la bolsa se siente firme y tibio en la mano, con ese olor a taller recién terminado.",
+      "note": "Oído, tacto y olfato hacen deseable el producto."
+    },
+    {
+      "context": "certamen",
+      "text": "Crecí en un pueblo donde las mañanas olían a leña y a café de olla, y las tardes sonaban a campanas y a niños jugando en la plaza. De ahí vengo y eso llevo conmigo.",
+      "note": "Presenta sus raíces con olores y sonidos concretos."
+    },
+    {
+      "context": "conferencia",
+      "text": "El día que cerramos la fábrica, recuerdo el silencio: por primera vez en treinta años no se oía el golpeteo de las máquinas, solo el eco de nuestros pasos en el piso de concreto.",
+      "note": "El contraste sonoro transmite la emoción del momento."
+    },
+    {
+      "context": "cotidiano",
+      "text": "Llegué a casa empapado, con los zapatos chapoteando, y mi mamá me recibió con una taza de chocolate que me quemó la lengua y me calentó hasta los pies.",
+      "note": "Tacto y gusto vuelven entrañable un recuerdo sencillo."
+    },
+    {
+      "context": "redes",
+      "text": "Sábado de mercado: jitomates rojos que brillan, el pregón del señor de las tortillas y ese olor a cilantro que se te queda en las manos todo el día.",
+      "note": "Una publicación breve que transporta al lector."
+    },
+    {
+      "context": "liderazgo",
+      "text": "Quiero que, cuando un cliente entre a nuestra tienda, lo primero que escuche sea un saludo con su nombre y lo primero que vea sean caras sonrientes, no espaldas.",
+      "note": "Concreta un estándar de servicio en imágenes y sonidos."
+    }
+  ],
+  "incorrect": [
+    {
+      "text": "Fue una experiencia increíble, maravillosa, espectacular y muy bonita.",
+      "why": "Son adjetivos valorativos y abstractos: dicen que fue bueno, pero no permiten ver, oír ni sentir nada."
+    },
+    {
+      "text": "Imagina que ya terminaste tu proyecto y te sientes feliz.",
+      "why": "Es una invitación a imaginar (visualización), pero no contiene ningún detalle sensorial concreto."
+    }
+  ],
+  "mistakes": [
+    "Acumular adjetivos en lugar de elegir un detalle preciso.",
+    "Usar solo la vista y olvidar el oído, el olfato, el gusto y el tacto.",
+    "Describir tanto que se pierde el ritmo del discurso.",
+    "Usar detalles sensoriales desagradables o gráficos que incomodan al público.",
+    "Recurrir a frases hechas («un silencio sepulcral», «un olor exquisito») que ya no evocan nada."
+  ],
+  "differences": [
+    {
+      "vs": "visualizacion",
+      "text": "El lenguaje sensorial es una elección de palabras que evocan los cinco sentidos y puede aparecer en cualquier narración o descripción. La visualización es una invitación explícita al público para que imagine una escena y se coloque dentro de ella. La visualización se enriquece con lenguaje sensorial, pero son recursos distintos."
+    },
+    {
+      "vs": "hiperbole",
+      "text": "La hipérbole exagera de forma evidente («me muero de frío»); el lenguaje sensorial describe con precisión lo que se percibe («se me entumieron los dedos»)."
+    },
+    {
+      "vs": "metafora",
+      "text": "La metáfora identifica una cosa con otra («su voz era un río»); el lenguaje sensorial puede ser literal («su voz era grave y pausada»). Pueden combinarse."
+    }
+  ],
+  "naturalness": [
+    "Antes de contar una historia, recuerda el momento con los cinco sentidos y elige el detalle más vivo.",
+    "Usa palabras sencillas y precisas; no necesitas sonar poético.",
+    "Reserva las descripciones sensoriales para los momentos clave de tu mensaje.",
+    "Acompaña con tu voz: habla más suave al describir un silencio o más vivo al describir un ruido."
+  ],
+  "identify": [
+    {
+      "type": "single",
+      "prompt": "¿Cuál de estas frases usa lenguaje sensorial?",
+      "options": [
+        "La reunión fue muy productiva y agradable.",
+        "Imagina que tu equipo gana el premio.",
+        "Al entrar al salón olía a pintura fresca y se escuchaba el zumbido de los proyectores.",
+        "¿Para qué esperar a mañana?"
+      ],
+      "answers": [2],
+      "explanation": "Usa detalles del olfato (pintura fresca) y del oído (zumbido) para describir el lugar.",
+      "optionNotes": [
+        "Son adjetivos abstractos, sin percepciones concretas.",
+        "Es una visualización sin detalles sensoriales.",
+        "Correcta: olfato y oído.",
+        "Es una pregunta retórica."
+      ]
+    },
+    {
+      "type": "multi",
+      "prompt": "Selecciona las frases que contienen lenguaje sensorial.",
+      "options": [
+        "El pan salió del horno dorado y crujiente.",
+        "La propuesta es interesante y tiene mucho potencial.",
+        "El agua helada del río me hizo temblar las piernas.",
+        "Somos un equipo comprometido con la excelencia."
+      ],
+      "answers": [0, 2],
+      "explanation": "«Dorado y crujiente» (vista y oído o tacto) y «agua helada… temblar» (tacto) evocan percepciones concretas.",
+      "optionNotes": [
+        "Correcta: vista y oído o tacto.",
+        "Valoraciones abstractas.",
+        "Correcta: tacto y sensación física.",
+        "Afirmación abstracta, sin sentidos."
+      ]
+    },
+    {
+      "type": "single",
+      "prompt": "Quieres describir en un certamen el lugar donde creciste. ¿Qué frase lo logra mejor con lenguaje sensorial?",
+      "options": [
+        "Mi ciudad es muy bonita y la quiero mucho.",
+        "Mi ciudad es la mejor del mundo.",
+        "Vengo de una ciudad donde el viento sabe a sal y las noches suenan a marimba.",
+        "Mi ciudad, mi orgullo, mi hogar."
+      ],
+      "answers": [2],
+      "explanation": "Usa el gusto (sabe a sal) y el oído (suenan a marimba) para que el jurado perciba el lugar.",
+      "optionNotes": [
+        "Abstracta: no se percibe nada concreto.",
+        "Es una hipérbole.",
+        "Correcta: gusto y oído en una imagen breve.",
+        "Es una enumeración afectiva, sin detalles sensoriales."
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "type": "transform",
+      "instruction": "Reescribe la frase usando al menos dos sentidos distintos.",
+      "original": "La fiesta estuvo muy bonita.",
+      "hints": [
+        "¿Qué se escuchaba? ¿Qué se olía o se comía?",
+        "Sustituye «bonita» por detalles concretos."
+      ],
+      "solutions": [
+        "La fiesta olía a carnitas y a pastel de tres leches, y la música sonaba tan fuerte que el piso vibraba bajo los pies.",
+        "Había papel picado de colores moviéndose con el viento, risas en cada mesa y un ponche calientito que te entibiaba las manos."
+      ]
+    },
+    {
+      "type": "transform",
+      "instruction": "Mejora esta descripción de producto con lenguaje sensorial.",
+      "original": "Nuestro café es de muy buena calidad.",
+      "hints": [
+        "Piensa en el aroma, el sabor, la temperatura y hasta el sonido al prepararlo.",
+        "Elige dos o tres detalles, no más."
+      ],
+      "solutions": [
+        "Al moler nuestro café, la cocina se llena de un aroma a chocolate tostado, y el primer sorbo es suave, con un final ligeramente dulce.",
+        "Escuchas la cafetera burbujear, sientes el calor de la taza entre las manos y el sabor llega intenso, sin amargor."
+      ]
+    },
+    {
+      "type": "construct",
+      "instruction": "Crea una frase con lenguaje sensorial para abrir un discurso sobre tu infancia.",
+      "original": null,
+      "hints": [
+        "Elige un recuerdo concreto: un lugar, una comida, un juego.",
+        "Incluye al menos un sentido que no sea la vista."
+      ],
+      "solutions": [
+        "Mi infancia sabe a mango con chile y suena al timbre de la bicicleta de mi hermano recorriendo la calle.",
+        "Cuando pienso en mi niñez, siento todavía la cobija áspera de la casa de mi abuela y escucho el radio de la cocina encendido desde temprano."
+      ]
+    }
+  ],
+  "oral": [
+    {
+      "prompt": "Describe durante 30 segundos tu comida favorita usando al menos tres sentidos distintos.",
+      "context": "cotidiano",
+      "prepSeconds": 10,
+      "speakSeconds": 30,
+      "minUses": 3
+    },
+    {
+      "prompt": "Presenta en 60 segundos un lugar que recomiendes visitar, de modo que tu público pueda verlo, oírlo y olerlo.",
+      "context": "redes",
+      "prepSeconds": 20,
+      "speakSeconds": 60,
+      "minUses": 3
+    },
+    {
+      "prompt": "Cuenta en 90 segundos un momento decisivo de tu vida e incluye detalles de al menos cuatro sentidos en los momentos clave, sin que suene a lista.",
+      "context": "conferencia",
+      "prepSeconds": 30,
+      "speakSeconds": 90,
+      "minUses": 4
+    }
+  ],
+  "professional": {
+    "context": "ventas",
+    "prompt": "Un cliente te pide que le describas la experiencia de usar tu producto o servicio. Responde en 45 segundos con lenguaje sensorial concreto, sin exagerar."
+  },
+  "combinesWith": ["storytelling", "visualizacion", "anecdota-personal", "metafora"],
+  "selfCheck": [
+    "Puedo explicar qué es el lenguaje sensorial y en qué se distingue de la visualización.",
+    "Sustituyo adjetivos abstractos por detalles concretos de los sentidos.",
+    "Uso sentidos distintos a la vista en mis descripciones.",
+    "Dosifico los detalles sensoriales para no perder el ritmo.",
+    "Uso lenguaje sensorial al hablar sin que suene recargado."
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "id": "tricolon",
+  "level": "principiante",
+  "pronunciation": "tri-CO-lon",
+  "alsoIn": ["claridad", "inspirar"],
+  "simple": "Consiste en agrupar tus ideas de tres en tres, con una forma y un ritmo parecidos, para que se escuchen completas y se recuerden mejor.",
+  "technical": "Figura de construcción formada por tres miembros sucesivos (palabras, frases u oraciones) de estructura y extensión similares. Cuando los miembros crecen en longitud o intensidad se le llama a veces tricolon creciente.",
+  "purpose": "Da sensación de totalidad y equilibrio, facilita la memoria del público y crea un ritmo que hace sonar seguro al hablante.",
+  "when": "Úsalo para resumir, presentar beneficios, cerrar una idea o responder con contundencia. Evítalo si tienes que inventar un tercer elemento de relleno solo para completar el patrón.",
+  "how": [
+    "Reúne todas las ideas que quieres comunicar y elige las tres más fuertes.",
+    "Dales la misma forma gramatical: tres verbos, tres sustantivos o tres frases con la misma estructura.",
+    "Ordénalas para que la última sea la más importante o la más larga.",
+    "Verifica que las tres sean distintas entre sí y no repitan la misma idea.",
+    "Dilo en voz alta marcando el ritmo con pequeñas pausas."
+  ],
+  "formula": "A, B y C.",
+  "formulaNote": "Es la forma más sencilla de construirlo, no la única. Puede ir con o sin conjunción, con palabras sueltas o con tres frases completas paralelas.",
+  "ordinary": {
+    "before": "Nuestro curso te ayuda a mejorar varias habilidades.",
+    "after": "En este curso vas a pensar con claridad, hablar con seguridad y conectar con cualquier público."
+  },
+  "examples": [
+    { "context": "certamen", "text": "Quiero inspirar con mi ejemplo, servir con mis acciones y dejar una huella que dure más que esta corona.", "note": "Tres verbos en paralelo; el tercero es el más largo y el más emotivo." },
+    { "context": "entrevista", "text": "Soy organizada, aprendo rápido y no suelto un problema hasta resolverlo.", "note": "Tres cualidades breves que se recuerdan con facilidad." },
+    { "context": "negocios", "text": "Menos trámites, menos espera, más resultados.", "note": "Tres miembros cortos y simétricos; el último cambia de dirección." },
+    { "context": "liderazgo", "text": "Escuchar antes de decidir, explicar antes de exigir, reconocer antes de corregir.", "note": "Tres frases gemelas que forman un código de conducta." },
+    { "context": "conferencia", "text": "Hoy vamos a ver por qué nos cuesta hablar en público, qué podemos hacer al respecto y cómo empezar mañana mismo.", "note": "Anuncia la estructura de la charla en tres partes claras." },
+    { "context": "cotidiano", "text": "Gracias por la paciencia, por los consejos y por nunca dejarme solo.", "note": "Un agradecimiento que gana fuerza en el tercer elemento." },
+    { "context": "ventas", "text": "Lo instalamos hoy, lo usa mañana y empieza a ahorrar desde el primer mes.", "note": "Tres pasos en secuencia temporal que hacen tangible el beneficio." }
+  ],
+  "incorrect": [
+    { "text": "Nuestro equipo es responsable, comprometido y muy dedicado y responsable.", "why": "El tercer elemento repite el primero; un tricolon necesita tres ideas distintas." },
+    { "text": "Quiero ser feliz, viajar y que mi empresa facture lo suficiente para contratar a más personas en los próximos años.", "why": "Los tres elementos no tienen estructura ni ritmo parecidos; el tercero rompe el equilibrio y suena como una lista desordenada." }
+  ],
+  "mistakes": [
+    "Rellenar el tercer elemento con algo débil solo para completar el patrón.",
+    "Usar tres elementos con estructuras gramaticales distintas.",
+    "Poner la idea más fuerte al principio y dejar la más débil al final.",
+    "Hablar siempre en tríadas hasta que el público lo note como un truco."
+  ],
+  "differences": [
+    { "vs": "enumeracion", "text": "La enumeración es una lista de elementos de cualquier extensión; el tricolon es una enumeración de exactamente tres miembros con estructura y ritmo parecidos." },
+    { "vs": "gradacion", "text": "La gradación ordena los elementos de menor a mayor (o al revés) en intensidad; un tricolon puede ser gradual, pero también puede tener tres elementos del mismo peso." },
+    { "vs": "paralelismo", "text": "El paralelismo es repetir una estructura sintáctica; el tricolon suele ser un paralelismo de tres miembros, aunque también puede formarse con tres palabras sueltas." }
+  ],
+  "naturalness": [
+    "Piensa en tres antes de hablar: tres razones, tres pasos, tres beneficios.",
+    "Haz más larga o más emotiva la tercera parte.",
+    "Marca el ritmo con pausas cortas, no con un tono cantado.",
+    "Si solo tienes dos ideas buenas, usa dos; no fuerces la tercera."
+  ],
+  "identify": [
+    {
+      "type": "single",
+      "prompt": "¿Cuál de estas frases es un tricolon?",
+      "options": [
+        "Si quieres llegar lejos, ve acompañado.",
+        "Llegué, escuché y entendí.",
+        "Habló mucho y dijo poco.",
+        "¿Y si el problema no fuera el tiempo?"
+      ],
+      "answers": [1],
+      "explanation": "Tres verbos con la misma forma y un ritmo parejo forman un tricolon.",
+      "optionNotes": [
+        "Es una frase condicional, sin tres miembros.",
+        "Correcta: tres verbos en paralelo.",
+        "Es una antítesis de dos partes.",
+        "Es una pregunta retórica."
+      ]
+    },
+    {
+      "type": "multi",
+      "prompt": "Selecciona todas las frases que forman un tricolon.",
+      "options": [
+        "Claro, breve y directo.",
+        "Aprendí a perder, a esperar y a volver a empezar.",
+        "Mi familia, mis amigos, mis compañeros, mis maestros y mis vecinos.",
+        "Lo importante no es caer, sino levantarse."
+      ],
+      "answers": [0, 1],
+      "explanation": "La primera tiene tres adjetivos y la segunda tres infinitivos con la misma estructura.",
+      "optionNotes": [
+        "Correcta: tres adjetivos breves y paralelos.",
+        "Correcta: tres miembros con «a + infinitivo».",
+        "Son cinco elementos: es una enumeración, no un tricolon.",
+        "Es una antítesis de dos partes."
+      ]
+    },
+    {
+      "type": "single",
+      "prompt": "¿Qué cierre de presentación usa mejor un tricolon?",
+      "options": [
+        "Espero que les haya gustado la presentación y que la tomen en cuenta.",
+        "Este plan es viable, es medible y es el momento de aprobarlo.",
+        "Este plan es bueno, es bueno para todos.",
+        "Este plan es viable, aunque requiere tiempo, recursos, aprobación de varias áreas, capacitación del personal y seguimiento constante."
+      ],
+      "answers": [1],
+      "explanation": "Tres frases paralelas («es…») que terminan en la idea más importante: la aprobación.",
+      "optionNotes": [
+        "Es un cierre débil, sin figura.",
+        "Correcta: tres miembros paralelos con el más fuerte al final.",
+        "Es una repetición, no tres ideas distintas.",
+        "Es una enumeración larga que pierde el ritmo."
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "type": "transform",
+      "instruction": "Transforma la frase en un tricolon.",
+      "original": "Hacer ejercicio es bueno para la salud.",
+      "hints": ["Piensa en tres beneficios distintos: cuerpo, mente, ánimo.", "Dales la misma forma gramatical y deja el más fuerte al final."],
+      "solutions": [
+        "Hacer ejercicio fortalece el cuerpo, despeja la mente y mejora tu ánimo para todo el día.",
+        "Te mueves, respiras mejor y vuelves a sentirte dueño de tu energía.",
+        "Más fuerza, más calma, más años para disfrutar."
+      ]
+    },
+    {
+      "type": "transform",
+      "instruction": "Convierte esta respuesta de entrevista en un tricolon.",
+      "original": "Creo que soy buen candidato porque tengo experiencia.",
+      "hints": ["No te quedes en la experiencia: agrega dos cualidades más.", "Usa tres frases con la misma estructura («Tengo…, sé…, quiero…»)."],
+      "solutions": [
+        "Tengo la experiencia, conozco el sector y quiero crecer con ustedes.",
+        "He resuelto problemas parecidos, he liderado equipos pequeños y estoy listo para el siguiente reto."
+      ]
+    },
+    {
+      "type": "construct",
+      "instruction": "Crea un tricolon original que resuma la misión de una organización de voluntariado.",
+      "original": null,
+      "hints": ["Piensa en tres verbos que describan lo que hacen.", "Haz que el tercero sea el más inspirador."],
+      "solutions": [
+        "Escuchamos a quien nadie escucha, acompañamos a quien está solo y abrimos caminos donde parecía no haberlos.",
+        "Servir, compartir, transformar."
+      ]
+    }
+  ],
+  "oral": [
+    { "prompt": "Preséntate en 30 segundos usando un tricolon para describir quién eres.", "context": "entrevista", "prepSeconds": 10, "speakSeconds": 30, "minUses": 1 },
+    { "prompt": "Explica en 60 segundos por qué tu ciudad merece ser visitada, con dos tricolones distintos.", "context": "presentacion", "prepSeconds": 20, "speakSeconds": 60, "minUses": 2 },
+    { "prompt": "Responde durante 90 segundos a la pregunta «¿Qué cambiarías de tu país?» organizando todo tu discurso en tres partes y cerrando con un tricolon.", "context": "certamen", "prepSeconds": 30, "speakSeconds": 90, "minUses": 2 }
+  ],
+  "professional": {
+    "context": "negocios",
+    "prompt": "Tienes 45 segundos en un elevador con alguien que puede invertir en tu idea. Estructura tu propuesta en un tricolon: problema, solución y beneficio."
+  },
+  "combinesWith": ["anafora", "gradacion", "antitesis", "llamado-accion"],
+  "selfCheck": [
+    "Puedo explicar con mis palabras qué es un tricolon.",
+    "Distingo un tricolon de una enumeración larga.",
+    "Construyo tríadas con tres ideas distintas y una forma parecida.",
+    "Ordeno los elementos para que el más fuerte quede al final.",
+    "Puedo organizar una respuesta improvisada en tres partes."
+  ]
+}

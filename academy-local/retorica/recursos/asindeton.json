@@ -1,0 +1,159 @@
+{
+  "id": "asindeton",
+  "level": "principiante",
+  "pronunciation": "a-SÍN-de-ton",
+  "alsoIn": ["claridad"],
+  "simple": "Consiste en quitar las conjunciones (como «y», «ni» u «o») de una serie de palabras o frases para que el mensaje suene más rápido y directo.",
+  "technical": "Figura de construcción por omisión que suprime las conjunciones coordinantes que normalmente unirían los elementos de una serie o las oraciones coordinadas, que quedan yuxtapuestas y separadas solo por pausas o comas. Produce un ritmo ágil, enérgico o urgente.",
+  "purpose": "Da velocidad y energía al discurso, transmite acción o urgencia y hace que una serie suene decidida, sin rodeos.",
+  "when": "Funciona para narrar acciones rápidas, mostrar eficacia o cerrar con contundencia. Evítalo cuando la relación entre las ideas necesita explicarse (causa, condición, contraste): sin conectores, el público puede no entender cómo se enlazan.",
+  "how": [
+    "Escribe tu serie de acciones, cualidades o ideas con todas sus conjunciones.",
+    "Elimina las conjunciones, incluida la «y» que normalmente va antes del último elemento.",
+    "Ordena los elementos para que tengan un ritmo parecido y, si puedes, de menor a mayor importancia.",
+    "Dilo en voz alta con pausas cortas y firmes entre cada elemento."
+  ],
+  "formula": "A, B, C.",
+  "formulaNote": "Es una forma de construirlo, no la única. Puede tener dos elementos o muchos, unir palabras sueltas o frases completas, y terminar en punto, en dos puntos o con una frase que resuma.",
+  "ordinary": {
+    "before": "Llegamos temprano, revisamos los pendientes y entregamos el proyecto a tiempo.",
+    "after": "Llegamos temprano, revisamos cada pendiente, resolvimos, entregamos."
+  },
+  "examples": [
+    { "context": "certamen", "text": "Escuché a las familias, aprendí de sus historias, regresé con un plan.", "note": "Sin conjunciones, la serie suena a compromiso en acción." },
+    { "context": "liderazgo", "text": "Detectamos el problema, avisamos al cliente, corregimos, documentamos. En dos días estaba resuelto.", "note": "El ritmo rápido transmite eficacia del propio equipo." },
+    { "context": "ventas", "text": "Lo instalamos hoy, lo configuramos con usted, lo deja funcionando esta misma tarde.", "note": "La ausencia de «y» hace sentir que todo ocurre sin demoras." },
+    { "context": "entrevista", "text": "En ese proyecto diseñé el proceso, capacité al equipo, medí resultados, ajusté.", "note": "Muestra iniciativa con una lista ágil de verbos." },
+    { "context": "conferencia", "text": "Lees, subrayas, cierras el libro, olvidas. Así estudiamos casi todos alguna vez.", "note": "La rapidez imita lo fugaz del aprendizaje superficial." },
+    { "context": "cotidiano", "text": "Desayuna, lávate los dientes, toma tu mochila, vámonos.", "note": "Un uso natural de la vida diaria: instrucciones con prisa." },
+    { "context": "redes", "text": "Me levanté, escribí, borré, volví a escribir. Así nació este video.", "note": "La serie de verbos cuenta una pequeña historia en segundos." },
+    { "context": "debate", "text": "La propuesta es clara, medible, realista.", "note": "Tres cualidades sin conjunción suenan firmes y seguras." }
+  ],
+  "incorrect": [
+    { "text": "Trabajamos y aprendimos y crecimos.", "why": "Hace justo lo contrario: repite la conjunción «y». Es polisíndeton, no asíndeton." },
+    { "text": "Llovió, no salimos, el partido, cancelado, mañana, quizás.", "why": "Al quitar los conectores se pierde la relación de causa y consecuencia; la frase suena entrecortada y confusa en lugar de ágil." },
+    { "text": "Me gusta leer.", "why": "No hay serie ni conjunciones que omitir; una oración simple no es asíndeton." }
+  ],
+  "mistakes": [
+    "Omitir conectores que explican la lógica (porque, aunque, si), no solo las conjunciones de la serie.",
+    "Hacer series tan largas que el público pierde la cuenta.",
+    "Decirlo de corrido, sin pausas, hasta que suena atropellado.",
+    "Mezclar elementos de distinta naturaleza (un verbo, un sustantivo, una frase larga) que rompen el ritmo."
+  ],
+  "differences": [
+    { "vs": "polisindeton", "text": "Son opuestos complementarios: el asíndeton suprime las conjunciones y acelera; el polisíndeton las repite y da énfasis, solemnidad o lentitud." },
+    { "vs": "enumeracion", "text": "La enumeración es la serie de elementos en sí; puede construirse con asíndeton (sin conjunciones), con la «y» final habitual o con polisíndeton." },
+    { "vs": "tricolon", "text": "El tricolon es una estructura de tres elementos; a menudo se dice con asíndeton para que suene más contundente, pero puede llevar conjunción." }
+  ],
+  "naturalness": [
+    "Úsalo cuando cuentes acciones: los verbos en serie suenan naturales sin «y».",
+    "Marca cada elemento con una pausa breve y un tono firme, sin subir la voz al final.",
+    "Después de la serie, una frase corta que la resuma le da cierre.",
+    "Si tu frase suena a telegrama, devuelve algún conector."
+  ],
+  "identify": [
+    {
+      "type": "single",
+      "prompt": "¿Cuál de estas frases contiene un asíndeton?",
+      "options": [
+        "Y corrimos, y gritamos, y celebramos.",
+        "Planeamos, ejecutamos, medimos.",
+        "Ella es dulce y firme a la vez.",
+        "Vamos, vamos, que se hace tarde."
+      ],
+      "answers": [1],
+      "explanation": "Los tres verbos se unen solo con comas, sin la «y» que normalmente iría antes del último.",
+      "optionNotes": [
+        "Es polisíndeton: repite la conjunción «y».",
+        "Correcta: serie sin conjunciones.",
+        "Une dos cualidades con «y» de forma normal; no omite nada.",
+        "Es epizeuxis: repite «vamos» de inmediato."
+      ]
+    },
+    {
+      "type": "multi",
+      "prompt": "Selecciona todas las frases construidas con asíndeton.",
+      "options": [
+        "Llegué, saludé, expuse, agradecí.",
+        "Ni lo vi ni lo escuché ni lo imaginé.",
+        "Rápido, sencillo, seguro: así es nuestro servicio.",
+        "Mi equipo es leal y creativo."
+      ],
+      "answers": [0, 2],
+      "explanation": "En ambas, los elementos de la serie se yuxtaponen con comas, sin conjunciones.",
+      "optionNotes": [
+        "Correcta: cuatro verbos sin conjunción.",
+        "Repite la conjunción «ni»: es polisíndeton.",
+        "Correcta: tres cualidades sin conjunción.",
+        "Usa la conjunción «y» de manera habitual."
+      ]
+    },
+    {
+      "type": "single",
+      "prompt": "Quieres demostrar en una entrevista que eres resolutivo. ¿Qué respuesta usa asíndeton?",
+      "options": [
+        "Cuando surgió el problema, analicé la causa, propuse dos opciones, elegimos una, la aplicamos esa misma semana.",
+        "Cuando surgió el problema, lo analicé y propuse una solución que después aplicamos.",
+        "¿Qué hice cuando surgió el problema? Lo resolví.",
+        "Problema, problema: siempre hay alguno."
+      ],
+      "answers": [0],
+      "explanation": "La serie de acciones sin conjunciones transmite rapidez y decisión.",
+      "optionNotes": [
+        "Correcta: acciones yuxtapuestas, sin «y».",
+        "Es una frase correcta pero sin asíndeton: usa la «y» habitual.",
+        "Es una hipófora: pregunta y responde.",
+        "Es epizeuxis."
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "type": "transform",
+      "instruction": "Transforma la frase usando asíndeton.",
+      "original": "El día del evento llegamos, montamos el escenario y recibimos a los invitados.",
+      "hints": ["Quita la «y» antes del último verbo.", "Puedes añadir una acción más y cerrar con una frase breve."],
+      "solutions": [
+        "El día del evento llegamos, montamos el escenario, probamos el sonido, recibimos a los invitados.",
+        "Llegamos, montamos, probamos, recibimos. A las ocho en punto, todo estaba listo."
+      ]
+    },
+    {
+      "type": "transform",
+      "instruction": "Convierte esta descripción de un producto en una frase con asíndeton que suene ágil.",
+      "original": "Nuestra aplicación es fácil de usar y es rápida y además es segura.",
+      "hints": ["Reduce cada cualidad a una sola palabra o a una frase breve.", "Elimina todas las conjunciones y el «además»."],
+      "solutions": [
+        "Fácil, rápida, segura: así es nuestra aplicación.",
+        "La abres, la entiendes, la usas. Sin manuales, sin esperas."
+      ]
+    },
+    {
+      "type": "construct",
+      "instruction": "Crea un asíndeton original para contar en una presentación cómo superaste un reto personal.",
+      "original": null,
+      "hints": ["Haz una lista de las acciones que realizaste, en orden.", "Une solo con comas y termina con el resultado."],
+      "solutions": [
+        "Me inscribí, falté a la primera clase por miedo, regresé, me equivoqué, seguí. Hoy doy esta presentación.",
+        "Leí, pregunté, practiqué frente al espejo, practiqué frente a mi familia. Así perdí el miedo a hablar."
+      ]
+    }
+  ],
+  "oral": [
+    { "prompt": "Describe en 30 segundos tu rutina de una mañana con prisa usando al menos un asíndeton.", "context": "cotidiano", "prepSeconds": 10, "speakSeconds": 30, "minUses": 1 },
+    { "prompt": "Cuenta en 60 segundos cómo tu equipo resolvió una emergencia. Usa dos asíndeton para transmitir rapidez.", "context": "liderazgo", "prepSeconds": 20, "speakSeconds": 60, "minUses": 2 },
+    { "prompt": "Presenta durante 90 segundos un producto o servicio inventado. Alterna tres asíndeton con frases que expliquen la lógica, para que el ritmo sea ágil pero claro.", "context": "ventas", "prepSeconds": 30, "speakSeconds": 90, "minUses": 3 }
+  ],
+  "professional": {
+    "context": "entrevista",
+    "prompt": "Te preguntan: «Cuéntame de un logro del que te sientas orgulloso». Construye una respuesta de 45 segundos que incluya un asíndeton para narrar lo que hiciste."
+  },
+  "combinesWith": ["tricolon", "enumeracion", "gradacion", "polisindeton"],
+  "selfCheck": [
+    "Puedo explicar con mis palabras qué es el asíndeton.",
+    "Distingo con claridad el asíndeton del polisíndeton.",
+    "Sé qué conectores puedo quitar y cuáles necesita mi frase para entenderse.",
+    "Digo una serie sin conjunciones con pausas firmes y buen ritmo.",
+    "Elijo el asíndeton cuando quiero transmitir rapidez o decisión."
+  ]
+}

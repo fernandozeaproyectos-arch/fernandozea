@@ -1,0 +1,165 @@
+{
+  "id": "metafora",
+  "level": "principiante",
+  "pronunciation": null,
+  "alsoIn": ["emocion", "impacto"],
+  "simple": "Consiste en nombrar una cosa con el nombre de otra porque se parecen en algo, sin decir «como»: «tu reputación es tu carta de presentación».",
+  "technical": "Tropo que traslada el significado de un término a otro con base en una relación de semejanza, identificando ambos sin nexo comparativo explícito. Puede ser in praesentia, cuando aparecen el término real y el figurado («el tiempo es oro»), o in absentia (metáfora pura), cuando solo aparece el término figurado («ese oro se me escapa de las manos»).",
+  "purpose": "Vuelve concreta una idea abstracta, ofrece al público una imagen que entiende de inmediato y deja una frase que se recuerda más que una explicación literal.",
+  "when": "Úsala para explicar algo abstracto (confianza, cambio, liderazgo) o para cerrar una idea con una imagen. Evítala cuando necesitas precisión técnica o legal, o cuando la imagen podría confundir más que aclarar a tu audiencia.",
+  "how": [
+    "Elige la idea abstracta que quieres que el público entienda o sienta.",
+    "Pregúntate a qué objeto, lugar o experiencia cotidiana se parece en lo esencial.",
+    "Escoge el rasgo que comparten y asegúrate de que tu público lo reconozca sin explicación.",
+    "Identifica ambos términos sin usar «como» ni «parece»: «A es B» o directamente nombra B.",
+    "Si la imagen funciona, puedes extenderla una o dos frases más sin mezclarla con otra distinta."
+  ],
+  "formula": "A es B (B = una imagen concreta que comparte un rasgo esencial con A).",
+  "formulaNote": "Es la forma más directa (metáfora in praesentia). También puedes usar la imagen sola, sin nombrar A («hoy toca sembrar»), o con un complemento («el motor del equipo», «una tormenta de ideas»).",
+  "ordinary": {
+    "before": "La confianza tarda mucho en construirse y se puede perder rápido.",
+    "after": "La confianza es un puente: se construye piedra por piedra y basta una grieta para que nadie quiera cruzarlo."
+  },
+  "examples": [
+    { "context": "certamen", "text": "Mi voz es la llave que quiero poner en manos de las niñas que todavía no se atreven a hablar.", "note": "Voz = llave: algo que abre puertas. Sin «como», la identificación es directa." },
+    { "context": "liderazgo", "text": "Un buen líder es el termómetro del equipo: si él pierde la calma, todos suben de temperatura.", "note": "La imagen del termómetro explica la influencia emocional del líder." },
+    { "context": "ventas", "text": "Este sistema es el copiloto de tu negocio: no maneja por ti, pero te avisa antes de cada curva.", "note": "Traduce funciones técnicas a una imagen que el cliente entiende al instante." },
+    { "context": "entrevista", "text": "En mi último trabajo fui el puente entre el área técnica y los clientes.", "note": "Metáfora conversacional: describe un rol sin sonar rebuscada." },
+    { "context": "conferencia", "text": "La curiosidad es el combustible del aprendizaje; cuando se acaba, el motor sigue encendido, pero ya no avanza.", "note": "Metáfora extendida: combustible, motor y avance pertenecen a la misma imagen." },
+    { "context": "cotidiano", "text": "Las disculpas sinceras son pegamento; las disculpas automáticas, cinta adhesiva vieja.", "note": "Dos imágenes de la misma familia que permiten comparar sin explicar de más." },
+    { "context": "redes", "text": "Tu perfil es tu escaparate; tus respuestas en los comentarios son la atención en la tienda.", "note": "Breve y visual, ideal para una publicación." },
+    { "context": "debate", "text": "Esta propuesta es un parche: tapa el agujero de hoy y deja intacta la tubería que lo provoca.", "note": "La imagen resume la objeción en una sola frase fácil de recordar." }
+  ],
+  "incorrect": [
+    { "text": "Mi equipo es como una familia.", "why": "Tiene nexo comparativo («como»): es un símil, no una metáfora. La metáfora sería «mi equipo es una familia»." },
+    { "text": "Nuestro proyecto es un barco que despegó con fuerza y ahora echa raíces en el mercado.", "why": "Mezcla imágenes incompatibles (barco, avión, planta). Una metáfora mixta confunde y resta credibilidad." },
+    { "text": "La empresa es una organización que vende productos.", "why": "Es una definición literal: no hay traslado de significado ni imagen de otro campo." }
+  ],
+  "mistakes": [
+    "Mezclar dos o tres imágenes distintas en la misma idea (metáfora mixta).",
+    "Usar metáforas tan gastadas que ya no generan imagen («la vida es una montaña rusa»).",
+    "Elegir una imagen que tu público no conoce o que necesita explicación.",
+    "Encadenar metáforas sin pausa hasta que el mensaje se vuelve adorno.",
+    "Usar una imagen que dice algo distinto de lo que quieres (comparar a tu equipo con «máquinas» cuando quieres hablar de compromiso)."
+  ],
+  "differences": [
+    { "vs": "simil", "text": "Ambos se basan en una semejanza. El símil la declara con un nexo comparativo («como», «cual», «parece», «igual que»): «mi equipo es como una orquesta». La metáfora identifica sin nexo: «mi equipo es una orquesta». La metáfora suena más directa; el símil, más explícito y suave." },
+    { "vs": "analogia", "text": "La metáfora condensa la semejanza en una imagen breve. La analogía desarrolla una correspondencia de relaciones entre dos situaciones («lo que el entrenamiento es para el atleta, el ensayo es para el orador») para explicar cómo funciona algo. Una metáfora extendida puede servir de punto de partida para una analogía." },
+    { "vs": "metonimia", "text": "La metáfora se basa en semejanza (llamar «motor» a una persona porque impulsa al grupo). La metonimia se basa en contigüidad o relación real: causa, lugar, autor o contenedor («se tomó dos tazas», «la oficina decidió»)." },
+    { "vs": "prosopopeya", "text": "La prosopopeya atribuye rasgos humanos a lo que no es humano («el mercado está nervioso»). Es un caso cercano a la metáfora, pero su rasgo distintivo es la humanización." }
+  ],
+  "naturalness": [
+    "Busca tus imágenes en la vida diaria de tu público: cocina, tráfico, deporte, clima, casa.",
+    "Usa una sola imagen fuerte por idea y sostenla en lugar de saltar a otra.",
+    "Después de la metáfora, haz una pausa breve: deja que el público la vea.",
+    "Si sientes que necesitas explicarla, cámbiala por una más sencilla.",
+    "Prueba en conversación: describe tu trabajo con una imagen y observa si te entienden a la primera."
+  ],
+  "identify": [
+    {
+      "type": "single",
+      "prompt": "¿Cuál de estas frases contiene una metáfora?",
+      "options": [
+        "Tu sonrisa parece un amanecer.",
+        "La paciencia es la raíz de cualquier logro duradero.",
+        "Hoy estoy muy cansado por el trabajo.",
+        "Lo que la práctica es para el músico, la preparación es para el orador."
+      ],
+      "answers": [1],
+      "explanation": "Identifica la paciencia con una raíz (lo que sostiene y alimenta) sin nexo comparativo.",
+      "optionNotes": [
+        "Usa «parece»: es un símil.",
+        "Correcta: paciencia = raíz, identificación directa.",
+        "Es una afirmación literal.",
+        "Es una analogía: establece una proporción entre dos relaciones."
+      ]
+    },
+    {
+      "type": "multi",
+      "prompt": "Selecciona todas las frases que contienen metáfora (sin nexo comparativo).",
+      "options": [
+        "Esa reunión fue una montaña de papeles sin decisiones.",
+        "Tu consejo llegó como agua en el desierto.",
+        "Este cliente es la brújula de nuestro producto.",
+        "Trabaja igual que un reloj suizo."
+      ],
+      "answers": [0, 2],
+      "explanation": "«Montaña de papeles» y «la brújula de nuestro producto» identifican sin nexo; las otras dos usan «como» o «igual que».",
+      "optionNotes": [
+        "Correcta: la reunión se identifica con una montaña de papeles.",
+        "Usa «como»: es un símil.",
+        "Correcta: cliente = brújula, lo que orienta.",
+        "Usa «igual que»: es un símil."
+      ]
+    },
+    {
+      "type": "single",
+      "prompt": "¿Qué frase es una metáfora mixta que conviene evitar?",
+      "options": [
+        "Las ideas nuevas son semillas: necesitan tiempo antes de dar fruto.",
+        "Este proyecto es una carrera de resistencia, no de velocidad.",
+        "Vamos a encender la chispa que hará florecer el barco de la innovación.",
+        "Mi primer empleo fue mi escuela."
+      ],
+      "answers": [2],
+      "explanation": "Mezcla fuego (chispa), plantas (florecer) y navegación (barco) en una sola imagen incoherente.",
+      "optionNotes": [
+        "Metáfora coherente y extendida: semillas y frutos pertenecen al mismo campo.",
+        "Metáfora coherente del mundo deportivo.",
+        "Correcta: tres imágenes incompatibles en la misma frase.",
+        "Metáfora sencilla y clara."
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "type": "transform",
+      "instruction": "Transforma esta frase literal en una metáfora.",
+      "original": "Los hábitos pequeños, repetidos cada día, producen grandes resultados.",
+      "hints": ["Piensa en algo que crece poco a poco y casi sin notarse: gotas, ladrillos, semillas, intereses.", "Evita «como»: identifica directamente los hábitos con la imagen."],
+      "solutions": [
+        "Los hábitos son los ladrillos de tu futuro: nadie ve uno solo, pero todos ven la casa.",
+        "Cada hábito pequeño es una gota; tu carácter es el río que forman.",
+        "Tus rutinas diarias son la semilla; tus resultados, la cosecha."
+      ]
+    },
+    {
+      "type": "transform",
+      "instruction": "Convierte este símil en una metáfora eliminando el nexo comparativo y ajustando la frase.",
+      "original": "Un buen mentor es como un faro para quien empieza.",
+      "hints": ["Quita «como» y deja la identificación directa.", "Puedes ir más lejos y usar solo la imagen, sin nombrar al mentor."],
+      "solutions": [
+        "Un buen mentor es un faro para quien empieza.",
+        "Cuando empecé, tuve un faro: alguien que no remaba por mí, pero me mostraba dónde estaban las rocas."
+      ]
+    },
+    {
+      "type": "construct",
+      "instruction": "Crea una metáfora original para explicar qué es la resiliencia a un grupo de jóvenes en una conferencia.",
+      "original": null,
+      "hints": ["Busca algo cotidiano que se dobla sin romperse o que vuelve a su forma.", "Comprueba que la imagen se entienda sin explicación adicional."],
+      "solutions": [
+        "La resiliencia es un resorte: entre más te aprieta la vida, más fuerza guardas para volver a subir.",
+        "La resiliencia es el bambú que se dobla con el viento y al día siguiente sigue de pie.",
+        "Ser resiliente es tener una pelota por corazón: cada caída te devuelve hacia arriba."
+      ]
+    }
+  ],
+  "oral": [
+    { "prompt": "Describe durante 45 segundos tu trabajo o tus estudios usando al menos una metáfora que alguien ajeno entienda de inmediato.", "context": "cotidiano", "prepSeconds": 15, "speakSeconds": 45, "minUses": 1 },
+    { "prompt": "Explica en 60 segundos a un equipo por qué conviene cambiar una forma de trabajar. Sostén una sola metáfora extendida de principio a fin.", "context": "liderazgo", "prepSeconds": 20, "speakSeconds": 60, "minUses": 2 },
+    { "prompt": "Improvisa 90 segundos sobre un tema abstracto (el tiempo, la confianza o el talento) usando tres metáforas de campos distintos, sin mezclarlas en la misma frase.", "context": "conferencia", "prepSeconds": 30, "speakSeconds": 90, "minUses": 3 }
+  ],
+  "professional": {
+    "context": "certamen",
+    "prompt": "El jurado te pregunta: «¿Qué papel quieres tener en tu comunidad?». Responde en 45 segundos con una metáfora central que el jurado pueda recordar después."
+  },
+  "combinesWith": ["analogia", "antitesis", "storytelling", "cierre-circular"],
+  "selfCheck": [
+    "Puedo explicar qué es una metáfora y por qué es un tropo.",
+    "Distingo una metáfora de un símil por la ausencia de nexo comparativo.",
+    "Evito las metáforas mixtas y las imágenes gastadas.",
+    "Encuentro imágenes cotidianas que mi público entiende sin explicación.",
+    "Uso metáforas al hablar sin que suenen preparadas o recargadas."
+  ]
+}

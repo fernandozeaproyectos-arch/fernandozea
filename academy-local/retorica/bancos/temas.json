@@ -1,0 +1,1297 @@
+[
+  {
+    "id": "t001",
+    "topic": "La paciencia",
+    "profiles": [
+      "general",
+      "interpersonal"
+    ]
+  },
+  {
+    "id": "t002",
+    "topic": "Lo que aprendí de un mal jefe",
+    "profiles": [
+      "liderazgo",
+      "empresarial"
+    ]
+  },
+  {
+    "id": "t003",
+    "topic": "¿Es mejor ser respetado o querido?",
+    "profiles": [
+      "liderazgo",
+      "interpersonal"
+    ]
+  },
+  {
+    "id": "t004",
+    "topic": "La gratitud",
+    "profiles": [
+      "general",
+      "certamen",
+      "interpersonal"
+    ]
+  },
+  {
+    "id": "t005",
+    "topic": "El valor de equivocarse",
+    "profiles": [
+      "general",
+      "conferencias"
+    ]
+  },
+  {
+    "id": "t006",
+    "topic": "Mi primer trabajo",
+    "profiles": [
+      "general",
+      "empresarial"
+    ]
+  },
+  {
+    "id": "t007",
+    "topic": "El silencio",
+    "profiles": [
+      "general",
+      "conferencias"
+    ]
+  },
+  {
+    "id": "t008",
+    "topic": "Las segundas oportunidades",
+    "profiles": [
+      "interpersonal",
+      "certamen"
+    ]
+  },
+  {
+    "id": "t009",
+    "topic": "Un consejo que nunca olvidé",
+    "profiles": [
+      "general",
+      "interpersonal"
+    ]
+  },
+  {
+    "id": "t010",
+    "topic": "La puntualidad",
+    "profiles": [
+      "empresarial",
+      "general"
+    ]
+  },
+  {
+    "id": "t011",
+    "topic": "El café de la mañana",
+    "profiles": [
+      "general",
+      "digital"
+    ]
+  },
+  {
+    "id": "t012",
+    "topic": "Las llaves que siempre pierdo",
+    "profiles": [
+      "general",
+      "interpersonal"
+    ]
+  },
+  {
+    "id": "t013",
+    "topic": "Un paraguas olvidado",
+    "profiles": [
+      "general"
+    ]
+  },
+  {
+    "id": "t014",
+    "topic": "El reloj de pared",
+    "profiles": [
+      "general",
+      "conferencias"
+    ]
+  },
+  {
+    "id": "t015",
+    "topic": "Una taza rota",
+    "profiles": [
+      "general",
+      "interpersonal"
+    ]
+  },
+  {
+    "id": "t016",
+    "topic": "Los zapatos viejos",
+    "profiles": [
+      "general",
+      "certamen"
+    ]
+  },
+  {
+    "id": "t017",
+    "topic": "El control remoto",
+    "profiles": [
+      "general",
+      "interpersonal"
+    ]
+  },
+  {
+    "id": "t018",
+    "topic": "Una bicicleta",
+    "profiles": [
+      "general",
+      "conferencias"
+    ]
+  },
+  {
+    "id": "t019",
+    "topic": "La mochila de la escuela",
+    "profiles": [
+      "general",
+      "certamen"
+    ]
+  },
+  {
+    "id": "t020",
+    "topic": "El refrigerador de mi casa",
+    "profiles": [
+      "general",
+      "interpersonal"
+    ]
+  },
+  {
+    "id": "t021",
+    "topic": "La lista del súper",
+    "profiles": [
+      "general",
+      "comercial"
+    ]
+  },
+  {
+    "id": "t022",
+    "topic": "El elevador",
+    "profiles": [
+      "general",
+      "empresarial"
+    ]
+  },
+  {
+    "id": "t023",
+    "topic": "Una carta escrita a mano",
+    "profiles": [
+      "interpersonal",
+      "certamen"
+    ]
+  },
+  {
+    "id": "t024",
+    "topic": "Las notificaciones del celular",
+    "profiles": [
+      "digital",
+      "general"
+    ]
+  },
+  {
+    "id": "t025",
+    "topic": "La contraseña perfecta",
+    "profiles": [
+      "digital",
+      "general"
+    ]
+  },
+  {
+    "id": "t026",
+    "topic": "La inteligencia artificial en la vida diaria",
+    "profiles": [
+      "digital",
+      "conferencias",
+      "medios"
+    ]
+  },
+  {
+    "id": "t027",
+    "topic": "¿Las pantallas nos acercan o nos alejan?",
+    "profiles": [
+      "digital",
+      "interpersonal"
+    ]
+  },
+  {
+    "id": "t028",
+    "topic": "El primer mensaje del día",
+    "profiles": [
+      "digital",
+      "interpersonal"
+    ]
+  },
+  {
+    "id": "t029",
+    "topic": "Una semana sin redes sociales",
+    "profiles": [
+      "digital",
+      "general"
+    ]
+  },
+  {
+    "id": "t030",
+    "topic": "La foto que nunca publiqué",
+    "profiles": [
+      "digital",
+      "interpersonal"
+    ]
+  },
+  {
+    "id": "t031",
+    "topic": "Los filtros en las fotos",
+    "profiles": [
+      "digital",
+      "certamen"
+    ]
+  },
+  {
+    "id": "t032",
+    "topic": "Seguidores frente a amigos",
+    "profiles": [
+      "digital",
+      "interpersonal"
+    ]
+  },
+  {
+    "id": "t033",
+    "topic": "La reseña de cinco estrellas",
+    "profiles": [
+      "comercial",
+      "digital"
+    ]
+  },
+  {
+    "id": "t034",
+    "topic": "El video que se volvió viral",
+    "profiles": [
+      "digital",
+      "medios"
+    ]
+  },
+  {
+    "id": "t035",
+    "topic": "El teletrabajo",
+    "profiles": [
+      "empresarial",
+      "digital"
+    ]
+  },
+  {
+    "id": "t036",
+    "topic": "Las reuniones que pudieron ser un correo",
+    "profiles": [
+      "empresarial",
+      "liderazgo"
+    ]
+  },
+  {
+    "id": "t037",
+    "topic": "La primera impresión",
+    "profiles": [
+      "general",
+      "certamen",
+      "comercial"
+    ]
+  },
+  {
+    "id": "t038",
+    "topic": "Cómo pedir un aumento",
+    "profiles": [
+      "empresarial",
+      "interpersonal"
+    ]
+  },
+  {
+    "id": "t039",
+    "topic": "Lo que no te enseñan en la escuela",
+    "profiles": [
+      "general",
+      "conferencias"
+    ]
+  },
+  {
+    "id": "t040",
+    "topic": "El trabajo en equipo",
+    "profiles": [
+      "liderazgo",
+      "empresarial"
+    ]
+  },
+  {
+    "id": "t041",
+    "topic": "El jefe que me inspiró",
+    "profiles": [
+      "liderazgo",
+      "empresarial"
+    ]
+  },
+  {
+    "id": "t042",
+    "topic": "Delegar sin perder el control",
+    "profiles": [
+      "liderazgo",
+      "empresarial"
+    ]
+  },
+  {
+    "id": "t043",
+    "topic": "Liderar sin tener un cargo",
+    "profiles": [
+      "liderazgo",
+      "certamen"
+    ]
+  },
+  {
+    "id": "t044",
+    "topic": "El líder que escucha",
+    "profiles": [
+      "liderazgo",
+      "interpersonal"
+    ]
+  },
+  {
+    "id": "t045",
+    "topic": "Cómo dar una mala noticia",
+    "profiles": [
+      "liderazgo",
+      "empresarial",
+      "interpersonal"
+    ]
+  },
+  {
+    "id": "t046",
+    "topic": "Reconocer un buen trabajo",
+    "profiles": [
+      "liderazgo",
+      "empresarial"
+    ]
+  },
+  {
+    "id": "t047",
+    "topic": "El error que nos unió como equipo",
+    "profiles": [
+      "liderazgo",
+      "empresarial"
+    ]
+  },
+  {
+    "id": "t048",
+    "topic": "¿Se nace o se hace un líder?",
+    "profiles": [
+      "liderazgo",
+      "certamen",
+      "conferencias"
+    ]
+  },
+  {
+    "id": "t049",
+    "topic": "Tomar decisiones con poca información",
+    "profiles": [
+      "liderazgo",
+      "empresarial"
+    ]
+  },
+  {
+    "id": "t050",
+    "topic": "La confianza en un equipo",
+    "profiles": [
+      "liderazgo",
+      "empresarial"
+    ]
+  },
+  {
+    "id": "t051",
+    "topic": "Vender sin presionar",
+    "profiles": [
+      "comercial"
+    ]
+  },
+  {
+    "id": "t052",
+    "topic": "El cliente difícil",
+    "profiles": [
+      "comercial",
+      "empresarial"
+    ]
+  },
+  {
+    "id": "t053",
+    "topic": "¿Qué vendes realmente cuando vendes?",
+    "profiles": [
+      "comercial",
+      "empresarial"
+    ]
+  },
+  {
+    "id": "t054",
+    "topic": "Mi mejor venta",
+    "profiles": [
+      "comercial"
+    ]
+  },
+  {
+    "id": "t055",
+    "topic": "El precio frente al valor",
+    "profiles": [
+      "comercial",
+      "empresarial"
+    ]
+  },
+  {
+    "id": "t056",
+    "topic": "La objeción que más escucho",
+    "profiles": [
+      "comercial"
+    ]
+  },
+  {
+    "id": "t057",
+    "topic": "Recomendar en lugar de vender",
+    "profiles": [
+      "comercial",
+      "interpersonal"
+    ]
+  },
+  {
+    "id": "t058",
+    "topic": "Un producto que cambió mi rutina",
+    "profiles": [
+      "comercial",
+      "digital"
+    ]
+  },
+  {
+    "id": "t059",
+    "topic": "Escuchar antes de ofrecer",
+    "profiles": [
+      "comercial",
+      "interpersonal"
+    ]
+  },
+  {
+    "id": "t060",
+    "topic": "El seguimiento después de la venta",
+    "profiles": [
+      "comercial",
+      "empresarial"
+    ]
+  },
+  {
+    "id": "t061",
+    "topic": "El miedo a hablar en público",
+    "profiles": [
+      "general",
+      "conferencias"
+    ]
+  },
+  {
+    "id": "t062",
+    "topic": "La primera vez que hablé ante un grupo",
+    "profiles": [
+      "general",
+      "conferencias"
+    ]
+  },
+  {
+    "id": "t063",
+    "topic": "Los nervios antes de salir al escenario",
+    "profiles": [
+      "conferencias",
+      "certamen"
+    ]
+  },
+  {
+    "id": "t064",
+    "topic": "La sonrisa",
+    "profiles": [
+      "certamen",
+      "interpersonal",
+      "general"
+    ]
+  },
+  {
+    "id": "t065",
+    "topic": "La vergüenza",
+    "profiles": [
+      "general",
+      "interpersonal"
+    ]
+  },
+  {
+    "id": "t066",
+    "topic": "El orgullo sano",
+    "profiles": [
+      "general",
+      "certamen"
+    ]
+  },
+  {
+    "id": "t067",
+    "topic": "La envidia como señal",
+    "profiles": [
+      "interpersonal",
+      "general"
+    ]
+  },
+  {
+    "id": "t068",
+    "topic": "La alegría de las cosas pequeñas",
+    "profiles": [
+      "general",
+      "certamen"
+    ]
+  },
+  {
+    "id": "t069",
+    "topic": "La nostalgia",
+    "profiles": [
+      "general",
+      "interpersonal"
+    ]
+  },
+  {
+    "id": "t070",
+    "topic": "La calma en medio del caos",
+    "profiles": [
+      "liderazgo",
+      "general"
+    ]
+  },
+  {
+    "id": "t071",
+    "topic": "La frustración",
+    "profiles": [
+      "general",
+      "empresarial"
+    ]
+  },
+  {
+    "id": "t072",
+    "topic": "La esperanza",
+    "profiles": [
+      "certamen",
+      "general",
+      "conferencias"
+    ]
+  },
+  {
+    "id": "t073",
+    "topic": "El enojo bien canalizado",
+    "profiles": [
+      "interpersonal",
+      "liderazgo"
+    ]
+  },
+  {
+    "id": "t074",
+    "topic": "La empatía",
+    "profiles": [
+      "certamen",
+      "interpersonal",
+      "liderazgo"
+    ]
+  },
+  {
+    "id": "t075",
+    "topic": "La compasión contigo mismo",
+    "profiles": [
+      "general",
+      "interpersonal"
+    ]
+  },
+  {
+    "id": "t076",
+    "topic": "La amistad a distancia",
+    "profiles": [
+      "interpersonal",
+      "digital"
+    ]
+  },
+  {
+    "id": "t077",
+    "topic": "Pedir perdón",
+    "profiles": [
+      "interpersonal",
+      "general"
+    ]
+  },
+  {
+    "id": "t078",
+    "topic": "Decir que no",
+    "profiles": [
+      "interpersonal",
+      "empresarial",
+      "comercial"
+    ]
+  },
+  {
+    "id": "t079",
+    "topic": "Los abrazos",
+    "profiles": [
+      "interpersonal",
+      "certamen"
+    ]
+  },
+  {
+    "id": "t080",
+    "topic": "Escuchar de verdad",
+    "profiles": [
+      "interpersonal",
+      "liderazgo"
+    ]
+  },
+  {
+    "id": "t081",
+    "topic": "Una conversación pendiente",
+    "profiles": [
+      "interpersonal",
+      "general"
+    ]
+  },
+  {
+    "id": "t082",
+    "topic": "Lo que admiro de mis abuelos",
+    "profiles": [
+      "interpersonal",
+      "certamen"
+    ]
+  },
+  {
+    "id": "t083",
+    "topic": "La familia que elegimos",
+    "profiles": [
+      "interpersonal",
+      "certamen"
+    ]
+  },
+  {
+    "id": "t084",
+    "topic": "Las tradiciones familiares",
+    "profiles": [
+      "interpersonal",
+      "certamen",
+      "general"
+    ]
+  },
+  {
+    "id": "t085",
+    "topic": "La comida que me recuerda a casa",
+    "profiles": [
+      "general",
+      "interpersonal"
+    ]
+  },
+  {
+    "id": "t086",
+    "topic": "Los vecinos",
+    "profiles": [
+      "general",
+      "interpersonal"
+    ]
+  },
+  {
+    "id": "t087",
+    "topic": "La amabilidad con desconocidos",
+    "profiles": [
+      "general",
+      "certamen"
+    ]
+  },
+  {
+    "id": "t088",
+    "topic": "El voluntariado",
+    "profiles": [
+      "certamen",
+      "conferencias",
+      "medios"
+    ]
+  },
+  {
+    "id": "t089",
+    "topic": "Cuidar el planeta desde casa",
+    "profiles": [
+      "certamen",
+      "general",
+      "conferencias"
+    ]
+  },
+  {
+    "id": "t090",
+    "topic": "El reciclaje",
+    "profiles": [
+      "certamen",
+      "general"
+    ]
+  },
+  {
+    "id": "t091",
+    "topic": "El agua",
+    "profiles": [
+      "certamen",
+      "general",
+      "medios"
+    ]
+  },
+  {
+    "id": "t092",
+    "topic": "Los parques de mi ciudad",
+    "profiles": [
+      "general",
+      "certamen",
+      "medios"
+    ]
+  },
+  {
+    "id": "t093",
+    "topic": "El transporte público",
+    "profiles": [
+      "general",
+      "medios"
+    ]
+  },
+  {
+    "id": "t094",
+    "topic": "Las bibliotecas",
+    "profiles": [
+      "general",
+      "conferencias",
+      "medios"
+    ]
+  },
+  {
+    "id": "t095",
+    "topic": "El arte en la calle",
+    "profiles": [
+      "general",
+      "certamen",
+      "medios"
+    ]
+  },
+  {
+    "id": "t096",
+    "topic": "La música que me acompaña",
+    "profiles": [
+      "general",
+      "interpersonal"
+    ]
+  },
+  {
+    "id": "t097",
+    "topic": "Un libro que me cambió",
+    "profiles": [
+      "general",
+      "conferencias"
+    ]
+  },
+  {
+    "id": "t098",
+    "topic": "Aprender un idioma",
+    "profiles": [
+      "general",
+      "conferencias"
+    ]
+  },
+  {
+    "id": "t099",
+    "topic": "Aprender algo nuevo a cualquier edad",
+    "profiles": [
+      "general",
+      "conferencias"
+    ]
+  },
+  {
+    "id": "t100",
+    "topic": "El mejor maestro que tuve",
+    "profiles": [
+      "general",
+      "conferencias",
+      "certamen"
+    ]
+  },
+  {
+    "id": "t101",
+    "topic": "Estudiar frente a aprender",
+    "profiles": [
+      "general",
+      "conferencias"
+    ]
+  },
+  {
+    "id": "t102",
+    "topic": "La curiosidad",
+    "profiles": [
+      "general",
+      "conferencias"
+    ]
+  },
+  {
+    "id": "t103",
+    "topic": "Preguntar sin miedo",
+    "profiles": [
+      "general",
+      "empresarial",
+      "comercial"
+    ]
+  },
+  {
+    "id": "t104",
+    "topic": "La lectura",
+    "profiles": [
+      "general",
+      "conferencias"
+    ]
+  },
+  {
+    "id": "t105",
+    "topic": "Lo que aprendí de un fracaso",
+    "profiles": [
+      "general",
+      "conferencias",
+      "empresarial"
+    ]
+  },
+  {
+    "id": "t106",
+    "topic": "Las metas de año nuevo",
+    "profiles": [
+      "general",
+      "digital"
+    ]
+  },
+  {
+    "id": "t107",
+    "topic": "La disciplina frente a la motivación",
+    "profiles": [
+      "general",
+      "liderazgo"
+    ]
+  },
+  {
+    "id": "t108",
+    "topic": "Mi meta para los próximos cinco años",
+    "profiles": [
+      "certamen",
+      "empresarial"
+    ]
+  },
+  {
+    "id": "t109",
+    "topic": "El sueño que todavía persigo",
+    "profiles": [
+      "certamen",
+      "general"
+    ]
+  },
+  {
+    "id": "t110",
+    "topic": "Empezar de cero",
+    "profiles": [
+      "general",
+      "certamen",
+      "conferencias"
+    ]
+  },
+  {
+    "id": "t111",
+    "topic": "La constancia",
+    "profiles": [
+      "general",
+      "liderazgo"
+    ]
+  },
+  {
+    "id": "t112",
+    "topic": "Los hábitos pequeños",
+    "profiles": [
+      "general",
+      "digital"
+    ]
+  },
+  {
+    "id": "t113",
+    "topic": "Celebrar los avances",
+    "profiles": [
+      "liderazgo",
+      "general"
+    ]
+  },
+  {
+    "id": "t114",
+    "topic": "¿Qué significa para ti la belleza?",
+    "profiles": [
+      "certamen"
+    ]
+  },
+  {
+    "id": "t115",
+    "topic": "La belleza interior",
+    "profiles": [
+      "certamen"
+    ]
+  },
+  {
+    "id": "t116",
+    "topic": "La autenticidad",
+    "profiles": [
+      "certamen",
+      "interpersonal"
+    ]
+  },
+  {
+    "id": "t117",
+    "topic": "La seguridad en uno mismo",
+    "profiles": [
+      "certamen",
+      "general"
+    ]
+  },
+  {
+    "id": "t118",
+    "topic": "Tu propósito de vida",
+    "profiles": [
+      "certamen",
+      "conferencias"
+    ]
+  },
+  {
+    "id": "t119",
+    "topic": "Una causa que te mueve",
+    "profiles": [
+      "certamen",
+      "medios"
+    ]
+  },
+  {
+    "id": "t120",
+    "topic": "El papel de la juventud hoy",
+    "profiles": [
+      "certamen",
+      "liderazgo"
+    ]
+  },
+  {
+    "id": "t121",
+    "topic": "Ser un ejemplo para otros",
+    "profiles": [
+      "certamen",
+      "liderazgo"
+    ]
+  },
+  {
+    "id": "t122",
+    "topic": "La mujer que me inspira",
+    "profiles": [
+      "certamen",
+      "interpersonal"
+    ]
+  },
+  {
+    "id": "t123",
+    "topic": "La diversidad nos enriquece",
+    "profiles": [
+      "certamen",
+      "conferencias"
+    ]
+  },
+  {
+    "id": "t124",
+    "topic": "La responsabilidad social",
+    "profiles": [
+      "certamen",
+      "empresarial"
+    ]
+  },
+  {
+    "id": "t125",
+    "topic": "La belleza de mi país",
+    "profiles": [
+      "certamen",
+      "medios"
+    ]
+  },
+  {
+    "id": "t126",
+    "topic": "Qué harías con un año de reinado",
+    "profiles": [
+      "certamen",
+      "medios"
+    ]
+  },
+  {
+    "id": "t127",
+    "topic": "La corona como responsabilidad",
+    "profiles": [
+      "certamen"
+    ]
+  },
+  {
+    "id": "t128",
+    "topic": "¿Belleza con propósito o propósito con belleza?",
+    "profiles": [
+      "certamen"
+    ]
+  },
+  {
+    "id": "t129",
+    "topic": "¿Es mejor ser exitoso o feliz?",
+    "profiles": [
+      "general",
+      "certamen"
+    ]
+  },
+  {
+    "id": "t130",
+    "topic": "¿Talento o esfuerzo?",
+    "profiles": [
+      "general",
+      "certamen",
+      "liderazgo"
+    ]
+  },
+  {
+    "id": "t131",
+    "topic": "¿Viajar o ahorrar?",
+    "profiles": [
+      "general",
+      "digital"
+    ]
+  },
+  {
+    "id": "t132",
+    "topic": "¿Ciudad o campo?",
+    "profiles": [
+      "general",
+      "interpersonal"
+    ]
+  },
+  {
+    "id": "t133",
+    "topic": "¿Vale la pena decir siempre la verdad?",
+    "profiles": [
+      "interpersonal",
+      "certamen"
+    ]
+  },
+  {
+    "id": "t134",
+    "topic": "¿Mejor un plan perfecto o una acción rápida?",
+    "profiles": [
+      "liderazgo",
+      "empresarial"
+    ]
+  },
+  {
+    "id": "t135",
+    "topic": "¿Es bueno compararse con otros?",
+    "profiles": [
+      "general",
+      "digital"
+    ]
+  },
+  {
+    "id": "t136",
+    "topic": "¿El dinero da la felicidad?",
+    "profiles": [
+      "general",
+      "certamen"
+    ]
+  },
+  {
+    "id": "t137",
+    "topic": "¿Experiencia o juventud en un equipo?",
+    "profiles": [
+      "liderazgo",
+      "empresarial"
+    ]
+  },
+  {
+    "id": "t138",
+    "topic": "Si fuera invisible por un día",
+    "profiles": [
+      "general"
+    ]
+  },
+  {
+    "id": "t139",
+    "topic": "Si los perros hablaran",
+    "profiles": [
+      "general",
+      "interpersonal"
+    ]
+  },
+  {
+    "id": "t140",
+    "topic": "La peor moda que seguí",
+    "profiles": [
+      "general",
+      "digital"
+    ]
+  },
+  {
+    "id": "t141",
+    "topic": "Mi relación con el despertador",
+    "profiles": [
+      "general"
+    ]
+  },
+  {
+    "id": "t142",
+    "topic": "Si mi gato tuviera redes sociales",
+    "profiles": [
+      "digital",
+      "general"
+    ]
+  },
+  {
+    "id": "t143",
+    "topic": "La siesta como derecho universal",
+    "profiles": [
+      "general"
+    ]
+  },
+  {
+    "id": "t144",
+    "topic": "Un día sin quejas",
+    "profiles": [
+      "general",
+      "interpersonal"
+    ]
+  },
+  {
+    "id": "t145",
+    "topic": "El emprendimiento",
+    "profiles": [
+      "empresarial",
+      "comercial",
+      "conferencias"
+    ]
+  },
+  {
+    "id": "t146",
+    "topic": "Mi primer cliente",
+    "profiles": [
+      "comercial",
+      "empresarial"
+    ]
+  },
+  {
+    "id": "t147",
+    "topic": "Fracasar rápido para aprender rápido",
+    "profiles": [
+      "empresarial",
+      "conferencias"
+    ]
+  },
+  {
+    "id": "t148",
+    "topic": "Una idea de negocio en un minuto",
+    "profiles": [
+      "empresarial",
+      "comercial"
+    ]
+  },
+  {
+    "id": "t149",
+    "topic": "El servicio al cliente que recuerdo",
+    "profiles": [
+      "comercial",
+      "empresarial"
+    ]
+  },
+  {
+    "id": "t150",
+    "topic": "La marca personal",
+    "profiles": [
+      "digital",
+      "empresarial",
+      "medios"
+    ]
+  },
+  {
+    "id": "t151",
+    "topic": "Tu nombre como reputación",
+    "profiles": [
+      "empresarial",
+      "medios",
+      "comercial"
+    ]
+  },
+  {
+    "id": "t152",
+    "topic": "Cómo hablar con un periodista",
+    "profiles": [
+      "medios"
+    ]
+  },
+  {
+    "id": "t153",
+    "topic": "Una noticia que me dio esperanza",
+    "profiles": [
+      "medios",
+      "certamen"
+    ]
+  },
+  {
+    "id": "t154",
+    "topic": "Informarse sin saturarse",
+    "profiles": [
+      "medios",
+      "digital"
+    ]
+  },
+  {
+    "id": "t155",
+    "topic": "Comunicar en tiempos de crisis",
+    "profiles": [
+      "medios",
+      "liderazgo",
+      "empresarial"
+    ]
+  },
+  {
+    "id": "t156",
+    "topic": "El poder de una buena pregunta",
+    "profiles": [
+      "conferencias",
+      "medios",
+      "empresarial"
+    ]
+  },
+  {
+    "id": "t157",
+    "topic": "La sencillez",
+    "profiles": [
+      "general",
+      "conferencias"
+    ]
+  },
+  {
+    "id": "t158",
+    "topic": "El tiempo libre",
+    "profiles": [
+      "general",
+      "interpersonal"
+    ]
+  },
+  {
+    "id": "t159",
+    "topic": "El descanso como inversión",
+    "profiles": [
+      "empresarial",
+      "general"
+    ]
+  },
+  {
+    "id": "t160",
+    "topic": "El éxito",
+    "profiles": [
+      "certamen",
+      "empresarial",
+      "general"
+    ]
+  }
+]

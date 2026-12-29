@@ -1,0 +1,159 @@
+{
+  "id": "epizeuxis",
+  "level": "principiante",
+  "pronunciation": "e-pi-ZEU-xis",
+  "alsoIn": ["emocion"],
+  "simple": "Es repetir una misma palabra dos o más veces seguidas, sin nada en medio, para darle fuerza: «nunca, nunca, nunca».",
+  "technical": "Figura de repetición que consiste en reiterar de forma inmediata y contigua una misma palabra o grupo breve de palabras, sin términos intermedios (solo pausas o comas). En la tradición hispana también se conoce como geminación o reduplicación.",
+  "purpose": "Intensifica una idea, transmite emoción o urgencia y fija en la memoria la palabra que más importa.",
+  "when": "Úsala para subrayar la idea central, expresar una emoción genuina o marcar una prioridad. Evítala en exceso o con palabras poco importantes: si todo se repite, nada destaca.",
+  "how": [
+    "Identifica la palabra que resume tu mensaje o tu emoción.",
+    "Repítela dos o tres veces seguidas, sin palabras intermedias.",
+    "Separa cada repetición con una pausa breve y cambia ligeramente la intensidad de la voz.",
+    "Después de repetirla, explica o concreta lo que significa para que no quede como un grito vacío."
+  ],
+  "formula": "X, X, X: …",
+  "formulaNote": "Es una forma de construirla, no la única. Dos repeticiones bastan muchas veces («ahora, ahora»), y puede ir al inicio, en medio o al final de la frase.",
+  "ordinary": {
+    "before": "Lo más importante para que el proyecto salga bien es la comunicación.",
+    "after": "¿Qué va a sacar adelante este proyecto? Comunicación, comunicación, comunicación."
+  },
+  "examples": [
+    { "context": "certamen", "text": "Por eso hoy solo puedo decir: gracias, gracias, gracias a cada persona que creyó en este proyecto cuando nadie más lo hacía.", "note": "La repetición transmite una gratitud que una sola palabra no alcanza." },
+    { "context": "liderazgo", "text": "Este trimestre tenemos una sola prioridad: el cliente, el cliente, el cliente.", "note": "Repite un grupo breve para dejar clarísima la prioridad." },
+    { "context": "entrevista", "text": "Si algo aprendí en ese puesto fue a escuchar, escuchar, escuchar antes de proponer.", "note": "La repetición muestra que fue un aprendizaje profundo, no un detalle." },
+    { "context": "cotidiano", "text": "Despacio, despacio, que no hay prisa; ya casi llegamos.", "note": "La repetición calma: el ritmo lento de la frase imita lo que pide." },
+    { "context": "conferencia", "text": "Cuando los nervios suben, vuelve a lo básico: respira, respira, respira.", "note": "La repetición funciona casi como una instrucción que el público puede seguir en ese momento." },
+    { "context": "debate", "text": "Datos, datos: eso es lo que le falta a esta propuesta antes de votarse.", "note": "Dos repeticiones bastan para subrayar la objeción sin sonar agresivo." },
+    { "context": "redes", "text": "Constancia, constancia, constancia. Ese es todo el secreto que tengo para compartirte hoy.", "note": "Abre la publicación con un golpe rítmico fácil de recordar." }
+  ],
+  "incorrect": [
+    { "text": "Gracias, muchas gracias, de verdad, muchísimas gracias.", "why": "Las repeticiones están separadas por otras palabras y cambian de forma. Es una insistencia que crece, más cercana a la gradación que a la epizeuxis." },
+    { "text": "Juntos empezamos y juntos vamos a terminar.", "why": "La palabra «juntos» se repite al inicio de dos partes distintas: es anáfora, no repetición inmediata." },
+    { "text": "Es muy, muy, muy, muy, muy, muy importante que lean el reglamento.", "why": "Es epizeuxis, pero mal usada: repetir tantas veces una palabra sin carga emocional suena exagerado y le quita seriedad al mensaje." }
+  ],
+  "mistakes": [
+    "Repetir palabras de relleno («muy», «bueno») en lugar de la palabra clave.",
+    "Decir las repeticiones con el mismo tono y velocidad, como una lista monótona.",
+    "Usarla varias veces en la misma intervención hasta que pierde efecto.",
+    "Repetir sin explicar después qué significa la palabra repetida."
+  ],
+  "differences": [
+    { "vs": "anafora", "text": "La anáfora repite una palabra al inicio de frases distintas, separadas por otras palabras; la epizeuxis la repite de inmediato, una tras otra." },
+    { "vs": "anadiplosis", "text": "La anadiplosis repite la última palabra de una frase al inicio de la siguiente para encadenarlas; la epizeuxis la repite seguida dentro de la misma unidad, para intensificar." },
+    { "vs": "exclamacion-retorica", "text": "Con frecuencia la epizeuxis se dice en tono exclamativo, pero no necesita serlo: puede ser serena («despacio, despacio»). La exclamación expresa emoción por la entonación, no por la repetición." }
+  ],
+  "naturalness": [
+    "Repite solo palabras que de verdad sientas; la epizeuxis delata cuando la emoción es fingida.",
+    "Juega con la voz: cada repetición un poco más suave o un poco más intensa.",
+    "Una por intervención suele ser suficiente; guárdala para tu mensaje central.",
+    "Acompáñala con un gesto sencillo o una mirada al público en cada repetición."
+  ],
+  "identify": [
+    {
+      "type": "single",
+      "prompt": "¿Cuál de estas frases contiene una epizeuxis?",
+      "options": [
+        "Hoy decidimos, hoy actuamos, hoy cambiamos.",
+        "Lo que busco es calma. Calma para pensar.",
+        "Ánimo, ánimo, que lo más difícil ya pasó.",
+        "Trabajamos y reímos y aprendimos."
+      ],
+      "answers": [2],
+      "explanation": "La palabra «ánimo» se repite de forma inmediata, sin palabras intermedias.",
+      "optionNotes": [
+        "Es anáfora: «hoy» abre cada miembro, pero entre repeticiones hay otras palabras.",
+        "Es anadiplosis: «calma» cierra una frase y abre la siguiente.",
+        "Correcta: repetición inmediata y seguida.",
+        "Es polisíndeton: se repite la conjunción «y»."
+      ]
+    },
+    {
+      "type": "multi",
+      "prompt": "Selecciona todas las frases que contienen epizeuxis.",
+      "options": [
+        "Calma, calma: vamos a resolverlo juntos.",
+        "Cada error cuenta y cada acierto también.",
+        "Practica, practica, practica, y el miedo se irá haciendo pequeño.",
+        "Quiero menos excusas y más resultados."
+      ],
+      "answers": [0, 2],
+      "explanation": "En «calma, calma» y en «practica, practica, practica» la palabra se repite de inmediato, sin nada en medio.",
+      "optionNotes": [
+        "Correcta: dos repeticiones seguidas de «calma».",
+        "Repite «cada» al inicio de dos miembros (anáfora), con otras palabras en medio.",
+        "Correcta: tres repeticiones inmediatas de «practica».",
+        "Es una antítesis entre excusas y resultados."
+      ]
+    },
+    {
+      "type": "single",
+      "prompt": "Vas a cerrar una plática para jóvenes. ¿Qué cierre usa mejor la epizeuxis?",
+      "options": [
+        "Les pido que lean, que pregunten y que no se rindan.",
+        "No dejen de intentarlo, no dejen de soñar, no dejen de preguntar.",
+        "Inténtenlo, inténtenlo, inténtenlo: el primer intento casi nunca es el bueno, y está bien.",
+        "El intento es el inicio; el inicio, el camino."
+      ],
+      "answers": [2],
+      "explanation": "Repite de inmediato la palabra clave y luego explica por qué importa, que es el uso más efectivo de la epizeuxis.",
+      "optionNotes": [
+        "Es una enumeración de tres peticiones.",
+        "Es anáfora con «no dejen de».",
+        "Correcta: repetición inmediata seguida de una explicación.",
+        "Es una concatenación (anadiplosis en cadena)."
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "type": "transform",
+      "instruction": "Transforma la frase usando una epizeuxis.",
+      "original": "Para mejorar como orador hay que practicar mucho.",
+      "hints": ["¿Cuál es la palabra que resume la idea?", "Repítela dos o tres veces seguidas y luego cierra con una frase breve."],
+      "solutions": [
+        "¿Quieres hablar mejor? Practica, practica, practica. No hay otro atajo.",
+        "Ensayar, ensayar: así se pierde el miedo al escenario.",
+        "El secreto no tiene misterio: práctica, práctica, práctica, aunque al principio te dé vergüenza."
+      ]
+    },
+    {
+      "type": "transform",
+      "instruction": "Convierte esta indicación de líder en una frase con epizeuxis que transmita urgencia sin sonar agresiva.",
+      "original": "Es importante que nos enfoquemos en la seguridad durante esta obra.",
+      "hints": ["La palabra clave es «seguridad».", "Después de repetirla, di qué significa en la práctica."],
+      "solutions": [
+        "En esta obra hay tres reglas: seguridad, seguridad, seguridad. Casco puesto, área señalizada y nadie trabaja solo.",
+        "Antes que la rapidez, antes que el costo: seguridad, seguridad. Nadie se va a casa lastimado."
+      ]
+    },
+    {
+      "type": "construct",
+      "instruction": "Crea una frase original con epizeuxis para agradecer a tu equipo al final de un proyecto difícil.",
+      "original": null,
+      "hints": ["Elige una palabra que exprese lo que sientes: gracias, juntos, lo logramos…", "Repítela y añade una razón concreta de tu propia experiencia con el equipo."],
+      "solutions": [
+        "Juntos, juntos, siempre juntos: así sacamos adelante cada entrega de este año.",
+        "Gracias, gracias de verdad. Sin sus noches de revisión este proyecto no existiría."
+      ]
+    }
+  ],
+  "oral": [
+    { "prompt": "Habla 30 segundos sobre lo que más valoras en una amistad. Usa una epizeuxis con la palabra clave.", "context": "cotidiano", "prepSeconds": 10, "speakSeconds": 30, "minUses": 1 },
+    { "prompt": "Motiva en 60 segundos a tu equipo antes de una semana intensa. Usa dos epizeuxis y varía la intensidad de tu voz en cada una.", "context": "liderazgo", "prepSeconds": 20, "speakSeconds": 60, "minUses": 2 },
+    { "prompt": "Cierra una presentación de 90 segundos sobre una causa que te importe con tres momentos de epizeuxis distintos, sin que suenen gritados ni ensayados.", "context": "certamen", "prepSeconds": 30, "speakSeconds": 90, "minUses": 3 }
+  ],
+  "professional": {
+    "context": "presentacion",
+    "prompt": "Presentas los resultados de tu área y quieres que todos recuerden la prioridad del próximo trimestre. Construye un cierre de 40 segundos que incluya una epizeuxis y una explicación concreta."
+  },
+  "combinesWith": ["exclamacion-retorica", "llamado-accion", "pregunta-retorica", "tricolon"],
+  "selfCheck": [
+    "Puedo explicar con mis palabras qué es una epizeuxis.",
+    "La distingo de la anáfora y de la anadiplosis.",
+    "Elijo bien la palabra que vale la pena repetir.",
+    "Varío la voz en cada repetición para que no suene monótona.",
+    "Sé cuándo una repetición deja de dar fuerza y empieza a cansar."
+  ]
+}

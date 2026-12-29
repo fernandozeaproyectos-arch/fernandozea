@@ -1,0 +1,223 @@
+{
+  "id": "exclamacion-retorica",
+  "level": "principiante",
+  "pronunciation": null,
+  "alsoIn": ["impacto"],
+  "simple": "Es expresar con intensidad una emoción (asombro, alegría, indignación, admiración) en forma de exclamación para contagiarla al público.",
+  "technical": "Figura de pensamiento, llamada también exclamatio o ecfonesis en la tradición clásica, que consiste en manifestar de forma enfática y espontánea un sentimiento mediante un enunciado exclamativo. Su función no es informar, sino transmitir la emoción del hablante y provocarla en el oyente.",
+  "purpose": "Transmite emoción auténtica, marca los momentos culminantes de tu intervención y despierta la energía del público.",
+  "when": "Úsala en momentos de clímax, celebración, reconocimiento o indignación justificada. Evítala si la emoción no es genuina o si la usas a cada momento: pierde fuerza y suena exagerada.",
+  "how": [
+    "Identifica el momento de mayor carga emocional de tu mensaje.",
+    "Define qué emoción quieres transmitir: asombro, gratitud, orgullo, indignación, alegría.",
+    "Exprésala en una frase breve y exclamativa («¡Qué…!», «¡Cuánto…!», «¡Cómo…!»).",
+    "Acompáñala con tu voz y tu cuerpo: tono, volumen y expresión facial coherentes.",
+    "Después, haz una pausa y continúa con tu idea en tono normal."
+  ],
+  "formula": "¡Qué / Cuánto / Cómo + [emoción o cualidad]!",
+  "formulaNote": "Es la estructura más frecuente, pero no la única. También puede ser una frase completa dicha con énfasis («¡Lo logramos!») o una interjección seguida de la idea.",
+  "ordinary": {
+    "before": "El equipo hizo un trabajo muy bueno este año.",
+    "after": "¡Qué año hemos tenido! Cada meta que parecía lejana hoy está cumplida gracias a ustedes."
+  },
+  "examples": [
+    {
+      "context": "liderazgo",
+      "text": "¡Cuánto hemos crecido! Hace un año éramos cuatro personas en una oficina prestada y hoy llenamos esta sala.",
+      "note": "La exclamación abre; el contraste con un dato propio la respalda."
+    },
+    {
+      "context": "certamen",
+      "text": "¡Qué privilegio es poder representar a mi gente en este escenario!",
+      "note": "Expresa gratitud y emoción genuina ante el jurado."
+    },
+    {
+      "context": "conferencia",
+      "text": "Hay niños que aprenden matemáticas con piedritas porque no tienen cuadernos. ¡Y todavía nos quejamos de que el internet está lento!",
+      "note": "Indignación respetuosa que invita a la reflexión."
+    },
+    {
+      "context": "cotidiano",
+      "text": "¡Cómo pasa el tiempo! Ayer te enseñaba a andar en bicicleta y hoy te estás graduando.",
+      "note": "Emoción familiar que conecta con cualquier persona."
+    },
+    {
+      "context": "ventas",
+      "text": "¡Mire nada más este acabado! Pase la mano y sienta la diferencia.",
+      "note": "Transmite entusiasmo genuino por el producto e invita a probarlo."
+    },
+    {
+      "context": "redes",
+      "text": "¡Lo logramos! Después de seis meses de prueba y error, nuestro primer taller presencial está lleno.",
+      "note": "Celebración que comparte el logro con la comunidad."
+    }
+  ],
+  "incorrect": [
+    {
+      "text": "¿Acaso no merecemos un futuro mejor?",
+      "why": "Es una pregunta retórica, no una exclamación. Ambas son figuras afectivas, pero su forma es distinta."
+    },
+    {
+      "text": "¡Buenos días! ¡Hoy les voy a hablar de presupuestos! ¡El primer punto es la tabla dos! ¡El segundo punto es la tabla tres!",
+      "why": "Exclamar todo, incluso información neutra, no transmite emoción: cansa y resta credibilidad. La exclamación retórica se reserva para la carga emocional."
+    }
+  ],
+  "mistakes": [
+    "Exclamar en cada frase, hasta que nada suena importante.",
+    "Fingir una emoción que no sientes; el público lo percibe.",
+    "Escribir la exclamación pero decirla con voz plana.",
+    "Usarla para descalificar o burlarse de alguien."
+  ],
+  "differences": [
+    {
+      "vs": "pregunta-retorica",
+      "text": "La pregunta retórica plantea algo que no espera respuesta para hacer pensar; la exclamación retórica expresa directamente una emoción. Pueden ir juntas: «¿Cuántas veces lo intentamos? ¡Y cuántas lo logramos!»."
+    },
+    {
+      "vs": "apostrofe",
+      "text": "El apóstrofe se dirige a alguien o algo ausente, a menudo con tono exclamativo («¡Oh, tierra mía!»); la exclamación retórica no necesita interlocutor: solo expresa el sentimiento."
+    },
+    {
+      "vs": "hiperbole",
+      "text": "La hipérbole exagera el contenido; la exclamación intensifica la emoción con que se dice. Una exclamación puede ser completamente literal: «¡Lo logramos!»."
+    }
+  ],
+  "naturalness": [
+    "Úsala solo cuando de verdad sientas la emoción que expresas.",
+    "Una o dos exclamaciones bien colocadas valen más que diez seguidas.",
+    "Deja que tu rostro y tu voz acompañen lo que dices.",
+    "Después de exclamar, baja el ritmo para que el momento respire."
+  ],
+  "identify": [
+    {
+      "type": "single",
+      "prompt": "¿Cuál de estas frases es una exclamación retórica?",
+      "options": [
+        "¿Quién no ha sentido miedo alguna vez?",
+        "¡Qué orgullo verlos convertidos en profesionistas!",
+        "La reunión empieza a las nueve.",
+        "Imagina tu vida dentro de cinco años."
+      ],
+      "answers": [1],
+      "explanation": "Expresa con intensidad una emoción (orgullo) mediante una exclamación.",
+      "optionNotes": [
+        "Es una pregunta retórica.",
+        "Correcta: expresa orgullo de forma enfática.",
+        "Es información neutra.",
+        "Es una visualización."
+      ]
+    },
+    {
+      "type": "multi",
+      "prompt": "Selecciona las frases que son exclamaciones retóricas.",
+      "options": [
+        "¡Cuánta generosidad cabe en una persona tan joven!",
+        "¡Abran la página diez del manual!",
+        "¡Qué hermoso es volver a casa!",
+        "¿Qué haremos mañana?"
+      ],
+      "answers": [0, 2],
+      "explanation": "Ambas expresan emociones (admiración y alegría) con intensidad.",
+      "optionNotes": [
+        "Correcta: expresa admiración.",
+        "Es una orden en tono exclamativo, no expresa una emoción del hablante.",
+        "Correcta: expresa alegría y nostalgia.",
+        "Es una pregunta real."
+      ]
+    },
+    {
+      "type": "single",
+      "prompt": "Al cerrar un evento de reconocimiento a voluntarios, ¿qué frase usa mejor la exclamación retórica?",
+      "options": [
+        "Agradecemos la participación de los voluntarios.",
+        "¡Cuántas vidas han tocado sin pedir nada a cambio!",
+        "Los voluntarios participaron en diez actividades.",
+        "¿Los voluntarios participaron?"
+      ],
+      "answers": [1],
+      "explanation": "Transmite admiración y gratitud con intensidad en el momento culminante.",
+      "optionNotes": [
+        "Agradecimiento formal sin carga exclamativa.",
+        "Correcta: exclamación que transmite admiración.",
+        "Es un dato informativo.",
+        "Es una pregunta."
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "type": "transform",
+      "instruction": "Transforma la frase en una exclamación retórica que transmita emoción.",
+      "original": "Me da gusto verlos a todos aquí.",
+      "hints": [
+        "Empieza con «¡Qué…!» o «¡Cuánto…!».",
+        "Añade un detalle que justifique la emoción."
+      ],
+      "solutions": [
+        "¡Qué alegría ver esta sala llena de caras conocidas!",
+        "¡Cuánto los extrañaba! Verlos aquí después de tanto tiempo me llena el corazón."
+      ]
+    },
+    {
+      "type": "transform",
+      "instruction": "Agrega una exclamación retórica al cierre de esta noticia para tu equipo.",
+      "original": "Cerramos el proyecto antes de la fecha límite.",
+      "hints": [
+        "Piensa en la emoción del equipo: orgullo, alivio, celebración.",
+        "Puede ir antes o después del dato."
+      ],
+      "solutions": [
+        "Cerramos el proyecto cuatro días antes de la fecha límite. ¡Qué equipo tan extraordinario tengo!",
+        "¡Lo hicimos! Entregamos antes de tiempo y sin desvelos de último minuto."
+      ]
+    },
+    {
+      "type": "construct",
+      "instruction": "Crea una exclamación retórica para abrir un discurso en la graduación de tu generación.",
+      "original": null,
+      "hints": [
+        "Elige la emoción del momento: nostalgia, orgullo o gratitud.",
+        "Hazla breve y deja una pausa después."
+      ],
+      "solutions": [
+        "¡Cuántas desveladas, cuántos cafés y cuántas risas nos trajeron hasta aquí!",
+        "¡Qué rápido se fueron estos años y qué lejos llegamos juntos!"
+      ]
+    }
+  ],
+  "oral": [
+    {
+      "prompt": "Comparte en 30 segundos una buena noticia reciente de tu vida e incluye una exclamación retórica genuina.",
+      "context": "cotidiano",
+      "prepSeconds": 10,
+      "speakSeconds": 30,
+      "minUses": 1
+    },
+    {
+      "prompt": "Felicita en 60 segundos a un equipo por un logro, usando dos exclamaciones retóricas en los momentos de mayor emoción.",
+      "context": "liderazgo",
+      "prepSeconds": 15,
+      "speakSeconds": 60,
+      "minUses": 2
+    },
+    {
+      "prompt": "Durante 90 segundos, habla de una injusticia que te preocupe con indignación respetuosa: usa dos exclamaciones y cierra con una propuesta concreta.",
+      "context": "debate",
+      "prepSeconds": 30,
+      "speakSeconds": 90,
+      "minUses": 2
+    }
+  ],
+  "professional": {
+    "context": "certamen",
+    "prompt": "En tu discurso final del certamen, dedica 45 segundos a agradecer a quienes te acompañaron. Incluye una exclamación retórica en el momento de mayor emoción y sostenla con tu voz y tu mirada."
+  },
+  "combinesWith": ["pregunta-retorica", "anafora", "hiperbole", "llamado-accion"],
+  "selfCheck": [
+    "Puedo explicar qué es una exclamación retórica y en qué se distingue de una pregunta retórica.",
+    "Uso exclamaciones solo en momentos de verdadera carga emocional.",
+    "Acompaño la exclamación con mi voz, mi rostro y mi cuerpo.",
+    "Evito exclamar información neutra o repetirla en exceso.",
+    "Mis exclamaciones suenan auténticas, no actuadas."
+  ]
+}

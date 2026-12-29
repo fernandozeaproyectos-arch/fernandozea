@@ -1,0 +1,160 @@
+{
+  "id": "realidad-posibilidad",
+  "level": "intermedio",
+  "pronunciation": null,
+  "alsoIn": ["impacto", "argumentos"],
+  "simple": "Consiste en mostrar primero cómo son las cosas hoy y después cómo podrían ser, para que el público sienta la distancia entre ambas y quiera recorrerla.",
+  "technical": "Estrategia discursiva que estructura el mensaje en torno a la tensión entre la situación actual (lo que es) y una situación alcanzable y mejor (lo que podría ser). Puede presentarse una sola vez o alternarse varias veces a lo largo de una intervención, y suele resolverse proponiendo el camino o la acción que acerca una a la otra.",
+  "purpose": "Genera motivación al hacer visible una brecha: reconoce honestamente el presente, despierta el deseo de algo mejor y prepara el terreno para una propuesta o un llamado a la acción.",
+  "when": "Funciona en visiones de liderazgo, causas sociales, propuestas de cambio, presentaciones de producto y respuestas de certamen. Evítalo si tienes que pintar la realidad peor de lo que es para que el contraste funcione, o si la posibilidad que ofreces no es alcanzable.",
+  "how": [
+    "Describe la realidad actual con hechos concretos y respeto, sin dramatizar ni culpar a nadie.",
+    "Plantea la posibilidad: cómo se vería la misma situación si las cosas cambiaran.",
+    "Usa el mismo elemento en ambas partes (la misma persona, el mismo lugar, el mismo momento) para que el contraste se note.",
+    "Si la intervención es larga, alterna varias veces entre «hoy» y «podría ser».",
+    "Cierra mostrando el puente: qué decisión o acción nos lleva de una a otra."
+  ],
+  "formula": "Hoy [realidad concreta]. Imagina que [posibilidad alcanzable]. La diferencia entre las dos es [acción o decisión].",
+  "formulaNote": "Es una forma de construirlo, no la única. También funcionan estructuras como «Esto es lo que vemos… / Esto es lo que podríamos ver…», «Lo que es / lo que puede ser», o alternar varias parejas de frases a lo largo de un discurso.",
+  "ordinary": {
+    "before": "Necesitamos mejorar la atención a clientes.",
+    "after": "Hoy, un cliente con un problema espera en la línea, repite su historia tres veces y cuelga sin solución. Podría llamarnos, hablar con una sola persona y colgar con su problema resuelto. Lo que nos separa de eso es una decisión: darle a cada asesor autoridad para resolver."
+  },
+  "examples": [
+    { "context": "liderazgo", "text": "Hoy nuestras reuniones duran una hora y salimos sin decisiones. Podrían durar veinte minutos y terminar con un responsable y una fecha para cada tema. Lo único que tenemos que cambiar es llegar con la agenda leída.", "note": "Mismo elemento (las reuniones) en realidad y posibilidad, y un puente concreto." },
+    { "context": "certamen", "text": "En mi comunidad hay jóvenes con talento enorme que terminan la secundaria sin saber que existe una carrera para ellos. Yo quiero una comunidad donde cada uno conozca al menos tres caminos posibles antes de decidir.", "note": "Reconoce la realidad con respeto y plantea una posibilidad específica." },
+    { "context": "ventas", "text": "Ahora mismo su equipo pasa los viernes conciliando hojas de cálculo. Con este sistema, el viernes podría ser el día en que revisan resultados y planean la semana siguiente.", "note": "Contraste concreto del mismo día de la semana." },
+    { "context": "conferencia", "text": "Hoy muchos de nosotros sabemos exactamente qué queremos decir, pero nos quedamos callados en la reunión. Imagina levantar la mano con calma, decir tu idea en tres frases y ver cómo el equipo la anota.", "note": "Alterna la experiencia común del público con la posibilidad que ofrece la plática." },
+    { "context": "cotidiano", "text": "Ahora el parque de la esquina está lleno de basura y nadie lo usa. Con dos sábados de trabajo entre vecinos, podría volver a ser el lugar donde los niños juegan después de la escuela.", "note": "Situación cercana, posibilidad alcanzable y un esfuerzo concreto." },
+    { "context": "presentacion", "text": "Lo que es: cada área guarda su información en su propia carpeta y nadie encuentra nada. Lo que puede ser: un solo tablero donde cualquier persona encuentra el dato que necesita en un minuto.", "note": "Estructura explícita «lo que es / lo que puede ser» para una presentación interna." },
+    { "context": "redes", "text": "Hoy abres el celular para revisar un mensaje y una hora después sigues ahí. Podrías abrirlo, responder y volver a tu vida en dos minutos. Te comparto cómo lo logré.", "note": "Contraste breve y reconocible, ideal para enganchar y abrir un contenido." }
+  ],
+  "incorrect": [
+    { "text": "Todo está terrible, nadie hace nada bien y este país no tiene remedio.", "why": "Solo describe una realidad exagerada y negativa. No hay posibilidad ni camino, y la exageración resta credibilidad." },
+    { "text": "Imaginen un mundo donde nadie vuelva a tener un problema nunca más.", "why": "La posibilidad es inalcanzable y no parte de una realidad concreta. Sin un presente reconocible ni un futuro creíble, no hay contraste útil." },
+    { "text": "No es un gasto, es una inversión.", "why": "Es una antítesis breve que reencuadra una idea. No describe una situación actual ni una situación posible." }
+  ],
+  "mistakes": [
+    "Exagerar lo mal que está el presente para que la posibilidad parezca más brillante.",
+    "Ofrecer una posibilidad tan grande que nadie la cree alcanzable.",
+    "Cambiar de elemento entre la realidad y la posibilidad, de modo que el contraste se pierde.",
+    "Culpar al público por la realidad actual en lugar de invitarlo a cambiarla.",
+    "Plantear la brecha y no decir cómo se recorre."
+  ],
+  "differences": [
+    { "vs": "antitesis", "text": "La antítesis es una figura que opone dos ideas contrarias en una frase breve y simétrica. El contraste entre realidad y posibilidad es una estrategia de estructura: compara una situación actual con una situación alcanzable y puede desarrollarse a lo largo de varias frases o de todo un discurso. Una antítesis puede servir para formular ese contraste." },
+    { "vs": "escenarios-futuros", "text": "La proyección de escenarios futuros describe a dónde llevan distintas decisiones. El contraste entre realidad y posibilidad parte siempre del presente y lo compara con algo mejor; su fuerza está en la brecha entre ambos." },
+    { "vs": "visualizacion", "text": "La visualización invita a imaginar una escena con detalle. En este recurso, la visualización suele usarse para pintar la posibilidad, pero lo esencial es la comparación con la realidad actual." }
+  ],
+  "naturalness": [
+    "Describe la realidad con empatía: el público debe reconocerse sin sentirse juzgado.",
+    "Cambia ligeramente el tono al pasar a la posibilidad: un poco más de energía y apertura.",
+    "Usa marcadores sencillos como «hoy» y «podría» en lugar de anunciar la estructura.",
+    "Mantén la posibilidad concreta y pequeña al principio; puedes ampliarla después."
+  ],
+  "identify": [
+    {
+      "type": "single",
+      "prompt": "¿Cuál de estas frases usa el contraste entre realidad y posibilidad?",
+      "options": [
+        "El liderazgo es servicio, no poder.",
+        "Hoy los pacientes esperan horas para recibir un resultado; podrían recibirlo en su teléfono el mismo día si conectamos el laboratorio con el consultorio.",
+        "¿Cuántas veces has querido empezar de nuevo?",
+        "La paciencia es amarga, pero su fruto es dulce."
+      ],
+      "answers": [1],
+      "explanation": "Describe una situación actual concreta, la compara con una situación posible y menciona qué la haría realidad.",
+      "optionNotes": [
+        "Es una antítesis breve que define un concepto.",
+        "Correcta: realidad, posibilidad y puente en la misma intervención.",
+        "Es una pregunta retórica.",
+        "Es una antítesis con metáfora, no compara una situación actual con una posible."
+      ]
+    },
+    {
+      "type": "multi",
+      "prompt": "Selecciona las intervenciones que construyen bien el contraste entre realidad y posibilidad.",
+      "options": [
+        "Hoy la biblioteca cierra a las cinco y los estudiantes que trabajan nunca la usan. Si abriera hasta las nueve, sería su segundo hogar.",
+        "Nuestro mundo es un desastre total y nada va a cambiar.",
+        "Ahora mismo tus ideas se quedan en tu libreta. Podrían estar en la mesa de decisiones la próxima semana si te animas a presentarlas.",
+        "Un buen líder escucha más de lo que habla."
+      ],
+      "answers": [0, 2],
+      "explanation": "Las correctas describen un presente concreto y una posibilidad alcanzable con el mismo elemento.",
+      "optionNotes": [
+        "Correcta: el mismo lugar en dos situaciones, con un cambio concreto que las une.",
+        "Solo describe una realidad exagerada, sin posibilidad.",
+        "Correcta: realidad reconocible, posibilidad cercana y acción.",
+        "Es una afirmación sobre liderazgo, sin contraste de situaciones."
+      ]
+    },
+    {
+      "type": "single",
+      "prompt": "Una participante de certamen habla de su causa. ¿Qué fragmento usa este recurso?",
+      "options": [
+        "Mi causa es la educación porque creo en ella con todo mi corazón.",
+        "La educación es la llave que abre todas las puertas.",
+        "Hoy, en mi municipio, muchas niñas dejan la escuela para cuidar a sus hermanos. Con una guardería comunitaria, esas mismas niñas podrían terminar la preparatoria.",
+        "Educación, educación y más educación."
+      ],
+      "answers": [2],
+      "explanation": "Compara la situación real de las niñas hoy con la posibilidad concreta que abriría una guardería comunitaria.",
+      "optionNotes": [
+        "Expresa convicción, pero no contrasta situaciones.",
+        "Es una metáfora.",
+        "Correcta: mismas protagonistas, realidad actual y posibilidad alcanzable.",
+        "Es una repetición enfática."
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "type": "transform",
+      "instruction": "Transforma la frase en un contraste entre realidad y posibilidad.",
+      "original": "Tenemos que usar mejor la tecnología en el salón de clases.",
+      "hints": ["Describe qué pasa hoy con la tecnología en un salón concreto.", "Describe cómo se vería ese mismo salón si se usara bien, y qué haría falta."],
+      "solutions": [
+        "Hoy las tabletas del salón se usan para ver videos mientras el maestro descansa. Podrían usarse para que cada alumno practique a su ritmo mientras el maestro acompaña a quien más lo necesita.",
+        "Ahora el proyector solo sirve para mostrar diapositivas llenas de texto. Con una capacitación de una tarde, podría convertirse en la ventana a un museo, un laboratorio o una entrevista en vivo."
+      ]
+    },
+    {
+      "type": "transform",
+      "instruction": "Convierte esta queja en un contraste constructivo entre realidad y posibilidad.",
+      "original": "En esta oficina nadie se comunica.",
+      "hints": ["Describe la realidad con un hecho concreto y sin culpar a nadie.", "Plantea cómo sería ese mismo hecho con una pequeña mejora."],
+      "solutions": [
+        "Hoy nos enteramos de los cambios del proyecto por pasillo. Con diez minutos de junta cada lunes, nos enteraríamos todos al mismo tiempo y con la información completa.",
+        "Ahora cada área descubre los problemas de la otra cuando ya son urgentes. Si compartiéramos un tablero sencillo, los veríamos venir con una semana de anticipación."
+      ]
+    },
+    {
+      "type": "construct",
+      "instruction": "Crea un contraste entre realidad y posibilidad para abrir una plática sobre hábitos de lectura frente a padres de familia.",
+      "original": null,
+      "hints": ["Parte de una escena cotidiana que los padres reconozcan en casa.", "Ofrece una posibilidad pequeña y alcanzable, con el mismo momento del día."],
+      "solutions": [
+        "Hoy, a la hora de la cena, cada quien mira su pantalla. Imaginen esa misma mesa con un libro abierto y diez minutos de lectura en voz alta antes de dormir.",
+        "Ahora los fines de semana empiezan con la televisión encendida. Podrían empezar con una visita a la biblioteca y un libro elegido por los niños."
+      ]
+    }
+  ],
+  "oral": [
+    { "prompt": "Habla 45 segundos sobre algo de tu rutina que te gustaría mejorar. Describe cómo es hoy y cómo podría ser.", "context": "cotidiano", "prepSeconds": 15, "speakSeconds": 45, "minUses": 1 },
+    { "prompt": "Presenta en 60 segundos una propuesta para un problema de tu escuela o trabajo usando dos contrastes entre realidad y posibilidad, y termina con el primer paso.", "context": "presentacion", "prepSeconds": 20, "speakSeconds": 60, "minUses": 2 },
+    { "prompt": "Pronuncia un mensaje inspirador de 2 minutos sobre una causa que te importe, alternando tres veces entre «lo que es» y «lo que podría ser», sin exagerar la realidad y cerrando con una acción.", "context": "conferencia", "prepSeconds": 40, "speakSeconds": 120, "minUses": 3 }
+  ],
+  "professional": {
+    "context": "certamen",
+    "prompt": "El jurado te pregunta: «¿Por qué elegiste tu causa social?». Construye una respuesta de 45 segundos que contraste la realidad actual de tu comunidad con la posibilidad que tu proyecto quiere abrir."
+  },
+  "combinesWith": ["llamado-accion", "anafora", "visualizacion", "escenarios-futuros"],
+  "selfCheck": [
+    "Puedo explicar con mis palabras en qué consiste el contraste entre realidad y posibilidad.",
+    "Describo la realidad con hechos concretos y sin exagerar ni culpar.",
+    "Planteo posibilidades alcanzables usando el mismo elemento que en la realidad.",
+    "Distingo este recurso de una antítesis y de la proyección de escenarios futuros.",
+    "Cierro el contraste mostrando el camino o la acción que une ambas situaciones."
+  ]
+}

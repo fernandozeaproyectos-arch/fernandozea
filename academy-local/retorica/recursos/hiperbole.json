@@ -1,0 +1,222 @@
+{
+  "id": "hiperbole",
+  "level": "principiante",
+  "pronunciation": "i-PÉR-bo-le",
+  "alsoIn": ["impacto"],
+  "simple": "Es exagerar a propósito, de forma evidente, para resaltar una idea o una emoción. Nadie la toma al pie de la letra.",
+  "technical": "Figura de pensamiento (tradicionalmente clasificada también como tropo) que consiste en aumentar o disminuir de manera desmesurada las cualidades, cantidades o acciones de algo, sin intención de engañar, para intensificar la expresión. La exageración debe ser reconocible como tal por el público.",
+  "purpose": "Intensifica una emoción, subraya la importancia de algo, aporta humor y hace que una idea sea más expresiva y fácil de recordar.",
+  "when": "Funciona en momentos de humor, en historias y para enfatizar una emoción. Evítala cuando presentes datos, resultados o compromisos: ahí la exageración se confunde con falsedad y daña tu credibilidad.",
+  "how": [
+    "Identifica la emoción o la cualidad que quieres resaltar (cansancio, alegría, tamaño, espera).",
+    "Llévala a un extremo imposible o claramente desproporcionado.",
+    "Asegúrate de que el público entienda que es una exageración y no un dato.",
+    "Úsala una vez, en el momento justo, y vuelve al tono normal."
+  ],
+  "formula": "Tan [cualidad] que [consecuencia imposible].",
+  "formulaNote": "Es una forma común de construirla, no la única. También funcionan cantidades desmesuradas («te lo dije mil veces») o comparaciones extremas («pesa una tonelada»).",
+  "ordinary": {
+    "before": "Esperé mucho tiempo en la fila del banco.",
+    "after": "Esperé tanto en la fila del banco que cuando llegué a la ventanilla ya me había crecido la barba."
+  },
+  "examples": [
+    {
+      "context": "cotidiano",
+      "text": "Tengo tanta hambre que me comería una vaca entera.",
+      "note": "Exageración evidente y coloquial para expresar el hambre."
+    },
+    {
+      "context": "conferencia",
+      "text": "La primera vez que hablé en público, mis rodillas temblaban tanto que el micrófono registró un terremoto.",
+      "note": "El humor de la exageración genera complicidad con el público."
+    },
+    {
+      "context": "liderazgo",
+      "text": "Este equipo ha resuelto problemas que parecían imposibles; si mañana nos piden mover una montaña, primero preguntamos a qué hora.",
+      "note": "Exalta la capacidad del equipo con una exageración positiva."
+    },
+    {
+      "context": "certamen",
+      "text": "Mi mamá tiene un corazón tan grande que en mi casa siempre cabe una persona más en la mesa.",
+      "note": "Exageración afectiva que retrata una cualidad real."
+    },
+    {
+      "context": "redes",
+      "text": "Revisé mi correo después de vacaciones y tengo mensajes hasta el año que viene.",
+      "note": "Breve y con humor, ideal para una publicación."
+    },
+    {
+      "context": "presentacion",
+      "text": "Antes de este sistema, encontrar un documento en nuestro servidor era como buscar una aguja en un pajar del tamaño del país.",
+      "note": "Exagera una frase hecha para describir un problema que todos vivieron."
+    }
+  ],
+  "incorrect": [
+    {
+      "text": "Nuestro producto ha sido usado por millones de personas en todo el planeta.",
+      "why": "Se presenta como un dato, no como una exageración evidente. Si no es verdad, no es hipérbole: es una afirmación falsa que daña tu credibilidad."
+    },
+    {
+      "text": "Hoy hace un poco más de calor que ayer.",
+      "why": "No hay exageración; es una descripción moderada. La hipérbole necesita desmesura reconocible."
+    }
+  ],
+  "mistakes": [
+    "Exagerar datos, cifras o resultados en contextos donde el público espera precisión.",
+    "Usar tantas hipérboles que ya nada parece importante.",
+    "Recurrir solo a frases gastadas («me muero de risa») sin creatividad.",
+    "Exagerar defectos de otras personas: puede sonar a burla y ofender."
+  ],
+  "differences": [
+    {
+      "vs": "dato-sorprendente",
+      "text": "El dato sorprendente debe ser verdadero y verificable; la hipérbole es una exageración que el público reconoce como imposible. Confundirlas lleva a decir falsedades."
+    },
+    {
+      "vs": "litote",
+      "text": "La hipérbole exagera hacia arriba o hacia abajo de forma desmesurada; la litote atenúa negando lo contrario («no está nada mal») para decir más diciendo menos."
+    },
+    {
+      "vs": "lenguaje-sensorial",
+      "text": "El lenguaje sensorial describe con precisión lo que se percibe; la hipérbole lo deforma a propósito para enfatizar. Pueden combinarse: «el café estaba tan caliente que me derritió la cuchara»."
+    }
+  ],
+  "naturalness": [
+    "Dila con una ligera sonrisa o un gesto que muestre que estás exagerando.",
+    "Inventa tus propias hipérboles en lugar de repetir frases hechas.",
+    "Úsala en historias y momentos ligeros; regresa a la precisión cuando des datos.",
+    "Haz una pausa después para que el público disfrute la imagen."
+  ],
+  "identify": [
+    {
+      "type": "single",
+      "prompt": "¿Cuál de estas frases contiene una hipérbole?",
+      "options": [
+        "Hoy estudié durante tres horas.",
+        "Estudié tanto que se me acabaron las neuronas del mes.",
+        "Estudiar es sembrar para el futuro.",
+        "¿Para qué estudiar si no aplicas lo que aprendes?"
+      ],
+      "answers": [1],
+      "explanation": "Exagera de forma evidente el esfuerzo de estudiar.",
+      "optionNotes": [
+        "Es un dato preciso, sin exageración.",
+        "Correcta: exageración imposible y reconocible.",
+        "Es una metáfora.",
+        "Es una pregunta retórica."
+      ]
+    },
+    {
+      "type": "multi",
+      "prompt": "Selecciona las frases que son hipérboles.",
+      "options": [
+        "Esta maleta pesa una tonelada.",
+        "El reporte tiene veinte páginas.",
+        "Te he llamado un millón de veces.",
+        "La ciudad despertó con el canto de los pájaros."
+      ],
+      "answers": [0, 2],
+      "explanation": "«Una tonelada» y «un millón de veces» son exageraciones evidentes.",
+      "optionNotes": [
+        "Correcta: peso desmesurado.",
+        "Es un dato real.",
+        "Correcta: cantidad imposible.",
+        "Es una personificación (la ciudad despierta)."
+      ]
+    },
+    {
+      "type": "single",
+      "prompt": "En una presentación de resultados, ¿cuál de estas frases es un uso inadecuado de la exageración?",
+      "options": [
+        "Este trimestre crecimos en todos los mercados del universo.",
+        "Este trimestre crecimos en tres de nuestras cuatro regiones.",
+        "Los resultados de este trimestre muestran que el esfuerzo valió la pena.",
+        "Hubo noches en que la oficina parecía nuestra segunda casa."
+      ],
+      "answers": [0],
+      "explanation": "En un informe de resultados el público espera precisión; exagerar cifras o alcances confunde y resta credibilidad, aunque la frase sea evidentemente exagerada.",
+      "optionNotes": [
+        "Correcta como uso inadecuado: exageración en el lugar donde se esperan datos.",
+        "Es un dato preciso y adecuado.",
+        "Es una valoración sin exageración.",
+        "Es una exageración leve en la parte anecdótica; ahí sí puede funcionar."
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "type": "transform",
+      "instruction": "Transforma la frase usando una hipérbole.",
+      "original": "Estoy muy cansado después del viaje.",
+      "hints": [
+        "Lleva el cansancio a un extremo imposible.",
+        "Prueba la estructura «tan… que…»."
+      ],
+      "solutions": [
+        "Estoy tan cansado que podría dormir de pie hasta el próximo año.",
+        "Después de ese viaje, mis piernas pidieron vacaciones sin mí."
+      ]
+    },
+    {
+      "type": "transform",
+      "instruction": "Agrega una hipérbole con humor a esta anécdota para una presentación.",
+      "original": "Mi primera computadora era muy lenta.",
+      "hints": [
+        "Exagera cuánto tardaba en hacer algo sencillo.",
+        "Asegúrate de que sea claramente imposible para que se entienda como humor."
+      ],
+      "solutions": [
+        "Mi primera computadora era tan lenta que le daba clic a un archivo, me iba a desayunar y todavía estaba pensando.",
+        "Con mi primera computadora, abrir un documento era un plan de fin de semana."
+      ]
+    },
+    {
+      "type": "construct",
+      "instruction": "Crea una hipérbole positiva para agradecer a alguien en un brindis.",
+      "original": null,
+      "hints": [
+        "Elige una cualidad real de la persona (paciencia, generosidad, alegría).",
+        "Exagérala con cariño y sin ridiculizarla."
+      ],
+      "solutions": [
+        "Mi hermana tiene tanta paciencia que podría enseñarle a leer a una piedra.",
+        "La risa de mi abuelo es tan contagiosa que hasta los vecinos se reían sin saber de qué."
+      ]
+    }
+  ],
+  "oral": [
+    {
+      "prompt": "Cuenta en 30 segundos una mañana caótica usando al menos dos hipérboles con humor.",
+      "context": "cotidiano",
+      "prepSeconds": 10,
+      "speakSeconds": 30,
+      "minUses": 2
+    },
+    {
+      "prompt": "Presenta en 60 segundos un problema que tu público conoce bien, exagerándolo con una hipérbole, y después ofrece una solución con datos precisos.",
+      "context": "presentacion",
+      "prepSeconds": 20,
+      "speakSeconds": 60,
+      "minUses": 1
+    },
+    {
+      "prompt": "Durante 90 segundos, rinde homenaje a una persona que admiras usando tres hipérboles afectivas sin perder la sinceridad.",
+      "context": "certamen",
+      "prepSeconds": 30,
+      "speakSeconds": 90,
+      "minUses": 3
+    }
+  ],
+  "professional": {
+    "context": "conferencia",
+    "prompt": "Abre una conferencia con una anécdota breve sobre tus nervios al hablar en público que incluya una hipérbole con humor, y luego conecta con el tema en 45 segundos."
+  },
+  "combinesWith": ["anecdota-personal", "simil", "exclamacion-retorica"],
+  "selfCheck": [
+    "Puedo explicar qué es una hipérbole y por qué no es una mentira.",
+    "Distingo una hipérbole de un dato sorprendente.",
+    "Creo hipérboles propias, no solo frases hechas.",
+    "Evito exagerar cuando mi público espera datos precisos.",
+    "Uso la hipérbole con humor y respeto, sin burlarme de nadie."
+  ]
+}

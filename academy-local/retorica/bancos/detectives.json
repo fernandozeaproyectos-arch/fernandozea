@@ -1,0 +1,684 @@
+[
+  {
+    "id": "f01",
+    "text": "¿De verdad creemos que un cliente vuelve a una tienda donde nadie lo saludó al entrar?",
+    "context": "ventas",
+    "resources": [
+      "pregunta-retorica"
+    ],
+    "explanation": "Pregunta retórica: se formula una pregunta cuya respuesta es obvia («no») y no se espera que nadie conteste; sirve para que el equipo llegue por sí mismo a la conclusión."
+  },
+  {
+    "id": "f02",
+    "text": "¿Qué aprendí en mi primer año como gerente? Que escuchar a tiempo ahorra semanas de correcciones.",
+    "context": "entrevista",
+    "resources": [
+      "hipofora"
+    ],
+    "explanation": "Hipófora: la persona plantea la pregunta «¿Qué aprendí…?» y ella misma la responde de inmediato («Que escuchar a tiempo…»). A diferencia de la pregunta retórica, aquí sí hay respuesta explícita."
+  },
+  {
+    "id": "f03",
+    "text": "Para hablar bien en público, primero tuve que aprender a callar.",
+    "context": "conferencia",
+    "resources": [
+      "paradoja"
+    ],
+    "explanation": "Paradoja: une dos ideas que parecen contradictorias (hablar bien gracias a callar) y que cobran sentido al pensarlas: aprender a hacer pausas y a escuchar mejora la forma de hablar."
+  },
+  {
+    "id": "f04",
+    "text": "Voy a decir algo que quizá no les guste: en esta empresa sobran juntas y faltan decisiones.",
+    "context": "negocios",
+    "resources": [
+      "afirmacion-provocadora",
+      "antitesis"
+    ],
+    "explanation": "Afirmación provocadora: el hablante anuncia y lanza una tesis incómoda para sacudir al público («quizá no les guste…»). Antítesis: «sobran juntas» se opone a «faltan decisiones» (sobrar/faltar) en dos miembros simétricos."
+  },
+  {
+    "id": "f05",
+    "text": "De los 40 clientes que nos dejaron este año, 31 nunca habían recibido una sola llamada nuestra después de la primera compra.",
+    "context": "negocios",
+    "resources": [
+      "dato-sorprendente"
+    ],
+    "explanation": "Dato sorprendente: una cifra propia del negocio (31 de 40) revela algo inesperado y obliga a prestar atención. El dato es del propio hablante, no una estadística externa."
+  },
+  {
+    "id": "f06",
+    "text": "Eran las seis de la mañana y yo estaba sentada en el coche, frente a la oficina donde tendría mi primera entrevista de trabajo, repasando mis respuestas en voz baja.",
+    "context": "conferencia",
+    "resources": [
+      "apertura-narrativa",
+      "anecdota-personal"
+    ],
+    "explanation": "Apertura narrativa: la intervención empieza situando una escena concreta (hora, lugar, acción) en lugar de un saludo o una tesis. Anécdota personal: lo que se narra es una experiencia vivida por la propia oradora («yo estaba sentada…»)."
+  },
+  {
+    "id": "f07",
+    "text": "La directora abrió el sobre frente a todo el equipo, leyó en silencio y levantó la mirada. Nadie dijo una palabra. Lo que anunció en ese momento se los cuento al final de esta charla.",
+    "context": "conferencia",
+    "resources": [
+      "suspenso-narrativo"
+    ],
+    "explanation": "Suspenso narrativo: la historia se detiene justo antes del desenlace («Lo que anunció… se los cuento al final») para mantener la atención del público durante toda la charla."
+  },
+  {
+    "id": "f08",
+    "text": "Miedo escénico, viejo compañero: hoy no vas a decidir por mí.",
+    "context": "certamen",
+    "resources": [
+      "apostrofe",
+      "prosopopeya"
+    ],
+    "explanation": "Apóstrofe: la oradora interrumpe su discurso para dirigirse directamente a alguien que no es el público, en este caso al miedo («Miedo escénico, viejo compañero: …»). Prosopopeya: al miedo se le trata como a una persona que acompaña y que podría «decidir»."
+  },
+  {
+    "id": "f09",
+    "text": "Una panadera de mi colonia perdió su local por una inundación. En lugar de cerrar, empezó a vender desde la ventana de su casa y les pidió a sus clientes que corrieran la voz. Un año después abrió dos sucursales. Cuando alguien me dice que no tiene recursos para empezar, pienso en esa ventana.",
+    "context": "conferencia",
+    "resources": [
+      "storytelling"
+    ],
+    "explanation": "Storytelling: se cuenta una historia completa con personaje (la panadera), conflicto (la inundación), acción (vender desde la ventana) y desenlace (las sucursales), y al final se conecta con el mensaje que el orador quiere dejar."
+  },
+  {
+    "id": "f10",
+    "text": "La primera vez que presenté ante un consejo directivo se me olvidó el nombre de mi propio proyecto. Me reí y lo reconocí en voz alta. Desde entonces sé que un tropiezo bien manejado puede acercarte al público.",
+    "context": "entrevista",
+    "resources": [
+      "anecdota-personal"
+    ],
+    "explanation": "Anécdota personal: un episodio breve y real de la vida del hablante («La primera vez que presenté…») que ilustra una lección concreta y lo muestra humano y creíble."
+  },
+  {
+    "id": "f11",
+    "text": "Imagina que entras a una sala llena, que todas las miradas se dirigen a ti y que, en lugar de miedo, sientes ganas de empezar.",
+    "context": "conferencia",
+    "resources": [
+      "visualizacion"
+    ],
+    "explanation": "Visualización: se invita al público a construir mentalmente una escena («Imagina que entras…») y a vivirla desde dentro, para que experimente la sensación que el orador quiere provocar."
+  },
+  {
+    "id": "f12",
+    "text": "Cuando abras la caja vas a sentir primero el aroma a madera y, al pasar la mano, una superficie tan lisa que parece seda.",
+    "context": "ventas",
+    "resources": [
+      "lenguaje-sensorial",
+      "simil"
+    ],
+    "explanation": "Lenguaje sensorial: el mensaje apela al olfato («aroma a madera») y al tacto («al pasar la mano»). Símil: la superficie se compara explícitamente con la seda mediante un nexo comparativo («tan lisa que parece seda»)."
+  },
+  {
+    "id": "f13",
+    "text": "Le he explicado este procedimiento a mi equipo un millón de veces, y hoy por fin entendí que el problema no era mi equipo, sino mi explicación.",
+    "context": "liderazgo",
+    "resources": [
+      "hiperbole",
+      "antitesis"
+    ],
+    "explanation": "Hipérbole: «un millón de veces» exagera a propósito para expresar cansancio. Antítesis: «no era mi equipo, sino mi explicación» contrapone el supuesto culpable con el verdadero."
+  },
+  {
+    "id": "f14",
+    "text": "Los números de este trimestre nos están gritando que algo cambió en el mercado.",
+    "context": "negocios",
+    "resources": [
+      "prosopopeya"
+    ],
+    "explanation": "Prosopopeya o personificación: a los números se les atribuye una acción humana, «gritar», para transmitir lo evidente y urgente de lo que muestran."
+  },
+  {
+    "id": "f15",
+    "text": "¡Cuánto talento se pierde en los equipos solo porque nadie se anima a preguntar!",
+    "context": "redes",
+    "resources": [
+      "exclamacion-retorica"
+    ],
+    "explanation": "Exclamación retórica: la frase no informa de manera neutra, sino que expresa con intensidad una emoción (lamento, asombro) a través de la forma exclamativa «¡Cuánto…!»."
+  },
+  {
+    "id": "f16",
+    "text": "Una de mis alumnas me escribió la semana pasada: «Por primera vez hablé en la junta sin que me temblara la voz, y mi jefa me pidió que presentara el proyecto completo».",
+    "context": "redes",
+    "resources": [
+      "testimonio"
+    ],
+    "explanation": "Testimonio: se cede la voz a una persona que vivió el resultado (la alumna) y se reproducen sus palabras; la experiencia de un tercero respalda el mensaje con más fuerza que la propia afirmación."
+  },
+  {
+    "id": "f17",
+    "text": "Tu currículum es la puerta; la entrevista es la casa que el reclutador quiere conocer.",
+    "context": "entrevista",
+    "resources": [
+      "metafora",
+      "paralelismo"
+    ],
+    "explanation": "Metáfora: el currículum se identifica con «la puerta» y la entrevista con «la casa», sin nexo comparativo. Paralelismo: las dos partes, separadas por punto y coma, repiten la misma estructura («X es la…; Y es la…»)."
+  },
+  {
+    "id": "f18",
+    "text": "Preparar un discurso se parece a planear un viaje: si no sabes a dónde quieres llegar, cualquier ruta te parecerá buena y terminarás cargando una maleta llena de cosas que no necesitas.",
+    "context": "presentacion",
+    "resources": [
+      "analogia"
+    ],
+    "explanation": "Analogía: no se limita a comparar dos cosas, sino que traslada relaciones de un ámbito conocido (destino, ruta, maleta) a otro (objetivo, estructura, contenido que sobra) para explicar por qué hay que definir el propósito del discurso."
+  },
+  {
+    "id": "f19",
+    "text": "Una buena pausa en un discurso es como el silencio antes de que empiece la música: prepara el oído.",
+    "context": "conferencia",
+    "resources": [
+      "simil"
+    ],
+    "explanation": "Símil: compara la pausa con el silencio previo a la música mediante el nexo explícito «es como», y señala en qué se parecen (preparan al oyente)."
+  },
+  {
+    "id": "f20",
+    "text": "La empatía en el servicio se nota en los detalles; por ejemplo, cuando el mesero recuerda que la última vez pediste el café sin azúcar.",
+    "context": "ventas",
+    "resources": [
+      "ejemplificacion"
+    ],
+    "explanation": "Ejemplificación: una idea abstracta (la empatía en el servicio) se vuelve concreta con un caso reconocible, introducido con «por ejemplo»."
+  },
+  {
+    "id": "f21",
+    "text": "Para la reunión del lunes necesito el presupuesto actualizado, la lista de proveedores, el calendario de entregas, los contratos pendientes y las dudas de cada área.",
+    "context": "negocios",
+    "resources": [
+      "enumeracion"
+    ],
+    "explanation": "Enumeración: se acumulan, uno tras otro, los elementos de un mismo conjunto (lo que se necesita para la reunión). Al tener cinco elementos no busca el ritmo cerrado de un tricolon, sino la claridad de un inventario."
+  },
+  {
+    "id": "f22",
+    "text": "Para mí, liderar es hacerse responsable de que otras personas puedan dar lo mejor de sí.",
+    "context": "certamen",
+    "resources": [
+      "definicion"
+    ],
+    "explanation": "Definición: la oradora explica qué significa para ella un concepto («liderar es…»), fijando el sentido con el que lo va a usar y mostrando su postura."
+  },
+  {
+    "id": "f23",
+    "text": "Necesitamos simplificar el proceso de compra. Dicho de otra forma: si un cliente tiene que llamarnos para poder pagar, ya lo perdimos.",
+    "context": "negocios",
+    "resources": [
+      "reformulacion"
+    ],
+    "explanation": "Reformulación: la misma idea se repite con otras palabras, más concretas, tras el marcador «Dicho de otra forma», para asegurarse de que se entienda."
+  },
+  {
+    "id": "f24",
+    "text": "Llevo diez años viviendo de mi pluma: escribo guiones para empresas y discursos para eventos.",
+    "context": "entrevista",
+    "resources": [
+      "metonimia"
+    ],
+    "explanation": "Metonimia: «mi pluma» designa la actividad de escribir, nombrando el instrumento en lugar del oficio (relación de contigüidad, no de semejanza)."
+  },
+  {
+    "id": "f25",
+    "text": "En esta empresa hay muchas cabezas pensando y pocas manos dispuestas a ejecutar.",
+    "context": "liderazgo",
+    "resources": [
+      "sinecdoque",
+      "antitesis"
+    ],
+    "explanation": "Sinécdoque: «cabezas» y «manos» nombran a las personas a través de una de sus partes. Antítesis: «muchas cabezas pensando» se opone a «pocas manos dispuestas a ejecutar» (muchas/pocas, pensar/ejecutar)."
+  },
+  {
+    "id": "f26",
+    "text": "Gracias a la mujer que me dio la vida y me enseñó a levantar la voz con respeto.",
+    "context": "certamen",
+    "resources": [
+      "perifrasis"
+    ],
+    "explanation": "Perífrasis: en lugar de decir «mi mamá», la oradora la nombra con un rodeo descriptivo («la mujer que me dio la vida…») que añade emoción y significado."
+  },
+  {
+    "id": "f27",
+    "text": "La médica del trabajo, que lleva quince años atendiendo a nuestro personal, recomendó que las pausas activas sean diarias, y por eso propongo incluirlas en el horario.",
+    "context": "liderazgo",
+    "resources": [
+      "argumento-autoridad"
+    ],
+    "explanation": "Argumento de autoridad: la propuesta se apoya en la recomendación de una especialista pertinente (la médica del trabajo), cuya experiencia se menciona para justificar su credibilidad."
+  },
+  {
+    "id": "f28",
+    "text": "Durante tres meses medimos el tiempo de respuesta en mi equipo: antes del nuevo sistema tardábamos dos días en contestar un correo; ahora lo contestamos el mismo día. Por eso propongo extenderlo a toda la empresa.",
+    "context": "presentacion",
+    "resources": [
+      "argumento-evidencias"
+    ],
+    "explanation": "Argumento basado en evidencias: la conclusión (extender el sistema) se sostiene en datos medidos por el propio equipo durante tres meses, no en opiniones."
+  },
+  {
+    "id": "f29",
+    "text": "Como dejamos de responder los mensajes del fin de semana, los clientes empezaron a escribir el lunes a primera hora, y eso saturó al equipo toda la mañana.",
+    "context": "negocios",
+    "resources": [
+      "causa-efecto"
+    ],
+    "explanation": "Argumento de causa y efecto: se encadena una causa (no responder el fin de semana) con sus consecuencias (mensajes acumulados el lunes, equipo saturado)."
+  },
+  {
+    "id": "f30",
+    "text": "Si nadie le pediría a un médico que opere sin revisar los estudios del paciente, tampoco deberíamos pedirle a un equipo que entregue un proyecto sin conocer las necesidades del cliente.",
+    "context": "debate",
+    "resources": [
+      "argumento-analogia"
+    ],
+    "explanation": "Argumento por analogía: se razona que lo que aceptamos en un caso (el médico debe revisar antes de operar) debe aplicarse a otro caso semejante (el equipo debe conocer al cliente antes de entregar). Aquí la comparación no solo explica: sirve de prueba."
+  },
+  {
+    "id": "f31",
+    "text": "Todo producto que sale de esta planta pasa por control de calidad. Este lote salió de esta planta. Por lo tanto, este lote pasó por control de calidad.",
+    "context": "presentacion",
+    "resources": [
+      "argumento-deductivo"
+    ],
+    "explanation": "Argumento deductivo: de una premisa general («todo producto…») y una particular («este lote salió…») se sigue necesariamente la conclusión. Es un silogismo completo."
+  },
+  {
+    "id": "f32",
+    "text": "En enero, febrero y marzo, cada vez que publicamos un video corto, las consultas de nuestra tienda se duplicaron al día siguiente. Todo indica que el formato corto le funciona a nuestra audiencia.",
+    "context": "redes",
+    "resources": [
+      "argumento-inductivo",
+      "argumento-evidencias"
+    ],
+    "explanation": "Argumento inductivo: de varios casos observados (tres meses) se extrae una conclusión general probable («todo indica que…»). Argumento basado en evidencias: los casos son datos medidos por el propio negocio."
+  },
+  {
+    "id": "f33",
+    "text": "Es cierto que el nuevo horario nos obliga a llegar más temprano; aun así, a cambio salimos a tiempo para comer con nuestras familias.",
+    "context": "liderazgo",
+    "resources": [
+      "concesion"
+    ],
+    "explanation": "Concesión: se reconoce primero una desventaja real («Es cierto que…») y después se presenta el argumento que pesa más («aun así…»). Admitir el punto débil aumenta la credibilidad."
+  },
+  {
+    "id": "f34",
+    "text": "Se dice que hablar en público es un talento con el que se nace. No lo es: en mis talleres he visto a personas muy tímidas convertirse, con práctica, en expositoras claras y seguras.",
+    "context": "conferencia",
+    "resources": [
+      "refutacion",
+      "argumento-evidencias"
+    ],
+    "explanation": "Refutación: se presenta una creencia común («Se dice que…») y se rebate de forma directa («No lo es»). Argumento basado en evidencias: la réplica se apoya en lo que la oradora ha observado en sus propios talleres."
+  },
+  {
+    "id": "f35",
+    "text": "Quizá estén pensando que no tenemos presupuesto para capacitar al personal. Precisamente por eso lo propongo: capacitar cuesta menos que corregir los mismos errores cada mes.",
+    "context": "negocios",
+    "resources": [
+      "procatalepsis"
+    ],
+    "explanation": "Procatalepsis: el orador se adelanta a la objeción que el público probablemente tiene («Quizá estén pensando que…») y la responde antes de que alguien la plantee."
+  },
+  {
+    "id": "f36",
+    "text": "No puedes exigir puntualidad si tú llegas tarde a cada junta.",
+    "context": "liderazgo",
+    "resources": [
+      "entimema"
+    ],
+    "explanation": "Entimema: es un razonamiento con una premisa implícita que el público completa solo: «quien exige algo debe cumplirlo primero». No hace falta decirla para que el argumento funcione."
+  },
+  {
+    "id": "f37",
+    "text": "Vengo a hablar por quienes trabajan de noche, por quienes estudian después del trabajo, por quienes nunca han tenido un micrófono enfrente.",
+    "context": "certamen",
+    "resources": [
+      "anafora",
+      "tricolon"
+    ],
+    "explanation": "Anáfora: la expresión «por quienes» se repite al inicio de cada miembro. Tricolon: son exactamente tres miembros paralelos que cierran la idea con ritmo."
+  },
+  {
+    "id": "f38",
+    "text": "Cuando el cliente duda, escúchalo. Cuando el cliente se enoja, escúchalo. Cuando el cliente se va, todavía escúchalo.",
+    "context": "ventas",
+    "resources": [
+      "epifora",
+      "anafora",
+      "tricolon"
+    ],
+    "explanation": "Epífora: cada frase termina con la misma palabra, «escúchalo». Anáfora: cada frase empieza igual, «Cuando el cliente». Tricolon: la estructura se repite tres veces, y la tercera sorprende con «todavía»."
+  },
+  {
+    "id": "f39",
+    "text": "En las ventas, hablar es fácil; escuchar es lo que cierra el trato.",
+    "context": "ventas",
+    "resources": [
+      "antitesis"
+    ],
+    "explanation": "Antítesis: se contraponen dos acciones (hablar/escuchar) y su valor (lo fácil frente a lo que realmente da resultado), separadas por el punto y coma."
+  },
+  {
+    "id": "f40",
+    "text": "Nuestro servicio es rápido, sencillo y confiable.",
+    "context": "ventas",
+    "resources": [
+      "tricolon"
+    ],
+    "explanation": "Tricolon: tres adjetivos de extensión parecida, agrupados para dar una sensación de idea completa y fácil de recordar."
+  },
+  {
+    "id": "f41",
+    "text": "Mi abuela me enseñó a cocinar sin receta; mi abuelo me enseñó a reparar sin manual.",
+    "context": "cotidiano",
+    "resources": [
+      "paralelismo"
+    ],
+    "explanation": "Paralelismo: las dos oraciones repiten la misma estructura sintáctica (sujeto + me enseñó a + verbo + sin + sustantivo), y esa simetría hace que se recuerden juntas. No hay oposición de ideas: ambas expresan lo mismo con ejemplos distintos."
+  },
+  {
+    "id": "f42",
+    "text": "Fácil fue la decisión; el camino, difícil.",
+    "context": "entrevista",
+    "resources": [
+      "quiasmo",
+      "antitesis"
+    ],
+    "explanation": "Quiasmo: los elementos se ordenan en cruz (adjetivo–sustantivo / sustantivo–adjetivo: fácil… decisión; camino… difícil). Antítesis: fácil se opone a difícil."
+  },
+  {
+    "id": "f43",
+    "text": "No hablamos para que nos escuchen; escuchamos para saber de qué hablar.",
+    "context": "conferencia",
+    "resources": [
+      "antimetabole",
+      "antitesis"
+    ],
+    "explanation": "Antimetábole: se repiten las mismas palabras en orden inverso (hablar–escuchar / escuchar–hablar); es un tipo particular de quiasmo con palabras idénticas. Antítesis: la estructura «No…; sí…» opone la idea rechazada a la que se defiende."
+  },
+  {
+    "id": "f44",
+    "text": "Primero dudé, luego lo intenté, después lo logré y hoy lo enseño.",
+    "context": "entrevista",
+    "resources": [
+      "gradacion"
+    ],
+    "explanation": "Gradación: los elementos se ordenan de menor a mayor intensidad (dudar, intentar, lograr, enseñar), de modo que cada paso supera al anterior."
+  },
+  {
+    "id": "f45",
+    "text": "Toda gran presentación empieza con una pregunta, una pregunta que el público no sabía que tenía.",
+    "context": "conferencia",
+    "resources": [
+      "anadiplosis"
+    ],
+    "explanation": "Anadiplosis: la última expresión de un miembro («una pregunta») se repite al comienzo del siguiente, encadenando las ideas."
+  },
+  {
+    "id": "f46",
+    "text": "Esa noche, al bajar del escenario, solo podía repetir: gracias, gracias, gracias.",
+    "context": "certamen",
+    "resources": [
+      "epizeuxis"
+    ],
+    "explanation": "Epizeuxis: la misma palabra («gracias») se repite de forma inmediata y seguida, sin otras palabras en medio, para expresar intensidad emocional."
+  },
+  {
+    "id": "f47",
+    "text": "Llegué temprano, saludé, conecté la computadora, respiré hondo, empecé.",
+    "context": "presentacion",
+    "resources": [
+      "asindeton"
+    ],
+    "explanation": "Asíndeton: se omiten las conjunciones entre los elementos (no aparece ninguna «y»), lo que acelera el ritmo y transmite agilidad."
+  },
+  {
+    "id": "f48",
+    "text": "Y revisamos, y corregimos, y volvimos a revisar, y por fin entregamos un informe del que todo el equipo se siente orgulloso.",
+    "context": "liderazgo",
+    "resources": [
+      "polisindeton"
+    ],
+    "explanation": "Polisíndeton: la conjunción «y» se repite más de lo necesario delante de cada elemento, lo que hace sentir el esfuerzo largo y acumulado."
+  },
+  {
+    "id": "f49",
+    "text": "Con calma, claridad y constancia se construye una carrera.",
+    "context": "presentacion",
+    "resources": [
+      "aliteracion",
+      "tricolon"
+    ],
+    "explanation": "Aliteración: se repite el sonido /k/ en «con», «calma», «claridad», «constancia» y «construye». Tricolon: tres sustantivos agrupados como fórmula completa."
+  },
+  {
+    "id": "f50",
+    "text": "Lo que más recuerdo de ese día es el silencio ensordecedor del auditorio justo antes de anunciar a la ganadora.",
+    "context": "certamen",
+    "resources": [
+      "oximoron"
+    ],
+    "explanation": "Oxímoron: se unen en una misma expresión dos términos de sentido opuesto («silencio» y «ensordecedor») para describir un silencio tan tenso que se sentía con fuerza."
+  },
+  {
+    "id": "f51",
+    "text": "Claro, porque llegar veinte minutos tarde a la junta es la mejor forma de demostrar que valoramos el tiempo de los demás.",
+    "context": "liderazgo",
+    "resources": [
+      "ironia"
+    ],
+    "explanation": "Ironía: se dice lo contrario de lo que se piensa («la mejor forma de demostrar…») y el contexto y el tono dejan claro que el mensaje real es el opuesto."
+  },
+  {
+    "id": "f52",
+    "text": "No es poca cosa que un equipo nuevo haya cerrado su primer contrato en dos semanas.",
+    "context": "negocios",
+    "resources": [
+      "litote"
+    ],
+    "explanation": "Litote: se afirma algo negando su contrario («no es poca cosa» = es un gran logro), con un efecto de modestia que, en realidad, resalta el mérito."
+  },
+  {
+    "id": "f53",
+    "text": "Antes de salir de esta sala, escriban en una tarjeta una conversación pendiente que van a tener esta semana, y pónganle fecha.",
+    "context": "conferencia",
+    "resources": [
+      "llamado-accion"
+    ],
+    "explanation": "Llamado a la acción: el orador cierra pidiendo al público una acción concreta, inmediata y verificable (escribir, ponerle fecha)."
+  },
+  {
+    "id": "f54",
+    "text": "Si no digitalizamos los pedidos este año, el próximo diciembre volveremos a trabajar de noche para alcanzar a surtir todo.",
+    "context": "negocios",
+    "resources": [
+      "escenarios-futuros"
+    ],
+    "explanation": "Proyección de escenarios futuros: se describe cómo será el futuro concreto si no se toma una decisión hoy, para que el público sienta su peso."
+  },
+  {
+    "id": "f55",
+    "text": "Hoy atendemos a cincuenta familias desde una bodega prestada. Con un local propio podríamos atender al triple y abrir talleres para los jóvenes de la colonia.",
+    "context": "presentacion",
+    "resources": [
+      "realidad-posibilidad"
+    ],
+    "explanation": "Contraste entre realidad y posibilidad: se presenta primero la situación actual («Hoy atendemos…») y después lo que podría lograrse («Con un local propio podríamos…»), para que el público vea la distancia que su apoyo puede cubrir."
+  },
+  {
+    "id": "f56",
+    "text": "Al inicio: «Esta mañana, camino aquí, vi a un niño intentar subirse a su bicicleta sin rueditas». Al cierre: «Ese niño se cayó tres veces antes de lograrlo. Ojalá hoy ustedes se den permiso de caer tres veces».",
+    "context": "conferencia",
+    "resources": [
+      "cierre-circular",
+      "anecdota-personal"
+    ],
+    "explanation": "Cierre circular: el discurso termina retomando la imagen con la que empezó (el niño y la bicicleta), lo que da sensación de unidad. Anécdota personal: es algo que el orador vio esa misma mañana."
+  },
+  {
+    "id": "f57",
+    "text": "¿Qué es la belleza para mí? Es la valentía de mostrarte tal como eres, incluso cuando nadie aplaude.",
+    "context": "certamen",
+    "resources": [
+      "hipofora",
+      "definicion"
+    ],
+    "explanation": "Hipófora: la oradora formula la pregunta y la responde ella misma. Definición: la respuesta fija qué entiende por «belleza» («Es la valentía de…»)."
+  },
+  {
+    "id": "f58",
+    "text": "Yo no vine a ganar una corona; vine a ganar una voz para las niñas de mi comunidad.",
+    "context": "certamen",
+    "resources": [
+      "antitesis",
+      "paralelismo"
+    ],
+    "explanation": "Antítesis: se opone lo que se rechaza (la corona) a lo que se busca (una voz). Paralelismo: los dos miembros repiten la estructura «vine a ganar una…»."
+  },
+  {
+    "id": "f59",
+    "text": "Mi mayor debilidad fue querer hacerlo todo sola: en mi primer año entregué tarde un informe importante por no pedir ayuda. Esa entrega tardía fue mi mejor maestra.",
+    "context": "entrevista",
+    "resources": [
+      "anecdota-personal",
+      "metafora"
+    ],
+    "explanation": "Anécdota personal: la respuesta se apoya en un episodio real y concreto de la propia candidata. Metáfora: la entrega tardía se identifica con «mi mejor maestra», sin nexo comparativo."
+  },
+  {
+    "id": "f60",
+    "text": "Nadie ve las noches de ensayo. Nadie ve los borradores tirados a la basura. Todos ven los cinco minutos en el escenario.",
+    "context": "redes",
+    "resources": [
+      "anafora",
+      "antitesis",
+      "tricolon"
+    ],
+    "explanation": "Anáfora: «Nadie ve» se repite al inicio de las dos primeras frases. Antítesis: «Nadie ve» se opone a «Todos ven», lo oculto a lo visible. Tricolon: tres frases paralelas, y la tercera rompe el patrón para rematar."
+  },
+  {
+    "id": "f61",
+    "text": "¿Cuánto vale una noche de sueño tranquilo? Este seguro no le vende papeles; le vende tranquilidad.",
+    "context": "ventas",
+    "resources": [
+      "pregunta-retorica",
+      "antitesis"
+    ],
+    "explanation": "Pregunta retórica: la pregunta no espera respuesta; invita al cliente a reflexionar. Antítesis: «no le vende papeles» se opone a «le vende tranquilidad»."
+  },
+  {
+    "id": "f62",
+    "text": "Un equipo funciona como un coro: si una voz se apaga, todos lo notan; si una voz grita, todos dejan de escucharse.",
+    "context": "liderazgo",
+    "resources": [
+      "analogia",
+      "paralelismo",
+      "anafora"
+    ],
+    "explanation": "Analogía: se trasladan relaciones del coro al equipo (cada voz es una persona; apagarse o gritar equivale a no participar o imponerse). Paralelismo: los dos casos tienen la misma estructura («si una voz…, todos…»). Anáfora: ambos miembros empiezan con «si una voz»."
+  },
+  {
+    "id": "f63",
+    "text": "Durante años pensé que comunicar era hablar bonito. Estaba equivocado. Comunicar es lograr que el otro entienda y quiera actuar.",
+    "context": "conferencia",
+    "resources": [
+      "definicion",
+      "antitesis"
+    ],
+    "explanation": "Definición: el orador fija qué es comunicar («Comunicar es lograr que…»). Antítesis: contrapone la idea equivocada (hablar bonito) a la correcta (lograr que el otro entienda)."
+  },
+  {
+    "id": "f64",
+    "text": "Mi oponente afirma que las tareas escolares no sirven. Sin embargo, él mismo reconoció que la práctica fortalece cualquier habilidad. Si la práctica fortalece cualquier habilidad y las tareas son práctica, entonces las tareas fortalecen habilidades.",
+    "context": "debate",
+    "resources": [
+      "refutacion",
+      "argumento-deductivo"
+    ],
+    "explanation": "Refutación: se presenta la tesis del oponente y se rebate («Sin embargo…»). Argumento deductivo: la réplica se construye como silogismo, partiendo de una premisa que el propio oponente aceptó."
+  },
+  {
+    "id": "f65",
+    "text": "Admito que nuestra propuesta es más cara que las demás. Pero es la única que incluye mantenimiento durante el primer año, y eso, a la larga, le ahorra dinero.",
+    "context": "negocios",
+    "resources": [
+      "concesion",
+      "causa-efecto"
+    ],
+    "explanation": "Concesión: se reconoce una desventaja real («Admito que… es más cara») antes de presentar el argumento fuerte. Causa y efecto: el mantenimiento incluido (causa) produce un ahorro a largo plazo (efecto)."
+  },
+  {
+    "id": "f66",
+    "text": "Este proyecto es un puente: une a dos áreas que llevaban años sin hablarse.",
+    "context": "presentacion",
+    "resources": [
+      "metafora",
+      "metonimia"
+    ],
+    "explanation": "Metáfora: el proyecto se identifica con «un puente». Metonimia: «dos áreas que… sin hablarse» nombra a las personas que trabajan en ellas a través del área a la que pertenecen."
+  },
+  {
+    "id": "f67",
+    "text": "¡Qué maravilla es equivocarse delante de gente que quiere verte crecer!",
+    "context": "redes",
+    "resources": [
+      "exclamacion-retorica",
+      "paradoja"
+    ],
+    "explanation": "Exclamación retórica: la forma «¡Qué maravilla…!» expresa emoción intensa. Paradoja: presenta como una «maravilla» algo que suele considerarse negativo (equivocarse en público), y la aparente contradicción se resuelve con el matiz final."
+  },
+  {
+    "id": "f68",
+    "text": "Querida niña que se escondía detrás de su mamá en cada fiesta: hoy estás frente a un jurado, y no tienes miedo.",
+    "context": "certamen",
+    "resources": [
+      "apostrofe",
+      "perifrasis"
+    ],
+    "explanation": "Apóstrofe: la oradora se dirige directamente a alguien ausente, la niña que fue. Perífrasis: en lugar de decir «mi yo de niña», la nombra con un rodeo descriptivo («niña que se escondía detrás de su mamá…»)."
+  },
+  {
+    "id": "f69",
+    "text": "Imagine su cocina a las siete de la mañana, con olor a pan recién dorado, mientras usted se toma el café sin prisa porque el horno se encendió solo.",
+    "context": "ventas",
+    "resources": [
+      "visualizacion",
+      "lenguaje-sensorial"
+    ],
+    "explanation": "Visualización: se invita al cliente a construir la escena («Imagine su cocina…»). Lenguaje sensorial: la escena se llena de estímulos del olfato y la vista («olor a pan recién dorado»)."
+  },
+  {
+    "id": "f70",
+    "text": "No les voy a pedir más horas; les voy a pedir más claridad.",
+    "context": "liderazgo",
+    "resources": [
+      "antitesis",
+      "paralelismo"
+    ],
+    "explanation": "Antítesis: se opone lo que no se pide (más horas) a lo que sí (más claridad). Paralelismo: ambos miembros repiten la misma estructura «les voy a pedir más…»."
+  },
+  {
+    "id": "f71",
+    "text": "¿Por qué quiero este puesto? Porque llevo meses estudiando cómo trabaja su equipo y porque sé que puedo aportar desde el primer día.",
+    "context": "entrevista",
+    "resources": [
+      "hipofora",
+      "anafora"
+    ],
+    "explanation": "Hipófora: el candidato plantea la pregunta y la responde él mismo. Anáfora: «porque» se repite al inicio de cada razón, dándoles peso y orden."
+  },
+  {
+    "id": "f72",
+    "text": "Mi casa huele a pan los domingos, suena a música de los años setenta y sabe a la sopa de mi papá.",
+    "context": "cotidiano",
+    "resources": [
+      "lenguaje-sensorial",
+      "tricolon"
+    ],
+    "explanation": "Lenguaje sensorial: la casa se describe a través del olfato, el oído y el gusto («huele», «suena», «sabe»). Tricolon: tres miembros paralelos, uno por sentido."
+  }
+]

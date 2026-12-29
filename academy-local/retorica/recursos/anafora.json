@@ -1,0 +1,252 @@
+{
+  "id": "anafora",
+  "level": "principiante",
+  "pronunciation": null,
+  "alsoIn": [
+    "inspirar"
+  ],
+  "simple": "Consiste en repetir la misma palabra o grupo de palabras al inicio de varias frases seguidas para que el mensaje tome ritmo y fuerza.",
+  "technical": "Figura de repetición que reitera una o más palabras al comienzo de frases, oraciones, versos o miembros sucesivos de un periodo. Su opuesta en posición es la epífora, que repite al final.",
+  "purpose": "Marca un ritmo que el público puede seguir, subraya la idea que se repite y crea una sensación de crescendo que ayuda a recordar el mensaje.",
+  "when": "Funciona en aperturas, cierres y momentos de inspiración, cuando quieres que una idea quede grabada. Evítala en explicaciones técnicas o respuestas breves: ahí suena exagerada o teatral.",
+  "how": [
+    "Elige la idea central que quieres que el público recuerde.",
+    "Conviértela en una expresión corta que pueda abrir varias frases («Hoy…», «Porque…», «Cuando…»).",
+    "Escribe tres o cuatro frases que empiecen igual, pero que terminen con contenido distinto.",
+    "Ordena las frases de menor a mayor fuerza y deja la más poderosa al final.",
+    "Practica en voz alta con una pequeña pausa antes de cada repetición."
+  ],
+  "formula": "X…, X…, X…",
+  "formulaNote": "Es una forma de construirla, no la única. La palabra repetida puede ser un verbo, un adverbio, una conjunción o una frase completa, y el número de repeticiones puede variar.",
+  "ordinary": {
+    "before": "Quiero agradecerles su apoyo durante todo el proyecto.",
+    "after": "Gracias por creer cuando nadie más creía. Gracias por quedarse cuando era más fácil irse. Gracias por convertir este proyecto en algo nuestro."
+  },
+  "examples": [
+    {
+      "context": "certamen",
+      "text": "Represento a las niñas que sueñan en silencio, represento a las madres que trabajan sin descanso, represento a una comunidad que no se rinde.",
+      "note": "La repetición de «represento» construye su propuesta como un compromiso con varias personas."
+    },
+    {
+      "context": "liderazgo",
+      "text": "Juntos superamos la crisis. Juntos aprendimos a trabajar distinto. Juntos vamos a crecer este año.",
+      "note": "Repetir «juntos» refuerza el sentido de equipo y recorre pasado, presente y futuro."
+    },
+    {
+      "context": "ventas",
+      "text": "Sin contratos forzosos, sin costos escondidos, sin letras pequeñas.",
+      "note": "Tres frases cortas que empiezan igual y despejan las objeciones más comunes."
+    },
+    {
+      "context": "conferencia",
+      "text": "Cada vez que preguntas, aprendes. Cada vez que te equivocas, ajustas. Cada vez que lo intentas de nuevo, avanzas.",
+      "note": "La estructura repetida hace que la secuencia sea fácil de seguir y recordar."
+    },
+    {
+      "context": "cotidiano",
+      "text": "Me acuerdo de tu risa en la cocina, me acuerdo de tus consejos a destiempo, me acuerdo de cómo nos hacías sentir en casa.",
+      "note": "En un brindis o despedida, la repetición da calidez y emoción."
+    },
+    {
+      "context": "entrevista",
+      "text": "Busco un lugar donde pueda aprender, busco un equipo que me rete, busco un proyecto en el que pueda aportar desde el primer día.",
+      "note": "Ordena sus motivaciones y deja la que más le interesa al reclutador al final."
+    },
+    {
+      "context": "redes",
+      "text": "Hoy no publiques lo perfecto. Hoy publica lo verdadero. Hoy empieza.",
+      "note": "Breve y rítmica; termina con una frase más corta que remata."
+    }
+  ],
+  "incorrect": [
+    {
+      "text": "Trabajamos mucho este año y trabajamos con entusiasmo.",
+      "why": "Hay una palabra repetida, pero solo dos veces y sin estructura paralela ni efecto de ritmo; se percibe como repetición accidental."
+    },
+    {
+      "text": "El cliente quiere calidad, el producto debe tener calidad y el servicio necesita calidad.",
+      "why": "La palabra se repite al final, no al principio: eso se acerca a una epífora, no a una anáfora."
+    },
+    {
+      "text": "Creo que es importante, creo que podríamos, creo que tal vez sería bueno considerarlo.",
+      "why": "Repite al inicio, pero la expresión elegida («creo que») resta seguridad en lugar de dar fuerza; la anáfora debe apoyarse en palabras con peso."
+    }
+  ],
+  "mistakes": [
+    "Repetir demasiadas veces hasta cansar al público; tres o cuatro suelen bastar.",
+    "Cambiar ligeramente la palabra repetida y romper el ritmo.",
+    "Terminar cada frase con ideas casi iguales; lo que sigue a la repetición debe aportar algo nuevo.",
+    "Decir todas las frases con el mismo tono plano, sin crecer en intensidad.",
+    "Usarla para cualquier idea y no reservarla para lo importante."
+  ],
+  "differences": [
+    {
+      "vs": "epifora",
+      "text": "Ambas son figuras de repetición. La anáfora repite al inicio de las frases («Hoy…, hoy…, hoy…»); la epífora repite al final («…contigo, …contigo, …contigo»)."
+    },
+    {
+      "vs": "epizeuxis",
+      "text": "La epizeuxis repite una palabra de forma inmediata y seguida («nunca, nunca, nunca»); la anáfora la repite al inicio de frases distintas, separada por contenido."
+    },
+    {
+      "vs": "paralelismo",
+      "text": "El paralelismo repite la estructura sintáctica aunque cambien todas las palabras; la anáfora repite las mismas palabras al inicio. Suelen aparecer juntos."
+    },
+    {
+      "vs": "anadiplosis",
+      "text": "La anadiplosis repite la última palabra de una frase al inicio de la siguiente («…miedo. El miedo…»); la anáfora repite siempre el arranque."
+    }
+  ],
+  "naturalness": [
+    "Elige palabras sencillas y con peso para repetir: «hoy», «porque», «gracias», «cuando».",
+    "Haz que tu voz crezca un poco con cada repetición.",
+    "Deja que la última frase sea distinta en longitud para rematar.",
+    "Úsala una sola vez por intervención; así brilla cuando aparece."
+  ],
+  "identify": [
+    {
+      "type": "single",
+      "prompt": "¿Cuál de estas frases contiene una anáfora?",
+      "options": [
+        "Estudié, practiqué y por fin lo logré.",
+        "Por ti me levanto temprano, por ti sigo aprendiendo, por ti no me rindo.",
+        "Lo que empieza con dudas termina con dudas.",
+        "Fue una presentación larga, muy larga."
+      ],
+      "answers": [
+        1
+      ],
+      "explanation": "«Por ti» se repite al inicio de tres frases consecutivas que terminan con contenido distinto.",
+      "optionNotes": [
+        "Es una enumeración de acciones, sin repetición al inicio.",
+        "Correcta: la repetición de «por ti» abre cada frase.",
+        "Repite «con dudas» al final de cada parte; se acerca a una epífora.",
+        "Repite «larga» para intensificar, pero no al inicio de frases sucesivas."
+      ]
+    },
+    {
+      "type": "multi",
+      "prompt": "Selecciona todas las frases que usan anáfora.",
+      "options": [
+        "Cuando escuchas, entiendes. Cuando entiendes, ayudas.",
+        "Aquí aprendí a hablar, aquí aprendí a callar, aquí aprendí a escuchar.",
+        "Queremos calles limpias, parques seguros y vecinos unidos.",
+        "Nadie nos dijo que sería fácil, y no lo fue."
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "explanation": "En la primera se repite «cuando» al inicio de cada frase; en la segunda, «aquí aprendí». Las dos abren igual sus miembros.",
+      "optionNotes": [
+        "Correcta: «Cuando…» abre ambas frases (además hay anadiplosis con «entiendes»).",
+        "Correcta: «Aquí aprendí» se repite al inicio tres veces.",
+        "Es un tricolon con estructura paralela, pero ninguna palabra se repite al inicio.",
+        "No hay repetición al inicio de frases."
+      ]
+    },
+    {
+      "type": "single",
+      "prompt": "En el cierre de una junta, ¿qué intervención usa anáfora de forma eficaz?",
+      "options": [
+        "Gracias a todos, ha sido una gran reunión y nos vemos el lunes.",
+        "Este trimestre crecimos, mejoramos y aprendimos.",
+        "Vamos a cumplir la meta. Vamos a hacerlo con calidad. Vamos a demostrar de qué está hecho este equipo.",
+        "La meta es clara: la meta es la meta."
+      ],
+      "answers": [
+        2
+      ],
+      "explanation": "«Vamos a» abre tres frases que crecen en intensidad y terminan en la idea más emotiva.",
+      "optionNotes": [
+        "Es un cierre amable, sin figura retórica.",
+        "Es una enumeración (tricolon de verbos), sin repetición al inicio.",
+        "Correcta: anáfora con progresión hacia la frase más fuerte.",
+        "Es una repetición vacía (tautología) que no aporta contenido."
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "type": "transform",
+      "instruction": "Transforma la frase usando una anáfora de al menos tres repeticiones.",
+      "original": "La educación es importante para el desarrollo de las personas.",
+      "hints": [
+        "Busca una palabra que pueda abrir varias frases: «educar es…», «la educación…», «con educación…».",
+        "Haz que cada frase muestre un beneficio distinto y deja el más fuerte al final."
+      ],
+      "solutions": [
+        "Educar es abrir puertas. Educar es dar herramientas. Educar es cambiar el destino de una familia entera.",
+        "Con educación entiendes tu mundo, con educación eliges tu camino, con educación ayudas a que otros elijan el suyo.",
+        "La educación te enseña a leer, la educación te enseña a pensar, la educación te enseña a no conformarte."
+      ]
+    },
+    {
+      "type": "transform",
+      "instruction": "Convierte esta presentación de producto en una anáfora que destaque tres ventajas.",
+      "original": "Nuestra aplicación es rápida, segura y fácil de usar.",
+      "hints": [
+        "Elige un arranque que hable del cliente: «Con ella…», «Ahora puedes…».",
+        "Cada frase debe describir una ventaja concreta en la vida del usuario."
+      ],
+      "solutions": [
+        "Ahora puedes pagar en segundos. Ahora puedes hacerlo sin preocuparte por tus datos. Ahora puedes hacerlo sin pedirle ayuda a nadie.",
+        "Con ella ganas tiempo, con ella ganas tranquilidad, con ella ganas control sobre tu dinero."
+      ]
+    },
+    {
+      "type": "construct",
+      "instruction": "Crea una anáfora original para abrir un discurso de graduación.",
+      "original": null,
+      "hints": [
+        "Piensa en lo que la generación vivió junta: desvelos, logros, tropiezos.",
+        "Usa un arranque como «Llegamos…», «Recordamos…» o «Hoy…»."
+      ],
+      "solutions": [
+        "Llegamos con miedo. Llegamos sin saber casi nada. Llegamos siendo desconocidos, y hoy nos vamos siendo familia.",
+        "Hoy celebramos los desvelos, hoy celebramos los errores que nos enseñaron, hoy celebramos a quienes nunca dejaron de creer en nosotros."
+      ]
+    }
+  ],
+  "oral": [
+    {
+      "prompt": "Habla 40 segundos sobre una persona que admiras de tu entorno cercano usando una anáfora de tres repeticiones.",
+      "context": "cotidiano",
+      "prepSeconds": 15,
+      "speakSeconds": 40,
+      "minUses": 1
+    },
+    {
+      "prompt": "Presenta en 60 segundos un proyecto a un posible inversionista e incluye una anáfora para destacar sus beneficios.",
+      "context": "negocios",
+      "prepSeconds": 20,
+      "speakSeconds": 60,
+      "minUses": 1
+    },
+    {
+      "prompt": "Improvisa durante 90 segundos un mensaje para motivar a tu comunidad a participar en una causa y usa dos anáforas distintas, una al inicio y otra al cierre.",
+      "context": "conferencia",
+      "prepSeconds": 30,
+      "speakSeconds": 90,
+      "minUses": 2
+    }
+  ],
+  "professional": {
+    "context": "liderazgo",
+    "prompt": "Tu equipo acaba de terminar un año difícil. Prepara un mensaje de 60 segundos para la reunión de cierre que incluya una anáfora para reconocer su esfuerzo."
+  },
+  "combinesWith": [
+    "tricolon",
+    "gradacion",
+    "antitesis",
+    "llamado-accion"
+  ],
+  "selfCheck": [
+    "Puedo explicar con mis palabras qué es una anáfora.",
+    "Distingo una anáfora de una epífora y de una epizeuxis.",
+    "Construyo anáforas en las que cada frase aporta algo nuevo.",
+    "Uso la voz y las pausas para que la repetición crezca en intensidad.",
+    "Sé cuándo una anáfora suma y cuándo suena excesiva."
+  ]
+}

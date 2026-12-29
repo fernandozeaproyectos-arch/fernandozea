@@ -1,0 +1,165 @@
+{
+  "id": "perifrasis",
+  "level": "intermedio",
+  "pronunciation": null,
+  "alsoIn": ["emocion", "impacto"],
+  "simple": "Es decir algo dando un pequeño rodeo, con más palabras de las necesarias, para que suene más bello, más emotivo o más significativo; por ejemplo, «el astro rey» en lugar de «el sol».",
+  "technical": "Figura que sustituye una expresión breve o un nombre por un enunciado más extenso que lo describe por sus rasgos, funciones o efectos, con una intención expresiva, estética o de énfasis. También se le llama circunlocución o circunloquio. No debe confundirse con la perífrasis verbal de la gramática («voy a hablar», «tengo que decidir»), que es una construcción con verbo auxiliar y no una figura retórica.",
+  "purpose": "Resalta un rasgo de aquello que nombras, despierta emoción o curiosidad y te permite hablar de algo con delicadeza o con solemnidad. Bien usada, hace que el público vea lo que de otro modo pasaría de largo.",
+  "when": "Úsala cuando el rodeo agregue sentido: para homenajear a alguien, crear expectativa o suavizar un tema delicado. No la uses en instrucciones, respuestas directas o datos importantes: mal usada, la perífrasis es simple relleno y hace que pierdas claridad y la atención del público.",
+  "how": [
+    "Elige qué quieres nombrar: una persona, un lugar, una profesión, un objeto, un momento.",
+    "Pregúntate qué rasgo de eso quieres que el público sienta o recuerde.",
+    "Sustituye el nombre directo por una descripción breve basada en ese rasgo.",
+    "Comprueba que el rodeo aporte algo: emoción, imagen o respeto. Si no aporta nada, elimínalo.",
+    "Si hace falta, revela después el nombre directo para que no quede duda."
+  ],
+  "formula": "En lugar de «X», di «[quien / lo que] + [el rasgo que quieres destacar]».",
+  "formulaNote": "Es una forma de construirla, no la única. Lo que convierte un rodeo en perífrasis es la intención expresiva; si solo alarga la frase, deja de ser un recurso y se vuelve relleno.",
+  "ordinary": {
+    "before": "Mi abuela cumple hoy ochenta años.",
+    "after": "La mujer que me enseñó a leer, a cocinar y a no rendirme cumple hoy ochenta años."
+  },
+  "examples": [
+    { "context": "certamen", "text": "Vengo de la tierra donde cada mañana el maíz se convierte en tortilla en manos de nuestras abuelas.", "note": "Nombra su lugar de origen por un rasgo cultural que el jurado puede imaginar." },
+    { "context": "liderazgo", "text": "Hoy quiero agradecer a quienes apagan la luz de esta oficina todas las noches.", "note": "Describe a las personas que más se quedan a trabajar sin señalarlas por su nombre." },
+    { "context": "conferencia", "text": "Ese músculo que late sin descanso desde antes de que nacieras merece más cuidado del que le damos.", "note": "Crea expectativa antes de nombrar el corazón y lo presenta desde lo asombroso de su trabajo diario." },
+    { "context": "ventas", "text": "Lo que le ofrecemos es ese lujo que pocos se dan: cerrar los ojos en la noche sin pensar en el negocio.", "note": "Nombra la tranquilidad por su efecto concreto, más fácil de desear que una palabra abstracta." },
+    { "context": "entrevista", "text": "Durante cuatro años trabajé en el lugar donde se decide si un cliente vuelve o no: la ventanilla de atención.", "note": "Da valor a un puesto común describiendo su importancia antes de nombrarlo." },
+    { "context": "redes", "text": "Feliz día a quienes encienden los hornos antes de que salga el sol para que nunca nos falte pan.", "note": "Homenajea a los panaderos destacando su esfuerzo invisible." },
+    { "context": "cotidiano", "text": "Ya llegó el momento más esperado del día en esta casa: la hora en que nadie mira el celular porque estamos cenando juntos.", "note": "Convierte la cena en algo especial al describirla por lo que significa." }
+  ],
+  "incorrect": [
+    { "text": "En el día de hoy, en este preciso momento actual, me dirijo a ustedes por medio de estas palabras para decirles que…", "why": "Es un rodeo sin intención expresiva: no destaca ningún rasgo ni agrega emoción. Es relleno que retrasa el mensaje y cansa al público." },
+    { "text": "Para reiniciar el equipo, oprima el pequeño círculo plateado que da vida y descanso a la máquina.", "why": "Aunque tiene forma de perífrasis, está fuera de lugar: en una instrucción se necesita claridad («oprima el botón de encendido»), no adorno." },
+    { "text": "Vamos a empezar la reunión.", "why": "«Vamos a empezar» es una perífrasis verbal (verbo auxiliar más infinitivo), una construcción gramatical; no es la figura retórica." }
+  ],
+  "mistakes": [
+    "Usar rodeos sin intención expresiva y confundir la perífrasis con hablar de más.",
+    "Encadenar varias perífrasis seguidas hasta que el público ya no sabe de qué hablas.",
+    "Recurrir a perífrasis gastadas («el astro rey», «el vital líquido») que ya no generan ninguna imagen.",
+    "Usarla para evadir una pregunta directa: el público percibe que estás dando vueltas.",
+    "Confundir la figura retórica con la perífrasis verbal de la gramática."
+  ],
+  "differences": [
+    { "vs": "metonimia", "text": "La metonimia sustituye un nombre por otro relacionado, normalmente breve («brindamos con un tequila»); la perífrasis lo sustituye por una descripción más larga («la bebida que nace del agave azul»)." },
+    { "vs": "definicion", "text": "La definición también usa varias palabras para explicar algo, pero busca exactitud y delimitar el significado; la perífrasis busca expresividad y destaca un rasgo, sin pretender definir." },
+    { "vs": "reformulacion", "text": "La reformulación repite una idea con otras palabras para aclararla y suele simplificar; la perífrasis alarga la forma de nombrar algo para darle valor expresivo." },
+    { "vs": "suspenso-narrativo", "text": "Una perífrasis puede crear un pequeño suspenso si retrasas el nombre de lo que describes («ese músculo que late sin descanso… el corazón»), pero el suspenso narrativo administra la información a lo largo de una historia completa, no de una sola expresión." }
+  ],
+  "naturalness": [
+    "Úsala para nombrar a personas o cosas que quieres honrar; ahí se siente sincera.",
+    "Una sola perífrasis bien colocada basta; después, vuelve al lenguaje directo.",
+    "Construye tus propias descripciones a partir de rasgos concretos, no de frases hechas.",
+    "Si al decirla en voz alta suena pomposa, recórtala hasta que suene como tú.",
+    "Cuando te pregunten algo concreto, responde directo primero y usa la perífrasis, si acaso, después."
+  ],
+  "identify": [
+    {
+      "type": "single",
+      "prompt": "¿Cuál de estas frases contiene una perífrasis como figura retórica?",
+      "options": [
+        "Mañana vamos a ir a la playa temprano.",
+        "Mañana, cuando el astro rey caliente la arena, estaremos en la playa.",
+        "Mañana hará un calor que derretirá hasta las piedras de la playa.",
+        "Mañana, playa; pasado, playa; toda la semana, playa."
+      ],
+      "answers": [1],
+      "explanation": "«El astro rey» nombra al sol mediante un rodeo que destaca su importancia: perífrasis con intención expresiva.",
+      "optionNotes": [
+        "Contiene una perífrasis verbal gramatical («vamos a ir»), no la figura retórica.",
+        "Correcta: rodeo expresivo para nombrar el sol.",
+        "Es una hipérbole: exagera el calor.",
+        "Es una repetición (epífora) con ritmo."
+      ]
+    },
+    {
+      "type": "multi",
+      "prompt": "Selecciona las frases que usan perífrasis con intención expresiva.",
+      "options": [
+        "La mujer que me enseñó a leer cumple hoy ochenta años.",
+        "Tenemos que revisar el informe antes del lunes.",
+        "Saludo a quienes encienden los hornos antes del amanecer para que no nos falte pan.",
+        "En el momento actual del día de hoy les comunico la fecha de la reunión."
+      ],
+      "answers": [0, 2],
+      "explanation": "Ambas nombran a alguien (la abuela, los panaderos) por un rasgo que despierta emoción y respeto.",
+      "optionNotes": [
+        "Correcta: nombra a la abuela por lo que significó.",
+        "«Tenemos que revisar» es una perífrasis verbal de obligación, no una figura.",
+        "Correcta: nombra a los panaderos destacando su esfuerzo.",
+        "Es relleno redundante: alarga la frase sin ningún valor expresivo."
+      ]
+    },
+    {
+      "type": "single",
+      "prompt": "En una conferencia sobre hábitos saludables, ¿qué frase usa bien la perífrasis?",
+      "options": [
+        "Dormir bien es fundamental para la salud.",
+        "Esas horas en las que tu cuerpo se repara sin que te des cuenta son tu mejor inversión.",
+        "Dormir, dormir y dormir: esa es la clave.",
+        "El hecho de llevar a cabo la acción de dormir resulta positivo."
+      ],
+      "answers": [1],
+      "explanation": "Nombra el sueño por lo que hace por ti (repararte), lo que lo vuelve más valioso a los ojos del público.",
+      "optionNotes": [
+        "Es una frase directa, sin figura.",
+        "Correcta: rodeo expresivo que resalta un rasgo del sueño.",
+        "Es una repetición enfática.",
+        "Es un rodeo vacío: alarga sin aportar imagen ni emoción. Es el uso que hay que evitar."
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "type": "transform",
+      "instruction": "Transforma la frase usando una perífrasis que honre a la persona de quien hablas.",
+      "original": "Quiero darle las gracias a mi mamá.",
+      "hints": ["Piensa en un gesto concreto que tu mamá repitió muchas veces por ti.", "Nombra a tu mamá por ese gesto: «la persona que…» o «quien…»."],
+      "solutions": [
+        "Quiero darle las gracias a la persona que nunca faltó a una sola de mis competencias, aunque tuviera que pedir permiso en el trabajo.",
+        "Quiero agradecer a quien me esperaba despierta, sin importar la hora, para preguntarme cómo me había ido.",
+        "Gracias a la primera persona que creyó en mí, mucho antes de que yo lo hiciera: mi mamá."
+      ]
+    },
+    {
+      "type": "transform",
+      "instruction": "Esta frase tiene un rodeo que es puro relleno. Reescríbela de forma directa y, si quieres, añade una sola perífrasis que sí aporte sentido.",
+      "original": "Por medio de la presente y en virtud de lo anteriormente expuesto, se les hace de su conocimiento que la reunión que estaba programada se pospone.",
+      "hints": ["Primero di lo esencial en menos de diez palabras.", "Si agregas una perífrasis, que destaque algo humano, no que alargue."],
+      "solutions": [
+        "Les aviso que la reunión se pospone.",
+        "La reunión se pospone: les regreso esa hora que tanto necesitaban para cerrar pendientes.",
+        "Cambio de planes: la reunión se mueve a la próxima semana."
+      ]
+    },
+    {
+      "type": "construct",
+      "instruction": "Crea una perífrasis para presentar tu profesión o tu actividad principal al inicio de una presentación.",
+      "original": null,
+      "hints": ["Pregúntate qué cambia en la vida de otros gracias a lo que haces.", "Describe tu trabajo por ese efecto y luego di el nombre del puesto."],
+      "solutions": [
+        "Me dedico a que las ideas de otros se entiendan a la primera: soy diseñadora gráfica.",
+        "Mi trabajo es que nadie se quede sin luz cuando cae una tormenta: soy técnico electricista.",
+        "Paso el día ayudando a que los números de una empresa cuenten la verdad: soy contador."
+      ]
+    }
+  ],
+  "oral": [
+    { "prompt": "Presenta en 40 segundos a una persona importante en tu vida sin decir su nombre ni su parentesco hasta el final. Usa al menos una perífrasis.", "context": "cotidiano", "prepSeconds": 15, "speakSeconds": 40, "minUses": 1 },
+    { "prompt": "Abre en 60 segundos una ceremonia de reconocimiento en tu trabajo. Usa dos perífrasis para nombrar a las personas homenajeadas y luego habla de forma directa.", "context": "liderazgo", "prepSeconds": 20, "speakSeconds": 60, "minUses": 2 },
+    { "prompt": "Habla 90 segundos sobre el lugar donde creciste usando tres perífrasis distintas, sin que ninguna suene a relleno. Después de cada una, regresa al lenguaje directo.", "context": "certamen", "prepSeconds": 30, "speakSeconds": 90, "minUses": 3 }
+  ],
+  "professional": {
+    "context": "conferencia",
+    "prompt": "Vas a abrir una conferencia sobre un tema de tu especialidad. Construye una apertura de 45 segundos que nombre el tema con una perífrasis que despierte curiosidad y lo revele con claridad al final."
+  },
+  "combinesWith": ["suspenso-narrativo", "anecdota-personal", "lenguaje-sensorial", "tricolon"],
+  "selfCheck": [
+    "Puedo explicar qué es una perífrasis y en qué se distingue de la perífrasis verbal de la gramática.",
+    "Construyo perífrasis basadas en rasgos concretos y no en frases hechas.",
+    "Distingo una perífrasis expresiva de un rodeo que solo es relleno.",
+    "Sé cuándo no usarla: instrucciones, datos y respuestas directas.",
+    "Uso perífrasis con naturalidad para honrar o crear expectativa."
+  ]
+}

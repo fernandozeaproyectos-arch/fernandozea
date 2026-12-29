@@ -1,0 +1,158 @@
+{
+  "id": "quiasmo",
+  "level": "avanzado",
+  "pronunciation": "QUIAS-mo (la «qu» suena como «k»)",
+  "alsoIn": ["claridad"],
+  "simple": "Consiste en presentar dos ideas y luego repetirlas en orden inverso, como una cruz: primero A y B, después B y A. No hace falta usar las mismas palabras.",
+  "technical": "Figura de construcción que dispone dos pares de elementos (palabras, funciones sintácticas o ideas) en orden cruzado, según el esquema A-B / B'-A'. Los elementos correspondientes pueden ser sinónimos, conceptos relacionados o categorías gramaticales equivalentes; cuando se repiten exactamente las mismas palabras invertidas, se llama antimetábole, que es un tipo de quiasmo.",
+  "purpose": "Crea frases equilibradas y elegantes que obligan al público a detenerse, relacionar las dos mitades y descubrir el vínculo entre las ideas.",
+  "when": "Úsalo para una idea central, una conclusión o una frase que quieres que se cite. Evítalo en conversaciones rápidas o si la inversión hace la frase confusa; si hay que explicarlo, no funcionó.",
+  "how": [
+    "Elige dos conceptos que quieras relacionar (por ejemplo, causa y efecto, o una cualidad y un momento).",
+    "Escribe la primera mitad en orden A-B.",
+    "En la segunda mitad, coloca primero lo que corresponde a B y después lo que corresponde a A.",
+    "Usa sinónimos o ideas emparentadas para que no sea una simple repetición.",
+    "Lee en voz alta y revisa que la cruz se perciba al oído."
+  ],
+  "formula": "A + B; B' + A'.",
+  "formulaNote": "Es una forma de representarlo, no la única. Los elementos pueden ser adjetivo y sustantivo, sujeto y complemento, causa y efecto o dos ideas cualesquiera, siempre que se crucen en la segunda parte.",
+  "ordinary": {
+    "before": "El camino fue largo, pero la meta está cerca.",
+    "after": "Largo fue el camino; la meta, cercana."
+  },
+  "examples": [
+    { "context": "liderazgo", "text": "Firme en las decisiones, en el trato siempre amable.", "note": "Adjetivo + complemento / complemento + adjetivo: la cruz es sintáctica, con palabras distintas." },
+    { "context": "certamen", "text": "Del esfuerzo de mi familia nació mi sueño; mi compromiso, de su ejemplo.", "note": "Causa-efecto / efecto-causa: la inversión une lo que recibió con lo que devuelve." },
+    { "context": "negocios", "text": "Brillante en la idea, en la ejecución impecable.", "note": "Elogio cruzado que se recuerda más que una lista de cualidades." },
+    { "context": "conferencia", "text": "Las ciudades cambian a sus habitantes; las personas transforman los lugares donde viven.", "note": "Lugar-persona / persona-lugar con sinónimos; no es antimetábole porque no repite las mismas palabras." },
+    { "context": "cotidiano", "text": "Pequeña la casa, el cariño inmenso.", "note": "Adjetivo-sustantivo / sustantivo-adjetivo, y además contrapone tamaños." },
+    { "context": "entrevista", "text": "En la universidad aprendí la teoría; la práctica la descubrí en mi primer trabajo.", "note": "Lugar-saber / saber-lugar: ordena la trayectoria con elegancia." },
+    { "context": "presentacion", "text": "Rápido el proceso, la calidad intacta.", "note": "Frase breve para destacar que la mejora no tuvo costo de calidad." }
+  ],
+  "incorrect": [
+    { "text": "Rápido el proceso y rápida la entrega.", "why": "Mantiene el mismo orden en ambas partes (A-B / A-B): eso es paralelismo, no quiasmo." },
+    { "text": "Del trabajo la constancia nace del logro el trabajo de la constancia.", "why": "La inversión es tan forzada que la frase pierde sentido; el quiasmo debe entenderse a la primera." }
+  ],
+  "mistakes": [
+    "Confundirlo con el paralelismo y no invertir el orden en la segunda parte.",
+    "Pensar que todo quiasmo debe repetir las mismas palabras; eso es solo un tipo, la antimetábole.",
+    "Forzar la sintaxis hasta que la frase suena artificial.",
+    "Usar varios quiasmos seguidos; uno bien colocado basta."
+  ],
+  "differences": [
+    { "vs": "antimetabole", "text": "Toda antimetábole es un quiasmo, pero no todo quiasmo es antimetábole. El quiasmo cruza ideas o funciones aunque las palabras cambien; la antimetábole repite exactamente las mismas palabras en orden inverso." },
+    { "vs": "paralelismo", "text": "El paralelismo repite el orden (A-B / A-B); el quiasmo lo invierte (A-B / B-A)." },
+    { "vs": "antitesis", "text": "La antítesis opone ideas contrarias; el quiasmo cruza el orden de los elementos. Pueden aparecer juntas, como en «Pequeña la casa, el cariño inmenso»." }
+  ],
+  "naturalness": [
+    "Resérvalo para la frase que quieres que el público se lleve.",
+    "Haz una pausa en el centro de la cruz para que se perciba la inversión.",
+    "Empieza con quiasmos breves de adjetivo y sustantivo; son los más fáciles de decir.",
+    "Si al decirlo dudas del orden, simplifícalo."
+  ],
+  "identify": [
+    {
+      "type": "single",
+      "prompt": "¿Cuál de estas frases tiene estructura de quiasmo?",
+      "options": [
+        "Corto el tiempo, la paciencia larga.",
+        "Corto el tiempo, corta la paciencia.",
+        "El tiempo es corto y la paciencia también.",
+        "¿Cuánto tiempo más vamos a esperar?"
+      ],
+      "answers": [0],
+      "explanation": "Adjetivo + sustantivo / sustantivo + adjetivo: el orden se cruza.",
+      "optionNotes": [
+        "Correcta: «corto el tiempo» (A-B) y «la paciencia larga» (B'-A').",
+        "Mantiene el mismo orden en ambas partes: es paralelismo.",
+        "Es una oración coordinada sin inversión.",
+        "Es una pregunta retórica."
+      ]
+    },
+    {
+      "type": "multi",
+      "prompt": "Selecciona todas las frases que son quiasmo pero NO antimetábole.",
+      "options": [
+        "Generoso con su tiempo, con sus consejos paciente.",
+        "Aprendo de mis alumnos y mis alumnos aprenden de mí.",
+        "La escuela me dio conocimientos; la sabiduría me la dio la vida.",
+        "Trabajo duro y estudio mucho."
+      ],
+      "answers": [0, 2],
+      "explanation": "Ambas cruzan el orden de los elementos con palabras distintas en cada mitad.",
+      "optionNotes": [
+        "Correcta: adjetivo-complemento / complemento-adjetivo, sin repetir palabras.",
+        "Repite los mismos elementos en orden inverso (yo → mis alumnos / mis alumnos → yo, con el mismo verbo «aprender»): es antimetábole.",
+        "Correcta: origen-saber / saber-origen con sinónimos.",
+        "Es paralelismo, sin inversión."
+      ]
+    },
+    {
+      "type": "single",
+      "prompt": "¿Qué describe mejor un quiasmo?",
+      "options": [
+        "Repetir la misma palabra al inicio de varias frases.",
+        "Colocar dos pares de elementos en orden cruzado: A-B / B-A.",
+        "Ordenar ideas de menor a mayor intensidad.",
+        "Unir dos palabras de significado opuesto."
+      ],
+      "answers": [1],
+      "explanation": "El rasgo esencial del quiasmo es el cruce de los elementos en la segunda parte.",
+      "optionNotes": [
+        "Describe la anáfora.",
+        "Correcta: es la definición del quiasmo.",
+        "Describe la gradación.",
+        "Describe el oxímoron."
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "type": "transform",
+      "instruction": "Transforma la frase en un quiasmo de adjetivo y sustantivo.",
+      "original": "La propuesta es sencilla y el impacto es grande.",
+      "hints": ["Empieza con el adjetivo: «Sencilla la propuesta…».", "En la segunda mitad, pon primero el sustantivo y al final el adjetivo."],
+      "solutions": [
+        "Sencilla la propuesta; el impacto, enorme.",
+        "Simple en su diseño, en sus resultados poderosa."
+      ]
+    },
+    {
+      "type": "transform",
+      "instruction": "Reescribe la idea con un quiasmo de ideas, usando palabras distintas en cada mitad.",
+      "original": "Mis padres me enseñaron valores y la vida me enseñó a usarlos.",
+      "hints": ["Identifica los dos elementos de cada parte: quién enseña y qué enseña.", "Invierte el orden en la segunda parte: primero lo aprendido y después quién lo enseñó."],
+      "solutions": [
+        "Mis padres me dieron los valores; la manera de vivirlos me la enseñó la vida.",
+        "En casa recibí principios; la experiencia, en el camino."
+      ]
+    },
+    {
+      "type": "construct",
+      "instruction": "Crea un quiasmo original para describir al líder que te gustaría ser.",
+      "original": null,
+      "hints": ["Elige dos cualidades y dos ámbitos (por ejemplo, firmeza en las metas, cercanía con las personas).", "Cruza el orden en la segunda mitad."],
+      "solutions": [
+        "Exigente con los objetivos, con las personas comprensivo.",
+        "Clara mi visión; mi trato, cercano."
+      ]
+    }
+  ],
+  "oral": [
+    { "prompt": "Describe en 30 segundos a una persona importante para ti e incluye un quiasmo de adjetivo y sustantivo.", "context": "cotidiano", "prepSeconds": 20, "speakSeconds": 30, "minUses": 1 },
+    { "prompt": "Presenta en 60 segundos un producto o servicio y cierra con un quiasmo que resuma su principal ventaja.", "context": "ventas", "prepSeconds": 30, "speakSeconds": 60, "minUses": 1 },
+    { "prompt": "Habla 90 segundos sobre lo que aprendiste de un fracaso e incluye dos quiasmos: uno de palabras distintas y otro que sea antimetábole.", "context": "conferencia", "prepSeconds": 40, "speakSeconds": 90, "minUses": 2 }
+  ],
+  "professional": {
+    "context": "certamen",
+    "prompt": "En la ronda final te piden definir tu proyecto social en una frase. Construye una respuesta de 30 segundos que termine con un quiasmo."
+  },
+  "combinesWith": ["antitesis", "paralelismo", "antimetabole", "cierre-circular"],
+  "selfCheck": [
+    "Puedo explicar con mis palabras qué es un quiasmo.",
+    "Distingo un quiasmo de un paralelismo.",
+    "Sé por qué toda antimetábole es un quiasmo, pero no al revés.",
+    "Construyo quiasmos con palabras distintas que se entienden a la primera.",
+    "Elijo el momento adecuado para usar un quiasmo en mi intervención."
+  ]
+}

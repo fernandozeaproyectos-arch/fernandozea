@@ -1,0 +1,160 @@
+{
+  "id": "cierre-circular",
+  "level": "intermedio",
+  "pronunciation": null,
+  "alsoIn": ["impacto", "atencion"],
+  "simple": "Consiste en terminar tu intervención regresando a la imagen, historia o frase con la que empezaste, pero ahora con un significado más rico gracias a todo lo que dijiste en medio.",
+  "technical": "Técnica estructural, también llamada estructura circular o en anillo, en la que el final retoma de manera reconocible un elemento de la apertura (una imagen, una anécdota, una pregunta o una frase) para dar unidad al discurso. Su eficacia depende de que el elemento retomado se resignifique: el público lo escucha de nuevo con la comprensión que ganó durante la intervención.",
+  "purpose": "Da sensación de unidad y de cierre completo, ayuda a recordar el mensaje y produce un momento de reconocimiento en el público, que entiende la apertura de una manera nueva.",
+  "when": "Funciona en conferencias, discursos, presentaciones, respuestas largas de certamen y publicaciones narrativas que abren con una historia o imagen fuerte. Evítalo si la apertura fue débil o fácil de olvidar, o si solo vas a repetirla tal cual, sin añadir ningún significado nuevo.",
+  "how": [
+    "Abre con un elemento concreto y memorable: una imagen, una escena, una pregunta o una frase breve.",
+    "Si es una historia, deja algo pendiente en la apertura para resolverlo al final.",
+    "Desarrolla tu mensaje de modo que cambie la manera de ver ese elemento.",
+    "Al cerrar, retómalo con palabras reconocibles y muestra qué significa ahora.",
+    "Termina justo después del regreso; no agregues ideas nuevas después del círculo."
+  ],
+  "formula": "Al inicio les hablé de [imagen o historia de la apertura]. Ahora sabemos que [nuevo significado].",
+  "formulaNote": "Es una forma explícita de construirlo, no la única. A veces basta con repetir la frase o la imagen inicial sin anunciarla, o con contar el desenlace de la historia que dejaste abierta al principio.",
+  "ordinary": {
+    "before": "Apertura: «Hoy les hablaré de la perseverancia». Cierre: «Así que nunca se rindan. Gracias».",
+    "after": "Apertura: «A los siete años mi abuela me regaló una semilla y me dijo que la regara todos los días aunque no viera nada». Cierre: «Hoy entiendo que aquella semilla no era la lección. La lección eran todos los días en que regué sin ver nada»."
+  },
+  "examples": [
+    { "context": "conferencia", "text": "Apertura: «Hace diez años me temblaban tanto las manos que no podía sostener una hoja frente a mi grupo». Cierre: «Hoy también me tiemblan un poco las manos. La diferencia es que ya no espero a que dejen de temblar para hablar».", "note": "La misma imagen regresa, pero su significado cambia: el miedo no desapareció, cambió la relación con él." },
+    { "context": "certamen", "text": "Apertura: «Mi primer recuerdo es la ventana de la cocina de mi casa, desde donde veía a mi mamá salir a trabajar antes de que amaneciera». Cierre: «Hoy, cuando me preguntan quién soy, pienso en esa ventana. Desde ahí aprendí que el esfuerzo empieza antes de que alguien lo vea».", "note": "Una imagen íntima de la apertura se convierte en respuesta a la identidad." },
+    { "context": "liderazgo", "text": "Apertura: «Cuando llegué a esta área, la primera pregunta que me hicieron fue: ¿y aquí quién decide?». Cierre: «Así que, si alguien vuelve a preguntar quién decide aquí, ya tenemos la respuesta: decidimos juntos, con datos y con fecha».", "note": "La pregunta inicial se resuelve al final con el aprendizaje del equipo." },
+    { "context": "presentacion", "text": "Apertura: «Esta mañana tardé doce minutos en encontrar un contrato en nuestro servidor». Cierre: «Con el nuevo sistema, ese contrato de esta mañana habría aparecido en segundos. Y esos doce minutos son los que le vamos a regresar a cada persona del equipo».", "note": "Un dato del propio hablante abre y cierra, ahora como beneficio." },
+    { "context": "redes", "text": "Inicio del video: «Este es el primer pan que horneé: duro, quemado y feo». Final: «Y este es el pan de hoy. El primero no fue un fracaso; fue la primera página de la receta».", "note": "La imagen inicial se resignifica en pocos segundos, ideal para un contenido breve." },
+    { "context": "entrevista", "text": "Inicio de la respuesta: «Mi primer trabajo fue acomodar cajas en una bodega». Final: «Por eso, cuando organizo un proyecto, sigo pensando como en aquella bodega: primero lo que más pesa, abajo y bien acomodado».", "note": "Cierra una respuesta larga uniendo la experiencia inicial con la forma de trabajar actual." },
+    { "context": "cotidiano", "text": "Inicio del brindis: «La primera vez que vi a mi hermano bailar, pisó a todos en la fiesta». Final: «Esta noche lo vi bailar con su esposa y no pisó a nadie. Así que brindo por las personas que nos enseñan a llevar el paso».", "note": "Una anécdota simpática abre y cierra el brindis con un significado afectuoso." }
+  ],
+  "incorrect": [
+    { "text": "Apertura: «Hoy hablaré del trabajo en equipo». Cierre: «Y por eso hoy hablé del trabajo en equipo».", "why": "Solo repite el anuncio del tema. No hay imagen ni historia, y el regreso no agrega ningún significado nuevo." },
+    { "text": "Apertura: «Les contaré la historia de mi abuelo y su taller». Cierre: «En conclusión, la tecnología cambiará el futuro de la educación».", "why": "El final no regresa a la apertura. La historia inicial queda abandonada y el público siente que algo faltó." },
+    { "text": "Cierre: «Como les decía al principio sobre mi abuela y la semilla, y también como les comenté de mi primer trabajo, de mi viaje y de la reunión del lunes…».", "why": "Intenta retomar demasiados elementos a la vez. El círculo se cierra sobre una sola imagen clara, no sobre un resumen de todo." }
+  ],
+  "mistakes": [
+    "Regresar a la apertura repitiéndola igual, sin mostrar qué significa ahora.",
+    "Abrir con una imagen débil que el público ya olvidó cuando llega el cierre.",
+    "Seguir hablando después de cerrar el círculo y diluir el efecto.",
+    "Anunciar en exceso el regreso («como recordarán, al principio de esta plática…») en lugar de dejar que el público lo reconozca.",
+    "Cambiar tanto las palabras del elemento inicial que nadie reconoce el regreso."
+  ],
+  "differences": [
+    { "vs": "apertura-narrativa", "text": "La apertura narrativa es la forma de empezar con una historia. El cierre circular es la decisión de volver a esa historia (o a otra imagen inicial) al final. Una apertura narrativa no siempre se cierra en círculo, y un cierre circular puede retomar una pregunta o una frase en lugar de una historia." },
+    { "vs": "epifora", "text": "La epífora repite la misma palabra o expresión al final de frases consecutivas. El cierre circular opera en toda la intervención: une el inicio con el final del discurso, no frases contiguas." },
+    { "vs": "anadiplosis", "text": "La anadiplosis repite la última palabra de una frase al inicio de la siguiente, como un eslabón local. El cierre circular conecta los extremos de todo el discurso y busca resignificar el elemento, no encadenar frases." }
+  ],
+  "naturalness": [
+    "Planea el cierre antes de escribir la apertura: elige una imagen inicial que puedas transformar.",
+    "Retoma dos o tres palabras exactas de la apertura para que el público reconozca el regreso.",
+    "Haz una pausa antes de volver a la imagen inicial; es la señal de que el círculo se cierra.",
+    "Después de la última frase, guarda silencio un momento en lugar de agregar un «bueno, eso es todo»."
+  ],
+  "identify": [
+    {
+      "type": "single",
+      "prompt": "¿Cuál de estos pares de apertura y cierre usa un cierre circular?",
+      "options": [
+        "Apertura: «Buenos días a todos». Cierre: «Muchas gracias por su atención».",
+        "Apertura: «Les quiero hablar de la puntualidad». Cierre: «En resumen, sean puntuales».",
+        "Apertura: «El primer día de clases mi maestra me dio un lápiz sin punta». Cierre: «Hoy entiendo por qué no tenía punta: quería que aprendiera a prepararme antes de escribir».",
+        "Apertura: «¿Qué harías con un millón de pesos?». Cierre: «Gracias, y nos vemos la próxima semana»."
+      ],
+      "answers": [2],
+      "explanation": "El cierre retoma la imagen del lápiz sin punta y le da un significado nuevo después de la intervención.",
+      "optionNotes": [
+        "Son fórmulas de cortesía, no un regreso a una imagen.",
+        "Repite el tema, pero sin imagen ni nuevo significado.",
+        "Correcta: misma imagen en ambos extremos, ahora resignificada.",
+        "La pregunta inicial nunca se retoma."
+      ]
+    },
+    {
+      "type": "multi",
+      "prompt": "Selecciona los cierres que completan correctamente un círculo con esta apertura: «De niño, mi papá me enseñó a andar en bicicleta soltándome sin avisar».",
+      "options": [
+        "Y por eso la bicicleta es un gran ejercicio para toda la familia.",
+        "Hoy dirijo un equipo y por fin entiendo a mi papá: a veces la mejor ayuda es soltar a tiempo y confiar en que la otra persona va a pedalear.",
+        "En conclusión, hay que hacer más ejercicio.",
+        "Ahora, cada vez que un colaborador presenta solo por primera vez, me acuerdo de aquella bicicleta: estoy detrás, pero ya no lo sostengo."
+      ],
+      "answers": [1, 3],
+      "explanation": "Ambas regresan a la imagen de la bicicleta y la resignifican como una lección de liderazgo.",
+      "optionNotes": [
+        "Menciona la bicicleta, pero no retoma la historia ni le da un sentido nuevo.",
+        "Correcta: vuelve a la escena del papá y le da un nuevo significado.",
+        "No regresa a la apertura.",
+        "Correcta: la imagen de la bicicleta reaparece con un significado profesional."
+      ]
+    },
+    {
+      "type": "single",
+      "prompt": "¿Qué distingue a un buen cierre circular de una simple repetición?",
+      "options": [
+        "Que repite la apertura con exactamente las mismas palabras.",
+        "Que el elemento retomado se entiende de una manera nueva gracias a lo dicho en medio.",
+        "Que es más largo que la apertura.",
+        "Que siempre termina con una pregunta."
+      ],
+      "answers": [1],
+      "explanation": "Lo esencial del cierre circular es la resignificación: el público reconoce el elemento inicial y lo entiende mejor.",
+      "optionNotes": [
+        "Repetir igual no basta; puede usar las mismas palabras, pero debe aportar un sentido nuevo.",
+        "Correcta: el regreso enriquece el significado.",
+        "La extensión no importa; muchas veces es más breve.",
+        "Puede terminar de muchas formas, no solo con una pregunta."
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "type": "transform",
+      "instruction": "Esta apertura no tiene un cierre que la retome. Escribe un cierre circular que la resignifique.",
+      "original": "Apertura: «Cuando me mudé a esta ciudad, no conocía a nadie y comía solo todos los días en la misma banca del parque».",
+      "hints": ["Vuelve a la banca del parque; es la imagen que el público recordará.", "Muestra qué cambió: quién se sienta ahí hoy o qué significa ahora esa banca."],
+      "solutions": [
+        "Hace unos días pasé por aquella banca del parque. Había un muchacho comiendo solo. Me senté a su lado y le pregunté su nombre. Esa banca me enseñó que la soledad se rompe con una sola pregunta.",
+        "Hoy esa banca del parque sigue ahí, pero ya no como sola: los jueves la compartimos con el grupo de lectura que nació justo en ese lugar."
+      ]
+    },
+    {
+      "type": "transform",
+      "instruction": "Convierte este cierre genérico en un cierre circular para una presentación que empezó con la frase «Nuestro cliente más fiel nos dejó el mes pasado».",
+      "original": "Cierre actual: «Gracias, espero que hayan entendido la importancia del servicio».",
+      "hints": ["Regresa al cliente que se fue.", "Muestra qué haría distinto ese cliente si las propuestas se aplican."],
+      "solutions": [
+        "Nuestro cliente más fiel nos dejó el mes pasado. Con estos tres cambios, mi meta es que el próximo mes vuelva a llamarnos, y que esta vez nos recomiende.",
+        "Empecé contándoles del cliente que se fue. Si aplicamos esto, ese cliente no será una pérdida: será la razón por la que dejamos de perder a los demás."
+      ]
+    },
+    {
+      "type": "construct",
+      "instruction": "Crea una apertura y un cierre circular para un discurso de graduación de bachillerato.",
+      "original": null,
+      "hints": ["Elige una imagen concreta del primer día: la entrada, el uniforme, una mochila, un salón.", "Al cerrar, vuelve a esa imagen y muestra cómo la ven ahora."],
+      "solutions": [
+        "Apertura: «El primer día, la puerta de esta escuela me pareció enorme». Cierre: «Hoy vuelvo a mirar esa puerta y me parece pequeña. La puerta no cambió; crecimos nosotros».",
+        "Apertura: «Llegué con una mochila nueva y vacía». Cierre: «Hoy me voy con la misma mochila, ya gastada, pero llena de algo que no se ve: amigos, errores y la certeza de que puedo aprender lo que sea»."
+      ]
+    }
+  ],
+  "oral": [
+    { "prompt": "Cuenta en 45 segundos una anécdota breve sobre un objeto que conservas. Empieza describiendo el objeto y termina volviendo a él con un significado nuevo.", "context": "cotidiano", "prepSeconds": 20, "speakSeconds": 45, "minUses": 1 },
+    { "prompt": "Presenta en 90 segundos un proyecto de tu trabajo o escuela. Abre con una escena concreta del problema y cierra regresando a esa escena, ahora resuelta.", "context": "presentacion", "prepSeconds": 30, "speakSeconds": 90, "minUses": 1 },
+    { "prompt": "Improvisa un discurso de 2 minutos sobre la valentía. Abre con una imagen, desarrolla dos ideas y cierra el círculo volviendo a la imagen inicial con un significado más profundo, sin anunciarlo.", "context": "conferencia", "prepSeconds": 45, "speakSeconds": 120, "minUses": 1 }
+  ],
+  "professional": {
+    "context": "certamen",
+    "prompt": "En la ronda final te piden un mensaje de un minuto para tu comunidad. Abre con una imagen concreta de tu infancia y ciérralo regresando a esa imagen con un significado enriquecido."
+  },
+  "combinesWith": ["apertura-narrativa", "storytelling", "llamado-accion", "suspenso-narrativo"],
+  "selfCheck": [
+    "Puedo explicar qué es un cierre circular y por qué debe enriquecer el significado de la apertura.",
+    "Planeo el cierre al mismo tiempo que la apertura.",
+    "Retomo el elemento inicial con palabras que el público reconoce.",
+    "Distingo el cierre circular de la epífora y de la anadiplosis.",
+    "Termino justo después de cerrar el círculo, sin agregar ideas nuevas."
+  ]
+}

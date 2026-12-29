@@ -1,0 +1,160 @@
+{
+  "id": "escenarios-futuros",
+  "level": "intermedio",
+  "pronunciation": null,
+  "alsoIn": ["argumentos", "emocion"],
+  "simple": "Consiste en describir cómo podría ser el futuro según la decisión que se tome hoy, para que el público vea con claridad lo que está en juego.",
+  "technical": "Estrategia discursiva propia del género deliberativo, que trata sobre lo que conviene hacer: el orador proyecta uno o varios escenarios plausibles derivados de una decisión presente (por ejemplo, actuar frente a no actuar) y los describe con suficiente concreción para que la audiencia evalúe sus consecuencias. Se apoya en el razonamiento de causa y efecto y suele valerse de la visualización.",
+  "purpose": "Ayuda a decidir: vuelve tangibles las consecuencias de una elección, da sentido a un esfuerzo presente y conecta la razón con la emoción mostrando a dónde lleva cada camino.",
+  "when": "Funciona en propuestas, visiones de liderazgo, cierres inspiradores y debates sobre decisiones. Evítalo cuando el futuro que describes no es plausible, cuando exageras las consecuencias para asustar o cuando no puedes sostener la relación entre la decisión y el resultado.",
+  "how": [
+    "Identifica la decisión presente que quieres poner a consideración.",
+    "Elige un horizonte concreto: dentro de un mes, al cierre del año, cuando tus hijos terminen la escuela.",
+    "Describe el escenario con detalles observables: qué se ve, qué hace la gente, qué cambió.",
+    "Si lo contrastas con otro escenario, mantén ambos plausibles y honestos; no caricaturices la alternativa.",
+    "Vuelve al presente: une el escenario con lo que se puede hacer hoy."
+  ],
+  "formula": "Imagina que es [momento futuro]. Si hoy [decisión], entonces [escenario concreto].",
+  "formulaNote": "Es una manera de construirlo, no la única. También puedes plantear dos caminos («Dentro de un año hay dos versiones de este equipo…»), narrar el futuro en presente como si ya ocurriera o preguntar «¿Qué habrá cambiado dentro de cinco años si…?».",
+  "ordinary": {
+    "before": "Si ahorramos ahora, en el futuro estaremos mejor.",
+    "after": "Imagina diciembre del próximo año: llega el aguinaldo y, por primera vez, no tienes que usarlo para pagar deudas, porque desde este mes apartaste un poco cada quincena. Ese diciembre empieza hoy."
+  },
+  "examples": [
+    { "context": "liderazgo", "text": "Dentro de un año, cuando un cliente nuevo nos llame, quiero que lo atienda cualquiera de ustedes con la misma seguridad, porque todos conocerán el sistema completo. Para eso empezamos hoy con la capacitación cruzada.", "note": "Escenario concreto y deseable unido a una acción presente." },
+    { "context": "negocios", "text": "Tenemos dos caminos. Si seguimos igual, el próximo año competiremos solo por precio. Si invertimos en servicio, el próximo año los clientes nos recomendarán por cómo los tratamos.", "note": "Contrasta dos futuros plausibles derivados de una sola decisión." },
+    { "context": "certamen", "text": "Sueño con un día en que una niña de mi comunidad vea un laboratorio de ciencias en su escuela y piense «esto también es para mí». Ese día empieza con cada beca que logremos.", "note": "Una imagen específica del futuro da sentido a la causa." },
+    { "context": "ventas", "text": "Piense en el cierre de mes dentro de seis meses: sus reportes salen solos el último día y su equipo dedica esas horas a atender clientes, no a capturar datos.", "note": "Ayuda al cliente a verse ya con el beneficio, sin exagerar." },
+    { "context": "cotidiano", "text": "Imagina tu primera carrera de cinco kilómetros: la meta a lo lejos, tu familia esperándote y la certeza de que llegaste por todas las mañanas que saliste a caminar. Esa mañana empieza mañana.", "note": "Proyección personal que motiva un hábito." },
+    { "context": "debate", "text": "Si aprobamos esta propuesta, en unos años las bibliotecas escolares abrirán por la tarde y los estudiantes que no tienen dónde estudiar tendrán un lugar seguro. Esa es la escuela que estamos decidiendo hoy.", "note": "Presenta la consecuencia esperada de forma concreta para evaluar la propuesta." },
+    { "context": "entrevista", "text": "Me imagino dentro de dos años habiendo ordenado los procesos del área, formando a quienes lleguen después de mí y proponiendo mejoras con base en lo aprendido aquí.", "note": "Responde «¿dónde te ves?» con un escenario verificable y alineado al puesto." }
+  ],
+  "incorrect": [
+    { "text": "Si no apoyas este proyecto, el mundo se va a acabar y será tu culpa.", "why": "Es un escenario catastrófico e inverosímil que busca asustar y culpar. Pierde credibilidad y no es una proyección honesta." },
+    { "text": "El futuro será mejor.", "why": "No describe ningún escenario concreto ni lo vincula con una decisión. Es una afirmación general sin imagen." },
+    { "text": "Hace cinco años nuestra empresa era muy pequeña y teníamos una sola oficina.", "why": "Mira al pasado, no al futuro. Puede ser una anécdota o un contraste, pero no es una proyección de escenarios." }
+  ],
+  "mistakes": [
+    "Describir el futuro con palabras abstractas («será increíble») en lugar de detalles concretos.",
+    "Exagerar las consecuencias negativas de no actuar hasta volverlas inverosímiles.",
+    "Proyectar un escenario que no tiene relación clara con la decisión que propones.",
+    "Caricaturizar la postura contraria al describir su futuro.",
+    "Quedarse en el futuro y no volver a lo que el público puede hacer hoy."
+  ],
+  "differences": [
+    { "vs": "visualizacion", "text": "La visualización pide al público imaginar una escena con detalle sensorial, y puede ser presente, pasada o hipotética. La proyección de escenarios futuros se centra en las consecuencias de una decisión y suele contrastar caminos; con frecuencia usa la visualización como herramienta." },
+    { "vs": "causa-efecto", "text": "El argumento de causa y efecto explica por qué algo produce un resultado. La proyección de escenarios toma esa relación y la convierte en una imagen concreta del futuro. Sin una causa creíble, el escenario no se sostiene." },
+    { "vs": "realidad-posibilidad", "text": "El contraste entre realidad y posibilidad compara lo que existe hoy con lo que podría existir. La proyección de escenarios puede describir uno o varios futuros, sin necesidad de partir del presente." }
+  ],
+  "naturalness": [
+    "Habla del futuro en presente («es diciembre, llega el aguinaldo…») para que el público lo viva.",
+    "Usa detalles pequeños y cotidianos; son más creíbles que las promesas grandes.",
+    "Baja un poco el ritmo mientras describes el escenario y vuelve a tu tono normal al regresar al presente.",
+    "Si contrastas dos caminos, dale al positivo más detalle que al negativo."
+  ],
+  "identify": [
+    {
+      "type": "single",
+      "prompt": "¿Cuál de estas frases usa la proyección de escenarios futuros?",
+      "options": [
+        "Nuestro equipo trabaja con compromiso y pasión.",
+        "Dentro de un año, cuando abras la app, encontrarás tus citas, tus resultados y a tu médico en un solo lugar, gracias a lo que construiremos este semestre.",
+        "Ayer platiqué con un cliente que estaba muy contento.",
+        "¿Para qué sirve trabajar tanto?"
+      ],
+      "answers": [1],
+      "explanation": "Describe con detalle concreto un momento futuro y lo vincula con lo que se hará en el presente.",
+      "optionNotes": [
+        "Es una afirmación sobre el presente.",
+        "Correcta: horizonte, detalle observable y relación con una decisión actual.",
+        "Es una anécdota del pasado.",
+        "Es una pregunta retórica."
+      ]
+    },
+    {
+      "type": "multi",
+      "prompt": "Selecciona las frases que proyectan escenarios futuros de forma honesta y concreta.",
+      "options": [
+        "Si practicas diez minutos al día, en tres meses podrás presentar tu proyecto sin leer las diapositivas.",
+        "Si no compras este curso, nunca vas a lograr nada en la vida.",
+        "Imagina el día de la inauguración: la biblioteca llena, los vecinos que donaron libros buscando su nombre en la placa y los niños sentados en el piso leyendo.",
+        "Todo va a salir bien."
+      ],
+      "answers": [0, 2],
+      "explanation": "Las correctas describen un futuro concreto y plausible vinculado con una acción. La segunda exagera para asustar y la cuarta no describe nada.",
+      "optionNotes": [
+        "Correcta: relación clara entre práctica y resultado observable.",
+        "Escenario catastrófico e inverosímil; presiona en lugar de informar.",
+        "Correcta: escena futura con detalles concretos.",
+        "Deseo general sin escenario."
+      ]
+    },
+    {
+      "type": "single",
+      "prompt": "En un debate sobre transporte escolar, ¿qué intervención usa la proyección de escenarios futuros?",
+      "options": [
+        "El transporte escolar es un tema muy importante.",
+        "Como dice el refrán, más vale prevenir que lamentar.",
+        "Hoy muchos estudiantes caminan largas distancias para llegar a clase.",
+        "Si aprobamos la ruta, el próximo ciclo los estudiantes de la zona norte llegarán a tiempo a la primera clase en lugar de perderla cada semana."
+      ],
+      "answers": [3],
+      "explanation": "Proyecta la consecuencia concreta de aprobar la propuesta en un horizonte definido.",
+      "optionNotes": [
+        "Afirmación general sin escenario.",
+        "Es un refrán, no una proyección.",
+        "Describe la realidad actual; podría ser la primera mitad de un contraste entre realidad y posibilidad.",
+        "Correcta: decisión, horizonte y resultado observable."
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "type": "transform",
+      "instruction": "Transforma la frase en una proyección de escenario futuro concreta.",
+      "original": "Aprender inglés te abrirá muchas puertas.",
+      "hints": ["Elige un horizonte de tiempo y una situación específica.", "Describe qué hace la persona en ese futuro que hoy no puede hacer."],
+      "solutions": [
+        "Imagina que dentro de un año te llaman para una entrevista con un equipo de otro país y respondes con calma, sin buscar palabras. Ese día se construye con cada clase de este semestre.",
+        "Piensa en tu próximo viaje: pides indicaciones, platicas con quien está a tu lado en el tren y entiendes el museo sin audioguía. Eso es lo que estás practicando hoy."
+      ]
+    },
+    {
+      "type": "transform",
+      "instruction": "Convierte esta propuesta de trabajo en dos escenarios futuros contrastados y honestos.",
+      "original": "Deberíamos documentar mejor nuestros procesos.",
+      "hints": ["Describe qué pasa dentro de unos meses si seguimos igual, sin exagerar.", "Describe qué pasa si documentamos, con un detalle concreto y observable."],
+      "solutions": [
+        "Dentro de seis meses, si seguimos igual, cada vez que alguien tome vacaciones su trabajo se detendrá. Si documentamos, cualquier compañero podrá abrir la guía y seguir sin llamarle.",
+        "Imaginen el próximo ingreso al equipo: en un camino, pasa dos semanas preguntando todo; en el otro, en tres días ya está resolviendo casos con la guía en la mano."
+      ]
+    },
+    {
+      "type": "construct",
+      "instruction": "Crea una proyección de escenario futuro para responder en un certamen: «¿Qué legado quieres dejar?».",
+      "original": null,
+      "hints": ["Sitúate en un momento futuro concreto y en un lugar específico.", "Describe lo que verá otra persona gracias a tu trabajo, no solo lo que sentirás tú."],
+      "solutions": [
+        "Dentro de veinte años quiero pasar por la escuela de mi colonia y ver a una maestra que fue becaria de nuestro programa enseñando a leer a nuevos alumnos.",
+        "Me imagino a una joven que hoy no se atreve a hablar en público tomando el micrófono en su comunidad, porque un día alguien le dijo que su voz importaba. Ese es mi legado."
+      ]
+    }
+  ],
+  "oral": [
+    { "prompt": "Habla 45 segundos sobre una meta personal. Describe con detalles concretos cómo será el día en que la cumplas.", "context": "cotidiano", "prepSeconds": 15, "speakSeconds": 45, "minUses": 1 },
+    { "prompt": "Presenta en 60 segundos una mejora para tu equipo de trabajo contrastando dos escenarios futuros: si la adoptan y si no, sin exagerar.", "context": "liderazgo", "prepSeconds": 25, "speakSeconds": 60, "minUses": 2 },
+    { "prompt": "Defiende en 90 segundos una propuesta para tu ciudad. Proyecta al menos dos escenarios concretos en horizontes distintos (el próximo año y dentro de diez años) y termina volviendo a lo que se puede hacer hoy.", "context": "debate", "prepSeconds": 30, "speakSeconds": 90, "minUses": 2 }
+  ],
+  "professional": {
+    "context": "negocios",
+    "prompt": "Presentas a inversionistas un proyecto. Construye un fragmento de 60 segundos que proyecte cómo será la empresa dentro de tres años si se aprueba la inversión, con detalles concretos y sin prometer cifras que no puedas sostener."
+  },
+  "combinesWith": ["visualizacion", "llamado-accion", "causa-efecto", "realidad-posibilidad"],
+  "selfCheck": [
+    "Puedo explicar qué es la proyección de escenarios futuros y en qué se distingue de la visualización.",
+    "Describo el futuro con detalles concretos y un horizonte de tiempo definido.",
+    "Contrasto escenarios de forma honesta, sin exagerar ni caricaturizar.",
+    "Vinculo cada escenario con una decisión o acción presente.",
+    "Uso este recurso con naturalidad al responder preguntas sobre metas o visión."
+  ]
+}

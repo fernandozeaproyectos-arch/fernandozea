@@ -1,0 +1,1474 @@
+[
+  {
+    "id": "i01",
+    "idea": "Practicar hace que hablar en público sea más fácil.",
+    "versions": [
+      {
+        "resource": "pregunta-retorica",
+        "text": "¿De verdad crees que alguien sube seguro al escenario sin haber ensayado antes muchas veces?"
+      },
+      {
+        "resource": "metafora",
+        "text": "La práctica es el gimnasio de tu voz: cada ensayo la vuelve más fuerte."
+      },
+      {
+        "resource": "anecdota-personal",
+        "text": "Mi primera exposición duró tres minutos y la sufrí entera; la número veinte la disfruté, y lo único que cambió fue cuánto había practicado."
+      },
+      {
+        "resource": "antitesis",
+        "text": "El talento te sube al escenario; la práctica te mantiene ahí con calma."
+      },
+      {
+        "resource": "gradacion",
+        "text": "El primer ensayo asusta, el quinto incomoda, el décimo fluye y el vigésimo se disfruta."
+      },
+      {
+        "resource": "hipofora",
+        "text": "¿Cuál es el secreto de quienes hablan con soltura? Que practicaron más veces de las que imaginas."
+      },
+      {
+        "resource": "simil",
+        "text": "Hablar en público es como andar en bicicleta: al principio te tambaleas, pero con práctica dejas de pensar en el equilibrio."
+      },
+      {
+        "resource": "epizeuxis",
+        "text": "Ensaya, ensaya, ensaya: cada repetición le quita poder al miedo."
+      },
+      {
+        "resource": "llamado-accion",
+        "text": "Esta semana, graba un minuto hablando de cualquier tema cada día y escúchate antes de dormir."
+      },
+      {
+        "resource": "argumento-inductivo",
+        "text": "Cada persona que he visto mejorar en mis talleres tenía algo en común: practicaba entre sesiones. Todo indica que la práctica es lo que hace la diferencia."
+      }
+    ]
+  },
+  {
+    "id": "i02",
+    "idea": "Hay que cuidar la salud mental.",
+    "versions": [
+      {
+        "resource": "prosopopeya",
+        "text": "Tu mente también se cansa, y cuando nadie la escucha, empieza a hablar a través del cuerpo."
+      },
+      {
+        "resource": "analogia",
+        "text": "La mente funciona como la batería de un teléfono: si nunca la dejas recargar, se apaga justo en el momento en que más la necesitas."
+      },
+      {
+        "resource": "pregunta-retorica",
+        "text": "¿Por qué hablamos sin pena de una gripa y en voz baja de la ansiedad?"
+      },
+      {
+        "resource": "definicion",
+        "text": "Cuidar tu salud mental es darte el mismo permiso de descansar que le darías a alguien que quieres."
+      },
+      {
+        "resource": "paralelismo",
+        "text": "Cuando te duele el cuerpo, buscas un médico; cuando te duele el ánimo, busca a alguien con quien hablar."
+      },
+      {
+        "resource": "litote",
+        "text": "Pedir ayuda a un especialista no es ninguna señal de debilidad."
+      },
+      {
+        "resource": "realidad-posibilidad",
+        "text": "Hoy muchas personas esconden lo que sienten; podríamos tener lugares de trabajo donde decir «no estoy bien» sea tan normal como avisar que tienes gripa."
+      },
+      {
+        "resource": "anafora",
+        "text": "Cuida tus horas de sueño, cuida tus conversaciones, cuida lo que te dices a ti mismo."
+      },
+      {
+        "resource": "exclamacion-retorica",
+        "text": "¡Cuánto cambiaría todo si preguntáramos «¿cómo estás?» esperando de verdad la respuesta!"
+      },
+      {
+        "resource": "concesion",
+        "text": "Es verdad que a veces no hay tiempo para detenerse; aun así, diez minutos de pausa al día pueden proteger tu ánimo."
+      }
+    ]
+  },
+  {
+    "id": "i03",
+    "idea": "Los clientes regresan cuando se sienten bien atendidos.",
+    "versions": [
+      {
+        "resource": "dato-sorprendente",
+        "text": "De los 60 clientes que más repitieron este año en mi tienda, 52 recordaban el nombre de quien los atendió."
+      },
+      {
+        "resource": "causa-efecto",
+        "text": "Un cliente que se siente escuchado confía, y precisamente por eso vuelve a comprar."
+      },
+      {
+        "resource": "anadiplosis",
+        "text": "El buen trato genera confianza; la confianza genera clientes que regresan."
+      },
+      {
+        "resource": "metafora",
+        "text": "Cada buena atención es un imán que trae al cliente de vuelta."
+      },
+      {
+        "resource": "storytelling",
+        "text": "Una señora entró a una ferretería solo a preguntar por un tornillo. El encargado le explicó cómo instalarlo y hasta le dibujó un esquema en un papel. Hoy ella compra ahí todo lo que necesita para su casa y nunca volvió a buscar otra ferretería."
+      },
+      {
+        "resource": "antitesis",
+        "text": "El precio atrae al cliente una vez; el buen trato lo trae siempre."
+      },
+      {
+        "resource": "testimonio",
+        "text": "Un cliente nos dejó esta reseña: «Volví porque aquí me resolvieron el problema como si fuera suyo»."
+      },
+      {
+        "resource": "tricolon",
+        "text": "Salúdalo por su nombre, resuelve su duda, despídelo con gusto."
+      },
+      {
+        "resource": "entimema",
+        "text": "Nadie vuelve a un lugar donde lo hicieron sentir invisible."
+      },
+      {
+        "resource": "polisindeton",
+        "text": "Y lo saludas, y lo escuchas, y le resuelves, y le das las gracias, y entonces vuelve."
+      }
+    ]
+  },
+  {
+    "id": "i04",
+    "idea": "Un líder debe dar el ejemplo.",
+    "versions": [
+      {
+        "resource": "antimetabole",
+        "text": "Un buen líder no pide lo que no hace; hace lo que pide."
+      },
+      {
+        "resource": "entimema",
+        "text": "No puedes pedir compromiso si eres el primero en irte."
+      },
+      {
+        "resource": "metonimia",
+        "text": "La planta no se fija en los discursos de la gerencia; se fija en lo que la gerencia hace."
+      },
+      {
+        "resource": "anecdota-personal",
+        "text": "Mi primera jefa nunca me pidió quedarme después de un evento, pero un día la vi recogiendo sillas con el equipo, y desde entonces entendí lo que esperaba de nosotros."
+      },
+      {
+        "resource": "argumento-analogia",
+        "text": "Si un entrenador que no respeta los horarios no puede exigir disciplina a sus jugadores, un líder que no cumple tampoco puede exigir cumplimiento a su equipo."
+      },
+      {
+        "resource": "paradoja",
+        "text": "El líder que más se hace escuchar es el que menos necesita hablar."
+      },
+      {
+        "resource": "epifora",
+        "text": "Si llegas tarde, tu equipo lo nota. Si cumples, tu equipo lo nota. Si te equivocas y lo reconoces, tu equipo lo nota."
+      },
+      {
+        "resource": "ironia",
+        "text": "Claro, nada inspira tanta puntualidad como un jefe que llega a la junta con media hora de retraso."
+      },
+      {
+        "resource": "sinecdoque",
+        "text": "Cuarenta pares de ojos observan cada día lo que hace el líder."
+      },
+      {
+        "resource": "definicion",
+        "text": "Liderar es convertirte en el ejemplo que te gustaría ver en tu equipo."
+      }
+    ]
+  },
+  {
+    "id": "i05",
+    "idea": "Leer todos los días nos hace mejores.",
+    "versions": [
+      {
+        "resource": "visualizacion",
+        "text": "Imagina que abres un libro una tarde tranquila y, sin moverte del sillón, caminas por una ciudad que nunca has visitado."
+      },
+      {
+        "resource": "escenarios-futuros",
+        "text": "Si lees veinte minutos al día, dentro de un año tendrás en la cabeza una docena de libros que hoy ni conoces."
+      },
+      {
+        "resource": "metafora",
+        "text": "Cada libro es una conversación con alguien que pensó mucho antes de hablar."
+      },
+      {
+        "resource": "hiperbole",
+        "text": "Una buena novela te hace vivir mil vidas sin salir de tu cuarto."
+      },
+      {
+        "resource": "pregunta-retorica",
+        "text": "¿Qué otro hábito te cuesta tan poco y te da tanto?"
+      },
+      {
+        "resource": "asindeton",
+        "text": "Lees, imaginas, comprendes, creces."
+      },
+      {
+        "resource": "ejemplificacion",
+        "text": "Leer te mejora en lo cotidiano; por ejemplo, después de unas semanas notas que explicas tus ideas con palabras más precisas."
+      },
+      {
+        "resource": "perifrasis",
+        "text": "Esos pequeños objetos de papel que caben en una mochila y guardan mundos enteros merecen un lugar en tu día."
+      },
+      {
+        "resource": "gradacion",
+        "text": "Una página al día se vuelve un capítulo a la semana, un libro al mes y, con los años, una nueva forma de pensar."
+      },
+      {
+        "resource": "llamado-accion",
+        "text": "Hoy, antes de dormir, deja el celular en otra habitación y lee diez páginas de cualquier libro."
+      }
+    ]
+  },
+  {
+    "id": "i06",
+    "idea": "El miedo no debe detenernos.",
+    "versions": [
+      {
+        "resource": "apostrofe",
+        "text": "Miedo, puedes venir conmigo, pero esta vez no vas a ser tú quien maneje."
+      },
+      {
+        "resource": "antitesis",
+        "text": "El miedo te dice que no puedes; la experiencia te demuestra que sí."
+      },
+      {
+        "resource": "oximoron",
+        "text": "Aprendí a subir al escenario con un temblor valiente en las piernas."
+      },
+      {
+        "resource": "hipofora",
+        "text": "¿Qué pasa si te equivocas? Aprendes, corriges y lo vuelves a intentar."
+      },
+      {
+        "resource": "refutacion",
+        "text": "Dicen que hay que esperar a dejar de tener miedo para empezar. No es así: el miedo baja cuando ya empezaste."
+      },
+      {
+        "resource": "suspenso-narrativo",
+        "text": "Estaba detrás del telón, con las manos heladas, a punto de decirle al organizador que no iba a salir. Entonces ocurrió algo que cambió esa noche, y antes de terminar se los voy a contar."
+      },
+      {
+        "resource": "metafora",
+        "text": "El miedo es un semáforo en amarillo: te pide atención, no que te quedes parado."
+      },
+      {
+        "resource": "epizeuxis",
+        "text": "Avanza, avanza, avanza, aunque sea con pasos pequeños: el miedo no decide por ti."
+      },
+      {
+        "resource": "escenarios-futuros",
+        "text": "Dentro de cinco años no vas a recordar el miedo que sentiste hoy, pero sí vas a recordar si te atreviste."
+      },
+      {
+        "resource": "litote",
+        "text": "No es poco valiente quien sube a hablar con las manos temblando."
+      }
+    ]
+  },
+  {
+    "id": "i07",
+    "idea": "Hay que aprender a escuchar.",
+    "versions": [
+      {
+        "resource": "paradoja",
+        "text": "Las personas que mejor hablan son las que más tiempo pasan calladas, escuchando."
+      },
+      {
+        "resource": "quiasmo",
+        "text": "Escucha con atención y con claridad hablarás."
+      },
+      {
+        "resource": "metafora",
+        "text": "Escuchar es abrirle la puerta de tu casa a las ideas de otra persona."
+      },
+      {
+        "resource": "argumento-evidencias",
+        "text": "En mi equipo empezamos a repetir lo que el otro dijo antes de responder, y en un mes recibimos la mitad de correos de aclaración."
+      },
+      {
+        "resource": "pregunta-retorica",
+        "text": "¿Cuántas veces has respondido sin haber terminado de escuchar?"
+      },
+      {
+        "resource": "causa-efecto",
+        "text": "Cuando escuchas de verdad, el otro se siente comprendido, y por eso se abre a escuchar lo que tú tienes que decir."
+      },
+      {
+        "resource": "enumeracion",
+        "text": "Escuchar implica mirar a los ojos, guardar el celular, no interrumpir, hacer preguntas y resumir lo que entendiste."
+      },
+      {
+        "resource": "aliteracion",
+        "text": "Calla, capta, comprende y contesta con calma."
+      },
+      {
+        "resource": "concesion",
+        "text": "Es cierto que a veces tenemos prisa por responder; aun así, escuchar hasta el final evita muchos malentendidos."
+      },
+      {
+        "resource": "simil",
+        "text": "Escuchar a medias es como leer saltándote renglones: crees que entendiste, pero te perdiste la historia."
+      }
+    ]
+  },
+  {
+    "id": "i08",
+    "idea": "La puntualidad habla bien de nosotros.",
+    "versions": [
+      {
+        "resource": "prosopopeya",
+        "text": "Tu hora de llegada habla de ti antes de que digas una sola palabra."
+      },
+      {
+        "resource": "antitesis",
+        "text": "Llegar temprano dice «me importas»; llegar tarde dice «me importo yo»."
+      },
+      {
+        "resource": "tricolon",
+        "text": "La puntualidad muestra respeto, organización y compromiso."
+      },
+      {
+        "resource": "argumento-deductivo",
+        "text": "Quien cuida el tiempo de los demás demuestra respeto. Llegar puntual es cuidar el tiempo de los demás. Por lo tanto, llegar puntual demuestra respeto."
+      },
+      {
+        "resource": "anecdota-personal",
+        "text": "En mi primera entrevista llegué quince minutos antes, y lo primero que me dijo la reclutadora fue que eso ya hablaba muy bien de mí."
+      },
+      {
+        "resource": "hiperbole",
+        "text": "Un retraso sin aviso puede borrar en un minuto la imagen que construiste en un año."
+      },
+      {
+        "resource": "ejemplificacion",
+        "text": "La puntualidad se nota en los detalles; por ejemplo, entrar a la videollamada un minuto antes y no un minuto después."
+      },
+      {
+        "resource": "reformulacion",
+        "text": "Ser puntual es una forma de cortesía; dicho de otro modo, es decirle al otro que su tiempo vale tanto como el tuyo."
+      },
+      {
+        "resource": "llamado-accion",
+        "text": "Mañana, programa tu alarma diez minutos antes y llega a tu primera cita con tiempo de sobra."
+      },
+      {
+        "resource": "entimema",
+        "text": "Quien no llega a tiempo a la entrevista difícilmente llegará a tiempo a las entregas."
+      }
+    ]
+  },
+  {
+    "id": "i09",
+    "idea": "Cuidar el agua es responsabilidad de todos.",
+    "versions": [
+      {
+        "resource": "dato-sorprendente",
+        "text": "Cuando en mi casa medimos el agua que gastábamos al lavar los trastes con la llave abierta, llenamos tres cubetas en una sola comida."
+      },
+      {
+        "resource": "visualizacion",
+        "text": "Imagina que abres la llave por la mañana y no sale nada: ni para lavarte la cara ni para preparar el café."
+      },
+      {
+        "resource": "prosopopeya",
+        "text": "El río de mi pueblo lleva años pidiéndonos que lo dejemos respirar."
+      },
+      {
+        "resource": "anafora",
+        "text": "Cuida el agua cuando te bañas, cuida el agua cuando lavas, cuida el agua cuando riegas."
+      },
+      {
+        "resource": "antitesis",
+        "text": "El agua parece infinita cuando sale de la llave y se vuelve valiosísima cuando falta."
+      },
+      {
+        "resource": "escenarios-futuros",
+        "text": "Si seguimos desperdiciándola, nuestros hijos tendrán que pagar caro lo que hoy dejamos correr por la coladera."
+      },
+      {
+        "resource": "sinecdoque",
+        "text": "Cada techo de esta colonia puede recoger agua de lluvia si nos organizamos."
+      },
+      {
+        "resource": "llamado-accion",
+        "text": "Hoy mismo, revisa si alguna llave de tu casa gotea y arréglala antes del fin de semana."
+      },
+      {
+        "resource": "exclamacion-retorica",
+        "text": "¡Cuánta agua se va mientras esperamos a que salga caliente!"
+      },
+      {
+        "resource": "causa-efecto",
+        "text": "Si cada familia cierra la llave mientras se lava los dientes, la colonia entera ahorra agua sin gastar un peso."
+      }
+    ]
+  },
+  {
+    "id": "i10",
+    "idea": "El trabajo en equipo multiplica los resultados.",
+    "versions": [
+      {
+        "resource": "paradoja",
+        "text": "Cuando compartes el mérito, tu mérito crece."
+      },
+      {
+        "resource": "analogia",
+        "text": "Un equipo funciona como un engranaje: cada pieza pequeña mueve a la siguiente, y solo juntas hacen andar la máquina."
+      },
+      {
+        "resource": "argumento-evidencias",
+        "text": "Este trimestre trabajamos por primera vez con ventas y diseño en la misma mesa, y entregamos dos campañas en el tiempo que antes nos tomaba una."
+      },
+      {
+        "resource": "hipofora",
+        "text": "¿Qué logra un equipo que no logra una sola persona? Ver lo que a uno solo se le escapa."
+      },
+      {
+        "resource": "antimetabole",
+        "text": "Yo crezco con el equipo, y el equipo crece conmigo."
+      },
+      {
+        "resource": "metafora",
+        "text": "Un equipo es una orquesta: nadie toca todo, pero juntos suena la canción completa."
+      },
+      {
+        "resource": "gradacion",
+        "text": "Una persona tiene una idea, dos la mejoran, cinco la construyen y diez la llevan al mercado."
+      },
+      {
+        "resource": "testimonio",
+        "text": "Una compañera me dijo al terminar el proyecto: «Sola habría tardado meses; con ustedes lo resolvimos en dos semanas»."
+      },
+      {
+        "resource": "polisindeton",
+        "text": "Y uno propuso, y otro corrigió, y otra diseñó, y entre todos lo logramos."
+      },
+      {
+        "resource": "concesion",
+        "text": "Es cierto que coordinarse lleva tiempo; aun así, lo que logramos juntos supera por mucho lo que haríamos por separado."
+      }
+    ]
+  },
+  {
+    "id": "i11",
+    "idea": "Hay que prepararse antes de una entrevista.",
+    "versions": [
+      {
+        "resource": "pregunta-retorica",
+        "text": "¿Irías a un examen final sin haber abierto el libro?"
+      },
+      {
+        "resource": "argumento-analogia",
+        "text": "Así como un deportista estudia al rival antes del partido, tú debes estudiar a la empresa antes de la entrevista."
+      },
+      {
+        "resource": "enumeracion",
+        "text": "Investiga la empresa, relee la vacante, prepara ejemplos de tus logros, ensaya tus respuestas y elige tu ropa desde la noche anterior."
+      },
+      {
+        "resource": "epifora",
+        "text": "Lo que no investigas, se nota. Lo que no ensayas, se nota. Lo que sí preparas, también se nota."
+      },
+      {
+        "resource": "antitesis",
+        "text": "La improvisación se nota en los nervios; la preparación se nota en la calma."
+      },
+      {
+        "resource": "procatalepsis",
+        "text": "Quizá pienses que prepararte te hará sonar acartonado. Al contrario: conocer bien tus ejemplos te deja libre para hablar con naturalidad."
+      },
+      {
+        "resource": "escenarios-futuros",
+        "text": "Si te preparas hoy, mañana vas a responder la pregunta más difícil con la tranquilidad de quien ya la pensó."
+      },
+      {
+        "resource": "anecdota-personal",
+        "text": "Una vez llegué a una entrevista sin saber bien a qué se dedicaba la empresa; me bastó la primera pregunta para entender que no me iban a contratar."
+      },
+      {
+        "resource": "tricolon",
+        "text": "Investiga, ensaya, confía."
+      },
+      {
+        "resource": "causa-efecto",
+        "text": "Como ya pensaste tus respuestas, en la entrevista puedes concentrarte en escuchar, y eso te hace ver más seguro."
+      }
+    ]
+  },
+  {
+    "id": "i12",
+    "idea": "Las redes sociales no muestran la vida completa.",
+    "versions": [
+      {
+        "resource": "metafora",
+        "text": "Las redes son un escaparate: muestran lo mejor de la tienda, nunca la bodega."
+      },
+      {
+        "resource": "antitesis",
+        "text": "En la foto se ve la cima; fuera de la foto se quedan todas las caídas del camino."
+      },
+      {
+        "resource": "ironia",
+        "text": "Claro, porque todo el mundo despierta peinado, con el desayuno perfecto y una sonrisa de catálogo."
+      },
+      {
+        "resource": "pregunta-retorica",
+        "text": "¿Alguna vez has publicado la foto de tu peor día?"
+      },
+      {
+        "resource": "sinecdoque",
+        "text": "Detrás de cada perfil hay un corazón que también tiene días difíciles."
+      },
+      {
+        "resource": "hiperbole",
+        "text": "Si le creyéramos a las redes, todos estaríamos de vacaciones los trescientos sesenta y cinco días del año."
+      },
+      {
+        "resource": "reformulacion",
+        "text": "Lo que ves en redes es una selección; en otras palabras, es lo que alguien eligió mostrarte, no todo lo que vive."
+      },
+      {
+        "resource": "realidad-posibilidad",
+        "text": "Hoy nos comparamos con vidas editadas; podríamos usar las redes para inspirarnos sin olvidar que casi nadie publica sus tropiezos."
+      },
+      {
+        "resource": "paralelismo",
+        "text": "Tu amiga publica su viaje y calla sus deudas; tu vecino comparte su ascenso y calla su cansancio."
+      },
+      {
+        "resource": "definicion",
+        "text": "Una publicación es un recorte: un instante elegido, editado y compartido."
+      }
+    ]
+  },
+  {
+    "id": "i13",
+    "idea": "La educación abre oportunidades.",
+    "versions": [
+      {
+        "resource": "metafora",
+        "text": "La educación es una llave maestra: no sabes qué puerta vas a necesitar abrir, pero ya la tienes en la mano."
+      },
+      {
+        "resource": "storytelling",
+        "text": "Una joven de un pueblo pequeño caminaba una hora para llegar a la secundaria. Varios de sus compañeros dejaron de ir; ella no. Años después regresó como directora de esa misma escuela."
+      },
+      {
+        "resource": "gradacion",
+        "text": "Aprender a leer te abre un libro, terminar la escuela te abre un empleo, seguir estudiando te abre el mundo."
+      },
+      {
+        "resource": "causa-efecto",
+        "text": "Cuando una persona estudia, amplía sus opciones de trabajo, y con más opciones puede elegir mejor su futuro."
+      },
+      {
+        "resource": "anafora",
+        "text": "Estudiar te da palabras, estudiar te da criterio, estudiar te da alternativas."
+      },
+      {
+        "resource": "argumento-autoridad",
+        "text": "La orientadora de mi preparatoria, que lleva veinticinco años acompañando estudiantes, lo repite en cada generación: cada año de estudio suma posibilidades."
+      },
+      {
+        "resource": "exclamacion-retorica",
+        "text": "¡Cuántos talentos se descubren el día que alguien tiene la oportunidad de estudiar!"
+      },
+      {
+        "resource": "realidad-posibilidad",
+        "text": "Hoy hay niñas y niños que trabajan en lugar de ir a clases; con una beca, podrían ser los ingenieros, maestras y doctoras que su comunidad necesita."
+      },
+      {
+        "resource": "simil",
+        "text": "La educación es como una semilla: el primer día no ves el árbol, pero ya está creciendo."
+      },
+      {
+        "resource": "asindeton",
+        "text": "Estudias, entiendes, eliges, avanzas."
+      }
+    ]
+  },
+  {
+    "id": "i14",
+    "idea": "Ser amable mejora el día de los demás.",
+    "versions": [
+      {
+        "resource": "hiperbole",
+        "text": "Un «buenos días» sincero pesa más que una tonelada de regalos."
+      },
+      {
+        "resource": "exclamacion-retorica",
+        "text": "¡Qué fácil es alegrarle el día a alguien con una palabra amable!"
+      },
+      {
+        "resource": "anecdota-personal",
+        "text": "La semana pasada un desconocido me ayudó a cargar unas cajas y, sin saberlo, convirtió una mañana pesada en la mejor parte de mi día."
+      },
+      {
+        "resource": "litote",
+        "text": "Un gesto amable no es poca cosa para quien está teniendo un mal día."
+      },
+      {
+        "resource": "metafora",
+        "text": "La amabilidad es una chispa: pasa de mano en mano y enciende a muchos."
+      },
+      {
+        "resource": "antitesis",
+        "text": "Ser amable te cuesta un segundo; para el otro puede valer todo el día."
+      },
+      {
+        "resource": "lenguaje-sensorial",
+        "text": "Una voz cálida, una mano tibia en el hombro, el aroma de un café que alguien te dejó en el escritorio: así se siente la amabilidad."
+      },
+      {
+        "resource": "paralelismo",
+        "text": "Saluda al guardia por su nombre; agradece a la cajera con una sonrisa."
+      },
+      {
+        "resource": "pregunta-retorica",
+        "text": "¿Cuándo fue la última vez que una palabra amable te cambió el ánimo?"
+      },
+      {
+        "resource": "escenarios-futuros",
+        "text": "Si cada persona de esta oficina tuviera un gesto amable al día, dentro de un mes este sería otro lugar para trabajar."
+      }
+    ]
+  },
+  {
+    "id": "i15",
+    "idea": "Los errores nos enseñan.",
+    "versions": [
+      {
+        "resource": "oximoron",
+        "text": "Mis errores han sido mis derrotas victoriosas."
+      },
+      {
+        "resource": "metafora",
+        "text": "Cada error es un maestro que llega sin avisar."
+      },
+      {
+        "resource": "anadiplosis",
+        "text": "Me equivoqué y aprendí; aprendí y no volví a cometer el mismo error."
+      },
+      {
+        "resource": "hipofora",
+        "text": "¿Qué hago cuando me equivoco? Me pregunto qué me enseñó ese error antes de pensar en quién tuvo la culpa."
+      },
+      {
+        "resource": "paradoja",
+        "text": "Equivocarme me ha dado más aciertos que cualquier acierto."
+      },
+      {
+        "resource": "argumento-inductivo",
+        "text": "Cada proyecto que salió mal en mi equipo nos dejó un procedimiento nuevo que hoy evita problemas. Todo indica que los errores, bien revisados, siempre dejan algo."
+      },
+      {
+        "resource": "epifora",
+        "text": "Te equivocas al hablar: aprendes. Te equivocas al decidir: aprendes. Te equivocas con alguien: pides perdón y aprendes."
+      },
+      {
+        "resource": "definicion",
+        "text": "Un error es información que todavía no tenías y que la realidad te entrega."
+      },
+      {
+        "resource": "refutacion",
+        "text": "Hay quien piensa que equivocarse es fracasar. No es así: fracasar es no aprender nada del error."
+      },
+      {
+        "resource": "cierre-circular",
+        "text": "Empecé esta charla contándoles el error que casi me cuesta mi primer trabajo. Termino con ese mismo error, porque fue el que me enseñó todo lo que hoy les compartí."
+      }
+    ]
+  },
+  {
+    "id": "i16",
+    "idea": "Hay que ahorrar.",
+    "versions": [
+      {
+        "resource": "metafora",
+        "text": "El ahorro es un paraguas que preparas en días de sol."
+      },
+      {
+        "resource": "antitesis",
+        "text": "Gastar da gusto un momento; ahorrar da tranquilidad mucho tiempo."
+      },
+      {
+        "resource": "dato-sorprendente",
+        "text": "Cuando sumé los cafés que compré el año pasado, descubrí que había gastado lo mismo que cuesta el viaje que llevo años posponiendo."
+      },
+      {
+        "resource": "gradacion",
+        "text": "Una moneda diaria se vuelve un billete a la semana, un ahorro al mes y, con el tiempo, un fondo para imprevistos."
+      },
+      {
+        "resource": "causa-efecto",
+        "text": "Si guardas una parte de cada pago, cuando llegue un imprevisto no tendrás que pedir prestado."
+      },
+      {
+        "resource": "concesion",
+        "text": "Es cierto que ahorrar exige renunciar a algunos gustos; a cambio, te da libertad cuando más la necesitas."
+      },
+      {
+        "resource": "visualizacion",
+        "text": "Imagina que tu coche se descompone y, en lugar de angustiarte, abres tu cuenta y pagas la reparación con calma."
+      },
+      {
+        "resource": "pregunta-retorica",
+        "text": "¿Quién no ha deseado tener un dinerito guardado justo el día que llegó una emergencia?"
+      },
+      {
+        "resource": "aliteracion",
+        "text": "Poco a poco, peso a peso, el plan prospera."
+      },
+      {
+        "resource": "llamado-accion",
+        "text": "Hoy, antes de gastar en cualquier otra cosa, aparta una cantidad pequeña y guárdala en una cuenta distinta."
+      }
+    ]
+  },
+  {
+    "id": "i17",
+    "idea": "La gratitud fortalece las relaciones.",
+    "versions": [
+      {
+        "resource": "prosopopeya",
+        "text": "Un «gracias» dicho a tiempo abraza más fuerte que cualquier regalo."
+      },
+      {
+        "resource": "testimonio",
+        "text": "Una amiga me contó: «Lo que me hizo quedarme en ese trabajo no fue el sueldo; fue que mi jefe reconocía cada esfuerzo»."
+      },
+      {
+        "resource": "antimetabole",
+        "text": "Quien agradece cuida a los suyos, y los suyos cuidan a quien agradece."
+      },
+      {
+        "resource": "anafora",
+        "text": "Gracias por escucharme, gracias por esperarme, gracias por creer en mí."
+      },
+      {
+        "resource": "metafora",
+        "text": "La gratitud es el pegamento que mantiene unidas a las personas."
+      },
+      {
+        "resource": "entimema",
+        "text": "Nadie se cansa de estar cerca de alguien que reconoce lo que hace por él."
+      },
+      {
+        "resource": "ejemplificacion",
+        "text": "La gratitud se demuestra en lo pequeño; por ejemplo, escribirle a quien te recomendó para un trabajo para contarle cómo te fue."
+      },
+      {
+        "resource": "exclamacion-retorica",
+        "text": "¡Qué distinto se siente trabajar con alguien que sabe dar las gracias!"
+      },
+      {
+        "resource": "paralelismo",
+        "text": "A tu pareja, dile lo que valoras; a tus amigos, diles lo que agradeces."
+      },
+      {
+        "resource": "apostrofe",
+        "text": "Mamá, si me estás escuchando: gracias por cada mañana que te levantaste antes que yo."
+      }
+    ]
+  },
+  {
+    "id": "i18",
+    "idea": "La tecnología debe acercarnos, no aislarnos.",
+    "versions": [
+      {
+        "resource": "antitesis",
+        "text": "La misma pantalla que te conecta con quien está lejos puede desconectarte de quien está a tu lado."
+      },
+      {
+        "resource": "ironia",
+        "text": "Qué maravilla: cuatro personas en la misma mesa, cada una platicando con alguien que no está ahí."
+      },
+      {
+        "resource": "visualizacion",
+        "text": "Imagina una cena familiar con todos los celulares en una canasta, donde lo único que se escucha son las risas."
+      },
+      {
+        "resource": "pregunta-retorica",
+        "text": "¿De qué sirve tener cientos de contactos si no tienes con quién platicar en la cena?"
+      },
+      {
+        "resource": "metafora",
+        "text": "El celular puede ser un puente o una pared; depende de cómo lo uses."
+      },
+      {
+        "resource": "llamado-accion",
+        "text": "Esta noche, deja el celular fuera de la mesa durante la cena y pregúntale a quien tengas enfrente cómo le fue en el día."
+      },
+      {
+        "resource": "realidad-posibilidad",
+        "text": "Hoy muchas familias comparten la casa pero no la conversación; con un par de reglas sencillas, la tecnología podría volver a juntarnos, como cuando nos conecta con los abuelos que viven lejos."
+      },
+      {
+        "resource": "oximoron",
+        "text": "Vivimos una soledad acompañada: rodeados de notificaciones y lejos de las personas."
+      },
+      {
+        "resource": "anafora",
+        "text": "Úsala para llamar a quien extrañas, úsala para aprender con otros, úsala para organizar el próximo encuentro."
+      },
+      {
+        "resource": "definicion",
+        "text": "Una tecnología bien usada es la que te deja más tiempo para las personas."
+      }
+    ]
+  },
+  {
+    "id": "i19",
+    "idea": "Los pequeños hábitos generan grandes cambios.",
+    "versions": [
+      {
+        "resource": "gradacion",
+        "text": "Un vaso de agua, una caminata corta, una hora menos de pantalla: y un día, una vida distinta."
+      },
+      {
+        "resource": "paradoja",
+        "text": "Para lograr un gran cambio, empieza por algo tan pequeño que parezca que no cambia nada."
+      },
+      {
+        "resource": "argumento-evidencias",
+        "text": "Durante seis meses escribí diez minutos cada mañana; al final tenía terminado el primer borrador del libro que llevaba años posponiendo."
+      },
+      {
+        "resource": "metafora",
+        "text": "Los hábitos son los ladrillos con los que construyes, sin darte cuenta, la casa de tu futuro."
+      },
+      {
+        "resource": "simil",
+        "text": "Un hábito pequeño es como una gota en una cubeta: sola no se nota, pero un día la cubeta se llena."
+      },
+      {
+        "resource": "antitesis",
+        "text": "Los grandes propósitos se olvidan en enero; los pequeños hábitos se quedan todo el año."
+      },
+      {
+        "resource": "causa-efecto",
+        "text": "Como cada día lees diez páginas, al año terminas varios libros, y eso cambia tu forma de hablar y de pensar."
+      },
+      {
+        "resource": "hipofora",
+        "text": "¿Cuál es el secreto de un gran cambio? Una acción tan pequeña que puedas repetirla todos los días."
+      },
+      {
+        "resource": "epizeuxis",
+        "text": "Poco, poco, poco, pero todos los días."
+      },
+      {
+        "resource": "escenarios-futuros",
+        "text": "Si hoy empiezas a caminar quince minutos diarios, en un año vas a subir las escaleras de tu oficina sin quedarte sin aire."
+      }
+    ]
+  },
+  {
+    "id": "i20",
+    "idea": "La honestidad es la base de la confianza.",
+    "versions": [
+      {
+        "resource": "metafora",
+        "text": "La honestidad es el cimiento: nadie la ve, pero sostiene toda la relación."
+      },
+      {
+        "resource": "argumento-deductivo",
+        "text": "Solo confiamos en quien nos dice la verdad. Una persona honesta nos dice la verdad. Por eso confiamos en ella."
+      },
+      {
+        "resource": "antitesis",
+        "text": "Una mentira te salva un momento; la verdad te sostiene toda la vida."
+      },
+      {
+        "resource": "concesion",
+        "text": "Es cierto que a veces la verdad incomoda; aun así, es lo único sobre lo que se puede construir una relación duradera."
+      },
+      {
+        "resource": "entimema",
+        "text": "Si me mintió en lo pequeño, ¿cómo voy a creerle en lo grande?"
+      },
+      {
+        "resource": "anecdota-personal",
+        "text": "Una vez le dije a un cliente que nuestro producto no era el adecuado para él. No vendí ese día, pero años después me recomendó con toda su empresa."
+      },
+      {
+        "resource": "definicion",
+        "text": "Ser honesto es que lo que piensas, lo que dices y lo que haces vayan en la misma dirección."
+      },
+      {
+        "resource": "aliteracion",
+        "text": "La verdad vale, vuelve y vence."
+      },
+      {
+        "resource": "perifrasis",
+        "text": "Esa pequeña voz que te pide decir las cosas como son es la mejor aliada de cualquier relación."
+      },
+      {
+        "resource": "suspenso-narrativo",
+        "text": "Mi socio me llamó a las once de la noche: «Tengo que confesarte algo antes de la junta de mañana». Lo que me dijo pudo haber terminado nuestra sociedad… y, en cambio, la hizo más fuerte. Les cuento qué fue."
+      }
+    ]
+  },
+  {
+    "id": "i21",
+    "idea": "Hay que hacer deporte.",
+    "versions": [
+      {
+        "resource": "lenguaje-sensorial",
+        "text": "El aire fresco en la cara, el ritmo de tu respiración y el sudor que se seca al terminar te recuerdan que tu cuerpo está vivo."
+      },
+      {
+        "resource": "hiperbole",
+        "text": "Después de una buena carrera te sientes capaz de mover montañas."
+      },
+      {
+        "resource": "tricolon",
+        "text": "El deporte fortalece el cuerpo, despeja la mente y une a las personas."
+      },
+      {
+        "resource": "anafora",
+        "text": "Haz deporte para dormir mejor, haz deporte para pensar mejor, haz deporte para sentirte mejor."
+      },
+      {
+        "resource": "argumento-autoridad",
+        "text": "Mi médico, después de revisar mis análisis, me indicó media hora de caminata diaria como parte del tratamiento, y por eso hoy camino cada mañana."
+      },
+      {
+        "resource": "metafora",
+        "text": "El ejercicio es la mejor inversión que puedes hacer en tu propio cuerpo."
+      },
+      {
+        "resource": "causa-efecto",
+        "text": "Cuando te mueves con regularidad duermes mejor, y al dormir mejor tienes más energía para el resto del día."
+      },
+      {
+        "resource": "procatalepsis",
+        "text": "Ya sé que vas a decir que no tienes tiempo. Por eso no te pido una hora en el gimnasio: te pido quince minutos de caminata."
+      },
+      {
+        "resource": "exclamacion-retorica",
+        "text": "¡Qué bien se siente terminar un partido con los amigos, aunque hayas perdido!"
+      },
+      {
+        "resource": "apertura-narrativa",
+        "text": "Era sábado, eran las seis de la mañana, el parque estaba vacío y yo daba mi primera vuelta trotando, sin aire y con ganas de regresar a la cama. Esa mañana empezó el cambio que hoy les quiero contar."
+      }
+    ]
+  },
+  {
+    "id": "i22",
+    "idea": "Todas las personas merecen las mismas oportunidades.",
+    "versions": [
+      {
+        "resource": "anafora",
+        "text": "Merece una oportunidad quien nació en la ciudad, merece una oportunidad quien nació en el campo, merece una oportunidad quien nació sin nada."
+      },
+      {
+        "resource": "epifora",
+        "text": "Si tiene talento, que tenga la oportunidad. Si tiene ganas, que tenga la oportunidad. Si tiene sueños, que tenga la oportunidad."
+      },
+      {
+        "resource": "metafora",
+        "text": "Las oportunidades son escaleras, y cada persona merece encontrar el primer escalón a su alcance."
+      },
+      {
+        "resource": "antitesis",
+        "text": "El talento está repartido en todas partes; las oportunidades, no."
+      },
+      {
+        "resource": "realidad-posibilidad",
+        "text": "Hoy muchos jóvenes brillantes no llegan a la universidad por falta de recursos; con becas y mentores, podrían ser quienes resuelvan los problemas de su comunidad."
+      },
+      {
+        "resource": "argumento-analogia",
+        "text": "Si en una carrera no aceptaríamos que unos corredores salgan cien metros adelante, tampoco deberíamos aceptarlo en la escuela o en el trabajo."
+      },
+      {
+        "resource": "pregunta-retorica",
+        "text": "¿Cuántos inventos, cuántas canciones y cuántas soluciones nos hemos perdido por no dar una oportunidad?"
+      },
+      {
+        "resource": "apostrofe",
+        "text": "A ti, que creciste escuchando que esto no era para ti: este espacio también es tuyo."
+      },
+      {
+        "resource": "testimonio",
+        "text": "Uno de mis alumnos me escribió: «Nadie en mi familia había terminado la prepa; gracias a una beca, hoy estoy en la universidad»."
+      },
+      {
+        "resource": "paralelismo",
+        "text": "Que el lugar donde naciste no decida tu techo; que tu esfuerzo decida tu camino."
+      }
+    ]
+  },
+  {
+    "id": "i23",
+    "idea": "Hay que apoyar a los negocios locales.",
+    "versions": [
+      {
+        "resource": "storytelling",
+        "text": "Don Ramón abrió una papelería en la esquina hace veinte años. Cuando llegaron las grandes tiendas, estuvo a punto de cerrar. Los vecinos se organizaron para comprarle ahí los útiles escolares, y hoy su nieta atiende el mostrador."
+      },
+      {
+        "resource": "sinecdoque",
+        "text": "Cada vez que compras en tu colonia, ayudas a llevar pan a otra mesa de tu misma calle."
+      },
+      {
+        "resource": "causa-efecto",
+        "text": "Cuando compras en la tienda de la esquina, el dinero se queda en tu colonia y genera empleo para tus propios vecinos."
+      },
+      {
+        "resource": "lenguaje-sensorial",
+        "text": "El olor a pan recién horneado de la panadería de la esquina no lo encuentras en ningún anaquel de supermercado."
+      },
+      {
+        "resource": "antitesis",
+        "text": "En la tienda grande eres un cliente más; en la de tu colonia, te llaman por tu nombre."
+      },
+      {
+        "resource": "llamado-accion",
+        "text": "Este fin de semana, compra algo en un negocio de tu colonia y recomiéndalo en tus redes."
+      },
+      {
+        "resource": "exclamacion-retorica",
+        "text": "¡Cuánta historia guarda cada changarro que sigue abierto en nuestro barrio!"
+      },
+      {
+        "resource": "ejemplificacion",
+        "text": "Apoyar lo local es sencillo; por ejemplo, comprar tus regalos de fin de año en el taller de artesanías de tu barrio."
+      },
+      {
+        "resource": "gradacion",
+        "text": "Compras un café, el dueño contrata a un ayudante, el ayudante paga sus estudios y el barrio entero prospera."
+      },
+      {
+        "resource": "escenarios-futuros",
+        "text": "Si dejamos de comprarles, en unos años nuestras calles van a estar llenas de cortinas cerradas."
+      }
+    ]
+  },
+  {
+    "id": "i24",
+    "idea": "Una buena presentación necesita estructura.",
+    "versions": [
+      {
+        "resource": "analogia",
+        "text": "Una presentación sin estructura se parece a una casa sin planos: puedes tener los mejores materiales, pero nadie sabrá por dónde entrar ni cómo llegar a cada cuarto."
+      },
+      {
+        "resource": "metafora",
+        "text": "La estructura es el esqueleto de tu presentación: no se ve, pero lo sostiene todo."
+      },
+      {
+        "resource": "tricolon",
+        "text": "Una buena presentación tiene un inicio que atrapa, un desarrollo que explica y un cierre que inspira."
+      },
+      {
+        "resource": "enumeracion",
+        "text": "Necesitas una apertura, un objetivo claro, dos o tres ideas centrales, ejemplos, transiciones y un cierre."
+      },
+      {
+        "resource": "definicion",
+        "text": "Estructurar es decidir qué va primero, qué va después y qué se queda fuera."
+      },
+      {
+        "resource": "antitesis",
+        "text": "Sin estructura, el público se pierde; con estructura, te sigue."
+      },
+      {
+        "resource": "argumento-autoridad",
+        "text": "La coordinadora de eventos de mi empresa, que ha evaluado presentaciones durante quince años, siempre revisa primero lo mismo: el orden de las ideas."
+      },
+      {
+        "resource": "reformulacion",
+        "text": "Tu presentación necesita estructura; dicho de otro modo, el público tiene que saber en todo momento dónde está y hacia dónde va."
+      },
+      {
+        "resource": "procatalepsis",
+        "text": "Tal vez pienses que la estructura le quita espontaneidad. Es lo contrario: cuando conoces el orden, puedes improvisar sin perderte."
+      },
+      {
+        "resource": "asindeton",
+        "text": "Abre, explica, ejemplifica, cierra."
+      }
+    ]
+  },
+  {
+    "id": "i25",
+    "idea": "Hay que proteger a los animales.",
+    "versions": [
+      {
+        "resource": "apostrofe",
+        "text": "Perrito que esperas en la calle a que alguien te mire: hoy vamos a hablar por ti."
+      },
+      {
+        "resource": "prosopopeya",
+        "text": "Los ojos de un perro abandonado preguntan lo que él no puede decir con palabras."
+      },
+      {
+        "resource": "pregunta-retorica",
+        "text": "¿Quién habla por quienes no pueden hablar?"
+      },
+      {
+        "resource": "lenguaje-sensorial",
+        "text": "Si has sentido el calor de un gato dormido en tus piernas o la cola de un perro golpeándote de felicidad, sabes que ellos también sienten."
+      },
+      {
+        "resource": "antitesis",
+        "text": "Para nosotros es una mascota; para ellos, nosotros somos todo su mundo."
+      },
+      {
+        "resource": "llamado-accion",
+        "text": "Si vas a tener una mascota, adopta, esterilízala y cuídala toda su vida."
+      },
+      {
+        "resource": "argumento-deductivo",
+        "text": "Todo ser capaz de sentir dolor merece no ser maltratado. Los animales sienten dolor. Por lo tanto, merecen no ser maltratados."
+      },
+      {
+        "resource": "anecdota-personal",
+        "text": "Encontré a mi perra bajo la lluvia, con una pata lastimada; hoy es la primera que me recibe cada tarde."
+      },
+      {
+        "resource": "realidad-posibilidad",
+        "text": "Hoy hay calles llenas de animales sin hogar; con campañas de adopción y esterilización, podríamos tener colonias donde cada uno tenga una familia."
+      },
+      {
+        "resource": "epifora",
+        "text": "Si lo adoptas, cuídalo. Si se enferma, cuídalo. Si envejece, también cuídalo."
+      }
+    ]
+  },
+  {
+    "id": "i26",
+    "idea": "Los jóvenes tienen mucho que aportar.",
+    "versions": [
+      {
+        "resource": "afirmacion-provocadora",
+        "text": "Voy a decir algo que incomoda: muchas organizaciones pierden sus mejores ideas porque no dejan hablar a quien acaba de llegar."
+      },
+      {
+        "resource": "antitesis",
+        "text": "La experiencia te enseña qué funcionó; la juventud te pregunta qué más podría funcionar."
+      },
+      {
+        "resource": "metafora",
+        "text": "Los jóvenes son el viento nuevo que mueve las velas de cualquier organización."
+      },
+      {
+        "resource": "argumento-evidencias",
+        "text": "El año pasado, la practicante de mi equipo propuso automatizar los reportes semanales, y hoy nos ahorramos cuatro horas de trabajo cada viernes."
+      },
+      {
+        "resource": "hipofora",
+        "text": "¿Qué puede aportar alguien con poca experiencia? Ojos nuevos para ver lo que los demás ya dejamos de ver."
+      },
+      {
+        "resource": "paralelismo",
+        "text": "Los mayores aportan memoria; los jóvenes aportan imaginación."
+      },
+      {
+        "resource": "anafora",
+        "text": "Escúchalos cuando proponen, escúchalos cuando preguntan, escúchalos cuando no están de acuerdo."
+      },
+      {
+        "resource": "concesion",
+        "text": "Es verdad que a los jóvenes les falta experiencia; aun así, les sobra algo que las organizaciones necesitan: ganas de cambiar las cosas."
+      },
+      {
+        "resource": "testimonio",
+        "text": "Una directora con la que trabajé me dijo una vez: «Las mejores ideas de este año me las dieron los becarios»."
+      },
+      {
+        "resource": "escenarios-futuros",
+        "text": "Si hoy abrimos espacio a los jóvenes en las decisiones, en diez años tendremos líderes que ya saben decidir."
+      }
+    ]
+  },
+  {
+    "id": "i27",
+    "idea": "La primera impresión en una venta importa.",
+    "versions": [
+      {
+        "resource": "dato-sorprendente",
+        "text": "De mis 25 ventas cerradas este semestre, 20 clientes me dijeron que decidieron confiar en mí desde la primera llamada."
+      },
+      {
+        "resource": "metafora",
+        "text": "El saludo es la puerta de la venta: si se atora, el cliente no entra."
+      },
+      {
+        "resource": "hipofora",
+        "text": "¿Cuándo empieza una venta? Antes de que hables del producto: en cuanto el cliente te ve llegar."
+      },
+      {
+        "resource": "antitesis",
+        "text": "Un buen saludo abre una conversación; un mal saludo cierra una venta."
+      },
+      {
+        "resource": "tricolon",
+        "text": "Mira a los ojos, sonríe, llama al cliente por su nombre."
+      },
+      {
+        "resource": "causa-efecto",
+        "text": "Como el cliente se siente bien recibido desde el inicio, escucha tu propuesta con más disposición."
+      },
+      {
+        "resource": "simil",
+        "text": "Una primera impresión es como el aroma de un restaurante: antes de probar nada, ya decidiste si quieres quedarte."
+      },
+      {
+        "resource": "anecdota-personal",
+        "text": "En mi primera visita a un cliente llegué con los zapatos llenos de lodo por la lluvia; dediqué la mitad de la reunión a disculparme y no a vender."
+      },
+      {
+        "resource": "litote",
+        "text": "No es un detalle menor llegar puntual y bien preparado a la primera cita con un cliente."
+      },
+      {
+        "resource": "asindeton",
+        "text": "Llegas, saludas, escuchas, propones."
+      }
+    ]
+  },
+  {
+    "id": "i28",
+    "idea": "Desconectarse del celular ayuda a descansar.",
+    "versions": [
+      {
+        "resource": "visualizacion",
+        "text": "Imagina un domingo sin notificaciones: el celular en un cajón, un libro abierto y la tarde entera para ti."
+      },
+      {
+        "resource": "prosopopeya",
+        "text": "Las notificaciones te persiguen hasta la almohada si no las apagas."
+      },
+      {
+        "resource": "antitesis",
+        "text": "El celular te mantiene informado; la desconexión te mantiene en paz."
+      },
+      {
+        "resource": "causa-efecto",
+        "text": "Si dejas el celular fuera del cuarto, te duermes antes, y al dormir antes despiertas con más energía."
+      },
+      {
+        "resource": "epizeuxis",
+        "text": "Apaga, apaga, apaga: tu mente también necesita silencio."
+      },
+      {
+        "resource": "anecdota-personal",
+        "text": "El mes pasado dejé el celular en casa durante un paseo de fin de semana y regresé más descansado que de muchas vacaciones."
+      },
+      {
+        "resource": "pregunta-retorica",
+        "text": "¿De verdad necesitas revisar el correo del trabajo a las once de la noche?"
+      },
+      {
+        "resource": "ironia",
+        "text": "Claro, nada relaja tanto como revisar cincuenta mensajes del trabajo justo antes de dormir."
+      },
+      {
+        "resource": "metafora",
+        "text": "Desconectarte es abrirle una ventana a tu mente para que entre aire fresco."
+      },
+      {
+        "resource": "llamado-accion",
+        "text": "Esta noche, pon tu celular a cargar fuera de la recámara una hora antes de dormir."
+      }
+    ]
+  },
+  {
+    "id": "i29",
+    "idea": "La diversidad enriquece a los equipos.",
+    "versions": [
+      {
+        "resource": "metafora",
+        "text": "Un equipo diverso es un mosaico: cada pieza es distinta y juntas forman una imagen que ninguna lograría sola."
+      },
+      {
+        "resource": "analogia",
+        "text": "Un equipo de personas idénticas se parece a una caja de herramientas llena solo de martillos: sirve muy bien para clavar y para nada más."
+      },
+      {
+        "resource": "antitesis",
+        "text": "Un equipo que piensa igual decide rápido; un equipo que piensa distinto decide mejor."
+      },
+      {
+        "resource": "argumento-inductivo",
+        "text": "En cada proyecto en el que participaron personas de distintas áreas y edades, detectamos problemas que un grupo parecido habría pasado por alto. Todo indica que la diversidad nos hace ver más."
+      },
+      {
+        "resource": "enumeracion",
+        "text": "Cada persona trae su historia, su idioma, su formación, su edad y su manera de resolver problemas."
+      },
+      {
+        "resource": "pregunta-retorica",
+        "text": "¿Para qué reunir a diez personas si todas van a pensar exactamente lo mismo?"
+      },
+      {
+        "resource": "paradoja",
+        "text": "Mientras más diferentes somos, más fácil nos resulta encontrar soluciones comunes."
+      },
+      {
+        "resource": "refutacion",
+        "text": "Algunos creen que la diversidad genera conflictos. No es así: lo que genera conflictos es no saber escuchar; la diversidad, bien llevada, genera ideas."
+      },
+      {
+        "resource": "gradacion",
+        "text": "Primero nos toleramos, después nos entendimos, luego nos complementamos y al final nos volvimos un gran equipo."
+      },
+      {
+        "resource": "polisindeton",
+        "text": "Y llegaron ingenieras, y diseñadores, y gente del campo, y recién egresados, y juntos construimos algo mejor."
+      }
+    ]
+  },
+  {
+    "id": "i30",
+    "idea": "Hay que cumplir lo que se promete.",
+    "versions": [
+      {
+        "resource": "antitesis",
+        "text": "Prometer es fácil; cumplir es lo que te define."
+      },
+      {
+        "resource": "quiasmo",
+        "text": "Promete con cuidado y con certeza cumplirás."
+      },
+      {
+        "resource": "epifora",
+        "text": "Si lo dijiste, cúmplelo. Si lo firmaste, cúmplelo. Si lo prometiste en voz baja, también cúmplelo."
+      },
+      {
+        "resource": "metafora",
+        "text": "Una promesa es una deuda que se paga con hechos."
+      },
+      {
+        "resource": "argumento-deductivo",
+        "text": "Quien cumple sus promesas se gana la confianza de los demás. Tú quieres la confianza de tu equipo. Entonces, cumple lo que prometes."
+      },
+      {
+        "resource": "entimema",
+        "text": "Si no cumpliste lo que prometiste el mes pasado, no esperes que te crean este mes."
+      },
+      {
+        "resource": "anecdota-personal",
+        "text": "Le prometí a mi sobrino que iría a su festival escolar y ese día salí temprano de una junta importante; todavía me recuerda que fui."
+      },
+      {
+        "resource": "hiperbole",
+        "text": "Una promesa incumplida tarda una eternidad en olvidarse."
+      },
+      {
+        "resource": "ejemplificacion",
+        "text": "Cumplir se nota en lo pequeño; por ejemplo, devolver la llamada justo a la hora en que dijiste que lo harías."
+      },
+      {
+        "resource": "litote",
+        "text": "No es poco lo que dice de ti cumplir algo que prometiste hace meses."
+      }
+    ]
+  },
+  {
+    "id": "i31",
+    "idea": "Aprender idiomas abre puertas.",
+    "versions": [
+      {
+        "resource": "metafora",
+        "text": "Cada idioma es una llave para una puerta distinta del mundo."
+      },
+      {
+        "resource": "hiperbole",
+        "text": "Cuando aprendes otro idioma, de pronto el mundo entero se vuelve tu vecindario."
+      },
+      {
+        "resource": "gradacion",
+        "text": "Aprendes una palabra, luego una frase, después una conversación y, un día, una cultura completa."
+      },
+      {
+        "resource": "testimonio",
+        "text": "Una exalumna me escribió desde otro país: «Lo que me abrió esta oportunidad no fue mi título; fue que pude hacer la entrevista en su idioma»."
+      },
+      {
+        "resource": "causa-efecto",
+        "text": "Al hablar otro idioma puedes postularte a más vacantes, y con más vacantes tienes más posibilidades de encontrar el trabajo que buscas."
+      },
+      {
+        "resource": "visualizacion",
+        "text": "Imagina que llegas a otro país, entras a una cafetería y pides tu desayuno sin titubear, platicando con quien te atiende."
+      },
+      {
+        "resource": "exclamacion-retorica",
+        "text": "¡Cuántas amistades empiezan con un «hola» en el idioma del otro!"
+      },
+      {
+        "resource": "anafora",
+        "text": "Un idioma más es un libro que puedes leer, un idioma más es una persona con quien hablar, un idioma más es una puerta que se abre."
+      },
+      {
+        "resource": "realidad-posibilidad",
+        "text": "Hoy solo puedes trabajar y conversar en tu idioma; con uno nuevo, podrías estudiar, trabajar y hacer amistades en otros países."
+      },
+      {
+        "resource": "procatalepsis",
+        "text": "Quizá pienses que ya es tarde para aprender otro idioma. No lo es: lo que necesitas no es una edad, sino constancia."
+      }
+    ]
+  },
+  {
+    "id": "i32",
+    "idea": "Los grandes resultados toman tiempo.",
+    "versions": [
+      {
+        "resource": "metafora",
+        "text": "Los grandes proyectos son árboles, no flores de temporada."
+      },
+      {
+        "resource": "antitesis",
+        "text": "La prisa busca resultados rápidos; la paciencia construye resultados que duran."
+      },
+      {
+        "resource": "simil",
+        "text": "Un gran resultado es como el pan: si sacas la masa antes de tiempo, nunca crece."
+      },
+      {
+        "resource": "argumento-analogia",
+        "text": "Si nadie espera que una semilla se vuelva árbol en una semana, ¿por qué esperamos que un negocio nuevo dé frutos en un mes?"
+      },
+      {
+        "resource": "storytelling",
+        "text": "Un alfarero pasó años haciendo piezas que casi nadie compraba. Cada noche corregía un detalle. Un día, una tienda de su ciudad le pidió cien piezas, y su taller nunca volvió a estar vacío."
+      },
+      {
+        "resource": "hipofora",
+        "text": "¿Por qué tantas personas abandonan antes de ver resultados? Porque confunden lento con imposible."
+      },
+      {
+        "resource": "gradacion",
+        "text": "Un día de trabajo no se nota, un mes empieza a verse, un año sorprende, una década transforma."
+      },
+      {
+        "resource": "epizeuxis",
+        "text": "Paciencia, paciencia, paciencia: lo bueno se está construyendo aunque todavía no lo veas."
+      },
+      {
+        "resource": "realidad-posibilidad",
+        "text": "Hoy tu negocio vende poco y casi nadie lo conoce; con constancia, en unos años puede ser el lugar que todos recomiendan."
+      },
+      {
+        "resource": "cierre-circular",
+        "text": "Al inicio les conté de la semilla que planté mi primer día de trabajo. Hoy, años después, esa semilla es un árbol, y por eso termino donde empecé: todo lo grande empieza pequeño y lento."
+      }
+    ]
+  }
+]

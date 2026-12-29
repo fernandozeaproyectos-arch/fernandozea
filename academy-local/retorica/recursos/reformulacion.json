@@ -1,0 +1,161 @@
+{
+  "id": "reformulacion",
+  "level": "principiante",
+  "pronunciation": null,
+  "alsoIn": ["impacto"],
+  "simple": "Es volver a decir una idea con otras palabras, más claras o más precisas, para que se entienda mejor o se quede grabada.",
+  "technical": "Estrategia explicativa por la que el hablante reexpresa un enunciado previo con otra forma, generalmente introducida por marcadores como «es decir», «o sea», «en otras palabras» o «dicho de otro modo», para aclararlo, precisarlo, resumirlo o corregirlo. La retórica clásica conoce variantes afines, como la expolición (insistir en una misma idea con formulaciones distintas) y la corrección o epanortosis (rectificar lo dicho para precisarlo).",
+  "purpose": "Asegura que el público entienda la idea central, traduce lo técnico a lenguaje cotidiano y te da una segunda oportunidad para que el mensaje importante se recuerde.",
+  "when": "Úsala después de una idea compleja, técnica o abstracta, o cuando notes caras de duda. No la uses tras cada frase ni para repetir lo obvio: el público siente que lo subestimas y la intervención se alarga.",
+  "how": [
+    "Di primero la idea tal como la pensaste.",
+    "Pregúntate cómo se la explicarías a alguien que no sabe nada del tema.",
+    "Introduce la nueva versión con un marcador: «es decir», «en otras palabras», «o sea».",
+    "Haz que la segunda versión aporte algo: más sencillez, un dato concreto o una imagen.",
+    "Asegúrate de que sea más breve o más clara que la primera, nunca más confusa."
+  ],
+  "formula": "[Idea compleja]. Es decir, [la misma idea en palabras simples].",
+  "formulaNote": "Es una forma habitual de construirla, no la única. También puedes usar «en otras palabras», «dicho de otro modo», «lo que quiero decir es…» o «en pocas palabras…» para resumir.",
+  "ordinary": {
+    "before": "Nuestro flujo de caja operativo fue negativo este trimestre.",
+    "after": "Nuestro flujo de caja operativo fue negativo este trimestre. Dicho de otro modo: este trimestre salió más dinero del que entró por la operación diaria."
+  },
+  "examples": [
+    { "context": "presentacion", "text": "La plataforma tiene una arquitectura escalable; en otras palabras, puede crecer con ustedes sin que tengan que cambiarla cuando lleguen más usuarios.", "note": "Traduce un término técnico a un beneficio que el público entiende." },
+    { "context": "liderazgo", "text": "Necesito que prioricen la calidad sobre la velocidad. O sea: prefiero que me entreguen el viernes algo bien hecho a que me entreguen hoy algo que habrá que rehacer.", "note": "Convierte una instrucción abstracta en una situación concreta." },
+    { "context": "certamen", "text": "Creo en el servicio como forma de vida; es decir, no como algo que hago un día al año, sino como la manera en que decido tratar a cada persona.", "note": "Precisa una frase que podría sonar hecha y la vuelve personal." },
+    { "context": "ventas", "text": "La garantía cubre piezas y mano de obra durante dos años. En pocas palabras: si algo falla, usted no paga nada.", "note": "Resume la condición en la frase que el cliente quiere escuchar." },
+    { "context": "cotidiano", "text": "No estoy enojado, estoy cansado. Lo que quiero decir es que hoy no tengo energía para discutir, pero mañana lo hablamos con calma.", "note": "Aclara un estado de ánimo para evitar un malentendido." },
+    { "context": "conferencia", "text": "El cerebro aprende por repetición espaciada. Dicho de otro modo: estudiar un poco cada día rinde más que estudiar todo la noche anterior.", "note": "Pasa del concepto a la consecuencia práctica." },
+    { "context": "entrevista", "text": "Mi estilo de trabajo es colaborativo. Me explico: antes de tomar una decisión que afecta a otros, les pido su opinión, aunque al final la responsabilidad sea mía.", "note": "Evita que una palabra genérica suene vacía y la respalda con conducta." }
+  ],
+  "incorrect": [
+    { "text": "Tenemos que mejorar la comunicación. Es decir, tenemos que mejorar la comunicación entre nosotros.", "why": "No reformula: repite casi lo mismo sin aclarar nada. La segunda versión debe aportar sencillez, precisión o una imagen nueva." },
+    { "text": "El proyecto se retrasó. En otras palabras, se presentó una discrepancia temporal respecto de la planificación inicial de entregables.", "why": "Funciona al revés: la segunda versión es más complicada que la primera. Reformular es aclarar, no oscurecer." }
+  ],
+  "mistakes": [
+    "Usar «es decir» y luego repetir exactamente la misma idea.",
+    "Reformular con palabras más técnicas o rebuscadas que la versión original.",
+    "Reformular cada frase, lo que hace la intervención lenta y repetitiva.",
+    "Cambiar el sentido de la idea al reformularla, de modo que el público ya no sabe cuál de las dos versiones vale.",
+    "Usar «o sea» como muletilla sin que realmente siga una reformulación."
+  ],
+  "differences": [
+    { "vs": "definicion", "text": "La definición explica qué es un término y delimita su significado; la reformulación vuelve a decir una idea ya expresada con otra forma. Puedes definir y, enseguida, reformular la definición en lenguaje cotidiano." },
+    { "vs": "ejemplificacion", "text": "La reformulación cambia las palabras de la misma idea general; la ejemplificación aterriza la idea en un caso concreto. A veces la mejor reformulación es un ejemplo, pero no siempre." },
+    { "vs": "perifrasis", "text": "La perífrasis alarga la forma de nombrar algo con intención expresiva; la reformulación busca claridad y suele acortar o simplificar lo dicho." },
+    { "vs": "epifora", "text": "La epífora repite las mismas palabras al final de varias frases para dar ritmo; la reformulación repite la idea, pero con palabras distintas." }
+  ],
+  "naturalness": [
+    "Varía los marcadores: «es decir», «dicho de otro modo», «me explico», «en pocas palabras».",
+    "Reserva la reformulación para la idea que más importa o para lo más técnico.",
+    "Observa a tu público: si ves dudas, reformula aunque no lo hayas planeado.",
+    "Haz que la segunda versión suene como hablarías con alguien de confianza."
+  ],
+  "identify": [
+    {
+      "type": "single",
+      "prompt": "¿Cuál de estas frases contiene una reformulación?",
+      "options": [
+        "La empresa diversificó su cartera; es decir, ya no depende de un solo producto para sobrevivir.",
+        "Diversificar, innovar y crecer: ese es nuestro plan.",
+        "¿Qué pasaría si mañana dejaran de comprarnos nuestro producto estrella?",
+        "Nuestra empresa es un árbol con muchas ramas."
+      ],
+      "answers": [0],
+      "explanation": "Dice una idea técnica («diversificó su cartera») y luego la reexpresa en palabras sencillas tras el marcador «es decir».",
+      "optionNotes": [
+        "Correcta: segunda versión más clara de la misma idea.",
+        "Es un tricolon (estructura de tres).",
+        "Es una pregunta retórica que plantea un escenario.",
+        "Es una metáfora."
+      ]
+    },
+    {
+      "type": "multi",
+      "prompt": "Selecciona las reformulaciones que realmente aclaran la idea original.",
+      "options": [
+        "El examen será acumulativo; o sea, entra todo lo que hemos visto desde el primer día.",
+        "Llegó tarde. Es decir, no llegó a tiempo.",
+        "El vuelo tiene una escala técnica. Dicho de otro modo: el avión aterriza a cargar combustible, pero no se bajan pasajeros.",
+        "Hay que ahorrar. En otras palabras, es fundamental optimizar la gestión de los recursos financieros disponibles."
+      ],
+      "answers": [0, 2],
+      "explanation": "En ambas la segunda versión explica algo que la primera no dejaba claro para cualquier persona.",
+      "optionNotes": [
+        "Correcta: traduce «acumulativo» a algo concreto.",
+        "No aclara nada: «llegó tarde» y «no llegó a tiempo» dicen lo mismo con la misma claridad.",
+        "Correcta: explica un término técnico con una imagen fácil de entender.",
+        "Lo complica: la segunda versión es más rebuscada que la primera."
+      ]
+    },
+    {
+      "type": "single",
+      "prompt": "Un médico habla con un paciente. ¿Qué intervención usa mejor la reformulación?",
+      "options": [
+        "Usted tiene hipertensión, hipertensión arterial, hipertensión.",
+        "Usted tiene hipertensión; en otras palabras, la sangre empuja con demasiada fuerza contra las paredes de sus arterias.",
+        "La hipertensión es como una manguera con demasiada presión.",
+        "¿Sabía que mucha gente tiene hipertensión sin saberlo?"
+      ],
+      "answers": [1],
+      "explanation": "Repite el diagnóstico con palabras cotidianas que el paciente puede entender, introducidas por «en otras palabras».",
+      "optionNotes": [
+        "Es repetición de la palabra, no reformulación.",
+        "Correcta: reexpresa el término técnico en lenguaje sencillo.",
+        "Es un símil; aclara con una comparación, pero no es una reformulación de lo dicho.",
+        "Es una pregunta retórica."
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "type": "transform",
+      "instruction": "Añade una reformulación que haga comprensible esta frase para cualquier persona.",
+      "original": "El nuevo sistema reduce la latencia en la atención al cliente.",
+      "hints": ["¿Qué significa «latencia» para un cliente que espera?", "Usa «es decir» o «en otras palabras» y termina con una consecuencia que se pueda imaginar."],
+      "solutions": [
+        "El nuevo sistema reduce la latencia en la atención al cliente; es decir, las personas esperan mucho menos para que alguien les responda.",
+        "El nuevo sistema reduce la latencia en la atención. En otras palabras: cuando un cliente escribe, ya no se queda mirando la pantalla preguntándose si alguien lo leyó."
+      ]
+    },
+    {
+      "type": "transform",
+      "instruction": "Reformula esta idea abstracta para que suene concreta y cercana.",
+      "original": "Debemos fomentar una cultura de retroalimentación continua.",
+      "hints": ["Imagina cómo se vería esa cultura un martes cualquiera en la oficina.", "Introduce la versión concreta con «o sea» o «dicho de otro modo»."],
+      "solutions": [
+        "Debemos fomentar una cultura de retroalimentación continua. Dicho de otro modo: que decirte «esto puede mejorar» sea tan normal como decirte «buenos días».",
+        "Queremos retroalimentación continua; o sea, no esperar a la evaluación anual para decirle a alguien que algo no está funcionando."
+      ]
+    },
+    {
+      "type": "construct",
+      "instruction": "Crea una frase sobre un término de tu profesión o tus estudios y reformúlala para un público que no lo conoce.",
+      "original": null,
+      "hints": ["Elige una palabra que uses a diario y que tu familia no entendería.", "Explícala con un ejemplo de la vida cotidiana después del marcador."],
+      "solutions": [
+        "En contabilidad hablamos de activos líquidos; es decir, todo lo que la empresa puede convertir en efectivo rápidamente si lo necesita.",
+        "En diseño trabajamos la jerarquía visual. En otras palabras: decidimos qué ve primero tu ojo y qué ve después.",
+        "Como nutrióloga reviso la densidad calórica de los platillos; o sea, cuánta energía te da cada bocado."
+      ]
+    }
+  ],
+  "oral": [
+    { "prompt": "Explica en 40 segundos un término de tu trabajo o tus estudios y reformúlalo al menos una vez para alguien que no sabe nada del tema.", "context": "cotidiano", "prepSeconds": 15, "speakSeconds": 40, "minUses": 1 },
+    { "prompt": "Presenta en 60 segundos un cambio de proceso a tu equipo. Reformula las dos ideas más técnicas con lenguaje cotidiano.", "context": "liderazgo", "prepSeconds": 20, "speakSeconds": 60, "minUses": 2 },
+    { "prompt": "Imagina que hablas en una conferencia ante un público mixto. En 90 segundos explica un concepto complejo de tu elección y usa tres reformulaciones distintas: una para simplificar, una para dar un ejemplo y una para resumir.", "context": "conferencia", "prepSeconds": 30, "speakSeconds": 90, "minUses": 3 }
+  ],
+  "professional": {
+    "context": "ventas",
+    "prompt": "Un cliente te dice: «No entiendo bien qué incluye su servicio». Responde en 45 segundos: explica la propuesta y reformúlala en una frase que el cliente pueda repetir a su jefe."
+  },
+  "combinesWith": ["definicion", "ejemplificacion", "analogia", "tricolon"],
+  "selfCheck": [
+    "Puedo explicar qué es una reformulación y para qué sirve.",
+    "Uso marcadores variados para introducir una reformulación.",
+    "Mi segunda versión siempre es más clara que la primera.",
+    "Detecto cuándo mi público necesita que reformule una idea.",
+    "Distingo la reformulación de la simple repetición."
+  ]
+}

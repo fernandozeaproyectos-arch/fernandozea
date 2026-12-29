@@ -1,0 +1,160 @@
+{
+  "id": "antitesis",
+  "level": "principiante",
+  "pronunciation": null,
+  "alsoIn": ["claridad"],
+  "simple": "Consiste en poner frente a frente dos ideas opuestas para que el mensaje principal destaque por contraste.",
+  "technical": "Figura de pensamiento que contrapone dos palabras, frases o ideas de significado contrario dentro de una misma unidad de sentido, generalmente con construcciones simétricas que refuerzan la oposición.",
+  "purpose": "Aclara tu postura mostrando lo que no es, ordena el pensamiento del público y crea frases fáciles de recordar.",
+  "when": "Funciona para cerrar una idea, responder una pregunta difícil o corregir una creencia equivocada. Evítala si la oposición es falsa o exagerada: el público lo nota y pierdes credibilidad.",
+  "how": [
+    "Identifica la idea que quieres que el público recuerde.",
+    "Busca su contrario real: la creencia equivocada, el error común o la alternativa débil.",
+    "Coloca ambas ideas en una estructura paralela, con el mismo número de palabras o un ritmo parecido.",
+    "Deja la idea que defiendes al final, que es lo que más se recuerda.",
+    "Dila en voz alta y quita todo lo que sobre."
+  ],
+  "formula": "No es X, es Y.",
+  "formulaNote": "Es una de muchas formas de construir una antítesis. También puedes usar «Menos X, más Y», «X divide, Y une» o simplemente dos frases opuestas seguidas.",
+  "ordinary": {
+    "before": "Debemos esforzarnos para alcanzar nuestras metas.",
+    "after": "No son tus deseos los que construyen tu futuro, son tus decisiones."
+  },
+  "examples": [
+    { "context": "certamen", "text": "La corona se lleva en la cabeza, pero el compromiso se lleva en el corazón.", "note": "Opone lo visible (cabeza, corona) con lo esencial (corazón, compromiso)." },
+    { "context": "liderazgo", "text": "Un jefe da órdenes; un líder da ejemplo.", "note": "Dos frases gemelas que solo cambian en lo que importa." },
+    { "context": "ventas", "text": "No le estoy vendiendo un gasto, le estoy proponiendo un ahorro.", "note": "Reencuadra la objeción del precio con su contrario." },
+    { "context": "cotidiano", "text": "Es fácil hablar cuando todo va bien; lo difícil es escuchar cuando todo va mal.", "note": "Contrapone fácil/difícil, hablar/escuchar y bien/mal en paralelo." },
+    { "context": "conferencia", "text": "La tecnología nos acercó a quienes están lejos y nos alejó de quienes están cerca.", "note": "La simetría de la frase hace que el contraste se recuerde." },
+    { "context": "redes", "text": "Tu perfil muestra tus mejores momentos; tu carácter se muestra en los peores.", "note": "Breve y simétrica, ideal para una publicación." },
+    { "context": "entrevista", "text": "Mi mayor error no fue equivocarme, fue tardar en reconocerlo.", "note": "Responde con honestidad y deja la lección al final." }
+  ],
+  "incorrect": [
+    { "text": "No es importante, es muy importante.", "why": "No hay oposición real: «importante» y «muy importante» van en la misma dirección. Es solo intensidad." },
+    { "text": "La vida no es fácil, es una aventura llena de retos, metas, sueños y también muchas otras cosas.", "why": "La segunda parte se alarga y pierde el contraste. La antítesis necesita equilibrio y brevedad." }
+  ],
+  "mistakes": [
+    "Crear oposiciones falsas para sonar profundo, como si solo existieran dos opciones.",
+    "Romper la simetría: una parte corta y otra demasiado larga.",
+    "Usarla en cada frase; pierde fuerza y suena ensayado.",
+    "Poner la idea que defiendes al principio y la débil al final."
+  ],
+  "differences": [
+    { "vs": "paradoja", "text": "La antítesis opone dos ideas que se entienden sin problema; la paradoja une ideas que parecen contradictorias y obliga a pensar para descubrir su sentido." },
+    { "vs": "oximoron", "text": "El oxímoron junta dos palabras opuestas en una sola expresión («silencio ensordecedor»); la antítesis las coloca en frases o ideas distintas que se enfrentan." },
+    { "vs": "quiasmo", "text": "El quiasmo invierte el orden de los elementos (A-B, B-A); la antítesis solo los contrapone. Pueden combinarse." }
+  ],
+  "naturalness": [
+    "Resérvala para la idea más importante de tu intervención.",
+    "Haz una breve pausa antes de la segunda parte para que el contraste se escuche.",
+    "Usa palabras de todos los días; el contraste ya hace el trabajo.",
+    "Si la frase suena a cartel, dila más simple."
+  ],
+  "identify": [
+    {
+      "type": "single",
+      "prompt": "¿Cuál de estas frases contiene una antítesis?",
+      "options": [
+        "El éxito requiere esfuerzo, disciplina y constancia.",
+        "Cada mañana es una nueva oportunidad para empezar.",
+        "Las palabras se las lleva el viento; los hechos se quedan.",
+        "¿Cuántas veces has dejado un sueño para mañana?"
+      ],
+      "answers": [2],
+      "explanation": "Contrapone lo que se va (las palabras) con lo que permanece (los hechos), en dos partes paralelas.",
+      "optionNotes": [
+        "Es una enumeración de tres elementos (tricolon), no una oposición.",
+        "Es una afirmación positiva sin contraste.",
+        "Correcta: palabras/hechos y llevarse/quedarse se oponen.",
+        "Es una pregunta retórica."
+      ]
+    },
+    {
+      "type": "multi",
+      "prompt": "Selecciona todas las frases que contienen antítesis.",
+      "options": [
+        "Enseñar es aprender dos veces.",
+        "Hablamos mucho de cambio y cambiamos muy poco.",
+        "Quien teme perder ya perdió la mitad.",
+        "Fácil de prometer, difícil de cumplir."
+      ],
+      "answers": [1, 3],
+      "explanation": "En «hablamos mucho / cambiamos poco» y en «fácil de prometer / difícil de cumplir» se oponen ideas en estructuras paralelas.",
+      "optionNotes": [
+        "Es una paradoja o aforismo: une ideas en lugar de oponerlas.",
+        "Correcta: mucho/poco y hablar/cambiar se contraponen.",
+        "Es un razonamiento sin dos ideas opuestas enfrentadas.",
+        "Correcta: fácil/difícil y prometer/cumplir, en paralelo."
+      ]
+    },
+    {
+      "type": "single",
+      "prompt": "En una entrevista te preguntan por tu equipo. ¿Qué respuesta usa una antítesis?",
+      "options": [
+        "Mi equipo es comprometido, creativo y leal.",
+        "Mi equipo es como una orquesta: cada quien toca su parte.",
+        "En mi equipo no buscamos culpables, buscamos soluciones.",
+        "Mi equipo, mi equipo y siempre mi equipo."
+      ],
+      "answers": [2],
+      "explanation": "Opone lo que no hacen (buscar culpables) con lo que sí hacen (buscar soluciones).",
+      "optionNotes": [
+        "Enumeración de tres cualidades.",
+        "Es un símil o analogía.",
+        "Correcta: culpables/soluciones con estructura «No X, Y».",
+        "Es repetición (epizeuxis)."
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "type": "transform",
+      "instruction": "Transforma la frase usando una antítesis.",
+      "original": "Debemos aprender de nuestros errores.",
+      "hints": ["Piensa qué hace la mayoría con sus errores: esconderlos, olvidarlos, lamentarlos.", "Prueba la estructura «No X, sino Y» o dos frases cortas opuestas."],
+      "solutions": [
+        "Un error escondido se repite; un error entendido se convierte en experiencia.",
+        "El problema no es caer, es levantarse sin haber aprendido nada.",
+        "Los errores no te definen; lo que haces después, sí."
+      ]
+    },
+    {
+      "type": "transform",
+      "instruction": "Convierte esta idea comercial en una antítesis que responda a la objeción del precio.",
+      "original": "Nuestro producto es caro, pero tiene buena calidad.",
+      "hints": ["¿Cuál es el contrario de «caro» desde el punto de vista del cliente?", "Opón lo que paga hoy con lo que ahorra mañana."],
+      "solutions": [
+        "Lo barato se paga dos veces; lo bien hecho, solo una.",
+        "No pagas más por el producto, pagas menos por los problemas.",
+        "Hoy inviertes un poco más para dejar de gastar cada mes."
+      ]
+    },
+    {
+      "type": "construct",
+      "instruction": "Crea una antítesis original sobre la confianza en uno mismo, pensada para cerrar una presentación.",
+      "original": null,
+      "hints": ["Elige el contrario de la confianza: el miedo, la duda o la opinión ajena.", "Termina con la idea que quieres que recuerden."],
+      "solutions": [
+        "La duda te hace pequeño; la preparación te hace valiente.",
+        "No necesitas que todos crean en ti; necesitas no dejar de creer tú."
+      ]
+    }
+  ],
+  "oral": [
+    { "prompt": "Habla 45 segundos sobre el miedo al fracaso usando al menos dos antítesis de manera natural.", "context": "cotidiano", "prepSeconds": 15, "speakSeconds": 45, "minUses": 2 },
+    { "prompt": "Presenta en 60 segundos por qué tu equipo debería adoptar un nuevo hábito de trabajo. Cierra con una antítesis.", "context": "liderazgo", "prepSeconds": 20, "speakSeconds": 60, "minUses": 1 },
+    { "prompt": "Defiende durante 90 segundos una idea que te importe y usa tres antítesis distintas sin que suenen ensayadas.", "context": "conferencia", "prepSeconds": 30, "speakSeconds": 90, "minUses": 3 }
+  ],
+  "professional": {
+    "context": "certamen",
+    "prompt": "Un jurado te pregunta: «¿Qué significa para ti el éxito?». Construye una respuesta de 45 segundos que incluya una antítesis."
+  },
+  "combinesWith": ["anafora", "tricolon", "quiasmo", "llamado-accion"],
+  "selfCheck": [
+    "Puedo explicar con mis palabras qué es una antítesis.",
+    "Distingo una antítesis de una paradoja y de un oxímoron.",
+    "Construyo antítesis con equilibrio y sin oposiciones falsas.",
+    "Uso una antítesis al hablar sin que suene memorizada.",
+    "Sé en qué momento de mi intervención conviene usarla."
+  ]
+}

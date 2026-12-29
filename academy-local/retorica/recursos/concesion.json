@@ -1,0 +1,160 @@
+{
+  "id": "concesion",
+  "level": "intermedio",
+  "pronunciation": null,
+  "alsoIn": ["emocion"],
+  "simple": "Es darle la razón a la otra parte en algo, de forma sincera, para después mostrar por qué tu postura sigue siendo la más sólida.",
+  "technical": "Estrategia argumentativa (en la retórica clásica, figura de pensamiento llamada concessio o synchoresis) en la que el hablante admite como válido un argumento, un hecho o una parte de la postura contraria y, a continuación, lo integra, lo limita o lo supera para reforzar su propia tesis. Suele articularse con conectores concesivos y adversativos: «es cierto que…, pero…», «aunque…», «si bien…».",
+  "purpose": "Te hace ver justo y razonable, baja la defensiva de quien piensa distinto y fortalece tu argumento, porque demuestra que conoces la otra postura y aun así sostienes la tuya.",
+  "when": "Úsala en debates, negociaciones, respuestas a críticas y conversaciones con personas que piensan distinto. Evítala si lo que concedes destruye tu propia tesis o si no es sincero: una concesión fingida suena a táctica y resta credibilidad.",
+  "how": [
+    "Identifica el punto más razonable de la postura contraria.",
+    "Reconócelo con honestidad y sin ironía: «Es cierto que…», «Tienes razón en que…».",
+    "Marca el giro con un conector claro: «pero», «sin embargo», «aun así».",
+    "Presenta el argumento que pesa más o que pone lo concedido en perspectiva.",
+    "Cierra con tu tesis, que debe quedar más firme que al principio."
+  ],
+  "formula": "Es cierto que X; aun así, Y.",
+  "formulaNote": "Es una forma de construirla, no la única. También funcionan «Tienes razón en X, y precisamente por eso Y», «Aunque X, Y» o «Si bien X, lo que más importa es Y». La clave es conceder algo real y terminar en tu postura.",
+  "ordinary": {
+    "before": "Trabajar desde casa es mejor que ir a la oficina.",
+    "after": "Es cierto que en la oficina se resuelven dudas al instante y eso se extraña en casa. Aun así, en mi equipo hemos visto que concentrarnos sin traslados nos permite entregar mejor; las dudas las resolvemos con una llamada breve."
+  },
+  "examples": [
+    { "context": "debate", "text": "Mi oponente tiene razón en que el transporte público necesita más inversión. Justamente por eso propongo que el presupuesto de este año se destine primero a las rutas que más se usan.", "note": "Usa lo concedido como base de su propia propuesta." },
+    { "context": "ventas", "text": "Sí, nuestro servicio cuesta más que otros. Y es que incluye la instalación, el mantenimiento y una persona que le responde el teléfono cuando algo falla.", "note": "Concede la objeción del precio y la convierte en explicación de valor." },
+    { "context": "liderazgo", "text": "Reconozco que el cambio de horario les complicó la mañana a varios de ustedes. Aun así, lo mantengo un mes más, porque nos permite atender a los clientes que antes no alcanzábamos; al final del mes lo revisamos juntos.", "note": "Admite el costo real para su equipo y explica por qué sigue adelante." },
+    { "context": "certamen", "text": "Es verdad que una corona no resuelve los problemas de mi comunidad. Pero sí abre puertas, y yo pienso usar cada puerta que se abra para llevar ahí la voz de quienes no suelen ser escuchados.", "note": "Acepta una crítica común al certamen y responde con su propósito." },
+    { "context": "entrevista", "text": "Es cierto que no tengo experiencia en este sector. Lo que sí traigo es la capacidad de aprender rápido: en mi empleo anterior pasé de no conocer el sistema a capacitar a otros en pocos meses.", "note": "Concede la debilidad antes de que se la señalen y la equilibra con evidencia propia." },
+    { "context": "cotidiano", "text": "Tienes razón, llegué tarde y eso no estuvo bien. Lo que te pido es que no lo tomes como falta de interés: me importa mucho esta cena y por eso no quise cancelarla.", "note": "La concesión sincera abre espacio para que se escuche lo que sigue." },
+    { "context": "negocios", "text": "Si bien el proveedor actual nos ha cumplido durante años, el volumen que manejamos hoy ya rebasa lo que puede entregar a tiempo.", "note": "Reconoce el mérito del otro sin que eso impida la decisión." }
+  ],
+  "incorrect": [
+    { "text": "Sí, claro, tienes muchísima razón, como siempre… pero haremos lo que yo digo.", "why": "Es una concesión irónica: no reconoce nada real y suena a burla. En lugar de bajar la defensiva, la sube." },
+    { "text": "Es cierto que nuestro producto no funciona bien; aun así, deberían comprarlo.", "why": "Concede algo que destruye la propia tesis. La concesión debe ceder un punto secundario, no el corazón del argumento." },
+    { "text": "Tienes razón, no lo había pensado. Mejor hagámoslo a tu manera.", "why": "No es una concesión retórica, sino un cambio de opinión. Puede ser lo correcto, pero la concesión reconoce una parte y sostiene la propia postura." }
+  ],
+  "mistakes": [
+    "Conceder de forma irónica o condescendiente («sí, sí, lo que tú digas, pero…»).",
+    "Ceder un punto tan importante que ya no puedes sostener tu tesis.",
+    "Usar el «pero» para borrar por completo lo que acabas de reconocer.",
+    "Conceder algo que nadie había planteado y que solo genera dudas innecesarias.",
+    "Alargar tanto la concesión que el público olvida cuál es tu postura."
+  ],
+  "differences": [
+    { "vs": "refutacion", "text": "La refutación rebate el argumento contrario para mostrar que es falso o débil; la concesión acepta una parte como válida y luego la supera. Muchas respuestas sólidas combinan ambas: conceden lo razonable y refutan lo demás." },
+    { "vs": "procatalepsis", "text": "La procatalepsis anticipa una objeción que todavía nadie ha dicho y la responde; la concesión reconoce un punto de la otra parte, haya sido dicho o no. Una procatalepsis puede incluir una concesión: «Alguien dirá que es caro, y es cierto, pero…»." },
+    { "vs": "antitesis", "text": "La antítesis contrapone dos ideas opuestas; la concesión no opone, sino que admite algo y lo integra en un razonamiento más amplio." }
+  ],
+  "naturalness": [
+    "Concede con el mismo tono con el que dirías cualquier verdad: sin suspiros ni ironía.",
+    "Haz una pausa breve después de conceder; deja que la otra persona sienta que la escuchaste.",
+    "Prueba «y precisamente por eso» en lugar de «pero»: suma en vez de restar.",
+    "Concede solo lo que de verdad crees; si no encuentras nada sincero que conceder, no la uses."
+  ],
+  "identify": [
+    {
+      "type": "single",
+      "prompt": "¿Cuál de estas frases usa una concesión?",
+      "options": [
+        "Tu propuesta no tiene ningún sentido.",
+        "Es cierto que el plan es ambicioso; por eso proponemos avanzar por etapas.",
+        "¿De verdad crees que esto va a funcionar?",
+        "Trabajo, constancia y disciplina: eso necesitamos."
+      ],
+      "answers": [1],
+      "explanation": "Reconoce un punto real de la postura contraria (el plan es ambicioso) y lo integra en la propia propuesta.",
+      "optionNotes": [
+        "Es un rechazo total, sin reconocer nada.",
+        "Correcta: concede y luego sostiene su postura.",
+        "Es una pregunta retórica que cuestiona.",
+        "Es una enumeración en tres partes."
+      ]
+    },
+    {
+      "type": "multi",
+      "prompt": "Selecciona las frases que contienen una concesión bien construida.",
+      "options": [
+        "Aunque el curso dura más que otros, cada sesión incluye práctica real frente a público.",
+        "Claro, claro, tú siempre sabes todo… pero te equivocas.",
+        "Tienes razón en que llegamos tarde al mercado; y precisamente por eso conocemos los errores que otros ya cometieron.",
+        "No estoy de acuerdo con nada de lo que dijiste."
+      ],
+      "answers": [0, 2],
+      "explanation": "Las correctas admiten un punto real (duración, llegada tardía) y lo convierten en apoyo de la propia postura.",
+      "optionNotes": [
+        "Correcta: concede la duración y la equilibra con un beneficio.",
+        "Es ironía; no reconoce nada sincero.",
+        "Correcta: transforma lo concedido en una ventaja.",
+        "Es un rechazo sin concesión."
+      ]
+    },
+    {
+      "type": "single",
+      "prompt": "Un cliente dice: «Su entrega tarda más que la de la competencia». ¿Qué respuesta usa una concesión?",
+      "options": [
+        "Eso no es verdad.",
+        "La competencia también tiene problemas.",
+        "Tiene razón, tardamos dos días más. Ese tiempo lo usamos para revisar cada pieza antes de enviarla.",
+        "Nuestra entrega es rápida como un rayo."
+      ],
+      "answers": [2],
+      "explanation": "Admite el hecho y explica por qué, pese a ello, la propuesta conviene.",
+      "optionNotes": [
+        "Niega sin argumentar.",
+        "Desvía la atención hacia otros; no concede ni argumenta.",
+        "Correcta: concede y aporta una razón de valor.",
+        "Es un símil exagerado que contradice al cliente."
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "type": "transform",
+      "instruction": "Transforma esta respuesta tajante en una concesión que reconozca un punto real antes de sostener tu postura.",
+      "original": "Las redes sociales hacen más bien que mal.",
+      "hints": ["¿Qué critica con razón la gente de las redes sociales?", "Reconócelo y luego usa «aun así» o «y precisamente por eso»."],
+      "solutions": [
+        "Es cierto que las redes pueden distraernos y compararnos todo el tiempo. Aun así, a mí me han permitido aprender, encontrar trabajo y mantenerme cerca de mi familia; el reto es usarlas con intención.",
+        "Tienes razón en que en redes circula mucha información falsa. Precisamente por eso creo que el mayor bien que podemos hacer es aprender a usarlas, no abandonarlas."
+      ]
+    },
+    {
+      "type": "transform",
+      "instruction": "Responde a esta objeción de un jurado con una concesión sincera.",
+      "original": "Eres muy joven para representar a tu estado.",
+      "hints": ["Reconoce lo que sí es cierto de tu edad.", "Muestra qué aporta precisamente esa característica."],
+      "solutions": [
+        "Es verdad que me falta experiencia que solo dan los años. Pero mi edad también me acerca a una generación que necesita sentirse representada, y esa voz es la que quiero llevar.",
+        "Tiene razón, soy joven y todavía tengo mucho que aprender. Por eso me rodeo de personas con experiencia y pongo mi energía al servicio de lo que ellas saben."
+      ]
+    },
+    {
+      "type": "construct",
+      "instruction": "Crea una concesión para defender ante tu familia o tu equipo una decisión que no a todos les gusta.",
+      "original": null,
+      "hints": ["Elige la queja más razonable que te harían.", "Concede eso y explica qué pesa más para ti."],
+      "solutions": [
+        "Sé que mudarnos implica dejar a los amigos del barrio, y eso duele. Aun así, la nueva casa nos deja a todos más cerca de la escuela y del trabajo, y eso nos regala tiempo juntos.",
+        "Reconozco que la nueva herramienta va a costarnos unas semanas de aprendizaje. Lo que gana el equipo después, en orden y menos correos, vale ese esfuerzo."
+      ]
+    }
+  ],
+  "oral": [
+    { "prompt": "Habla 45 segundos sobre un tema en el que alguien cercano piense distinto de ti. Empieza concediendo un punto sincero de su postura.", "context": "cotidiano", "prepSeconds": 15, "speakSeconds": 45, "minUses": 1 },
+    { "prompt": "Responde en 60 segundos a la objeción «es demasiado caro» sobre un producto o servicio que conozcas, usando una concesión.", "context": "ventas", "prepSeconds": 20, "speakSeconds": 60, "minUses": 1 },
+    { "prompt": "Defiende durante 90 segundos una postura en un debate. Usa dos concesiones distintas y haz que cada una termine reforzando tu tesis.", "context": "debate", "prepSeconds": 30, "speakSeconds": 90, "minUses": 2 }
+  ],
+  "professional": {
+    "context": "liderazgo",
+    "prompt": "Tu equipo se queja de una nueva política que tú decidiste. Construye en 60 segundos una respuesta que conceda lo que tienen de razón y explique por qué la política se mantiene."
+  },
+  "combinesWith": ["refutacion", "procatalepsis", "argumento-evidencias", "antitesis"],
+  "selfCheck": [
+    "Puedo explicar con mis palabras qué es una concesión.",
+    "Distingo una concesión de una refutación y de un cambio de opinión.",
+    "Concedo puntos reales sin debilitar el núcleo de mi postura.",
+    "Uso la concesión sin ironía y con un tono sincero.",
+    "Sé reconocer cuándo una concesión me ayuda a conectar con quien piensa distinto."
+  ]
+}

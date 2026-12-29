@@ -1,0 +1,159 @@
+{
+  "id": "paralelismo",
+  "level": "principiante",
+  "pronunciation": null,
+  "alsoIn": ["claridad"],
+  "simple": "Consiste en construir dos o más frases con la misma forma, como si fueran gemelas, para que el público siga tus ideas sin esfuerzo y las compare.",
+  "technical": "Figura de construcción que repite una misma estructura sintáctica (el mismo orden y tipo de elementos) en dos o más frases u oraciones sucesivas, aunque cambien las palabras. Cuando los miembros paralelos tienen además una extensión casi idéntica se habla de isocolon.",
+  "purpose": "Ordena el mensaje, hace evidentes las semejanzas o diferencias entre ideas y da un ritmo que facilita la memoria.",
+  "when": "Úsalo para comparar opciones, presentar pasos, contrastar ideas o dar ritmo a un cierre. Evítalo cuando las ideas no son equivalentes: forzarlas a la misma forma confunde.",
+  "how": [
+    "Escribe la primera frase con una estructura clara (por ejemplo: sujeto + verbo + complemento).",
+    "Copia esa misma estructura para las siguientes ideas, cambiando solo el contenido.",
+    "Revisa que los verbos estén en el mismo tiempo y que las partes tengan una extensión parecida.",
+    "Coloca la frase más importante al final.",
+    "Lee en voz alta: si una frase «cojea», ajústala al molde de las otras."
+  ],
+  "formula": "Quien A, B; quien C, D.",
+  "formulaNote": "Es una forma de construirlo, no la única. Cualquier molde sintáctico sirve, siempre que se repita: «Si A, entonces B; si C, entonces D», «Antes A; ahora B».",
+  "ordinary": {
+    "before": "El curso tiene una parte práctica y además los alumnos reciben retroalimentación y pueden grabarse.",
+    "after": "Practicas en cada sesión, te grabas en cada reto y mejoras con cada comentario."
+  },
+  "examples": [
+    { "context": "liderazgo", "text": "Las metas nos dan dirección; los valores nos dan identidad; las personas nos dan sentido.", "note": "Tres oraciones con el mismo molde: sujeto + «nos dan» + sustantivo." },
+    { "context": "certamen", "text": "Mi abuela me enseñó a trabajar, mi madre me enseñó a soñar y mi comunidad me enseñó a servir.", "note": "La misma estructura con sujetos distintos traza una historia de vida." },
+    { "context": "ventas", "text": "Usted elige el plan, nosotros nos encargamos de la instalación y su familia disfruta desde el primer día.", "note": "Reparte los papeles de cada parte con frases equivalentes." },
+    { "context": "debate", "text": "Si invertimos hoy, ahorramos mañana; si esperamos hoy, pagamos el doble mañana.", "note": "El mismo molde condicional hace evidente la diferencia entre las dos opciones." },
+    { "context": "presentacion", "text": "El primer trimestre aprendimos, el segundo ajustamos y el tercero crecimos.", "note": "Un resumen de resultados con la misma forma en cada etapa." },
+    { "context": "cotidiano", "text": "En las buenas te celebro, en las malas te acompaño y en todas te quiero.", "note": "Un mensaje cercano en el que el último miembro abarca a los anteriores." },
+    { "context": "redes", "text": "Ayer tenía una idea. Hoy tengo un plan. Mañana tendré resultados.", "note": "Tres frases cortas y simétricas que muestran avance." }
+  ],
+  "incorrect": [
+    { "text": "Me gusta leer, correr y la natación.", "why": "Rompe el paralelismo: dos infinitivos y un sustantivo. Lo correcto sería «leer, correr y nadar»." },
+    { "text": "En mi equipo planeamos con cuidado, y luego las tareas fueron repartidas por la coordinadora entre quienes estaban disponibles.", "why": "La segunda parte cambia de estructura (voz pasiva y frase larga), así que no hay paralelismo." }
+  ],
+  "mistakes": [
+    "Mezclar categorías gramaticales distintas (verbos con sustantivos) en una misma serie.",
+    "Cambiar el tiempo verbal a mitad de la estructura.",
+    "Hacer una parte mucho más larga que las otras.",
+    "Forzar a la misma forma ideas que no son comparables."
+  ],
+  "differences": [
+    { "vs": "anafora", "text": "La anáfora repite las mismas palabras al inicio de las frases; el paralelismo repite la estructura aunque las palabras cambien. Una anáfora casi siempre va acompañada de paralelismo, pero no al revés." },
+    { "vs": "quiasmo", "text": "El paralelismo mantiene el mismo orden en ambas partes (A-B / A-B); el quiasmo lo invierte (A-B / B-A)." },
+    { "vs": "tricolon", "text": "El tricolon es un caso particular: tres miembros, normalmente paralelos. El paralelismo puede tener dos, tres o más miembros." },
+    { "vs": "antitesis", "text": "La antítesis contrapone ideas opuestas y suele apoyarse en el paralelismo para que el contraste se note; el paralelismo, por sí solo, no exige oposición." }
+  ],
+  "naturalness": [
+    "Piensa primero el molde y luego rellénalo con tus ideas.",
+    "Usa frases cortas: el paralelismo largo se pierde al escucharlo.",
+    "Marca cada miembro con una pausa breve y el mismo patrón de entonación.",
+    "Si el público ya captó el patrón, puedes romperlo en la última frase para sorprender."
+  ],
+  "identify": [
+    {
+      "type": "single",
+      "prompt": "¿Cuál de estas frases usa paralelismo?",
+      "options": [
+        "Me prometí que esta vez sí terminaría el proyecto.",
+        "El tiempo pasa, la gente cambia, los recuerdos quedan.",
+        "Qué gusto verlos a todos aquí reunidos.",
+        "No sé si me explico."
+      ],
+      "answers": [1],
+      "explanation": "Tres oraciones con la misma estructura: artículo + sustantivo + verbo.",
+      "optionNotes": [
+        "Es una oración simple sin estructuras repetidas.",
+        "Correcta: tres miembros con idéntico molde sintáctico.",
+        "Es una exclamación de bienvenida.",
+        "Es una frase coloquial sin figura."
+      ]
+    },
+    {
+      "type": "multi",
+      "prompt": "Selecciona todas las frases que tienen paralelismo.",
+      "options": [
+        "Quien madruga trabaja con calma; quien se desvela trabaja con prisa.",
+        "Escribí el reporte, lo revisé dos veces y después de eso, como ya era tarde, me fui a casa.",
+        "Antes pedíamos permiso; ahora proponemos soluciones.",
+        "Mañana tal vez lo intente."
+      ],
+      "answers": [0, 2],
+      "explanation": "La primera repite el molde «Quien + verbo + trabaja con + sustantivo» y la tercera, «adverbio de tiempo + verbo + complemento».",
+      "optionNotes": [
+        "Correcta: dos oraciones gemelas.",
+        "Empieza con verbos paralelos, pero la última parte rompe la estructura.",
+        "Correcta: «Antes…; ahora…» con la misma forma.",
+        "Es una sola oración, sin estructuras repetidas."
+      ]
+    },
+    {
+      "type": "single",
+      "prompt": "¿Qué versión corrige mejor el paralelismo de esta frase: «Busco un puesto donde pueda aprender, con crecimiento y que me rete»?",
+      "options": [
+        "Busco un puesto donde pueda aprender, crecer y enfrentar retos.",
+        "Busco un puesto con aprendizaje, donde pueda crecer y que tenga retos.",
+        "Busco un puesto que me rete.",
+        "Busco aprender, con crecimiento, y retos."
+      ],
+      "answers": [0],
+      "explanation": "Tres verbos en infinitivo dependientes de «donde pueda» forman una serie paralela.",
+      "optionNotes": [
+        "Correcta: tres infinitivos con la misma función.",
+        "Mezcla un sustantivo, una oración con «donde» y otra con «que».",
+        "Elimina dos ideas en lugar de ordenarlas.",
+        "Mezcla un infinitivo con sustantivos y conserva el desorden."
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "type": "transform",
+      "instruction": "Corrige la frase para que tenga un paralelismo limpio.",
+      "original": "Nuestro servicio es rápido, con buenos precios y la atención es amable.",
+      "hints": ["Elige una sola categoría gramatical para los tres elementos.", "Prueba con tres adjetivos o con tres frases que empiecen igual."],
+      "solutions": [
+        "Nuestro servicio es rápido, accesible y amable.",
+        "Te atendemos rápido, te cobramos justo y te tratamos con amabilidad."
+      ]
+    },
+    {
+      "type": "transform",
+      "instruction": "Transforma la idea en dos oraciones paralelas que comparen el antes y el después.",
+      "original": "Antes la comunicación del equipo era mala y ahora ha mejorado bastante.",
+      "hints": ["Usa el molde «Antes…; ahora…».", "Haz que ambas partes tengan la misma estructura y una extensión parecida."],
+      "solutions": [
+        "Antes nos enterábamos por rumores; ahora nos enteramos por reuniones.",
+        "Antes cada quien hablaba por su lado; hoy todos hablamos en la misma mesa."
+      ]
+    },
+    {
+      "type": "construct",
+      "instruction": "Crea un paralelismo original de tres miembros para describir tu forma de trabajar.",
+      "original": null,
+      "hints": ["Elige un molde como «Cuando…, yo…».", "Repite el molde tres veces con situaciones distintas."],
+      "solutions": [
+        "Cuando hay prisa, organizo; cuando hay dudas, pregunto; cuando hay errores, corrijo.",
+        "Escucho con atención, decido con datos y respondo con hechos."
+      ]
+    }
+  ],
+  "oral": [
+    { "prompt": "Describe en 40 segundos cómo era tu vida hace cinco años y cómo es hoy, usando estructuras paralelas.", "context": "cotidiano", "prepSeconds": 15, "speakSeconds": 40, "minUses": 1 },
+    { "prompt": "En 60 segundos, compara dos opciones para resolver un problema de tu trabajo usando paralelismos que hagan evidente la diferencia.", "context": "negocios", "prepSeconds": 20, "speakSeconds": 60, "minUses": 2 },
+    { "prompt": "Defiende una postura durante 90 segundos en un debate amistoso y estructura tus tres argumentos con el mismo molde sintáctico.", "context": "debate", "prepSeconds": 30, "speakSeconds": 90, "minUses": 3 }
+  ],
+  "professional": {
+    "context": "presentacion",
+    "prompt": "Debes presentar en 60 segundos los resultados del semestre ante tu área. Organiza los logros con estructuras paralelas para que se recuerden."
+  },
+  "combinesWith": ["antitesis", "tricolon", "anafora", "quiasmo"],
+  "selfCheck": [
+    "Puedo explicar con mis palabras qué es el paralelismo.",
+    "Detecto cuando una serie rompe el paralelismo y sé corregirla.",
+    "Distingo el paralelismo de la anáfora y del quiasmo.",
+    "Uso estructuras paralelas para comparar ideas con claridad.",
+    "Construyo paralelismos al improvisar sin que suenen rígidos."
+  ]
+}

@@ -1,0 +1,242 @@
+{
+  "id": "argumento-analogia",
+  "level": "intermedio",
+  "pronunciation": null,
+  "alsoIn": ["claridad"],
+  "simple": "Es razonar que, si dos situaciones se parecen en lo importante, lo que funcionó o pasó en una probablemente funcionará o pasará en la otra.",
+  "technical": "Tipo de argumento que infiere una conclusión sobre un caso a partir de otro caso semejante: como A y B comparten ciertas características relevantes y A tiene además la propiedad X, se concluye que B probablemente también la tiene. Es un razonamiento probable, no necesario; su fuerza depende de que las semejanzas sean pertinentes para la conclusión y de que no existan diferencias relevantes entre los casos.",
+  "purpose": "Permite justificar una propuesta apoyándose en una experiencia conocida, hace comprensible lo nuevo a partir de lo familiar y reduce el temor al cambio al mostrar un precedente.",
+  "when": "Úsalo cuando existe un caso comparable cuyo resultado conoces y quieres anticipar lo que ocurrirá en una situación nueva. No lo uses si los casos se parecen solo en la superficie o si hay una diferencia importante que cambiaría el resultado: esa es la falsa analogía.",
+  "how": [
+    "Define la conclusión que quieres sostener sobre el caso nuevo.",
+    "Busca un caso conocido que comparta con él las características que realmente influyen en el resultado.",
+    "Enumera esas semejanzas pertinentes de forma explícita, no solo la apariencia.",
+    "Revisa si hay diferencias relevantes; si las hay, reconócelas y explica por qué no cambian la conclusión.",
+    "Formula la conclusión como probable: «es razonable esperar que…»."
+  ],
+  "formula": "[Caso conocido] y [caso nuevo] se parecen en [semejanzas relevantes]. En [caso conocido] ocurrió [resultado]. Por eso es razonable esperar [resultado] en [caso nuevo].",
+  "formulaNote": "Es una forma de construirlo, no la única. Puedes empezar por el precedente y luego trasladarlo, o anticipar tú mismo la diferencia más evidente; lo esencial es que las semejanzas sean las que importan para la conclusión.",
+  "ordinary": {
+    "before": "Creo que el programa de mentores funcionaría en el área de ventas.",
+    "after": "El programa de mentores funcionó en atención a clientes porque el equipo era nuevo, rotaba mucho y aprendía sobre todo en la práctica. Ventas tiene hoy esas mismas tres condiciones, así que es razonable esperar un resultado parecido si lo aplicamos ahí."
+  },
+  "examples": [
+    {
+      "context": "negocios",
+      "text": "La sucursal del centro aumentó sus clientes cuando amplió su horario a la hora de la comida, porque está rodeada de oficinas. La nueva sucursal también está en una zona de oficinas y con el mismo tipo de cliente; propongo probar ahí el mismo horario.",
+      "note": "La semejanza clave (zona de oficinas, mismo cliente) es justo la que explica el resultado."
+    },
+    {
+      "context": "cotidiano",
+      "text": "Cuando tu hermano empezó la secundaria, le ayudó mucho tener un horario fijo para tareas, porque así dejó de dejarlo todo para la noche. Tú tienes la misma carga de materias y el mismo problema con la noche; probemos lo mismo contigo.",
+      "note": "Compara dos situaciones familiares con semejanzas pertinentes al problema."
+    },
+    {
+      "context": "liderazgo",
+      "text": "En el proyecto anterior, dividir el trabajo en entregas semanales nos permitió detectar errores a tiempo, porque el cliente revisaba avances pequeños. Este proyecto tiene el mismo cliente y un plazo igual de largo, así que conviene trabajar igual.",
+      "note": "Usa un precedente propio y compara exactamente las condiciones que influyeron en el éxito."
+    },
+    {
+      "context": "debate",
+      "text": "Mi oponente compara la escuela con una empresa para decir que los estudiantes son clientes. Pero la analogía falla en lo esencial: un cliente siempre puede exigir lo que paga, mientras que un estudiante necesita, a veces, que le exijan lo que no quiere hacer.",
+      "note": "Evalúa una analogía ajena mostrando una diferencia relevante que debilita la conclusión."
+    },
+    {
+      "context": "certamen",
+      "text": "En mi comunidad, el taller de lectura funcionó porque se hacía en la plaza, era gratuito y lo dirigían jóvenes del mismo barrio. Las comunidades vecinas tienen plazas, jóvenes dispuestos y las mismas necesidades; por eso creo que el modelo puede replicarse ahí.",
+      "note": "Extiende un proyecto propio a otros lugares señalando las condiciones compartidas."
+    },
+    {
+      "context": "ventas",
+      "text": "Su negocio se parece mucho al de la panadería que atendemos desde el año pasado: mismo tamaño, mismas horas pico y el mismo problema de filas en la caja. Allí el sistema de cobro rápido redujo las filas; es razonable pensar que aquí también lo hará.",
+      "note": "Compara con un cliente propio (sin datos inventados) y deja la conclusión como probable."
+    },
+    {
+      "context": "entrevista",
+      "text": "No he trabajado antes en logística, pero coordiné durante tres años los voluntarios de un banco de alimentos: recibir donaciones, organizar inventario y repartir a tiempo. Son los mismos retos de un almacén, a otra escala, y por eso confío en adaptarme rápido.",
+      "note": "Traslada la experiencia de un ámbito a otro señalando las semejanzas funcionales."
+    }
+  ],
+  "incorrect": [
+    {
+      "text": "Un empleado es como un clavo: si no lo golpeas, no avanza.",
+      "why": "Falsa analogía: las personas y los clavos no comparten las características relevantes para hablar de motivación. Además es una comparación que falta al respeto."
+    },
+    {
+      "text": "Si a mi amiga le funcionó mudarse a otra ciudad para cambiar de vida, a ti también te va a funcionar.",
+      "why": "Ignora diferencias relevantes (trabajo, familia, recursos, carácter) y presenta como seguro algo que, en el mejor de los casos, es probable."
+    },
+    {
+      "text": "El país debe manejarse como una casa: si no hay dinero, no se gasta.",
+      "why": "Falsa analogía: una economía nacional y una familiar difieren en aspectos decisivos para esa conclusión. La semejanza es superficial."
+    },
+    {
+      "text": "Aprender a hablar en público es como aprender a andar en bicicleta.",
+      "why": "Es solo una comparación ilustrativa (analogía explicativa): no extrae ninguna conclusión ni la justifica. Para ser un argumento por analogía, tendría que inferir algo del parecido."
+    }
+  ],
+  "mistakes": [
+    "Comparar casos que solo se parecen en la superficie, no en lo que determina el resultado (falsa analogía).",
+    "Ignorar o esconder las diferencias relevantes entre los casos.",
+    "Presentar la conclusión como segura cuando un argumento por analogía solo ofrece probabilidad.",
+    "Usar comparaciones que ridiculizan o deshumanizan a las personas.",
+    "Confundir una comparación decorativa con un argumento: ilustrar no es demostrar."
+  ],
+  "differences": [
+    {
+      "vs": "analogia",
+      "text": "La analogía como estrategia explicativa compara para que algo se entienda; el argumento por analogía compara para concluir algo. «El corazón es como una bomba» explica; «este plan funcionó en una sucursal igual, así que funcionará en esta» argumenta."
+    },
+    {
+      "vs": "metafora",
+      "text": "La metáfora identifica una cosa con otra de forma figurada para crear una imagen; el argumento por analogía compara dos casos reales para inferir una conclusión. Una metáfora no se evalúa como verdadera o falsa; una analogía argumentativa, sí."
+    },
+    {
+      "vs": "argumento-inductivo",
+      "text": "Ambos son razonamientos probables. La inducción generaliza a partir de muchos casos («todos los grupos que…»); la analogía va de un caso particular a otro caso particular («este grupo se parece a aquel»)."
+    },
+    {
+      "vs": "simil",
+      "text": "El símil compara con «como» para embellecer o aclarar; el argumento por analogía puede usar «como», pero su objetivo es justificar una conclusión, y su calidad depende de la pertinencia de las semejanzas."
+    }
+  ],
+  "naturalness": [
+    "Elige precedentes que tu público conozca o pueda comprobar; uno cercano convence más que uno lejano.",
+    "Nombra en voz alta dos o tres semejanzas concretas; así el público ve que la comparación es justa.",
+    "Anticipa la diferencia más obvia antes de que alguien la mencione.",
+    "Usa expresiones prudentes como «es razonable esperar» o «todo indica que».",
+    "Si te cuestionan la analogía, escucha la diferencia que te señalan y evalúa honestamente si cambia la conclusión."
+  ],
+  "identify": [
+    {
+      "type": "single",
+      "prompt": "¿Cuál de estas frases es un argumento por analogía bien construido?",
+      "options": [
+        "La vida es una montaña rusa.",
+        "La biblioteca del barrio norte aumentó sus visitas al abrir los sábados, porque es cuando las familias tienen tiempo libre. La del barrio sur atiende al mismo tipo de familias con los mismos horarios de trabajo; abrir los sábados probablemente también aumentará sus visitas.",
+        "Si estudias, tendrás éxito.",
+        "Mi jefe es como un león cuando se enoja."
+      ],
+      "answers": [1],
+      "explanation": "Compara dos casos reales en las características que explican el resultado y concluye de forma prudente.",
+      "optionNotes": [
+        "Es una metáfora: crea una imagen, no argumenta.",
+        "Correcta: semejanzas pertinentes, precedente conocido y conclusión probable.",
+        "Es una relación causal simplificada, no una analogía.",
+        "Es un símil descriptivo, sin conclusión."
+      ]
+    },
+    {
+      "type": "multi",
+      "prompt": "Selecciona las frases que cometen falsa analogía.",
+      "options": [
+        "Los estudiantes son como computadoras: si les cargas la información, deben funcionar igual.",
+        "Este curso funcionó con el grupo de la mañana, que tenía la misma edad, el mismo nivel y el mismo programa que el de la tarde; es razonable aplicarlo también por la tarde.",
+        "Dirigir una empresa es como manejar un auto: si sabes manejar, sabes dirigir.",
+        "La receta salió bien en el horno de mi casa, que es igual al de la cocina comunitaria; probablemente saldrá bien ahí también."
+      ],
+      "answers": [0, 2],
+      "explanation": "Las personas no procesan información como una computadora, y manejar un auto no comparte con dirigir una empresa las habilidades relevantes para esa conclusión.",
+      "optionNotes": [
+        "Falsa analogía: ignora diferencias decisivas entre personas y máquinas.",
+        "Analogía sólida: los grupos comparten lo que influye en el resultado.",
+        "Falsa analogía: la semejanza es superficial.",
+        "Analogía razonable: el horno es la variable relevante y es igual."
+      ]
+    },
+    {
+      "type": "single",
+      "prompt": "Te dicen: «Si el trabajo remoto funcionó en el área de diseño, funcionará en la planta de producción». ¿Qué respuesta evalúa mejor esa analogía?",
+      "options": [
+        "Claro, si funcionó en un lugar funciona en todos.",
+        "La analogía falla en algo importante: en diseño se trabaja en computadora, pero en producción se necesita estar frente a las máquinas.",
+        "No me gusta el trabajo remoto.",
+        "Eso lo decidirá la dirección."
+      ],
+      "answers": [1],
+      "explanation": "Identifica una diferencia relevante para la conclusión, que es la forma correcta de cuestionar una analogía.",
+      "optionNotes": [
+        "Acepta la analogía sin revisar si los casos se parecen en lo importante.",
+        "Correcta: señala la diferencia que cambia el resultado.",
+        "Expresa una preferencia, no evalúa el argumento.",
+        "Evita la discusión sin analizarla."
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "type": "transform",
+      "instruction": "Transforma esta propuesta en un argumento por analogía, apoyándote en un precedente comparable.",
+      "original": "Deberíamos organizar una feria de empleo en la escuela.",
+      "hints": [
+        "Piensa en un evento parecido que ya haya funcionado en tu entorno.",
+        "Señala las semejanzas que explican su éxito, no solo que «también fue una feria»."
+      ],
+      "solutions": [
+        "La feria de ciencias del año pasado llenó el patio porque se hizo en horario escolar, participaron los propios alumnos y se invitó a las familias. Una feria de empleo con esas mismas condiciones tiene buenas razones para tener la misma respuesta.",
+        "La escuela vecina, con un tamaño y un perfil de alumnos parecidos al nuestro, organizó una feria de empleo y varios estudiantes consiguieron prácticas. Si replicamos su formato, es razonable esperar algo similar aquí."
+      ]
+    },
+    {
+      "type": "transform",
+      "instruction": "Corrige esta falsa analogía: reemplázala por una comparación entre casos que se parezcan en lo relevante.",
+      "original": "Un equipo de trabajo es como un ejército: el líder ordena y los demás obedecen sin preguntar.",
+      "hints": [
+        "¿Qué conclusión quieres sacar sobre el equipo? Elige un caso que comparta esas condiciones.",
+        "Reconoce la diferencia que hacía fallar la comparación original."
+      ],
+      "solutions": [
+        "Un equipo de proyecto se parece más a una cocina profesional que a un ejército: cada quien domina su estación, pero todos necesitan comunicarse para que el platillo salga a tiempo. Por eso conviene que las decisiones se tomen escuchando a quien conoce cada parte.",
+        "Nuestro equipo funciona como el de soporte del año pasado: personas especialistas en temas distintos que resolvían mejor cuando podían opinar. Allá, abrir espacio a preguntas redujo los errores; aquí podemos esperar lo mismo."
+      ]
+    },
+    {
+      "type": "construct",
+      "instruction": "Crea un argumento por analogía para convencer a alguien de aprender una nueva habilidad, comparándola con otra que ya domina.",
+      "original": null,
+      "hints": [
+        "Busca una habilidad que comparta con la nueva el tipo de aprendizaje (práctica, memoria, coordinación).",
+        "Formula la conclusión como probable, no como garantía."
+      ],
+      "solutions": [
+        "Aprendiste a tocar guitarra practicando un poco cada día y aceptando que al principio sonaba mal. Hablar inglés se aprende igual: repetición diaria y tolerancia a equivocarte. Si te funcionó con la guitarra, es razonable que te funcione con el idioma.",
+        "Ya sabes organizar el presupuesto de tu casa: registrar gastos, priorizar y revisar cada mes. Administrar el presupuesto de tu área requiere esas mismas tres acciones, a otra escala; tienes la base para hacerlo bien."
+      ]
+    }
+  ],
+  "oral": [
+    {
+      "prompt": "Habla 45 segundos para animar a alguien a enfrentar un reto nuevo usando un argumento por analogía con algo que ya logró antes.",
+      "context": "cotidiano",
+      "prepSeconds": 15,
+      "speakSeconds": 45,
+      "minUses": 1
+    },
+    {
+      "prompt": "En 60 segundos, propón replicar en tu organización algo que funcionó en otra área o proyecto. Menciona al menos dos semejanzas relevantes y una diferencia que no cambia la conclusión.",
+      "context": "negocios",
+      "prepSeconds": 20,
+      "speakSeconds": 60,
+      "minUses": 1
+    },
+    {
+      "prompt": "Durante 90 segundos, en un debate, construye tu propia analogía y desmonta con respeto una falsa analogía de la postura contraria señalando la diferencia relevante.",
+      "context": "debate",
+      "prepSeconds": 30,
+      "speakSeconds": 90,
+      "minUses": 2
+    }
+  ],
+  "professional": {
+    "context": "entrevista",
+    "prompt": "Te preguntan: «Nunca has tenido un puesto como este, ¿por qué crees que puedes hacerlo?». Responde en 60 segundos con un argumento por analogía entre tu experiencia previa y el nuevo puesto, señalando las semejanzas relevantes."
+  },
+  "combinesWith": ["analogia", "argumento-evidencias", "procatalepsis", "anecdota-personal"],
+  "selfCheck": [
+    "Puedo explicar la diferencia entre una analogía que ilustra y una que argumenta.",
+    "Elijo casos que se parecen en lo que realmente influye en el resultado.",
+    "Detecto una falsa analogía y sé señalar la diferencia relevante.",
+    "Presento mis conclusiones por analogía como probables, no como seguras.",
+    "Uso analogías al hablar sin que suenen forzadas."
+  ]
+}

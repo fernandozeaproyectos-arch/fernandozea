@@ -1,0 +1,161 @@
+{
+  "id": "apertura-narrativa",
+  "level": "intermedio",
+  "pronunciation": null,
+  "alsoIn": ["emocion"],
+  "simple": "Es empezar tu intervención contando una escena breve, como si abrieras una película, en lugar de saludar o anunciar el tema. El público entra a la historia antes de saber de qué vas a hablar.",
+  "technical": "Técnica narrativa de exordio que inicia el discurso con un relato o una escena concreta, a menudo in medias res (en mitad de la acción), situando al auditorio en un tiempo, un lugar y un personaje antes de enunciar la tesis. La historia funciona como puerta de entrada y se conecta después con el mensaje central.",
+  "purpose": "Capta la atención desde la primera frase, activa la imaginación y la emoción del público y prepara el terreno para tu idea principal.",
+  "when": "Funciona en discursos, conferencias, presentaciones de proyectos, respuestas de certamen y publicaciones. Evítala cuando el público necesita una respuesta inmediata y concreta (por ejemplo, un informe urgente) o cuando el relato no tiene relación con tu mensaje.",
+  "how": [
+    "Elige un momento concreto relacionado con tu mensaje: un día, un lugar, una decisión.",
+    "Empieza directamente en la escena, sin «les voy a contar una historia».",
+    "Incluye uno o dos detalles concretos que permitan imaginarla: un sonido, un objeto, una frase dicha.",
+    "Mantén la escena breve: unas cuantas frases bastan.",
+    "Haz el puente hacia tu tema y explica por qué empezaste ahí."
+  ],
+  "formula": "Cuándo + dónde + qué estaba pasando… y entonces…",
+  "formulaNote": "Es una guía para arrancar, no un molde fijo. También puedes empezar con una frase que alguien dijo, con un objeto o con un instante de tensión.",
+  "ordinary": {
+    "before": "Buenos días. Hoy les voy a hablar sobre la importancia de la atención al cliente.",
+    "after": "Eran las once de la noche cuando sonó el teléfono de la tienda. Del otro lado, una señora lloraba porque el pastel de los quince años de su hija no había llegado."
+  },
+  "examples": [
+    { "context": "conferencia", "text": "Tenía nueve años y estaba parada frente a todo el salón con una hoja temblando en la mano. Abrí la boca y no salió nada. Ese silencio me acompañó muchos años… hasta hoy.", "note": "Empieza en la acción y conecta con el tema de la charla: el miedo a hablar." },
+    { "context": "certamen", "text": "La primera vez que entré al hospital infantil de mi ciudad, una niña me pidió que le leyera un cuento. Esa tarde entendí para qué quería esta banda.", "note": "Una escena breve da sentido humano a su proyecto." },
+    { "context": "negocios", "text": "Hace dos años, en la cocina de mi casa, empacábamos los pedidos con cinta canela y mucha fe. Hoy vengo a contarles cómo llegamos a tener una bodega.", "note": "Abre una presentación de resultados con el origen del negocio." },
+    { "context": "presentacion", "text": "El lunes pasado, a las nueve en punto, un cliente esperaba en recepción. Nadie sabía quién debía atenderlo. Esperó cuarenta minutos. De eso trata esta propuesta.", "note": "Una escena reciente y concreta hace evidente el problema." },
+    { "context": "redes", "text": "Ayer, en la fila del súper, el señor de adelante dejó pasar a una mamá con su bebé. Nadie lo notó, excepto yo. Y no he dejado de pensar en eso.", "note": "Una pequeña escena cotidiana engancha antes de la reflexión." },
+    { "context": "entrevista", "text": "En mi primer día como practicante, mi jefa me dio una caja llena de facturas desordenadas y me dijo: «Haz con esto lo que creas mejor». Ahí descubrí que me encanta ordenar el caos.", "note": "Responde a «háblame de ti» con una escena en lugar de una lista." },
+    { "context": "liderazgo", "text": "Era viernes, faltaban dos horas para entregar y el sistema se cayó. Nadie se fue a su casa. Quiero empezar recordándoles esa tarde.", "note": "Una vivencia compartida une al equipo antes de dar el mensaje." }
+  ],
+  "incorrect": [
+    { "text": "Les voy a contar una historia muy bonita que me pasó, pero primero quiero agradecer a los organizadores, al público y a mi familia.", "why": "Anuncia una historia y luego la retrasa con agradecimientos; la apertura narrativa entra directo a la escena." },
+    { "text": "Había una vez, hace mucho tiempo, en un lugar muy lejano, una persona que hizo muchas cosas importantes en su vida.", "why": "No hay escena concreta: ni momento, ni lugar, ni detalle. Es vaga y no permite imaginar nada." },
+    { "text": "Cuando fui de vacaciones a la playa comí muy rico. Bueno, hoy les vengo a hablar de finanzas personales.", "why": "La escena no tiene relación con el tema y no hay puente: el público siente que el relato fue un relleno." }
+  ],
+  "mistakes": [
+    "Alargar demasiado la escena antes de conectar con el tema.",
+    "Anunciar que se va a contar una historia en lugar de entrar en ella.",
+    "Usar historias ajenas o inventadas presentándolas como propias.",
+    "Olvidar hacer el puente entre la escena y el mensaje central.",
+    "Llenar el relato de detalles irrelevantes que diluyen la tensión."
+  ],
+  "differences": [
+    { "vs": "storytelling", "text": "El storytelling es el arte de construir y contar una historia completa con estructura y transformación; la apertura narrativa usa solo una escena breve para iniciar el discurso." },
+    { "vs": "anecdota-personal", "text": "La anécdota personal es un suceso vivido por ti que puede aparecer en cualquier parte del discurso; la apertura narrativa se define por su posición: es la forma de empezar, y la escena puede ser propia o de alguien de tu entorno." },
+    { "vs": "cierre-circular", "text": "La apertura narrativa abre con una escena; el cierre circular vuelve a esa misma escena al final. Juntas forman una estructura muy sólida." }
+  ],
+  "naturalness": [
+    "Cuéntala como se la contarías a una amistad, no como si leyeras un texto.",
+    "Usa el tiempo presente o pasado con verbos de acción para dar ritmo.",
+    "Ensaya la primera frase hasta que salga sin titubeos: es la que más pesa.",
+    "Mira al público y haz una pausa cuando termines la escena, antes del puente.",
+    "Elige escenas que de verdad viviste o presenciaste; la autenticidad se nota."
+  ],
+  "identify": [
+    {
+      "type": "single",
+      "prompt": "¿Cuál de estas frases es una apertura narrativa?",
+      "options": [
+        "Buenas tardes a todos, es un honor estar aquí.",
+        "La puntualidad es un valor fundamental en cualquier organización.",
+        "Eran las seis de la mañana y la alarma sonó por tercera vez; yo seguía mirando el techo, sin ganas de ir a la entrevista que cambiaría mi vida.",
+        "¿Cuántas veces has dejado algo para mañana?"
+      ],
+      "answers": [2],
+      "explanation": "Sitúa al público en un momento, un lugar y una acción concretos antes de revelar el tema.",
+      "optionNotes": [
+        "Es un saludo protocolario.",
+        "Es una afirmación general.",
+        "Correcta: escena concreta que abre el discurso.",
+        "Es una pregunta retórica."
+      ]
+    },
+    {
+      "type": "multi",
+      "prompt": "Selecciona las aperturas narrativas bien construidas.",
+      "options": [
+        "El día que abrí mi primera cuenta de ahorro, el cajero me miró y dijo: «Empezar es lo difícil».",
+        "Hoy les voy a contar una historia sobre el ahorro.",
+        "Hace tres veranos, en la terminal de autobuses, perdí mi maleta con todos mis documentos.",
+        "El ahorro es importante para el futuro de cualquier familia."
+      ],
+      "answers": [0, 2],
+      "explanation": "Ambas entran directamente en una escena concreta, con detalles que se pueden imaginar.",
+      "optionNotes": [
+        "Correcta: momento, lugar y una frase dicha.",
+        "Anuncia la historia, pero no la empieza.",
+        "Correcta: escena concreta en mitad de la acción.",
+        "Es una afirmación general sin relato."
+      ]
+    },
+    {
+      "type": "single",
+      "prompt": "Ya contaste la escena inicial de tu charla. ¿Qué debes hacer después?",
+      "options": [
+        "Pasar a otro tema sin mencionar la historia.",
+        "Hacer un puente que explique qué tiene que ver esa escena con tu mensaje.",
+        "Contar otras tres historias seguidas.",
+        "Preguntar al público si le gustó la historia."
+      ],
+      "answers": [1],
+      "explanation": "La apertura narrativa solo funciona si conectas la escena con tu idea central.",
+      "optionNotes": [
+        "La historia quedaría como relleno.",
+        "Correcta: el puente convierte la escena en introducción.",
+        "Satura al público y retrasa el mensaje.",
+        "Rompe el ritmo y no conecta con el tema."
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "type": "transform",
+      "instruction": "Transforma esta apertura en una apertura narrativa.",
+      "original": "Hoy hablaré sobre la importancia de pedir ayuda.",
+      "hints": ["Recuerda un momento concreto en que necesitaste ayuda y te costó pedirla.", "Empieza con el cuándo y el dónde, y termina la escena antes de explicar."],
+      "solutions": [
+        "Estaba sola en la oficina, a medianoche, con un informe que no entendía y un correo a mi jefe escrito y sin enviar. Lo borré tres veces.",
+        "Mi primer día en la universidad di cuatro vueltas al edificio buscando un salón. Pasaron frente a mí decenas de estudiantes, y no le pregunté a ninguno."
+      ]
+    },
+    {
+      "type": "transform",
+      "instruction": "Reescribe el inicio de esta presentación de ventas con una apertura narrativa.",
+      "original": "Nuestro software ayuda a los restaurantes a organizar sus pedidos.",
+      "hints": ["Imagina o recuerda una escena real del problema: una cocina en hora pico.", "Incluye un detalle sensorial y deja el producto para después."],
+      "solutions": [
+        "Sábado, dos de la tarde. La cocina está llena, las comandas se amontonan en un clavo y un mesero grita por tercera vez el mismo pedido.",
+        "La semana pasada visité una taquería en plena hora de la comida. El dueño tenía tres libretas abiertas y ninguna coincidía con la otra."
+      ]
+    },
+    {
+      "type": "construct",
+      "instruction": "Crea una apertura narrativa para una respuesta de certamen sobre por qué te interesa la educación.",
+      "original": null,
+      "hints": ["Elige una escena con una persona concreta: un maestro, un estudiante, un familiar.", "Termina con una frase que conecte con tu proyecto."],
+      "solutions": [
+        "Mi abuela aprendió a leer a los sesenta años, sentada a mi lado en la mesa del comedor. Ese día descubrí que nunca es tarde para abrir una puerta.",
+        "En una escuela rural que visité, los niños compartían un solo libro por salón y lo cuidaban como un tesoro. Desde entonces sé cuál es mi causa."
+      ]
+    }
+  ],
+  "oral": [
+    { "prompt": "Cuenta en 40 segundos cómo empezó tu día de hoy usando una apertura narrativa que lleve a una pequeña reflexión.", "context": "cotidiano", "prepSeconds": 15, "speakSeconds": 40, "minUses": 1 },
+    { "prompt": "Responde en 60 segundos a «Háblame de ti» comenzando con una escena concreta de tu vida y conectándola con tus fortalezas.", "context": "entrevista", "prepSeconds": 25, "speakSeconds": 60, "minUses": 1 },
+    { "prompt": "Inicia una charla de 120 segundos con una apertura narrativa, desarrolla tu mensaje y vuelve a la escena al final para cerrar.", "context": "conferencia", "prepSeconds": 45, "speakSeconds": 120, "minUses": 1 }
+  ],
+  "professional": {
+    "context": "negocios",
+    "prompt": "Vas a presentar los resultados del año a la dirección. Prepara los primeros 45 segundos con una apertura narrativa basada en un momento real del año que resuma el reto que enfrentó tu equipo."
+  },
+  "combinesWith": ["suspenso-narrativo", "lenguaje-sensorial", "cierre-circular", "anecdota-personal"],
+  "selfCheck": [
+    "Puedo explicar qué es una apertura narrativa y en qué se distingue del storytelling.",
+    "Empiezo directamente en la escena, sin anunciar que voy a contar una historia.",
+    "Incluyo detalles concretos que permiten imaginar la escena.",
+    "Siempre hago el puente entre la escena y mi mensaje.",
+    "Uso historias verdaderas y las cuento con naturalidad."
+  ]
+}

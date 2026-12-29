@@ -1,0 +1,163 @@
+{
+  "id": "llamado-accion",
+  "level": "principiante",
+  "pronunciation": null,
+  "alsoIn": ["impacto"],
+  "simple": "Es la invitación clara y concreta que haces al final para que tu público dé un paso específico después de escucharte.",
+  "technical": "Estrategia discursiva de cierre que traduce el mensaje en una acción precisa, realizable y voluntaria para la audiencia, indicando qué hacer, cuándo y, de preferencia, cómo empezar. Corresponde a la función exhortativa de la peroración clásica: mover a la acción después de haber informado y argumentado.",
+  "purpose": "Convierte la comprensión en movimiento: evita que tu mensaje se quede en «qué interesante» y le da al público un primer paso fácil para aplicar lo que escuchó.",
+  "when": "Úsalo al cierre de presentaciones, conferencias, reuniones, propuestas y publicaciones cuando quieras un resultado concreto. Evítalo si todavía no has dado razones suficientes, si la acción no beneficia al público o si para lograrla tendrías que presionar, asustar o apresurar a nadie.",
+  "how": [
+    "Define una sola acción: lo que quieres que tu público haga al salir, no lo que debería sentir.",
+    "Hazla pequeña y realizable: un primer paso que se pueda dar hoy o esta semana.",
+    "Usa un verbo de acción claro y, si es posible, un plazo o un momento concreto.",
+    "Conéctala con el beneficio para quien escucha, no solo para ti.",
+    "Deja la decisión en manos del público: invita, no obligues."
+  ],
+  "formula": "Te invito a [acción concreta] [momento], para que [beneficio].",
+  "formulaNote": "Es una forma sencilla de construirlo, no la única. También funciona «Esta semana, haz una sola cosa: …», «Antes de dormir, …» o una pregunta que abra la decisión: «¿Qué pequeño paso puedes dar mañana?».",
+  "ordinary": {
+    "before": "Espero que esta plática les haya servido y que piensen en lo importante que es cuidar su salud.",
+    "after": "Mañana, antes de revisar el celular, toma un vaso de agua y camina diez minutos. Solo eso. Dentro de una semana, nota cómo te sientes."
+  },
+  "examples": [
+    { "context": "conferencia", "text": "Hoy, antes de irte a dormir, escribe en una hoja la conversación que llevas meses evitando y el primer enunciado con el que la empezarías. Mañana decide si la tienes.", "note": "Acción pequeña, momento concreto y la decisión final queda en manos del público." },
+    { "context": "liderazgo", "text": "Les pido una sola cosa para esta semana: en cada reunión, antes de proponer una solución, pregunten «¿qué estoy dejando de ver?». El viernes compartimos qué descubrimos.", "note": "Un hábito claro, un plazo y un momento para revisar resultados juntos." },
+    { "context": "ventas", "text": "Le propongo algo sencillo: probemos el servicio en una sola sucursal durante un mes. Si no ve resultados, no hay compromiso de continuar.", "note": "Baja el riesgo y la presión: la acción es pequeña y reversible." },
+    { "context": "certamen", "text": "Si esta noche te quedas con algo, que sea esto: busca a una persona que esté empezando y regálale una hora de tu tiempo este mes. Así empezó todo para mí.", "note": "Acción concreta, realizable y conectada con el mensaje de servicio." },
+    { "context": "redes", "text": "Guarda esta publicación y elige uno de los tres ejercicios para practicarlo hoy. Cuéntame en los comentarios cuál escogiste.", "note": "Instrucción breve, adecuada al canal, con un paso inmediato." },
+    { "context": "presentacion", "text": "Para avanzar necesitamos su aprobación del piloto antes del día quince. Si la tenemos, el lunes siguiente arrancamos con el primer grupo.", "note": "En un entorno profesional, pide la decisión exacta y explica qué sigue." },
+    { "context": "cotidiano", "text": "Este domingo, en lugar de ver una película, llamemos a la abuela todos juntos. Media hora. Yo marco.", "note": "Propuesta familiar concreta: qué, cuándo, cuánto tiempo y quién da el primer paso." }
+  ],
+  "incorrect": [
+    { "text": "Ojalá que todos reflexionen y se conviertan en mejores personas.", "why": "Es un deseo, no una acción. No dice qué hacer, cuándo ni cómo empezar." },
+    { "text": "Si no te inscribes en los próximos cinco minutos, te vas a arrepentir toda la vida.", "why": "Usa miedo y urgencia artificial. Un llamado a la acción ético invita y respeta la libertad de decidir; esta frase presiona y daña tu credibilidad." },
+    { "text": "Cambien sus hábitos, lean más, hagan ejercicio, ahorren, aprendan otro idioma y llamen a su familia.", "why": "Pide demasiadas cosas a la vez. El público no sabe por dónde empezar y probablemente no hará ninguna." }
+  ],
+  "mistakes": [
+    "Terminar con «gracias, eso es todo» sin decir qué esperas que pase después.",
+    "Pedir una acción enorme o abstracta («cambia tu vida») en lugar de un primer paso.",
+    "Recurrir a la presión, la culpa o la urgencia falsa para que la gente actúe.",
+    "Pedir algo que solo te beneficia a ti sin mostrar el beneficio para el público.",
+    "Dar varias acciones distintas que compiten entre sí."
+  ],
+  "differences": [
+    { "vs": "escenarios-futuros", "text": "La proyección de escenarios futuros muestra a dónde podemos llegar; el llamado a la acción dice cuál es el siguiente paso para llegar. Suelen ir juntos: primero la imagen del futuro, después la acción." },
+    { "vs": "cierre-circular", "text": "El cierre circular es una técnica estructural que regresa a la imagen de la apertura; el llamado a la acción es una petición concreta. Puedes cerrar el círculo y, en la misma frase final, invitar a actuar." },
+    { "vs": "exclamacion-retorica", "text": "La exclamación expresa una emoción intensa («¡qué gran oportunidad!»), pero no indica qué hacer. El llamado a la acción puede ser tranquilo y, aun así, muy claro." }
+  ],
+  "naturalness": [
+    "Dilo con voz tranquila y segura, como quien propone algo útil, no como quien vende a gritos.",
+    "Usa el «nosotros» cuando tú también vas a dar el paso.",
+    "Haz una pausa antes de la acción para que se escuche como el momento central.",
+    "Si te sale una lista, quédate solo con la acción más fácil de empezar."
+  ],
+  "identify": [
+    {
+      "type": "single",
+      "prompt": "¿Cuál de estos cierres contiene un llamado a la acción bien construido?",
+      "options": [
+        "Espero que este tema les haya resultado interesante.",
+        "Esta semana elige una tarea que llevas posponiendo y dedícale veinte minutos el martes por la mañana.",
+        "La disciplina es el puente entre las metas y los logros.",
+        "¡Qué maravilloso es aprender algo nuevo cada día!"
+      ],
+      "answers": [1],
+      "explanation": "Indica una acción concreta (dedicar veinte minutos a una tarea), un plazo (esta semana) y un momento (martes por la mañana).",
+      "optionNotes": [
+        "Es un cierre de cortesía sin ninguna acción.",
+        "Correcta: acción pequeña, específica y con momento definido.",
+        "Es una metáfora o frase de cierre, no pide nada.",
+        "Es una exclamación retórica: expresa emoción, pero no indica qué hacer."
+      ]
+    },
+    {
+      "type": "multi",
+      "prompt": "Selecciona los llamados a la acción que son concretos y éticos.",
+      "options": [
+        "Si quieres probarlo, descarga la guía gratuita y aplica el primer ejercicio hoy.",
+        "Compra ahora o quédate atrás mientras todos los demás avanzan.",
+        "Antes del viernes, envíame una idea para mejorar el proceso, aunque sea pequeña.",
+        "Sean mejores cada día."
+      ],
+      "answers": [0, 2],
+      "explanation": "Las opciones correctas proponen un paso claro y realizable, y dejan la decisión al público.",
+      "optionNotes": [
+        "Correcta: acción concreta, inmediata y opcional.",
+        "Presiona con miedo a quedarse atrás; no es un llamado ético.",
+        "Correcta: acción precisa con plazo y baja exigencia.",
+        "Es un deseo general, sin acción concreta."
+      ]
+    },
+    {
+      "type": "single",
+      "prompt": "Al cerrar una reunión con tu equipo, ¿qué frase funciona como llamado a la acción?",
+      "options": [
+        "Fue una reunión muy productiva, gracias a todos.",
+        "Somos un gran equipo y lo sabemos.",
+        "Cada responsable envía su avance por correo antes del jueves a mediodía; el viernes lo revisamos en quince minutos.",
+        "¿No es increíble todo lo que hemos logrado?"
+      ],
+      "answers": [2],
+      "explanation": "Dice quién hace qué, para cuándo y cuál es el siguiente momento de revisión.",
+      "optionNotes": [
+        "Es un agradecimiento, no una acción.",
+        "Es una afirmación de identidad, sin petición.",
+        "Correcta: acción, responsable, plazo y seguimiento.",
+        "Es una pregunta retórica."
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "type": "transform",
+      "instruction": "Transforma este cierre vago en un llamado a la acción concreto y realizable.",
+      "original": "Es importante que todos cuidemos el medio ambiente.",
+      "hints": ["Piensa en una sola acción que cualquiera pueda hacer hoy o esta semana.", "Agrega un momento concreto y, si puedes, una forma sencilla de empezar."],
+      "solutions": [
+        "Esta semana, lleva tu propia botella al trabajo y cuenta cuántos vasos desechables dejaste de usar el viernes.",
+        "Hoy al llegar a casa, revisa tu refrigerador y planea una comida con lo que está por caducar.",
+        "Mañana desconecta los aparatos que no usas antes de salir de casa. Empieza por uno."
+      ]
+    },
+    {
+      "type": "transform",
+      "instruction": "Reescribe este llamado a la acción quitando la presión manipuladora y manteniendo la claridad.",
+      "original": "¡Inscríbete ya! Si no lo haces hoy, perderás tu última oportunidad de triunfar.",
+      "hints": ["Elimina el miedo y la urgencia falsa; conserva la acción.", "Explica el beneficio y deja la decisión en manos de quien escucha."],
+      "solutions": [
+        "Si sientes que este taller te puede servir, revisa el programa y, si encaja contigo, inscríbete esta semana.",
+        "Te dejo el enlace al programa completo. Léelo con calma y, si es para ti, aparta tu lugar.",
+        "Si quieres practicar esto con acompañamiento, la próxima clase de prueba es el sábado; ven y decide después."
+      ]
+    },
+    {
+      "type": "construct",
+      "instruction": "Crea un llamado a la acción para cerrar una plática sobre hablar en público frente a estudiantes universitarios.",
+      "original": null,
+      "hints": ["Elige un primer paso muy pequeño: levantar la mano, grabarse, hacer una pregunta.", "Dales un momento concreto: la próxima clase, esta semana, hoy en la noche."],
+      "solutions": [
+        "En tu próxima clase, haz una pregunta en voz alta. Solo una. Ese es tu primer discurso.",
+        "Esta noche grábate un minuto explicando tu carrera a alguien que no la conoce y escúchate mañana.",
+        "Antes del viernes, ofrécete para presentar una parte de un trabajo en equipo."
+      ]
+    }
+  ],
+  "oral": [
+    { "prompt": "Habla 30 segundos sobre un hábito que te ha ayudado y termina con un llamado a la acción concreto para quien te escucha.", "context": "cotidiano", "prepSeconds": 15, "speakSeconds": 30, "minUses": 1 },
+    { "prompt": "Cierra en 60 segundos una reunión de proyecto: resume la decisión y termina con un llamado a la acción que diga quién hace qué y para cuándo.", "context": "liderazgo", "prepSeconds": 20, "speakSeconds": 60, "minUses": 1 },
+    { "prompt": "Presenta en 90 segundos una causa social que te importe. Da razones, muestra el beneficio y cierra con dos llamados a la acción: uno inmediato (hoy) y uno a mediano plazo (este mes), sin presionar.", "context": "conferencia", "prepSeconds": 30, "speakSeconds": 90, "minUses": 2 }
+  ],
+  "professional": {
+    "context": "negocios",
+    "prompt": "Terminas de presentar una propuesta ante un comité directivo. Construye un cierre de 45 segundos con un llamado a la acción que pida una decisión concreta, con fecha, y explique qué ocurre después."
+  },
+  "combinesWith": ["escenarios-futuros", "realidad-posibilidad", "tricolon", "cierre-circular"],
+  "selfCheck": [
+    "Puedo explicar con mis palabras qué es un llamado a la acción.",
+    "Cierro mis intervenciones con una acción concreta, pequeña y con un momento definido.",
+    "Distingo un llamado a la acción ético de uno que presiona o asusta.",
+    "Conecto la acción con el beneficio para mi público.",
+    "Digo mi llamado a la acción con calma y seguridad, sin sonar a anuncio."
+  ]
+}

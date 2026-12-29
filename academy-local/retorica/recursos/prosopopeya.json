@@ -1,0 +1,223 @@
+{
+  "id": "prosopopeya",
+  "level": "intermedio",
+  "pronunciation": "pro-so-po-PE-ya",
+  "alsoIn": ["claridad"],
+  "simple": "Es dar cualidades humanas (sentir, hablar, decidir) a objetos, animales, lugares o ideas, para que tu mensaje sea más vivo y cercano.",
+  "technical": "Figura de pensamiento que atribuye a seres inanimados, animales o conceptos abstractos cualidades, acciones o sentimientos propios de las personas. En la retórica clásica, la prosopopeya designa además el recurso de hacer hablar a un ser ausente, muerto, imaginario o inanimado; en el uso actual, «personificación» y «prosopopeya» suelen emplearse como sinónimos.",
+  "purpose": "Vuelve concretas y emotivas las ideas abstractas, genera imágenes memorables y permite presentar un tema desde un punto de vista inesperado.",
+  "when": "Funciona para explicar conceptos abstractos, abrir un discurso con originalidad o dar voz a una causa (el planeta, una ciudad, un producto). Evítala en contextos muy técnicos o cuando puede sonar infantil para la audiencia.",
+  "how": [
+    "Elige el objeto, lugar o idea que quieres hacer más cercano.",
+    "Pregúntate: si fuera una persona, ¿qué sentiría, qué diría, qué haría?",
+    "Atribúyele una acción o emoción humana coherente con tu mensaje.",
+    "Si quieres más impacto, dale voz en primera persona por unos segundos.",
+    "Regresa a tu voz y conecta la imagen con tu idea central."
+  ],
+  "formula": "[Objeto o idea] + [verbo o emoción humana].",
+  "formulaNote": "Es la forma más simple (por ejemplo, «el reloj nos apura»). La forma más amplia consiste en hacer hablar al objeto o a la idea en primera persona: «Si este río pudiera hablar, nos diría…».",
+  "ordinary": {
+    "before": "Los datos muestran que debemos cambiar la estrategia.",
+    "after": "Los datos nos están gritando que cambiemos la estrategia, y llevamos tres meses fingiendo que no los escuchamos."
+  },
+  "examples": [
+    {
+      "context": "conferencia",
+      "text": "Si el océano pudiera escribirnos una carta, no nos pediría que lo admiráramos en fotos; nos pediría que dejáramos de llenarlo de lo que ya no usamos.",
+      "note": "Da voz a un ser inanimado para presentar una causa (prosopopeya en sentido clásico)."
+    },
+    {
+      "context": "liderazgo",
+      "text": "Las oportunidades no tocan la puerta dos veces; a veces pasan caminando y solo voltean a ver quién está listo.",
+      "note": "Las oportunidades caminan y miran: acciones humanas."
+    },
+    {
+      "context": "ventas",
+      "text": "Este colchón no solo te sostiene: te abraza, te espera cada noche y te despide descansado cada mañana.",
+      "note": "El producto adquiere cualidades afectivas humanas."
+    },
+    {
+      "context": "certamen",
+      "text": "Mi ciudad me enseñó a caminar entre volcanes y a saludar a desconocidos; ella me formó tanto como mi familia.",
+      "note": "La ciudad enseña y forma, como lo haría una persona."
+    },
+    {
+      "context": "cotidiano",
+      "text": "El refrigerador me miraba vacío y triste cuando abrí la puerta un domingo por la noche.",
+      "note": "Humor cotidiano mediante una emoción atribuida a un objeto."
+    },
+    {
+      "context": "presentacion",
+      "text": "Este proyecto ha sobrevivido a tres cambios de dirección y dos presupuestos recortados; hoy nos pide una sola cosa: que lo terminemos.",
+      "note": "El proyecto sobrevive y pide, lo que lo vuelve casi un miembro del equipo."
+    }
+  ],
+  "incorrect": [
+    {
+      "text": "El perro ladró toda la noche.",
+      "why": "Ladrar es una acción propia del perro, no humana. No hay atribución de cualidades humanas."
+    },
+    {
+      "text": "Tu sonrisa es como un amanecer.",
+      "why": "Es un símil: compara la sonrisa con el amanecer. No atribuye cualidades humanas a algo que no las tiene."
+    }
+  ],
+  "mistakes": [
+    "Usarla en exceso hasta que el discurso parece un cuento infantil.",
+    "Atribuir emociones incoherentes con el mensaje (un «reloj alegre» para hablar de urgencia).",
+    "Confundirla con la metáfora o el símil.",
+    "Dar voz a algo durante tanto tiempo que el público pierde el hilo de tu argumento."
+  ],
+  "differences": [
+    {
+      "vs": "metafora",
+      "text": "La metáfora identifica una cosa con otra por semejanza («el tiempo es oro»); la personificación atribuye rasgos humanos a lo no humano («el tiempo no perdona»). Algunos autores consideran la personificación un tipo de metáfora, pero su rasgo distintivo es lo humano."
+    },
+    {
+      "vs": "apostrofe",
+      "text": "En el apóstrofe el orador se dirige a alguien o algo ausente («¡Oh, ciudad querida!»); en la prosopopeya es el objeto o la idea quien siente, actúa o habla. Pueden combinarse."
+    },
+    {
+      "vs": "simil",
+      "text": "El símil compara de forma explícita con «como» o «igual que»; la personificación no compara: atribuye directamente la cualidad humana."
+    }
+  ],
+  "naturalness": [
+    "Usa verbos humanos sencillos (esperar, pedir, recordar, cansarse) más que frases rebuscadas.",
+    "Resérvala para un momento clave o para la apertura.",
+    "Cuando des voz a algo, cambia ligeramente tu tono para marcar que es «otra voz».",
+    "Pruébala en voz alta: si suena cursi, simplifícala."
+  ],
+  "identify": [
+    {
+      "type": "single",
+      "prompt": "¿Cuál de estas frases contiene una personificación?",
+      "options": [
+        "El viento susurraba secretos entre los árboles.",
+        "El viento era fuerte esa tarde.",
+        "Corrió como el viento.",
+        "¡Qué viento tan fuerte!"
+      ],
+      "answers": [0],
+      "explanation": "Susurrar secretos es una acción humana atribuida al viento.",
+      "optionNotes": [
+        "Correcta: el viento realiza una acción humana.",
+        "Descripción literal.",
+        "Es un símil.",
+        "Es una exclamación."
+      ]
+    },
+    {
+      "type": "multi",
+      "prompt": "Selecciona todas las frases que contienen prosopopeya o personificación.",
+      "options": [
+        "La ciudad nunca duerme.",
+        "Las calculadoras hacen operaciones rápidamente.",
+        "La experiencia me susurró que esperara.",
+        "Este libro tiene doscientas páginas."
+      ],
+      "answers": [0, 2],
+      "explanation": "Dormir y susurrar son acciones humanas atribuidas a la ciudad y a la experiencia.",
+      "optionNotes": [
+        "Correcta: la ciudad «duerme».",
+        "Hacer operaciones es la función propia de una calculadora.",
+        "Correcta: una idea abstracta habla.",
+        "Dato literal."
+      ]
+    },
+    {
+      "type": "single",
+      "prompt": "En una conferencia sobre el agua, ¿qué frase usa la prosopopeya en su sentido clásico de dar voz a un ser inanimado?",
+      "options": [
+        "El agua es vida.",
+        "Cuidemos el agua.",
+        "Si el último río del valle pudiera hablar, nos diría: «Todavía estoy aquí, pero no por mucho tiempo».",
+        "El agua es como un tesoro."
+      ],
+      "answers": [2],
+      "explanation": "El río habla en primera persona: se le da voz a un ser inanimado.",
+      "optionNotes": [
+        "Es una metáfora.",
+        "Es un llamado a la acción.",
+        "Correcta: el río habla.",
+        "Es un símil."
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "type": "transform",
+      "instruction": "Transforma la frase usando una personificación.",
+      "original": "Se acerca la fecha de entrega.",
+      "hints": [
+        "Piensa en qué haría la fecha si fuera una persona.",
+        "Usa un verbo humano: acechar, tocar la puerta, mirar, esperar."
+      ],
+      "solutions": [
+        "La fecha de entrega ya está tocando la puerta, y no piensa irse.",
+        "El calendario nos mira desde la pared, recordándonos que el viernes no perdona."
+      ]
+    },
+    {
+      "type": "transform",
+      "instruction": "Convierte esta idea en una prosopopeya donde el objeto hable en primera persona.",
+      "original": "Las escuelas abandonadas necesitan atención.",
+      "hints": [
+        "Imagina qué diría la escuela si pudiera hablar.",
+        "Haz que mencione algo que extraña o que pide."
+      ],
+      "solutions": [
+        "Si esta escuela pudiera hablar, nos diría: «Extraño el ruido del recreo; denme otra oportunidad y les devolveré generaciones».",
+        "Esta escuela nos está diciendo: «Aquí aprendieron sus padres; no dejen que sus hijos me conozcan solo en fotos»."
+      ]
+    },
+    {
+      "type": "construct",
+      "instruction": "Crea una personificación original de una idea abstracta (la paciencia, el miedo o la esperanza) para una presentación motivacional.",
+      "original": null,
+      "hints": [
+        "Elige una acción humana coherente con la idea.",
+        "Conecta la imagen con un consejo para el público."
+      ],
+      "solutions": [
+        "El miedo toca la puerta para avisarte, no para mudarse contigo: escúchalo, agradécele y luego decide tú.",
+        "La esperanza es terca: aunque la corras por la puerta, regresa por la ventana."
+      ]
+    }
+  ],
+  "oral": [
+    {
+      "prompt": "Durante 30 segundos, describe tu lugar favorito de casa como si fuera una persona que te conoce bien.",
+      "context": "cotidiano",
+      "prepSeconds": 10,
+      "speakSeconds": 30,
+      "minUses": 2
+    },
+    {
+      "prompt": "Presenta en 60 segundos un producto dándole voz: que el producto se presente a sí mismo ante el cliente.",
+      "context": "ventas",
+      "prepSeconds": 20,
+      "speakSeconds": 60,
+      "minUses": 1
+    },
+    {
+      "prompt": "En 90 segundos, defiende una causa social dando voz a algo inanimado relacionado con ella y regresa a tu propia voz para cerrar con un llamado.",
+      "context": "conferencia",
+      "prepSeconds": 30,
+      "speakSeconds": 90,
+      "minUses": 2
+    }
+  ],
+  "professional": {
+    "context": "certamen",
+    "prompt": "El jurado te pide que hables de tu estado o ciudad en 45 segundos. Usa una prosopopeya para que el lugar «hable» de lo que tiene para ofrecer."
+  },
+  "combinesWith": ["apostrofe", "metafora", "storytelling", "llamado-accion"],
+  "selfCheck": [
+    "Puedo explicar qué es la prosopopeya y su relación con la personificación.",
+    "Distingo la personificación de la metáfora, el símil y el apóstrofe.",
+    "Creo personificaciones coherentes con mi mensaje.",
+    "Puedo dar voz a un objeto o idea y regresar a mi propia voz con claridad.",
+    "Uso este recurso sin que mi discurso suene infantil."
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "id": "enumeracion",
+  "level": "principiante",
+  "pronunciation": null,
+  "alsoIn": ["impacto"],
+  "simple": "Es mencionar uno tras otro varios elementos de una misma idea —cualidades, acciones, razones o partes— para que el público vea el panorama completo.",
+  "technical": "Figura de construcción (por acumulación) que consiste en la sucesión de palabras o grupos sintácticos de la misma función, coordinados o yuxtapuestos, que describen o desarrollan un concepto. Puede ser caótica o ordenada; cuando sus elementos progresan en intensidad se convierte en gradación, y cuando son tres miembros equilibrados, en tricolon.",
+  "purpose": "Ordena tus ideas, transmite abundancia o variedad, da ritmo al discurso y ayuda al público a seguir una estructura («primero, segundo, tercero»).",
+  "when": "Úsala para presentar razones, resumir beneficios, describir con riqueza o anunciar la estructura de tu intervención. Evítala si los elementos no son del mismo tipo o si la lista es tan larga que el público deja de escuchar.",
+  "how": [
+    "Define la idea central que vas a desarrollar.",
+    "Elige elementos de la misma categoría y función gramatical (todos sustantivos, todos verbos, todas razones).",
+    "Ordénalos con intención: de lo más simple a lo más importante, cronológicamente o por relevancia.",
+    "Decide el ritmo: con comas y «y» al final, sin conjunciones (asíndeton) o repitiendo «y» (polisíndeton).",
+    "Cierra la lista con el elemento más fuerte o con una frase que la resuma."
+  ],
+  "formula": "Idea + elemento 1, elemento 2, elemento 3 (… y elemento final).",
+  "formulaNote": "Es una forma básica. También puedes anunciar la cantidad («Tengo tres razones: …»), enumerar con ordinales (primero, después, por último) o terminar con un resumen («todo eso es servicio»).",
+  "ordinary": {
+    "before": "Hablar en público tiene muchos beneficios.",
+    "after": "Hablar en público te da seguridad, claridad para pensar, facilidad para defender tus ideas y la capacidad de que otros te recuerden."
+  },
+  "examples": [
+    { "context": "certamen", "text": "Mi país es su gente: las manos que cocinan, las voces que cantan, los jóvenes que estudian de noche y las abuelas que guardan nuestras tradiciones.", "note": "Enumeración descriptiva con elementos paralelos y un cierre emotivo." },
+    { "context": "presentacion", "text": "Hoy vamos a ver tres puntos: dónde estamos, a dónde queremos llegar y qué necesitamos para lograrlo.", "note": "Enumeración que anuncia la estructura y orienta al público." },
+    { "context": "ventas", "text": "Con este plan tienes envío gratuito, soporte todos los días, devoluciones sin preguntas y acceso anticipado a las novedades.", "note": "Acumula beneficios concretos de la misma categoría." },
+    { "context": "liderazgo", "text": "Este proyecto salió adelante gracias a quien diseñó, a quien programó, a quien probó, a quien vendió y a quien atendió cada llamada.", "note": "Reconoce a todo el equipo sin olvidar a nadie." },
+    { "context": "entrevista", "text": "En mi último puesto coordiné proveedores, negocié precios, capacité a personal nuevo y redacté los manuales de procesos.", "note": "Verbos de acción en paralelo que muestran experiencia de forma ordenada." },
+    { "context": "cotidiano", "text": "En la mochila del campamento iban linternas, galletas, cuerdas, mapas, una guitarra y demasiadas ganas de no dormir.", "note": "Enumeración con un último elemento inesperado que agrega humor." },
+    { "context": "conferencia", "text": "Para aprender cualquier cosa necesitas curiosidad para empezar, paciencia para seguir y humildad para corregir.", "note": "Enumeración de tres miembros equilibrados: también es un tricolon." }
+  ],
+  "incorrect": [
+    { "text": "Nuestra empresa ofrece calidad, el martes pasado y muy rápido.", "why": "Los elementos no son de la misma categoría ni función: un sustantivo, una fecha y un adverbio no forman una enumeración coherente." },
+    { "text": "Necesitamos mejorar la atención, la atención al cliente, la atención de quejas y la atención en general.", "why": "Repite casi el mismo elemento; no amplía la idea, la vuelve redundante." },
+    { "text": "Te ofrezco puntualidad, responsabilidad, honestidad, lealtad, compromiso, entusiasmo, creatividad, disciplina, empatía, liderazgo, constancia y organización.", "why": "Una lista tan larga de abstracciones agota al público y ninguna cualidad se recuerda." }
+  ],
+  "mistakes": [
+    "Mezclar elementos de distinta categoría o función gramatical.",
+    "Hacer listas tan largas que el público se pierde.",
+    "Poner el elemento más importante en medio, donde menos se recuerda.",
+    "Romper el paralelismo: unos elementos cortos y otros larguísimos.",
+    "Enumerar cualidades abstractas sin ningún dato o ejemplo que las respalde."
+  ],
+  "differences": [
+    { "vs": "tricolon", "text": "El tricolon es una enumeración de exactamente tres miembros, generalmente equilibrados en extensión y ritmo. Toda enumeración de tres elementos paralelos puede ser tricolon, pero la enumeración puede tener dos, cinco o más elementos." },
+    { "vs": "gradacion", "text": "En la gradación los elementos siguen un orden de intensidad creciente o decreciente («lo pensé, lo dije, lo hice»). En la enumeración simple no es necesario ese escalonamiento." },
+    { "vs": "polisindeton", "text": "El polisíndeton es una forma de enlazar los elementos de una enumeración repitiendo la conjunción («y… y… y»). La enumeración es la lista; el polisíndeton y el asíndeton son maneras de unirla." },
+    { "vs": "asindeton", "text": "El asíndeton suprime las conjunciones entre los elementos («llegué, vi, decidí»), lo que acelera el ritmo. Es una manera de construir la enumeración, no un recurso distinto en su contenido." }
+  ],
+  "naturalness": [
+    "Prefiere listas de tres a cinco elementos para que el público las retenga.",
+    "Marca el ritmo con pequeñas pausas entre cada elemento.",
+    "Cierra la enumeración con el elemento más fuerte o con uno que sorprenda.",
+    "Anuncia cuántos puntos vas a tratar; da seguridad a quien te escucha.",
+    "Practica enumerando en voz alta lo que hiciste hoy, cuidando que los verbos sean paralelos."
+  ],
+  "identify": [
+    {
+      "type": "single",
+      "prompt": "¿Cuál de estas frases contiene una enumeración?",
+      "options": [
+        "El tiempo es oro.",
+        "Un buen equipo necesita comunicación, confianza, metas claras y reconocimiento.",
+        "No es lo que dices, es cómo lo dices.",
+        "¿Para qué esperar a mañana?"
+      ],
+      "answers": [1],
+      "explanation": "Sucede una serie de elementos de la misma categoría (requisitos de un buen equipo).",
+      "optionNotes": [
+        "Es una metáfora.",
+        "Correcta: cuatro elementos de la misma clase, coordinados.",
+        "Es una antítesis.",
+        "Es una pregunta retórica."
+      ]
+    },
+    {
+      "type": "multi",
+      "prompt": "Selecciona las enumeraciones bien construidas (elementos de la misma categoría y función).",
+      "options": [
+        "Planeamos, ejecutamos, medimos y corregimos.",
+        "Necesito una laptop, rápidamente y el jueves.",
+        "Mi ciudad tiene mercados llenos de color, calles empedradas y gente que te saluda sin conocerte.",
+        "Me gusta leer, el café y temprano."
+      ],
+      "answers": [0, 2],
+      "explanation": "En las correctas todos los elementos comparten función: verbos de acción en la primera y rasgos descriptivos en la tercera.",
+      "optionNotes": [
+        "Correcta: cuatro verbos paralelos (además, en asíndeton).",
+        "Mezcla un sustantivo, un adverbio y una fecha.",
+        "Correcta: tres rasgos de la ciudad con estructura parecida.",
+        "Mezcla un verbo, un sustantivo y un adverbio."
+      ]
+    },
+    {
+      "type": "single",
+      "prompt": "¿Qué frase es, además de enumeración, una gradación?",
+      "options": [
+        "Compramos pan, leche, huevos y fruta.",
+        "Primero me escuchó, luego me entendió y al final me defendió.",
+        "Trajeron sillas, mesas y manteles.",
+        "Hablamos de ventas, de marketing y de finanzas."
+      ],
+      "answers": [1],
+      "explanation": "Los elementos avanzan en intensidad: escuchar, entender, defender. Esa progresión convierte la enumeración en gradación.",
+      "optionNotes": [
+        "Enumeración simple, sin progresión.",
+        "Correcta: hay un orden creciente de compromiso.",
+        "Enumeración simple de objetos.",
+        "Enumeración de temas sin progresión."
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "type": "transform",
+      "instruction": "Transforma la frase en una enumeración de tres a cinco elementos paralelos.",
+      "original": "Leer tiene muchos beneficios.",
+      "hints": ["Haz una lista de beneficios concretos: vocabulario, imaginación, concentración, empatía.", "Mantén la misma estructura en cada elemento y deja el más fuerte al final."],
+      "solutions": [
+        "Leer amplía tu vocabulario, entrena tu concentración, despierta tu imaginación y te enseña a ponerte en el lugar de otros.",
+        "Un libro te da palabras nuevas, ideas ajenas, mundos posibles y, sobre todo, otra forma de mirar el tuyo."
+      ]
+    },
+    {
+      "type": "transform",
+      "instruction": "Reescribe esta lista para que sus elementos sean paralelos y el más importante quede al final.",
+      "original": "Para este puesto soy responsable, tengo experiencia en ventas, también me gusta aprender y puntual.",
+      "hints": ["Elige una sola forma gramatical: todos adjetivos o todas frases con verbo.", "¿Cuál de esas cualidades es la más valiosa para el puesto? Ponla al final."],
+      "solutions": [
+        "Para este puesto traigo puntualidad, responsabilidad, ganas de aprender y experiencia comprobada en ventas.",
+        "Soy puntual, soy responsable, aprendo rápido y sé vender."
+      ]
+    },
+    {
+      "type": "construct",
+      "instruction": "Crea una enumeración que anuncie la estructura de una presentación sobre cómo cuidar el medio ambiente desde casa.",
+      "original": null,
+      "hints": ["Anuncia la cantidad de puntos y nómbralos con estructura paralela.", "Ordénalos de lo más fácil a lo más retador."],
+      "solutions": [
+        "Hoy te propongo cuatro cambios: apagar lo que no usas, separar lo que tiras, reparar lo que se descompone y comprar solo lo que necesitas.",
+        "Vamos a hablar de tres lugares de tu casa: la cocina, donde nace la basura; el baño, donde se va el agua; y tu cartera, donde empieza todo consumo."
+      ]
+    }
+  ],
+  "oral": [
+    { "prompt": "En 30 segundos, describe tu lugar favorito usando una enumeración de al menos cuatro detalles sensoriales.", "context": "cotidiano", "prepSeconds": 10, "speakSeconds": 30, "minUses": 1 },
+    { "prompt": "Presenta en 60 segundos un producto o servicio enumerando sus beneficios en orden de importancia, de menor a mayor.", "context": "ventas", "prepSeconds": 20, "speakSeconds": 60, "minUses": 1 },
+    { "prompt": "Durante 90 segundos, responde «¿por qué deberíamos elegirte?» usando tres enumeraciones distintas: una de logros, una de cualidades y una que anuncie lo que harías en tus primeros meses.", "context": "entrevista", "prepSeconds": 30, "speakSeconds": 90, "minUses": 3 }
+  ],
+  "professional": {
+    "context": "liderazgo",
+    "prompt": "Debes abrir la reunión anual de tu equipo. Prepara una intervención de 60 segundos que anuncie con una enumeración los temas del día y cierre con otra que reconozca los logros del año."
+  },
+  "combinesWith": ["tricolon", "gradacion", "asindeton", "polisindeton"],
+  "selfCheck": [
+    "Puedo explicar qué es una enumeración y qué la distingue de la gradación y del tricolon.",
+    "Construyo listas con elementos de la misma categoría y función.",
+    "Ordeno los elementos con intención y dejo el más fuerte al final.",
+    "Mantengo listas breves que el público puede recordar.",
+    "Uso enumeraciones para estructurar mis intervenciones al improvisar."
+  ]
+}

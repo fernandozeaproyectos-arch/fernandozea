@@ -1,0 +1,238 @@
+{
+  "id": "argumento-deductivo",
+  "level": "avanzado",
+  "pronunciation": null,
+  "alsoIn": ["claridad"],
+  "simple": "Es partir de una regla o principio que tu público acepta y aplicarlo a un caso concreto para llegar a una conclusión que se sigue de manera obligada.",
+  "technical": "Forma de razonamiento en la que la conclusión se sigue necesariamente de las premisas: si la forma es válida y las premisas son verdaderas, la conclusión no puede ser falsa. La validez depende solo de la estructura (por ejemplo, el silogismo, el modus ponens o el modus tollens); la verdad depende del contenido de las premisas. Un argumento válido con premisas verdaderas se llama sólido; uno válido con alguna premisa falsa puede llevar a una conclusión falsa.",
+  "purpose": "Da a tu argumentación orden y fuerza lógica: si el público acepta tu principio y reconoce el caso, la conclusión resulta difícil de rechazar. Es especialmente útil para aplicar reglas, valores compartidos o compromisos ya acordados.",
+  "when": "Úsalo cuando existe un principio, norma o acuerdo que tu público ya acepta y quieres mostrar qué implica en un caso concreto. Evítalo si tu premisa general es discutible o exagerada («todos», «nunca», «siempre»): una forma impecable no rescata una premisa falsa.",
+  "how": [
+    "Formula la premisa general: la regla, el principio o el acuerdo que tu público acepta.",
+    "Verifica que esa premisa sea verdadera y no una generalización exagerada.",
+    "Presenta la premisa particular: muestra que el caso concreto cumple la condición de la regla.",
+    "Extrae la conclusión que se sigue de ambas, sin añadir nada que no esté en las premisas.",
+    "Revisa la forma: asegúrate de no estar afirmando el consecuente ni negando el antecedente."
+  ],
+  "formula": "Si [condición], entonces [consecuencia]. [Este caso] cumple [la condición]. Por lo tanto, [consecuencia en este caso].",
+  "formulaNote": "Es una forma de construirlo (modus ponens), no la única. También puedes usar el silogismo («Todos los A son B; C es A; por lo tanto, C es B») o el modus tollens («Si A, entonces B; no B; por lo tanto, no A»). Al hablar, a veces se omite una premisa evidente: eso es un entimema.",
+  "ordinary": {
+    "before": "Creo que deberías poder participar en el torneo.",
+    "after": "El reglamento dice que puede inscribirse cualquier estudiante que tenga sus materias aprobadas y la credencial vigente. Tú tienes las dos cosas. Por lo tanto, tienes derecho a participar."
+  },
+  "examples": [
+    {
+      "context": "negocios",
+      "text": "En nuestro contrato acordamos que cualquier cambio de alcance se cotiza por separado. Agregar una aplicación móvil es un cambio de alcance. Por lo tanto, necesitamos cotizarlo aparte antes de comenzar.",
+      "note": "Premisa general aceptada por ambas partes (el contrato), caso particular y conclusión obligada."
+    },
+    {
+      "context": "liderazgo",
+      "text": "Acordamos como equipo que ninguna pieza sale de la planta sin pasar por control de calidad. Este lote no ha pasado por control de calidad. Entonces, este lote no sale hoy, aunque el cliente esté esperando.",
+      "note": "Aplica un acuerdo compartido a un caso concreto; la forma da firmeza a una decisión difícil."
+    },
+    {
+      "context": "cotidiano",
+      "text": "Quedamos en que quien cocina no lava los platos. Hoy cociné yo. Así que hoy los platos te tocan a ti.",
+      "note": "Un silogismo cotidiano, claro y sin rodeos, basado en un acuerdo previo."
+    },
+    {
+      "context": "certamen",
+      "text": "Creo que todo liderazgo verdadero empieza por servir a los demás. Ser reina de este certamen es una forma de liderazgo. Por eso, para mí, la corona no es un premio: es un compromiso de servicio.",
+      "note": "Parte de un valor que la candidata declara y lo aplica a su propio papel para llegar a una conclusión coherente."
+    },
+    {
+      "context": "debate",
+      "text": "Si una medida protege la salud de los estudiantes y no afecta su aprendizaje, la escuela debería aplicarla. Ofrecer agua potable gratuita en los pasillos protege su salud y no afecta su aprendizaje. Por lo tanto, la escuela debería ofrecerla.",
+      "note": "Modus ponens explícito; el debate se traslada a si las premisas son verdaderas, que es donde debe estar."
+    },
+    {
+      "context": "entrevista",
+      "text": "Ustedes buscan a alguien que pueda coordinar proyectos con proveedores de varios países. En mis dos últimos empleos coordiné justamente eso, en español e inglés. Así que cumplo con lo que este puesto requiere.",
+      "note": "Toma la descripción del puesto como premisa general y su experiencia como caso particular."
+    },
+    {
+      "context": "conferencia",
+      "text": "Si la confianza de un equipo dependiera solo de las buenas intenciones, ningún equipo bien intencionado tendría problemas de confianza. Pero todos conocemos equipos con buenas intenciones que no confían entre sí. Entonces, la confianza necesita algo más que intenciones: necesita hechos consistentes.",
+      "note": "Modus tollens: niega la consecuencia para rechazar la condición, apoyándose en la experiencia del público."
+    }
+  ],
+  "incorrect": [
+    {
+      "text": "Todos los que hablan bien en público nacieron con ese talento. Tú hablas bien en público. Por lo tanto, naciste con ese talento.",
+      "why": "La forma es válida, pero la premisa general es falsa: hablar en público se aprende y se entrena. Válido no significa verdadero; por eso la conclusión no es confiable."
+    },
+    {
+      "text": "Si una persona estudia mucho, aprueba el examen. Lucía aprobó el examen. Por lo tanto, Lucía estudió mucho.",
+      "why": "Falacia de afirmación del consecuente: Lucía pudo aprobar por otras razones. De «si A, entonces B» y «B» no se sigue «A»."
+    },
+    {
+      "text": "Si llueve, el piso se moja. No llovió. Por lo tanto, el piso no está mojado.",
+      "why": "Falacia de negación del antecedente: el piso pudo mojarse por otra causa (alguien lo trapeó). De «si A, entonces B» y «no A» no se sigue «no B»."
+    },
+    {
+      "text": "Nunca hay que confiar en nadie que trabaje en ventas. Él trabaja en ventas. Por lo tanto, no hay que confiar en él.",
+      "why": "La forma es válida, pero la premisa es un prejuicio generalizado y falso. Una deducción impecable sobre una premisa injusta produce una conclusión injusta."
+    }
+  ],
+  "mistakes": [
+    "Creer que, si la forma es correcta, la conclusión es verdadera: la validez no garantiza la verdad si una premisa es falsa.",
+    "Partir de generalizaciones exageradas con «todos», «nadie», «siempre» o «nunca».",
+    "Afirmar el consecuente o negar el antecedente, dos errores de forma muy frecuentes.",
+    "Sacar en la conclusión algo que no estaba en las premisas.",
+    "Usar una premisa que tu público no acepta y dar por hecho que sí la acepta."
+  ],
+  "differences": [
+    {
+      "vs": "argumento-inductivo",
+      "text": "El deductivo va de lo general a lo particular y, si es sólido, garantiza la conclusión; el inductivo va de casos particulares a una generalización y solo la hace probable. La inducción suele producir las premisas generales que luego usa la deducción."
+    },
+    {
+      "vs": "entimema",
+      "text": "El entimema es el silogismo retórico: un razonamiento deductivo en el que se omite una premisa que el público ya da por sabida, y que a menudo se apoya en premisas probables más que en verdades necesarias. Todo entimema tiene una deducción detrás, pero no todo argumento deductivo se expresa como entimema."
+    },
+    {
+      "vs": "causa-efecto",
+      "text": "En un deductivo, «si A, entonces B» expresa una regla lógica o un principio aceptado; en un argumento causal, expresa una relación física o empírica que debe respaldarse con evidencia. Una predicción causal puede fallar aunque el razonamiento parezca deductivo."
+    }
+  ],
+  "naturalness": [
+    "Al hablar, no anuncies «premisa mayor» y «premisa menor»; usa conectores naturales: «quedamos en que…», «tú cumples con…», «así que…».",
+    "Empieza por un principio que tu público ya comparte; si lo tiene que discutir, la deducción se cae.",
+    "Puedes omitir una premisa obvia y convertirlo en entimema para que suene más fluido.",
+    "Haz una pausa antes de la conclusión: el público disfruta llegar a ella contigo.",
+    "Si alguien cuestiona tu premisa, no defiendas la forma: revisa si la premisa es verdadera."
+  ],
+  "identify": [
+    {
+      "type": "single",
+      "prompt": "¿Cuál de estos argumentos es deductivo y además sólido (forma válida y premisas verdaderas)?",
+      "options": [
+        "Todos los peces pueden volar. El salmón es un pez. Por lo tanto, el salmón puede volar.",
+        "Todos los mamíferos tienen pulmones. Las ballenas son mamíferos. Por lo tanto, las ballenas tienen pulmones.",
+        "Si estudio, apruebo. Aprobé. Por lo tanto, estudié.",
+        "Los tres perros que conozco ladran mucho; seguramente todos los perros ladran mucho."
+      ],
+      "answers": [1],
+      "explanation": "La forma es válida (silogismo) y ambas premisas son verdaderas, así que la conclusión está garantizada.",
+      "optionNotes": [
+        "Forma válida, pero la premisa general es falsa: es válido, no sólido.",
+        "Correcta: válido y con premisas verdaderas, es decir, sólido.",
+        "Afirmación del consecuente: forma inválida.",
+        "Es un razonamiento inductivo apresurado, no deductivo."
+      ]
+    },
+    {
+      "type": "multi",
+      "prompt": "Selecciona los argumentos que tienen una forma inválida (aunque suenen lógicos).",
+      "options": [
+        "Si la tienda está abierta, las luces están encendidas. Las luces están encendidas. Por lo tanto, la tienda está abierta.",
+        "Si el proyecto se aprueba, contrataremos a dos personas. No contrataremos a nadie. Por lo tanto, el proyecto no se aprobó.",
+        "Si practico todos los días, mejoraré. No practico todos los días. Por lo tanto, no mejoraré.",
+        "Todas las salas del edificio tienen proyector. Esta es una sala del edificio. Por lo tanto, tiene proyector."
+      ],
+      "answers": [0, 2],
+      "explanation": "La primera afirma el consecuente (las luces pueden estar encendidas por limpieza) y la tercera niega el antecedente (puedes mejorar practicando menos días). Las otras dos son formas válidas: modus tollens y silogismo.",
+      "optionNotes": [
+        "Inválido: afirmación del consecuente.",
+        "Válido: modus tollens (si A entonces B; no B; luego no A).",
+        "Inválido: negación del antecedente.",
+        "Válido: silogismo categórico."
+      ]
+    },
+    {
+      "type": "single",
+      "prompt": "Alguien dice: «Todos los jóvenes son irresponsables; Mariana es joven; por lo tanto, Mariana es irresponsable». ¿Cuál es la mejor manera de responder?",
+      "options": [
+        "Tu forma de razonar es inválida.",
+        "Tu razonamiento tiene una forma válida, pero parte de una premisa falsa: no todos los jóvenes son irresponsables, así que la conclusión no se sostiene.",
+        "Tienes razón, la lógica no falla.",
+        "Mariana es mi amiga, así que no es irresponsable."
+      ],
+      "answers": [1],
+      "explanation": "Distingue validez y verdad: la forma es correcta, pero la premisa general es una generalización falsa.",
+      "optionNotes": [
+        "Incorrecta: la forma sí es válida; el problema está en la premisa.",
+        "Correcta: separa forma (válida) y contenido (premisa falsa).",
+        "Confunde validez con verdad.",
+        "Responde con un vínculo personal, no con razones."
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "type": "transform",
+      "instruction": "Transforma esta petición en un argumento deductivo: premisa general aceptada, premisa particular y conclusión.",
+      "original": "Merezco que me reembolsen este gasto.",
+      "hints": [
+        "¿Qué regla o política acepta tu organización sobre los reembolsos?",
+        "Muestra que tu caso cumple exactamente esa condición."
+      ],
+      "solutions": [
+        "La política de viáticos dice que se reembolsa todo gasto de transporte autorizado previamente y comprobado con factura. Este taxi fue autorizado por mi coordinadora y aquí está la factura. Por lo tanto, corresponde reembolsarlo.",
+        "Según el reglamento interno, los materiales que se compran para un evento institucional los cubre la empresa. Estos materiales se usaron en la feria de la empresa. Así que deben cubrirse con el presupuesto institucional."
+      ]
+    },
+    {
+      "type": "transform",
+      "instruction": "Este argumento es válido pero no sólido. Reescríbelo con una premisa verdadera y conserva una forma válida.",
+      "original": "Todas las personas tímidas son malas para hablar en público. Tú eres tímido. Por lo tanto, eres malo para hablar en público.",
+      "hints": [
+        "La premisa general es falsa: ¿qué afirmación verdadera podrías hacer sobre hablar en público?",
+        "Cambia la conclusión para que se siga de la nueva premisa."
+      ],
+      "solutions": [
+        "El taller de oratoria acepta a cualquier persona que quiera mejorar su forma de hablar, sin importar su nivel de partida. Tú quieres mejorar. Por lo tanto, el taller es para ti, aunque seas tímido.",
+        "Cualquier habilidad que se puede entrenar se puede mejorar. Hablar en público es una habilidad que se entrena. Por lo tanto, puedes mejorar al hablar en público, aunque seas tímido."
+      ]
+    },
+    {
+      "type": "construct",
+      "instruction": "Crea un argumento deductivo para defender una decisión ante un grupo, partiendo de un valor o acuerdo que todos compartan.",
+      "original": null,
+      "hints": [
+        "Empieza con un acuerdo explícito o un valor que nadie en el grupo discutiría.",
+        "Revisa que no estés afirmando el consecuente."
+      ],
+      "solutions": [
+        "Acordamos que el dinero de la cooperativa se usa solo para actividades que beneficien a todo el grupo. La excursión de fin de curso incluye a todos. Por lo tanto, podemos pagarla con el fondo de la cooperativa.",
+        "Si una tarea pone en riesgo a alguien, la detenemos hasta que sea segura. Subir al techo con lluvia pone en riesgo a quien lo haga. Así que hoy nadie sube al techo."
+      ]
+    }
+  ],
+  "oral": [
+    {
+      "prompt": "Durante 45 segundos, aplica un acuerdo de tu casa o de tu grupo de amigos a un caso concreto, con una deducción clara y natural.",
+      "context": "cotidiano",
+      "prepSeconds": 15,
+      "speakSeconds": 45,
+      "minUses": 1
+    },
+    {
+      "prompt": "En 60 segundos, defiende una decisión de trabajo con un argumento deductivo basado en una política o un valor de la organización, y explica por qué tu premisa es verdadera.",
+      "context": "negocios",
+      "prepSeconds": 20,
+      "speakSeconds": 60,
+      "minUses": 1
+    },
+    {
+      "prompt": "En 90 segundos de debate, construye dos argumentos deductivos para tu postura y, con respeto, muestra que un argumento de la postura contraria es válido pero parte de una premisa falsa.",
+      "context": "debate",
+      "prepSeconds": 30,
+      "speakSeconds": 90,
+      "minUses": 3
+    }
+  ],
+  "professional": {
+    "context": "debate",
+    "prompt": "En un panel te preguntan: «¿Por qué tu propuesta es la única coherente con los valores que todos decimos defender?». Responde en 60 segundos con un argumento deductivo sólido y anticipa la premisa que podrían cuestionarte."
+  },
+  "combinesWith": ["entimema", "argumento-evidencias", "procatalepsis", "refutacion"],
+  "selfCheck": [
+    "Puedo explicar la diferencia entre validez y verdad.",
+    "Reconozco un argumento válido pero no sólido.",
+    "Detecto la afirmación del consecuente y la negación del antecedente.",
+    "Parto de premisas que mi público acepta y que puedo defender.",
+    "Construyo deducciones al hablar con conectores naturales, sin sonar a libro de lógica."
+  ]
+}

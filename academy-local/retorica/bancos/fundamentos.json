@@ -1,0 +1,108 @@
+{
+  "pillars": [
+    {
+      "id": "ethos",
+      "name": "Ethos",
+      "label": "Credibilidad",
+      "simple": "Es la confianza que inspiras: por qué el público debería creerte y escucharte a ti. Se construye con tu experiencia, tu coherencia, tu honestidad y el respeto que muestras por quien te escucha.",
+      "why": "Antes de evaluar tus argumentos, el público decide si confía en ti. Con credibilidad, una idea sencilla se escucha con atención; sin ella, hasta el mejor argumento se recibe con desconfianza.",
+      "everyday": "Cuando le recomiendas un restaurante a una amiga y le dices «yo voy cada semana y siempre pido lo mismo», tu experiencia directa hace que te crea.",
+      "professional": "En una entrevista, decir «coordiné el inventario de la tienda durante dos años y reduje los faltantes de mi turno» genera más confianza que decir «soy muy organizado».",
+      "signals": [
+        "El hablante muestra experiencia, preparación o vivencia directa sobre el tema.",
+        "Reconoce límites, errores o lo que no sabe, y eso lo hace más confiable.",
+        "Muestra respeto por el público y coherencia entre lo que dice y lo que hace."
+      ]
+    },
+    {
+      "id": "pathos",
+      "name": "Pathos",
+      "label": "Conexión emocional",
+      "simple": "Es la capacidad de hacer sentir al público: tocar sus emociones, sus valores y sus experiencias para que tu mensaje le importe, no solo lo entienda.",
+      "why": "Las personas actúan sobre lo que les importa. La emoción da energía a una idea, la vuelve memorable y crea un vínculo humano entre tú y tu público. Usada con honestidad, conecta; usada para manipular, destruye la confianza.",
+      "everyday": "Cuando le cuentas a tu familia cómo te sentiste el primer día en tu nuevo trabajo, con detalles de tus nervios y de quien te ayudó, todos sienten contigo.",
+      "professional": "En la presentación de un proyecto social, mostrar la historia de una sola persona beneficiada conecta más que una lista de beneficios generales.",
+      "signals": [
+        "Usa historias, imágenes o detalles que despiertan una emoción concreta.",
+        "Apela a valores compartidos: familia, justicia, esfuerzo, pertenencia, esperanza.",
+        "Invita al público a imaginar, recordar o ponerse en el lugar de alguien."
+      ]
+    },
+    {
+      "id": "logos",
+      "name": "Logos",
+      "label": "Razonamiento y argumentación",
+      "simple": "Es la parte lógica de tu mensaje: las razones, las evidencias y la secuencia que lleva de un punto a una conclusión de forma clara y verificable.",
+      "why": "La razón da solidez. Permite que tu público entienda por qué algo es cierto o conveniente, que pueda revisar tus argumentos y que se convenza por sí mismo en lugar de solo seguirte.",
+      "everyday": "Cuando propones en casa comprar una lavadora más eficiente explicando cuánto pagan hoy de luz, cuánto consume la nueva y en cuánto tiempo se recupera la diferencia, estás usando logos.",
+      "professional": "En una junta, mostrar los resultados de tu propio piloto, explicar qué los causó y sacar una conclusión ordenada es razonar con logos.",
+      "signals": [
+        "Presenta razones, datos propios, ejemplos o evidencias que apoyan la idea.",
+        "Sigue una secuencia lógica: premisas que llevan a una conclusión.",
+        "Usa conectores de razonamiento como «por lo tanto», «porque», «en consecuencia»."
+      ]
+    },
+    {
+      "id": "kairos",
+      "name": "Kairos",
+      "label": "Oportunidad y contexto",
+      "simple": "Es decir lo adecuado en el momento adecuado y de la manera adecuada: leer la situación, el estado de ánimo del público y el contexto para elegir qué, cuándo y cómo hablar.",
+      "why": "El mismo mensaje puede funcionar o fracasar según el momento. Un buen argumento a destiempo no se escucha; una idea sencilla dicha en el instante justo puede cambiar una decisión.",
+      "everyday": "Esperar a que tu papá termine de comer y esté tranquilo para pedirle prestado el coche, en lugar de pedírselo cuando acaba de llegar cansado, es usar kairos.",
+      "professional": "Proponer un nuevo proceso justo después de que el equipo vivió el problema que ese proceso resuelve, cuando todos tienen la experiencia fresca, es aprovechar el kairos.",
+      "signals": [
+        "El hablante se refiere al momento, al lugar o a lo que acaba de pasar.",
+        "Adapta la extensión, el tono o el contenido al estado del público.",
+        "Explica por qué esta es la ocasión oportuna para hablar o decidir."
+      ]
+    },
+    {
+      "id": "topos",
+      "name": "Topos",
+      "label": "Líneas y fuentes de argumentación",
+      "simple": "Son los «lugares» de donde salen los argumentos: caminos de pensamiento a los que puedes acudir cuando necesitas razones, como la definición, la comparación, la causa, las consecuencias o «si se puede lo más, se puede lo menos». Su plural es «topoi».",
+      "why": "Te ayudan a encontrar qué decir. Cuando te quedas en blanco ante una pregunta, recorrer estos lugares te da ideas rápidas: ¿cómo lo defino?, ¿con qué lo comparo?, ¿qué lo causa?, ¿qué consecuencias tiene? Son la fuente de la que se alimenta el logos.",
+      "everyday": "Para convencer a tu hermano de ordenar su cuarto, puedes partir de la consecuencia («si lo ordenas hoy, el sábado tienes la tarde libre») o de la comparación («la semana pasada lo hiciste en media hora»).",
+      "professional": "Ante la pregunta «¿por qué deberíamos contratarte?», puedes argumentar desde la definición («para mí, un buen analista es quien…») o desde lo mayor a lo menor («si organicé un evento para trescientas personas, puedo coordinar este equipo»).",
+      "signals": [
+        "El argumento parte de una definición, una comparación, una causa o una consecuencia.",
+        "Razona de lo mayor a lo menor (o al revés), de lo contrario o de lo semejante.",
+        "Se nota el «lugar» de donde sale la idea, más que los datos que la sostienen."
+      ]
+    }
+  ],
+  "combined": {
+    "text": "Los cinco pilares no compiten: se combinan. Una intervención sólida suele generar confianza (ethos), hacer sentir (pathos), dar razones (logos), aprovechar el momento (kairos) y encontrar sus argumentos en caminos claros como la comparación o las consecuencias (topos). No necesitas usarlos todos siempre, pero cuando se equilibran, tu mensaje se cree, se siente, se entiende y llega a tiempo. Observa cómo aparecen los cinco en esta breve intervención de una coordinadora ante el comité de su escuela.",
+    "example": "Hoy, a una semana de que empiecen las inscripciones, es el momento de decidir sobre el programa de tutorías. Llevo cuatro años coordinando el servicio social de esta escuela y he visto de cerca a quienes se quedan atrás. El semestre pasado, en mi grupo piloto, los once alumnos que recibieron tutoría aprobaron matemáticas, y antes del programa la mitad de ese mismo grupo reprobaba. Si con tan pocos voluntarios logramos ese cambio, con el apoyo del comité podemos llevarlo a toda la escuela. Piensen en Daniel, que entró convencido de que «no servía para los números» y hoy explica ecuaciones a sus compañeros.",
+    "breakdown": [
+      { "pillar": "kairos", "part": "«Hoy, a una semana de que empiecen las inscripciones, es el momento de decidir…»: explica por qué esta es la ocasión oportuna." },
+      { "pillar": "ethos", "part": "«Llevo cuatro años coordinando el servicio social de esta escuela y he visto de cerca…»: muestra experiencia directa y conocimiento del tema." },
+      { "pillar": "logos", "part": "«En mi grupo piloto, los once alumnos que recibieron tutoría aprobaron…»: presenta evidencia propia y verificable con un antes y un después." },
+      { "pillar": "topos", "part": "«Si con tan pocos voluntarios logramos ese cambio, con el apoyo del comité podemos llevarlo a toda la escuela»: argumenta desde el lugar de lo menor a lo mayor." },
+      { "pillar": "pathos", "part": "«Piensen en Daniel, que entró convencido de que no servía para los números…»: una historia concreta despierta empatía y esperanza." }
+    ]
+  },
+  "classify": [
+    { "text": "Durante seis años he entrenado a equipos de ventas en tres estados del país, y lo que les voy a compartir es lo que funcionó en el campo, no en la teoría.", "answer": "ethos", "explanation": "El hablante se apoya en su experiencia directa para que el público confíe en lo que va a decir." },
+    { "text": "No tengo todas las respuestas sobre este tema, y prefiero decírselos desde el principio; lo que sí tengo es lo que aprendí equivocándome.", "answer": "ethos", "explanation": "Reconocer los propios límites con honestidad aumenta la credibilidad del hablante." },
+    { "text": "Antes de pedirles que lleguen temprano, quiero que sepan que durante todo el mes yo he sido el primero en abrir la oficina.", "answer": "ethos", "explanation": "Muestra coherencia entre lo que pide y lo que hace, lo que fortalece la confianza." },
+    { "text": "Como enfermera de urgencias durante diez años, puedo decirles cómo se vive una noche sin camas disponibles.", "answer": "ethos", "explanation": "La autoridad viene de la vivencia profesional del hablante. Aunque anuncia una escena emotiva, lo que destaca aquí es su credibilidad para hablar del tema." },
+    { "text": "Imagina a tu mamá esperando sola en la sala de un hospital, sin saber si alguien vendrá a explicarle qué está pasando.", "answer": "pathos", "explanation": "Invita al público a ponerse en una situación personal y despierta una emoción concreta: preocupación y empatía." },
+    { "text": "Todavía recuerdo el olor a pan de la tienda de mi abuelo y cómo me dejaba contar las monedas al cerrar.", "answer": "pathos", "explanation": "Los detalles sensoriales y afectivos crean cercanía y ternura." },
+    { "text": "Este proyecto es para que ningún niño de nuestra colonia vuelva a sentir que la escuela no es para él.", "answer": "pathos", "explanation": "Apela a valores compartidos, como la justicia y la pertenencia, y a la empatía por los niños." },
+    { "text": "Cuando mi hija me preguntó por qué siempre llegaba tarde a cenar, entendí que algo tenía que cambiar.", "answer": "pathos", "explanation": "Una escena familiar breve genera identificación emocional con el hablante." },
+    { "text": "En mi área, desde que usamos la lista de verificación, los errores de captura bajaron de doce a tres por mes; por lo tanto, vale la pena extenderla a las demás áreas.", "answer": "logos", "explanation": "Presenta evidencia propia y saca una conclusión con un conector lógico («por lo tanto»)." },
+    { "text": "Todos los proveedores que aprobamos deben cumplir la norma; esta empresa no la cumple; en consecuencia, no podemos aprobarla.", "answer": "logos", "explanation": "Es un razonamiento deductivo: de una regla general y un caso particular se obtiene una conclusión." },
+    { "text": "Revisé los registros de las últimas ocho semanas de mi tienda: las ventas suben cada vez que el aparador cambia el lunes, así que propongo cambiarlo cada semana.", "answer": "logos", "explanation": "Parte de datos propios observados repetidamente para llegar a una conclusión práctica." },
+    { "text": "Si cada sucursal ahorra una hora diaria con el nuevo sistema y tenemos cinco sucursales, recuperamos cinco horas de trabajo cada día.", "answer": "logos", "explanation": "Es un cálculo claro y verificable que lleva de una premisa a una conclusión." },
+    { "text": "Ahora que todos acabamos de vivir el apagón de la semana pasada, es el momento de hablar del plan de respaldo.", "answer": "kairos", "explanation": "Aprovecha un hecho reciente y fresco en la memoria del público como ocasión oportuna." },
+    { "text": "Sé que son las seis de la tarde y que todos quieren irse, así que les pido solo tres minutos.", "answer": "kairos", "explanation": "Lee el estado del público y adapta la extensión del mensaje al momento." },
+    { "text": "Hoy, en el aniversario de la fundación de nuestra escuela, quiero proponer algo para los próximos años.", "answer": "kairos", "explanation": "Usa una fecha significativa como marco oportuno para su propuesta." },
+    { "text": "Antes de cerrar el presupuesto del próximo año, y no después, necesitamos decidir si invertimos en capacitación.", "answer": "kairos", "explanation": "Señala que hay una ventana de tiempo concreta para decidir: la oportunidad depende del momento." },
+    { "text": "Si nuestro equipo pudo organizar un congreso nacional en tres meses, claro que podemos organizar la convivencia de fin de año.", "answer": "topos", "explanation": "Argumenta desde el lugar «de lo mayor a lo menor»: si se logró lo más difícil, se puede lo más fácil." },
+    { "text": "Antes de discutir si este evento fue un éxito, definamos qué significa éxito para nosotros: que la gente regrese el próximo año.", "answer": "topos", "explanation": "Recurre al lugar de la definición como fuente del argumento." },
+    { "text": "Así como revisamos el coche antes de un viaje largo, deberíamos revisar el contrato antes de firmar por cinco años.", "answer": "topos", "explanation": "El argumento sale del lugar de la comparación o semejanza entre dos situaciones." },
+    { "text": "Pensemos en las consecuencias: si dejamos pasar este error, el cliente lo encontrará primero y perderemos su confianza.", "answer": "topos", "explanation": "La razón proviene del lugar de las consecuencias: examina qué resultaría de una decisión." },
+    { "text": "Lo contrario de una reunión útil es una reunión sin decisiones; si queremos evitar la segunda, necesitamos salir de aquí con responsables.", "answer": "topos", "explanation": "Usa el lugar de los contrarios: define lo que se busca a partir de su opuesto." }
+  ]
+}

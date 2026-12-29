@@ -1,0 +1,1434 @@
+[
+  {
+    "id": "m01",
+    "idea": "Hay que cuidar la salud.",
+    "resources": [
+      "metafora",
+      "antitesis",
+      "tricolon"
+    ],
+    "samples": [
+      {
+        "resource": "metafora",
+        "text": "Tu salud es una cuenta de ahorro: la llenas con hábitos y la cobras con años."
+      },
+      {
+        "resource": "antitesis",
+        "text": "La salud se cuida en silencio y se extraña a gritos."
+      },
+      {
+        "resource": "tricolon",
+        "text": "Come bien, duerme bien, muévete a diario."
+      }
+    ]
+  },
+  {
+    "id": "m02",
+    "idea": "El trabajo en equipo es importante.",
+    "resources": [
+      "antimetabole",
+      "metafora",
+      "anafora"
+    ],
+    "samples": [
+      {
+        "resource": "antimetabole",
+        "text": "No se trata de que yo gane con el equipo, sino de que el equipo gane conmigo."
+      },
+      {
+        "resource": "metafora",
+        "text": "Un equipo es un tejido: cada hilo solo aguanta poco, juntos sostienen todo."
+      },
+      {
+        "resource": "anafora",
+        "text": "Juntos pensamos mejor, juntos decidimos mejor, juntos llegamos más lejos."
+      }
+    ]
+  },
+  {
+    "id": "m03",
+    "idea": "Escuchar es tan importante como hablar.",
+    "resources": [
+      "quiasmo",
+      "antitesis",
+      "aliteracion"
+    ],
+    "samples": [
+      {
+        "resource": "quiasmo",
+        "text": "Escucha con atención y con acierto responderás."
+      },
+      {
+        "resource": "antitesis",
+        "text": "Hablando muestras lo que sabes; escuchando descubres lo que te falta."
+      },
+      {
+        "resource": "aliteracion",
+        "text": "Para poder proponer, primero presta atención."
+      }
+    ]
+  },
+  {
+    "id": "m04",
+    "idea": "Hay que ahorrar para el futuro.",
+    "resources": [
+      "paralelismo",
+      "gradacion",
+      "metafora"
+    ],
+    "samples": [
+      {
+        "resource": "paralelismo",
+        "text": "Lo que guardas hoy es tranquilidad mañana; lo que gastas sin pensar es preocupación después."
+      },
+      {
+        "resource": "gradacion",
+        "text": "Una moneda, un billete, un fondo, una casa: así se construye el futuro."
+      },
+      {
+        "resource": "metafora",
+        "text": "Cada peso que ahorras es una semilla que tu futuro va a cosechar."
+      }
+    ]
+  },
+  {
+    "id": "m05",
+    "idea": "La puntualidad es una forma de respeto.",
+    "resources": [
+      "antitesis",
+      "epifora"
+    ],
+    "samples": [
+      {
+        "resource": "antitesis",
+        "text": "Llegar a tiempo no cuesta nada; llegar tarde le cuesta la confianza a los demás."
+      },
+      {
+        "resource": "epifora",
+        "text": "Llegas puntual: eso es respeto. Avisas si te retrasas: eso es respeto. Cuidas el tiempo de otros: eso es respeto."
+      }
+    ]
+  },
+  {
+    "id": "m06",
+    "idea": "Leer abre la mente.",
+    "resources": [
+      "metafora",
+      "tricolon",
+      "aliteracion"
+    ],
+    "samples": [
+      {
+        "resource": "metafora",
+        "text": "Cada libro es una ventana que alguien dejó abierta para ti."
+      },
+      {
+        "resource": "tricolon",
+        "text": "Leer te da palabras, ideas y nuevas preguntas."
+      },
+      {
+        "resource": "aliteracion",
+        "text": "Leer libera la lengua y lleva lejos la mente."
+      }
+    ]
+  },
+  {
+    "id": "m07",
+    "idea": "Equivocarse es parte de aprender.",
+    "resources": [
+      "antitesis",
+      "anafora",
+      "gradacion"
+    ],
+    "samples": [
+      {
+        "resource": "antitesis",
+        "text": "El error te detiene un momento; el miedo al error te detiene mucho más."
+      },
+      {
+        "resource": "anafora",
+        "text": "Cada error te enseña algo, cada error te prepara, cada error te acerca."
+      },
+      {
+        "resource": "gradacion",
+        "text": "Me equivoqué, entendí, corregí y crecí."
+      }
+    ]
+  },
+  {
+    "id": "m08",
+    "idea": "Hay que agradecer más.",
+    "resources": [
+      "epifora",
+      "paralelismo",
+      "aliteracion"
+    ],
+    "samples": [
+      {
+        "resource": "epifora",
+        "text": "Al que te enseña, dale las gracias; al que te escucha, dale las gracias; al que te corrige, también dale las gracias."
+      },
+      {
+        "resource": "paralelismo",
+        "text": "Un gracias a tiempo abre puertas; un gracias sincero abre corazones."
+      },
+      {
+        "resource": "aliteracion",
+        "text": "Gratitud genera grandes gestos."
+      }
+    ]
+  },
+  {
+    "id": "m09",
+    "idea": "La constancia vence al talento.",
+    "resources": [
+      "antitesis",
+      "metafora",
+      "gradacion"
+    ],
+    "samples": [
+      {
+        "resource": "antitesis",
+        "text": "El talento te hace empezar; la constancia te hace llegar."
+      },
+      {
+        "resource": "metafora",
+        "text": "La constancia es el ladrillo diario con el que se levanta cualquier sueño."
+      },
+      {
+        "resource": "gradacion",
+        "text": "Un día practicas, una semana mejoras, un año dominas."
+      }
+    ]
+  },
+  {
+    "id": "m10",
+    "idea": "Debemos cuidar el medio ambiente.",
+    "resources": [
+      "antimetabole",
+      "metafora",
+      "tricolon"
+    ],
+    "samples": [
+      {
+        "resource": "antimetabole",
+        "text": "Si cuidamos la tierra, la tierra nos cuida."
+      },
+      {
+        "resource": "metafora",
+        "text": "El planeta es la única casa que todos compartimos y nadie puede reemplazar."
+      },
+      {
+        "resource": "tricolon",
+        "text": "Reduce, reutiliza, respeta."
+      }
+    ]
+  },
+  {
+    "id": "m11",
+    "idea": "La comunicación evita conflictos.",
+    "resources": [
+      "antitesis",
+      "paralelismo"
+    ],
+    "samples": [
+      {
+        "resource": "antitesis",
+        "text": "Lo que se habla se resuelve; lo que se calla se acumula."
+      },
+      {
+        "resource": "paralelismo",
+        "text": "Una conversación a tiempo ahorra un problema; una pregunta honesta ahorra un malentendido."
+      }
+    ]
+  },
+  {
+    "id": "m12",
+    "idea": "Hay que salir de la zona de confort.",
+    "resources": [
+      "metafora",
+      "gradacion",
+      "anafora"
+    ],
+    "samples": [
+      {
+        "resource": "metafora",
+        "text": "La zona de confort es un sillón muy cómodo frente a una ventana cerrada."
+      },
+      {
+        "resource": "gradacion",
+        "text": "Primero incomoda, luego reta, después transforma."
+      },
+      {
+        "resource": "anafora",
+        "text": "Atrévete a preguntar, atrévete a proponer, atrévete a fallar."
+      }
+    ]
+  },
+  {
+    "id": "m13",
+    "idea": "La honestidad genera confianza.",
+    "resources": [
+      "antimetabole",
+      "antitesis",
+      "aliteracion"
+    ],
+    "samples": [
+      {
+        "resource": "antimetabole",
+        "text": "La confianza nace de la honestidad, y la honestidad crece con la confianza."
+      },
+      {
+        "resource": "antitesis",
+        "text": "Una mentira resuelve un momento; la verdad construye una relación."
+      },
+      {
+        "resource": "aliteracion",
+        "text": "Con la verdad vas y vuelves con valor."
+      }
+    ]
+  },
+  {
+    "id": "m14",
+    "idea": "Prepararse bien da seguridad al hablar.",
+    "resources": [
+      "quiasmo",
+      "paralelismo",
+      "tricolon"
+    ],
+    "samples": [
+      {
+        "resource": "quiasmo",
+        "text": "Ensaya con calma y con firmeza hablarás."
+      },
+      {
+        "resource": "paralelismo",
+        "text": "Cada ensayo te quita un miedo; cada repaso te da una certeza."
+      },
+      {
+        "resource": "tricolon",
+        "text": "Prepárate, ensaya, confía."
+      }
+    ]
+  },
+  {
+    "id": "m15",
+    "idea": "Hay que pensar antes de hablar.",
+    "resources": [
+      "antitesis",
+      "metafora",
+      "aliteracion"
+    ],
+    "samples": [
+      {
+        "resource": "antitesis",
+        "text": "Lo pensado se dice una vez; lo dicho sin pensar se explica mil veces."
+      },
+      {
+        "resource": "metafora",
+        "text": "Las palabras son flechas: una vez lanzadas, ya no regresan."
+      },
+      {
+        "resource": "aliteracion",
+        "text": "Primero piensa, pesa y pule; luego pronuncia."
+      }
+    ]
+  },
+  {
+    "id": "m16",
+    "idea": "Ser amable no cuesta nada.",
+    "resources": [
+      "epifora",
+      "antitesis"
+    ],
+    "samples": [
+      {
+        "resource": "epifora",
+        "text": "Una sonrisa no cuesta nada, un saludo no cuesta nada, un «¿cómo estás?» no cuesta nada."
+      },
+      {
+        "resource": "antitesis",
+        "text": "La amabilidad es gratis para quien la da y valiosísima para quien la recibe."
+      }
+    ]
+  },
+  {
+    "id": "m17",
+    "idea": "El cambio es inevitable.",
+    "resources": [
+      "metafora",
+      "paralelismo",
+      "gradacion"
+    ],
+    "samples": [
+      {
+        "resource": "metafora",
+        "text": "El cambio es un río: puedes nadar con él o cansarte contra la corriente."
+      },
+      {
+        "resource": "paralelismo",
+        "text": "Quien se adapta encuentra caminos; quien se resiste encuentra muros."
+      },
+      {
+        "resource": "gradacion",
+        "text": "Primero lo notas, luego lo aceptas, al final lo aprovechas."
+      }
+    ]
+  },
+  {
+    "id": "m18",
+    "idea": "Los clientes merecen un buen servicio.",
+    "resources": [
+      "anafora",
+      "antimetabole",
+      "tricolon"
+    ],
+    "samples": [
+      {
+        "resource": "anafora",
+        "text": "Cada cliente merece ser escuchado, cada cliente merece una respuesta, cada cliente merece volver."
+      },
+      {
+        "resource": "antimetabole",
+        "text": "Cuida al cliente como si fuera tu negocio, porque tu negocio es el cliente."
+      },
+      {
+        "resource": "tricolon",
+        "text": "Atiende rápido, resuelve bien, despide con gusto."
+      }
+    ]
+  },
+  {
+    "id": "m19",
+    "idea": "Las metas necesitan un plan.",
+    "resources": [
+      "antitesis",
+      "metafora",
+      "aliteracion"
+    ],
+    "samples": [
+      {
+        "resource": "antitesis",
+        "text": "Una meta sin plan es un deseo; un plan sin acción es un papel."
+      },
+      {
+        "resource": "metafora",
+        "text": "Tu plan es el mapa; tus metas, el destino; tus hábitos, el camino."
+      },
+      {
+        "resource": "aliteracion",
+        "text": "Planea, prioriza y persevera."
+      }
+    ]
+  },
+  {
+    "id": "m20",
+    "idea": "El ejemplo enseña más que las palabras.",
+    "resources": [
+      "antitesis",
+      "quiasmo",
+      "paralelismo"
+    ],
+    "samples": [
+      {
+        "resource": "antitesis",
+        "text": "Los consejos se escuchan; los ejemplos se imitan."
+      },
+      {
+        "resource": "quiasmo",
+        "text": "El ejemplo habla fuerte; en voz baja, el consejo."
+      },
+      {
+        "resource": "paralelismo",
+        "text": "Lo que dices se olvida pronto; lo que haces se queda grabado."
+      }
+    ]
+  },
+  {
+    "id": "m21",
+    "idea": "Hay que celebrar los pequeños logros.",
+    "resources": [
+      "gradacion",
+      "metafora",
+      "epifora"
+    ],
+    "samples": [
+      {
+        "resource": "gradacion",
+        "text": "Celebra el primer paso, celebra la primera meta, celebra el primer gran triunfo."
+      },
+      {
+        "resource": "metafora",
+        "text": "Los pequeños logros son los escalones de las grandes victorias."
+      },
+      {
+        "resource": "epifora",
+        "text": "Terminaste el informe: celébralo. Aprendiste algo nuevo: celébralo. Te atreviste a hablar: celébralo."
+      }
+    ]
+  },
+  {
+    "id": "m22",
+    "idea": "La familia es un apoyo.",
+    "resources": [
+      "metafora",
+      "tricolon",
+      "aliteracion"
+    ],
+    "samples": [
+      {
+        "resource": "metafora",
+        "text": "La familia es el puerto al que regresas después de cada tormenta."
+      },
+      {
+        "resource": "tricolon",
+        "text": "En la familia aprendes a hablar, a perdonar y a volver a empezar."
+      },
+      {
+        "resource": "aliteracion",
+        "text": "En casa, el cariño cura y calma."
+      }
+    ]
+  },
+  {
+    "id": "m23",
+    "idea": "La tecnología debe usarse con responsabilidad.",
+    "resources": [
+      "antimetabole",
+      "antitesis"
+    ],
+    "samples": [
+      {
+        "resource": "antimetabole",
+        "text": "Usa la tecnología para tu vida; no uses tu vida para la tecnología."
+      },
+      {
+        "resource": "antitesis",
+        "text": "La pantalla puede acercarte al mundo o alejarte de quien tienes enfrente."
+      }
+    ]
+  },
+  {
+    "id": "m24",
+    "idea": "Un buen líder sirve a su equipo.",
+    "resources": [
+      "antitesis",
+      "anafora",
+      "quiasmo"
+    ],
+    "samples": [
+      {
+        "resource": "antitesis",
+        "text": "El jefe exige desde arriba; el líder impulsa desde adentro."
+      },
+      {
+        "resource": "anafora",
+        "text": "Un buen líder escucha primero, un buen líder decide con claridad, un buen líder responde por su equipo."
+      },
+      {
+        "resource": "quiasmo",
+        "text": "Sirve a tu equipo, y tu equipo te seguirá."
+      }
+    ]
+  },
+  {
+    "id": "m25",
+    "idea": "Hay que dormir bien.",
+    "resources": [
+      "metafora",
+      "paralelismo",
+      "aliteracion"
+    ],
+    "samples": [
+      {
+        "resource": "metafora",
+        "text": "Dormir es recargar la batería con la que enfrentarás el día."
+      },
+      {
+        "resource": "paralelismo",
+        "text": "Quien duerme bien piensa con claridad; quien duerme mal reacciona con prisa."
+      },
+      {
+        "resource": "aliteracion",
+        "text": "Un sueño sereno sostiene la salud."
+      }
+    ]
+  },
+  {
+    "id": "m26",
+    "idea": "La educación cambia vidas.",
+    "resources": [
+      "gradacion",
+      "metafora",
+      "tricolon"
+    ],
+    "samples": [
+      {
+        "resource": "gradacion",
+        "text": "Una clase cambia un día, un maestro cambia un año, la educación cambia una vida."
+      },
+      {
+        "resource": "metafora",
+        "text": "La educación es la llave que abre puertas que ni sabías que existían."
+      },
+      {
+        "resource": "tricolon",
+        "text": "Aprender te da opciones, voz y libertad."
+      }
+    ]
+  },
+  {
+    "id": "m27",
+    "idea": "La paciencia da resultados.",
+    "resources": [
+      "antitesis",
+      "metafora",
+      "aliteracion"
+    ],
+    "samples": [
+      {
+        "resource": "antitesis",
+        "text": "La prisa promete mucho y entrega poco; la paciencia promete poco y entrega mucho."
+      },
+      {
+        "resource": "metafora",
+        "text": "La paciencia es el abono que hace crecer lo que sembraste."
+      },
+      {
+        "resource": "aliteracion",
+        "text": "Paso a paso, con paciencia, se progresa."
+      }
+    ]
+  },
+  {
+    "id": "m28",
+    "idea": "Hay que respetar las opiniones de los demás.",
+    "resources": [
+      "paralelismo",
+      "antimetabole",
+      "epifora"
+    ],
+    "samples": [
+      {
+        "resource": "paralelismo",
+        "text": "Tu opinión merece ser escuchada; la de los demás merece lo mismo."
+      },
+      {
+        "resource": "antimetabole",
+        "text": "Escucha para entender al otro, y entiende al otro para saber escuchar."
+      },
+      {
+        "resource": "epifora",
+        "text": "Pienso distinto y te respeto; opinas distinto y te respeto."
+      }
+    ]
+  },
+  {
+    "id": "m29",
+    "idea": "El esfuerzo vale la pena.",
+    "resources": [
+      "antitesis",
+      "gradacion",
+      "tricolon"
+    ],
+    "samples": [
+      {
+        "resource": "antitesis",
+        "text": "El esfuerzo duele hoy; el arrepentimiento duele siempre."
+      },
+      {
+        "resource": "gradacion",
+        "text": "Al principio cuesta, después se nota, más tarde se disfruta y al final te enorgullece."
+      },
+      {
+        "resource": "tricolon",
+        "text": "Trabaja duro, mantente firme, disfruta el resultado."
+      }
+    ]
+  },
+  {
+    "id": "m30",
+    "idea": "Hay que hacer ejercicio.",
+    "resources": [
+      "metafora",
+      "anafora",
+      "aliteracion"
+    ],
+    "samples": [
+      {
+        "resource": "metafora",
+        "text": "Cada caminata es un depósito en la cuenta de tu salud."
+      },
+      {
+        "resource": "anafora",
+        "text": "Muévete para pensar mejor, muévete para dormir mejor, muévete para vivir mejor."
+      },
+      {
+        "resource": "aliteracion",
+        "text": "Movimiento moderado, mente más motivada."
+      }
+    ]
+  },
+  {
+    "id": "m31",
+    "idea": "La creatividad se entrena.",
+    "resources": [
+      "antitesis",
+      "metafora"
+    ],
+    "samples": [
+      {
+        "resource": "antitesis",
+        "text": "La creatividad no es un regalo que se espera; es un músculo que se ejercita."
+      },
+      {
+        "resource": "metafora",
+        "text": "La creatividad es un músculo: crece con cada idea que te atreves a probar."
+      }
+    ]
+  },
+  {
+    "id": "m32",
+    "idea": "Hay que aprender a decir que no.",
+    "resources": [
+      "paralelismo",
+      "antitesis",
+      "epifora"
+    ],
+    "samples": [
+      {
+        "resource": "paralelismo",
+        "text": "Cada «sí» que das sin pensar le quita tiempo a lo importante; cada «no» bien dicho se lo devuelve."
+      },
+      {
+        "resource": "antitesis",
+        "text": "Decir que no a muchas cosas te permite decir que sí a lo que de verdad importa."
+      },
+      {
+        "resource": "epifora",
+        "text": "Lo que te distrae, recházalo con un no. Lo que te desgasta sin sentido, recházalo con un no. Lo que te aleja de tus metas, recházalo con un no."
+      }
+    ]
+  },
+  {
+    "id": "m33",
+    "idea": "Las primeras impresiones cuentan.",
+    "resources": [
+      "metafora",
+      "antitesis",
+      "aliteracion"
+    ],
+    "samples": [
+      {
+        "resource": "metafora",
+        "text": "La primera impresión es la portada de tu historia."
+      },
+      {
+        "resource": "antitesis",
+        "text": "La primera impresión dura unos segundos; su efecto dura mucho más."
+      },
+      {
+        "resource": "aliteracion",
+        "text": "Primeros pasos, primeras palabras, primera percepción."
+      }
+    ]
+  },
+  {
+    "id": "m34",
+    "idea": "La gratitud mejora el ánimo.",
+    "resources": [
+      "antimetabole",
+      "metafora"
+    ],
+    "samples": [
+      {
+        "resource": "antimetabole",
+        "text": "Quien agradece lo que tiene, tiene más que agradecer."
+      },
+      {
+        "resource": "metafora",
+        "text": "La gratitud es una lámpara que ilumina lo que ya tienes."
+      }
+    ]
+  },
+  {
+    "id": "m35",
+    "idea": "Hay que vender soluciones, no productos.",
+    "resources": [
+      "antitesis",
+      "paralelismo",
+      "tricolon"
+    ],
+    "samples": [
+      {
+        "resource": "antitesis",
+        "text": "El cliente no compra un programa de cómputo; compra horas libres para su familia."
+      },
+      {
+        "resource": "paralelismo",
+        "text": "Si hablas del producto, te comparan por precio; si hablas del problema, te eligen por confianza."
+      },
+      {
+        "resource": "tricolon",
+        "text": "Escucha el problema, propón la solución, cumple lo prometido."
+      }
+    ]
+  },
+  {
+    "id": "m36",
+    "idea": "Hablar en público se aprende.",
+    "resources": [
+      "antitesis",
+      "gradacion",
+      "anafora"
+    ],
+    "samples": [
+      {
+        "resource": "antitesis",
+        "text": "Nadie nace con micrófono; todos podemos aprender a usarlo."
+      },
+      {
+        "resource": "gradacion",
+        "text": "Primero hablas con miedo, luego con nervios, después con calma y al final con gusto."
+      },
+      {
+        "resource": "anafora",
+        "text": "Se aprende practicando, se aprende equivocándose, se aprende volviendo a intentarlo."
+      }
+    ]
+  },
+  {
+    "id": "m37",
+    "idea": "La disciplina lleva al éxito.",
+    "resources": [
+      "metafora",
+      "quiasmo",
+      "aliteracion"
+    ],
+    "samples": [
+      {
+        "resource": "metafora",
+        "text": "La disciplina es el puente entre lo que quieres y lo que logras."
+      },
+      {
+        "resource": "quiasmo",
+        "text": "Disciplinado en lo pequeño, en lo grande serás confiable."
+      },
+      {
+        "resource": "aliteracion",
+        "text": "Disciplina diaria, destino decidido."
+      }
+    ]
+  },
+  {
+    "id": "m38",
+    "idea": "El tiempo es valioso.",
+    "resources": [
+      "antitesis",
+      "metafora",
+      "epifora"
+    ],
+    "samples": [
+      {
+        "resource": "antitesis",
+        "text": "El dinero perdido se recupera; el tiempo perdido, nunca."
+      },
+      {
+        "resource": "metafora",
+        "text": "Tu tiempo es la moneda con la que pagas todo lo que vives."
+      },
+      {
+        "resource": "epifora",
+        "text": "Lo que aprendes con tu tiempo, lo que construyes con tu tiempo, lo que compartes con tu tiempo: eso eres."
+      }
+    ]
+  },
+  {
+    "id": "m39",
+    "idea": "Hay que trabajar con pasión.",
+    "resources": [
+      "metafora",
+      "paralelismo"
+    ],
+    "samples": [
+      {
+        "resource": "metafora",
+        "text": "La pasión es el combustible que te mueve cuando la motivación se acaba."
+      },
+      {
+        "resource": "paralelismo",
+        "text": "Quien trabaja por obligación cuenta las horas; quien trabaja con pasión cuenta los logros."
+      }
+    ]
+  },
+  {
+    "id": "m40",
+    "idea": "Es importante tener una buena actitud.",
+    "resources": [
+      "antitesis",
+      "anafora",
+      "aliteracion"
+    ],
+    "samples": [
+      {
+        "resource": "antitesis",
+        "text": "No eliges lo que te pasa, pero sí eliges cómo responder."
+      },
+      {
+        "resource": "anafora",
+        "text": "Con buena actitud el problema se hace pequeño, con buena actitud el día se hace corto, con buena actitud el equipo se hace fuerte."
+      },
+      {
+        "resource": "aliteracion",
+        "text": "Actitud alegre, ánimo alto."
+      }
+    ]
+  },
+  {
+    "id": "m41",
+    "idea": "La lectura mejora la forma de hablar.",
+    "resources": [
+      "antimetabole",
+      "metafora",
+      "tricolon"
+    ],
+    "samples": [
+      {
+        "resource": "antimetabole",
+        "text": "Leer te enseña a hablar, y hablar te invita a leer más."
+      },
+      {
+        "resource": "metafora",
+        "text": "Cada libro te presta palabras que después serán tuyas."
+      },
+      {
+        "resource": "tricolon",
+        "text": "Leer amplía tu vocabulario, ordena tus ideas y afina tu voz."
+      }
+    ]
+  },
+  {
+    "id": "m42",
+    "idea": "No hay que rendirse.",
+    "resources": [
+      "gradacion",
+      "antitesis",
+      "epifora"
+    ],
+    "samples": [
+      {
+        "resource": "gradacion",
+        "text": "Primero lo intentas, luego insistes, después resistes y al final lo logras."
+      },
+      {
+        "resource": "antitesis",
+        "text": "Rendirse termina el problema hoy; seguir lo resuelve para siempre."
+      },
+      {
+        "resource": "epifora",
+        "text": "Cuando nadie cree, sigue. Cuando el camino se alarga, sigue. Cuando parece imposible, sigue."
+      }
+    ]
+  },
+  {
+    "id": "m43",
+    "idea": "Hay que aprender de los mayores.",
+    "resources": [
+      "metafora",
+      "paralelismo",
+      "aliteracion"
+    ],
+    "samples": [
+      {
+        "resource": "metafora",
+        "text": "Cada persona mayor es una biblioteca que todavía puedes consultar."
+      },
+      {
+        "resource": "paralelismo",
+        "text": "Ellos tienen las historias que nosotros necesitamos; nosotros tenemos el tiempo que ellos merecen."
+      },
+      {
+        "resource": "aliteracion",
+        "text": "Sus consejos cuentan, cuidan y curan."
+      }
+    ]
+  },
+  {
+    "id": "m44",
+    "idea": "La empatía mejora las relaciones.",
+    "resources": [
+      "antimetabole",
+      "metafora",
+      "anafora"
+    ],
+    "samples": [
+      {
+        "resource": "antimetabole",
+        "text": "Entiende al otro para que el otro te entienda."
+      },
+      {
+        "resource": "metafora",
+        "text": "La empatía es el puente que cruza de tu historia a la mía."
+      },
+      {
+        "resource": "anafora",
+        "text": "Ponte en su lugar cuando se equivoca, ponte en su lugar cuando se enoja, ponte en su lugar cuando calla."
+      }
+    ]
+  },
+  {
+    "id": "m45",
+    "idea": "Hay que fijarse metas claras.",
+    "resources": [
+      "antitesis",
+      "tricolon",
+      "quiasmo"
+    ],
+    "samples": [
+      {
+        "resource": "antitesis",
+        "text": "Una meta vaga te distrae; una meta clara te dirige."
+      },
+      {
+        "resource": "tricolon",
+        "text": "Una buena meta es concreta, medible y con fecha."
+      },
+      {
+        "resource": "quiasmo",
+        "text": "Claras las metas, los pasos serán firmes."
+      }
+    ]
+  },
+  {
+    "id": "m46",
+    "idea": "Las ideas necesitan acción.",
+    "resources": [
+      "antitesis",
+      "metafora",
+      "paralelismo"
+    ],
+    "samples": [
+      {
+        "resource": "antitesis",
+        "text": "Una idea en tu cabeza es un sueño; en tus manos, un proyecto."
+      },
+      {
+        "resource": "metafora",
+        "text": "Una idea sin acción es una semilla guardada en el cajón."
+      },
+      {
+        "resource": "paralelismo",
+        "text": "Pensar te da el rumbo; actuar te da el avance."
+      }
+    ]
+  },
+  {
+    "id": "m47",
+    "idea": "El respeto se gana.",
+    "resources": [
+      "antitesis",
+      "gradacion",
+      "aliteracion"
+    ],
+    "samples": [
+      {
+        "resource": "antitesis",
+        "text": "El cargo se recibe; el respeto se gana."
+      },
+      {
+        "resource": "gradacion",
+        "text": "Se gana con una palabra cumplida, con un mes de coherencia, con años de ejemplo."
+      },
+      {
+        "resource": "aliteracion",
+        "text": "Respeto real requiere rectitud."
+      }
+    ]
+  },
+  {
+    "id": "m48",
+    "idea": "Escribir ordena las ideas.",
+    "resources": [
+      "metafora",
+      "antimetabole",
+      "tricolon"
+    ],
+    "samples": [
+      {
+        "resource": "metafora",
+        "text": "El papel es el espejo donde tus ideas descubren si tienen sentido."
+      },
+      {
+        "resource": "antimetabole",
+        "text": "Escribe lo que piensas y piensa lo que escribes."
+      },
+      {
+        "resource": "tricolon",
+        "text": "Escribir aclara, ordena y simplifica."
+      }
+    ]
+  },
+  {
+    "id": "m49",
+    "idea": "Hay que vivir el presente.",
+    "resources": [
+      "antitesis",
+      "epifora"
+    ],
+    "samples": [
+      {
+        "resource": "antitesis",
+        "text": "El pasado ya no se puede cambiar; el presente todavía se puede vivir."
+      },
+      {
+        "resource": "epifora",
+        "text": "No esperes a mañana para decirlo: hoy. No esperes a mañana para empezar: hoy. No esperes a mañana para agradecer: hoy."
+      }
+    ]
+  },
+  {
+    "id": "m50",
+    "idea": "La sencillez comunica mejor.",
+    "resources": [
+      "antitesis",
+      "paralelismo",
+      "aliteracion"
+    ],
+    "samples": [
+      {
+        "resource": "antitesis",
+        "text": "Lo complicado impresiona un minuto; lo sencillo se recuerda años."
+      },
+      {
+        "resource": "paralelismo",
+        "text": "Una palabra corta llega más rápido; una idea clara llega más lejos."
+      },
+      {
+        "resource": "aliteracion",
+        "text": "Simple, sincero y sin rodeos."
+      }
+    ]
+  },
+  {
+    "id": "m51",
+    "idea": "Las críticas pueden ayudarnos a mejorar.",
+    "resources": [
+      "metafora",
+      "quiasmo",
+      "antitesis"
+    ],
+    "samples": [
+      {
+        "resource": "metafora",
+        "text": "Una crítica honesta es un espejo que no te adula."
+      },
+      {
+        "resource": "quiasmo",
+        "text": "Escucha la crítica con calma y con provecho la usarás."
+      },
+      {
+        "resource": "antitesis",
+        "text": "El elogio te hace sentir bien; la crítica te ayuda a estar mejor."
+      }
+    ]
+  },
+  {
+    "id": "m52",
+    "idea": "La seguridad al hablar se nota.",
+    "resources": [
+      "paralelismo",
+      "tricolon",
+      "aliteracion"
+    ],
+    "samples": [
+      {
+        "resource": "paralelismo",
+        "text": "Tu voz firme dice que crees en tu mensaje; tu mirada tranquila dice que crees en ti."
+      },
+      {
+        "resource": "tricolon",
+        "text": "Se nota en tu postura, en tu voz y en tus pausas."
+      },
+      {
+        "resource": "aliteracion",
+        "text": "Postura plena, pausa precisa, palabra potente."
+      }
+    ]
+  },
+  {
+    "id": "m53",
+    "idea": "Hay que valorar lo que tenemos.",
+    "resources": [
+      "antitesis",
+      "metafora",
+      "epifora"
+    ],
+    "samples": [
+      {
+        "resource": "antitesis",
+        "text": "Mientras miras lo que te falta, se te escapa lo que tienes."
+      },
+      {
+        "resource": "metafora",
+        "text": "Lo que tienes hoy es el tesoro que mañana vas a extrañar."
+      },
+      {
+        "resource": "epifora",
+        "text": "Tu salud, valórala hoy. Tu gente, valórala hoy. Tu tiempo, valóralo hoy."
+      }
+    ]
+  },
+  {
+    "id": "m54",
+    "idea": "Un buen vendedor escucha más de lo que habla.",
+    "resources": [
+      "antitesis",
+      "antimetabole",
+      "gradacion"
+    ],
+    "samples": [
+      {
+        "resource": "antitesis",
+        "text": "El vendedor que habla ofrece; el que escucha resuelve."
+      },
+      {
+        "resource": "antimetabole",
+        "text": "Primero escucha para vender, y después vende lo que escuchaste."
+      },
+      {
+        "resource": "gradacion",
+        "text": "Escucha la necesidad, entiende el problema, propone la solución, gana un cliente para siempre."
+      }
+    ]
+  },
+  {
+    "id": "m55",
+    "idea": "La innovación requiere valentía.",
+    "resources": [
+      "metafora",
+      "anafora",
+      "antitesis"
+    ],
+    "samples": [
+      {
+        "resource": "metafora",
+        "text": "Innovar es salir del mapa conocido con una brújula y muchas preguntas."
+      },
+      {
+        "resource": "anafora",
+        "text": "Hace falta valor para proponer, valor para probar, valor para fallar en público."
+      },
+      {
+        "resource": "antitesis",
+        "text": "Copiar es seguro pero te deja atrás; innovar es arriesgado pero te pone adelante."
+      }
+    ]
+  },
+  {
+    "id": "m56",
+    "idea": "El buen humor ayuda en el trabajo.",
+    "resources": [
+      "metafora",
+      "paralelismo",
+      "aliteracion"
+    ],
+    "samples": [
+      {
+        "resource": "metafora",
+        "text": "Una buena risa a tiempo es aceite para los engranajes del equipo."
+      },
+      {
+        "resource": "paralelismo",
+        "text": "Con buen humor el error se corrige; con mal humor el error se esconde."
+      },
+      {
+        "resource": "aliteracion",
+        "text": "Risas reales relajan reuniones."
+      }
+    ]
+  },
+  {
+    "id": "m57",
+    "idea": "Hay que pedir ayuda cuando se necesita.",
+    "resources": [
+      "antitesis",
+      "quiasmo",
+      "tricolon"
+    ],
+    "samples": [
+      {
+        "resource": "antitesis",
+        "text": "Pedir ayuda no te hace débil; te hace inteligente."
+      },
+      {
+        "resource": "quiasmo",
+        "text": "Pide ayuda a tiempo y a tiempo llegarás."
+      },
+      {
+        "resource": "tricolon",
+        "text": "Reconoce, pide, avanza."
+      }
+    ]
+  },
+  {
+    "id": "m58",
+    "idea": "La confianza se construye poco a poco.",
+    "resources": [
+      "gradacion",
+      "metafora",
+      "antitesis"
+    ],
+    "samples": [
+      {
+        "resource": "gradacion",
+        "text": "Una promesa cumplida, una semana de coherencia, un año de lealtad: así nace la confianza."
+      },
+      {
+        "resource": "metafora",
+        "text": "La confianza es una pared que se levanta ladrillo a ladrillo y se cae de un solo golpe."
+      },
+      {
+        "resource": "antitesis",
+        "text": "La confianza tarda años en construirse y segundos en perderse."
+      }
+    ]
+  },
+  {
+    "id": "m59",
+    "idea": "El voluntariado transforma comunidades.",
+    "resources": [
+      "anafora",
+      "antimetabole",
+      "metafora"
+    ],
+    "samples": [
+      {
+        "resource": "anafora",
+        "text": "Una hora de tu tiempo enseña a leer, una hora de tu tiempo limpia un parque, una hora de tu tiempo acompaña a alguien solo."
+      },
+      {
+        "resource": "antimetabole",
+        "text": "Cuando ayudas a tu comunidad, tu comunidad te ayuda a crecer."
+      },
+      {
+        "resource": "metafora",
+        "text": "Cada voluntario es una chispa que enciende a su colonia."
+      }
+    ]
+  },
+  {
+    "id": "m60",
+    "idea": "Hay que adaptarse al público.",
+    "resources": [
+      "paralelismo",
+      "antitesis",
+      "epifora"
+    ],
+    "samples": [
+      {
+        "resource": "paralelismo",
+        "text": "Con niños, habla con imágenes; con expertos, habla con datos; con todos, habla con respeto."
+      },
+      {
+        "resource": "antitesis",
+        "text": "No se trata de lo que tú quieres decir, sino de lo que ellos necesitan escuchar."
+      },
+      {
+        "resource": "epifora",
+        "text": "Antes de hablar, piensa en ellos. Al preparar tus ejemplos, piensa en ellos. Al cerrar, piensa en ellos."
+      }
+    ]
+  },
+  {
+    "id": "m61",
+    "idea": "Ser auténtico conecta con la gente.",
+    "resources": [
+      "antitesis",
+      "metafora",
+      "quiasmo"
+    ],
+    "samples": [
+      {
+        "resource": "antitesis",
+        "text": "Fingir impresiona un momento; ser tú mismo conecta para siempre."
+      },
+      {
+        "resource": "metafora",
+        "text": "La autenticidad es un imán: atrae sin hacer ruido."
+      },
+      {
+        "resource": "quiasmo",
+        "text": "Habla con verdad y con confianza te escucharán."
+      }
+    ]
+  },
+  {
+    "id": "m62",
+    "idea": "Las preguntas abren conversaciones.",
+    "resources": [
+      "metafora",
+      "gradacion",
+      "aliteracion"
+    ],
+    "samples": [
+      {
+        "resource": "metafora",
+        "text": "Una buena pregunta es una llave que abre la puerta de la otra persona."
+      },
+      {
+        "resource": "gradacion",
+        "text": "Una pregunta abre la conversación, la conversación crea confianza, la confianza construye relaciones."
+      },
+      {
+        "resource": "aliteracion",
+        "text": "Preguntar permite profundizar."
+      }
+    ]
+  },
+  {
+    "id": "m63",
+    "idea": "Cada día es una oportunidad.",
+    "resources": [
+      "anafora",
+      "metafora",
+      "epifora"
+    ],
+    "samples": [
+      {
+        "resource": "anafora",
+        "text": "Cada mañana puedes empezar, cada mañana puedes corregir, cada mañana puedes elegir."
+      },
+      {
+        "resource": "metafora",
+        "text": "Cada día es una página en blanco y tú tienes la pluma."
+      },
+      {
+        "resource": "epifora",
+        "text": "Lo que no salió ayer, inténtalo hoy. Lo que te dio miedo ayer, enfréntalo hoy. A quien no le agradeciste ayer, agradécele hoy."
+      }
+    ]
+  },
+  {
+    "id": "m64",
+    "idea": "Hay que pensar antes de publicar en redes.",
+    "resources": [
+      "quiasmo",
+      "tricolon",
+      "metafora"
+    ],
+    "samples": [
+      {
+        "resource": "quiasmo",
+        "text": "Piensa con calma y con orgullo publicarás."
+      },
+      {
+        "resource": "tricolon",
+        "text": "Antes de publicar, pregúntate: ¿es cierto, es útil, es amable?"
+      },
+      {
+        "resource": "metafora",
+        "text": "Cada publicación es una huella que el internet no borra."
+      }
+    ]
+  }
+]

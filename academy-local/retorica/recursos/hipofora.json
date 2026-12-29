@@ -1,0 +1,159 @@
+{
+  "id": "hipofora",
+  "level": "principiante",
+  "pronunciation": "i-PÓ-fo-ra",
+  "alsoIn": ["claridad", "argumentos"],
+  "simple": "Es cuando tú mismo haces una pregunta en voz alta y enseguida la respondes. Así despiertas la curiosidad del público y le das la respuesta justo cuando la está esperando.",
+  "technical": "Figura de pensamiento (en latín, subiectio; también relacionada con la anthypophora) en la que el orador formula una pregunta y la contesta él mismo de inmediato. A diferencia de la pregunta retórica, la respuesta sí se expresa y es el centro del mensaje.",
+  "purpose": "Genera expectación, ordena la exposición y te permite introducir la idea clave como respuesta a una duda que el público ya se estaba planteando.",
+  "when": "Funciona para abrir un tema, introducir cada parte de una presentación o adelantarte a lo que el público quiere saber. Evítala si la pregunta es artificial o nadie se la haría: suena a guion.",
+  "how": [
+    "Identifica la pregunta que tu público realmente se está haciendo.",
+    "Formúlala en voz alta, con palabras sencillas.",
+    "Haz una pausa breve para que la curiosidad crezca.",
+    "Responde de forma directa y concreta, en una o dos frases.",
+    "Desarrolla después la respuesta con ejemplos o razones."
+  ],
+  "formula": "¿Por qué X? Porque Y.",
+  "formulaNote": "Es la forma más sencilla. También puedes usar «¿Qué aprendí? Que…», «¿Cuál es el problema? El problema es…» o «¿Y ahora qué? Ahora…».",
+  "ordinary": {
+    "before": "Elegí estudiar medicina porque quiero ayudar a las personas.",
+    "after": "¿Por qué elegí medicina? Porque el día que vi a una doctora calmar a mi abuela con dos frases, entendí que quería aprender a hacer eso."
+  },
+  "examples": [
+    { "context": "presentacion", "text": "¿Qué cambió este trimestre? Cambió la forma en que atendemos al cliente: ahora cada solicitud tiene un responsable con nombre y apellido.", "note": "Introduce el tema central como respuesta a una duda natural." },
+    { "context": "entrevista", "text": "¿Cuál es mi mayor debilidad? Me cuesta delegar. ¿Qué estoy haciendo al respecto? Cada semana entrego una tarea completa a alguien de mi equipo y solo reviso el resultado.", "note": "Dos hipóforas seguidas ordenan una respuesta difícil." },
+    { "context": "certamen", "text": "¿Qué quiero dejar cuando termine mi año de reinado? Una red de voluntarios que siga funcionando aunque yo ya no esté.", "note": "Presenta su proyecto con claridad y seguridad." },
+    { "context": "ventas", "text": "¿Por qué cuesta un poco más que otras opciones? Porque incluye el soporte que las demás cobran aparte.", "note": "Se adelanta a la objeción del precio y la responde." },
+    { "context": "liderazgo", "text": "¿Qué necesitamos para lograrlo? No más horas, sino menos interrupciones.", "note": "La respuesta corta y contrastada deja la idea clara." },
+    { "context": "cotidiano", "text": "¿Sabes qué fue lo mejor del viaje? No los lugares, sino las pláticas en el coche.", "note": "En una conversación casual crea pequeña expectación." },
+    { "context": "redes", "text": "¿El secreto para no rendirte en tus metas? Hacerlas tan pequeñas que te dé pena no cumplirlas.", "note": "Formato breve que engancha y entrega valor inmediato." }
+  ],
+  "incorrect": [
+    { "text": "¿Quién no ha soñado alguna vez con cambiar el mundo?", "why": "La pregunta no se responde; la respuesta queda implícita. Es una pregunta retórica, no una hipófora." },
+    { "text": "¿Qué es la puntualidad? La puntualidad es una cosa importante que tiene que ver con muchas cosas de la vida.", "why": "La respuesta es vaga y no aporta nada. La hipófora pierde sentido si la respuesta no es concreta." },
+    { "text": "¿Qué hicimos? Trabajamos. ¿Cómo? Bien. ¿Cuándo? Siempre. ¿Con quién? Juntos.", "why": "El abuso convierte el recurso en un interrogatorio mecánico y vacío." }
+  ],
+  "mistakes": [
+    "Hacer preguntas que nadie del público se haría, solo para lucir el recurso.",
+    "Responder con algo genérico que no justifica la expectación creada.",
+    "Usarla en cada párrafo hasta que suena a fórmula.",
+    "Responder sin pausa, de modo que la pregunta no alcanza a generar curiosidad."
+  ],
+  "differences": [
+    { "vs": "pregunta-retorica", "text": "La pregunta retórica no se responde porque la respuesta es evidente; la hipófora sí se responde, y precisamente la respuesta es lo que quieres destacar." },
+    { "vs": "procatalepsis", "text": "La procatalepsis anticipa y refuta una objeción del oyente; puede tomar forma de hipófora («¿Que es caro? Veamos…»), pero no toda hipófora responde a una objeción." },
+    { "vs": "suspenso-narrativo", "text": "El suspenso narrativo retrasa una revelación a lo largo de un relato; la hipófora crea una expectación breve que se resuelve casi enseguida." }
+  ],
+  "naturalness": [
+    "Pregunta lo que de verdad te han preguntado alguna vez; suena mucho más auténtico.",
+    "Haz una pausa de uno o dos segundos entre la pregunta y la respuesta.",
+    "Responde con una frase corta y contundente antes de explicar.",
+    "Úsala para estructurar: una hipófora por cada parte importante de tu mensaje."
+  ],
+  "identify": [
+    {
+      "type": "single",
+      "prompt": "¿Cuál de estas frases contiene una hipófora?",
+      "options": [
+        "¿Hasta cuándo vamos a seguir esperando?",
+        "¿Qué me enseñó perder aquel concurso? Que la preparación vale más que el talento.",
+        "¿Podrías repetir la última parte, por favor?",
+        "¡Ay, tiempo, cómo pasas sin avisar!"
+      ],
+      "answers": [1],
+      "explanation": "El hablante formula la pregunta y él mismo la responde de inmediato, poniendo la lección en la respuesta.",
+      "optionNotes": [
+        "Es una pregunta retórica: no se responde.",
+        "Correcta: pregunta y respuesta del propio hablante.",
+        "Es una pregunta real que espera respuesta.",
+        "Es un apóstrofe al tiempo, con exclamación."
+      ]
+    },
+    {
+      "type": "multi",
+      "prompt": "Selecciona todas las frases que usan hipófora.",
+      "options": [
+        "¿Cuál es nuestra meta para este año? Duplicar el número de voluntarios activos en el programa.",
+        "¿No es increíble lo rápido que crecen los hijos?",
+        "¿Y por qué importa esto? Porque cada minuto que ahorramos es un minuto más con los pacientes.",
+        "¿A quién le toca presentar mañana?"
+      ],
+      "answers": [0, 2],
+      "explanation": "En ambas el orador plantea la pregunta y la contesta enseguida para introducir su idea clave.",
+      "optionNotes": [
+        "Correcta: pregunta y respuesta inmediata.",
+        "Pregunta retórica: la respuesta («sí») queda implícita.",
+        "Correcta: pregunta, pausa natural y respuesta.",
+        "Pregunta informativa dirigida a otros."
+      ]
+    },
+    {
+      "type": "single",
+      "prompt": "Te piden explicar en una junta por qué se retrasó un proyecto. ¿Qué respuesta usa hipófora?",
+      "options": [
+        "El proyecto se retrasó por varias razones que todos conocemos.",
+        "¿Qué falló? Aprobamos el diseño antes de hablar con los usuarios. ¿Qué haremos distinto? Probar primero, aprobar después.",
+        "¿De verdad alguien pensó que podíamos terminar en dos semanas?",
+        "Nos retrasamos, nos cansamos, nos frustramos, pero aprendimos."
+      ],
+      "answers": [1],
+      "explanation": "Dos preguntas que el hablante responde él mismo ordenan la explicación: causa y solución.",
+      "optionNotes": [
+        "Afirmación sin pregunta.",
+        "Correcta: doble hipófora clara y concreta.",
+        "Pregunta retórica con tono de reproche.",
+        "Enumeración con gradación, sin preguntas."
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "type": "transform",
+      "instruction": "Transforma la frase usando una hipófora.",
+      "original": "Nuestro programa ayuda a los jóvenes a encontrar su primer empleo.",
+      "hints": ["¿Qué pregunta se haría alguien que escucha hablar del programa por primera vez?", "Responde con algo concreto, no con una generalidad."],
+      "solutions": [
+        "¿Qué hace este programa? Acompaña a cada joven desde su primer currículum hasta su primer día de trabajo.",
+        "¿Por qué existe este programa? Porque nadie debería quedarse sin empleo solo por no saber cómo presentarse a una entrevista."
+      ]
+    },
+    {
+      "type": "transform",
+      "instruction": "Reescribe esta respuesta de entrevista con una hipófora que ordene la idea.",
+      "original": "Me gusta trabajar en equipo y siempre colaboro con mis compañeros.",
+      "hints": ["Formula la pregunta que el entrevistador tiene en mente.", "Responde con una acción concreta que hayas hecho."],
+      "solutions": [
+        "¿Cómo trabajo en equipo? Pregunto antes de suponer: en mi último proyecto empecé cada semana preguntando a cada compañero dónde estaba atorado.",
+        "¿Qué aporto a un equipo? Orden: soy la persona que convierte una lluvia de ideas en una lista de tareas con responsables."
+      ]
+    },
+    {
+      "type": "construct",
+      "instruction": "Crea una hipófora para iniciar una charla sobre cómo manejar los nervios antes de hablar en público.",
+      "original": null,
+      "hints": ["Piensa en la duda más común sobre los nervios.", "Que la respuesta sorprenda un poco o desmienta una creencia."],
+      "solutions": [
+        "¿Se pueden eliminar los nervios? No, y tampoco hace falta: lo que se puede hacer es ponerlos a trabajar a tu favor.",
+        "¿Qué hago cuando siento que me tiemblan las piernas antes de hablar? Respiro, miro a una persona amable y digo la primera frase que ensayé."
+      ]
+    }
+  ],
+  "oral": [
+    { "prompt": "Explica en 40 segundos por qué te gusta tu pasatiempo favorito. Empieza con una hipófora.", "context": "cotidiano", "prepSeconds": 10, "speakSeconds": 40, "minUses": 1 },
+    { "prompt": "Presenta en 60 segundos un logro reciente de tu trabajo o tus estudios usando dos hipóforas: una para el problema y otra para la solución.", "context": "presentacion", "prepSeconds": 20, "speakSeconds": 60, "minUses": 2 },
+    { "prompt": "Responde en 90 segundos a la pregunta «¿Por qué deberíamos contratarte?» estructurando tu respuesta con tres hipóforas que no suenen mecánicas.", "context": "entrevista", "prepSeconds": 30, "speakSeconds": 90, "minUses": 3 }
+  ],
+  "professional": {
+    "context": "negocios",
+    "prompt": "Presentas una propuesta a un posible inversionista. Construye una apertura de 45 segundos que use una hipófora para presentar el problema que resuelve tu idea."
+  },
+  "combinesWith": ["pregunta-retorica", "antitesis", "tricolon", "procatalepsis"],
+  "selfCheck": [
+    "Puedo explicar qué es una hipófora y en qué se diferencia de una pregunta retórica.",
+    "Formulo preguntas que mi público realmente se haría.",
+    "Respondo de forma concreta y breve justo después de la pregunta.",
+    "Uso la hipófora para ordenar las partes de mi intervención.",
+    "Evito abusar de ella hasta que suene a guion."
+  ]
+}

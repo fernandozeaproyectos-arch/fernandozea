@@ -1,0 +1,160 @@
+{
+  "id": "entimema",
+  "level": "avanzado",
+  "pronunciation": "en-ti-ME-ma",
+  "alsoIn": ["impacto"],
+  "simple": "Es un razonamiento abreviado: dices una razón y una conclusión, y dejas que el público complete por sí mismo la idea que no mencionaste.",
+  "technical": "Forma de razonamiento deductivo en la que se omite una de las premisas (o, a veces, la conclusión) porque el público la conoce o la acepta. En la historia de la retórica, Aristóteles lo describió como el silogismo propio de la retórica: parte de premisas probables o compartidas por la audiencia, en lugar de verdades necesarias, y su fuerza depende de que el público acepte la premisa implícita.",
+  "purpose": "Hace tus argumentos más ágiles y naturales, y genera conexión: cuando el público completa la idea, la siente como propia.",
+  "when": "Úsalo cuando la premisa que omites es compartida por tu audiencia y fácil de reconstruir. Evítalo si la premisa implícita es discutible o falsa: el razonamiento se cae y puede parecer que escondes algo. Ante públicos que no comparten tus valores, hazla explícita.",
+  "how": [
+    "Escribe el razonamiento completo: regla general, caso y conclusión.",
+    "Identifica qué premisa es tan obvia o compartida para tu público que no necesitas decirla.",
+    "Exprésalo solo con la razón y la conclusión, unidas por «porque», «así que» o «por eso».",
+    "Verifica que la premisa omitida sea verdadera y que tu público la acepte.",
+    "Dilo en voz alta: si suena natural y no deja dudas, funciona."
+  ],
+  "formula": "Y, porque X.",
+  "formulaNote": "Es una forma de construirlo, no la única. También puedes decir «X, así que Y» o dejar implícita la conclusión: «Este equipo ganó cinco partidos seguidos…». Lo esencial es que una parte del razonamiento quede sin decir y el público la complete sin esfuerzo.",
+  "ordinary": {
+    "before": "Las personas que cumplen sus promesas merecen confianza. Mariana siempre cumple sus promesas. Por lo tanto, Mariana merece nuestra confianza.",
+    "after": "Podemos confiar en Mariana: siempre cumple lo que promete."
+  },
+  "examples": [
+    { "context": "liderazgo", "text": "Pongamos a Daniel al frente del proyecto: ya sacó adelante los dos últimos sin pasarse del presupuesto.", "note": "Premisa implícita: quien ha cumplido antes probablemente cumplirá de nuevo." },
+    { "context": "ventas", "text": "Este modelo consume menos energía, así que cada mes lo va a notar en su recibo.", "note": "Premisa implícita: menos consumo significa pagar menos. El cliente la completa solo." },
+    { "context": "certamen", "text": "Quiero representar a mi estado porque llevo años trabajando por su gente, no desde un escenario, sino desde sus calles.", "note": "Premisa implícita: quien conoce y sirve a su gente es quien mejor puede representarla." },
+    { "context": "cotidiano", "text": "Lleva el paraguas; el cielo está completamente nublado.", "note": "Premisa implícita: cuando el cielo está así de nublado, suele llover." },
+    { "context": "entrevista", "text": "Creo que puedo aportar al equipo desde el primer día: ya trabajé con el mismo sistema que ustedes usan.", "note": "Premisa implícita: conocer la herramienta reduce el tiempo de adaptación." },
+    { "context": "debate", "text": "Esta ley protege a quienes no pueden defenderse por sí mismos; por eso merece nuestro apoyo.", "note": "Premisa implícita y compartida: debemos proteger a quienes no pueden defenderse." },
+    { "context": "redes", "text": "Si te importa tu salud mental, este fin de semana deja el teléfono un rato.", "note": "Premisa implícita: pasar menos tiempo frente a la pantalla ayuda a descansar. Breve y directo para una publicación." }
+  ],
+  "incorrect": [
+    { "text": "Todos los seres vivos necesitan agua. Las plantas son seres vivos. Por lo tanto, las plantas necesitan agua.", "why": "Es un silogismo completo: todas las premisas están dichas. El entimema omite una premisa para que el público la complete." },
+    { "text": "Contrátenlo: tiene muchos seguidores en redes.", "why": "La premisa implícita («quien tiene muchos seguidores será buen empleado») es discutible. Un entimema solo convence si la premisa omitida es aceptable para el público." },
+    { "text": "Debemos apoyar el proyecto porque debemos apoyarlo.", "why": "No hay razonamiento: la razón repite la conclusión (razonamiento circular). No hay ninguna premisa implícita que completar." }
+  ],
+  "mistakes": [
+    "Omitir una premisa falsa o polémica, esperando que nadie la note.",
+    "Dar por hecho que tu público comparte valores o conocimientos que en realidad no tiene.",
+    "Omitir tanto que el público no logra reconstruir el razonamiento.",
+    "Confundir el entimema con una simple opinión sin razón que la sostenga.",
+    "Usar premisas implícitas basadas en prejuicios o estereotipos."
+  ],
+  "differences": [
+    { "vs": "argumento-deductivo", "text": "El argumento deductivo presenta todas sus premisas y una conclusión que se sigue necesariamente. El entimema es una deducción abreviada: omite una premisa y suele apoyarse en ideas probables o compartidas, no en verdades necesarias." },
+    { "vs": "argumento-inductivo", "text": "La inducción va de varios casos a una conclusión general; el entimema aplica una regla general (casi siempre implícita) a un caso concreto." },
+    { "vs": "causa-efecto", "text": "El argumento de causa y efecto explica qué provoca qué; muchos argumentos causales se expresan como entimemas cuando se omite la regla que conecta la causa con el efecto («Lleva el paraguas: está nublado»)." }
+  ],
+  "naturalness": [
+    "Antes de hablar, escribe la premisa que vas a omitir y pregúntate si tu público la aceptaría sin discutir.",
+    "Usa conectores cotidianos como «porque», «así que» o «por eso»; evita el tono de lección de lógica.",
+    "Si percibes dudas en el público, haz explícita la premisa: ganarás claridad.",
+    "Combínalo con un ejemplo concreto para que la conclusión se sienta evidente."
+  ],
+  "identify": [
+    {
+      "type": "single",
+      "prompt": "¿Cuál de estas frases es un entimema?",
+      "options": [
+        "Todos los atletas entrenan; Sofía es atleta; por lo tanto, Sofía entrena.",
+        "No te preocupes por la entrega; Rodrigo nunca ha fallado una fecha.",
+        "¡Qué día tan maravilloso!",
+        "El tiempo es oro."
+      ],
+      "answers": [1],
+      "explanation": "Da una razón y una conclusión, y omite la premisa general: quien nunca ha fallado probablemente no fallará ahora.",
+      "optionNotes": [
+        "Es un silogismo completo, con todas las premisas explícitas.",
+        "Correcta: el público completa la premisa implícita.",
+        "Es una exclamación retórica.",
+        "Es una metáfora."
+      ]
+    },
+    {
+      "type": "multi",
+      "prompt": "Selecciona los entimemas cuya premisa implícita es aceptable para casi cualquier público.",
+      "options": [
+        "Deberías descansar; llevas tres noches sin dormir bien.",
+        "Vota por ella: es la más alta de los candidatos.",
+        "Revisa el contrato antes de firmar; ahí están tus obligaciones.",
+        "Ese restaurante debe ser bueno: tiene un letrero muy grande."
+      ],
+      "answers": [0, 2],
+      "explanation": "En las correctas, las premisas implícitas («dormir mal afecta tu salud» y «conviene conocer tus obligaciones antes de aceptarlas») son razonables y compartidas.",
+      "optionNotes": [
+        "Correcta: la premisa implícita es razonable.",
+        "La premisa implícita («la estatura indica capacidad») es inaceptable.",
+        "Correcta: la premisa implícita es sensata y compartida.",
+        "La premisa implícita («un letrero grande indica calidad») es débil."
+      ]
+    },
+    {
+      "type": "single",
+      "prompt": "En la frase «Contratemos a Elena: habla tres idiomas y vamos a abrir oficinas en otros países», ¿cuál es la premisa implícita?",
+      "options": [
+        "Elena es la candidata más simpática.",
+        "Para trabajar con oficinas en otros países conviene hablar varios idiomas.",
+        "Todas las empresas deberían abrir oficinas en otros países.",
+        "Elena habla tres idiomas."
+      ],
+      "answers": [1],
+      "explanation": "Es la regla general que no se dice y que conecta la razón (habla tres idiomas, abriremos oficinas fuera) con la conclusión (contratarla).",
+      "optionNotes": [
+        "No aparece ni se deduce de la frase.",
+        "Correcta: es la premisa que el público completa.",
+        "Es una generalización ajena al argumento.",
+        "Es una premisa explícita: sí se dice en la frase."
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "type": "transform",
+      "instruction": "Convierte este silogismo completo en un entimema natural, omitiendo la premisa que el público ya da por hecha.",
+      "original": "Quien practica cada día mejora. Tú practicas cada día. Por lo tanto, vas a mejorar.",
+      "hints": ["¿Cuál de las tres oraciones es una regla que casi todos aceptan?", "Quédate con la razón y la conclusión, unidas por «así que» o «porque»."],
+      "solutions": [
+        "Vas a mejorar: practicas todos los días.",
+        "Practicas cada día, así que tarde o temprano se va a notar."
+      ]
+    },
+    {
+      "type": "transform",
+      "instruction": "Este entimema tiene una premisa implícita débil. Reescríbelo con una razón cuya premisa implícita sea aceptable.",
+      "original": "Este proveedor es el mejor porque su oficina es muy elegante.",
+      "hints": ["Pregúntate: ¿qué regla general se está suponiendo? ¿La aceptarías?", "Cambia la razón por una que realmente se relacione con la calidad del servicio."],
+      "solutions": [
+        "Este proveedor es el que más nos conviene: en dos años no ha fallado una sola entrega.",
+        "Quedémonos con este proveedor; responde el mismo día cada vez que tenemos un problema."
+      ]
+    },
+    {
+      "type": "construct",
+      "instruction": "Crea un entimema para responder en una entrevista por qué eres la persona indicada para el puesto. Después escribe para ti la premisa que omitiste.",
+      "original": null,
+      "hints": ["Elige una experiencia concreta tuya que se relacione con el puesto.", "Comprueba que la premisa omitida sea algo que el entrevistador aceptaría."],
+      "solutions": [
+        "Puedo organizar sus eventos sin supervisión: durante dos años coordiné sola los de mi empresa anterior. (Premisa omitida: quien ya lo hizo con éxito puede volver a hacerlo.)",
+        "Soy una buena opción para atención al cliente, porque en mi último empleo era a quien buscaban para resolver los casos más complicados. (Premisa omitida: resolver casos difíciles demuestra habilidad para atender clientes.)"
+      ]
+    }
+  ],
+  "oral": [
+    { "prompt": "Habla 45 segundos para recomendar un libro, una película o un lugar. Usa al menos dos entimemas cuya premisa implícita sea fácil de completar.", "context": "cotidiano", "prepSeconds": 15, "speakSeconds": 45, "minUses": 2 },
+    { "prompt": "En 60 segundos, convence a tu equipo de adoptar una decisión usando dos entimemas. Al terminar, di en voz alta qué premisa omitiste en cada uno.", "context": "liderazgo", "prepSeconds": 30, "speakSeconds": 60, "minUses": 2 },
+    { "prompt": "Durante 90 segundos, defiende una postura en un debate con tres entimemas distintos. Elige premisas implícitas que incluso tu oponente aceptaría.", "context": "debate", "prepSeconds": 45, "speakSeconds": 90, "minUses": 3 }
+  ],
+  "professional": {
+    "context": "entrevista",
+    "prompt": "Te preguntan: «¿Por qué deberíamos elegirte a ti?». Responde en 45 segundos con dos entimemas basados en tu experiencia, cuidando que las premisas que omites sean aceptables para quien te entrevista."
+  },
+  "combinesWith": ["argumento-evidencias", "ejemplificacion", "antitesis", "refutacion"],
+  "selfCheck": [
+    "Puedo explicar con mis palabras qué es un entimema.",
+    "Identifico la premisa implícita en un argumento que escucho.",
+    "Distingo un entimema de un silogismo completo y de una simple opinión.",
+    "Reviso que la premisa que omito sea verdadera y aceptable para mi público.",
+    "Uso entimemas al hablar de forma ágil y natural."
+  ]
+}

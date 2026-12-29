@@ -1,0 +1,161 @@
+{
+  "id": "argumento-inductivo",
+  "level": "intermedio",
+  "pronunciation": null,
+  "alsoIn": ["claridad"],
+  "simple": "Es llegar a una conclusión general a partir de varios casos concretos que apuntan en la misma dirección.",
+  "technical": "Forma de razonamiento que parte de observaciones o casos particulares para inferir una conclusión general o una predicción. A diferencia de la deducción, su conclusión no es necesaria sino probable: su fuerza depende de la cantidad, la variedad y la representatividad de los casos.",
+  "purpose": "Vuelve tangible una idea abstracta: el público ve los casos con sus propios ojos y llega contigo a la conclusión, en lugar de aceptarla porque tú lo dices.",
+  "when": "Úsalo cuando tienes experiencias, ejemplos u observaciones propias que muestran un patrón. Evítalo si solo tienes uno o dos casos, o si son excepcionales: generalizar a partir de pocos ejemplos es un error de razonamiento que el público detecta.",
+  "how": [
+    "Define la conclusión a la que quieres llegar y exprésala de forma prudente («suele», «tiende a», «en la mayoría de los casos que he visto»).",
+    "Reúne varios casos concretos y verificables, de preferencia de tu propia experiencia.",
+    "Elige casos variados entre sí (personas, momentos o lugares distintos) para que el patrón no parezca casualidad.",
+    "Presenta los casos uno tras otro, breves y con un detalle concreto cada uno.",
+    "Enuncia la conclusión y reconoce, si hace falta, sus límites."
+  ],
+  "formula": "Pasó en A, pasó en B, pasó en C: todo indica que…",
+  "formulaNote": "Es una forma de construirlo, no la única. También puedes empezar por la conclusión y luego mostrar los casos que la respaldan, o contar los casos como una pequeña historia. Lo esencial es que la conclusión se apoye en varios casos y se presente como probable, no como absoluta.",
+  "ordinary": {
+    "before": "Escuchar a los clientes mejora las ventas.",
+    "after": "En marzo escuchamos a los clientes de la zona norte y ajustamos los horarios de entrega; en abril hicimos lo mismo con los del centro y cambiamos el empaque; en mayo, con los del sur, simplificamos la factura. En las tres zonas los pedidos repetidos subieron. Todo indica que escuchar antes de decidir nos funciona."
+  },
+  "examples": [
+    { "context": "liderazgo", "text": "Cuando Ana coordinó el inventario, propuso un método mejor que el mío. Cuando Luis organizó la reunión de cierre, terminamos antes. Cuando el equipo nuevo diseñó la capacitación, la calificaron mejor que nunca. Cada vez que delego con confianza, el resultado mejora. Por eso quiero delegar más.", "note": "Tres casos propios y distintos sostienen una conclusión prudente sobre su forma de liderar." },
+    { "context": "entrevista", "text": "En mi primer empleo me tocó atender quejas; en el segundo, negociar con proveedores; en el voluntariado, mediar entre familias. En los tres casos lo que resolvió el problema fue escuchar primero. Por eso creo que mi mayor fortaleza es la escucha.", "note": "Convierte una cualidad abstracta en una conclusión respaldada por experiencias concretas." },
+    { "context": "ventas", "text": "La clínica de la esquina lo instaló en enero; la panadería de enfrente, en febrero; la papelería del mercado, en marzo. A los tres les preguntamos y los tres siguen usándolo. Eso me hace pensar que también puede servirle a usted.", "note": "Usa casos cercanos al cliente y no promete certeza: «me hace pensar»." },
+    { "context": "certamen", "text": "Visité una casa hogar, una escuela rural y un centro comunitario. En los tres lugares, lo que más pedían los niños no era un regalo, era alguien que los escuchara. Por eso mi causa es el acompañamiento, no la caridad de un día.", "note": "Tres visitas distintas sostienen una conclusión que da sentido a su causa." },
+    { "context": "cotidiano", "text": "La semana que dormí temprano rendí mejor en el trabajo; la que me desvelé, todo me costó el doble. Me ha pasado varias veces, así que ya no lo tomo como casualidad.", "note": "Inducción cotidiana: observación repetida que lleva a un hábito." },
+    { "context": "conferencia", "text": "Piensen en la primera vez que manejaron, que hablaron en público o que cocinaron para alguien. En cada caso, el miedo fue enorme al principio y casi desapareció con la práctica. El patrón se repite tanto que vale la pena confiar en él.", "note": "Invita al público a aportar sus propios casos, lo que hace la inducción más convincente." },
+    { "context": "negocios", "text": "Los tres proyectos que entregamos a tiempo este año tuvieron una reunión de arranque con el cliente; los dos que se retrasaron, no. Antes de concluir algo definitivo quiero revisar más casos, pero la señal es clara: probemos esa reunión en todos los proyectos.", "note": "Reconoce el límite de la muestra y propone una acción proporcional." }
+  ],
+  "incorrect": [
+    { "text": "Mi vecino compró un auto de esa marca y le salió malo, así que todos los autos de esa marca son malos.", "why": "Es una generalización apresurada: un solo caso no basta para concluir algo sobre todos. La inducción necesita varios casos variados y una conclusión proporcional." },
+    { "text": "Todos los mamíferos tienen pulmones; el delfín es un mamífero; por lo tanto, el delfín tiene pulmones.", "why": "Es un argumento deductivo: va de una regla general a un caso particular. La inducción hace el camino inverso, de los casos a la regla." },
+    { "text": "Las tres personas que conozco que madrugan son exitosas; por lo tanto, madrugar garantiza el éxito.", "why": "La muestra es pequeña y no representativa, y la conclusión es absoluta («garantiza»). Además confunde coincidencia con causa." }
+  ],
+  "mistakes": [
+    "Generalizar a partir de uno o dos casos (generalización apresurada).",
+    "Elegir solo los casos que confirman tu idea e ignorar los que la contradicen.",
+    "Presentar la conclusión como una verdad absoluta en lugar de una conclusión probable.",
+    "Usar casos casi idénticos entre sí, lo que debilita el patrón.",
+    "Inventar casos o datos para que el patrón parezca más fuerte."
+  ],
+  "differences": [
+    { "vs": "argumento-deductivo", "text": "La deducción va de lo general a lo particular y, si las premisas son verdaderas y la forma es válida, la conclusión es necesaria. La inducción va de lo particular a lo general y su conclusión solo es probable." },
+    { "vs": "ejemplificacion", "text": "La ejemplificación usa un caso para aclarar una idea ya planteada; el argumento inductivo usa varios casos para probar que la conclusión es razonable. Un ejemplo ilustra; varios casos bien elegidos argumentan." },
+    { "vs": "argumento-evidencias", "text": "El argumento basado en evidencias puede apoyarse en documentos, registros o pruebas de cualquier tipo; la inducción es una forma específica de razonar que generaliza a partir de casos observados. Muchas veces se combinan." },
+    { "vs": "argumento-analogia", "text": "La analogía razona de un caso a otro caso parecido; la inducción razona de muchos casos a una regla general." }
+  ],
+  "naturalness": [
+    "Usa casos que hayas vivido u observado tú: se cuentan con más detalle y suenan auténticos.",
+    "Dale a cada caso una sola frase con un detalle concreto; no los conviertas en historias largas.",
+    "Usa palabras prudentes como «todo indica», «suele pasar» o «en lo que he visto»: te hacen más creíble, no menos.",
+    "Si alguien te da un caso contrario, reconócelo; eso demuestra que razonas con honestidad."
+  ],
+  "identify": [
+    {
+      "type": "single",
+      "prompt": "¿Cuál de estas frases es un argumento inductivo?",
+      "options": [
+        "Todos los empleados deben registrar su entrada; tú eres empleado; por lo tanto, debes registrarla.",
+        "Probé la nueva ruta el lunes, el miércoles y el viernes, y las tres veces llegué antes. Parece que es más rápida.",
+        "Si no practicas, no mejorarás.",
+        "Esta ruta es como un atajo secreto que nadie conoce."
+      ],
+      "answers": [1],
+      "explanation": "Parte de tres observaciones concretas y llega a una conclusión general presentada como probable («parece»).",
+      "optionNotes": [
+        "Es un razonamiento deductivo: aplica una regla general a un caso.",
+        "Correcta: varios casos llevan a una conclusión probable.",
+        "Es una afirmación condicional sin casos que la respalden.",
+        "Es un símil, no un razonamiento."
+      ]
+    },
+    {
+      "type": "multi",
+      "prompt": "Selecciona las frases que caen en una generalización apresurada.",
+      "options": [
+        "Un mesero me trató mal en ese restaurante; nunca contratan buena gente.",
+        "En las cinco ferias a las que fuimos este año, los clientes preguntaron por envíos; vale la pena ofrecerlos.",
+        "Mi primo estudió esa carrera y no encontró trabajo; esa carrera no sirve.",
+        "En los últimos cuatro trimestres, las campañas con video tuvieron más respuesta que las de solo texto en nuestra cuenta; conviene priorizarlas."
+      ],
+      "answers": [0, 2],
+      "explanation": "Las opciones correctas sacan una conclusión sobre todos a partir de un solo caso. Las otras se apoyan en varios casos repetidos y concluyen con prudencia.",
+      "optionNotes": [
+        "Correcta: un solo mesero no representa a todo el personal.",
+        "Es una inducción razonable: cinco casos y una conclusión proporcional.",
+        "Correcta: un caso aislado no prueba nada sobre una carrera entera.",
+        "Es una inducción razonable basada en datos propios repetidos."
+      ]
+    },
+    {
+      "type": "single",
+      "prompt": "Te preguntan en una entrevista: «¿Por qué dice que trabaja bien bajo presión?». ¿Qué respuesta usa mejor un argumento inductivo?",
+      "options": [
+        "Porque soy una persona muy tranquila.",
+        "Porque quien trabaja bajo presión siempre da lo mejor de sí.",
+        "Porque en el cierre fiscal, en la mudanza de oficinas y en la auditoría del año pasado entregué todo a tiempo sin perder la calma.",
+        "Porque la presión es como el fuego que forja el acero."
+      ],
+      "answers": [2],
+      "explanation": "Presenta tres situaciones concretas y distintas que sostienen la conclusión.",
+      "optionNotes": [
+        "Es una afirmación sin respaldo.",
+        "Es una generalización sin casos que la sostengan.",
+        "Correcta: tres casos variados respaldan la conclusión.",
+        "Es una metáfora; puede adornar, pero no prueba."
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "type": "transform",
+      "instruction": "Transforma la afirmación en un argumento inductivo con al menos tres casos concretos.",
+      "original": "Leer en voz alta mejora la forma de hablar.",
+      "hints": ["Piensa en situaciones distintas: tú, alguien de tu familia, un compañero de clase o de trabajo.", "Cierra con una conclusión prudente: «todo indica», «en lo que he visto»."],
+      "solutions": [
+        "Mi hermana leía cuentos en voz alta a sus hijos y hoy habla con más soltura; un compañero ensayaba sus reportes leyéndolos en voz alta y dejó de trabarse; yo empecé a hacerlo hace dos meses y ya noto menos muletillas. Todo indica que leer en voz alta ayuda.",
+        "En el taller, quienes leían en voz alta cada semana terminaron hablando con más ritmo; en mi casa, mi papá lo hace para preparar sus juntas y se nota; y a mí me pasó lo mismo antes del concurso. No creo que sea casualidad."
+      ]
+    },
+    {
+      "type": "transform",
+      "instruction": "Corrige esta generalización apresurada convirtiéndola en una inducción bien construida.",
+      "original": "Un cliente se quejó del nuevo menú, así que a nadie le gusta.",
+      "hints": ["Un solo caso no basta: ¿qué otros casos necesitarías revisar?", "Ajusta la conclusión para que sea proporcional a lo que observaste."],
+      "solutions": [
+        "Un cliente se quejó del nuevo menú. Antes de concluir algo, preguntemos a los clientes de toda la semana; si varios coinciden, sabremos que hay que cambiarlo.",
+        "Esta semana tres mesas distintas, en horarios distintos, pidieron el platillo que quitamos. Empieza a parecer que el menú nuevo dejó fuera algo que nuestros clientes valoran."
+      ]
+    },
+    {
+      "type": "construct",
+      "instruction": "Crea un argumento inductivo para convencer a tu equipo de adoptar un hábito de trabajo, usando solo casos de tu experiencia.",
+      "original": null,
+      "hints": ["Elige un hábito concreto: agenda previa, pausas, revisión en parejas…", "Usa casos variados y termina con una propuesta proporcional, como una prueba."],
+      "solutions": [
+        "Las tres juntas en las que enviamos la agenda un día antes terminaron a tiempo; las dos en las que no la enviamos se alargaron. Les propongo probarlo un mes y ver si el patrón se mantiene.",
+        "Cuando revisamos en parejas el informe de enero, el de marzo y el de junio, ninguno regresó con correcciones. Los que revisamos solos, sí. Hagamos de la revisión en parejas nuestra regla."
+      ]
+    }
+  ],
+  "oral": [
+    { "prompt": "Habla 45 segundos sobre un hábito que te ha funcionado. Sostén tu conclusión con al menos tres casos concretos.", "context": "cotidiano", "prepSeconds": 20, "speakSeconds": 45, "minUses": 1 },
+    { "prompt": "Explica en 60 segundos a un posible cliente por qué tu servicio puede servirle, apoyándote en casos de otros clientes sin exagerar la conclusión.", "context": "ventas", "prepSeconds": 30, "speakSeconds": 60, "minUses": 1 },
+    { "prompt": "En un debate de 90 segundos, defiende una postura con dos argumentos inductivos distintos y reconoce un caso que no encaja en el patrón.", "context": "debate", "prepSeconds": 40, "speakSeconds": 90, "minUses": 2 }
+  ],
+  "professional": {
+    "context": "entrevista",
+    "prompt": "Te preguntan: «¿Cuál es su mayor fortaleza?». Responde en 60 segundos con un argumento inductivo: tres situaciones distintas de tu experiencia que lleven a la conclusión."
+  },
+  "combinesWith": ["tricolon", "ejemplificacion", "concesion", "anecdota-personal"],
+  "selfCheck": [
+    "Puedo explicar con mis palabras qué es un argumento inductivo.",
+    "Distingo un argumento inductivo de uno deductivo.",
+    "Reconozco una generalización apresurada cuando la escucho.",
+    "Elijo casos variados y presento mi conclusión como probable.",
+    "Uso casos de mi experiencia al hablar sin que suene a lista memorizada."
+  ]
+}

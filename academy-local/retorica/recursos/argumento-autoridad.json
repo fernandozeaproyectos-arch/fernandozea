@@ -1,0 +1,238 @@
+{
+  "id": "argumento-autoridad",
+  "level": "intermedio",
+  "pronunciation": null,
+  "alsoIn": [],
+  "simple": "Es apoyar lo que dices en la opinión de alguien que sabe de verdad del tema y a quien el público puede consultar o verificar.",
+  "technical": "Tipo de argumento (en latín, ex auctoritate) que respalda una afirmación con el juicio o el testimonio experto de una fuente competente en ese campo. Es razonable cuando la fuente es identificable, conoce el tema específico, no tiene un interés que sesgue su opinión y lo que afirma puede contrastarse; cuando no cumple esas condiciones se convierte en la falacia ad verecundiam.",
+  "purpose": "Suma credibilidad (ethos prestado) a tu mensaje cuando tú no eres el especialista, y le muestra al público que tu postura no es un capricho sino algo respaldado por quien conoce el tema.",
+  "when": "Úsalo cuando el tema requiere conocimiento técnico que tú no tienes o cuando necesitas respaldar una decisión ante personas que dudan. No lo uses para cerrar la conversación ni como sustituto de las razones: una autoridad abre la puerta, pero las razones y la evidencia son las que convencen.",
+  "how": [
+    "Pregúntate quién sabe realmente de este tema específico, no quién es famoso o quién manda.",
+    "Nombra la fuente con precisión suficiente para que se pueda verificar: su función, su especialidad o el documento exacto.",
+    "Explica por qué esa fuente es competente en este tema concreto.",
+    "Agrega la razón o la evidencia que la propia fuente ofrece, no solo su conclusión.",
+    "Deja la puerta abierta a la verificación: di dónde se puede consultar o cómo comprobarlo."
+  ],
+  "formula": "Según [fuente competente en el tema], [afirmación], porque [razón o evidencia que esa fuente ofrece]. Puedes consultarlo en [dónde verificarlo].",
+  "formulaNote": "Es una forma de construirlo, no la única. Lo esencial es que la fuente sea pertinente y verificable, y que acompañes su opinión con una razón; también puedes empezar por la razón y cerrar con la fuente.",
+  "ordinary": {
+    "before": "Tienes que dormir más, en serio, créeme.",
+    "after": "La médica que te revisó el mes pasado te dijo que el cansancio que sientes viene, en buena parte, de dormir poco; ella conoce tus análisis mejor que nadie. Si quieres, revisemos juntos sus indicaciones por escrito."
+  },
+  "examples": [
+    {
+      "context": "cotidiano",
+      "text": "La nutrióloga que lleva mi caso me pidió reducir el azúcar en la cena, no por una moda, sino porque mis análisis de glucosa salieron altos. Por eso hoy prefiero fruta en lugar de pastel.",
+      "note": "Fuente cercana, competente en el tema y con una razón concreta basada en los datos del propio hablante."
+    },
+    {
+      "context": "liderazgo",
+      "text": "El manual de seguridad de nuestra planta indica, en su apartado de trabajo en altura, que nadie sube a la plataforma sin arnés, aunque sea por un minuto. No es mi opinión: es el procedimiento que todos firmamos y que pueden revisar en el tablero de la entrada.",
+      "note": "Cita un documento institucional preciso y dice dónde consultarlo; la autoridad es la norma, no el jefe."
+    },
+    {
+      "context": "certamen",
+      "text": "Cuando el jurado me pidió hablar de salud emocional, quise ser responsable: antes de dar consejos, consulté con la psicóloga del programa juvenil donde soy voluntaria. Ella me explicó que pedir ayuda a tiempo es una señal de fortaleza, y eso es lo que hoy quiero transmitir.",
+      "note": "Reconoce los límites propios y se apoya en una especialista del propio entorno, lo que refuerza el ethos de la candidata."
+    },
+    {
+      "context": "negocios",
+      "text": "Antes de firmar, le pedí al contador del despacho que revisara el esquema fiscal de la propuesta. Su conclusión fue que, tal como está redactado el contrato, asumiríamos impuestos que hoy no tenemos presupuestados. Les comparto su dictamen por escrito para que lo revisen ustedes también.",
+      "note": "La fuente es experta en el punto exacto en discusión y su opinión se entrega para verificación."
+    },
+    {
+      "context": "debate",
+      "text": "Mi oponente afirma que el puente es seguro, pero la ingeniera estructural que lo inspeccionó para el municipio dejó por escrito que requiere refuerzo antes de permitir el paso de vehículos pesados. Su informe es público y cualquiera puede solicitarlo en el ayuntamiento.",
+      "note": "Contrapone una afirmación general con el juicio documentado de la especialista que revisó el caso concreto."
+    },
+    {
+      "context": "ventas",
+      "text": "Usted no tiene por qué creerme a mí: el manual del fabricante, que viene en la caja, indica que este equipo necesita mantenimiento cada seis meses para conservar la garantía. Por eso le propongo incluir el plan de servicio.",
+      "note": "El vendedor se aparta y deja hablar a una fuente verificable que el cliente puede revisar en ese momento."
+    },
+    {
+      "context": "entrevista",
+      "text": "En mi empleo anterior seguí las recomendaciones del área jurídica para actualizar nuestros contratos con proveedores; ellos conocían la normativa al detalle y yo coordiné la implementación. Aprendí a reconocer cuándo una decisión necesita la voz del especialista.",
+      "note": "Muestra criterio profesional: saber a quién consultar también es una competencia."
+    }
+  ],
+  "incorrect": [
+    {
+      "text": "Un actor muy famoso dice que este suplemento le cambió la vida, así que seguro funciona.",
+      "why": "Autoridad irrelevante: ser famoso no da conocimiento sobre salud o nutrición. Es la forma más común de la falacia ad verecundiam."
+    },
+    {
+      "text": "Los expertos coinciden en que nuestro método es el mejor del mercado.",
+      "why": "Autoridad anónima y no verificable: ¿qué expertos?, ¿en qué?, ¿dónde lo dijeron? Si no se puede comprobar, no respalda nada."
+    },
+    {
+      "text": "Lo dijo el director, así que no hay nada más que discutir.",
+      "why": "Confunde autoridad jerárquica con autoridad de conocimiento y la usa para cerrar el debate. Un cargo da poder de decisión, no convierte una opinión en verdad."
+    },
+    {
+      "text": "El fabricante asegura que su producto es el más seguro, y él lo sabe mejor que nadie.",
+      "why": "Fuente interesada: quien gana con la conclusión no es una autoridad imparcial. Conviene contrastarlo con una fuente independiente."
+    }
+  ],
+  "mistakes": [
+    "Citar a alguien por su fama o su cargo, aunque no sea experto en ese tema específico.",
+    "Usar fórmulas vagas como «los expertos dicen» o «está comprobado» sin decir quién ni dónde.",
+    "Inventar o atribuir frases a personas que nunca las dijeron; si no puedes verificar una cita, no la uses.",
+    "Presentar la opinión de la autoridad como si eliminara toda discusión, en lugar de sumarla a tus razones.",
+    "Ignorar que la fuente tiene un interés en la conclusión o que otras fuentes igual de competentes opinan distinto."
+  ],
+  "differences": [
+    {
+      "vs": "testimonio",
+      "text": "El testimonio narra lo que alguien vivió en primera persona y conecta por la emoción; el argumento de autoridad aporta el juicio de alguien que sabe del tema y convence por su competencia. Un paciente da testimonio; su médica es la autoridad."
+    },
+    {
+      "vs": "argumento-evidencias",
+      "text": "La autoridad se apoya en quién lo dice; la evidencia, en lo que muestran los hechos, los registros o los documentos. Lo más sólido es combinarlas: la especialista y las pruebas en las que ella se basa."
+    },
+    {
+      "vs": "argumento-inductivo",
+      "text": "Ambos ofrecen conclusiones probables, no seguras. La inducción generaliza a partir de casos observados; la autoridad confía en que alguien competente ya hizo ese análisis. Por eso una autoridad bien elegida aumenta la probabilidad, pero no garantiza la verdad."
+    }
+  ],
+  "naturalness": [
+    "Prefiere fuentes cercanas y concretas («la contadora del despacho») a nombres lejanos que el público no puede verificar.",
+    "Di la fuente con naturalidad, como parte de la historia de cómo llegaste a tu conclusión, no como un escudo.",
+    "Cita una sola autoridad bien elegida; una lista de nombres suena a que te falta confianza en tus razones.",
+    "Muestra humildad: «yo no soy especialista, por eso consulté a quien sí lo es» suma credibilidad en lugar de restarla.",
+    "Ofrece el documento o el dato de contacto cuando sea posible; invitar a verificar demuestra seguridad."
+  ],
+  "identify": [
+    {
+      "type": "single",
+      "prompt": "¿Cuál de estas frases usa un argumento de autoridad de forma legítima?",
+      "options": [
+        "Mi influencer favorita dice que este método de ahorro es infalible.",
+        "Según el reglamento del condominio, artículo 12, las mascotas deben circular con correa en las áreas comunes; lo pueden revisar en la administración.",
+        "Todo el mundo sabe que madrugar te hace más exitoso.",
+        "Si no me haces caso, te vas a arrepentir."
+      ],
+      "answers": [1],
+      "explanation": "La fuente (el reglamento) es pertinente para el tema, está identificada con precisión y se indica dónde verificarla.",
+      "optionNotes": [
+        "Autoridad irrelevante: la popularidad no da conocimiento financiero, y «infalible» exagera.",
+        "Correcta: fuente competente, precisa y verificable.",
+        "Es un argumento de popularidad (ad populum), no de autoridad, y además no es verificable.",
+        "Es una amenaza, no un argumento."
+      ]
+    },
+    {
+      "type": "multi",
+      "prompt": "Selecciona todas las frases que cometen la falacia de autoridad (autoridad irrelevante, anónima o falsa).",
+      "options": [
+        "Un campeón de futbol recomienda esta aplicación de inversiones, así que es confiable.",
+        "La pediatra que atiende a mi hijo me indicó esperar a los seis meses para introducir sólidos.",
+        "Científicos de todo el mundo ya demostraron que este té cura el estrés.",
+        "El dictamen del perito que revisó la instalación eléctrica indica que hay que cambiar el cableado."
+      ],
+      "answers": [0, 2],
+      "explanation": "El deportista no es experto en inversiones (autoridad irrelevante) y «científicos de todo el mundo» es una autoridad anónima e imposible de verificar, además de exagerar la conclusión.",
+      "optionNotes": [
+        "Falacia: la fama en un campo no da autoridad en otro.",
+        "Legítima: especialista en el tema, que conoce el caso concreto.",
+        "Falacia: fuente anónima, vaga y con una conclusión exagerada.",
+        "Legítima: experto técnico que revisó precisamente esa instalación."
+      ]
+    },
+    {
+      "type": "single",
+      "prompt": "En una reunión alguien te pregunta: «¿Y eso quién lo dice?». ¿Qué respuesta fortalece mejor tu argumento?",
+      "options": [
+        "Lo dicen muchas personas que saben del tema.",
+        "Lo digo yo, que llevo años aquí.",
+        "Lo indica el informe de auditoría interna del trimestre, en la página de hallazgos; se los reenvío en este momento para que lo revisen.",
+        "Lo leí en algún lado, pero estoy seguro de que es verdad."
+      ],
+      "answers": [2],
+      "explanation": "Identifica una fuente competente, señala la parte exacta y ofrece verificarla de inmediato.",
+      "optionNotes": [
+        "Vaga: «muchas personas» no se puede verificar.",
+        "La antigüedad aporta experiencia, pero aquí se usa para evitar dar una fuente.",
+        "Correcta: fuente precisa, pertinente y verificable.",
+        "Fuente desconocida: la seguridad personal no sustituye la verificación."
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "type": "transform",
+      "instruction": "Convierte esta frase en un argumento de autoridad legítimo, con una fuente pertinente y verificable.",
+      "original": "Créeme, esta silla es mejor para tu espalda.",
+      "hints": [
+        "¿Quién sabe realmente de espaldas y posturas? No el vendedor ni tú.",
+        "Agrega por qué lo dice esa persona y cómo podría comprobarse."
+      ],
+      "solutions": [
+        "La fisioterapeuta que me trató la lumbalgia me recomendó una silla con soporte lumbar ajustable, porque mantiene la curva natural de la espalda; si quieres, te paso su indicación por escrito.",
+        "El área de salud ocupacional de la empresa evaluó nuestros puestos y recomendó sillas con respaldo regulable; su guía está en la intranet, en la sección de bienestar."
+      ]
+    },
+    {
+      "type": "transform",
+      "instruction": "Corrige esta falacia de autoridad: sustituye la fuente vaga por una fuente competente y verificable, y añade una razón.",
+      "original": "Todos los expertos dicen que trabajar desde casa es mejor.",
+      "hints": [
+        "Reduce la afirmación a algo concreto que una fuente específica pueda respaldar.",
+        "Elige una fuente de tu propio contexto que haya analizado el tema."
+      ],
+      "solutions": [
+        "La responsable de recursos humanos analizó nuestros reportes del último semestre y concluyó que, en mi área, el trabajo remoto dos días por semana no afectó las entregas; su análisis está en el informe que circuló el lunes.",
+        "Nuestra coordinadora de proyectos revisó los tiempos de entrega del equipo antes y después del esquema híbrido y no encontró retrasos; propongo que lo revisemos juntos antes de decidir si lo ampliamos."
+      ]
+    },
+    {
+      "type": "construct",
+      "instruction": "Crea un argumento de autoridad para convencer a tu equipo de adoptar un nuevo protocolo. Incluye la fuente, por qué es competente y cómo verificarla.",
+      "original": null,
+      "hints": [
+        "Piensa en una fuente interna: un manual, un comité, una especialista de la organización.",
+        "Cierra invitando a consultar la fuente, no exigiendo obediencia."
+      ],
+      "solutions": [
+        "El comité de protección civil del edificio, que se capacitó con bomberos, actualizó la ruta de evacuación: ahora salimos por la escalera norte porque la sur será remodelada. El plano está junto al elevador y en el correo de esta mañana.",
+        "La encargada de calidad revisó las devoluciones del mes y encontró que la mayoría venían de empaques mal sellados; por eso propone verificar cada caja antes de enviarla. Su reporte está en la carpeta compartida."
+      ]
+    }
+  ],
+  "oral": [
+    {
+      "prompt": "Explica durante 45 segundos a un familiar por qué deberías cambiar un hábito de salud, apoyándote en la recomendación de un especialista que conozca tu caso.",
+      "context": "cotidiano",
+      "prepSeconds": 15,
+      "speakSeconds": 45,
+      "minUses": 1
+    },
+    {
+      "prompt": "Defiende en 60 segundos, ante tu equipo, una decisión de trabajo citando dos fuentes competentes y verificables (un documento interno y una persona especialista). Di cómo pueden comprobarlas.",
+      "context": "liderazgo",
+      "prepSeconds": 20,
+      "speakSeconds": 60,
+      "minUses": 2
+    },
+    {
+      "prompt": "Participa 90 segundos en un debate: apoya tu postura en una autoridad legítima y, después, explica por qué la autoridad que usaría tu oponente no es pertinente o no es verificable, sin descalificar a nadie.",
+      "context": "debate",
+      "prepSeconds": 30,
+      "speakSeconds": 90,
+      "minUses": 2
+    }
+  ],
+  "professional": {
+    "context": "negocios",
+    "prompt": "Presentas una propuesta ante la dirección y alguien pregunta: «¿En qué te basas para decir que esto es viable?». Responde en 60 segundos con un argumento de autoridad legítimo: fuente competente, razón que ofrece y forma de verificarla."
+  },
+  "combinesWith": ["argumento-evidencias", "procatalepsis", "concesion", "anecdota-personal"],
+  "selfCheck": [
+    "Puedo explicar cuándo una autoridad es legítima y cuándo es una falacia.",
+    "Elijo fuentes competentes en el tema específico, no famosas ni simplemente jerárquicas.",
+    "Nombro mis fuentes con precisión y digo cómo verificarlas.",
+    "Acompaño la opinión de la autoridad con una razón o una evidencia.",
+    "Detecto cuando alguien usa una autoridad anónima, irrelevante o interesada."
+  ]
+}

@@ -1,0 +1,225 @@
+{
+  "id": "storytelling",
+  "level": "intermedio",
+  "pronunciation": "STO-ri-TE-ling",
+  "alsoIn": ["inspirar", "atencion"],
+  "simple": "Es contar una historia completa, con un personaje que enfrenta un problema y termina transformado, para que tu mensaje se sienta y se recuerde.",
+  "technical": "Técnica narrativa que organiza un mensaje como relato estructurado: un protagonista con un deseo o necesidad, un conflicto u obstáculo que genera tensión, un punto de giro y una resolución que muestra una transformación de la que se desprende el mensaje central.",
+  "purpose": "Convierte ideas abstractas en experiencias que el público vive junto al protagonista; genera identificación, sostiene la atención y deja una lección que se recuerda mucho más que un dato o una instrucción.",
+  "when": "Úsalo para abrir o sostener una conferencia, explicar el porqué de un cambio, presentar tu propósito o responder preguntas sobre valores. Evítalo cuando el público necesita una respuesta breve y directa, o cuando la historia no conduce a ningún mensaje claro.",
+  "how": [
+    "Define primero el mensaje: la frase que quieres que el público se lleve al final.",
+    "Elige un protagonista con quien el público pueda identificarse (tú, un cliente, un equipo) y di qué quería.",
+    "Presenta el conflicto: el obstáculo, el error o el momento de crisis que pone en riesgo lo que quería.",
+    "Narra el punto de giro y la transformación: qué decidió, qué aprendió, en qué cambió.",
+    "Conecta la transformación con tu mensaje en una sola frase y con la vida del público."
+  ],
+  "formula": "Alguien quería X → apareció un obstáculo Y → tomó la decisión Z → cambió en W → y eso significa para ti…",
+  "formulaNote": "Es un esqueleto básico para no perderte, no un molde obligatorio. Puedes empezar por el conflicto, por el final o por un detalle intrigante, siempre que estén personaje, conflicto y transformación.",
+  "ordinary": {
+    "before": "Es importante pedir ayuda cuando la necesitas.",
+    "after": "El primer mes como gerente quise demostrar que podía con todo: revisaba cada reporte de noche y no delegaba nada. Una semana antes del cierre trimestral me quedé sin voz y sin fuerzas; tuve que llamar a mi equipo y decir «no puedo solo». Ese cierre fue el mejor del año. Desde entonces sé que pedir ayuda no es rendirse: es liderar."
+  },
+  "examples": [
+    {
+      "context": "certamen",
+      "text": "A los catorce años me daba pánico leer en voz alta; en clase fingía estar enferma para no pasar al frente. Una maestra me propuso leerle solo a ella, un párrafo por semana, durante todo un semestre. El día que leí ante mi escuela entera, temblando pero completa, entendí que el valor no es no tener miedo, sino avanzar con él. Por eso hoy quiero acompañar a otros jóvenes a encontrar su voz.",
+      "note": "Personaje (ella), conflicto (pánico), giro (la propuesta), transformación y conexión con su causa."
+    },
+    {
+      "context": "negocios",
+      "text": "Cuando abrimos la panadería, horneábamos de todo para todos. Al año teníamos mucho desperdicio y poca clientela fiel. Una tarde un cliente nos dijo que venía desde lejos solo por el pan de elote. Decidimos reducir el menú a lo que hacíamos mejor. Hoy hay fila los sábados. Aprendimos que crecer a veces empieza por quitar.",
+      "note": "El negocio es el protagonista; el cambio de estrategia es la transformación."
+    },
+    {
+      "context": "liderazgo",
+      "text": "Hace dos años, nuestro equipo de soporte era el que más rotación tenía. En una salida, uno de los compañeros más callados nos confesó que se sentía invisible. Esa noche cambiamos algo pequeño: empezamos cada lunes reconociendo el trabajo de alguien con nombre y apellido. En un año, nadie de ese equipo pidió cambio de área. Lo que nos transformó no fue un bono, fue sentirnos vistos.",
+      "note": "Usa un dato propio del equipo y una transformación colectiva."
+    },
+    {
+      "context": "ventas",
+      "text": "Una clienta llegó convencida de que su sitio web no servía para nada: tenía visitas pero ninguna venta. Revisamos juntos y descubrimos que el botón de pago no funcionaba en celulares. Lo arreglamos en una tarde. A la semana me escribió: «Pensé que mi producto no le gustaba a nadie». A veces el problema no es lo que ofreces, sino el camino que le pones a tu cliente.",
+      "note": "El cliente es la protagonista; tú eres el guía que la ayuda a transformarse."
+    },
+    {
+      "context": "conferencia",
+      "text": "Mi abuelo sembró un nogal el año en que nació mi madre, sabiendo que tardaría años en dar fruto. Durante mucho tiempo los vecinos le preguntaban para qué cuidaba un árbol que no le daba nada. Cuando yo era niño, cosechábamos nueces juntos cada otoño. Hoy, cuando dudo si vale la pena un proyecto de largo plazo, pienso en ese nogal: hay esfuerzos que no son para hoy, sino para quien viene.",
+      "note": "Historia familiar con conflicto (la duda de los demás) y una lección para el presente."
+    },
+    {
+      "context": "entrevista",
+      "text": "En mi práctica profesional me encargaron un reporte que nadie quería hacer porque los datos estaban desordenados. Me equivoqué dos veces al cruzar la información y estuve a punto de entregarlo así. En lugar de eso, pedí una hora a una analista con experiencia y me enseñó a validar cada paso. Entregué tarde, pero sin errores, y desde entonces ese método es parte de mi forma de trabajar.",
+      "note": "Responde «háblame de un reto» con estructura narrativa completa y una lección aplicable."
+    }
+  ],
+  "incorrect": [
+    {
+      "text": "Una vez fui a una reunión muy importante y salió muy bien. Fue una gran experiencia y aprendí mucho.",
+      "why": "No hay conflicto, ni detalles, ni transformación concreta. Sin obstáculo no hay historia, solo un resumen."
+    },
+    {
+      "text": "Les voy a contar mi vida: nací en una ciudad pequeña, estudié la primaria, luego la secundaria, después la preparatoria, luego la universidad, y luego trabajé en varias empresas…",
+      "why": "Es una cronología, no un relato. El storytelling selecciona un conflicto y un cambio; no enumera todo lo que pasó."
+    }
+  ],
+  "mistakes": [
+    "Contar una historia que no conduce a ningún mensaje o que se olvida de conectarlo con el público.",
+    "Saltarse el conflicto: sin obstáculo, no hay tensión ni interés.",
+    "Llenar el relato de detalles irrelevantes, nombres y fechas que alargan sin aportar.",
+    "Ser siempre el héroe perfecto de tus historias; el público conecta con la vulnerabilidad, no con la presunción.",
+    "Inventar o exagerar historias presentadas como reales: si se descubre, destruye tu credibilidad."
+  ],
+  "differences": [
+    {
+      "vs": "anecdota-personal",
+      "text": "La anécdota personal es un episodio breve que viviste, a veces sin conflicto ni transformación, útil para ilustrar un punto en segundos. El storytelling es una estructura narrativa completa (personaje, conflicto, giro, transformación) que puede usar historias propias o ajenas. Una anécdota puede convertirse en storytelling si le das conflicto y transformación."
+    },
+    {
+      "vs": "apertura-narrativa",
+      "text": "La apertura narrativa usa el arranque de un relato para captar atención en los primeros segundos; el storytelling es el relato completo con su resolución y su mensaje."
+    },
+    {
+      "vs": "testimonio",
+      "text": "El testimonio presenta la experiencia real de alguien como respaldo de una idea; el storytelling es la forma de contar. Un testimonio puede narrarse con storytelling, pero también puede ser una declaración breve."
+    }
+  ],
+  "naturalness": [
+    "Cuenta la historia como se la contarías a un amigo en una sobremesa, no como si la leyeras.",
+    "Revive el momento mientras hablas: si tú lo ves, el público también lo verá.",
+    "Usa diálogo breve («y me dijo: no puedes solo») para darle vida sin alargar.",
+    "Ten preparado el final y la frase de cierre; el resto puede variar un poco cada vez.",
+    "Practica versiones de 30, 60 y 120 segundos de tus historias clave."
+  ],
+  "identify": [
+    {
+      "type": "single",
+      "prompt": "¿Cuál de estos fragmentos tiene la estructura completa de un storytelling?",
+      "options": [
+        "Ayer me tomé un café delicioso con mi hermana en el centro.",
+        "Lucía quería abrir su estudio de diseño, pero nadie la contrataba sin experiencia. Decidió trabajar gratis para tres organizaciones sociales; esos proyectos le dieron su portafolio y hoy tiene su propio estudio.",
+        "Imagina que entras a una sala llena de gente que espera escucharte.",
+        "El trabajo en equipo es fundamental para el éxito de cualquier organización."
+      ],
+      "answers": [1],
+      "explanation": "Hay protagonista con un deseo (abrir su estudio), un obstáculo (sin experiencia), una decisión (trabajar para organizaciones) y una transformación (tiene su estudio).",
+      "optionNotes": [
+        "Es un episodio sin conflicto ni transformación: apenas una anécdota.",
+        "Correcta: personaje, conflicto, giro y transformación.",
+        "Es una visualización: invita a imaginar, no narra.",
+        "Es una afirmación general, sin historia."
+      ]
+    },
+    {
+      "type": "multi",
+      "prompt": "Selecciona los elementos indispensables para que un relato funcione como storytelling.",
+      "options": [
+        "Un protagonista con un deseo o una necesidad.",
+        "Un conflicto u obstáculo.",
+        "Una transformación conectada con el mensaje.",
+        "Fechas exactas y nombres completos de todas las personas."
+      ],
+      "answers": [0, 1, 2],
+      "explanation": "Protagonista, conflicto y transformación son el núcleo de la estructura narrativa. Los datos exactos son opcionales y a veces estorban.",
+      "optionNotes": [
+        "Correcta: sin alguien que quiera algo, no hay historia.",
+        "Correcta: el conflicto genera la tensión que sostiene la atención.",
+        "Correcta: la transformación es donde vive el mensaje.",
+        "No es indispensable; demasiados datos distraen y pueden comprometer la privacidad."
+      ]
+    },
+    {
+      "type": "single",
+      "prompt": "En un certamen te preguntan por qué elegiste tu causa social. ¿Qué respuesta usa storytelling?",
+      "options": [
+        "Porque creo que todos merecemos oportunidades y la educación es la base de todo.",
+        "Porque la educación, la educación y la educación cambian vidas.",
+        "Cuando era voluntaria en una biblioteca comunitaria conocí a un niño que no sabía leer a los diez años y se escondía para que nadie lo notara. Lo acompañé cada sábado; meses después me leyó un cuento completo. Ese día supe que esta sería mi causa.",
+        "¿Qué sería de nosotros sin la educación?"
+      ],
+      "answers": [2],
+      "explanation": "Presenta un personaje, un conflicto (no sabía leer y se escondía), un proceso y una transformación que explica la elección de la causa.",
+      "optionNotes": [
+        "Es una opinión general sin relato.",
+        "Es una repetición enfática (epizeuxis), no una historia.",
+        "Correcta: estructura narrativa completa conectada con la causa.",
+        "Es una pregunta retórica."
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "type": "transform",
+      "instruction": "Transforma esta idea en un storytelling breve (4 a 6 frases) con personaje, conflicto y transformación.",
+      "original": "La puntualidad es importante en el trabajo.",
+      "hints": [
+        "Piensa en alguien (tú o un personaje verosímil) a quien la impuntualidad le costó algo concreto.",
+        "Cierra con lo que cambió después y con la frase que resume la lección."
+      ],
+      "solutions": [
+        "En mi primer trabajo llegué tarde a la presentación con el cliente más grande del año; cuando entré, mi jefa ya había empezado sin mí y nunca supe si me habrían dado la oportunidad de hablar. Esa noche puse tres alarmas y empecé a salir veinte minutos antes. Meses después me eligieron para liderar una cuenta porque «siempre estás cuando se te necesita». Ahí entendí que la puntualidad es la primera forma de decir «me importas».",
+        "Andrés era el mejor diseñador del despacho, pero siempre entregaba un día tarde. Un día perdimos un concurso por una hora de retraso. Él mismo pidió que el equipo le ayudara a planear con fechas internas. Hoy entrega antes que nadie y dice que su talento no cambió: cambió su respeto por el tiempo de los demás."
+      ]
+    },
+    {
+      "type": "transform",
+      "instruction": "Convierte este argumento de venta en un storytelling centrado en el cliente como protagonista.",
+      "original": "Nuestro software ahorra tiempo en la facturación.",
+      "hints": [
+        "El protagonista es un cliente con un problema concreto, no tu producto.",
+        "Muestra cómo era su día antes y cómo es después; tu producto es la herramienta del giro."
+      ],
+      "solutions": [
+        "Don Ramiro tiene una ferretería y cada fin de mes se quedaba hasta la madrugada haciendo facturas a mano; su hija le reclamaba que ya ni cenaban juntos. Empezó a usar el sistema con miedo de no entenderlo. El primer cierre terminó antes de las seis. Ahora me dice que lo que recuperó no fueron horas, fueron cenas.",
+        "Una contadora independiente me contó que perdía clientes porque tardaba en facturar. Probamos juntas el sistema durante una semana; el viernes ya había enviado todo y le quedó tiempo para buscar dos clientes nuevos. Su problema nunca fue el talento, era el tiempo."
+      ]
+    },
+    {
+      "type": "construct",
+      "instruction": "Crea un storytelling original de un minuto para abrir una presentación sobre la importancia de escuchar.",
+      "original": null,
+      "hints": [
+        "Busca un momento en el que no escuchar (o escuchar a tiempo) cambió un resultado.",
+        "Usa un detalle concreto y un diálogo breve para hacerlo vívido."
+      ],
+      "solutions": [
+        "Durante meses, mi equipo me pidió mover la junta semanal y yo respondía que no había tiempo para cambios. Un día, una compañera me dijo en voz baja: «No es la hora, es que nadie habla porque llegamos agotados». Movimos la junta al martes por la mañana y en la primera sesión salieron tres ideas que llevábamos meses necesitando. Ese día aprendí que escuchar no es esperar tu turno para hablar: es estar dispuesto a cambiar.",
+        "Mi papá reparaba bicicletas en la cochera. Un niño llegó con una bici que «hacía un ruido raro»; mi papá, sin escuchar, cambió la cadena. El ruido siguió. Volvió a preguntarle y el niño le explicó que solo sonaba en las bajadas: eran los frenos. Mi papá le devolvió el dinero de la cadena y me dijo: «Primero se escucha, luego se arregla». Hoy les traigo esa lección."
+      ]
+    }
+  ],
+  "oral": [
+    {
+      "prompt": "Cuenta en 60 segundos una historia real en la que un error te enseñó algo. Asegúrate de incluir personaje, conflicto y transformación.",
+      "context": "cotidiano",
+      "prepSeconds": 30,
+      "speakSeconds": 60,
+      "minUses": 1
+    },
+    {
+      "prompt": "En 90 segundos, explica por qué tu equipo debe adoptar un cambio, contando la historia de un cliente o compañero que vivió el problema que ese cambio resuelve.",
+      "context": "liderazgo",
+      "prepSeconds": 40,
+      "speakSeconds": 90,
+      "minUses": 1
+    },
+    {
+      "prompt": "Abre una conferencia de dos minutos con un storytelling, desarrolla tu idea central y cierra regresando a la historia del inicio.",
+      "context": "conferencia",
+      "prepSeconds": 60,
+      "speakSeconds": 120,
+      "minUses": 1
+    }
+  ],
+  "professional": {
+    "context": "entrevista",
+    "prompt": "Te dicen: «Háblame de una ocasión en la que superaste un reto importante». Responde en 90 segundos con un storytelling completo y cierra con lo que aportarías al puesto gracias a esa experiencia."
+  },
+  "combinesWith": ["suspenso-narrativo", "lenguaje-sensorial", "cierre-circular", "llamado-accion"],
+  "selfCheck": [
+    "Puedo explicar los elementos de un storytelling: personaje, conflicto, giro y transformación.",
+    "Distingo un storytelling de una simple anécdota o de una cronología.",
+    "Tengo al menos dos historias propias listas para contar en uno o dos minutos.",
+    "Conecto cada historia con un mensaje claro y con la vida de mi público.",
+    "Cuento historias con naturalidad, sin leerlas ni memorizarlas palabra por palabra."
+  ]
+}

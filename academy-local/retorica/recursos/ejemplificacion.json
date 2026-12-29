@@ -1,0 +1,162 @@
+{
+  "id": "ejemplificacion",
+  "level": "principiante",
+  "pronunciation": null,
+  "alsoIn": ["argumentos"],
+  "simple": "Es aterrizar una idea general con un caso concreto para que el público la vea en acción: «la puntualidad es respeto; por ejemplo, llegar cinco minutos antes a una entrevista».",
+  "technical": "Estrategia explicativa que ilustra una afirmación general, abstracta o poco familiar mediante uno o varios casos particulares que pertenecen a la misma categoría. El ejemplo concreta el concepto, lo vuelve verificable para el oyente y, en contextos argumentativos, puede funcionar como ilustración o como apoyo de una generalización.",
+  "purpose": "Convierte ideas abstractas en escenas que el público puede imaginar y comprobar, reduce malentendidos y hace que tu mensaje se sienta cercano y creíble.",
+  "when": "Úsala inmediatamente después de cualquier idea abstracta, consejo o principio. Evita ejemplos inventados presentados como reales, ejemplos que contradicen tu idea o tantos ejemplos que el público olvida el punto central.",
+  "how": [
+    "Formula la idea general que quieres comunicar.",
+    "Pregúntate: «¿Cómo se ve esto en la vida real?» y busca un caso concreto, de preferencia vivido o fácil de imaginar.",
+    "Introdúcelo con un marcador claro: «por ejemplo», «pongamos el caso de», «imagina que», «como cuando».",
+    "Describe el caso con detalles específicos: quién, dónde, qué pasó.",
+    "Vuelve a conectar el ejemplo con la idea general para cerrar."
+  ],
+  "formula": "Idea general + «por ejemplo» + caso concreto + vínculo con la idea.",
+  "formulaNote": "Es una estructura útil, pero no la única. También puedes empezar por el ejemplo y luego revelar la idea, o usar varios ejemplos breves de contextos distintos.",
+  "ordinary": {
+    "before": "Escuchar activamente mejora tus relaciones.",
+    "after": "Escuchar activamente mejora tus relaciones. Por ejemplo, la próxima vez que un compañero te cuente un problema, en lugar de darle una solución de inmediato, pregúntale: «¿Y tú qué has pensado?». Vas a notar cómo cambia la conversación."
+  },
+  "examples": [
+    { "context": "entrevista", "text": "Me considero una persona organizada. Por ejemplo, en mi trabajo anterior creé un tablero compartido de pendientes que el equipo sigue usando hasta hoy.", "note": "Una afirmación sobre uno mismo se vuelve creíble con un caso concreto y propio." },
+    { "context": "liderazgo", "text": "Reconocer el trabajo bien hecho no cuesta nada. Pongamos el caso de una reunión semanal: dedicar los primeros dos minutos a agradecer un logro específico cambia el tono de todo lo demás.", "note": "Pasa de un principio a una acción que cualquier líder puede replicar." },
+    { "context": "certamen", "text": "Para mí, la empatía se demuestra en lo pequeño: como cuando en mi comunidad organizamos traductores voluntarios para que las personas mayores pudieran entender sus citas médicas.", "note": "El ejemplo vivido convierte un valor en un hecho." },
+    { "context": "ventas", "text": "Nuestro servicio se adapta a tu ritmo. Por ejemplo, si un mes tienes menos pedidos, puedes pausar tu plan sin penalización y reactivarlo cuando lo necesites.", "note": "Un beneficio general se vuelve concreto y comprobable." },
+    { "context": "conferencia", "text": "Un error también puede ser una pista. Imagina a una repostera a la que se le pasa el tiempo de horneado y las galletas salen más crujientes de lo planeado; en lugar de tirarlas, las ofrece como una variedad nueva y sus clientes la piden cada semana.", "note": "Ejemplo hipotético presentado con honestidad («imagina»), sin atribuirlo a personas ni marcas reales." },
+    { "context": "cotidiano", "text": "Los hábitos pequeños cuentan. Yo, por ejemplo, empecé a dejar mi ropa lista la noche anterior y ahora salgo de casa sin prisas.", "note": "Ejemplo personal breve que cualquiera puede probar." },
+    { "context": "debate", "text": "Las normas claras reducen conflictos. Piensa en cualquier juego de mesa: cuando todos leen las reglas antes de empezar, casi nadie discute a mitad de la partida.", "note": "Ejemplo de la misma categoría (situaciones con reglas) que vuelve tangible la tesis." }
+  ],
+  "incorrect": [
+    { "text": "La creatividad es importante. Por ejemplo, la creatividad es muy importante en muchos ámbitos.", "why": "No aporta ningún caso concreto: repite la idea con otras palabras. Eso es redundancia, no ejemplificación." },
+    { "text": "Ser puntual demuestra respeto. Por ejemplo, ayer llegué tarde a una reunión y nadie dijo nada.", "why": "El ejemplo contradice o debilita la idea en lugar de ilustrarla." },
+    { "text": "La motivación es como el combustible de un auto.", "why": "Es una analogía o un símil: trae un caso de otro ámbito. El ejemplo debe ser un caso real o posible de la misma categoría." }
+  ],
+  "mistakes": [
+    "Dar ejemplos vagos que siguen siendo abstractos («en muchas situaciones de la vida»).",
+    "Inventar historias o datos y presentarlos como reales.",
+    "Usar ejemplos que tu público no reconoce o que solo entienden los expertos.",
+    "Acumular demasiados ejemplos y perder la idea principal.",
+    "Olvidar volver a la idea general después del ejemplo."
+  ],
+  "differences": [
+    { "vs": "analogia", "text": "El ejemplo es un caso de la misma categoría que la idea (para ilustrar la puntualidad, una persona que llega antes a su cita). La analogía trae una situación de otro ámbito con estructura parecida (la puntualidad es como el ritmo en una orquesta)." },
+    { "vs": "anecdota-personal", "text": "La anécdota personal es un relato con desarrollo narrativo (inicio, tensión, desenlace) vivido por quien habla. Un ejemplo puede ser una sola frase y no necesita ser propio ni narrativo; una anécdota puede funcionar como ejemplo extenso." },
+    { "vs": "argumento-inductivo", "text": "Un solo ejemplo ilustra; varios casos reunidos para sostener una generalización forman un argumento inductivo. La ejemplificación aclara, mientras que la inducción pretende probar." },
+    { "vs": "argumento-evidencias", "text": "El ejemplo muestra cómo se ve una idea; la evidencia demuestra que es cierta mediante datos, documentos o hechos verificables. Un ejemplo hipotético nunca debe presentarse como evidencia." }
+  ],
+  "naturalness": [
+    "Ten a mano ejemplos de tu propia experiencia: son los más creíbles y los más fáciles de recordar.",
+    "Varía los marcadores: «por ejemplo», «como cuando», «pongamos el caso», «imagina que».",
+    "Usa nombres de lugares y detalles concretos, sin datos que no puedas sostener.",
+    "Si un ejemplo es hipotético, dilo con claridad («imagina…»); eso refuerza tu credibilidad.",
+    "Practica la regla «idea, ejemplo, idea» en tus conversaciones diarias."
+  ],
+  "identify": [
+    {
+      "type": "single",
+      "prompt": "¿Qué frase usa la ejemplificación correctamente?",
+      "options": [
+        "La disciplina es clave para el éxito en la vida.",
+        "La disciplina se nota en los detalles: por ejemplo, revisar tu correo a la misma hora cada mañana en lugar de abrirlo cada cinco minutos.",
+        "La disciplina es como una brújula.",
+        "¿Quién no quisiera tener más disciplina?"
+      ],
+      "answers": [1],
+      "explanation": "Presenta una idea general y la aterriza con un caso concreto de la misma categoría.",
+      "optionNotes": [
+        "Es una afirmación general sin caso concreto.",
+        "Correcta: idea general + «por ejemplo» + acción concreta.",
+        "Es un símil, trae un objeto de otro ámbito.",
+        "Es una pregunta retórica."
+      ]
+    },
+    {
+      "type": "multi",
+      "prompt": "Selecciona todas las frases que contienen un ejemplo concreto.",
+      "options": [
+        "Un buen servicio se recuerda; como cuando el mesero recordó que mi hijo es alérgico al cacahuate sin que se lo repitiera.",
+        "El buen servicio es fundamental en todos los negocios.",
+        "Delegar requiere confianza; pongamos el caso de una líder que encarga a su asistente la presentación del trimestre y solo revisa el resultado final.",
+        "El servicio al cliente es el corazón de la empresa."
+      ],
+      "answers": [0, 2],
+      "explanation": "Ambas aterrizan la idea general en una situación específica que el público puede imaginar.",
+      "optionNotes": [
+        "Correcta: caso concreto introducido con «como cuando».",
+        "Afirmación general sin ejemplo.",
+        "Correcta: caso hipotético claro introducido con «pongamos el caso».",
+        "Es una metáfora, no un ejemplo."
+      ]
+    },
+    {
+      "type": "single",
+      "prompt": "En una entrevista te preguntan si sabes trabajar bajo presión. ¿Qué respuesta usa mejor la ejemplificación?",
+      "options": [
+        "Sí, trabajo muy bien bajo presión, es una de mis fortalezas.",
+        "La presión es como un diamante: transforma el carbón.",
+        "Sí. Por ejemplo, el mes pasado un cliente adelantó una entrega dos días; reorganicé prioridades con mi equipo y la entregamos completa a tiempo.",
+        "Presión, presión y más presión."
+      ],
+      "answers": [2],
+      "explanation": "Respalda la afirmación con un caso concreto, propio y verificable.",
+      "optionNotes": [
+        "Afirmación sin respaldo concreto.",
+        "Metáfora o analogía, no ejemplo.",
+        "Correcta: caso específico con acción y resultado.",
+        "Repetición sin contenido."
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "type": "transform",
+      "instruction": "Agrega un ejemplo concreto a esta afirmación general.",
+      "original": "La tecnología puede facilitar la vida de las personas mayores.",
+      "hints": ["Piensa en una situación real que hayas visto: una videollamada, un recordatorio, una compra en línea.", "Describe quién, qué hace y qué cambia."],
+      "solutions": [
+        "La tecnología puede facilitar la vida de las personas mayores; por ejemplo, mi abuela ahora ve a sus nietos que viven lejos cada domingo por videollamada.",
+        "La tecnología puede facilitar la vida de las personas mayores: imagina una alarma en el teléfono que le recuerda a una persona tomar su medicamento a la misma hora cada día."
+      ]
+    },
+    {
+      "type": "transform",
+      "instruction": "Convierte esta frase abstracta de liderazgo en una idea con un ejemplo aplicable.",
+      "original": "Un buen líder escucha a su equipo.",
+      "hints": ["¿Qué acción concreta demuestra que alguien escucha?", "Usa un marcador como «por ejemplo» o «como cuando» y una situación laboral reconocible."],
+      "solutions": [
+        "Un buen líder escucha a su equipo; por ejemplo, antes de anunciar un cambio, pregunta a quienes lo van a aplicar qué obstáculos ven.",
+        "Un buen líder escucha: como cuando cierra la junta preguntando «¿qué no se dijo hoy que debería haberse dicho?»."
+      ]
+    },
+    {
+      "type": "construct",
+      "instruction": "Crea una idea con dos ejemplos de contextos distintos para explicar qué es la amabilidad en redes sociales.",
+      "original": null,
+      "hints": ["Uno puede ser sobre comentarios y otro sobre mensajes privados o publicaciones.", "Cierra conectando ambos ejemplos con la idea general."],
+      "solutions": [
+        "La amabilidad en redes se nota en gestos pequeños: por ejemplo, agradecer a quien comparte tu contenido o responder una crítica con una pregunta en lugar de un ataque. Así se construye una comunidad, no una discusión.",
+        "Ser amable en redes es tratar a las personas como si estuvieran frente a ti; como cuando felicitas a alguien por su logro aunque no lo conozcas, o cuando corriges un error con respeto en un mensaje privado."
+      ]
+    }
+  ],
+  "oral": [
+    { "prompt": "En 40 segundos, menciona una cualidad tuya y respáldala con un ejemplo concreto de tu vida.", "context": "entrevista", "prepSeconds": 10, "speakSeconds": 40, "minUses": 1 },
+    { "prompt": "Explica durante 60 segundos un principio de convivencia (respeto, puntualidad o colaboración) usando dos ejemplos de contextos distintos.", "context": "cotidiano", "prepSeconds": 20, "speakSeconds": 60, "minUses": 2 },
+    { "prompt": "Defiende durante 90 segundos una idea ante un público escéptico. Cada afirmación que hagas debe ir seguida de un ejemplo concreto: usa al menos tres.", "context": "debate", "prepSeconds": 30, "speakSeconds": 90, "minUses": 3 }
+  ],
+  "professional": {
+    "context": "entrevista",
+    "prompt": "El entrevistador te pide: «Háblame de una vez en que resolviste un problema difícil». Responde en 60 segundos con un ejemplo concreto: situación, acción y resultado."
+  },
+  "combinesWith": ["anecdota-personal", "analogia", "argumento-inductivo", "reformulacion"],
+  "selfCheck": [
+    "Puedo explicar qué es la ejemplificación y para qué sirve.",
+    "Distingo un ejemplo de una analogía y de una evidencia.",
+    "Acompaño mis ideas abstractas con casos concretos y comprensibles.",
+    "Aclaro cuando un ejemplo es hipotético y no lo presento como real.",
+    "Recurro a ejemplos de forma espontánea al hablar."
+  ]
+}

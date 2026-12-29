@@ -1,0 +1,161 @@
+{
+  "id": "apostrofe",
+  "level": "intermedio",
+  "pronunciation": "a-PÓS-tro-fe",
+  "alsoIn": ["emocion", "inspirar"],
+  "simple": "Es cuando interrumpes lo que vienes diciendo para hablarle directamente, con emoción, a alguien o algo: una persona ausente, tu yo del pasado, tu país, el miedo o el público mismo.",
+  "technical": "Figura de pensamiento por la que el orador se aparta de su exposición para dirigirse de forma vehemente a un interlocutor distinto del habitual: una persona presente o ausente, viva o muerta, un ser imaginario, un objeto, una abstracción o una parte concreta del auditorio. Se marca con el vocativo y suele ir acompañada de exclamaciones o preguntas. Es «el apóstrofe», masculino; no debe confundirse con «el apóstrofo», signo ortográfico (').",
+  "purpose": "Eleva la intensidad emocional del discurso, crea un momento íntimo y solemne y hace que el público se sienta testigo o destinatario directo del mensaje.",
+  "when": "Funciona en momentos de clímax, homenajes, despedidas, cierres inspiradores y mensajes personales. Evítalo en contextos técnicos o informativos, o si no estás dispuesto a decirlo con convicción: un apóstrofe dicho con timidez suena teatral.",
+  "how": [
+    "Elige a quién o a qué te dirigirás: una persona ausente, tu yo del pasado, una idea, un lugar o el propio público.",
+    "Prepara el cambio: termina la idea anterior y haz una pausa.",
+    "Nombra al destinatario con un vocativo («Papá…», «Miedo…», «Jóvenes de esta ciudad…») y háblale de tú.",
+    "Dile algo breve e intenso: un agradecimiento, una promesa, un reclamo o una pregunta.",
+    "Regresa al público y conecta ese momento con tu mensaje."
+  ],
+  "formula": "[Vocativo], [mensaje directo y emotivo].",
+  "formulaNote": "Es la estructura base. El apóstrofe puede ser una sola frase o un pasaje breve, y puede incluir preguntas o exclamaciones dirigidas al destinatario.",
+  "ordinary": {
+    "before": "Mi abuelo me enseñó el valor del trabajo y me hubiera gustado que me viera hoy.",
+    "after": "Abuelo, sé que no estás en esta sala, pero cada palabra que diga hoy lleva tus manos llenas de tierra y tu forma de no rendirte."
+  },
+  "examples": [
+    { "context": "certamen", "text": "Niña de ocho años que se escondía detrás de su mamá para no saludar: mírate ahora, frente a un jurado, diciendo lo que piensas.", "note": "Se dirige a su yo del pasado para mostrar su transformación." },
+    { "context": "conferencia", "text": "Miedo, te conozco bien. Llevas años sentado en primera fila cada vez que hablo. Hoy te aviso que ya no te voy a pedir permiso.", "note": "Habla a una abstracción, que además se personifica." },
+    { "context": "liderazgo", "text": "Y a ustedes, los que se quedaron hasta tarde sin que nadie se los pidiera: este resultado tiene su nombre.", "note": "Se dirige de forma directa y emotiva a una parte concreta del público." },
+    { "context": "cotidiano", "text": "Mamá, si me estás escuchando desde la última fila: gracias por cada desvelo que nunca me contaste.", "note": "En un brindis o graduación crea un momento íntimo frente a todos." },
+    { "context": "redes", "text": "Querido yo de hace cinco años: deja de preocuparte por lo que piensen los demás. Todo lo que te daba miedo salió mejor de lo que imaginabas.", "note": "Formato de carta breve muy usado en publicaciones personales." },
+    { "context": "debate", "text": "Jóvenes que hoy no están en esta sala porque nadie los invitó a opinar: esta propuesta también es para ustedes.", "note": "Interpela a un grupo ausente para hacer visible su punto." },
+    { "context": "negocios", "text": "A ti, que hace diez años vendías pasteles en la puerta de tu casa con una mesa prestada: lo lograste.", "note": "En un aniversario de empresa, el fundador se dirige a su yo del pasado." }
+  ],
+  "incorrect": [
+    { "text": "Buenas tardes a todos los presentes, gracias por venir.", "why": "Es un saludo protocolario al público, sin vehemencia ni ruptura del discurso. No basta con dirigirse a alguien para que haya apóstrofe." },
+    { "text": "El escritorio estaba cansado de cargar tantos papeles.", "why": "Atribuye cualidades humanas a un objeto, pero no se le habla: es una prosopopeya, no un apóstrofe." },
+    { "text": "Juan, ¿me pasas las copias que quedaron en la impresora?", "why": "Es una petición cotidiana con vocativo, pero sin intención retórica ni carga emotiva." }
+  ],
+  "mistakes": [
+    "Usarlo sin preparar el cambio, de modo que el público no entiende a quién le estás hablando.",
+    "Alargarlo demasiado hasta que parece un monólogo teatral.",
+    "Decirlo con poca convicción o con tono apagado, lo que le quita toda su fuerza.",
+    "Usarlo en contextos técnicos o formales donde la emotividad no corresponde.",
+    "Confundirlo con «apóstrofo», que es el signo ortográfico."
+  ],
+  "differences": [
+    { "vs": "prosopopeya", "text": "La prosopopeya atribuye rasgos humanos a algo que no lo es; el apóstrofe consiste en hablarle a alguien o algo. Se combinan cuando le hablas a una idea como si pudiera escucharte («Miedo, te conozco»)." },
+    { "vs": "exclamacion-retorica", "text": "La exclamación retórica expresa emoción intensa sin necesidad de destinatario; el apóstrofe siempre se dirige a alguien o algo, aunque a menudo use exclamaciones." },
+    { "vs": "pregunta-retorica", "text": "La pregunta retórica se dirige al público para que reflexione; un apóstrofe puede contener preguntas, pero lo define el cambio de destinatario y la invocación." }
+  ],
+  "naturalness": [
+    "Haz una pausa y cambia la mirada antes del apóstrofe: si hablas a alguien ausente, mira un punto fijo o hacia arriba.",
+    "Baja el volumen y el ritmo; la intensidad no depende de gritar.",
+    "Úsalo una sola vez, en el momento de mayor carga emocional.",
+    "Elige destinatarios con los que tengas una relación real; la emoción auténtica se transmite.",
+    "Regresa al público con una frase que le devuelva el protagonismo."
+  ],
+  "identify": [
+    {
+      "type": "single",
+      "prompt": "¿Cuál de estas frases es un apóstrofe?",
+      "options": [
+        "La ciudad despertó cansada después de la tormenta.",
+        "Ciudad mía, que me viste crecer entre tus calles empedradas, hoy vuelvo a ti con las manos llenas.",
+        "¿Quién no ama la ciudad donde nació?",
+        "Mi ciudad es tranquila, limpia y acogedora."
+      ],
+      "answers": [1],
+      "explanation": "El hablante se dirige directamente a la ciudad con un vocativo y carga emocional.",
+      "optionNotes": [
+        "Es una prosopopeya: la ciudad tiene rasgos humanos, pero nadie le habla.",
+        "Correcta: invocación directa a la ciudad.",
+        "Es una pregunta retórica dirigida al público.",
+        "Es una descripción con enumeración."
+      ]
+    },
+    {
+      "type": "multi",
+      "prompt": "Selecciona todos los apóstrofes.",
+      "options": [
+        "Tiempo, no corras tanto: déjame disfrutar este momento un poco más.",
+        "El tiempo pasa volando cuando estás feliz.",
+        "Compañeros que ya se jubilaron: lo que construyeron sigue en pie.",
+        "Gracias a todos por asistir a la reunión de hoy."
+      ],
+      "answers": [0, 2],
+      "explanation": "En ambos casos el hablante interrumpe para dirigirse con emoción a un destinatario ausente o abstracto.",
+      "optionNotes": [
+        "Correcta: le habla al tiempo con un vocativo.",
+        "Es una afirmación con metáfora; no se le habla al tiempo.",
+        "Correcta: se dirige a personas ausentes con intensidad.",
+        "Es un agradecimiento protocolario."
+      ]
+    },
+    {
+      "type": "single",
+      "prompt": "Estás cerrando un discurso de graduación. ¿Qué opción usa mejor el apóstrofe?",
+      "options": [
+        "En resumen, estos años fueron muy importantes para todos.",
+        "Y a ti, que mañana vas a dudar de si puedes: recuerda esta noche y lo que ya lograste.",
+        "Fueron años de esfuerzo, de amistad, de crecimiento.",
+        "La escuela fue nuestra segunda casa."
+      ],
+      "answers": [1],
+      "explanation": "Interpela de forma directa y emotiva a cada graduado, como si le hablara en privado.",
+      "optionNotes": [
+        "Es una conclusión general.",
+        "Correcta: vocativo y mensaje directo con carga emocional.",
+        "Es un tricolon.",
+        "Es una metáfora."
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "type": "transform",
+      "instruction": "Transforma la frase en un apóstrofe.",
+      "original": "Mis papás hicieron muchos sacrificios para que yo pudiera estudiar.",
+      "hints": ["Háblales directamente: «Papá, mamá…».", "Dales un mensaje breve: un agradecimiento o una promesa."],
+      "solutions": [
+        "Papá, mamá: cada madrugada que se levantaron antes que el sol está escrita en este título.",
+        "Mamá, papá, sé que están en la tercera fila tratando de no llorar. Este logro es tan suyo como mío."
+      ]
+    },
+    {
+      "type": "transform",
+      "instruction": "Convierte esta reflexión en un apóstrofe dirigido a una abstracción.",
+      "original": "La duda siempre me ha impedido tomar decisiones importantes.",
+      "hints": ["Habla a la duda como si fuera alguien que te acompaña.", "Dile lo que vas a hacer a partir de hoy."],
+      "solutions": [
+        "Duda, mi vieja compañera: me has hecho perder trenes, oportunidades y conversaciones. Hoy te dejo en la estación.",
+        "Escúchame bien, duda: puedes venir conmigo, pero ya no vas a manejar."
+      ]
+    },
+    {
+      "type": "construct",
+      "instruction": "Crea un apóstrofe dirigido a tu yo del futuro para cerrar una presentación sobre metas personales.",
+      "original": null,
+      "hints": ["Empieza con un vocativo claro: «Yo de dentro de diez años…».", "Dile algo que quieras recordar o una pregunta que te comprometa."],
+      "solutions": [
+        "Yo de dentro de diez años: espero que sigas haciendo preguntas incómodas y que nunca hayas dejado de aprender.",
+        "A ti, que me escucharás desde el futuro: no olvides por qué empezaste. Y si lo olvidaste, vuelve a esta noche."
+      ]
+    }
+  ],
+  "oral": [
+    { "prompt": "Durante 40 segundos, habla a alguien importante en tu vida que no esté presente y dile algo que nunca le hayas dicho.", "context": "cotidiano", "prepSeconds": 20, "speakSeconds": 40, "minUses": 1 },
+    { "prompt": "Prepara un mensaje de 60 segundos para reconocer a tu equipo que incluya un apóstrofe dirigido a un grupo concreto dentro de él.", "context": "liderazgo", "prepSeconds": 25, "speakSeconds": 60, "minUses": 1 },
+    { "prompt": "Construye un cierre de 90 segundos para un discurso inspirador con dos apóstrofes: uno a una abstracción (el miedo, la esperanza) y otro al público. Cuida las pausas y el cambio de mirada.", "context": "conferencia", "prepSeconds": 30, "speakSeconds": 90, "minUses": 2 }
+  ],
+  "professional": {
+    "context": "certamen",
+    "prompt": "En tu mensaje final del certamen tienes 45 segundos. Incluye un apóstrofe dirigido a las personas que tu proyecto quiere ayudar y conéctalo con tu compromiso."
+  },
+  "combinesWith": ["prosopopeya", "exclamacion-retorica", "anafora", "llamado-accion"],
+  "selfCheck": [
+    "Puedo explicar qué es un apóstrofe y en qué se distingue de la prosopopeya.",
+    "Sé dirigirme a personas ausentes, abstracciones o al público con intensidad y naturalidad.",
+    "Preparo el cambio de destinatario con una pausa y un vocativo claro.",
+    "Reservo el apóstrofe para el momento de mayor carga emocional.",
+    "Distingo «apóstrofe» (figura) de «apóstrofo» (signo ortográfico)."
+  ]
+}

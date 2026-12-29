@@ -1,0 +1,225 @@
+{
+  "id": "testimonio",
+  "level": "intermedio",
+  "pronunciation": null,
+  "alsoIn": ["argumentos"],
+  "simple": "Es presentar la experiencia real de una persona que vivió lo que estás explicando, para que el público lo crea y lo sienta. Puede ser tu propia experiencia o la de alguien más, siempre verdadera y con su permiso.",
+  "technical": "Estrategia discursiva que incorpora la experiencia directa y verificable de un testigo (el propio hablante, un cliente, un beneficiario, un colega) como respaldo de una afirmación. Combina pathos, porque humaniza el mensaje, con un apoyo de credibilidad: no prueba por sí sola una afirmación general, pero muestra un caso real que la ilustra.",
+  "purpose": "Da credibilidad y rostro humano a tus ideas, muestra resultados concretos en la vida de alguien y permite que el público se identifique con quien lo vivió.",
+  "when": "Úsalo al presentar un producto, un programa social, un cambio o una propuesta en la que haya personas beneficiadas. Evítalo si no tienes un testimonio real y autorizado: nunca lo inventes, y no lo uses como única prueba de una afirmación general.",
+  "how": [
+    "Busca una experiencia real y verificable relacionada con tu mensaje.",
+    "Pide permiso a la persona para contarla y acuerda qué datos puedes compartir (nombre, cargo o solo una descripción).",
+    "Cuenta brevemente la situación antes, lo que cambió y el resultado, con las palabras de la persona cuando sea posible.",
+    "Cita sus palabras con fidelidad; si parafraseas, dilo así («me contó que…»).",
+    "Conecta el testimonio con tu mensaje sin presentarlo como prueba de que a todos les pasará lo mismo."
+  ],
+  "formula": "[Quién, con permiso] vivía [situación]. Después de [cambio], me dijo: «[sus palabras]».",
+  "formulaNote": "Es una estructura útil, no obligatoria. Puedes presentar tu propio testimonio en primera persona o mostrar un mensaje escrito real (con autorización). Lo indispensable es que sea verdadero y autorizado.",
+  "ordinary": {
+    "before": "Nuestro programa de mentoría ayuda mucho a los jóvenes.",
+    "after": "Valeria, que nos autorizó a contar su historia, llegó al programa sin saber cómo hacer un currículum. Seis meses después nos escribió: «Ayer firmé mi primer contrato y fue la primera entrevista en la que no me temblaron las manos»."
+  },
+  "examples": [
+    {
+      "context": "ventas",
+      "text": "La dueña de una cafetería en el centro, que me permitió compartir su caso, me dijo la semana pasada: «Antes cerraba la caja a medianoche; ahora la cierro antes de que salga el último cliente».",
+      "note": "Testimonio real de un cliente, con permiso, en sus propias palabras."
+    },
+    {
+      "context": "certamen",
+      "text": "Yo misma fui una de esas niñas que creía que no podía hablar en público. Puedo decirles de primera mano que un taller de un fin de semana cambió cómo me veo. Por eso esa es mi causa.",
+      "note": "Testimonio propio: la candidata es testigo de lo que defiende."
+    },
+    {
+      "context": "liderazgo",
+      "text": "Le pedí permiso a Jorge para contarles esto: cuando probó el horario flexible el mes pasado, me dijo que por primera vez en años pudo llevar a su hija a la escuela. Eso es lo que estamos discutiendo hoy.",
+      "note": "Un colega real da rostro humano a una decisión de equipo."
+    },
+    {
+      "context": "conferencia",
+      "text": "Una de las madres de familia de nuestra comunidad, que prefiere que no diga su nombre, me contó que gracias a la huerta escolar sus hijos ahora le piden verduras en la cena. Para mí, ese cambio pequeño vale más que cualquier discurso.",
+      "note": "Respeta el anonimato pedido y parafrasea con honestidad."
+    },
+    {
+      "context": "negocios",
+      "text": "Como fundador, les puedo dar mi testimonio: los dos primeros años no tuvimos ganancias y pensé en cerrar tres veces. Lo que nos sostuvo fue escuchar a nuestros primeros diez clientes y cambiar lo que nos pedían.",
+      "note": "Testimonio propio con datos del hablante, no del mundo."
+    },
+    {
+      "context": "redes",
+      "text": "Les comparto, con su autorización, el mensaje que me mandó Andrea después del curso: «Hoy presenté frente al consejo y nadie notó que estaba nerviosa». Esto es lo que más me motiva a seguir.",
+      "note": "Testimonio escrito real, publicado con consentimiento."
+    }
+  ],
+  "incorrect": [
+    {
+      "text": "Miles de clientes satisfechos nos dicen que somos los mejores del país.",
+      "why": "No hay ningún testigo concreto y la cifra no está respaldada. Es una afirmación vaga, no un testimonio; si la cifra no es real, además es falsa."
+    },
+    {
+      "text": "Un señor me dijo una vez que nuestro producto le cambió la vida (bueno, no me lo dijo exactamente, pero seguro lo pensó).",
+      "why": "Es un testimonio inventado o supuesto. Nunca atribuyas palabras o experiencias que nadie expresó: es engañar al público."
+    }
+  ],
+  "mistakes": [
+    "Inventar testimonios o «mejorar» las palabras de alguien: es falso y destruye tu credibilidad si se descubre.",
+    "Contar la historia de otra persona sin su permiso o revelar datos que podrían identificarla.",
+    "Presentar un solo testimonio como prueba de que algo funciona siempre y para todos.",
+    "Usar testimonios de personas famosas o de figuras públicas sin autorización.",
+    "Alargar el testimonio con detalles que no aportan a tu mensaje."
+  ],
+  "differences": [
+    {
+      "vs": "anecdota-personal",
+      "text": "La anécdota personal es un episodio que viviste y cuentas para ilustrar una idea. El testimonio presenta una experiencia (tuya o de otra persona) como respaldo de lo que afirmas, por ejemplo, el resultado que tuvo alguien con un programa. Una anécdota propia puede funcionar como testimonio cuando la ofreces como evidencia de primera mano."
+    },
+    {
+      "vs": "argumento-autoridad",
+      "text": "El argumento de autoridad se apoya en la opinión de un experto reconocido en el tema; el testimonio se apoya en la experiencia vivida de alguien común. Uno aporta conocimiento especializado; el otro, vivencia directa."
+    },
+    {
+      "vs": "argumento-evidencias",
+      "text": "Un testimonio es un caso individual; el argumento basado en evidencias reúne datos o pruebas más amplias. Combinarlos funciona bien: la evidencia muestra el patrón y el testimonio le pone rostro."
+    }
+  ],
+  "naturalness": [
+    "Pide permiso siempre y menciona que lo tienes; eso también genera confianza.",
+    "Usa las palabras textuales de la persona cuando puedas; suenan más auténticas que tu resumen.",
+    "Cuéntalo con sencillez y respeto, sin dramatizar el sufrimiento ajeno.",
+    "Si la persona prefiere el anonimato, descríbela sin datos que la identifiquen.",
+    "Ten a la mano dos o tres testimonios reales y actualizados de tu trabajo."
+  ],
+  "identify": [
+    {
+      "type": "single",
+      "prompt": "¿Cuál de estas frases usa un testimonio de forma correcta?",
+      "options": [
+        "Todo el mundo sabe que este método es el mejor.",
+        "Imagina que tu negocio duplica sus clientes.",
+        "Una clienta, que nos autorizó a compartirlo, nos escribió: «Por primera vez terminé mis inventarios sin quedarme hasta tarde».",
+        "Seguramente nuestros clientes piensan que somos increíbles."
+      ],
+      "answers": [2],
+      "explanation": "Presenta la experiencia real de una persona concreta, con autorización y con sus propias palabras.",
+      "optionNotes": [
+        "Es una generalización sin testigo concreto.",
+        "Es una visualización.",
+        "Correcta: testimonio real, autorizado y en palabras de quien lo vivió.",
+        "Es una suposición, no un testimonio."
+      ]
+    },
+    {
+      "type": "multi",
+      "prompt": "Selecciona las prácticas correctas al usar un testimonio.",
+      "options": [
+        "Pedir permiso antes de contar la historia de otra persona.",
+        "Mejorar un poco las palabras del cliente para que suenen más convincentes.",
+        "Respetar el anonimato si la persona lo pide.",
+        "Aclarar cuando parafraseas en lugar de citar textualmente."
+      ],
+      "answers": [0, 2, 3],
+      "explanation": "El testimonio se apoya en la verdad y en el respeto: permiso, anonimato cuando se pide y fidelidad a lo que la persona dijo.",
+      "optionNotes": [
+        "Correcta: la historia es de la otra persona.",
+        "Incorrecta: alterar sus palabras es falsear el testimonio.",
+        "Correcta: proteger su identidad es parte del permiso.",
+        "Correcta: distinguir cita y paráfrasis es honestidad."
+      ]
+    },
+    {
+      "type": "single",
+      "prompt": "En una junta de liderazgo propones un programa de capacitación. ¿Qué intervención usa un testimonio?",
+      "options": [
+        "La capacitación es la clave del éxito empresarial.",
+        "Mariana, del área de compras, tomó el piloto y me autorizó a contarles que ahora resuelve en una hora lo que antes le tomaba toda la mañana.",
+        "¿Quién no quiere un equipo mejor preparado?",
+        "La capacitación, la capacitación y la capacitación."
+      ],
+      "answers": [1],
+      "explanation": "Usa la experiencia real y autorizada de una compañera que vivió el programa.",
+      "optionNotes": [
+        "Es una afirmación general.",
+        "Correcta: testimonio concreto, autorizado y pertinente.",
+        "Es una pregunta retórica.",
+        "Es una repetición enfática."
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "type": "transform",
+      "instruction": "Transforma la afirmación en un testimonio usando tu propia experiencia real (o una de alguien que te haya autorizado).",
+      "original": "Leer todos los días mejora tu vocabulario.",
+      "hints": [
+        "Piensa en una experiencia tuya y verdadera relacionada con la lectura.",
+        "Cuenta cómo eras antes, qué hiciste y qué notaste después."
+      ],
+      "solutions": [
+        "Puedo darles mi testimonio: el año pasado me propuse leer diez páginas cada noche. A los pocos meses, mis compañeros notaron que mis correos eran más claros, y yo dejé de buscar sinónimos en internet a cada rato.",
+        "Mi hermano, que me dejó contarlo, empezó a leer en el transporte camino al trabajo. Hace poco me dijo: «Ya no me quedo callado en las juntas; ahora encuentro las palabras»."
+      ]
+    },
+    {
+      "type": "transform",
+      "instruction": "Reescribe esta frase de venta como un testimonio honesto y autorizado.",
+      "original": "Nuestros clientes están muy satisfechos.",
+      "hints": [
+        "Sustituye «nuestros clientes» por una persona concreta (con permiso) o una descripción anónima.",
+        "Incluye sus palabras o un resultado específico que te haya compartido."
+      ],
+      "solutions": [
+        "Un cliente que tiene un taller mecánico nos autorizó a compartir lo que nos dijo: «Desde que uso el sistema, ya no pierdo citas y mis clientes llegan a la hora».",
+        "La semana pasada, una clienta que prefiere no dar su nombre me escribió que por fin pudo tomarse unas vacaciones sin estar pendiente del celular. Ese mensaje lo guardo como el mejor resultado del año."
+      ]
+    },
+    {
+      "type": "construct",
+      "instruction": "Prepara un testimonio breve para presentar una causa social que conozcas, cuidando permiso y privacidad.",
+      "original": null,
+      "hints": [
+        "Elige una experiencia real que hayas visto o vivido.",
+        "Decide qué datos puedes compartir y menciona que tienes permiso o que preservas el anonimato."
+      ],
+      "solutions": [
+        "Como voluntario en el banco de alimentos, conocí a una señora que, con su permiso, les cuento que llegaba cada semana con sus tres nietos. Un día nos dijo: «Gracias a ustedes, este mes pude pagar sus útiles». Esa frase es la razón por la que sigo los sábados ahí.",
+        "Puedo hablar en primera persona: cuando era estudiante, una beca de transporte me permitió terminar la carrera. Sin ella, habría tenido que dejarla. Por eso hoy promuevo que más jóvenes la conozcan."
+      ]
+    }
+  ],
+  "oral": [
+    {
+      "prompt": "En 45 segundos, da tu propio testimonio sobre un hábito que haya mejorado tu vida: cómo eras antes y qué cambió.",
+      "context": "cotidiano",
+      "prepSeconds": 15,
+      "speakSeconds": 45,
+      "minUses": 1
+    },
+    {
+      "prompt": "Presenta en 60 segundos un producto o servicio que uses e incluye un testimonio real (tuyo o de alguien que te autorizó), sin exagerar los resultados.",
+      "context": "ventas",
+      "prepSeconds": 20,
+      "speakSeconds": 60,
+      "minUses": 1
+    },
+    {
+      "prompt": "Defiende en 90 segundos una propuesta para tu comunidad o tu empresa combinando un testimonio real con un argumento basado en evidencias, y aclara qué demuestra y qué no demuestra el testimonio.",
+      "context": "debate",
+      "prepSeconds": 40,
+      "speakSeconds": 90,
+      "minUses": 1
+    }
+  ],
+  "professional": {
+    "context": "presentacion",
+    "prompt": "Presentas los resultados de un programa ante un comité. En 60 segundos, incluye un testimonio real y autorizado de una persona beneficiada, menciona cómo protegiste su privacidad y conéctalo con la decisión que pides."
+  },
+  "combinesWith": ["storytelling", "argumento-evidencias", "anecdota-personal", "llamado-accion"],
+  "selfCheck": [
+    "Puedo explicar qué es un testimonio y en qué se distingue de una anécdota y de un argumento de autoridad.",
+    "Nunca invento testimonios ni modifico las palabras de otras personas.",
+    "Pido permiso antes de contar la experiencia de alguien y respeto su privacidad.",
+    "Sé que un testimonio ilustra un caso real, pero no prueba por sí solo una regla general.",
+    "Tengo testimonios reales y autorizados listos para mis presentaciones."
+  ]
+}

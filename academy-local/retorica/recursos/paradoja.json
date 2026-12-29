@@ -1,0 +1,160 @@
+{
+  "id": "paradoja",
+  "level": "intermedio",
+  "pronunciation": null,
+  "alsoIn": ["impacto"],
+  "simple": "Es una frase que, a primera vista, parece contradecirse, pero que al pensarla un poco revela una verdad. Sorprende porque obliga al público a detenerse a entenderla.",
+  "technical": "Figura de pensamiento que une ideas o afirmaciones aparentemente incompatibles o contrarias a la opinión común, cuya contradicción es solo aparente y se resuelve en un sentido más profundo cuando se reflexiona sobre ella.",
+  "purpose": "Capta la atención por sorpresa, provoca reflexión y hace que una idea se recuerde porque el público tuvo que «descifrarla».",
+  "when": "Funciona en aperturas, en frases clave y en cierres reflexivos. Evítala si no puedes explicar su sentido o si tu público necesita instrucciones claras e inmediatas: una paradoja confusa solo genera desconcierto.",
+  "how": [
+    "Elige una verdad que hayas comprobado y que contradiga lo que la mayoría cree.",
+    "Exprésala juntando las dos ideas que parecen chocar.",
+    "Asegúrate de que la contradicción se pueda resolver con un momento de reflexión.",
+    "Dila de forma breve y deja una pausa.",
+    "Si hace falta, explica en una o dos frases por qué es verdad."
+  ],
+  "formula": "Cuanto más X, menos Y. / Para ganar X, hay que perder X.",
+  "formulaNote": "Son dos estructuras frecuentes, no las únicas. Muchas paradojas surgen al afirmar que algo produce justo lo contrario de lo que se espera.",
+  "ordinary": {
+    "before": "Si quieres que te escuchen, también tienes que escuchar.",
+    "after": "La mejor manera de que te escuchen es dejar de hablar."
+  },
+  "examples": [
+    { "context": "liderazgo", "text": "Un líder se vuelve indispensable el día que su equipo ya no lo necesita para funcionar.", "note": "Parece contradictorio, pero describe a quien forma a otros." },
+    { "context": "conferencia", "text": "Cuantas más opciones tenemos, más difícil nos resulta elegir.", "note": "Contradice la idea de que más opciones siempre facilitan las cosas." },
+    { "context": "certamen", "text": "Me sentí más fuerte el día que me atreví a mostrar mi vulnerabilidad.", "note": "Une fuerza y vulnerabilidad, que parecen opuestas." },
+    { "context": "negocios", "text": "Para crecer este año, la empresa tuvo que decir que no a varios clientes.", "note": "Rechazar parece lo contrario de crecer, hasta que se entiende el enfoque." },
+    { "context": "cotidiano", "text": "Las vacaciones más descansadas que he tenido fueron en las que no hice ningún plan.", "note": "Contradice la idea de que organizar todo garantiza disfrutar." },
+    { "context": "redes", "text": "Me volví más productivo el día que empecé a trabajar menos horas.", "note": "Una experiencia propia que sorprende y genera conversación." },
+    { "context": "entrevista", "text": "Aprendí a tomar mejores decisiones el año en que más me equivoqué.", "note": "Convierte los errores en fuente de criterio." }
+  ],
+  "incorrect": [
+    { "text": "El trabajo es difícil, pero el descanso es fácil.", "why": "Opone dos ideas que se entienden sin esfuerzo; no hay contradicción aparente que resolver. Es una antítesis." },
+    { "text": "El silencio verde corre sobre la verdad del miércoles.", "why": "No es paradoja sino una frase sin sentido. La contradicción de una paradoja debe poder resolverse." },
+    { "text": "Fue un dulce adiós.", "why": "Une dos términos opuestos en una sola expresión; eso es un oxímoron, no una afirmación paradójica completa." }
+  ],
+  "mistakes": [
+    "Crear frases que solo suenan profundas pero no esconden ninguna verdad.",
+    "Usar paradojas tan rebuscadas que el público no logra descifrarlas.",
+    "Encadenar varias seguidas, lo que agota y confunde.",
+    "No explicar el sentido cuando el público claramente no lo entendió."
+  ],
+  "differences": [
+    { "vs": "antitesis", "text": "La antítesis enfrenta dos ideas opuestas que se entienden sin problema; la paradoja las une en una sola afirmación que parece imposible y exige reflexión." },
+    { "vs": "oximoron", "text": "El oxímoron junta dos palabras de sentido opuesto en una misma expresión («silencio elocuente»); la paradoja es una afirmación completa cuya contradicción aparente se resuelve en una verdad." },
+    { "vs": "afirmacion-provocadora", "text": "La afirmación provocadora contradice una creencia común de forma directa y luego se defiende; la paradoja contiene la contradicción dentro de la propia frase." }
+  ],
+  "naturalness": [
+    "Basa tus paradojas en experiencias reales; suenan más creíbles que las inventadas para impresionar.",
+    "Usa una sola paradoja fuerte por intervención.",
+    "Deja un silencio después de decirla para que el público la procese.",
+    "Prueba tu paradoja con alguien antes: si no la entiende en unos segundos, simplifícala."
+  ],
+  "identify": [
+    {
+      "type": "single",
+      "prompt": "¿Cuál de estas frases es una paradoja?",
+      "options": [
+        "Un jefe manda; un líder inspira.",
+        "Mientras más rápido quieras aprender a hablar en público, más despacio tienes que practicar.",
+        "Tu sonrisa es un sol en medio de la tormenta.",
+        "Trabajamos, luchamos, ganamos."
+      ],
+      "answers": [1],
+      "explanation": "Parece contradictorio (rápido/despacio), pero tiene sentido: practicar con calma acelera el aprendizaje.",
+      "optionNotes": [
+        "Es una antítesis: opone dos ideas fáciles de entender.",
+        "Correcta: contradicción aparente que revela una verdad.",
+        "Es una metáfora.",
+        "Es un tricolon con asíndeton."
+      ]
+    },
+    {
+      "type": "multi",
+      "prompt": "Selecciona todas las paradojas.",
+      "options": [
+        "Cuanto más compartes lo que sabes, más aprendes.",
+        "La disciplina me dio libertad.",
+        "Hoy hace mucho calor en la ciudad.",
+        "Fue un silencio ensordecedor."
+      ],
+      "answers": [0, 1],
+      "explanation": "Compartir y aprender, disciplina y libertad parecen ir en sentidos contrarios, pero ambas afirmaciones encierran una verdad.",
+      "optionNotes": [
+        "Correcta: dar conocimiento parecería quitarlo, pero lo multiplica.",
+        "Correcta: la disciplina parece limitar, pero libera.",
+        "Es una afirmación literal.",
+        "Es un oxímoron: dos palabras opuestas en una sola expresión."
+      ]
+    },
+    {
+      "type": "single",
+      "prompt": "En un certamen te preguntan qué te ha enseñado la competencia. ¿Qué respuesta usa una paradoja?",
+      "options": [
+        "Me ha enseñado a ser disciplinada, constante y valiente.",
+        "Me ha enseñado que gano más cuando dejo de compararme con las demás.",
+        "¿Qué me ha enseñado? A creer en mí.",
+        "Me ha enseñado mucho, muchísimo, más de lo que imaginé."
+      ],
+      "answers": [1],
+      "explanation": "Ganar sin competir contra otras parece contradictorio, pero revela una idea profunda sobre el enfoque personal.",
+      "optionNotes": [
+        "Es una enumeración de tres cualidades.",
+        "Correcta: contradicción aparente con sentido profundo.",
+        "Es una hipófora.",
+        "Es una gradación sin contradicción."
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "type": "transform",
+      "instruction": "Transforma la frase en una paradoja.",
+      "original": "Cuando aceptas tus errores, mejoras.",
+      "hints": ["Busca dos palabras que parezcan opuestas: perder/ganar, débil/fuerte, caer/subir.", "Construye una frase donde una produzca la otra."],
+      "solutions": [
+        "Empecé a acertar el día que me di permiso de equivocarme.",
+        "Reconocer mis debilidades fue lo que más me fortaleció.",
+        "Cada vez que caigo con humildad, subo un escalón."
+      ]
+    },
+    {
+      "type": "transform",
+      "instruction": "Convierte este consejo de liderazgo en una paradoja.",
+      "original": "Si das autonomía a tu equipo, tendrás más control de los resultados.",
+      "hints": ["Autonomía y control parecen opuestos: úsalos juntos.", "Prueba con «Cuanto más…, más…»."],
+      "solutions": [
+        "Cuanto más control sueltas, más control tienes.",
+        "Gané el control del proyecto el día que dejé de controlarlo todo."
+      ]
+    },
+    {
+      "type": "construct",
+      "instruction": "Crea una paradoja original sobre el tiempo para usarla en una publicación en redes.",
+      "original": null,
+      "hints": ["Piensa en algo que, al hacerlo, parece quitarte tiempo pero en realidad te lo da.", "Mantén la frase corta para que se lea de un vistazo."],
+      "solutions": [
+        "Ganó tiempo el día que se detuvo a planear.",
+        "Las pausas que me tomo son las que hacen que me alcance el día."
+      ]
+    }
+  ],
+  "oral": [
+    { "prompt": "Habla 40 segundos sobre algo que aprendiste de manera inesperada e inclúyelo en una paradoja.", "context": "cotidiano", "prepSeconds": 20, "speakSeconds": 40, "minUses": 1 },
+    { "prompt": "Abre una presentación de 60 segundos sobre productividad con una paradoja y explica brevemente su sentido.", "context": "presentacion", "prepSeconds": 25, "speakSeconds": 60, "minUses": 1 },
+    { "prompt": "Desarrolla durante 90 segundos una reflexión sobre el éxito que contenga dos paradojas distintas y explica cada una con un ejemplo personal.", "context": "conferencia", "prepSeconds": 30, "speakSeconds": 90, "minUses": 2 }
+  ],
+  "professional": {
+    "context": "liderazgo",
+    "prompt": "Tu equipo atraviesa una etapa de cambios y hay incertidumbre. Prepara un mensaje de 60 segundos que incluya una paradoja para ayudarles a ver el cambio como oportunidad."
+  },
+  "combinesWith": ["pregunta-retorica", "anecdota-personal", "antitesis", "cierre-circular"],
+  "selfCheck": [
+    "Puedo explicar qué es una paradoja y por qué su contradicción es solo aparente.",
+    "Distingo una paradoja de una antítesis y de un oxímoron.",
+    "Construyo paradojas que mi público puede descifrar en pocos segundos.",
+    "Sé explicar el sentido de mi paradoja si alguien no la entiende.",
+    "La uso con moderación, en el momento clave de mi mensaje."
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "id": "sinecdoque",
+  "level": "intermedio",
+  "pronunciation": "si-NÉC-do-que",
+  "alsoIn": ["impacto", "emocion"],
+  "simple": "Es nombrar algo mencionando solo una parte de ello (o, al revés, el todo para referirse a una parte): decir «manos» para hablar de trabajadores o «techo» para hablar de una casa.",
+  "technical": "Tropo basado en una relación de inclusión entre dos términos: la parte por el todo, el todo por la parte, la especie por el género, el género por la especie, el singular por el plural o la materia por el objeto que se hace con ella. Muchos manuales la consideran un tipo de metonimia; otros la estudian aparte precisamente porque la relación no es de simple cercanía, sino de pertenencia o inclusión.",
+  "purpose": "Vuelve concreta una idea general al poner el foco en el detalle que más importa (las manos que trabajan, la cara que da la cara, el techo que protege) y le da a la frase fuerza visual y emocional.",
+  "when": "Úsala cuando la parte que eliges represente lo esencial de lo que quieres destacar. Evítala si la parte elegida reduce o cosifica a las personas de forma que pueda sonar despectiva, o si el público podría no entender a qué todo te refieres.",
+  "how": [
+    "Decide de qué quieres hablar: personas, un objeto, un grupo, una necesidad.",
+    "Pregúntate qué parte de eso resume mejor tu intención (las manos si hablas de trabajo, la voz si hablas de opinión, el techo si hablas de hogar).",
+    "O haz el camino inverso: usa el todo o la categoría general para nombrar una parte o un caso.",
+    "Sustituye el término literal por esa parte, ese todo o esa categoría.",
+    "Revisa que la frase se entienda y que no reduzca a nadie de forma irrespetuosa."
+  ],
+  "formula": "Nombra la parte que más importa en lugar del todo (o el todo en lugar de la parte).",
+  "formulaNote": "Es una guía, no una plantilla única. La sinécdoque admite varias relaciones de inclusión: especie por género («ganarse el pan»), singular por plural («el cliente siempre nota…») o materia por objeto («el cuero» por el balón).",
+  "ordinary": {
+    "before": "Necesitamos más personas que piensen soluciones para este problema.",
+    "after": "Necesitamos más cabezas pensando en este problema."
+  },
+  "examples": [
+    { "context": "certamen", "text": "Hoy no sube al escenario una cara bonita; sube una voz que viene de mi comunidad.", "note": "Parte por todo: la cara y la voz nombran a la persona, y la antítesis señala cuál de las dos importa." },
+    { "context": "liderazgo", "text": "Para este cierre de año necesito cabezas frías y manos dispuestas.", "note": "Parte por todo: cada parte resume la cualidad que se pide (calma y disposición a trabajar)." },
+    { "context": "entrevista", "text": "Me gano el pan desde los dieciséis años, así que sé lo que vale cada peso.", "note": "Especie por género: el pan nombra todo el sustento." },
+    { "context": "cotidiano", "text": "Anoche México ganó en el último minuto y todo el barrio salió a festejar.", "note": "Todo por parte: el país nombra a la selección que jugó." },
+    { "context": "ventas", "text": "El cliente nunca olvida quién le contestó primero.", "note": "Singular por plural: «el cliente» nombra a todos los clientes." },
+    { "context": "negocios", "text": "Esta empresa empezó con dos ruedas y una caja de herramientas.", "note": "Parte por todo: las ruedas nombran la bicicleta o la moto con la que se hacían las entregas." },
+    { "context": "redes", "text": "Minuto noventa: el diez acaricia el cuero y lo manda al ángulo.", "note": "Materia por objeto: el cuero nombra el balón." },
+    { "context": "conferencia", "text": "Hablar en público no es cosa de genios: los simples mortales también podemos hacerlo bien.", "note": "Género por especie: «mortales» (todo ser que muere) nombra a los seres humanos." }
+  ],
+  "incorrect": [
+    { "text": "Nos tomamos una copa para celebrar.", "why": "Es una metonimia (continente por contenido): la copa y el vino son cosas distintas que están juntas, no una parte y su todo." },
+    { "text": "Eres el corazón de este equipo.", "why": "Es una metáfora: la persona se compara con el corazón por la función que cumple, no es una parte real del equipo físico que lo represente." },
+    { "text": "Contratamos tres cuerpos nuevos para la bodega.", "why": "La estructura es de sinécdoque, pero la parte elegida cosifica a las personas y suena despectiva. Elige partes que dignifiquen («tres manos más», «tres compañeros»)." }
+  ],
+  "mistakes": [
+    "Confundirla con la metáfora: en la sinécdoque la parte pertenece de verdad al todo; en la metáfora solo se parece.",
+    "Elegir partes que reducen o ridiculizan a las personas.",
+    "Usar sinécdoques tan gastadas que ya no aportan imagen, sin acompañarlas de nada más.",
+    "Pensar que es un recurso solo literario cuando aparece a diario en el habla («ganarse el pan», «no tener techo»).",
+    "Discutir con rigidez si un ejemplo es sinécdoque o metonimia: los manuales no siempre coinciden y lo importante es la relación de inclusión."
+  ],
+  "differences": [
+    { "vs": "metonimia", "text": "Las dos sustituyen un término por otro relacionado. En la metonimia la relación es de contigüidad entre cosas distintas (la copa y el vino, el lugar y su producto); en la sinécdoque es de inclusión (la parte y su todo, la especie y su género). Muchos manuales tratan la sinécdoque como un tipo de metonimia, y en algunos casos la clasificación varía según el autor." },
+    { "vs": "metafora", "text": "La metáfora se basa en la semejanza («eres el corazón del equipo»); la sinécdoque, en una relación real de inclusión («necesitamos más manos»). Pregúntate si la parte pertenece realmente al todo." },
+    { "vs": "hiperbole", "text": "La hipérbole exagera («te lo dije mil veces»); la sinécdoque no exagera, solo cambia el tamaño del foco: muestra una parte en lugar del todo o el todo en lugar de una parte." }
+  ],
+  "naturalness": [
+    "Elige la parte que habla de lo que quieres resaltar: manos para trabajo, voz para opinión, ojos para atención.",
+    "Apóyate en sinécdoques que tu público ya usa y añádeles un giro propio.",
+    "Úsala en la frase clave, no en cada oración.",
+    "Pronúnciala bien si la mencionas: si-NÉC-do-que, con acento en la segunda sílaba."
+  ],
+  "identify": [
+    {
+      "type": "single",
+      "prompt": "¿Cuál de estas frases contiene una sinécdoque?",
+      "options": [
+        "Muchas familias de la zona todavía no tienen un techo propio.",
+        "Mi abuela es un libro abierto de historias.",
+        "Aprende tan rápido como una esponja.",
+        "Cada día, cada hora, cada minuto cuenta."
+      ],
+      "answers": [0],
+      "explanation": "«Techo» es una parte de la casa que se usa para nombrar la casa completa: parte por todo.",
+      "optionNotes": [
+        "Correcta: el techo, parte de la vivienda, nombra a la vivienda.",
+        "Es una metáfora: la abuela se parece a un libro por las historias que guarda.",
+        "Es un símil: compara con «como».",
+        "Es una anáfora (repite «cada» al inicio) con gradación."
+      ]
+    },
+    {
+      "type": "multi",
+      "prompt": "Selecciona las frases que contienen sinécdoque.",
+      "options": [
+        "Tiene tres bocas que alimentar y trabaja doble turno.",
+        "Ese hombre es un roble: nada lo derriba.",
+        "Ya me gané el pan de toda la semana.",
+        "Nos tomamos un par de tazas mientras platicábamos."
+      ],
+      "answers": [0, 2],
+      "explanation": "«Bocas» nombra a las personas (parte por todo) y «pan» nombra todo el sustento (especie por género): ambas son relaciones de inclusión.",
+      "optionNotes": [
+        "Correcta: parte por todo.",
+        "Es una metáfora por semejanza (fortaleza).",
+        "Correcta: especie por género.",
+        "Es una metonimia: la taza (continente) nombra lo que contiene."
+      ]
+    },
+    {
+      "type": "single",
+      "prompt": "Una líder habla a su equipo antes de un cierre difícil. ¿Qué frase usa una sinécdoque?",
+      "options": [
+        "Para este proyecto necesito gente tranquila y trabajadora.",
+        "Para este proyecto necesito cabezas frías y manos dispuestas.",
+        "Para este proyecto necesito un equipo que funcione como un reloj.",
+        "Para este proyecto necesito que toda la oficina se ponga las pilas."
+      ],
+      "answers": [1],
+      "explanation": "Cabezas y manos son partes de las personas que se usan para nombrarlas, destacando la calma y la disposición al trabajo.",
+      "optionNotes": [
+        "Es una frase literal.",
+        "Correcta: parte por todo.",
+        "Es un símil.",
+        "Es una metonimia (lugar por las personas que lo ocupan) dentro de una frase coloquial."
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "type": "transform",
+      "instruction": "Transforma la frase usando una sinécdoque de la parte por el todo.",
+      "original": "Este año contratamos a cinco trabajadores nuevos para el taller.",
+      "hints": ["¿Qué parte del cuerpo simboliza mejor el trabajo de un taller?", "Sustituye «trabajadores» por esa parte."],
+      "solutions": [
+        "Este año el taller sumó cinco pares de manos nuevas.",
+        "Este año llegaron diez manos más al taller, y ya se nota en cada pieza.",
+        "Cinco brazos nuevos se unieron este año al taller."
+      ]
+    },
+    {
+      "type": "transform",
+      "instruction": "Reescribe la idea usando una sinécdoque de singular por plural.",
+      "original": "Los clientes valoran mucho que les respondas rápido.",
+      "hints": ["Convierte «los clientes» en una sola figura que represente a todos.", "Usa «el cliente» o «el usuario» como si fuera una persona concreta."],
+      "solutions": [
+        "El cliente nunca olvida quién le respondió primero.",
+        "El cliente perdona un error, pero no perdona que lo dejes esperando.",
+        "Para el cliente, cada minuto sin respuesta pesa."
+      ]
+    },
+    {
+      "type": "construct",
+      "instruction": "Crea una frase con sinécdoque para cerrar un discurso sobre tu comunidad o tu familia.",
+      "original": null,
+      "hints": ["Piensa en una parte que resuma lo que tu comunidad te dio: manos, voces, techos, mesas, puertas.", "Haz que esa parte sea la protagonista de la frase final."],
+      "solutions": [
+        "Vengo de una tierra donde ninguna puerta se cierra cuando alguien toca.",
+        "Todo lo que soy se lo debo a las manos que me sostuvieron cuando no sabía caminar.",
+        "Mi familia me enseñó que donde hay una mesa, siempre cabe una silla más."
+      ]
+    }
+  ],
+  "oral": [
+    { "prompt": "Habla 40 segundos sobre tu primer trabajo o tu primera responsabilidad. Usa al menos dos sinécdoques (por ejemplo, «ganarse el pan» o una parte por el todo).", "context": "cotidiano", "prepSeconds": 15, "speakSeconds": 40, "minUses": 2 },
+    { "prompt": "Motiva a tu equipo en 60 segundos antes de un reto importante. Usa dos sinécdoques de partes del cuerpo que destaquen cualidades distintas.", "context": "liderazgo", "prepSeconds": 20, "speakSeconds": 60, "minUses": 2 },
+    { "prompt": "En 90 segundos, explica por qué quieres representar a tu comunidad. Usa tres sinécdoques de tipos distintos (parte por todo, singular por plural y especie por género) de forma natural.", "context": "certamen", "prepSeconds": 30, "speakSeconds": 90, "minUses": 3 }
+  ],
+  "professional": {
+    "context": "negocios",
+    "prompt": "Presentas la historia de tu empresa o proyecto ante posibles socios. Construye una apertura de 45 segundos que use una sinécdoque para contar cómo empezó todo."
+  },
+  "combinesWith": ["metonimia", "anecdota-personal", "antitesis", "cierre-circular"],
+  "selfCheck": [
+    "Puedo explicar qué es una sinécdoque y la relación de inclusión en la que se basa.",
+    "Distingo una sinécdoque de una metonimia y sé que muchos manuales la consideran un tipo de metonimia.",
+    "Reconozco varios tipos: parte por todo, todo por parte, especie por género y singular por plural.",
+    "Elijo partes que destacan lo esencial sin cosificar a nadie.",
+    "Uso sinécdoques al hablar con naturalidad."
+  ]
+}

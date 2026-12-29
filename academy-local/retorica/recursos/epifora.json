@@ -1,0 +1,242 @@
+{
+  "id": "epifora",
+  "level": "intermedio",
+  "pronunciation": "e-PÍ-fo-ra",
+  "alsoIn": [
+    "emocion"
+  ],
+  "simple": "Consiste en terminar varias frases seguidas con la misma palabra o expresión, para que esa idea sea la que resuene en el público.",
+  "technical": "Figura de repetición, también llamada epístrofe, que reitera una o más palabras al final de frases, oraciones, versos o miembros sucesivos. Es la figura inversa de la anáfora, que repite al inicio.",
+  "purpose": "Deja la idea repetida en la posición de mayor énfasis, el final, y hace que el público la anticipe y la recuerde como un estribillo.",
+  "when": "Sirve para cierres, para dejar una palabra clave grabada o para dar ritmo emotivo a una declaración. Evítala si la palabra repetida es débil o si fuerzas la gramática para que todas las frases terminen igual.",
+  "how": [
+    "Decide cuál es la palabra o expresión que quieres que el público se lleve.",
+    "Escribe tres o cuatro frases cortas sobre aspectos distintos de tu tema.",
+    "Ajusta cada frase para que termine exactamente con esa palabra o expresión.",
+    "Revisa que la gramática siga siendo natural; si suena forzada, reescribe.",
+    "Al decirla, baja ligeramente el tono y haz una pausa después de cada repetición."
+  ],
+  "formula": "…X. …X. …X.",
+  "formulaNote": "Es una forma de construirla, no la única. Lo esencial es que la repetición quede al final de cada miembro; puede ser una palabra o una frase entera.",
+  "ordinary": {
+    "before": "La confianza es importante en todas las áreas del trabajo.",
+    "after": "Un cliente se queda por confianza. Un equipo crece por confianza. Un líder se sostiene por confianza."
+  },
+  "examples": [
+    {
+      "context": "certamen",
+      "text": "Mi país me dio raíces, mi familia me dio raíces, mi comunidad me dio raíces; hoy quiero darles alas.",
+      "note": "La repetición de «raíces» al final prepara el giro de la última frase."
+    },
+    {
+      "context": "ventas",
+      "text": "Si tiene una duda, nos llama. Si algo falla, nos llama. Si solo quiere saber cómo sacarle más provecho, nos llama.",
+      "note": "Repetir «nos llama» transmite disponibilidad total."
+    },
+    {
+      "context": "liderazgo",
+      "text": "Lo planeamos en equipo, lo ejecutamos en equipo y, si fallamos, lo resolvemos en equipo.",
+      "note": "La expresión final refuerza la responsabilidad compartida."
+    },
+    {
+      "context": "debate",
+      "text": "La propuesta no explica de dónde saldrá el dinero, no explica quién la supervisará y no explica qué pasará si no funciona. No explica.",
+      "note": "Combina repetición con remate breve para señalar un vacío de la otra postura."
+    },
+    {
+      "context": "cotidiano",
+      "text": "Cuando estoy cansado, pienso en ti. Cuando dudo, pienso en ti. Cuando celebro, también pienso en ti.",
+      "note": "En una carta o un brindis, el final repetido da calidez."
+    },
+    {
+      "context": "presentacion",
+      "text": "Este cambio ahorra tiempo al cliente, ahorra tiempo al equipo de soporte y ahorra tiempo a todos los que revisan los reportes: ahorra tiempo.",
+      "note": "La palabra clave del beneficio se fija por repetición."
+    },
+    {
+      "context": "redes",
+      "text": "Lo intenté sin experiencia. Lo intenté con miedo. Lo intenté sin aplausos. Y lo volvería a intentar.",
+      "note": "La variación final rompe el patrón justo cuando el público lo espera."
+    }
+  ],
+  "incorrect": [
+    {
+      "text": "Siempre hay que esforzarse, siempre hay que aprender, siempre hay que avanzar.",
+      "why": "La repetición está al inicio («siempre hay que»), no al final: es una anáfora."
+    },
+    {
+      "text": "Quiero un trabajo con estabilidad, un horario con estabilidad y, en general, una vida que tenga mucha más estabilidad que la que tengo hoy en mi situación actual.",
+      "why": "La última frase se alarga tanto que la palabra repetida se pierde y el ritmo desaparece."
+    }
+  ],
+  "mistakes": [
+    "Elegir una palabra final débil o genérica («cosas», «algo», «eso»).",
+    "Torcer la sintaxis para que todas las frases terminen igual.",
+    "Hacer frases de longitudes muy distintas, lo que borra el ritmo.",
+    "Decir la palabra repetida con la voz cada vez más apagada, sin intención."
+  ],
+  "differences": [
+    {
+      "vs": "anafora",
+      "text": "Son figuras simétricas: la anáfora repite al inicio de las frases y la epífora al final. Cuando se combinan, se habla de símploque."
+    },
+    {
+      "vs": "cierre-circular",
+      "text": "El cierre circular retoma al final del discurso una idea o imagen del inicio; la epífora repite una palabra al final de frases seguidas dentro de un mismo fragmento."
+    },
+    {
+      "vs": "epizeuxis",
+      "text": "La epizeuxis repite una palabra de forma inmediata («ahora, ahora»); la epífora la repite separada, como remate de cada frase."
+    }
+  ],
+  "naturalness": [
+    "Repite una palabra que de verdad sea el centro de tu mensaje.",
+    "Haz una pausa breve después de cada repetición para que resuene.",
+    "Tres repeticiones suelen bastar; la cuarta puede ser una variación que rompa el patrón.",
+    "Si al decirla en voz alta suena forzada, cambia la palabra o reescribe las frases."
+  ],
+  "identify": [
+    {
+      "type": "single",
+      "prompt": "¿Cuál de estas frases contiene una epífora?",
+      "options": [
+        "Hoy empieza un nuevo ciclo, hoy cambia nuestra historia.",
+        "Lo hice por ellos, lo sigo haciendo por ellos y lo haré siempre por ellos.",
+        "Primero escucha, luego habla.",
+        "Mucho ruido y pocas nueces."
+      ],
+      "answers": [
+        1
+      ],
+      "explanation": "Las tres frases terminan con la misma expresión, «por ellos».",
+      "optionNotes": [
+        "Repite «hoy» al inicio de cada miembro: es anáfora.",
+        "Correcta: «por ellos» cierra cada miembro.",
+        "Es una secuencia de instrucciones sin repetición.",
+        "Es una antítesis popular entre «mucho» y «poco»."
+      ]
+    },
+    {
+      "type": "multi",
+      "prompt": "Selecciona todas las frases que usan epífora.",
+      "options": [
+        "Nacimos libres, crecimos libres y moriremos libres.",
+        "Siempre puntual, siempre amable, siempre preparado.",
+        "Si lo sueñas, trabájalo; si lo trabajas, cuídalo; si lo cuidas, compártelo.",
+        "Llegó con dudas, se fue con dudas, sigue con dudas."
+      ],
+      "answers": [
+        0,
+        3
+      ],
+      "explanation": "En la primera se repite «libres» al final de cada miembro y en la cuarta, «con dudas».",
+      "optionNotes": [
+        "Correcta: «libres» cierra los tres miembros.",
+        "Repite «siempre» al inicio: es anáfora.",
+        "Encadena palabras de un miembro al siguiente: se parece a una anadiplosis o concatenación.",
+        "Correcta: «con dudas» cierra los tres miembros."
+      ]
+    },
+    {
+      "type": "single",
+      "prompt": "Un candidato a un puesto quiere dejar claro que es una persona confiable. ¿Qué respuesta usa epífora?",
+      "options": [
+        "Soy confiable, responsable y honesto.",
+        "Confiable en los resultados, confiable en el trato, confiable en los compromisos.",
+        "Mis jefes me confiaban sus proyectos porque cumplía lo que prometía, lo prometía con cuidado y lo entregaba completo.",
+        "Si me dan un plazo, cumplo. Si me dan un problema, cumplo. Si me dan una responsabilidad, cumplo."
+      ],
+      "answers": [
+        3
+      ],
+      "explanation": "Cada frase termina con «cumplo», que es justo la cualidad que quiere demostrar.",
+      "optionNotes": [
+        "Es una enumeración de cualidades.",
+        "Repite «confiable» al inicio de cada miembro: es anáfora.",
+        "Es un relato con alguna repetición, pero sin palabra final común en cada frase.",
+        "Correcta: «cumplo» cierra cada frase."
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "type": "transform",
+      "instruction": "Transforma la frase en una epífora con al menos tres repeticiones.",
+      "original": "El respeto es necesario en la familia, en la escuela y en el trabajo.",
+      "hints": [
+        "Haz que cada frase hable de un lugar distinto y termine con la misma palabra.",
+        "Prueba con «…se construye con respeto» o «…empieza con respeto»."
+      ],
+      "solutions": [
+        "Una familia se sostiene con respeto. Un salón aprende con respeto. Un equipo crece con respeto.",
+        "En casa me enseñaron respeto, en la escuela practiqué el respeto y en el trabajo descubrí que todo empieza por el respeto."
+      ]
+    },
+    {
+      "type": "construct",
+      "instruction": "Crea una epífora original para cerrar una presentación de resultados de tu equipo.",
+      "original": null,
+      "hints": [
+        "Elige una palabra que resuma el logro: «juntos», «a tiempo», «en equipo».",
+        "Haz que cada frase hable de una etapa distinta del proyecto."
+      ],
+      "solutions": [
+        "Empezamos a tiempo, resolvimos los problemas a tiempo y hoy entregamos a tiempo.",
+        "Lo soñamos juntos, lo construimos juntos y hoy lo celebramos juntos."
+      ]
+    },
+    {
+      "type": "construct",
+      "instruction": "Escribe una epífora para una publicación en redes sobre perseverancia, con una última frase que rompa el patrón.",
+      "original": null,
+      "hints": [
+        "Repite una expresión tres veces al final.",
+        "En la cuarta frase cambia la expresión para sorprender."
+      ],
+      "solutions": [
+        "Me caí y seguí. Me criticaron y seguí. Me cansé y seguí. Hoy ya no sigo: llegué.",
+        "Lo hice sin saber. Lo repetí sin saber. Lo corregí sin saber. Y así, sin darme cuenta, aprendí."
+      ]
+    }
+  ],
+  "oral": [
+    {
+      "prompt": "Habla 40 segundos sobre tu lugar favorito y termina tres frases con la misma expresión.",
+      "context": "cotidiano",
+      "prepSeconds": 15,
+      "speakSeconds": 40,
+      "minUses": 1
+    },
+    {
+      "prompt": "Explica en 60 segundos a un cliente por qué tu servicio está disponible cuando lo necesita, usando una epífora.",
+      "context": "ventas",
+      "prepSeconds": 20,
+      "speakSeconds": 60,
+      "minUses": 1
+    },
+    {
+      "prompt": "En 90 segundos, responde a una postura contraria en un debate y usa dos epíforas distintas para señalar sus puntos débiles con respeto.",
+      "context": "debate",
+      "prepSeconds": 30,
+      "speakSeconds": 90,
+      "minUses": 2
+    }
+  ],
+  "professional": {
+    "context": "presentacion",
+    "prompt": "Presentas una propuesta de mejora ante la dirección. Prepara un cierre de 45 segundos con una epífora que fije el beneficio principal."
+  },
+  "combinesWith": [
+    "anafora",
+    "tricolon",
+    "paralelismo",
+    "cierre-circular"
+  ],
+  "selfCheck": [
+    "Puedo explicar con mis palabras qué es una epífora.",
+    "Distingo una epífora de una anáfora sin dudar.",
+    "Elijo palabras finales con peso para repetir.",
+    "Construyo epíforas que suenan naturales, sin torcer la gramática.",
+    "Uso pausas para que la palabra repetida resuene."
+  ]
+}

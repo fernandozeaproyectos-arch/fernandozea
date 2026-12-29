@@ -1,0 +1,707 @@
+[
+  {
+    "id": "c01",
+    "level": "principiante",
+    "resources": [
+      "pregunta-retorica",
+      "llamado-accion"
+    ],
+    "topic": "la puntualidad",
+    "context": "cotidiano",
+    "seconds": 45,
+    "prompt": "Tu grupo de amigos siempre llega tarde a las reuniones. Construye un discurso de 45 segundos sobre la puntualidad usando una pregunta retórica y un llamado a la acción."
+  },
+  {
+    "id": "c02",
+    "level": "principiante",
+    "resources": [
+      "metafora",
+      "antitesis"
+    ],
+    "topic": "el valor de equivocarse",
+    "context": "conferencia",
+    "seconds": 60,
+    "prompt": "Abres una plática para estudiantes de preparatoria. Construye un discurso de 60 segundos sobre el valor de equivocarse usando una metáfora y una antítesis."
+  },
+  {
+    "id": "c03",
+    "level": "principiante",
+    "resources": [
+      "anecdota-personal",
+      "reformulacion"
+    ],
+    "topic": "tu primer trabajo",
+    "context": "entrevista",
+    "seconds": 60,
+    "prompt": "En una entrevista te piden: «Háblame de ti». Construye un discurso de 60 segundos sobre tu primer trabajo usando una anécdota personal y una reformulación."
+  },
+  {
+    "id": "c04",
+    "level": "principiante",
+    "resources": [
+      "tricolon",
+      "llamado-accion"
+    ],
+    "topic": "cuidar el agua en casa",
+    "context": "redes",
+    "seconds": 45,
+    "prompt": "Grabas un video corto para tus redes. Construye un discurso de 45 segundos sobre cuidar el agua en casa usando un tricolon y un llamado a la acción."
+  },
+  {
+    "id": "c05",
+    "level": "principiante",
+    "resources": [
+      "hipofora",
+      "ejemplificacion"
+    ],
+    "topic": "por qué conviene leer todos los días",
+    "context": "presentacion",
+    "seconds": 60,
+    "prompt": "Presentas un tema libre frente a tu clase. Construye un discurso de 60 segundos sobre por qué conviene leer todos los días usando una hipófora (pregunta que tú mismo respondes) y un ejemplo concreto."
+  },
+  {
+    "id": "c06",
+    "level": "principiante",
+    "resources": [
+      "simil",
+      "exclamacion-retorica"
+    ],
+    "topic": "la emoción de iniciar un proyecto",
+    "context": "liderazgo",
+    "seconds": 45,
+    "prompt": "Arrancas un proyecto nuevo con tu equipo. Construye un discurso de 45 segundos sobre la emoción de iniciar un proyecto usando un símil y una exclamación retórica."
+  },
+  {
+    "id": "c07",
+    "level": "principiante",
+    "resources": [
+      "dato-sorprendente",
+      "pregunta-retorica"
+    ],
+    "topic": "el tiempo que pasamos en reuniones",
+    "context": "negocios",
+    "seconds": 60,
+    "prompt": "Abres la junta mensual de tu área. Construye un discurso de 60 segundos sobre el tiempo que pasamos en reuniones usando un dato sorprendente de tu propia experiencia y una pregunta retórica."
+  },
+  {
+    "id": "c08",
+    "level": "principiante",
+    "resources": [
+      "anafora",
+      "cierre-circular"
+    ],
+    "topic": "lo que significa la familia para ti",
+    "context": "certamen",
+    "seconds": 60,
+    "prompt": "En la ronda de presentación de un certamen te piden hablar de tus raíces. Construye un discurso de 60 segundos sobre lo que significa la familia para ti usando una anáfora y un cierre circular."
+  },
+  {
+    "id": "c09",
+    "level": "principiante",
+    "resources": [
+      "visualizacion",
+      "llamado-accion"
+    ],
+    "topic": "un parque limpio en tu colonia",
+    "context": "cotidiano",
+    "seconds": 60,
+    "prompt": "Invitas a tus vecinos a una jornada de limpieza. Construye un discurso de 60 segundos sobre un parque limpio en tu colonia usando una visualización y un llamado a la acción."
+  },
+  {
+    "id": "c10",
+    "level": "principiante",
+    "resources": [
+      "antitesis",
+      "concesion"
+    ],
+    "topic": "usar el celular durante la comida",
+    "context": "debate",
+    "seconds": 60,
+    "prompt": "Participas en un debate escolar. Construye un discurso de 60 segundos sobre usar el celular durante la comida usando una antítesis y una concesión."
+  },
+  {
+    "id": "c11",
+    "level": "principiante",
+    "resources": [
+      "analogia",
+      "pregunta-retorica"
+    ],
+    "topic": "por qué contratar un seguro",
+    "context": "ventas",
+    "seconds": 60,
+    "prompt": "Un cliente duda si vale la pena el gasto. Construye un discurso de 60 segundos sobre por qué contratar un seguro usando una analogía y una pregunta retórica."
+  },
+  {
+    "id": "c12",
+    "level": "principiante",
+    "resources": [
+      "paradoja",
+      "ejemplificacion"
+    ],
+    "topic": "ir más despacio para llegar más lejos",
+    "context": "conferencia",
+    "seconds": 45,
+    "prompt": "Das una charla breve sobre productividad. Construye un discurso de 45 segundos sobre ir más despacio para llegar más lejos usando una paradoja y un ejemplo concreto."
+  },
+  {
+    "id": "c13",
+    "level": "principiante",
+    "resources": [
+      "epifora",
+      "llamado-accion"
+    ],
+    "topic": "inscribirse al voluntariado de la escuela",
+    "context": "presentacion",
+    "seconds": 45,
+    "prompt": "Invitas a tus compañeros a sumarse al voluntariado. Construye un discurso de 45 segundos sobre inscribirse al voluntariado de la escuela usando una epífora y un llamado a la acción."
+  },
+  {
+    "id": "c14",
+    "level": "intermedio",
+    "resources": [
+      "pregunta-retorica",
+      "metafora",
+      "llamado-accion"
+    ],
+    "topic": "el hábito del ahorro",
+    "context": "redes",
+    "seconds": 60,
+    "prompt": "Grabas un video educativo para jóvenes. Construye un discurso de 60 segundos sobre el hábito del ahorro usando una pregunta retórica, una metáfora y un llamado a la acción."
+  },
+  {
+    "id": "c15",
+    "level": "intermedio",
+    "resources": [
+      "apertura-narrativa",
+      "antitesis",
+      "cierre-circular"
+    ],
+    "topic": "lo que aprendiste de un fracaso",
+    "context": "certamen",
+    "seconds": 90,
+    "prompt": "Un jurado te pide contar un momento difícil de tu vida. Construye un discurso de 90 segundos sobre lo que aprendiste de un fracaso usando una apertura narrativa, una antítesis y un cierre circular."
+  },
+  {
+    "id": "c16",
+    "level": "intermedio",
+    "resources": [
+      "dato-sorprendente",
+      "causa-efecto",
+      "llamado-accion"
+    ],
+    "topic": "las pausas activas en la oficina",
+    "context": "liderazgo",
+    "seconds": 90,
+    "prompt": "Propones a tu equipo una nueva costumbre laboral. Construye un discurso de 90 segundos sobre las pausas activas en la oficina usando un dato sorprendente de tu propia experiencia, un argumento de causa y efecto y un llamado a la acción."
+  },
+  {
+    "id": "c17",
+    "level": "intermedio",
+    "resources": [
+      "hipofora",
+      "tricolon",
+      "concesion"
+    ],
+    "topic": "por qué tu producto cuesta más",
+    "context": "ventas",
+    "seconds": 75,
+    "prompt": "Un cliente compara tu precio con el de la competencia. Construye un discurso de 75 segundos sobre por qué tu producto cuesta más usando una hipófora (pregunta que tú mismo respondes), un tricolon y una concesión."
+  },
+  {
+    "id": "c18",
+    "level": "intermedio",
+    "resources": [
+      "anecdota-personal",
+      "analogia",
+      "reformulacion"
+    ],
+    "topic": "lo que significa liderar",
+    "context": "entrevista",
+    "seconds": 90,
+    "prompt": "Te preguntan en una entrevista qué tipo de líder eres. Construye un discurso de 90 segundos sobre lo que significa liderar usando una anécdota personal, una analogía y una reformulación."
+  },
+  {
+    "id": "c19",
+    "level": "intermedio",
+    "resources": [
+      "lenguaje-sensorial",
+      "prosopopeya",
+      "exclamacion-retorica"
+    ],
+    "topic": "tu lugar favorito de la ciudad",
+    "context": "redes",
+    "seconds": 60,
+    "prompt": "Haces un video para invitar a conocer tu ciudad. Construye un discurso de 60 segundos sobre tu lugar favorito de la ciudad usando lenguaje sensorial, una personificación y una exclamación retórica."
+  },
+  {
+    "id": "c20",
+    "level": "intermedio",
+    "resources": [
+      "definicion",
+      "ejemplificacion",
+      "antitesis"
+    ],
+    "topic": "qué es la empatía",
+    "context": "conferencia",
+    "seconds": 75,
+    "prompt": "Abres un taller sobre convivencia. Construye un discurso de 75 segundos sobre qué es la empatía usando una definición propia, un ejemplo concreto y una antítesis."
+  },
+  {
+    "id": "c21",
+    "level": "intermedio",
+    "resources": [
+      "procatalepsis",
+      "argumento-evidencias",
+      "llamado-accion"
+    ],
+    "topic": "adoptar una nueva herramienta de trabajo",
+    "context": "negocios",
+    "seconds": 90,
+    "prompt": "Presentas una propuesta ante tu jefa y su equipo. Construye un discurso de 90 segundos sobre adoptar una nueva herramienta de trabajo usando una anticipación de objeciones, un argumento basado en evidencias propias y un llamado a la acción."
+  },
+  {
+    "id": "c22",
+    "level": "intermedio",
+    "resources": [
+      "anafora",
+      "gradacion",
+      "llamado-accion"
+    ],
+    "topic": "empezar hoy un proyecto personal",
+    "context": "conferencia",
+    "seconds": 60,
+    "prompt": "Cierras un evento para emprendedores. Construye un discurso de 60 segundos sobre empezar hoy un proyecto personal usando una anáfora, una gradación y un llamado a la acción."
+  },
+  {
+    "id": "c23",
+    "level": "intermedio",
+    "resources": [
+      "pregunta-retorica",
+      "refutacion",
+      "entimema"
+    ],
+    "topic": "la idea de que los jóvenes ya no leen",
+    "context": "debate",
+    "seconds": 90,
+    "prompt": "En un debate, tu oponente afirma que los jóvenes ya no leen. Construye un discurso de 90 segundos sobre la idea de que los jóvenes ya no leen usando una pregunta retórica, una refutación y un entimema."
+  },
+  {
+    "id": "c24",
+    "level": "intermedio",
+    "resources": [
+      "testimonio",
+      "simil",
+      "escenarios-futuros"
+    ],
+    "topic": "los beneficios de aprender a programar",
+    "context": "presentacion",
+    "seconds": 90,
+    "prompt": "Presentas una propuesta de club escolar. Construye un discurso de 90 segundos sobre los beneficios de aprender a programar usando un testimonio, un símil y una proyección de escenarios futuros."
+  },
+  {
+    "id": "c25",
+    "level": "intermedio",
+    "resources": [
+      "afirmacion-provocadora",
+      "ejemplificacion",
+      "quiasmo"
+    ],
+    "topic": "el valor de pedir ayuda",
+    "context": "liderazgo",
+    "seconds": 75,
+    "prompt": "Hablas con un equipo que trabaja aislado. Construye un discurso de 75 segundos sobre el valor de pedir ayuda usando una afirmación provocadora, un ejemplo concreto y un quiasmo."
+  },
+  {
+    "id": "c26",
+    "level": "intermedio",
+    "resources": [
+      "apostrofe",
+      "visualizacion",
+      "exclamacion-retorica"
+    ],
+    "topic": "tu graduación",
+    "context": "cotidiano",
+    "seconds": 90,
+    "prompt": "Te toca decir unas palabras en tu ceremonia de graduación. Construye un discurso de 90 segundos sobre tu graduación usando un apóstrofe, una visualización y una exclamación retórica."
+  },
+  {
+    "id": "c27",
+    "level": "avanzado",
+    "resources": [
+      "pregunta-retorica",
+      "metafora",
+      "antitesis",
+      "llamado-accion"
+    ],
+    "topic": "la puntualidad",
+    "context": "liderazgo",
+    "seconds": 90,
+    "prompt": "Hablas con tu equipo después de varias reuniones que empezaron tarde. Construye un discurso de 90 segundos sobre la puntualidad usando una pregunta retórica, una metáfora, una antítesis y un llamado a la acción."
+  },
+  {
+    "id": "c28",
+    "level": "avanzado",
+    "resources": [
+      "storytelling",
+      "suspenso-narrativo",
+      "antitesis",
+      "cierre-circular"
+    ],
+    "topic": "una decisión que cambió tu vida",
+    "context": "certamen",
+    "seconds": 120,
+    "prompt": "En la final de un certamen te piden un discurso libre. Construye un discurso de 120 segundos sobre una decisión que cambió tu vida usando una breve historia (storytelling), suspenso narrativo, una antítesis y un cierre circular."
+  },
+  {
+    "id": "c29",
+    "level": "avanzado",
+    "resources": [
+      "dato-sorprendente",
+      "causa-efecto",
+      "procatalepsis",
+      "llamado-accion"
+    ],
+    "topic": "reducir el desperdicio en la empresa",
+    "context": "negocios",
+    "seconds": 120,
+    "prompt": "Presentas un plan de ahorro al comité directivo. Construye un discurso de 120 segundos sobre reducir el desperdicio en la empresa usando un dato sorprendente de tu propia experiencia, un argumento de causa y efecto, una anticipación de objeciones y un llamado a la acción."
+  },
+  {
+    "id": "c30",
+    "level": "avanzado",
+    "resources": [
+      "hipofora",
+      "analogia",
+      "tricolon",
+      "realidad-posibilidad"
+    ],
+    "topic": "por qué invertir en capacitación",
+    "context": "negocios",
+    "seconds": 105,
+    "prompt": "Pides presupuesto para formar a tu equipo. Construye un discurso de 105 segundos sobre por qué invertir en capacitación usando una hipófora (pregunta que tú mismo respondes), una analogía, un tricolon y un contraste entre realidad y posibilidad."
+  },
+  {
+    "id": "c31",
+    "level": "avanzado",
+    "resources": [
+      "anecdota-personal",
+      "concesion",
+      "refutacion",
+      "anafora"
+    ],
+    "topic": "la pregunta de si la oratoria se aprende",
+    "context": "debate",
+    "seconds": 120,
+    "prompt": "Debates contra quien sostiene que el carisma es innato. Construye un discurso de 120 segundos sobre la pregunta de si la oratoria se aprende usando una anécdota personal, una concesión, una refutación y una anáfora."
+  },
+  {
+    "id": "c32",
+    "level": "avanzado",
+    "resources": [
+      "apertura-narrativa",
+      "lenguaje-sensorial",
+      "metafora",
+      "llamado-accion"
+    ],
+    "topic": "la donación de sangre",
+    "context": "redes",
+    "seconds": 90,
+    "prompt": "Grabas un video para una campaña comunitaria. Construye un discurso de 90 segundos sobre la donación de sangre usando una apertura narrativa, lenguaje sensorial, una metáfora y un llamado a la acción."
+  },
+  {
+    "id": "c33",
+    "level": "avanzado",
+    "resources": [
+      "afirmacion-provocadora",
+      "argumento-inductivo",
+      "ejemplificacion",
+      "quiasmo"
+    ],
+    "topic": "el valor del silencio en una conversación",
+    "context": "conferencia",
+    "seconds": 120,
+    "prompt": "Das una conferencia sobre comunicación interpersonal. Construye un discurso de 120 segundos sobre el valor del silencio en una conversación usando una afirmación provocadora, un argumento inductivo, un ejemplo concreto y un quiasmo."
+  },
+  {
+    "id": "c34",
+    "level": "avanzado",
+    "resources": [
+      "pregunta-retorica",
+      "testimonio",
+      "escenarios-futuros",
+      "llamado-accion"
+    ],
+    "topic": "contratar tu servicio de asesoría",
+    "context": "ventas",
+    "seconds": 90,
+    "prompt": "Cierras la presentación de tu servicio ante un posible cliente. Construye un discurso de 90 segundos sobre contratar tu servicio de asesoría usando una pregunta retórica, un testimonio, una proyección de escenarios futuros y un llamado a la acción."
+  },
+  {
+    "id": "c35",
+    "level": "avanzado",
+    "resources": [
+      "definicion",
+      "antitesis",
+      "paralelismo",
+      "cierre-circular"
+    ],
+    "topic": "qué es el éxito para ti",
+    "context": "certamen",
+    "seconds": 90,
+    "prompt": "El jurado te pregunta qué significa para ti el éxito. Construye un discurso de 90 segundos sobre qué es el éxito para ti usando una definición propia, una antítesis, un paralelismo y un cierre circular."
+  },
+  {
+    "id": "c36",
+    "level": "avanzado",
+    "resources": [
+      "visualizacion",
+      "gradacion",
+      "exclamacion-retorica",
+      "llamado-accion"
+    ],
+    "topic": "cumplir la meta trimestral",
+    "context": "liderazgo",
+    "seconds": 105,
+    "prompt": "Motivas a tu equipo de ventas a una semana del cierre. Construye un discurso de 105 segundos sobre cumplir la meta trimestral usando una visualización, una gradación, una exclamación retórica y un llamado a la acción."
+  },
+  {
+    "id": "c37",
+    "level": "avanzado",
+    "resources": [
+      "argumento-deductivo",
+      "argumento-analogia",
+      "refutacion",
+      "tricolon"
+    ],
+    "topic": "la propuesta de que el trabajo remoto sea opción en tu empresa",
+    "context": "debate",
+    "seconds": 120,
+    "prompt": "Defiendes una postura en un debate interno. Construye un discurso de 120 segundos sobre la propuesta de que el trabajo remoto sea opción en tu empresa usando un argumento deductivo, un argumento por analogía, una refutación y un tricolon."
+  },
+  {
+    "id": "c38",
+    "level": "avanzado",
+    "resources": [
+      "anecdota-personal",
+      "ironia",
+      "reformulacion",
+      "llamado-accion"
+    ],
+    "topic": "la importancia de leer las instrucciones",
+    "context": "presentacion",
+    "seconds": 90,
+    "prompt": "Presentas en clase un tema con humor ligero. Construye un discurso de 90 segundos sobre la importancia de leer las instrucciones usando una anécdota personal, una ironía amable, una reformulación y un llamado a la acción."
+  },
+  {
+    "id": "c39",
+    "level": "avanzado",
+    "resources": [
+      "hipofora",
+      "metonimia",
+      "anafora",
+      "cierre-circular"
+    ],
+    "topic": "agradecer a quienes te formaron",
+    "context": "cotidiano",
+    "seconds": 120,
+    "prompt": "Das un brindis en la fiesta de jubilación de tu primera maestra. Construye un discurso de 120 segundos sobre agradecer a quienes te formaron usando una hipófora (pregunta que tú mismo respondes), una metonimia, una anáfora y un cierre circular."
+  },
+  {
+    "id": "c40",
+    "level": "dominio",
+    "resources": [
+      "apertura-narrativa",
+      "pregunta-retorica",
+      "antitesis",
+      "tricolon",
+      "llamado-accion"
+    ],
+    "topic": "el miedo a hablar en público",
+    "context": "conferencia",
+    "seconds": 150,
+    "prompt": "Abres un congreso juvenil de comunicación. Construye un discurso de 150 segundos sobre el miedo a hablar en público usando una apertura narrativa, una pregunta retórica, una antítesis, un tricolon y un llamado a la acción."
+  },
+  {
+    "id": "c41",
+    "level": "dominio",
+    "resources": [
+      "storytelling",
+      "lenguaje-sensorial",
+      "metafora",
+      "realidad-posibilidad",
+      "cierre-circular"
+    ],
+    "topic": "la causa social que representas",
+    "context": "certamen",
+    "seconds": 180,
+    "prompt": "Presentas tu proyecto social ante el jurado de un certamen. Construye un discurso de 180 segundos sobre la causa social que representas usando una breve historia (storytelling), lenguaje sensorial, una metáfora, un contraste entre realidad y posibilidad y un cierre circular."
+  },
+  {
+    "id": "c42",
+    "level": "dominio",
+    "resources": [
+      "dato-sorprendente",
+      "causa-efecto",
+      "procatalepsis",
+      "argumento-evidencias",
+      "llamado-accion"
+    ],
+    "topic": "lanzar un nuevo servicio",
+    "context": "negocios",
+    "seconds": 150,
+    "prompt": "Presentas una propuesta de negocio ante posibles socios. Construye un discurso de 150 segundos sobre lanzar un nuevo servicio usando un dato sorprendente de tu propia experiencia, un argumento de causa y efecto, una anticipación de objeciones, un argumento basado en evidencias propias y un llamado a la acción."
+  },
+  {
+    "id": "c43",
+    "level": "dominio",
+    "resources": [
+      "pregunta-retorica",
+      "concesion",
+      "refutacion",
+      "entimema",
+      "anafora",
+      "cierre-circular"
+    ],
+    "topic": "la idea de que la tecnología nos aísla",
+    "context": "debate",
+    "seconds": 180,
+    "prompt": "Cierras tu participación en un debate final. Construye un discurso de 180 segundos sobre la idea de que la tecnología nos aísla usando una pregunta retórica, una concesión, una refutación, un entimema, una anáfora y un cierre circular."
+  },
+  {
+    "id": "c44",
+    "level": "dominio",
+    "resources": [
+      "anecdota-personal",
+      "hipofora",
+      "analogia",
+      "paralelismo",
+      "llamado-accion"
+    ],
+    "topic": "por qué eres la persona ideal para el puesto",
+    "context": "entrevista",
+    "seconds": 120,
+    "prompt": "Al final de una entrevista te dicen: «Convéncenos en dos minutos». Construye un discurso de 120 segundos sobre por qué eres la persona ideal para el puesto usando una anécdota personal, una hipófora (pregunta que tú mismo respondes), una analogía, un paralelismo y un llamado a la acción."
+  },
+  {
+    "id": "c45",
+    "level": "dominio",
+    "resources": [
+      "afirmacion-provocadora",
+      "ejemplificacion",
+      "quiasmo",
+      "gradacion",
+      "escenarios-futuros"
+    ],
+    "topic": "el futuro del aprendizaje",
+    "context": "conferencia",
+    "seconds": 180,
+    "prompt": "Das la conferencia magistral de un evento educativo. Construye un discurso de 180 segundos sobre el futuro del aprendizaje usando una afirmación provocadora, un ejemplo concreto, un quiasmo, una gradación y una proyección de escenarios futuros."
+  },
+  {
+    "id": "c46",
+    "level": "dominio",
+    "resources": [
+      "apostrofe",
+      "visualizacion",
+      "anafora",
+      "exclamacion-retorica",
+      "llamado-accion"
+    ],
+    "topic": "el inicio de un nuevo ciclo",
+    "context": "liderazgo",
+    "seconds": 120,
+    "prompt": "Das la bienvenida a tu equipo al comenzar el año. Construye un discurso de 120 segundos sobre el inicio de un nuevo ciclo usando un apóstrofe, una visualización, una anáfora, una exclamación retórica y un llamado a la acción."
+  },
+  {
+    "id": "c47",
+    "level": "dominio",
+    "resources": [
+      "suspenso-narrativo",
+      "testimonio",
+      "antitesis",
+      "tricolon",
+      "llamado-accion"
+    ],
+    "topic": "un producto que resuelve un problema cotidiano",
+    "context": "ventas",
+    "seconds": 150,
+    "prompt": "Presentas tu producto en una feria ante desconocidos. Construye un discurso de 150 segundos sobre un producto que resuelve un problema cotidiano usando suspenso narrativo, un testimonio, una antítesis, un tricolon y un llamado a la acción."
+  },
+  {
+    "id": "c48",
+    "level": "dominio",
+    "resources": [
+      "apertura-narrativa",
+      "metafora",
+      "argumento-inductivo",
+      "concesion",
+      "epifora",
+      "cierre-circular"
+    ],
+    "topic": "el valor de la constancia",
+    "context": "redes",
+    "seconds": 180,
+    "prompt": "Grabas un video largo para tu canal de desarrollo personal. Construye un discurso de 180 segundos sobre el valor de la constancia usando una apertura narrativa, una metáfora, un argumento inductivo, una concesión, una epífora y un cierre circular."
+  },
+  {
+    "id": "c49",
+    "level": "dominio",
+    "resources": [
+      "pregunta-retorica",
+      "definicion",
+      "antitesis",
+      "argumento-autoridad",
+      "llamado-accion"
+    ],
+    "topic": "la inteligencia emocional en el trabajo",
+    "context": "presentacion",
+    "seconds": 150,
+    "prompt": "Presentas un tema ante directivos de tu empresa. Construye un discurso de 150 segundos sobre la inteligencia emocional en el trabajo usando una pregunta retórica, una definición propia, una antítesis, un argumento de autoridad (sin inventar fuentes) y un llamado a la acción."
+  },
+  {
+    "id": "c50",
+    "level": "dominio",
+    "resources": [
+      "anecdota-personal",
+      "hiperbole",
+      "ironia",
+      "reformulacion",
+      "cierre-circular"
+    ],
+    "topic": "la vida con compañeros de cuarto",
+    "context": "cotidiano",
+    "seconds": 120,
+    "prompt": "Das un discurso divertido en la boda de tu mejor amigo. Construye un discurso de 120 segundos sobre la vida con compañeros de cuarto usando una anécdota personal, una hipérbole, una ironía amable, una reformulación y un cierre circular."
+  },
+  {
+    "id": "c51",
+    "level": "dominio",
+    "resources": [
+      "dato-sorprendente",
+      "hipofora",
+      "causa-efecto",
+      "realidad-posibilidad",
+      "tricolon",
+      "llamado-accion"
+    ],
+    "topic": "la salud mental de los jóvenes",
+    "context": "certamen",
+    "seconds": 180,
+    "prompt": "Respondes en la ronda final de un certamen sobre tu causa. Construye un discurso de 180 segundos sobre la salud mental de los jóvenes usando un dato sorprendente de tu propia experiencia, una hipófora (pregunta que tú mismo respondes), un argumento de causa y efecto, un contraste entre realidad y posibilidad, un tricolon y un llamado a la acción."
+  },
+  {
+    "id": "c52",
+    "level": "dominio",
+    "resources": [
+      "storytelling",
+      "analogia",
+      "procatalepsis",
+      "paralelismo",
+      "llamado-accion"
+    ],
+    "topic": "la transformación digital de un negocio familiar",
+    "context": "negocios",
+    "seconds": 150,
+    "prompt": "Convences a tu familia de modernizar su negocio. Construye un discurso de 150 segundos sobre la transformación digital de un negocio familiar usando una breve historia (storytelling), una analogía, una anticipación de objeciones, un paralelismo y un llamado a la acción."
+  }
+]

@@ -1,0 +1,160 @@
+{
+  "id": "procatalepsis",
+  "level": "avanzado",
+  "pronunciation": "pro-ca-ta-LEP-sis",
+  "alsoIn": ["atencion"],
+  "simple": "Es adelantarte a la duda u objeción que el público podría tener y responderla antes de que alguien la plantee.",
+  "technical": "Figura de pensamiento de uso argumentativo, también llamada prolepsis argumentativa o anticipación, en la que el hablante formula una objeción previsible a su propia tesis y la responde de inmediato. Suele introducirse con fórmulas como «quizá alguien piense que…», «podrían decirme que…» o «sé lo que se están preguntando…».",
+  "purpose": "Desactiva la duda antes de que se instale, demuestra que pensaste a fondo tu postura y hace que el público sienta que lo entiendes.",
+  "when": "Úsala cuando sabes que existe una objeción frecuente o evidente: en presentaciones de propuestas, ventas, entrevistas y debates. Evítala con objeciones que a nadie se le ocurrirían, porque siembras dudas que no existían, y no la conviertas en un desfile de objeciones que diluya tu mensaje.",
+  "how": [
+    "Ponte en el lugar de tu público y escribe las dudas que podría tener.",
+    "Elige la objeción más probable o la más fuerte.",
+    "Formúlala de manera justa y en voz del público: «Quizá estés pensando que…».",
+    "Respóndela con una razón, un dato propio o un ejemplo concreto.",
+    "Regresa a tu idea principal, ahora sin esa duda en el camino."
+  ],
+  "formula": "Quizá pienses que X. Y es razonable pensarlo, pero Y.",
+  "formulaNote": "Es una forma de construirla, no la única. También funcionan «Sé lo que se están preguntando: ¿X? La respuesta es Y», «Alguien podría decir que X; sin embargo, Y» o «Antes de que me lo pregunten: X». Lo esencial es plantear la objeción tú primero y responderla de inmediato.",
+  "ordinary": {
+    "before": "Les propongo que hagamos las juntas de pie.",
+    "after": "Les propongo que hagamos las juntas de pie. Sé lo que algunos están pensando: «¿y si la junta es larga?». Precisamente por eso funciona: estar de pie nos obliga a ir al punto. Y si un tema necesita más tiempo, lo agendamos aparte, sentados."
+  },
+  "examples": [
+    { "context": "ventas", "text": "Seguramente se está preguntando si esto no le va a quitar más tiempo del que le ahorra. Es una duda justa. La configuración toma una tarde y, a partir de ahí, los reportes que hoy hace a mano se generan solos.", "note": "Nombra la objeción típica del cliente y la responde con un hecho concreto." },
+    { "context": "entrevista", "text": "Quizá al ver mi currículum piense que cambié de carrera porque no me fue bien en la primera. En realidad me fue bien, y fue justamente ahí donde descubrí que lo que más disfrutaba era enseñar.", "note": "Se adelanta a una interpretación negativa de su trayectoria." },
+    { "context": "liderazgo", "text": "Alguien podría decir que no es momento de capacitarnos, con tanto trabajo pendiente. Yo creo que es al revés: tenemos tanto trabajo pendiente porque llevamos meses sin actualizarnos.", "note": "Anticipa la objeción del tiempo y la invierte." },
+    { "context": "certamen", "text": "Tal vez el jurado se pregunte cómo una sola persona puede cambiar algo en un problema tan grande. No lo haré sola: mi proyecto suma a escuelas, padres de familia y voluntarios que ya están trabajando conmigo.", "note": "Responde la duda que cualquier jurado tendría sobre el alcance de su causa." },
+    { "context": "conferencia", "text": "Sé lo que algunos están pensando: «eso suena bien en una conferencia, pero en mi trabajo no aplica». Por eso, en los próximos minutos les mostraré cómo usarlo en una junta de quince minutos.", "note": "Anticipa el escepticismo del público y lo convierte en puente hacia lo práctico." },
+    { "context": "debate", "text": "Mis oponentes dirán que esta medida es demasiado cara. Antes de que lo hagan, comparemos: lo que cuesta implementarla es menos de lo que gastamos cada año en reparar el daño que intenta prevenir.", "note": "Desactiva el argumento contrario más fuerte antes de que el oponente lo use." },
+    { "context": "presentacion", "text": "Puede que se pregunten por qué elegimos este proveedor si no es el más barato. Lo elegimos porque es el único que cumple con los tiempos de entrega que necesitamos para el lanzamiento.", "note": "Resuelve la pregunta obvia antes de la ronda de preguntas." }
+  ],
+  "incorrect": [
+    { "text": "Quizá piensen que este producto es peligroso, que nadie lo ha probado y que podría fallar. En fin, sigamos con la presentación.", "why": "Plantea objeciones y no las responde. La procatalepsis exige responder la objeción; si no, solo siembras dudas." },
+    { "text": "Ustedes dicen que el proyecto es costoso; pues yo digo que no lo es.", "why": "La objeción ya fue planteada por otros y la respuesta solo la niega. No hay anticipación ni argumento: es una negación." },
+    { "text": "Tal vez alguien piense que los pingüinos deberían votar en esta decisión. No, no deberían.", "why": "Anticipa una objeción que nadie tendría. La procatalepsis funciona con dudas reales y previsibles; inventarlas suena forzado." }
+  ],
+  "mistakes": [
+    "Formular la objeción y olvidar responderla, o responderla de forma débil.",
+    "Anticipar objeciones que nadie tenía y crear dudas innecesarias.",
+    "Formular la objeción de manera ridícula para que sea fácil de vencer (hombre de paja).",
+    "Encadenar demasiadas objeciones y perder el hilo de tu mensaje.",
+    "Usar un tono burlón al imitar lo que «estarán pensando»."
+  ],
+  "differences": [
+    { "vs": "refutacion", "text": "La refutación responde a un argumento que ya fue planteado; la procatalepsis lo plantea tú mismo antes que nadie y lo responde. Es una refutación por adelantado." },
+    { "vs": "hipofora", "text": "La hipófora es plantear una pregunta y responderla tú mismo, sobre cualquier tema; la procatalepsis plantea específicamente una objeción a tu propia postura. Una procatalepsis puede tomar la forma de hipófora: «¿Es caro? Sí, y vale cada peso»." },
+    { "vs": "concesion", "text": "La concesión admite un punto de la otra parte; la procatalepsis anticipa una objeción y puede responderla concediendo, refutando o ambas cosas." }
+  ],
+  "naturalness": [
+    "Formula la objeción con las palabras que usaría tu público, no con lenguaje rebuscado.",
+    "Reconoce que la duda es razonable antes de responderla: «Es una buena pregunta».",
+    "Usa una sola procatalepsis bien elegida por intervención; dos como máximo.",
+    "Practica escribiendo las tres preguntas que más temes y prepara una respuesta breve para cada una."
+  ],
+  "identify": [
+    {
+      "type": "single",
+      "prompt": "¿Cuál de estas frases contiene una procatalepsis?",
+      "options": [
+        "Nuestro servicio es rápido, confiable y accesible.",
+        "Quizá piensen que no tenemos experiencia por ser una empresa nueva; por eso nuestro equipo reunió a especialistas con años en el sector.",
+        "¿Qué haríamos sin la tecnología?",
+        "El éxito no es un destino, es un camino."
+      ],
+      "answers": [1],
+      "explanation": "Anticipa una objeción previsible (falta de experiencia) y la responde de inmediato.",
+      "optionNotes": [
+        "Es una enumeración en tres partes.",
+        "Correcta: plantea la objeción antes que nadie y la responde.",
+        "Es una pregunta retórica sin objeción ni respuesta.",
+        "Es una antítesis."
+      ]
+    },
+    {
+      "type": "multi",
+      "prompt": "Selecciona las frases que usan procatalepsis de forma correcta.",
+      "options": [
+        "Sé lo que están pensando: ¿otra herramienta más? Esta sustituye a tres de las que ya usan.",
+        "Algunos dirán que no hay presupuesto. No hay que preocuparse por eso. Bueno, continuemos.",
+        "Puede que se pregunten por qué empezar en enero y no ahora. En diciembre el equipo está de vacaciones y no tendríamos quién lo pruebe.",
+        "Mi propuesta es la mejor de todas."
+      ],
+      "answers": [0, 2],
+      "explanation": "Las correctas anticipan una duda real y la responden con una razón concreta.",
+      "optionNotes": [
+        "Correcta: anticipa y responde con un hecho.",
+        "Plantea la objeción, pero no la responde con ningún argumento.",
+        "Correcta: anticipa la pregunta y da una razón.",
+        "Es una afirmación sin anticipación."
+      ]
+    },
+    {
+      "type": "single",
+      "prompt": "Vas a proponer a tu escuela un huerto escolar. ¿Qué inicio usa una procatalepsis?",
+      "options": [
+        "Un huerto escolar es una idea maravillosa.",
+        "Imaginen el olor de la tierra mojada en el patio.",
+        "Quizá se pregunten quién lo cuidará en vacaciones. Ya tenemos un calendario con familias voluntarias para cada semana.",
+        "Huerto, huerto, huerto: eso necesitamos."
+      ],
+      "answers": [2],
+      "explanation": "Se adelanta a la objeción práctica más probable y ofrece una solución concreta.",
+      "optionNotes": [
+        "Es una opinión sin argumento.",
+        "Es lenguaje sensorial o visualización.",
+        "Correcta: anticipa la duda y la resuelve.",
+        "Es una repetición (epizeuxis)."
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "type": "transform",
+      "instruction": "Agrega una procatalepsis a esta propuesta: anticipa la objeción más probable y respóndela.",
+      "original": "Propongo que el equipo tenga un día al mes sin reuniones.",
+      "hints": ["¿Qué diría la persona más escéptica de tu equipo?", "Formula su duda con sus palabras y responde con una razón concreta."],
+      "solutions": [
+        "Propongo que el equipo tenga un día al mes sin reuniones. Sé que algunos pensarán: «¿y si surge una urgencia?». Las urgencias se atienden por teléfono, como siempre; lo que desaparece son las juntas que podían ser un correo.",
+        "Propongo un día al mes sin reuniones. Quizá se pregunten si eso no retrasará los proyectos. Es al revés: ese día es para avanzar en lo que las reuniones no nos dejan terminar."
+      ]
+    },
+    {
+      "type": "transform",
+      "instruction": "Responde de antemano a la objeción en esta presentación de venta.",
+      "original": "Nuestro curso en línea te ayudará a hablar mejor en público.",
+      "hints": ["Duda frecuente: ¿se puede aprender a hablar en público sin estar frente a gente?", "Responde explicando cómo se resuelve esa limitación."],
+      "solutions": [
+        "Nuestro curso en línea te ayudará a hablar mejor en público. Quizá pienses que eso no se aprende frente a una pantalla. Por eso cada semana practicas en vivo con un grupo pequeño y recibes retroalimentación personal.",
+        "Puede que te preguntes cómo vas a perder el miedo escénico desde tu casa. Empiezas grabándote, luego practicas con tu grupo en videollamada y terminas con una presentación ante público real."
+      ]
+    },
+    {
+      "type": "construct",
+      "instruction": "Crea una procatalepsis para la respuesta de una candidata o candidato en un certamen sobre por qué merece ganar.",
+      "original": null,
+      "hints": ["¿Qué duda podría tener el jurado sobre ti o tu proyecto?", "Plantéala con naturalidad y responde con algo que ya hayas hecho."],
+      "solutions": [
+        "Quizá el jurado se pregunte qué pasará con mi proyecto cuando termine mi reinado. Lo diseñé para que siga sin mí: hoy lo coordinan jóvenes de mi comunidad a quienes capacité.",
+        "Tal vez piensen que hay candidatas con más experiencia en pasarela. Es cierto. Lo que yo traigo es experiencia en la calle, trabajando con las familias a las que quiero representar."
+      ]
+    }
+  ],
+  "oral": [
+    { "prompt": "Habla 45 segundos para convencer a un amigo de probar un pasatiempo. Incluye una procatalepsis que responda su excusa más probable.", "context": "cotidiano", "prepSeconds": 20, "speakSeconds": 45, "minUses": 1 },
+    { "prompt": "Presenta en 60 segundos una idea de mejora para tu trabajo o escuela. Anticipa y responde la objeción más fuerte antes de cerrar.", "context": "presentacion", "prepSeconds": 30, "speakSeconds": 60, "minUses": 1 },
+    { "prompt": "Defiende una postura durante 90 segundos ante un público escéptico. Usa dos procatalepsis distintas, cada una con su respuesta, sin perder el hilo de tu tesis.", "context": "debate", "prepSeconds": 45, "speakSeconds": 90, "minUses": 2 }
+  ],
+  "professional": {
+    "context": "negocios",
+    "prompt": "Vas a pedir presupuesto a la dirección para un proyecto. Construye una intervención de 60 segundos que anticipe la objeción del costo y la responda antes de que te la planteen."
+  },
+  "combinesWith": ["concesion", "hipofora", "argumento-evidencias", "llamado-accion"],
+  "selfCheck": [
+    "Puedo explicar con mis palabras qué es una procatalepsis.",
+    "Identifico las objeciones más probables de mi público antes de hablar.",
+    "Formulo la objeción con justicia y la respondo de inmediato.",
+    "Distingo la procatalepsis de la refutación y de la hipófora.",
+    "Uso la anticipación sin sembrar dudas innecesarias."
+  ]
+}

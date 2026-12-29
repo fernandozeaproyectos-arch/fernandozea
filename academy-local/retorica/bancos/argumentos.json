@@ -1,0 +1,1624 @@
+[
+  {
+    "id": "a01",
+    "claim": "El trabajo remoto debería ser la norma en los empleos de oficina.",
+    "profiles": [
+      "empresarial",
+      "liderazgo",
+      "general"
+    ],
+    "pro": [
+      "Elimina traslados diarios y devuelve tiempo a las personas para descansar, estudiar o convivir.",
+      "Permite contratar talento sin importar dónde viva, lo que amplía y diversifica los equipos.",
+      "Obliga a medir resultados en lugar de horas de presencia, lo que vuelve la evaluación más justa."
+    ],
+    "con": [
+      "La colaboración espontánea y el aprendizaje por observación se debilitan sin espacios compartidos.",
+      "No todas las personas tienen en casa un lugar adecuado, silencioso y seguro para trabajar.",
+      "Las fronteras entre vida personal y laboral se difuminan y aumenta el riesgo de desconexión emocional del equipo."
+    ],
+    "evidence": [
+      "Indicadores de productividad y rotación de tu propia organización antes y después de un periodo remoto.",
+      "Encuestas internas de bienestar y sentido de pertenencia del equipo.",
+      "Testimonios de colaboradores que se integraron al equipo de forma remota."
+    ],
+    "objection": "Las personas que inician su carrera pierden la mentoría informal que ocurre al estar cerca de colegas con más experiencia.",
+    "concession": "Puedo reconocer que ciertos momentos —la integración de personas nuevas o la planeación anual— ganan mucho con la presencia física, y proponer encuentros presenciales periódicos."
+  },
+  {
+    "id": "a02",
+    "claim": "Las redes sociales hacen más mal que bien a los adolescentes.",
+    "profiles": [
+      "digital",
+      "medios",
+      "general"
+    ],
+    "pro": [
+      "Fomentan la comparación constante con vidas editadas y eso puede afectar la autoestima.",
+      "Su diseño busca retener la atención y compite con el sueño, el estudio y la convivencia.",
+      "Exponen a los adolescentes a desconocidos y a contenidos para los que aún no tienen filtros."
+    ],
+    "con": [
+      "Permiten a jóvenes con intereses poco comunes encontrar comunidad y sentirse acompañados.",
+      "Son una vía real para aprender, crear contenido y desarrollar habilidades digitales útiles.",
+      "El problema suele estar en el uso sin acompañamiento, no en la herramienta en sí."
+    ],
+    "evidence": [
+      "Opiniones de especialistas en salud adolescente publicadas por instituciones reconocidas (verificadas, no citadas de memoria).",
+      "Experiencias directas de familias y docentes de tu comunidad.",
+      "Políticas de uso que las propias plataformas publican para menores de edad."
+    ],
+    "objection": "Prohibir o satanizar las redes no enseña a usarlas; solo aplaza el aprendizaje a una edad en la que habrá menos acompañamiento.",
+    "concession": "Puedo conceder que las redes también abren puertas valiosas y que la meta realista no es eliminarlas, sino enseñar a usarlas con criterio y límites."
+  },
+  {
+    "id": "a03",
+    "claim": "Los teléfonos celulares deberían prohibirse dentro del salón de clases.",
+    "profiles": [
+      "general",
+      "interpersonal"
+    ],
+    "pro": [
+      "Reduce distracciones y mejora la atención durante las explicaciones.",
+      "Favorece la conversación cara a cara entre compañeros.",
+      "Disminuye la presión de estar disponible todo el tiempo para mensajes y notificaciones."
+    ],
+    "con": [
+      "El celular puede ser una herramienta de aprendizaje: diccionarios, calculadoras, investigación rápida.",
+      "Prohibir no enseña autocontrol; regular el uso sí lo hace.",
+      "En emergencias, las familias valoran poder comunicarse con sus hijos."
+    ],
+    "evidence": [
+      "Observaciones de docentes sobre la participación en clases con y sin celular.",
+      "Reglamentos de escuelas que ya aplican alguna restricción y lo que han aprendido.",
+      "Opiniones de estudiantes sobre cuándo el teléfono les ayuda y cuándo les estorba."
+    ],
+    "objection": "Una prohibición total le quita al docente una herramienta didáctica que podría usar con intención.",
+    "concession": "Puedo aceptar momentos de uso guiado del teléfono para actividades específicas, manteniendo la regla general de guardarlo."
+  },
+  {
+    "id": "a04",
+    "claim": "Las tareas escolares para casa deberían eliminarse en la primaria.",
+    "profiles": [
+      "general",
+      "interpersonal"
+    ],
+    "pro": [
+      "Las niñas y los niños necesitan tiempo libre para jugar, descansar y convivir con su familia.",
+      "La tarea profundiza desigualdades: no todos tienen en casa a alguien que pueda ayudarles.",
+      "El aprendizaje puede consolidarse mejor en el aula, con la guía del docente."
+    ],
+    "con": [
+      "La tarea fomenta hábitos de estudio, responsabilidad y organización.",
+      "Permite a las familias enterarse de lo que se aprende en la escuela.",
+      "Practicar en casa ayuda a fijar habilidades como la lectura y el cálculo."
+    ],
+    "evidence": [
+      "Experiencias de escuelas que han reducido o rediseñado la tarea.",
+      "Opiniones de docentes de primaria sobre el valor real de la práctica en casa.",
+      "Testimonios de familias sobre el tiempo que la tarea ocupa por las tardes."
+    ],
+    "objection": "Sin práctica fuera del aula, muchos estudiantes no logran automatizar habilidades básicas.",
+    "concession": "Puedo conceder que una lectura breve o una práctica corta y voluntaria tiene sentido; lo que cuestiono es la tarea extensa y repetitiva."
+  },
+  {
+    "id": "a05",
+    "claim": "Las empresas deberían adoptar la semana laboral de cuatro días.",
+    "profiles": [
+      "empresarial",
+      "liderazgo"
+    ],
+    "pro": [
+      "Más descanso puede traducirse en mayor energía y concentración en los días trabajados.",
+      "Se convierte en un beneficio atractivo para atraer y retener talento.",
+      "Obliga a eliminar reuniones y procesos que no aportan valor."
+    ],
+    "con": [
+      "No todos los sectores pueden reducir días sin afectar la atención al cliente.",
+      "Comprimir la carga puede generar jornadas más largas y más estrés.",
+      "La transición tiene costos de reorganización que no todas las empresas pueden absorber."
+    ],
+    "evidence": [
+      "Resultados de una prueba piloto dentro de tu propia área.",
+      "Indicadores de satisfacción de clientes durante el piloto.",
+      "Casos documentados de organizaciones que lo implementaron, consultados en fuentes confiables."
+    ],
+    "objection": "Si los clientes necesitan atención cinco o seis días, alguien tendrá que cubrir ese tiempo y el costo aumenta.",
+    "concession": "Puedo reconocer que no aplica igual en todas las áreas y proponer un piloto con turnos escalonados."
+  },
+  {
+    "id": "a06",
+    "claim": "Hablar en público debería ser una materia obligatoria en todas las escuelas.",
+    "profiles": [
+      "general",
+      "conferencias",
+      "certamen"
+    ],
+    "pro": [
+      "Comunicar ideas con claridad es útil en cualquier profesión.",
+      "Desarrolla seguridad personal y capacidad de argumentar desde temprana edad.",
+      "Ayuda a enfrentar entrevistas, exposiciones y situaciones sociales con menos ansiedad."
+    ],
+    "con": [
+      "El plan de estudios ya está saturado y habría que sacrificar otra materia.",
+      "Para estudiantes muy tímidos, la obligatoriedad puede vivirse como una presión excesiva.",
+      "La oratoria puede enseñarse de forma transversal dentro de otras materias."
+    ],
+    "evidence": [
+      "Experiencias de escuelas con clubes de debate u oratoria.",
+      "Testimonios de profesionistas sobre cuándo aprendieron a hablar en público.",
+      "Opiniones de empleadores sobre las habilidades que buscan en recién egresados."
+    ],
+    "objection": "Hacerla obligatoria no garantiza calidad: sin docentes preparados, puede convertirse en un trámite más.",
+    "concession": "Puedo aceptar que integrarla de forma transversal también funciona, siempre que haya práctica real y retroalimentación."
+  },
+  {
+    "id": "a07",
+    "claim": "La inteligencia artificial debería permitirse en las tareas escolares.",
+    "profiles": [
+      "digital",
+      "general"
+    ],
+    "pro": [
+      "Es una herramienta que los estudiantes usarán en su vida profesional; conviene aprender a usarla bien.",
+      "Puede funcionar como tutor que explica conceptos con paciencia y a cualquier hora.",
+      "Libera tiempo para que el docente se enfoque en el pensamiento crítico y la creatividad."
+    ],
+    "con": [
+      "Puede sustituir el esfuerzo de pensar y escribir, que es justo lo que la tarea busca desarrollar.",
+      "Dificulta evaluar lo que el estudiante realmente sabe.",
+      "Las respuestas generadas pueden contener errores que el estudiante no sabe detectar."
+    ],
+    "evidence": [
+      "Lineamientos que algunas instituciones educativas han publicado sobre uso de IA.",
+      "Experiencias de docentes que han diseñado actividades con IA.",
+      "Ejemplos propios de errores que comete una herramienta de IA en un tema que dominas."
+    ],
+    "objection": "Si se permite, el estudiante podría entregar trabajos que no entiende y aprobar sin aprender.",
+    "concession": "Puedo conceder que debe haber reglas claras: declarar su uso, explicar el proceso y evaluar también de forma oral o presencial."
+  },
+  {
+    "id": "a08",
+    "claim": "Los certámenes de belleza siguen siendo relevantes hoy.",
+    "profiles": [
+      "certamen",
+      "medios"
+    ],
+    "pro": [
+      "Son plataformas para dar voz a causas sociales y proyectos comunitarios.",
+      "Desarrollan habilidades de comunicación, disciplina y manejo de la presión.",
+      "Abren oportunidades profesionales en medios, vocería y emprendimiento."
+    ],
+    "con": [
+      "Algunos critican que todavía ponen demasiado énfasis en la apariencia.",
+      "El acceso puede ser costoso y no todas las personas tienen las mismas oportunidades de participar.",
+      "Hay otros espacios para el liderazgo juvenil que no dependen de la imagen."
+    ],
+    "evidence": [
+      "Proyectos sociales impulsados por participantes de certámenes que conozcas directamente.",
+      "Cambios recientes en los criterios de evaluación de los certámenes.",
+      "Testimonios de exparticipantes sobre lo que aprendieron."
+    ],
+    "objection": "Mientras exista una evaluación de imagen, el mensaje que se transmite sigue siendo que la apariencia importa más que las ideas.",
+    "concession": "Puedo reconocer que los certámenes deben seguir evolucionando y dar cada vez más peso a la preparación, la comunicación y el impacto social."
+  },
+  {
+    "id": "a09",
+    "claim": "Es mejor emprender un negocio propio que trabajar como empleado.",
+    "profiles": [
+      "empresarial",
+      "comercial",
+      "general"
+    ],
+    "pro": [
+      "Ofrece autonomía para tomar decisiones y construir algo propio.",
+      "El potencial de crecimiento económico no depende de un tabulador.",
+      "Permite alinear el trabajo con los propios valores e intereses."
+    ],
+    "con": [
+      "Implica mayor incertidumbre económica, sobre todo en los primeros años.",
+      "Ser empleado permite aprender, especializarse y tener prestaciones estables.",
+      "No todas las personas disfrutan administrar, vender y asumir riesgos al mismo tiempo."
+    ],
+    "evidence": [
+      "Testimonios de personas que han vivido ambos caminos.",
+      "Tu propia evaluación de ingresos, gastos y riesgos en un plan de negocio.",
+      "Información oficial sobre requisitos y apoyos para emprendedores en tu localidad."
+    ],
+    "objection": "Emprender sin experiencia previa en una organización aumenta la probabilidad de cometer errores costosos.",
+    "concession": "Puedo aceptar que trabajar primero como empleado puede ser la mejor escuela para emprender después."
+  },
+  {
+    "id": "a10",
+    "claim": "Las reuniones de trabajo deberían durar como máximo treinta minutos.",
+    "profiles": [
+      "empresarial",
+      "liderazgo"
+    ],
+    "pro": [
+      "Un límite de tiempo obliga a preparar la agenda y llegar al punto.",
+      "Libera tiempo para trabajo profundo que requiere concentración.",
+      "Mantiene la atención alta; después de cierto tiempo, la participación cae."
+    ],
+    "con": [
+      "Algunas decisiones complejas requieren discusión extensa.",
+      "Cortar la conversación puede dejar temas a medias y generar más reuniones después.",
+      "Las sesiones creativas o de planeación necesitan espacio para explorar."
+    ],
+    "evidence": [
+      "Registro de la duración y los acuerdos de las reuniones de tu equipo durante un mes.",
+      "Opinión del equipo sobre qué reuniones les resultan útiles.",
+      "Comparación de acuerdos logrados en reuniones cortas y largas dentro de tu área."
+    ],
+    "objection": "Una regla rígida ignora que hay reuniones de naturaleza muy distinta.",
+    "concession": "Puedo conceder excepciones para sesiones estratégicas o creativas, siempre que se programen con propósito claro."
+  },
+  {
+    "id": "a11",
+    "claim": "Los estudiantes deberían poder evaluar a sus profesores.",
+    "profiles": [
+      "general",
+      "liderazgo"
+    ],
+    "pro": [
+      "La retroalimentación ayuda a los docentes a mejorar sus clases.",
+      "Da voz a quienes viven la enseñanza todos los días.",
+      "Fomenta una cultura de diálogo y responsabilidad mutua."
+    ],
+    "con": [
+      "Las evaluaciones pueden reflejar popularidad más que calidad de enseñanza.",
+      "Un docente exigente podría recibir malas calificaciones por serlo.",
+      "Los estudiantes no siempre tienen elementos para valorar aspectos pedagógicos."
+    ],
+    "evidence": [
+      "Experiencias de instituciones que ya usan este tipo de evaluación.",
+      "Ejemplos de cuestionarios bien diseñados que separan opinión de desempeño.",
+      "Opiniones de docentes sobre la utilidad de la retroalimentación recibida."
+    ],
+    "objection": "La evaluación estudiantil puede usarse de forma injusta para sancionar a docentes.",
+    "concession": "Puedo aceptar que la evaluación estudiantil sea solo una fuente entre varias, y que se use para mejorar, no para castigar."
+  },
+  {
+    "id": "a12",
+    "claim": "Leer libros impresos es mejor que leer en pantalla.",
+    "profiles": [
+      "general"
+    ],
+    "pro": [
+      "Muchas personas sienten que se concentran mejor y se distraen menos con un libro impreso.",
+      "No compite con notificaciones ni con otras aplicaciones.",
+      "La experiencia física del libro facilita ubicar y recordar pasajes."
+    ],
+    "con": [
+      "Los dispositivos permiten llevar muchos libros y ajustar el tamaño de letra.",
+      "Los formatos digitales suelen ser más accesibles y económicos.",
+      "Lo importante es leer, sin importar el formato."
+    ],
+    "evidence": [
+      "Tu propia experiencia comparando comprensión en ambos formatos.",
+      "Opiniones de especialistas en lectura, consultadas en fuentes confiables.",
+      "Testimonios de lectores con necesidades visuales."
+    ],
+    "objection": "Para personas con baja visión, el formato digital no es una preferencia sino una necesidad.",
+    "concession": "Puedo reconocer que el mejor formato depende del lector y del propósito, y que la meta compartida es leer más y mejor."
+  },
+  {
+    "id": "a13",
+    "claim": "Las marcas personales en redes son indispensables para cualquier profesionista.",
+    "profiles": [
+      "digital",
+      "empresarial",
+      "medios"
+    ],
+    "pro": [
+      "Hacen visible tu experiencia y te ayudan a atraer oportunidades.",
+      "Permiten compartir conocimiento y construir comunidad profesional.",
+      "Muchos reclutadores y clientes revisan tu presencia digital antes de contactarte."
+    ],
+    "con": [
+      "Mantener presencia constante consume tiempo y energía.",
+      "En algunos oficios la reputación se construye mejor de boca en boca.",
+      "Puede generar presión por aparentar en lugar de trabajar bien."
+    ],
+    "evidence": [
+      "Ejemplos de oportunidades que tú o tus colegas obtuvieron gracias a las redes.",
+      "Opiniones de reclutadores de tu sector.",
+      "Comparación entre profesionistas con y sin presencia digital en tu entorno."
+    ],
+    "objection": "La calidad del trabajo sigue siendo la mejor carta de presentación, con o sin redes.",
+    "concession": "Puedo conceder que no hace falta publicar todos los días: una presencia sencilla, honesta y actualizada puede ser suficiente."
+  },
+  {
+    "id": "a14",
+    "claim": "Los uniformes escolares deberían ser obligatorios.",
+    "profiles": [
+      "general",
+      "interpersonal"
+    ],
+    "pro": [
+      "Reducen la presión por la ropa y las comparaciones entre estudiantes.",
+      "Facilitan la identificación del alumnado y la seguridad en salidas escolares.",
+      "Simplifican la rutina de las familias por las mañanas."
+    ],
+    "con": [
+      "Limitan la expresión personal de los estudiantes.",
+      "Representan un gasto adicional para algunas familias.",
+      "No resuelven por sí mismos las diferencias sociales."
+    ],
+    "evidence": [
+      "Opiniones de familias sobre el costo y la practicidad.",
+      "Experiencias de escuelas con y sin uniforme.",
+      "Opiniones del propio alumnado."
+    ],
+    "objection": "Imponer una sola forma de vestir puede transmitir que la individualidad no es bienvenida.",
+    "concession": "Puedo aceptar opciones flexibles, como días libres o prendas intercambiables, sin perder los beneficios del uniforme."
+  },
+  {
+    "id": "a15",
+    "claim": "Las empresas deberían publicar los rangos salariales en sus vacantes.",
+    "profiles": [
+      "empresarial",
+      "liderazgo"
+    ],
+    "pro": [
+      "Ahorra tiempo a candidatos y reclutadores al alinear expectativas desde el inicio.",
+      "Fomenta la equidad salarial dentro de la organización.",
+      "Genera confianza y mejora la reputación como empleador."
+    ],
+    "con": [
+      "Puede generar tensiones con colaboradores actuales que ganan menos.",
+      "Revela información estratégica a la competencia.",
+      "Los rangos amplios pueden resultar poco útiles o confusos."
+    ],
+    "evidence": [
+      "Experiencias de empresas que ya publican rangos.",
+      "Retroalimentación de candidatos sobre qué información valoran en una vacante.",
+      "Datos internos de tu proceso de reclutamiento: candidatos que abandonan por diferencias salariales."
+    ],
+    "objection": "Publicar rangos puede encasillar la negociación y desmotivar a candidatos excepcionales.",
+    "concession": "Puedo reconocer que conviene preparar primero una revisión interna de salarios antes de hacer públicos los rangos."
+  },
+  {
+    "id": "a16",
+    "claim": "Los niños deberían aprender a programar desde la primaria.",
+    "profiles": [
+      "digital",
+      "general"
+    ],
+    "pro": [
+      "Desarrolla pensamiento lógico y resolución de problemas.",
+      "Prepara para un mundo cada vez más tecnológico.",
+      "Fomenta la creatividad al permitir crear juegos, historias y proyectos."
+    ],
+    "con": [
+      "Hay prioridades básicas, como lectura y matemáticas, que aún necesitan reforzarse.",
+      "No todas las escuelas tienen equipo ni docentes capacitados.",
+      "El pensamiento lógico también se desarrolla con juegos y actividades sin pantalla."
+    ],
+    "evidence": [
+      "Experiencias de escuelas que ya incluyen programación.",
+      "Plataformas educativas gratuitas y su enfoque pedagógico.",
+      "Opiniones de docentes de informática."
+    ],
+    "objection": "Introducir programación sin infraestructura adecuada puede aumentar la brecha entre escuelas.",
+    "concession": "Puedo aceptar que se empiece con actividades de pensamiento computacional sin computadora, accesibles para cualquier escuela."
+  },
+  {
+    "id": "a17",
+    "claim": "Es mejor ser especialista que generalista.",
+    "profiles": [
+      "empresarial",
+      "general"
+    ],
+    "pro": [
+      "La especialización permite alcanzar un nivel profundo de dominio.",
+      "Los especialistas suelen ser más reconocidos y buscados en su nicho.",
+      "Concentrarse en un área facilita construir reputación."
+    ],
+    "con": [
+      "Los generalistas conectan ideas de distintos campos e innovan.",
+      "En un mundo cambiante, la versatilidad protege ante la obsolescencia.",
+      "Los puestos de liderazgo suelen requerir visión amplia."
+    ],
+    "evidence": [
+      "Trayectorias profesionales que conozcas directamente.",
+      "Perfiles que buscan las vacantes de tu sector.",
+      "Tu propia experiencia al resolver problemas que cruzaban disciplinas."
+    ],
+    "objection": "Los problemas complejos rara vez caben en una sola especialidad.",
+    "concession": "Puedo conceder que el perfil ideal puede combinar ambos: profundidad en un área y curiosidad por muchas."
+  },
+  {
+    "id": "a18",
+    "claim": "Las tiendas físicas desaparecerán frente al comercio en línea.",
+    "profiles": [
+      "comercial",
+      "empresarial",
+      "digital"
+    ],
+    "pro": [
+      "La comodidad y la variedad del comercio en línea son difíciles de igualar.",
+      "Las nuevas generaciones están acostumbradas a comprar desde el teléfono.",
+      "Los costos de operar una tienda física son altos."
+    ],
+    "con": [
+      "Muchas personas valoran tocar, probar y recibir asesoría en persona.",
+      "Las tiendas físicas se transforman en espacios de experiencia y servicio.",
+      "La compra inmediata sin esperar envío sigue siendo valiosa."
+    ],
+    "evidence": [
+      "Tendencias observadas en tu propio negocio o colonia.",
+      "Testimonios de clientes sobre por qué eligen uno u otro canal.",
+      "Informes de cámaras de comercio, consultados directamente."
+    ],
+    "objection": "Predecir la desaparición de un canal suele ignorar su capacidad de reinventarse.",
+    "concession": "Puedo aceptar que lo más probable es una combinación de ambos canales, no la extinción total de uno."
+  },
+  {
+    "id": "a19",
+    "claim": "Los videojuegos pueden ser una herramienta educativa valiosa.",
+    "profiles": [
+      "digital",
+      "general"
+    ],
+    "pro": [
+      "Desarrollan estrategia, resolución de problemas y trabajo en equipo.",
+      "Motivan a aprender mediante retos y recompensas.",
+      "Algunos juegos enseñan historia, ciencia o idiomas de forma interactiva."
+    ],
+    "con": [
+      "Pueden generar uso excesivo si no hay límites.",
+      "No todos los juegos tienen contenido apropiado para cada edad.",
+      "El aprendizaje puede quedarse en lo superficial si no hay guía."
+    ],
+    "evidence": [
+      "Ejemplos de juegos diseñados con fines educativos.",
+      "Experiencias de docentes que los usan en clase.",
+      "Clasificaciones de edad y contenido de los juegos."
+    ],
+    "objection": "El atractivo del juego puede desplazar actividades físicas y sociales necesarias.",
+    "concession": "Puedo reconocer que su valor depende de la selección del juego, el tiempo de uso y el acompañamiento adulto."
+  },
+  {
+    "id": "a20",
+    "claim": "Las primeras impresiones son determinantes en una entrevista de trabajo.",
+    "profiles": [
+      "empresarial",
+      "interpersonal",
+      "general"
+    ],
+    "pro": [
+      "Los primeros minutos marcan el tono de toda la conversación.",
+      "La seguridad, la puntualidad y la presentación comunican profesionalismo.",
+      "Es difícil revertir una impresión inicial negativa."
+    ],
+    "con": [
+      "Un buen entrevistador evalúa competencias, no solo impresiones.",
+      "Las entrevistas estructuradas buscan reducir el peso de la primera impresión.",
+      "La experiencia y las respuestas concretas pueden cambiar la percepción."
+    ],
+    "evidence": [
+      "Testimonios de reclutadores de tu entorno.",
+      "Tu experiencia como entrevistador o entrevistado.",
+      "Guías de entrevista de tu propia organización."
+    ],
+    "objection": "Sobrevalorar la primera impresión puede llevar a descartar talento que necesita unos minutos para soltarse.",
+    "concession": "Puedo conceder que la primera impresión abre la puerta, pero lo que dices después decide si te quedas."
+  },
+  {
+    "id": "a21",
+    "claim": "Los equipos de trabajo deberían elegir a su propio líder.",
+    "profiles": [
+      "liderazgo",
+      "empresarial"
+    ],
+    "pro": [
+      "El equipo conoce mejor quién inspira confianza y respeto.",
+      "Aumenta el compromiso con el liderazgo elegido.",
+      "Reconoce el liderazgo natural que ya existe."
+    ],
+    "con": [
+      "Puede convertirse en un concurso de popularidad.",
+      "La dirección tiene una visión estratégica que el equipo quizá no ve.",
+      "Puede generar divisiones si la elección es reñida."
+    ],
+    "evidence": [
+      "Experiencias de organizaciones con modelos participativos.",
+      "Tu observación de líderes formales e informales en tu entorno.",
+      "Encuestas internas de clima laboral."
+    ],
+    "objection": "Una persona muy querida no siempre tiene las habilidades para tomar decisiones difíciles.",
+    "concession": "Puedo aceptar que el equipo proponga y la dirección valide, combinando legitimidad y criterio estratégico."
+  },
+  {
+    "id": "a22",
+    "claim": "El dinero en efectivo debería dejar de usarse.",
+    "profiles": [
+      "comercial",
+      "digital",
+      "general"
+    ],
+    "pro": [
+      "Los pagos digitales son rápidos y dejan registro.",
+      "Reducen riesgos de robo y extravío.",
+      "Facilitan la administración de finanzas personales."
+    ],
+    "con": [
+      "Muchas personas no tienen acceso a servicios bancarios.",
+      "Los sistemas digitales pueden fallar o quedar sin conexión.",
+      "El efectivo protege la privacidad de las compras."
+    ],
+    "evidence": [
+      "Información oficial sobre inclusión financiera en tu país.",
+      "Experiencias de comercios pequeños de tu comunidad.",
+      "Tus propios registros de gastos en ambos medios."
+    ],
+    "objection": "Eliminar el efectivo excluiría a quienes más necesitan opciones sencillas de pago.",
+    "concession": "Puedo reconocer que la transición debe ser gradual y garantizar acceso digital para todas las personas."
+  },
+  {
+    "id": "a23",
+    "claim": "Los concursos de oratoria deberían calificar más el contenido que la forma.",
+    "profiles": [
+      "certamen",
+      "conferencias"
+    ],
+    "pro": [
+      "Las ideas son la razón de ser de un discurso.",
+      "Premiar la forma sin fondo fomenta discursos vacíos.",
+      "El contenido sólido demuestra preparación y pensamiento crítico."
+    ],
+    "con": [
+      "Un gran contenido mal comunicado no llega al público.",
+      "La forma —voz, presencia, estructura— es parte esencial de la oratoria.",
+      "Separar contenido y forma es artificial: se refuerzan mutuamente."
+    ],
+    "evidence": [
+      "Rúbricas de certámenes de oratoria.",
+      "Opiniones de jueces experimentados.",
+      "Grabaciones de discursos ganadores analizadas con tu equipo."
+    ],
+    "objection": "La oratoria es precisamente el arte de comunicar; si solo importara el contenido, bastaría con un ensayo escrito.",
+    "concession": "Puedo aceptar que el equilibrio ideal valore ambos, siempre que la forma esté al servicio del contenido."
+  },
+  {
+    "id": "a24",
+    "claim": "Las empresas deberían permitir mascotas en la oficina.",
+    "profiles": [
+      "empresarial",
+      "interpersonal"
+    ],
+    "pro": [
+      "Pueden mejorar el ambiente y reducir el estrés.",
+      "Es un beneficio valorado por muchos colaboradores.",
+      "Favorece pausas y conversaciones informales."
+    ],
+    "con": [
+      "Algunas personas tienen alergias o miedo a los animales.",
+      "Pueden causar distracciones o daños.",
+      "Implica reglas de higiene y responsabilidad adicionales."
+    ],
+    "evidence": [
+      "Políticas de empresas que lo han implementado.",
+      "Encuesta interna sobre alergias y preferencias.",
+      "Reglamentos del edificio u oficina."
+    ],
+    "objection": "El bienestar de unos no debería afectar la salud o comodidad de otros.",
+    "concession": "Puedo proponer días específicos o espacios delimitados, con acuerdo previo del equipo."
+  },
+  {
+    "id": "a25",
+    "claim": "Equivocarse en público es una de las mejores formas de aprender.",
+    "profiles": [
+      "general",
+      "conferencias",
+      "certamen"
+    ],
+    "pro": [
+      "El error visible deja una huella de aprendizaje difícil de olvidar.",
+      "Enseña a recuperarse con calma frente a otros.",
+      "Reduce el miedo al juicio cuando descubres que el mundo no se acaba."
+    ],
+    "con": [
+      "Un error público grave puede afectar la reputación.",
+      "Para algunas personas, la vergüenza bloquea más de lo que enseña.",
+      "Se puede aprender igual en ensayos y espacios seguros."
+    ],
+    "evidence": [
+      "Anécdotas propias de errores que te enseñaron algo.",
+      "Experiencias de tu grupo de práctica de oratoria.",
+      "Observaciones de cómo reaccionan los públicos ante un orador que se recupera."
+    ],
+    "objection": "No es el error lo que enseña, sino la reflexión posterior, y esta puede darse sin exposición pública.",
+    "concession": "Puedo conceder que los espacios de práctica seguros son ideales para equivocarse antes de enfrentar públicos de alto impacto."
+  },
+  {
+    "id": "a26",
+    "claim": "La puntualidad es un reflejo directo del respeto.",
+    "profiles": [
+      "general",
+      "interpersonal",
+      "empresarial"
+    ],
+    "pro": [
+      "Llegar a tiempo valora el tiempo de los demás.",
+      "Genera confianza y credibilidad.",
+      "Demuestra organización y compromiso."
+    ],
+    "con": [
+      "Los imprevistos existen y no siempre dependen de uno.",
+      "En algunas culturas la relación con el tiempo es más flexible.",
+      "Se puede ser respetuoso de muchas otras formas."
+    ],
+    "evidence": [
+      "Experiencias de tu equipo sobre el impacto de los retrasos.",
+      "Normas de convivencia de tu organización.",
+      "Ejemplos propios de cómo un retraso afectó una reunión."
+    ],
+    "objection": "Juzgar el respeto de alguien solo por su puntualidad ignora sus circunstancias.",
+    "concession": "Puedo reconocer que avisar a tiempo de un retraso también es una forma de respeto."
+  },
+  {
+    "id": "a27",
+    "claim": "Las videollamadas son tan efectivas como las reuniones presenciales.",
+    "profiles": [
+      "empresarial",
+      "digital",
+      "liderazgo"
+    ],
+    "pro": [
+      "Ahorran tiempo y costos de traslado.",
+      "Permiten reunir a personas en distintas ciudades.",
+      "Facilitan grabar y compartir la sesión."
+    ],
+    "con": [
+      "Se pierde parte del lenguaje corporal.",
+      "La fatiga de pantalla reduce la atención.",
+      "Construir confianza nueva es más difícil a distancia."
+    ],
+    "evidence": [
+      "Comparación de acuerdos logrados en ambos formatos en tu equipo.",
+      "Retroalimentación de participantes.",
+      "Experiencia propia negociando de forma remota y presencial."
+    ],
+    "objection": "Las negociaciones delicadas y las conversaciones difíciles pierden matices en pantalla.",
+    "concession": "Puedo aceptar que para relaciones nuevas o temas sensibles conviene el encuentro presencial."
+  },
+  {
+    "id": "a28",
+    "claim": "Todo estudiante debería hacer servicio comunitario para graduarse.",
+    "profiles": [
+      "general",
+      "liderazgo"
+    ],
+    "pro": [
+      "Desarrolla empatía y conciencia social.",
+      "Conecta lo aprendido con necesidades reales.",
+      "Genera experiencia práctica y habilidades de trabajo en equipo."
+    ],
+    "con": [
+      "La obligatoriedad puede quitarle sentido al servicio.",
+      "Algunos estudiantes trabajan y tienen poco tiempo libre.",
+      "Si no está bien organizado, puede volverse un trámite."
+    ],
+    "evidence": [
+      "Programas de servicio que funcionan bien en tu comunidad.",
+      "Testimonios de quienes lo realizaron.",
+      "Opiniones de organizaciones receptoras."
+    ],
+    "objection": "Un servicio obligatorio sin acompañamiento puede generar rechazo hacia la participación social.",
+    "concession": "Puedo conceder que debe ofrecer opciones flexibles y adaptarse a la situación de cada estudiante."
+  },
+  {
+    "id": "a29",
+    "claim": "Los vendedores deberían ganar principalmente por comisión.",
+    "profiles": [
+      "comercial",
+      "empresarial"
+    ],
+    "pro": [
+      "Alinea el ingreso con los resultados.",
+      "Motiva a buscar más clientes y cerrar más ventas.",
+      "Reduce costos fijos para la empresa."
+    ],
+    "con": [
+      "Puede incentivar presiones al cliente y ventas que no le convienen.",
+      "Genera inestabilidad económica para el vendedor.",
+      "Desalienta actividades que no se reflejan de inmediato, como el servicio posventa."
+    ],
+    "evidence": [
+      "Resultados de distintos esquemas en tu propia empresa.",
+      "Opiniones de clientes sobre su experiencia de compra.",
+      "Rotación de personal de ventas en tu área."
+    ],
+    "objection": "Un esquema basado solo en comisión puede sacrificar la relación de largo plazo con el cliente.",
+    "concession": "Puedo proponer un esquema mixto: sueldo base digno más incentivos ligados también a la satisfacción del cliente."
+  },
+  {
+    "id": "a30",
+    "claim": "Las presentaciones deberían hacerse sin diapositivas.",
+    "profiles": [
+      "conferencias",
+      "empresarial"
+    ],
+    "pro": [
+      "Obliga al orador a dominar el tema y conectar con el público.",
+      "Evita leer textos en pantalla.",
+      "Centra la atención en la persona y la historia."
+    ],
+    "con": [
+      "Las imágenes y gráficas aclaran información compleja.",
+      "Algunas personas aprenden mejor con apoyo visual.",
+      "Las diapositivas bien diseñadas refuerzan el mensaje."
+    ],
+    "evidence": [
+      "Experiencias propias presentando con y sin apoyo visual.",
+      "Retroalimentación de tu público.",
+      "Ejemplos de presentaciones que te parecieron memorables."
+    ],
+    "objection": "El problema no son las diapositivas, sino las diapositivas saturadas.",
+    "concession": "Puedo aceptar que unas pocas imágenes potentes sumen, siempre que el protagonista sea el mensaje."
+  },
+  {
+    "id": "a31",
+    "claim": "El servicio al cliente debería ser atendido siempre por personas, no por sistemas automáticos.",
+    "profiles": [
+      "comercial",
+      "digital",
+      "empresarial"
+    ],
+    "pro": [
+      "La empatía humana resuelve mejor situaciones delicadas.",
+      "Genera lealtad y confianza.",
+      "Evita frustraciones con menús interminables."
+    ],
+    "con": [
+      "Los sistemas automáticos resuelven consultas simples al instante.",
+      "Permiten atención a cualquier hora.",
+      "Liberan al personal para casos complejos."
+    ],
+    "evidence": [
+      "Opiniones de tus propios clientes sobre su experiencia.",
+      "Tiempos de respuesta registrados en tu negocio.",
+      "Casos resueltos y no resueltos por cada canal."
+    ],
+    "objection": "Atender todo con personas eleva costos y tiempos de espera para consultas sencillas.",
+    "concession": "Puedo conceder un modelo combinado, siempre que el cliente pueda hablar con una persona cuando lo necesite."
+  },
+  {
+    "id": "a32",
+    "claim": "Las competencias académicas motivan más de lo que presionan.",
+    "profiles": [
+      "general",
+      "certamen"
+    ],
+    "pro": [
+      "Generan metas claras y deseo de superación.",
+      "Permiten descubrir talentos.",
+      "Enseñan a manejar la presión de manera sana."
+    ],
+    "con": [
+      "Pueden generar ansiedad y miedo al fracaso.",
+      "Premian a pocos y desaniman a muchos.",
+      "Pueden desplazar el gusto por aprender."
+    ],
+    "evidence": [
+      "Testimonios de participantes en olimpiadas o concursos.",
+      "Opiniones de docentes asesores.",
+      "Tu propia experiencia compitiendo."
+    ],
+    "objection": "Cuando el foco está en ganar, el aprendizaje se vuelve secundario.",
+    "concession": "Puedo reconocer que el acompañamiento adulto define si la competencia motiva o presiona."
+  },
+  {
+    "id": "a33",
+    "claim": "Las personas deberían desconectarse del correo laboral fuera de su horario.",
+    "profiles": [
+      "empresarial",
+      "liderazgo",
+      "interpersonal"
+    ],
+    "pro": [
+      "Protege el descanso y la salud mental.",
+      "Mejora la productividad al día siguiente.",
+      "Respeta la vida personal y familiar."
+    ],
+    "con": [
+      "Algunos puestos requieren disponibilidad en emergencias.",
+      "En equipos de distintos husos horarios es difícil.",
+      "A algunas personas les da tranquilidad revisar pendientes."
+    ],
+    "evidence": [
+      "Normas de desconexión que existan en tu organización o legislación local.",
+      "Encuesta interna sobre carga de trabajo.",
+      "Registro propio de correos recibidos fuera de horario."
+    ],
+    "objection": "Una regla absoluta puede dejar sin respuesta situaciones verdaderamente urgentes.",
+    "concession": "Puedo aceptar un protocolo de urgencias claro, distinto del correo cotidiano."
+  },
+  {
+    "id": "a34",
+    "claim": "Los idiomas extranjeros deberían enseñarse desde preescolar.",
+    "profiles": [
+      "general"
+    ],
+    "pro": [
+      "Los niños pequeños asimilan sonidos con naturalidad.",
+      "Amplía oportunidades futuras.",
+      "Fomenta apertura a otras culturas."
+    ],
+    "con": [
+      "Primero conviene consolidar la lengua materna.",
+      "Requiere docentes especializados que no siempre hay.",
+      "Puede saturar el horario de los más pequeños."
+    ],
+    "evidence": [
+      "Opiniones de especialistas en educación inicial, consultadas en fuentes confiables.",
+      "Experiencias de escuelas bilingües de tu comunidad.",
+      "Observaciones de familias."
+    ],
+    "objection": "Sin continuidad en años posteriores, lo aprendido en preescolar se pierde.",
+    "concession": "Puedo conceder que debe ser lúdico, breve y con continuidad garantizada."
+  },
+  {
+    "id": "a35",
+    "claim": "La experiencia vale más que los títulos académicos.",
+    "profiles": [
+      "empresarial",
+      "general"
+    ],
+    "pro": [
+      "Demuestra capacidad real de resolver problemas.",
+      "Enseña lo que no aparece en los libros.",
+      "Muchos logros profesionales se construyen en la práctica."
+    ],
+    "con": [
+      "Los títulos aseguran una base teórica sólida.",
+      "En algunas profesiones son indispensables por seguridad.",
+      "La formación académica desarrolla pensamiento estructurado."
+    ],
+    "evidence": [
+      "Requisitos de vacantes en tu sector.",
+      "Trayectorias de personas que conoces.",
+      "Normas oficiales sobre profesiones reguladas."
+    ],
+    "objection": "Nadie querría ser operado por un cirujano con experiencia pero sin formación.",
+    "concession": "Puedo aceptar que en profesiones reguladas el título es indispensable y que lo ideal es combinar ambos."
+  },
+  {
+    "id": "a36",
+    "claim": "Los influencers deberían declarar siempre cuando un contenido es pagado.",
+    "profiles": [
+      "digital",
+      "medios",
+      "comercial"
+    ],
+    "pro": [
+      "Protege la confianza del público.",
+      "Permite al seguidor decidir con información completa.",
+      "Fortalece la credibilidad a largo plazo del creador."
+    ],
+    "con": [
+      "Algunos consideran que limita la naturalidad del contenido.",
+      "Hay zonas grises, como productos regalados.",
+      "La regulación varía y puede ser difícil de aplicar."
+    ],
+    "evidence": [
+      "Lineamientos publicados por autoridades de protección al consumidor.",
+      "Políticas de las plataformas sobre contenido patrocinado.",
+      "Opiniones de tu propia audiencia."
+    ],
+    "objection": "Declarar todo podría hacer que el público ignore incluso recomendaciones sinceras.",
+    "concession": "Puedo reconocer que la forma de declararlo puede ser natural y breve sin dejar de ser clara."
+  },
+  {
+    "id": "a37",
+    "claim": "El liderazgo se aprende; no es un don innato.",
+    "profiles": [
+      "liderazgo",
+      "general"
+    ],
+    "pro": [
+      "Existen habilidades concretas que se entrenan: escuchar, delegar, comunicar.",
+      "Muchos líderes se formaron con práctica y errores.",
+      "Creer que es innato desalienta a quienes podrían desarrollarlo."
+    ],
+    "con": [
+      "Algunas personas muestran desde jóvenes facilidad para guiar a otros.",
+      "El temperamento influye en cómo se ejerce el liderazgo.",
+      "No todos desean liderar, y eso también es válido."
+    ],
+    "evidence": [
+      "Programas de formación de líderes y sus resultados en tu organización.",
+      "Tu propia evolución como líder.",
+      "Testimonios de colegas que crecieron en ese rol."
+    ],
+    "objection": "Si fuera completamente aprendible, cualquier persona con entrenamiento sería un gran líder.",
+    "concession": "Puedo conceder que hay predisposiciones, pero sostener que el entrenamiento marca la diferencia."
+  },
+  {
+    "id": "a38",
+    "claim": "Las empresas deberían pagar la formación de sus colaboradores aunque después se vayan.",
+    "profiles": [
+      "empresarial",
+      "liderazgo"
+    ],
+    "pro": [
+      "Un equipo capacitado rinde mejor mientras está.",
+      "Ofrecer formación atrae talento.",
+      "Una buena experiencia hace que algunos regresen o recomienden la empresa."
+    ],
+    "con": [
+      "Se pierde la inversión si la persona se va pronto.",
+      "Puede beneficiar a la competencia.",
+      "Los recursos son limitados."
+    ],
+    "evidence": [
+      "Historial de rotación y formación en tu empresa.",
+      "Experiencias de empresas con programas de desarrollo.",
+      "Opiniones de colaboradores sobre lo que valoran."
+    ],
+    "objection": "Sin algún compromiso de permanencia, la empresa financia el crecimiento de otros.",
+    "concession": "Puedo aceptar acuerdos razonables de permanencia para formaciones costosas."
+  },
+  {
+    "id": "a39",
+    "claim": "Es mejor dar retroalimentación de inmediato que esperar a una evaluación formal.",
+    "profiles": [
+      "liderazgo",
+      "empresarial",
+      "interpersonal"
+    ],
+    "pro": [
+      "El contexto está fresco y la lección es más clara.",
+      "Permite corregir a tiempo.",
+      "Evita sorpresas en las evaluaciones."
+    ],
+    "con": [
+      "En caliente, las emociones pueden distorsionar el mensaje.",
+      "Algunas observaciones necesitan reflexión.",
+      "Hacerlo frente a otros puede avergonzar."
+    ],
+    "evidence": [
+      "Experiencias de tu equipo con distintos estilos de retroalimentación.",
+      "Tu propia experiencia recibiendo comentarios.",
+      "Guías de desarrollo de tu organización."
+    ],
+    "objection": "La retroalimentación inmediata y mal dada puede dañar la relación.",
+    "concession": "Puedo reconocer que conviene inmediata pero en privado y con calma."
+  },
+  {
+    "id": "a40",
+    "claim": "Las personas introvertidas pueden ser excelentes oradoras.",
+    "profiles": [
+      "conferencias",
+      "general",
+      "certamen"
+    ],
+    "pro": [
+      "La oratoria es una habilidad que se entrena.",
+      "Suelen preparar a fondo y escuchar con atención.",
+      "Su estilo reflexivo puede generar conexión profunda."
+    ],
+    "con": [
+      "Hablar en público puede agotarlas más.",
+      "Pueden necesitar más tiempo para sentirse cómodas.",
+      "Algunos formatos improvisados les resultan más desafiantes."
+    ],
+    "evidence": [
+      "Testimonios de oradores que se describen como introvertidos (sin atribuir frases a personas famosas).",
+      "Tu propia experiencia o la de tu grupo de práctica.",
+      "Observación de distintos estilos de oradores en eventos."
+    ],
+    "objection": "Ser excelente orador exige energía social que a la persona introvertida le cuesta más.",
+    "concession": "Puedo conceder que el camino puede ser distinto y que conviene planear tiempos de recuperación."
+  },
+  {
+    "id": "a41",
+    "claim": "Los exámenes estandarizados miden bien el aprendizaje.",
+    "profiles": [
+      "general"
+    ],
+    "pro": [
+      "Permiten comparar resultados de forma objetiva.",
+      "Detectan áreas de mejora en sistemas educativos.",
+      "Son transparentes y aplicables a muchos estudiantes."
+    ],
+    "con": [
+      "No miden creatividad, colaboración ni comunicación.",
+      "Fomentan enseñar para el examen.",
+      "Un mal día puede afectar el resultado."
+    ],
+    "evidence": [
+      "Opiniones de docentes sobre lo que el examen deja fuera.",
+      "Comparación entre calificaciones y desempeño en proyectos en tu grupo.",
+      "Documentación oficial de qué mide cada prueba."
+    ],
+    "objection": "Un examen de opción múltiple no puede evaluar la capacidad de argumentar en voz alta.",
+    "concession": "Puedo aceptar que son útiles como una fuente de información, combinados con otras evaluaciones."
+  },
+  {
+    "id": "a42",
+    "claim": "Las empresas pequeñas deberían invertir en redes sociales antes que en publicidad tradicional.",
+    "profiles": [
+      "comercial",
+      "digital",
+      "empresarial"
+    ],
+    "pro": [
+      "Permite segmentar y llegar a públicos específicos con presupuestos pequeños.",
+      "Facilita la interacción directa con clientes.",
+      "Los resultados se pueden medir con rapidez."
+    ],
+    "con": [
+      "Algunas audiencias locales responden mejor a medios tradicionales.",
+      "Requiere constancia y habilidades que el negocio quizá no tiene.",
+      "La saturación digital dificulta destacar."
+    ],
+    "evidence": [
+      "Resultados de tus propias campañas.",
+      "Perfil y hábitos de tus clientes actuales.",
+      "Comparación de costos por cliente obtenido en cada canal."
+    ],
+    "objection": "Un negocio de barrio puede atraer más clientes con un buen letrero y recomendaciones que con publicaciones.",
+    "concession": "Puedo reconocer que la mejor estrategia depende de dónde está tu cliente y que puede combinar ambos."
+  },
+  {
+    "id": "a43",
+    "claim": "Hablar de los propios fracasos en una entrevista de trabajo es una buena estrategia.",
+    "profiles": [
+      "empresarial",
+      "interpersonal"
+    ],
+    "pro": [
+      "Muestra autoconocimiento y honestidad.",
+      "Permite demostrar capacidad de aprendizaje.",
+      "Genera confianza en el entrevistador."
+    ],
+    "con": [
+      "Puede dejar una impresión negativa si no se maneja bien.",
+      "El tiempo de entrevista es limitado para resaltar logros.",
+      "Algunas culturas organizacionales valoran más la imagen de éxito."
+    ],
+    "evidence": [
+      "Experiencias de reclutadores de tu entorno.",
+      "Tu propia experiencia en entrevistas.",
+      "Guías de entrevista por competencias."
+    ],
+    "objection": "Si el fracaso es grave o reciente, puede generar dudas sobre tu capacidad actual.",
+    "concession": "Puedo conceder que conviene elegir un fracaso relevante, ya superado y con un aprendizaje claro."
+  },
+  {
+    "id": "a44",
+    "claim": "La creatividad es más importante que la disciplina.",
+    "profiles": [
+      "general",
+      "liderazgo"
+    ],
+    "pro": [
+      "Genera soluciones nuevas.",
+      "Permite adaptarse a lo inesperado.",
+      "Distingue ideas y propuestas en un entorno competido."
+    ],
+    "con": [
+      "Sin disciplina, las ideas no se concretan.",
+      "La práctica constante alimenta la creatividad.",
+      "Muchos logros dependen más de la perseverancia."
+    ],
+    "evidence": [
+      "Ejemplos propios de proyectos que fallaron por falta de una u otra.",
+      "Testimonios de creadores de tu entorno.",
+      "Observaciones de tu equipo de trabajo."
+    ],
+    "objection": "Una idea brillante sin ejecución vale menos que una idea modesta bien ejecutada.",
+    "concession": "Puedo aceptar que son complementarias: la creatividad propone, la disciplina realiza."
+  },
+  {
+    "id": "a45",
+    "claim": "Los padres deberían limitar el tiempo de pantalla de sus hijos.",
+    "profiles": [
+      "general",
+      "interpersonal",
+      "digital"
+    ],
+    "pro": [
+      "Protege el sueño, la actividad física y la convivencia.",
+      "Enseña autorregulación.",
+      "Reduce exposición a contenidos no adecuados."
+    ],
+    "con": [
+      "Limitar sin explicar puede generar conflictos.",
+      "Parte del tiempo de pantalla es educativo o creativo.",
+      "Los adultos también deben dar el ejemplo."
+    ],
+    "evidence": [
+      "Recomendaciones de organismos de salud infantil, consultadas directamente.",
+      "Acuerdos familiares que funcionan en tu entorno.",
+      "Observación de cambios en tu propia familia."
+    ],
+    "objection": "Contar minutos no distingue entre una clase en línea y horas de videos sin propósito.",
+    "concession": "Puedo reconocer que importa tanto la calidad del contenido como la cantidad de tiempo."
+  },
+  {
+    "id": "a46",
+    "claim": "Los equipos diversos toman mejores decisiones.",
+    "profiles": [
+      "liderazgo",
+      "empresarial"
+    ],
+    "pro": [
+      "Distintas perspectivas detectan riesgos y oportunidades.",
+      "Reducen puntos ciegos.",
+      "Conectan mejor con públicos variados."
+    ],
+    "con": [
+      "La diversidad sin inclusión puede generar conflicto.",
+      "Las decisiones pueden tardar más.",
+      "No basta con reunir perfiles distintos; hay que saber dialogar."
+    ],
+    "evidence": [
+      "Experiencias de tu organización.",
+      "Casos documentados en fuentes confiables.",
+      "Observación de reuniones con distintos perfiles."
+    ],
+    "objection": "Si el equipo no sabe gestionar desacuerdos, la diversidad puede paralizar.",
+    "concession": "Puedo conceder que la diversidad rinde frutos cuando hay un ambiente de respeto y escucha."
+  },
+  {
+    "id": "a47",
+    "claim": "Improvisar es una habilidad más valiosa que memorizar un discurso.",
+    "profiles": [
+      "conferencias",
+      "certamen",
+      "general"
+    ],
+    "pro": [
+      "Permite adaptarse al público y al momento.",
+      "Transmite naturalidad.",
+      "Prepara para preguntas inesperadas."
+    ],
+    "con": [
+      "Memorizar asegura precisión en mensajes delicados.",
+      "Da seguridad a quienes empiezan.",
+      "La improvisación sin preparación puede ser desordenada."
+    ],
+    "evidence": [
+      "Tu experiencia en presentaciones memorizadas y espontáneas.",
+      "Retroalimentación de tu público.",
+      "Observación de oradores en certámenes."
+    ],
+    "objection": "La mejor improvisación se apoya en mucha preparación previa.",
+    "concession": "Puedo aceptar que lo ideal es dominar las ideas clave y dejar espacio para la espontaneidad."
+  },
+  {
+    "id": "a48",
+    "claim": "Las empresas deberían medir el desempeño por resultados, no por horas.",
+    "profiles": [
+      "empresarial",
+      "liderazgo"
+    ],
+    "pro": [
+      "Premia lo que realmente aporta valor.",
+      "Fomenta autonomía y confianza.",
+      "Evita el presentismo."
+    ],
+    "con": [
+      "Algunos trabajos no tienen resultados fáciles de medir.",
+      "Puede llevar a jornadas excesivas para alcanzar metas.",
+      "Ignora el esfuerzo en contextos difíciles."
+    ],
+    "evidence": [
+      "Indicadores actuales de tu área.",
+      "Experiencias de equipos que trabajan por objetivos.",
+      "Opiniones de colaboradores."
+    ],
+    "objection": "Medir solo resultados puede castigar a quien hace trabajo invisible pero necesario.",
+    "concession": "Puedo conceder que los indicadores deben incluir también colaboración y calidad, no solo cifras."
+  },
+  {
+    "id": "a49",
+    "claim": "Saber escuchar es más importante que saber hablar.",
+    "profiles": [
+      "interpersonal",
+      "liderazgo",
+      "general"
+    ],
+    "pro": [
+      "Permite comprender antes de responder.",
+      "Genera confianza y conexión.",
+      "Evita malentendidos."
+    ],
+    "con": [
+      "Sin hablar, las ideas no se comparten.",
+      "Ambas habilidades se complementan.",
+      "En ciertos roles, comunicar con claridad es la tarea principal."
+    ],
+    "evidence": [
+      "Experiencias de conflictos que se resolvieron al escuchar.",
+      "Retroalimentación de tu equipo.",
+      "Observación de líderes que admiras en tu entorno."
+    ],
+    "objection": "Una persona que solo escucha puede no lograr que sus ideas avancen.",
+    "concession": "Puedo aceptar que escuchar bien es la base para hablar mejor."
+  },
+  {
+    "id": "a50",
+    "claim": "Las ciudades deberían priorizar al peatón sobre el automóvil.",
+    "profiles": [
+      "general",
+      "conferencias"
+    ],
+    "pro": [
+      "Mejora la seguridad y la convivencia.",
+      "Fomenta comercios locales.",
+      "Promueve hábitos saludables."
+    ],
+    "con": [
+      "Muchas personas dependen del auto por distancia o necesidades.",
+      "Los cambios pueden afectar a comercios que reciben clientes en auto.",
+      "Requiere transporte público eficiente como alternativa."
+    ],
+    "evidence": [
+      "Experiencias de calles peatonales en tu ciudad.",
+      "Opiniones de vecinos y comerciantes.",
+      "Información oficial de movilidad local."
+    ],
+    "objection": "Sin alternativas de transporte, priorizar al peatón puede complicar la vida a quienes viven lejos.",
+    "concession": "Puedo reconocer que los cambios deben ir acompañados de mejor transporte público."
+  },
+  {
+    "id": "a51",
+    "claim": "Es mejor comprar experiencias que objetos.",
+    "profiles": [
+      "general",
+      "interpersonal"
+    ],
+    "pro": [
+      "Las experiencias generan recuerdos y vínculos.",
+      "Fomentan crecimiento personal.",
+      "Evitan acumular cosas innecesarias."
+    ],
+    "con": [
+      "Algunos objetos mejoran la calidad de vida diaria.",
+      "Las experiencias son efímeras.",
+      "Depende de las necesidades y prioridades de cada persona."
+    ],
+    "evidence": [
+      "Tus propias reflexiones sobre compras pasadas.",
+      "Testimonios de personas cercanas.",
+      "Comparación de lo que recuerdas con más cariño."
+    ],
+    "objection": "Una buena herramienta de trabajo o un libro también pueden transformar una vida.",
+    "concession": "Puedo aceptar que hay objetos que funcionan como experiencias porque se usan para crear o compartir."
+  },
+  {
+    "id": "a52",
+    "claim": "La honestidad total siempre es la mejor opción en el trabajo.",
+    "profiles": [
+      "liderazgo",
+      "empresarial",
+      "interpersonal"
+    ],
+    "pro": [
+      "Genera confianza.",
+      "Evita malentendidos y problemas mayores.",
+      "Fortalece la cultura organizacional."
+    ],
+    "con": [
+      "La forma importa: una verdad dicha sin cuidado puede herir.",
+      "Hay información confidencial que no puede compartirse.",
+      "El momento de decir algo también cuenta."
+    ],
+    "evidence": [
+      "Experiencias de tu equipo.",
+      "Políticas de confidencialidad de tu organización.",
+      "Casos en los que una verdad a tiempo evitó un problema."
+    ],
+    "objection": "La honestidad sin tacto puede dañar relaciones sin necesidad.",
+    "concession": "Puedo conceder que la honestidad debe acompañarse de empatía y prudencia."
+  },
+  {
+    "id": "a53",
+    "claim": "Las empresas deberían tener una vocería oficial en redes sociales con tono cercano y humano.",
+    "profiles": [
+      "medios",
+      "digital",
+      "empresarial"
+    ],
+    "pro": [
+      "Genera cercanía con la comunidad.",
+      "Humaniza la marca.",
+      "Facilita la respuesta rápida."
+    ],
+    "con": [
+      "Un tono informal puede malinterpretarse.",
+      "Requiere criterio y capacitación.",
+      "En crisis, conviene un tono más formal."
+    ],
+    "evidence": [
+      "Casos de respuestas en redes que conozcas directamente.",
+      "Lineamientos de comunicación de tu organización.",
+      "Reacciones de tu audiencia a distintos tonos."
+    ],
+    "objection": "Un error de tono puede convertirse en una crisis de reputación.",
+    "concession": "Puedo aceptar que debe haber lineamientos claros y un tono ajustable según la situación."
+  },
+  {
+    "id": "a54",
+    "claim": "Los premios y reconocimientos públicos motivan a los equipos.",
+    "profiles": [
+      "liderazgo",
+      "empresarial"
+    ],
+    "pro": [
+      "Visibilizan el esfuerzo.",
+      "Refuerzan comportamientos deseados.",
+      "Inspiran a otros."
+    ],
+    "con": [
+      "Pueden generar competencia poco sana.",
+      "Algunas personas prefieren el reconocimiento privado.",
+      "Si son injustos, desmotivan."
+    ],
+    "evidence": [
+      "Experiencias de tu organización con programas de reconocimiento.",
+      "Opiniones de tu equipo.",
+      "Observación del clima después de una premiación."
+    ],
+    "objection": "Premiar a pocos puede hacer sentir invisibles a muchos.",
+    "concession": "Puedo conceder que conviene combinar reconocimientos públicos, privados y de equipo."
+  },
+  {
+    "id": "a55",
+    "claim": "Aprender a negociar debería formar parte de la educación básica.",
+    "profiles": [
+      "comercial",
+      "general"
+    ],
+    "pro": [
+      "Es una habilidad para toda la vida.",
+      "Fomenta resolver conflictos sin agresión.",
+      "Desarrolla empatía y pensamiento estratégico."
+    ],
+    "con": [
+      "El currículo ya está saturado.",
+      "Puede enseñarse en contextos familiares.",
+      "Requiere docentes preparados."
+    ],
+    "evidence": [
+      "Experiencias de programas escolares de mediación.",
+      "Opiniones de docentes.",
+      "Testimonios propios de negociaciones cotidianas."
+    ],
+    "objection": "Enseñar negociación a niños podría fomentar que todo se vuelva un trueque.",
+    "concession": "Puedo aceptar que se enfoque en resolver conflictos y escuchar, más que en ganar."
+  },
+  {
+    "id": "a56",
+    "claim": "Es preferible un discurso breve a uno largo.",
+    "profiles": [
+      "conferencias",
+      "certamen",
+      "general"
+    ],
+    "pro": [
+      "Mantiene la atención.",
+      "Obliga a priorizar ideas.",
+      "Se recuerda mejor."
+    ],
+    "con": [
+      "Algunos temas requieren profundidad.",
+      "Un discurso breve puede quedarse en la superficie.",
+      "El público a veces espera una exposición completa."
+    ],
+    "evidence": [
+      "Retroalimentación de tu público.",
+      "Tu experiencia presentando en distintos formatos.",
+      "Observación de discursos memorables que hayas escuchado."
+    ],
+    "objection": "La brevedad no garantiza calidad; un discurso corto también puede ser confuso.",
+    "concession": "Puedo conceder que la duración ideal es la que el tema y el público necesitan, sin una palabra de más."
+  },
+  {
+    "id": "a57",
+    "claim": "Las empresas deberían ofrecer horarios flexibles a todo su personal.",
+    "profiles": [
+      "empresarial",
+      "liderazgo",
+      "interpersonal"
+    ],
+    "pro": [
+      "Facilita conciliar vida personal y laboral.",
+      "Aumenta satisfacción y compromiso.",
+      "Permite trabajar en las horas de mayor energía."
+    ],
+    "con": [
+      "Algunos puestos requieren horarios fijos.",
+      "Coordinar equipos puede complicarse.",
+      "Puede generar percepción de desigualdad entre áreas."
+    ],
+    "evidence": [
+      "Experiencias de tu organización.",
+      "Encuesta interna de necesidades.",
+      "Indicadores de puntualidad y cumplimiento en un piloto."
+    ],
+    "objection": "La flexibilidad para unos puede significar sobrecarga para otros que sí deben cubrir horarios.",
+    "concession": "Puedo aceptar horarios núcleo compartidos y flexibilidad en el resto del día."
+  },
+  {
+    "id": "a58",
+    "claim": "Las tecnologías de traducción automática harán innecesario aprender idiomas.",
+    "profiles": [
+      "digital",
+      "general"
+    ],
+    "pro": [
+      "Las herramientas son cada vez más precisas e inmediatas.",
+      "Facilitan la comunicación en viajes y negocios.",
+      "Reducen barreras para personas sin acceso a clases."
+    ],
+    "con": [
+      "Aprender un idioma implica comprender una cultura.",
+      "Las traducciones automáticas aún fallan con matices y humor.",
+      "Hablar el idioma genera confianza y conexión personal."
+    ],
+    "evidence": [
+      "Pruebas propias de traducción con textos que domines.",
+      "Experiencias de profesionistas que trabajan en varios idiomas.",
+      "Opiniones de traductores."
+    ],
+    "objection": "En una negociación o una entrevista, la confianza que genera hablar el idioma no la ofrece un traductor automático.",
+    "concession": "Puedo reconocer que la traducción automática es muy útil para lo básico, pero no sustituye la relación humana."
+  },
+  {
+    "id": "a59",
+    "claim": "Los líderes deberían mostrar su vulnerabilidad ante el equipo.",
+    "profiles": [
+      "liderazgo",
+      "interpersonal"
+    ],
+    "pro": [
+      "Humaniza al líder y genera confianza.",
+      "Da permiso al equipo de admitir errores.",
+      "Fomenta una cultura de aprendizaje."
+    ],
+    "con": [
+      "En exceso, puede generar inseguridad en el equipo.",
+      "No todo momento es adecuado para mostrarla.",
+      "Algunas culturas organizacionales esperan firmeza."
+    ],
+    "evidence": [
+      "Experiencias de líderes de tu entorno.",
+      "Retroalimentación de tu equipo.",
+      "Momentos propios en que reconocer un error fortaleció la relación."
+    ],
+    "objection": "Un líder que parece dudar de todo puede transmitir incertidumbre en momentos de crisis.",
+    "concession": "Puedo conceder que la vulnerabilidad debe ir acompañada de dirección clara."
+  },
+  {
+    "id": "a60",
+    "claim": "Las empresas deberían permitir que el personal lleve a sus hijos a la oficina en vacaciones escolares.",
+    "profiles": [
+      "empresarial",
+      "interpersonal"
+    ],
+    "pro": [
+      "Ayuda a familias sin opciones de cuidado.",
+      "Humaniza el ambiente laboral.",
+      "Muestra a los niños el mundo del trabajo."
+    ],
+    "con": [
+      "Puede distraer a todo el equipo.",
+      "Implica riesgos de seguridad.",
+      "No todas las oficinas tienen espacios adecuados."
+    ],
+    "evidence": [
+      "Experiencias de empresas con programas similares.",
+      "Encuesta de necesidades a las familias del equipo.",
+      "Revisión de seguridad de las instalaciones."
+    ],
+    "objection": "La oficina no está diseñada para cuidar niños y la responsabilidad podría recaer en la empresa.",
+    "concession": "Puedo proponer días especiales organizados o apoyos para cursos de verano en lugar de una política abierta."
+  },
+  {
+    "id": "a61",
+    "claim": "Todo profesionista debería tener un mentor.",
+    "profiles": [
+      "liderazgo",
+      "empresarial",
+      "general"
+    ],
+    "pro": [
+      "Acelera el aprendizaje con experiencia ajena.",
+      "Ofrece perspectiva en decisiones importantes.",
+      "Amplía la red de contactos."
+    ],
+    "con": [
+      "Encontrar un buen mentor no siempre es posible.",
+      "Se puede aprender de muchas fuentes, no de una sola persona.",
+      "Una mentoría mal llevada puede limitar la autonomía."
+    ],
+    "evidence": [
+      "Testimonios propios o de colegas.",
+      "Programas de mentoría de tu organización.",
+      "Observación del crecimiento de personas con y sin mentor."
+    ],
+    "objection": "Depender de un solo mentor puede reproducir sus sesgos.",
+    "concession": "Puedo aceptar que varias mentorías breves o un círculo de aprendizaje pueden cumplir la misma función."
+  },
+  {
+    "id": "a62",
+    "claim": "Las respuestas en un certamen deberían prepararse de memoria.",
+    "profiles": [
+      "certamen"
+    ],
+    "pro": [
+      "Da seguridad bajo presión.",
+      "Asegura un mensaje cuidado.",
+      "Evita quedarse en blanco."
+    ],
+    "con": [
+      "Suena ensayado y pierde autenticidad.",
+      "La pregunta puede no coincidir con lo preparado.",
+      "El jurado valora la capacidad de pensar en el momento."
+    ],
+    "evidence": [
+      "Grabaciones de tus propias prácticas.",
+      "Retroalimentación de coaches y jurados.",
+      "Observación de respuestas que conectan con el público."
+    ],
+    "objection": "Una respuesta memorizada que no responde a la pregunta es peor que una respuesta sencilla pero pertinente.",
+    "concession": "Puedo conceder que conviene preparar ideas eje y ejemplos, no frases completas."
+  },
+  {
+    "id": "a63",
+    "claim": "Las ventas por teléfono siguen siendo efectivas en la era digital.",
+    "profiles": [
+      "comercial",
+      "empresarial"
+    ],
+    "pro": [
+      "La voz humana genera confianza que un correo no logra.",
+      "Permite resolver dudas en tiempo real.",
+      "Distingue a la empresa en un entorno saturado de mensajes automáticos."
+    ],
+    "con": [
+      "Muchas personas perciben las llamadas no solicitadas como invasivas.",
+      "Los clientes prefieren investigar por su cuenta antes de hablar con alguien.",
+      "Es un canal costoso en tiempo por cada contacto."
+    ],
+    "evidence": [
+      "Registro de llamadas y cierres de tu propio equipo comercial.",
+      "Opiniones de tus clientes sobre cómo prefieren ser contactados.",
+      "Comparación con los resultados de otros canales en tu empresa."
+    ],
+    "objection": "Una llamada inesperada puede dañar la relación antes de que empiece.",
+    "concession": "Puedo reconocer que funciona mejor con clientes que ya mostraron interés, no como contacto en frío indiscriminado."
+  },
+  {
+    "id": "a64",
+    "claim": "Las respuestas cortas son mejores que las largas en una entrevista con medios.",
+    "profiles": [
+      "medios",
+      "conferencias",
+      "liderazgo"
+    ],
+    "pro": [
+      "Facilitan que el mensaje clave se publique sin recortes que cambien su sentido.",
+      "Se recuerdan y se comparten con mayor facilidad.",
+      "Demuestran claridad de pensamiento."
+    ],
+    "con": [
+      "Algunos temas complejos necesitan contexto para no malinterpretarse.",
+      "Una respuesta demasiado breve puede parecer evasiva.",
+      "En entrevistas largas, el periodista busca profundidad."
+    ],
+    "evidence": [
+      "Notas publicadas a partir de tus propias entrevistas y qué fragmentos se usaron.",
+      "Retroalimentación de periodistas con los que has trabajado.",
+      "Lineamientos de vocería de tu organización."
+    ],
+    "objection": "Si respondes demasiado corto, el periodista llenará el contexto por ti, quizá de forma imprecisa.",
+    "concession": "Puedo conceder que lo ideal es una frase clave breve seguida de un contexto breve y ordenado."
+  }
+]

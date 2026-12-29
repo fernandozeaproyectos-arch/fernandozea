@@ -1,0 +1,242 @@
+{
+  "id": "argumento-evidencias",
+  "level": "intermedio",
+  "pronunciation": null,
+  "alsoIn": ["claridad"],
+  "simple": "Es sostener lo que dices con pruebas que cualquiera puede revisar: hechos, registros, documentos, resultados o ejemplos concretos.",
+  "technical": "Tipo de argumento que apoya una conclusión en pruebas verificables y pertinentes —hechos, datos, registros, documentos, muestras o demostraciones—, en lugar de apoyarla solo en la opinión del hablante. Su fuerza depende de que la evidencia sea verdadera, relevante para la afirmación, suficiente y representativa; en la retórica clásica estas pruebas que el orador no inventa, sino que encuentra, se llamaban pruebas extrínsecas o inartísticas.",
+  "purpose": "Convierte una opinión en una afirmación respaldada, le da al público la posibilidad de comprobar lo que dices y fortalece tu credibilidad porque muestras en lugar de solo afirmar.",
+  "when": "Úsalo cuando necesitas que alguien tome una decisión, cuando hay dudas o desacuerdo y cuando lo que afirmas se puede medir o documentar. No lo uses con datos que no puedes respaldar, ni elijas solo las pruebas que te convienen: si te descubren, pierdes la confianza del público.",
+  "how": [
+    "Escribe en una frase la afirmación exacta que quieres sostener.",
+    "Pregúntate qué prueba la demostraría o la desmentiría, y búscala antes de hablar.",
+    "Elige la evidencia más pertinente y representativa, no solo la más llamativa.",
+    "Presenta la prueba con su origen («en el registro de asistencia», «en los correos del cliente») para que se pueda verificar.",
+    "Conecta explícitamente la prueba con tu conclusión: «esto demuestra que…» o «por eso propongo…»."
+  ],
+  "formula": "Afirmo [conclusión]. Lo sé porque [evidencia verificable y su fuente]. Esto demuestra que [conexión entre la prueba y la conclusión].",
+  "formulaNote": "Es una forma de construirlo, no la única. También puedes empezar por la evidencia y dejar que el público llegue a la conclusión contigo; lo indispensable es que la prueba sea verificable y realmente sostenga lo que afirmas.",
+  "ordinary": {
+    "before": "Creo que el nuevo horario está funcionando muy bien.",
+    "after": "Desde que cambiamos al nuevo horario, en mi equipo pasamos de tres retrasos semanales a ninguno en las últimas cuatro semanas, según el registro de entregas. Por eso propongo mantenerlo."
+  },
+  "examples": [
+    {
+      "context": "negocios",
+      "text": "Revisé los 40 pedidos que recibimos este mes: 31 llegaron por recomendación de clientes actuales y solo 9 por publicidad. Con ese registro en la mano, propongo invertir más en el programa de referidos.",
+      "note": "Datos propios, con su origen, conectados de forma explícita con una propuesta."
+    },
+    {
+      "context": "entrevista",
+      "text": "Cuando digo que sé resolver conflictos con clientes, me baso en algo concreto: en mi último puesto atendí las quejas escaladas durante un año, y las encuestas de cierre que respondían los propios clientes mejoraron trimestre tras trimestre. Puedo compartirles esos reportes.",
+      "note": "Cambia un adjetivo sobre sí mismo por una prueba que el entrevistador puede pedir."
+    },
+    {
+      "context": "cotidiano",
+      "text": "Ya sé que sientes que no gastamos tanto en comida a domicilio, pero anoté todos los pedidos de este mes en una hoja: fueron doce. Míralos conmigo y decidimos juntos cuánto queremos destinar.",
+      "note": "La evidencia sustituye la discusión de percepciones y abre una decisión compartida."
+    },
+    {
+      "context": "certamen",
+      "text": "Cuando hablo de lectura, no hablo de teoría: el club que fundé en mi comunidad empezó con cinco niñas y hoy reúne a treinta familias cada sábado. La lista de asistencia está firmada por ellas mismas.",
+      "note": "Una prueba propia y verificable da peso a la causa de la candidata."
+    },
+    {
+      "context": "presentacion",
+      "text": "Les muestro dos fotografías del almacén: una antes del nuevo sistema de etiquetas y otra después. En la segunda, cada pasillo tiene su código y no hay cajas en el piso. Las imágenes dicen más que cualquier adjetivo.",
+      "note": "La evidencia visual permite que el público compruebe la afirmación con sus propios ojos."
+    },
+    {
+      "context": "debate",
+      "text": "Se ha dicho que nadie usa la biblioteca de la escuela. El libro de préstamos de este semestre registra más de doscientos préstamos firmados por estudiantes. Antes de cerrarla, revisemos ese registro.",
+      "note": "Refuta una generalización con un documento concreto y verificable."
+    },
+    {
+      "context": "ventas",
+      "text": "No le pido que confíe en mi palabra: aquí están las facturas de luz de dos clientes que instalaron el mismo sistema en negocios parecidos al suyo, con su autorización para mostrárselas. Compare usted el antes y el después.",
+      "note": "Deja que el cliente evalúe la prueba por sí mismo, con evidencia pertinente a su caso."
+    }
+  ],
+  "incorrect": [
+    {
+      "text": "Mi primo dejó la universidad y ahora le va muy bien, así que estudiar una carrera no sirve para nada.",
+      "why": "Evidencia anecdótica: un solo caso no permite generalizar. Además, ignora todos los casos que dirían lo contrario."
+    },
+    {
+      "text": "Este curso es excelente: aquí están los tres comentarios más positivos que recibimos.",
+      "why": "Evidencia selectiva: muestra solo las pruebas favorables y oculta las demás. Para que sea honesta, la evidencia debe ser representativa."
+    },
+    {
+      "text": "Está comprobado científicamente que nuestro producto es el mejor.",
+      "why": "No presenta ninguna evidencia, solo dice que existe. Una prueba que no se muestra ni se puede verificar no respalda nada."
+    },
+    {
+      "text": "Nuestro restaurante es el más limpio de la ciudad: tenemos muchos seguidores en redes.",
+      "why": "Evidencia irrelevante: el número de seguidores no prueba nada sobre la limpieza. La prueba debe estar relacionada con la afirmación."
+    }
+  ],
+  "mistakes": [
+    "Generalizar a partir de un caso o una experiencia personal (evidencia anecdótica).",
+    "Mostrar solo las pruebas favorables y callar las que contradicen tu postura (evidencia selectiva).",
+    "Inventar, redondear o exagerar cifras para que suenen mejor; un solo dato falso destruye toda tu credibilidad.",
+    "Saturar al público con datos sin explicar qué significan ni cómo se conectan con tu conclusión.",
+    "Presentar evidencia que no tiene relación con lo que afirmas."
+  ],
+  "differences": [
+    {
+      "vs": "argumento-autoridad",
+      "text": "La autoridad convence por la competencia de quien opina; la evidencia, por lo que muestran los hechos. La autoridad dice «créeme porque sé»; la evidencia dice «compruébalo tú mismo». Juntas son más fuertes."
+    },
+    {
+      "vs": "dato-sorprendente",
+      "text": "El dato sorprendente es una estrategia de apertura que busca captar la atención; el argumento basado en evidencias busca sostener una conclusión. Un dato puede cumplir ambas funciones, pero solo si es verdadero y verificable."
+    },
+    {
+      "vs": "ejemplificacion",
+      "text": "Un ejemplo ilustra una idea para que se entienda; una evidencia la respalda para que se crea. Un solo ejemplo aclara, pero no prueba una regla general."
+    },
+    {
+      "vs": "argumento-inductivo",
+      "text": "La inducción es una forma de razonar que generaliza a partir de casos; la evidencia es el material que la alimenta. Puedes usar evidencias también para sostener argumentos deductivos o de causa y efecto."
+    }
+  ],
+  "naturalness": [
+    "Elige una o dos pruebas fuertes en lugar de diez débiles; el público recuerda lo concreto.",
+    "Traduce los números a algo que se pueda imaginar: «doce pedidos, casi uno cada dos días».",
+    "Di de dónde sale tu evidencia con la misma naturalidad con que la mencionas.",
+    "Si existe evidencia en contra, reconócela antes de que alguien la saque; demuestra honestidad.",
+    "Ten a la mano el documento o el registro por si te lo piden."
+  ],
+  "identify": [
+    {
+      "type": "single",
+      "prompt": "¿Cuál de estas frases es un argumento basado en evidencias bien construido?",
+      "options": [
+        "Todos saben que la puntualidad es lo más importante en un trabajo.",
+        "En el registro de reservaciones de este mes, los sábados se llenaron todas las mesas y los martes quedaron casi vacías; por eso propongo una promoción para los martes.",
+        "Mi vecina probó esta dieta y bajó de peso, así que funciona para cualquiera.",
+        "Estoy completamente seguro de que esta campaña va a funcionar."
+      ],
+      "answers": [1],
+      "explanation": "Presenta evidencia propia, con su fuente (el registro), pertinente para la propuesta y conectada con la conclusión.",
+      "optionNotes": [
+        "Apela a lo que «todos saben»; no presenta ninguna prueba.",
+        "Correcta: evidencia verificable, pertinente y conectada con la conclusión.",
+        "Evidencia anecdótica: un caso no permite generalizar a todas las personas.",
+        "Es una expresión de confianza, no una prueba."
+      ]
+    },
+    {
+      "type": "multi",
+      "prompt": "Selecciona las frases que hacen un mal uso de la evidencia (anecdótica, selectiva o irrelevante).",
+      "options": [
+        "A mi abuelo nunca le gustó hacer ejercicio y vivió muchos años, así que el ejercicio no es necesario.",
+        "Revisamos las 60 encuestas de satisfacción del evento, positivas y negativas, y la queja más repetida fue el sonido; por eso cambiaremos de proveedor.",
+        "Para demostrar que la obra quedó bien, solo les muestro las fotos de las habitaciones que sí terminamos.",
+        "Según el acta firmada en la asamblea, el acuerdo fue pintar la fachada antes de diciembre."
+      ],
+      "answers": [0, 2],
+      "explanation": "La primera generaliza desde un solo caso (anecdótica) y la tercera muestra solo lo favorable y oculta lo pendiente (selectiva).",
+      "optionNotes": [
+        "Mal uso: evidencia anecdótica que contradice lo que se sabe de forma general.",
+        "Uso correcto: revisa todas las encuestas, no solo las favorables.",
+        "Mal uso: evidencia selectiva que oculta lo que no está terminado.",
+        "Uso correcto: documento verificable y pertinente."
+      ]
+    },
+    {
+      "type": "single",
+      "prompt": "Un compañero dice: «Mi propuesta es la mejor, nuestros clientes la aman». ¿Qué pregunta te ayuda a evaluar su evidencia?",
+      "options": [
+        "¿No crees que exageras un poco?",
+        "¿Qué clientes, cuántos y dónde podemos ver lo que dijeron?",
+        "¿Por qué siempre quieres tener la razón?",
+        "¿Y si mejor votamos?"
+      ],
+      "answers": [1],
+      "explanation": "Pide la prueba concreta, su tamaño y su fuente: es lo que permite saber si la evidencia es suficiente y representativa.",
+      "optionNotes": [
+        "Cuestiona el tono, pero no examina la evidencia.",
+        "Correcta: pregunta por el origen, la cantidad y la verificación de la prueba.",
+        "Ataca a la persona, no al argumento.",
+        "Cambia de método sin evaluar la evidencia."
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "type": "transform",
+      "instruction": "Transforma esta opinión en un argumento basado en evidencias usando datos que tú mismo podrías comprobar.",
+      "original": "Creo que mi equipo trabaja mejor con reuniones más cortas.",
+      "hints": [
+        "¿Qué podrías medir o registrar? Tiempos, entregas, pendientes, comentarios.",
+        "Di de dónde sale el dato y qué conclusión te permite sacar."
+      ],
+      "solutions": [
+        "Desde que redujimos las reuniones de una hora a veinte minutos, en las actas de las últimas seis semanas los pendientes sin responsable bajaron de varios por sesión a casi ninguno. Por eso propongo mantener el formato corto.",
+        "Pedí a mi equipo que anotara cuánto tiempo dedicaba a tareas pendientes después de cada reunión; con el formato corto, cada persona recuperó cerca de media hora al día, según sus propias hojas de registro."
+      ]
+    },
+    {
+      "type": "transform",
+      "instruction": "Corrige este argumento con evidencia anecdótica: sustitúyela por evidencia suficiente y representativa.",
+      "original": "Un cliente se quejó del nuevo empaque, así que a todos les parece malo.",
+      "hints": [
+        "Un caso no representa a todos: ¿qué información tendrías que reunir?",
+        "Incluye tanto las opiniones favorables como las desfavorables."
+      ],
+      "solutions": [
+        "Recibimos una queja sobre el empaque. Antes de concluir algo, revisé los comentarios de los 80 pedidos de este mes: solo esa persona mencionó el empaque y otras cinco lo elogiaron. Por ahora no hay razón para cambiarlo, pero seguiré midiendo.",
+        "Una queja es una señal, no una conclusión. Propongo preguntar por el empaque en la encuesta de los próximos cien pedidos y decidir con esas respuestas."
+      ]
+    },
+    {
+      "type": "construct",
+      "instruction": "Crea un argumento basado en evidencias para pedir un recurso (presupuesto, personal o tiempo). Usa al menos una prueba con su fuente.",
+      "original": null,
+      "hints": [
+        "Elige una evidencia de tu propio entorno: un registro, una bitácora, correos, fotografías.",
+        "Cierra con la petición concreta que se desprende de la prueba."
+      ],
+      "solutions": [
+        "En la bitácora de soporte de este trimestre hay 150 solicitudes sin atender a tiempo, y todas llegaron en el turno vespertino, cuando solo hay una persona. Por eso pido incorporar a alguien más en ese horario.",
+        "Las fotografías del techo que tomé después de cada lluvia muestran que la filtración creció mes con mes. Les pido aprobar la reparación antes de la temporada de lluvias."
+      ]
+    }
+  ],
+  "oral": [
+    {
+      "prompt": "Habla 45 segundos para convencer a alguien de tu casa de cambiar una costumbre, usando al menos una evidencia que hayas observado o registrado tú.",
+      "context": "cotidiano",
+      "prepSeconds": 15,
+      "speakSeconds": 45,
+      "minUses": 1
+    },
+    {
+      "prompt": "Presenta en 60 segundos un resultado de tu trabajo o tus estudios respaldado por dos evidencias distintas (un dato y un documento o imagen) e indica dónde pueden verificarse.",
+      "context": "presentacion",
+      "prepSeconds": 20,
+      "speakSeconds": 60,
+      "minUses": 2
+    },
+    {
+      "prompt": "En 90 segundos, defiende una postura en un debate con evidencias y señala, con respeto, por qué la evidencia de la postura contraria es anecdótica o selectiva.",
+      "context": "debate",
+      "prepSeconds": 30,
+      "speakSeconds": 90,
+      "minUses": 3
+    }
+  ],
+  "professional": {
+    "context": "entrevista",
+    "prompt": "El entrevistador te dice: «Todos dicen que son trabajadores y responsables. Demuéstramelo». Responde en 60 segundos con evidencias concretas y verificables de tu trayectoria."
+  },
+  "combinesWith": ["argumento-autoridad", "argumento-inductivo", "concesion", "llamado-accion"],
+  "selfCheck": [
+    "Puedo distinguir una evidencia pertinente de una que no tiene relación con lo que afirmo.",
+    "Reconozco cuando una evidencia es anecdótica o selectiva.",
+    "Uso solo datos que puedo respaldar y digo de dónde salen.",
+    "Conecto cada prueba con la conclusión que quiero sostener.",
+    "Presento evidencias al hablar sin abrumar al público con cifras."
+  ]
+}
