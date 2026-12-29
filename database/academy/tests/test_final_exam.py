@@ -71,6 +71,8 @@ GRANT EXECUTE ON FUNCTION auth.uid() TO anon, authenticated, service_role;
                     f"VALUES ('{uid(n)}','{uid(student)}','{uid(PROGRAM)}','active');")
         for name in sorted(path.name for path in MIGRATIONS.glob("00*.sql"))[2:]:
             cls.sql((MIGRATIONS / name).read_text())
+        # The paste-ready file for Lovable Cloud must run again without errors.
+        cls.sql((ROOT / "academy-local" / "APLICAR-EN-LOVABLE-CLOUD.sql").read_text())
         program = uid(PROGRAM)
         for student in (SELF_PACED, MENTORED):
             cls.sql(f"INSERT INTO public.academy_class_access VALUES ('{program}','{uid(student)}',12),"

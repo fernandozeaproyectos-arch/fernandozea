@@ -6,7 +6,7 @@ ALTER TABLE public.academy_practice_attempts
 ALTER TABLE public.academy_practice_attempts
   ADD CONSTRAINT academy_practice_attempts_duration_seconds_check CHECK (duration_seconds BETWEEN 1 AND 480);
 
-CREATE TABLE public.academy_final_reviews (
+CREATE TABLE IF NOT EXISTS public.academy_final_reviews (
   attempt_id uuid PRIMARY KEY REFERENCES public.academy_practice_attempts(id) ON DELETE CASCADE,
   draft jsonb NOT NULL CHECK (jsonb_typeof(draft) = 'object' AND pg_column_size(draft) <= 60000),
   created_at timestamptz NOT NULL DEFAULT now(),
@@ -38,7 +38,7 @@ END;
 $$;
 
 -- The student sees whether a dictamen exists and, once approved, the dictamen itself.
-CREATE FUNCTION public.academy_final_review(target_program uuid)
+CREATE OR REPLACE FUNCTION public.academy_final_review(target_program uuid)
 RETURNS TABLE (attempt_id uuid, has_draft boolean, approved_at timestamptz, published jsonb)
 LANGUAGE sql STABLE SECURITY DEFINER SET search_path = '' AS $$
   SELECT a.id, r.attempt_id IS NOT NULL, r.approved_at, r.published
@@ -49,7 +49,7 @@ LANGUAGE sql STABLE SECURITY DEFINER SET search_path = '' AS $$
   ORDER BY a.submitted_at DESC
 $$;
 
-CREATE FUNCTION public.academy_admin_final_reviews(target_program uuid)
+CREATE OR REPLACE FUNCTION public.academy_admin_final_reviews(target_program uuid)
 RETURNS TABLE (attempt_id uuid, draft jsonb, published jsonb, approved_at timestamptz)
 LANGUAGE plpgsql STABLE SECURITY DEFINER SET search_path = '' AS $$
 BEGIN
@@ -62,7 +62,7 @@ $$;
 
 -- Approving grades the delivery with the instructor's scores and publishes the reviewed dictamen.
 -- Without an AI draft (the analysis failed), the instructor's own dictamen is published.
-CREATE FUNCTION public.academy_admin_final_approve(target_program uuid, target_attempt uuid, payload jsonb,
+CREATE OR REPLACE FUNCTION public.academy_admin_final_approve(target_program uuid, target_attempt uuid, payload jsonb,
   ratings smallint[], notes text)
 RETURNS void LANGUAGE plpgsql SECURITY DEFINER SET search_path = '' AS $$
 BEGIN
