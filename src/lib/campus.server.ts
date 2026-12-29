@@ -570,7 +570,15 @@ export async function handleCampus(request: Request, env: unknown): Promise<Resp
     }
     if (coach) return await handleCoach(request, { rpc, reply, programId, bindings });
     if (certificates) return await handleCertificates(request, url, { rpc, reply, programId });
-    if (rhetoric) return await handleRhetoric(request, url, { rpc, reply, programId });
+    if (rhetoric) {
+      const club = z.string().trim().uuid().safeParse(bindings.ACADEMY_CONTINUOUS_PROGRAM_ID);
+      return await handleRhetoric(request, url, {
+        rpc,
+        reply,
+        programId,
+        clubProgramId: club.success ? club.data : null,
+      });
+    }
     if (exam)
       return await handleFinalExam(request, url, {
         rpc,

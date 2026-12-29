@@ -52,7 +52,8 @@ test("every content item passes the same schema the admin panel uses", () => {
   for (const [kind, key] of Object.entries(contentKinds) as [ContentKind, keyof LabContent][]) {
     for (const item of content[key] as unknown[]) {
       const parsed = contentSchemas[kind].safeParse(item);
-      if (!parsed.success) throw new Error(`${kind} ${(item as { id: string }).id}: ${parsed.error.message}`);
+      if (!parsed.success)
+        throw new Error(`${kind} ${(item as { id: string }).id}: ${parsed.error.message}`);
     }
   }
 });
@@ -64,10 +65,13 @@ test("the laboratory never uses the avoided word", () => {
 test("cross references point to existing resources", () => {
   const ids = new Set(content.resources.map((r) => r.id));
   for (const r of content.resources) {
-    for (const id of [...r.combinesWith, ...r.differences.map((d) => d.vs)]) expect(ids.has(id)).toBe(true);
-    for (const item of r.identify) for (const answer of item.answers) expect(answer).toBeLessThan(item.options.length);
+    for (const id of [...r.combinesWith, ...r.differences.map((d) => d.vs)])
+      expect(ids.has(id)).toBe(true);
+    for (const item of r.identify)
+      for (const answer of item.answers) expect(answer).toBeLessThan(item.options.length);
   }
-  for (const c of content.combinations) for (const id of c.resources) expect(ids.has(id)).toBe(true);
+  for (const c of content.combinations)
+    for (const id of c.resources) expect(ids.has(id)).toBe(true);
   for (const f of content.fragments) for (const id of f.resources) expect(ids.has(id)).toBe(true);
 });
 
@@ -75,7 +79,9 @@ test("states need real practice, not just completed activities", () => {
   expect(resourceState(undefined).state).toBe(1);
   expect(resourceState(row({ explored_at: "2026-12-01" })).state).toBe(2);
   // Many answers but low accuracy do not identify the resource.
-  expect(resourceState(row({ explored_at: "x", identify_ok: 3, identify_total: 10 })).state).toBe(2);
+  expect(resourceState(row({ explored_at: "x", identify_ok: 3, identify_total: 10 })).state).toBe(
+    2,
+  );
   expect(resourceState(row({ explored_at: "x", identify_ok: 3, identify_total: 4 })).state).toBe(3);
   const practiced = { explored_at: "x", identify_ok: 3, identify_total: 3, written: 2, oral: 1 };
   expect(resourceState(row(practiced)).state).toBe(4);
@@ -91,7 +97,12 @@ test("admin overrides replace, hide and add content", () => {
   const first = content.topics[0];
   const merged = mergeContent(content, [
     { id: first.id, kind: "tema", active: false, data: {} },
-    { id: "tema-nuevo", kind: "tema", active: true, data: { id: "tema-nuevo", topic: "Un tema nuevo", profiles: ["general"] } },
+    {
+      id: "tema-nuevo",
+      kind: "tema",
+      active: true,
+      data: { id: "tema-nuevo", topic: "Un tema nuevo", profiles: ["general"] },
+    },
   ]);
   expect(merged.topics.some((t) => t.id === first.id)).toBe(false);
   expect(merged.topics.some((t) => t.id === "tema-nuevo")).toBe(true);
@@ -99,9 +110,20 @@ test("admin overrides replace, hide and add content", () => {
 });
 
 test("panel content is validated before saving", () => {
-  expect(checkContentItems([{ id: "tema-x", kind: "tema", active: true, data: { topic: "" } }], content).ok).toBe(false);
-  expect(checkContentItems([{ id: content.topics[0].id, kind: "tema", active: false, data: {} }], content).ok).toBe(true);
-  const edited = checkContentItems([{ id: "antitesis", kind: "recurso", active: true, data: { name: "Antítesis (editada)" } }], content);
+  expect(
+    checkContentItems([{ id: "tema-x", kind: "tema", active: true, data: { topic: "" } }], content)
+      .ok,
+  ).toBe(false);
+  expect(
+    checkContentItems(
+      [{ id: content.topics[0].id, kind: "tema", active: false, data: {} }],
+      content,
+    ).ok,
+  ).toBe(true);
+  const edited = checkContentItems(
+    [{ id: "antitesis", kind: "recurso", active: true, data: { name: "Antítesis (editada)" } }],
+    content,
+  );
   expect(edited.ok).toBe(true);
 });
 
@@ -112,13 +134,68 @@ test("the daily challenge fits the chosen time and respects manual choices", () 
     expect(steps.some((s) => s.kind === "oral")).toBe(true);
   }
   const chosen = dailySession(10, content, [], "seed", ["metafora", "anafora"]);
-  for (const step of chosen) if ("resource" in step) expect(["metafora", "anafora"]).toContain(step.resource);
+  for (const step of chosen)
+    if ("resource" in step) expect(["metafora", "anafora"]).toContain(step.resource);
   expect(dailySession(10, content, [], "same")).toEqual(dailySession(10, content, [], "same"));
 });
 
 test("activity input is checked", () => {
-  expect(rhetoricAction.safeParse({ action: "record", kind: "ruleta", resources: [], seconds: 30 }).success).toBe(true);
-  expect(rhetoricAction.safeParse({ action: "record", kind: "otro", resources: [], seconds: 30 }).success).toBe(false);
-  expect(rhetoricAction.safeParse({ action: "record", kind: "ruleta", resources: [], seconds: 30, scores: [5, 1, 1, 1] }).success).toBe(false);
-  expect(rhetoricAction.safeParse({ action: "review", activity: crypto.randomUUID(), scores: [1, 2], feedback: "" }).success).toBe(false);
+  expect(
+    rhetoricAction.safeParse({ action: "record", kind: "ruleta", resources: [], seconds: 30 })
+      .success,
+  ).toBe(true);
+  expect(
+    rhetoricAction.safeParse({ action: "record", kind: "otro", resources: [], seconds: 30 })
+      .success,
+  ).toBe(false);
+  expect(
+    rhetoricAction.safeParse({
+      action: "record",
+      kind: "ruleta",
+      resources: [],
+      seconds: 30,
+      scores: [5, 1, 1, 1],
+    }).success,
+  ).toBe(false);
+  expect(
+    rhetoricAction.safeParse({
+      action: "review",
+      activity: crypto.randomUUID(),
+      scores: [1, 2],
+      feedback: "",
+    }).success,
+  ).toBe(false);
+});
+
+test("the laboratory opens with the first payment, the Club or staff roles", async () => {
+  const { trainingAccess } = await import("../../src/lib/rhetoric.server");
+  const reply = (status: number, body: unknown) => Response.json(body, { status });
+  const rpcFor =
+    (answers: Record<string, unknown>) =>
+    async (name: string): Promise<Response> =>
+      name in answers
+        ? Response.json(answers[name])
+        : Response.json({ code: "42501" }, { status: 403 });
+  const base = {
+    academy_my_lessons: [],
+    academy_can_access_program: false,
+    academy_is_admin: false,
+  };
+  const check = async (
+    answers: Record<string, unknown>,
+    club: string | null = "club",
+    staff = false,
+  ) =>
+    (await trainingAccess(rpcFor({ ...base, ...answers }), reply, "program", club, { staff }))
+      ?.status ?? 200;
+  expect(await check({})).toBe(403);
+  expect(await check({ academy_my_lessons: [1] })).toBe(200);
+  expect(await check({ academy_can_access_program: true })).toBe(200);
+  expect(await check({ academy_can_access_program: true }, null)).toBe(403);
+  expect(await check({ academy_is_admin: true })).toBe(200);
+  // Instructors may load the content for the panel, but not train.
+  expect(await check({ academy_admin_rhetoric_assignments: [] }, "club", true)).toBe(200);
+  expect(await check({ academy_admin_rhetoric_assignments: [] }, "club", false)).toBe(403);
+  const locked = await trainingAccess(rpcFor(base), reply, "program", null);
+  expect(await locked!.json()).toEqual({ error: "locked" });
 });

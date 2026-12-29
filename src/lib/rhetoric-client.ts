@@ -51,6 +51,8 @@ export type LabState = {
 const messages: Record<string, string> = {
   session: "Tu sesión terminó. Vuelve a iniciar sesión.",
   access: "Tu cuenta no tiene acceso al laboratorio.",
+  locked:
+    "El Laboratorio de Retórica se abre con tu primer pago, cuando se habilita tu clase 1. Si ya pagaste, avísale a tu instructor.",
   limit: "Llegaste al límite de actividades por hoy. Descansa y sigue mañana.",
   input: "Revisa los datos e inténtalo de nuevo.",
   content: "El contenido no es válido.",

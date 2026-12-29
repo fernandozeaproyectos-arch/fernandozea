@@ -166,14 +166,61 @@ async function overrides(rpc: Rpc, programId: string) {
   return { ok: true as const, rows: Array.isArray(rows) ? rows : [] };
 }
 
+/**
+ * Who may train in the laboratory: like the annexes, it opens with the first payment. A student needs at
+ * least one enabled class (class 1 is enabled when the first payment is registered), or an active
+ * enrollment in the Club de Oratoria. The administrator always enters, and instructors may load the
+ * content for the panel (`staff`). Returns null when allowed, or the refusal to send.
+ */
+export async function trainingAccess(
+  rpc: Rpc,
+  reply: Reply,
+  programId: string,
+  clubProgramId: string | null,
+  { staff = false }: { staff?: boolean } = {},
+): Promise<Response | null> {
+  const lessons = await rpc("academy_my_lessons", { target_program: programId });
+  if (lessons.ok) {
+    const granted = (await lessons.json().catch(() => [])) as unknown;
+    if (Array.isArray(granted) && granted.length > 0) return null;
+  } else if (lessons.status === 401) return reply(401, { error: "session" });
+  if (clubProgramId) {
+    const club = await rpc("academy_can_access_program", { target_program: clubProgramId });
+    if (club.ok && (await club.json().catch(() => false)) === true) return null;
+  }
+  const admin = await rpc("academy_is_admin", {});
+  if (admin.ok && (await admin.json().catch(() => false)) === true) return null;
+  if (staff) {
+    // The instructor-only list doubles as the instructor check, with the same rules as the panel.
+    const instructor = await rpc("academy_admin_rhetoric_assignments", {
+      target_program: programId,
+    });
+    if (instructor.ok) return null;
+  }
+  return reply(403, { error: "locked" });
+}
+
+const trainingActions = new Set(["record", "profile", "repertoire-save", "repertoire-delete"]);
+
 export async function handleRhetoric(
   request: Request,
   url: URL,
-  { rpc, reply, programId }: { rpc: Rpc; reply: Reply; programId: string },
+  {
+    rpc,
+    reply,
+    programId,
+    clubProgramId = null,
+  }: { rpc: Rpc; reply: Reply; programId: string; clubProgramId?: string | null },
 ): Promise<Response> {
   const target_program = programId;
   if (request.method === "GET") {
     const part = url.searchParams.get("part") ?? "state";
+    if (part === "content" || (part === "state" && !url.searchParams.get("view"))) {
+      const refused = await trainingAccess(rpc, reply, programId, clubProgramId, {
+        staff: part === "content",
+      });
+      if (refused) return refused;
+    }
     if (part === "content") {
       const own = await overrides(rpc, programId);
       if (!own.ok) return rpcError(own.response, reply);
@@ -228,6 +275,10 @@ export async function handleRhetoric(
   const action = rhetoricAction.safeParse(await request.json().catch(() => null));
   if (!action.success) return reply(400, { error: "input" });
   const payload = action.data;
+  if (trainingActions.has(payload.action)) {
+    const refused = await trainingAccess(rpc, reply, programId, clubProgramId);
+    if (refused) return refused;
+  }
   if (
     payload.action === "record" &&
     ((payload.correct === null) !== (payload.total === null) ||
