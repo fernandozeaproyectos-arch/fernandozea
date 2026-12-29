@@ -680,22 +680,29 @@ function Academia() {
                         las clases 1 y 6
                       </p>
                     </div>
-                    <p className="mt-5 text-xs font-medium uppercase tracking-wide text-muted-foreground">
-                      Incluye
-                    </p>
-                    <ul className="mt-2 space-y-2 text-sm">
-                      {plan.includes.map((item) => (
-                        <li key={item} className="flex gap-2 leading-relaxed">
-                          <Check aria-hidden="true" className="mt-1 size-4 shrink-0 text-gold" />
-                          {item}
-                        </li>
-                      ))}
-                    </ul>
-                    {plan.note && (
-                      <p className="mt-auto border-t border-border pt-4 text-sm leading-relaxed text-muted-foreground [&:not(:first-child)]:mt-5">
-                        {plan.note(currency)}
-                      </p>
-                    )}
+                    <details className="group mt-5 border-t border-border pt-4">
+                      <summary className="flex min-h-11 cursor-pointer list-none items-center justify-between gap-3 text-sm font-medium text-gold [&::-webkit-details-marker]:hidden">
+                        <span className="group-open:hidden">Ver todo lo que incluye</span>
+                        <span className="hidden group-open:inline">Ocultar lo que incluye</span>
+                        <ChevronDown
+                          aria-hidden="true"
+                          className="size-4 shrink-0 transition-transform group-open:rotate-180"
+                        />
+                      </summary>
+                      <ul className="mt-2 space-y-2 text-sm">
+                        {plan.includes.map((item) => (
+                          <li key={item} className="flex gap-2 leading-relaxed">
+                            <Check aria-hidden="true" className="mt-1 size-4 shrink-0 text-gold" />
+                            {item}
+                          </li>
+                        ))}
+                      </ul>
+                      {plan.note && (
+                        <p className="mt-4 rounded-md bg-card/60 p-3 text-sm leading-relaxed text-muted-foreground">
+                          {plan.note(currency)}
+                        </p>
+                      )}
+                    </details>
                   </article>
                 );
               })}
