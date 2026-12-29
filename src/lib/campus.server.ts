@@ -5,6 +5,7 @@ import {
   liveCourse,
   parsePreviewCourse,
   previewCourse,
+  sharedSpaceUnits,
 } from "./campus-preview-courses.server";
 import {
   labAction,
@@ -506,7 +507,10 @@ export async function handleCampus(request: Request, env: unknown): Promise<Resp
       const start = Date.parse(origin);
       if (!Number.isFinite(start) || start < Date.UTC(2000, 0, 1))
         return reply(503, { error: "continuous-calendar-config" });
-      return reply(200, continuousCourse(program.data, origin, now));
+      return reply(200, {
+        ...continuousCourse(program.data, origin, now),
+        spaces: sharedSpaceUnits(),
+      });
     }
     const program = z.string().trim().uuid().safeParse(bindings.ACADEMY_PROGRAM_ID);
     if (!program.success) return reply(503, { error: "campus-program-config" });

@@ -1,3 +1,4 @@
+import type { CourseUnit } from "@/components/campus/types";
 import type { GuidedSlide } from "@/components/campus/types";
 
 export const continuousTitle = "Entrenamiento Continuo de Oratoria · Método Fernando Zea";
@@ -15,6 +16,8 @@ export type ContinuousCourse = {
   program: string;
   activeSession: string;
   cycles: { id: string; title: string; result: string; sessions: ContinuousSession[] }[];
+  /** Tools for the Estudio de Voz and Mi Repertorio (annex units shared by every course). */
+  spaces?: CourseUnit[];
 };
 
 export function continuousUnit(program: string, session: string) {

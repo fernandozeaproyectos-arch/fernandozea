@@ -9,9 +9,18 @@ import {
   practiceLevels,
   type ContinuousCourse,
 } from "@/lib/continuous-program";
-import { Film, ArrowLeft, Sparkles } from "lucide-react";
+import { ArrowLeft, LayoutGrid } from "lucide-react";
 import { GuidedActivity } from "./GuidedActivity";
 import { OratoryLab } from "./OratoryLab";
+import { RepertoireSpace, SpacesHub, VoiceStudio } from "./TrainingSpaces";
+import {
+  repertoireEntries,
+  repertoireReady,
+  voiceReady,
+  type RepertoireTab,
+  type SpaceId,
+  type VoiceTab,
+} from "./training-spaces";
 
 const RhetoricLab = lazy(() => import("@/components/retorica/RhetoricLab"));
 
@@ -40,8 +49,11 @@ export function ContinuousReader({
   const [locked, setLocked] = useState(false);
   const [index, setIndex] = useState(false);
   // The Oratory Lab is shared by every course: same catalog, opened from any reader.
-  const [showLab, setShowLab] = useState(false);
-  const [showRhetoric, setShowRhetoric] = useState(false);
+  const [space, setSpace] = useState<SpaceId | "hub" | null>(null);
+  const [spaceTab, setSpaceTab] = useState<string>();
+  const showLab = space === "videoteca";
+  const inSpace = space !== null;
+  const spaceUnits = course.spaces ?? [];
   const [labPending, setLabPending] = useState(false);
   const heading = useRef<HTMLHeadingElement>(null);
   const allSessions = course.cycles.flatMap(({ sessions }) => sessions);
@@ -68,6 +80,23 @@ export function ContinuousReader({
     practiceLevels.findIndex((item) => item === answers[`${unit}:${levelKey}`]),
   );
   const activity = slide?.variants?.[level] ?? slide;
+
+  function openSpace(next: SpaceId | "hub" | null, tab?: string) {
+    if (
+      labPending &&
+      showLab &&
+      next !== "videoteca" &&
+      !window.confirm("¿Salir de la Videoteca con cambios pendientes?")
+    )
+      return;
+    setSpace(next);
+    setSpaceTab(tab);
+    setIndex(false);
+    if (next !== null) window.scrollTo({ top: 0, behavior: "smooth" });
+  }
+  const spaceAnswer = (unitId: string, key: string, value: string) =>
+    saveAnswer(unitId, key.startsWith(`${unitId}:`) ? key.slice(unitId.length + 1) : key, value);
+  const savedResources = repertoireEntries(answers).length;
 
   function focus() {
     requestAnimationFrame(() => heading.current?.focus());
@@ -111,35 +140,20 @@ export function ContinuousReader({
               </Button>
             )}
             <Button
-              variant={showLab ? "outline" : "default"}
+              variant={inSpace ? "outline" : "default"}
               disabled={locked}
-              aria-pressed={showLab}
-              onClick={() => {
-                if (labPending && !window.confirm("¿Salir de la Videoteca con cambios pendientes?"))
-                  return;
-                setShowLab(!showLab);
-                setShowRhetoric(false);
-                setIndex(false);
-              }}
+              aria-pressed={inSpace}
+              onClick={() => openSpace(inSpace ? null : "hub")}
             >
-              {showLab ? <ArrowLeft aria-hidden="true" /> : <Film aria-hidden="true" />}
-              {showLab ? "Volver al entrenamiento" : "Videoteca de Oratoria"}
+              {inSpace ? <ArrowLeft aria-hidden="true" /> : <LayoutGrid aria-hidden="true" />}
+              {inSpace ? "Volver al entrenamiento" : "Espacios de entrenamiento"}
             </Button>
-            <Button
-              variant={showRhetoric ? "outline" : "default"}
-              disabled={locked}
-              aria-pressed={showRhetoric}
-              onClick={() => {
-                if (labPending && !window.confirm("¿Salir de la Videoteca con cambios pendientes?"))
-                  return;
-                setShowRhetoric(!showRhetoric);
-                setShowLab(false);
-                setIndex(false);
-              }}
-            >
-              {showRhetoric ? <ArrowLeft aria-hidden="true" /> : <Sparkles aria-hidden="true" />}
-              {showRhetoric ? "Volver al entrenamiento" : "Laboratorio de Retórica"}
-            </Button>
+            {space !== null && space !== "hub" && (
+              <Button variant="outline" disabled={locked} onClick={() => openSpace("hub")}>
+                <LayoutGrid aria-hidden="true" />
+                Todos los espacios
+              </Button>
+            )}
             <Button
               variant="outline"
               disabled={locked || saving === "saving"}
@@ -158,7 +172,7 @@ export function ContinuousReader({
               disabled={locked}
               aria-controls="continuo-temario"
               aria-expanded={index}
-              hidden={showLab || showRhetoric}
+              hidden={inSpace}
               className="lg:hidden"
               onClick={() => setIndex(!index)}
             >
@@ -167,8 +181,44 @@ export function ContinuousReader({
           </div>
         </div>
       </header>
+      {space === "hub" && (
+        <SpacesHub
+          onOpen={(next, tab) => openSpace(next, tab)}
+          locked={{
+            ...(voiceReady(spaceUnits) ? {} : { voz: "No disponible por ahora" }),
+            ...(repertoireReady(spaceUnits) ? {} : { repertorio: "No disponible por ahora" }),
+          }}
+          counts={{
+            repertorio:
+              savedResources === 1 ? "1 recurso guardado" : `${savedResources} recursos guardados`,
+          }}
+        />
+      )}
+      {space === "voz" && (
+        <VoiceStudio
+          initialTab={spaceTab as VoiceTab | undefined}
+          units={spaceUnits}
+          answers={answers}
+          onAnswer={spaceAnswer}
+          preview={false}
+          accountId={accountId}
+          onDraftChange={setLocked}
+        />
+      )}
+      {space === "repertorio" && (
+        <RepertoireSpace
+          initialTab={spaceTab as RepertoireTab | undefined}
+          units={spaceUnits}
+          answers={answers}
+          onAnswer={spaceAnswer}
+          preview={false}
+          accountId={accountId}
+          onDraftChange={setLocked}
+          onOpenLab={() => openSpace("retorica")}
+        />
+      )}
       {showLab && <OratoryLab onPending={setLabPending} />}
-      {showRhetoric && (
+      {space === "retorica" && (
         <Suspense
           fallback={
             <p className="px-6 py-16 text-center text-slate-300">
@@ -179,10 +229,7 @@ export function ContinuousReader({
           <RhetoricLab />
         </Suspense>
       )}
-      <div
-        hidden={showLab || showRhetoric}
-        className="mx-auto grid max-w-7xl lg:grid-cols-[16rem_minmax(0,1fr)]"
-      >
+      <div hidden={inSpace} className="mx-auto grid max-w-7xl lg:grid-cols-[16rem_minmax(0,1fr)]">
         <nav
           id="continuo-temario"
           aria-label="Temario de entrenamiento continuo"

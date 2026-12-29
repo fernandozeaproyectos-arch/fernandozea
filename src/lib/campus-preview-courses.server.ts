@@ -208,3 +208,11 @@ export function liveAssignment(
   const source = (course && sources[course]) || (certamen as Source);
   return source.units.find((unit) => unit.sessionNumber === lesson)?.assignment;
 }
+
+/** Training-space tools are the same in every course, so the Club takes them from Habla con Impacto. */
+export const spaceAnnexIds = ["anexo-d", "anexo-e", "anexo-f", "anexo-i", "anexo-j", "anexo-k"];
+export function sharedSpaceUnits(): Unit[] {
+  return ((impacto as Source).annexes ?? [])
+    .filter(({ id }) => spaceAnnexIds.includes(id))
+    .map((annex) => ({ ...annex, kind: "annex" as const, sourcePages: [] }));
+}

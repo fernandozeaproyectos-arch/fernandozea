@@ -17,6 +17,16 @@ import type { PracticeAttempt } from "@/lib/campus-practice";
 import fzLogo from "@/assets/fz-logo.png.asset.json";
 import { PracticeStudio } from "./PracticeStudio";
 import { AnnexWorkspace } from "./AnnexTools";
+import { RepertoireSpace, SpacesHub, VoiceStudio } from "./TrainingSpaces";
+import {
+  repertoireEntries,
+  repertoireReady,
+  spaceAnnexes,
+  voiceReady,
+  type RepertoireTab,
+  type SpaceId,
+  type VoiceTab,
+} from "./training-spaces";
 import { annexToolKind } from "./annex-tools";
 import { narrationSpeeds, SlideBody, slideSegments, useNarrator } from "./SlideBody";
 import { lazy, Suspense, useEffect, useMemo, useRef, useState, type CSSProperties } from "react";
@@ -35,6 +45,7 @@ import {
   LockKeyhole,
   AudioLines,
   Film,
+  LayoutGrid,
   X,
   Menu,
   ClipboardList,
@@ -131,16 +142,17 @@ function sectionGroup(unit: Course["units"][number]) {
 /** Annexes are grouped by how they are used; the training log is where practice starts. */
 const annexGroups: Record<string, string> = {
   "anexo-c": "Entrena cada día",
-  "anexo-k": "Entrena cada día",
-  "anexo-j": "Entrena cada día",
   "anexo-b": "Entrena cada día",
   "anexo-a": "Entrena cada día",
-  "anexo-i": "Entrena cada día",
-  "anexo-d": "Tus bancos",
-  "anexo-e": "Tus bancos",
-  "anexo-f": "Tus bancos",
+  // These open their training space (see spaceAnnexes).
+  "anexo-d": "En Mi Repertorio ↗",
+  "anexo-e": "En Mi Repertorio ↗",
+  "anexo-f": "En Mi Repertorio ↗",
   "anexo-g": "Prepara una presentación",
   "anexo-h": "Consulta",
+  "anexo-i": "En el Estudio de Voz ↗",
+  "anexo-j": "En el Estudio de Voz ↗",
+  "anexo-k": "En el Estudio de Voz ↗",
 };
 
 // The campus server supplies course data after checking the current enrollment.
@@ -274,8 +286,13 @@ export function CourseReader({
       return !open;
     });
   }
-  const [showLab, setShowLab] = useState(false);
-  const [showRhetoric, setShowRhetoric] = useState(false);
+  // One training space at a time: the hub, the Videoteca, the laboratory, the voice studio or the
+  // repertoire. The course stays mounted underneath so drafts and position survive.
+  const [space, setSpace] = useState<SpaceId | "hub" | null>(null);
+  const [spaceTab, setSpaceTab] = useState<string>();
+  const showLab = space === "videoteca";
+  const showRhetoric = space === "retorica";
+  const inSpace = space !== null;
   const [labPending, setLabPending] = useState(false);
   const [showProfile, setShowProfile] = useState(false);
   const [savedProfileName, setSavedProfileName] = useState<string>();
@@ -340,6 +357,33 @@ export function CourseReader({
     const field = key.startsWith(`${unitId}:`) ? key.slice(unitId.length + 1) : key;
     saveAnswer(unitId, `${version}${field}`, value);
   }
+
+  function openSpace(next: SpaceId | "hub" | null, tab?: string) {
+    if (
+      labPending &&
+      showLab &&
+      next !== "videoteca" &&
+      !window.confirm("¿Salir de la Videoteca con cambios pendientes?")
+    )
+      return;
+    setSpace(next);
+    setSpaceTab(tab);
+    setShowIndex(false);
+    setShowProfile(false);
+    if (next !== null) window.scrollTo({ top: 0, behavior: "smooth" });
+  }
+  const firstPayment = preview || !!course.unlockedLessons?.length;
+  const paymentLock = "Se abre con tu primer pago";
+  const spaceLocks: Partial<Record<SpaceId, string>> = {
+    ...(firstPayment ? {} : { retorica: paymentLock }),
+    ...(voiceReady(course.units) ? {} : { voz: paymentLock }),
+    ...(repertoireReady(course.units) ? {} : { repertorio: paymentLock }),
+  };
+  const savedResources = repertoireEntries(answers).length;
+  const spaceCounts: Partial<Record<SpaceId, string>> = {
+    repertorio:
+      savedResources === 1 ? "1 recurso guardado" : `${savedResources} recursos guardados`,
+  };
 
   const heading = useRef<HTMLHeadingElement>(null);
   const stageRef = useRef<HTMLElement>(null);
@@ -600,6 +644,12 @@ export function CourseReader({
 
   function selectFromIndex(index: number) {
     if (practiceInProgress) return;
+    const moved = spaceAnnexes[course.units[index]?.id ?? ""];
+    if (moved && annexToolKind(course.units[index])) {
+      setMobileIndex(false);
+      openSpace(moved.space, moved.tab);
+      return;
+    }
     setReferences([]);
     setMobileIndex(false);
     choose(index);
@@ -983,7 +1033,7 @@ export function CourseReader({
         >
           <Button
             variant="outline"
-            disabled={practiceInProgress || showLab}
+            disabled={practiceInProgress || inSpace}
             aria-expanded={showProfile}
             onClick={() => setShowProfile(!showProfile)}
           >
@@ -991,7 +1041,7 @@ export function CourseReader({
           </Button>
           <Button
             variant="outline"
-            disabled={practiceInProgress || showLab}
+            disabled={practiceInProgress || inSpace}
             aria-controls="course-index"
             onClick={toggleIndex}
           >
@@ -1002,39 +1052,26 @@ export function CourseReader({
             </span>
           </Button>
           <Button
-            variant={showLab ? "outline" : "default"}
+            variant={inSpace ? "outline" : "default"}
             className="order-first col-span-3 w-full sm:order-none sm:w-auto"
             disabled={practiceInProgress}
-            aria-pressed={showLab}
-            onClick={() => {
-              if (labPending && !window.confirm("¿Salir de la Videoteca con cambios pendientes?"))
-                return;
-              setShowLab(!showLab);
-              setShowRhetoric(false);
-              setShowIndex(false);
-              setShowProfile(false);
-            }}
+            aria-pressed={inSpace}
+            onClick={() => (inSpace ? openSpace(null) : openSpace("hub"))}
           >
-            {showLab ? <ArrowLeft aria-hidden="true" /> : <Film aria-hidden="true" />}
-            {showLab ? "Volver al curso" : "Videoteca de Oratoria"}
+            {inSpace ? <ArrowLeft aria-hidden="true" /> : <LayoutGrid aria-hidden="true" />}
+            {inSpace ? "Volver al curso" : "Espacios de entrenamiento"}
           </Button>
-          <Button
-            variant={showRhetoric ? "outline" : "default"}
-            className="col-span-3 w-full sm:w-auto"
-            disabled={practiceInProgress}
-            aria-pressed={showRhetoric}
-            onClick={() => {
-              if (labPending && !window.confirm("¿Salir de la Videoteca con cambios pendientes?"))
-                return;
-              setShowRhetoric(!showRhetoric);
-              setShowLab(false);
-              setShowIndex(false);
-              setShowProfile(false);
-            }}
-          >
-            {showRhetoric ? <ArrowLeft aria-hidden="true" /> : <Sparkles aria-hidden="true" />}
-            {showRhetoric ? "Volver al curso" : "Laboratorio de Retórica"}
-          </Button>
+          {space !== null && space !== "hub" && (
+            <Button
+              variant="outline"
+              className="col-span-3 w-full sm:w-auto"
+              disabled={practiceInProgress}
+              onClick={() => openSpace("hub")}
+            >
+              <LayoutGrid aria-hidden="true" />
+              Todos los espacios
+            </Button>
+          )}
           {onLogout && (
             <Button
               variant="outline"
@@ -1075,6 +1112,42 @@ export function CourseReader({
           </Button>
         </div>
       )}
+      {space === "hub" && (
+        <SpacesHub
+          onOpen={(next, tab) => openSpace(next, tab)}
+          locked={spaceLocks}
+          counts={spaceCounts}
+        />
+      )}
+      {space === "voz" && (
+        <VoiceStudio
+          initialTab={spaceTab as VoiceTab | undefined}
+          units={course.units}
+          answers={answers}
+          onAnswer={answer}
+          preview={preview}
+          accountId={accountId}
+          onDraftChange={setPracticeInProgress}
+        />
+      )}
+      {space === "repertorio" && (
+        <RepertoireSpace
+          initialTab={spaceTab as RepertoireTab | undefined}
+          units={course.units}
+          answers={answers}
+          onAnswer={answer}
+          preview={preview}
+          accountId={accountId}
+          onDraftChange={setPracticeInProgress}
+          onOpenLab={() => openSpace("retorica")}
+          onOpenUnit={(id) => {
+            const target = course.units.findIndex((item) => item.id === id);
+            if (target < 0) return;
+            openSpace(null);
+            choose(target);
+          }}
+        />
+      )}
       {showLab && <OratoryLab onPending={setLabPending} preview={preview} />}
       {showRhetoric && (
         <Suspense
@@ -1087,15 +1160,15 @@ export function CourseReader({
           <RhetoricLab preview={preview} />
         </Suspense>
       )}
-      {studentManual && !showLab && !showRhetoric && (
+      {studentManual && !inSpace && (
         <div className="mx-auto max-w-6xl px-4 py-5 sm:px-8">
           <ManualReader kind="participant" />
         </div>
       )}
       <div
-        hidden={showLab || showRhetoric}
+        hidden={inSpace}
         className={
-          showLab || showRhetoric
+          inSpace
             ? "hidden"
             : showIndex
               ? "mx-auto grid max-w-[120rem] lg:grid-cols-[17rem_minmax(0,1fr)] 2xl:grid-cols-[19rem_minmax(0,1fr)]"
