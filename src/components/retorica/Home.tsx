@@ -260,7 +260,7 @@ export function Home() {
         </div>
       </section>
 
-      <section className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+      <section className="grid gap-3 sm:grid-cols-2 xl:grid-cols-4">
         {[
           {
             view: "library" as const,
@@ -369,7 +369,10 @@ export function ResourceCard({ id }: { id: string }) {
 export function Library({ category }: { category?: string }) {
   const { content, progress } = useLab();
   const [query, setQuery] = useState("");
-  const [active, setActive] = useState<CategoryId | "todas">((category as CategoryId) ?? "todas");
+  const [active, setActive] = useState<CategoryId | "todas">(
+    (category as CategoryId) ?? "atencion",
+  );
+  const [limit, setLimit] = useState(12);
   const [kind, setKind] = useState<KindId | "">("");
   const [level, setLevel] = useState<Exclude<LevelId, "dominio"> | "">("");
   const [context, setContext] = useState("");
@@ -413,7 +416,10 @@ export function Library({ category }: { category?: string }) {
               key={id}
               role="tab"
               aria-selected={selected}
-              onClick={() => setActive(id)}
+              onClick={() => {
+                setActive(id);
+                setLimit(12);
+              }}
               className={`shrink-0 rounded-full border px-4 py-2 text-sm transition ${selected ? "border-amber-300 bg-amber-300 text-slate-950" : "border-slate-700 bg-slate-900 text-slate-200 hover:border-slate-500"}`}
             >
               {id === "todas" ? "Todas" : categories[id].name}{" "}
@@ -509,10 +515,16 @@ export function Library({ category }: { category?: string }) {
                   ["principiante", "intermedio", "avanzado"].indexOf(b.level) ||
                 a.number - b.number,
           )
+          .slice(0, limit)
           .map((r) => (
             <ResourceCard key={r.id} id={r.id} />
           ))}
       </div>
+      {filtered.length > limit && (
+        <Button variant="outline" className={secondary} onClick={() => setLimit((n) => n + 12)}>
+          Mostrar más ({filtered.length - limit} restantes)
+        </Button>
+      )}
       {!filtered.length && (
         <Panel>
           <p className="flex items-center gap-2 text-slate-300">

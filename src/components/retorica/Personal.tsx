@@ -539,11 +539,11 @@ export function Progreso() {
                     : ""}
                 </span>
                 <span className="flex items-center gap-2 text-xs text-slate-500">
-                  {a.total
-                    ? `${a.correct}/${a.total}`
-                    : a.self_scores
-                      ? `autoevaluación ${(a.self_scores.reduce((x, y) => x + y, 0) / 4).toFixed(1)}`
-                      : ""}
+                  {a.total ? (
+                    <span>{`${a.correct}/${a.total} aciertos ·`}</span>
+                  ) : a.self_scores ? (
+                    <span>{`autoevaluación ${(a.self_scores.reduce((x, y) => x + y, 0) / 4).toFixed(1)} ·`}</span>
+                  ) : null}
                   {a.reviewed_at && (
                     <Chip className="border-emerald-300/40 text-emerald-200">Revisado</Chip>
                   )}

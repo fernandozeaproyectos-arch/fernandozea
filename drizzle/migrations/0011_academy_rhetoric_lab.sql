@@ -300,10 +300,11 @@ BEGIN
     (SELECT max(a.created_at) FROM public.academy_rhetoric_activity a WHERE a.student_id = e.student_id),
     (SELECT count(*) FROM public.academy_rhetoric_activity a WHERE a.student_id = e.student_id AND a.reviewed_at IS NULL
       AND (a.payload ? 'forReview'))
-  FROM public.academy_enrollments e
+  -- The laboratory is shared by every course: list each active student once, whatever the program.
+  FROM (SELECT DISTINCT en.student_id FROM public.academy_enrollments en WHERE en.status = 'active') e
   JOIN auth.users u ON u.id = e.student_id
   LEFT JOIN public.academy_rhetoric_profiles p ON p.student_id = e.student_id
-  WHERE e.program_id = target_program AND e.status = 'active' AND public.academy_rhetoric_can_teach(e.student_id)
+  WHERE public.academy_rhetoric_can_teach(e.student_id)
   ORDER BY 7 DESC NULLS LAST;
 END;
 $$;

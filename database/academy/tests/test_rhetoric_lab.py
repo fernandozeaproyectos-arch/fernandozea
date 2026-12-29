@@ -230,5 +230,23 @@ GRANT EXECUTE ON FUNCTION auth.uid() TO anon, authenticated, service_role;
         self.assertFalse(self.attempt(f"SELECT public.academy_admin_rhetoric_stats('{uid(PROGRAM)}');", INSTRUCTOR)[0])
 
 
+    def test_paste_file_can_run_again_and_other_programs_can_train(self):
+        # The file for the Lovable Cloud editor re-applies cleanly on a database that already has 0011.
+        self.sql((ROOT / "academy-local" / "APLICAR-LABORATORIO-RETORICA.sql").read_text())
+        # A student enrolled only in another program (e.g. the Club) can use the shared laboratory.
+        self.sql(f"INSERT INTO public.academy_programs(id,slug,title,enabled) VALUES ('{uid(30)}','club','Club',true) "
+                 "ON CONFLICT DO NOTHING;")
+        self.sql(f"INSERT INTO auth.users(id,email,email_confirmed_at) VALUES ('{uid(31)}','u31@example.test',now()) "
+                 "ON CONFLICT DO NOTHING;")
+        self.sql(f"INSERT INTO public.academy_user_roles(user_id,role) VALUES ('{uid(31)}','student') ON CONFLICT DO NOTHING;")
+        self.sql(f"INSERT INTO public.academy_enrollments(id,student_id,program_id,status) "
+                 f"VALUES ('{uid(32)}','{uid(31)}','{uid(30)}','active') ON CONFLICT DO NOTHING;")
+        self.assertTrue(self.record(31, "conoce", ["metafora"])[0])
+        overview = json.loads(self.call(
+            f"SELECT jsonb_agg(student_id) FROM public.academy_admin_rhetoric_overview('{uid(PROGRAM)}');", ADMIN))
+        self.assertIn(uid(31), overview)
+        self.assertEqual(len(overview), len(set(overview)))
+
+
 if __name__ == "__main__":
     unittest.main()
