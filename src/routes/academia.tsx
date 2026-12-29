@@ -28,8 +28,8 @@ import { academyTestimonials, testimonialSchema } from "@/lib/academy-testimonia
 import { personId, siteUrl, structuredData } from "@/lib/public-seo";
 import { continuousTitle } from "@/lib/continuous-program";
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { ArrowRight, Check, ChevronDown, LogIn } from "lucide-react";
-import { useEffect, useState, type ReactNode } from "react";
+import { ArrowRight, Check, ChevronDown, LogIn, Pause, Play } from "lucide-react";
+import { useEffect, useRef, useState, type ReactNode } from "react";
 import { PageShell, SectionLabel } from "@/components/site/PageShell";
 import { WhatsAppButton } from "@/components/site/WhatsAppButton";
 import { CoursePlans, PriceValidityNote } from "@/components/academy/CoursePlans";
@@ -218,6 +218,54 @@ function Academia() {
       testimonialApi.off("select", update).off("slidesInView", update).off("reInit", update);
     };
   }, [testimonialApi]);
+
+  // Avance automático del carrusel: cada 5 s pasa al siguiente testimonio y al final vuelve al
+  // primero. Se detiene mientras el cursor o el foco están en el carrusel, mientras suena un video,
+  // cuando el carrusel no está en pantalla o la pestaña está oculta, y se apaga del todo cuando la
+  // persona lo mueve por su cuenta, da play o pulsa Pausa. No arranca con movimiento reducido.
+  const testimonialRoot = useRef<HTMLDivElement>(null);
+  const [testimonialAuto, setTestimonialAuto] = useState(true);
+  useEffect(() => {
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) setTestimonialAuto(false);
+  }, []);
+  useEffect(() => {
+    const root = testimonialRoot.current;
+    if (!testimonialApi || !testimonialAuto || !root) return;
+    let hovered = false;
+    let visible = false;
+    const stop = () => setTestimonialAuto(false);
+    const enter = () => (hovered = true);
+    const leave = () => (hovered = false);
+    const observer = new IntersectionObserver(([entry]) => (visible = entry.isIntersecting), {
+      threshold: 0.4,
+    });
+    observer.observe(root);
+    const tick = window.setInterval(() => {
+      const playing = Array.from(root.querySelectorAll("video")).some((video) => !video.paused);
+      if (
+        hovered ||
+        playing ||
+        !visible ||
+        document.hidden ||
+        root.contains(document.activeElement)
+      )
+        return;
+      if (testimonialApi.canScrollNext()) testimonialApi.scrollNext();
+      else testimonialApi.scrollTo(0);
+    }, 5000);
+    root.addEventListener("pointerenter", enter);
+    root.addEventListener("pointerleave", leave);
+    root.addEventListener("play", stop, true);
+    testimonialApi.on("pointerDown", stop);
+    return () => {
+      window.clearInterval(tick);
+      observer.disconnect();
+      root.removeEventListener("pointerenter", enter);
+      root.removeEventListener("pointerleave", leave);
+      root.removeEventListener("play", stop, true);
+      testimonialApi.off("pointerDown", stop);
+    };
+  }, [testimonialApi, testimonialAuto]);
   return (
     <PageShell palette="academy">
       {/* 1. Portada */}
@@ -585,6 +633,7 @@ function Academia() {
             video incluye subtítulos y su transcripción.
           </p>
           <Carousel
+            ref={testimonialRoot}
             setApi={setTestimonialApi}
             aria-label="Testimonios"
             aria-roledescription="carrusel"
@@ -655,13 +704,35 @@ function Academia() {
                 <CarouselPrevious
                   aria-label="Testimonio anterior"
                   className="static size-11 translate-y-0"
+                  onClickCapture={() => setTestimonialAuto(false)}
                 />
                 <CarouselNext
                   aria-label="Testimonio siguiente"
                   className="static size-11 translate-y-0"
+                  onClickCapture={() => setTestimonialAuto(false)}
                 />
+                <button
+                  type="button"
+                  onClick={() => setTestimonialAuto((on) => !on)}
+                  aria-pressed={!testimonialAuto}
+                  aria-label={
+                    testimonialAuto
+                      ? "Pausar el avance automático"
+                      : "Reanudar el avance automático"
+                  }
+                  className="inline-flex size-11 items-center justify-center rounded-full border border-border text-muted-foreground transition-colors hover:border-gold hover:text-gold focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold"
+                >
+                  {testimonialAuto ? (
+                    <Pause aria-hidden="true" className="size-4" />
+                  ) : (
+                    <Play aria-hidden="true" className="size-4" />
+                  )}
+                </button>
               </div>
-              <p aria-live="polite" className="text-sm text-muted-foreground">
+              <p
+                aria-live={testimonialAuto ? "off" : "polite"}
+                className="text-sm text-muted-foreground"
+              >
                 {testimonialRange} de {academyTestimonials.length} testimonios
               </p>
             </div>

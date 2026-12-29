@@ -66,18 +66,18 @@ const TESTIMONIALS: TestimonialEntry[] = [
     photo: true,
   },
   {
+    id: "testimonio-1",
+    name: "Ana Sofi Álvarez",
+    title: "Mejorar la forma de expresarse",
+    uploadDate: "2026-11-30",
+    photo: true,
+  },
+  {
     id: "testimonio-7",
     name: "Kenia Muñoz",
     title: "Comunicar ideas y transmitir seguridad",
     uploadDate: "2026-12-19",
     burnedCaptions: true,
-    photo: true,
-  },
-  {
-    id: "testimonio-1",
-    name: "Ana Sofi Álvarez",
-    title: "Mejorar la forma de expresarse",
-    uploadDate: "2026-11-30",
     photo: true,
   },
   {
