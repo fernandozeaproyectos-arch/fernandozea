@@ -347,7 +347,7 @@ const PLAN_SUMMARIES: {
   },
 ];
 
-const SECTION = "scroll-mt-28 py-12 sm:py-14 lg:py-24";
+const SECTION = "scroll-mt-28 py-10 sm:py-12 lg:py-12";
 
 function Heading({ id, children }: { id: string; children: ReactNode }) {
   return (
@@ -447,7 +447,7 @@ function Academia() {
         <div className="absolute inset-0 -z-10 bg-background/60 lg:bg-background/35" />
         <div data-motion-atmosphere aria-hidden="true" />
         <div data-motion-grid aria-hidden="true" />
-        <div className="container-px relative z-10 mx-auto max-w-7xl py-12 sm:py-16 lg:py-24">
+        <div className="container-px relative z-10 mx-auto max-w-7xl py-10 sm:py-14 lg:pb-14 lg:pt-20">
           <div data-motion-sequence className="max-w-2xl">
             <SectionLabel textClassName="tracking-[0.16em] sm:tracking-[0.25em]">
               {COURSE_NAME}
@@ -530,12 +530,12 @@ function Academia() {
       <section
         id="trailer"
         aria-labelledby="trailer-titulo"
-        className="scroll-mt-28 border-b border-border py-12 sm:py-14 lg:py-20"
+        className="scroll-mt-28 border-b border-border py-10 sm:py-12 lg:py-12"
       >
         <div className="container-px mx-auto max-w-7xl">
           <SectionLabel>Recorre la Academia</SectionLabel>
           <Heading id="trailer-titulo">Una plataforma completa para entrenar tu voz</Heading>
-          <p className="mt-3 max-w-2xl leading-relaxed text-muted-foreground">
+          <p className="mt-3 max-w-5xl leading-relaxed text-muted-foreground">
             En 52 segundos: los cursos, las clases, el Laboratorio de Retórica, el Estudio de Voz,
             Mi Repertorio, las dinámicas y lo que cuentan nuestras alumnas.
           </p>
@@ -575,7 +575,7 @@ function Academia() {
         <div className="container-px mx-auto max-w-7xl">
           <SectionLabel>Cursos de 12 clases</SectionLabel>
           <Heading id="cursos-titulo">Elige tu curso</Heading>
-          <p className="mt-4 max-w-2xl leading-relaxed text-muted-foreground">
+          <p className="mt-4 max-w-5xl leading-relaxed text-muted-foreground">
             El mismo método, con una práctica pensada para tu objetivo. Los seis cursos tienen 12
             clases, las mismas modalidades y el mismo precio.
           </p>
@@ -744,7 +744,7 @@ function Academia() {
             <h3 className="font-display text-2xl leading-tight lg:text-3xl">
               Autodidacta o mentoría personalizada
             </h3>
-            <p className="mt-3 max-w-3xl leading-relaxed text-muted-foreground">
+            <p className="mt-3 max-w-5xl leading-relaxed text-muted-foreground">
               A diferencia de los cursos que solo son grabados, en la modalidad autodidacta tu
               maestro se conecta contigo: en la clase 1 te explica el método y en las clases 6 y 12
               presentas tu discurso en vivo para recibir evaluación y guía.
@@ -790,7 +790,7 @@ function Academia() {
         <div className="container-px mx-auto max-w-7xl">
           <SectionLabel>El método</SectionLabel>
           <Heading id="metodo-titulo">La comunicación empieza con una idea propia.</Heading>
-          <p className="mt-5 max-w-3xl leading-relaxed text-muted-foreground">
+          <p className="mt-5 max-w-5xl leading-relaxed text-muted-foreground">
             El Método Fernando Zea parte de un diagnóstico para identificar tus fortalezas,
             reconocer las áreas que quieres trabajar y definir tu sello personal. Con ejercicios de
             voz, lenguaje corporal e improvisación practicas cómo estructurar ideas, argumentar y
@@ -923,7 +923,7 @@ function Academia() {
       <section id="testimonios" aria-labelledby="testimonios-titulo" className={SECTION}>
         <div className="container-px mx-auto max-w-7xl">
           <Heading id="testimonios-titulo">Lo que cuentan quienes ya entrenaron aquí</Heading>
-          <p className="mt-4 max-w-2xl leading-relaxed text-muted-foreground">
+          <p className="mt-4 max-w-5xl leading-relaxed text-muted-foreground">
             Escucha cómo vivieron las clases y qué les ayudó a expresarse con más seguridad. Cada
             video incluye subtítulos y su transcripción.
           </p>
@@ -1044,7 +1044,7 @@ function Academia() {
         <div className="container-px mx-auto max-w-7xl">
           <SectionLabel>Modalidades e inversión</SectionLabel>
           <Heading id="inversion-titulo">Inversión por curso completo</Heading>
-          <p className="mt-4 max-w-3xl leading-relaxed text-muted-foreground">
+          <p className="mt-4 max-w-5xl leading-relaxed text-muted-foreground">
             El mismo precio aplica a cualquiera de los seis cursos.
           </p>
           <ul className="mt-5 grid max-w-5xl gap-3 sm:grid-cols-3">
@@ -1170,14 +1170,14 @@ function Academia() {
             <h2 id="continuo-titulo" className="font-display text-3xl leading-tight lg:text-4xl">
               {continuousTitle}
             </h2>
-            <p className="mt-4 max-w-2xl leading-relaxed text-muted-foreground">
+            <p className="mt-4 max-w-5xl leading-relaxed text-muted-foreground">
               La oratoria se entrena como un músculo: con práctica constante. En el Club de Oratoria
               hablas cada semana con tu maestro, recibes retroalimentación personal y mides tu
               avance mes con mes. Cada mensualidad incluye cuatro sesiones individuales en vivo:
               sesión temática, dos sesiones de práctica con improvisación y discursos preparados, y
               una sesión de evaluación.
             </p>
-            <p className="mt-3 max-w-2xl leading-relaxed text-muted-foreground">
+            <p className="mt-3 max-w-5xl leading-relaxed text-muted-foreground">
               Abierto a cualquier persona, hayas tomado o no un curso con nosotros. Sin contratos:
               pagas mes a mes y cancelas cuando quieras. ¿Quieres aprender el método completo? Un
               curso de 12 clases te da mejor precio por clase.
@@ -1266,7 +1266,7 @@ function Academia() {
       {/* Cierre */}
       <section
         data-academy-mobile
-        className="py-14 lg:py-20"
+        className="py-10 lg:py-14"
         data-track-location="academia-contacto"
       >
         <div className="container-px mx-auto flex max-w-7xl flex-col gap-6 lg:flex-row lg:items-center lg:justify-between">
