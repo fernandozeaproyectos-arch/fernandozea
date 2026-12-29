@@ -115,11 +115,14 @@ export function CoachPanel({
   return (
     <section
       aria-labelledby={`${consentId}-title`}
-      className="space-y-4 rounded-xl border border-cyan-200/30 bg-slate-950/70 p-4 text-white sm:p-5"
+      className="campus-rise space-y-5 rounded-2xl border border-cyan-200/25 bg-gradient-to-b from-slate-900 to-slate-950 p-5 text-white shadow-xl sm:p-6"
     >
       <div className="flex flex-wrap items-start justify-between gap-3">
         <div className="space-y-1">
-          <h3 id={`${consentId}-title`} className="flex items-center gap-2 font-display text-lg">
+          <h3
+            id={`${consentId}-title`}
+            className="flex items-center gap-2 font-editorial text-xl font-semibold"
+          >
             <BrainCircuit aria-hidden="true" className="size-5 text-cyan-200" />
             Coach Interactivo del Método Fernando Zea
           </h3>
@@ -191,7 +194,7 @@ export function CoachPanel({
       )}
       {result && <CoachReportView report={result.report} transcript={result.transcript} />}
       {history.length > (result ? 1 : 0) && (
-        <details className="rounded-lg border border-slate-700 p-3">
+        <details className="rounded-xl border border-slate-700 p-3">
           <summary className="cursor-pointer text-sm font-medium text-cyan-100">
             Análisis anteriores
           </summary>
@@ -272,18 +275,20 @@ export function CoachReportView({
         {metrics.map(({ icon: Icon, label, value, detail }) => (
           <div
             key={label}
-            className="space-y-1 rounded-lg border border-slate-700 bg-slate-900/70 p-3"
+            className="space-y-1 rounded-xl border border-slate-700 bg-slate-950/60 p-4"
           >
             <dt className="flex items-center gap-2 text-slate-300">
               <Icon aria-hidden="true" className="size-4 text-cyan-200" />
               {label}
             </dt>
-            <dd className="font-display text-2xl text-white">{value}</dd>
+            <dd className="font-editorial text-3xl font-semibold tabular-nums text-white">
+              {value}
+            </dd>
             <dd className="text-slate-300">{detail}</dd>
           </div>
         ))}
       </dl>
-      <div className="space-y-1 rounded-lg border border-slate-700 p-3">
+      <div className="space-y-1 rounded-xl border border-slate-700 p-3">
         <p className="flex flex-wrap items-center justify-between gap-2 font-medium text-white">
           Mensaje central <Score value={report.centralMessage.clarity} />
         </p>
@@ -292,7 +297,7 @@ export function CoachReportView({
       </div>
       <div className="grid gap-3 sm:grid-cols-3">
         {parts.map(([label, part]) => (
-          <div key={label} className="space-y-1 rounded-lg border border-slate-700 p-3">
+          <div key={label} className="space-y-1 rounded-xl border border-slate-700 p-3">
             <p className="flex items-center justify-between gap-2 font-medium text-white">
               {label} <Score value={part.score} />
             </p>
@@ -301,7 +306,7 @@ export function CoachReportView({
         ))}
       </div>
       <div className="grid gap-3 sm:grid-cols-2">
-        <div className="space-y-2 rounded-lg border border-emerald-300/30 p-3">
+        <div className="space-y-2 rounded-xl border border-emerald-300/30 p-3">
           <p className="font-medium text-emerald-200">Fortalezas</p>
           <ul className="list-disc space-y-1 pl-5 text-slate-200">
             {report.strengths.map((item) => (
@@ -309,7 +314,7 @@ export function CoachReportView({
             ))}
           </ul>
         </div>
-        <div className="space-y-2 rounded-lg border border-amber-300/30 p-3">
+        <div className="space-y-2 rounded-xl border border-amber-300/30 p-3">
           <p className="font-medium text-amber-200">Para tu siguiente toma</p>
           <ul className="list-disc space-y-1 pl-5 text-slate-200">
             {report.improvements.map((item) => (
@@ -319,7 +324,7 @@ export function CoachReportView({
         </div>
       </div>
       {transcript && (
-        <details className="rounded-lg border border-slate-700 p-3">
+        <details className="rounded-xl border border-slate-700 p-3">
           <summary className="cursor-pointer font-medium text-white">
             Ver transcripción (no se guarda)
           </summary>

@@ -1080,13 +1080,15 @@ export function PracticeStudio({
               Descargar archivo
             </button>
           )}
-          {clip && !recording && !preview && (
+          {/* Administrators previewing the course use their own monthly allowance of 20 analyses. */}
+          {clip && !recording && (
             <CoachPanel take={clip.blob} lesson={lesson} prompt={question.prompt} />
           )}
           {preview && (
             <p className="text-sm text-slate-300">
-              Vista de estudiante: puedes grabar, revisar y descargar tu práctica. En esta vista la
-              grabación no se entrega ni se guarda en el campus.
+              Vista de estudiante: puedes grabar, revisar, descargar y analizar tu práctica con el
+              Coach Interactivo (usa tus análisis de administrador). En esta vista la grabación no
+              se entrega ni se guarda en el campus.
             </p>
           )}
           {!preview && !recording && !clip && (

@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { ArrowLeft, ExternalLink, Film, Play } from "lucide-react";
+import { ArrowLeft, Check, ExternalLink, Film, Heart, Play, Search, Star } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
@@ -20,23 +20,45 @@ import {
 function VideoThumbnail({ video }: { video: LabVideo }) {
   const [failed, setFailed] = useState(false);
   return (
-    <div className="relative aspect-video overflow-hidden bg-secondary">
+    <div className="relative aspect-video overflow-hidden bg-[radial-gradient(ellipse_at_30%_20%,#1e293b,#020617)]">
       {!failed && (
         <img
           src={video.thumbnail || youtubeThumbnail(video.youtube_id)}
           alt=""
-          className="size-full object-cover"
+          className="size-full object-cover transition duration-500 group-hover:scale-[1.04]"
           loading="lazy"
           referrerPolicy="no-referrer"
           onError={() => setFailed(true)}
         />
       )}
-      <span className="absolute inset-0 grid place-items-center bg-black/20">
-        <Play aria-hidden="true" className="size-9 rounded-full bg-background/90 p-2 text-gold" />
+      <span className="absolute inset-0 grid place-items-center bg-gradient-to-t from-slate-950/70 via-transparent to-transparent">
+        <Play
+          aria-hidden="true"
+          className="size-12 rounded-full bg-white/95 p-3 pl-3.5 text-slate-950 shadow-xl transition duration-300 group-hover:scale-110"
+        />
       </span>
     </div>
   );
 }
+
+const typeTone: Record<string, string> = {
+  good: "border-emerald-300/30 bg-emerald-400/10 text-emerald-200",
+  bad: "border-rose-300/30 bg-rose-400/10 text-rose-200",
+  mixed: "border-amber-300/30 bg-amber-300/10 text-amber-100",
+};
+
+function TypeBadge({ type }: { type: string }) {
+  return (
+    <span
+      className={`inline-flex items-center rounded-full border px-2.5 py-0.5 text-[0.7rem] font-semibold uppercase tracking-[0.08em] ${typeTone[type] ?? typeTone.mixed}`}
+    >
+      {labTypes[type as keyof typeof labTypes] ?? type}
+    </span>
+  );
+}
+
+const field =
+  "block h-11 w-full rounded-xl border border-slate-700 bg-slate-950/70 px-3 text-sm text-white focus-visible:border-amber-200/70 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-200/30";
 
 const normalizeSearch = (value: string) =>
   value.normalize("NFD").replace(/\p{M}/gu, "").toLocaleLowerCase("es");
@@ -116,6 +138,10 @@ export function OratoryLab({
     setReflection(activity.get(id)?.reflection ?? "");
     setFeedback("");
     setNotice("");
+    // From a card far down the list, the video starts at the top of the screen.
+    requestAnimationFrame(() =>
+      document.getElementById("lab-detail")?.scrollIntoView({ block: "start" }),
+    );
   }
 
   async function update(values: { viewed?: boolean; favorite?: boolean; reflection?: string }) {
@@ -163,18 +189,53 @@ export function OratoryLab({
   }
 
   return (
-    <section className="mx-auto max-w-6xl space-y-6 px-4 py-8 sm:px-8" aria-labelledby="lab-title">
-      <header data-campus-panel>
-        <h1 id="lab-title" className="font-display text-3xl sm:text-4xl">
+    <section
+      className="mx-auto max-w-6xl space-y-6 px-4 py-8 text-slate-100 sm:px-8"
+      aria-labelledby="lab-title"
+    >
+      <header
+        data-campus-panel
+        className="campus-rise relative overflow-hidden rounded-3xl border border-slate-700/80 bg-gradient-to-br from-slate-900 via-slate-950 to-slate-950 px-6 py-8 shadow-2xl sm:px-10 sm:py-10"
+      >
+        <span
+          aria-hidden="true"
+          className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_90%_0%,rgb(252_211_77/0.16),transparent_55%)]"
+        />
+        <p className="relative text-xs font-semibold uppercase tracking-[0.18em] text-amber-200">
+          Tronco común · Todos los cursos
+        </p>
+        <h1
+          id="lab-title"
+          className="relative mt-2 font-editorial text-[2.3rem] font-semibold leading-tight text-white sm:text-5xl"
+        >
           Videoteca de Oratoria
         </h1>
-        <p className="mt-2 max-w-2xl text-muted-foreground">
+        <p className="relative mt-3 max-w-2xl text-base leading-relaxed text-slate-300 sm:text-lg">
           Discursos reales seleccionados por la academia, con su análisis profesional. Aprende a
           comunicar mejor observando, analizando y cuestionando la manera en que otros comunican.
         </p>
+        {catalog && catalog.videos.length > 0 && (
+          <p className="relative mt-5 flex flex-wrap gap-x-5 gap-y-1 text-sm text-slate-400">
+            <span>
+              <strong className="font-semibold text-white">{catalog.videos.length}</strong> videos
+            </span>
+            <span>
+              <strong className="font-semibold text-white">
+                {catalog.activity.filter((row) => row.viewed_at).length}
+              </strong>{" "}
+              vistos
+            </span>
+            <span>
+              <strong className="font-semibold text-white">
+                {catalog.activity.filter((row) => row.favorite).length}
+              </strong>{" "}
+              favoritos
+            </span>
+          </p>
+        )}
       </header>
       {preview && (
-        <p className="rounded-md border border-gold/30 px-4 py-3 text-sm text-muted-foreground">
+        <p className="rounded-xl border border-amber-200/20 bg-amber-200/[0.04] px-4 py-3 text-sm text-slate-300">
           Vista de estudiante. Los favoritos, videos vistos y reflexiones se simulan hasta que
           salgas de la Videoteca.
         </p>
@@ -195,9 +256,13 @@ export function OratoryLab({
       )}
       {!catalog && !error && <p role="status">Cargando biblioteca…</p>}
       {video ? (
-        <div className="space-y-5 rounded-xl border border-border bg-card p-4 sm:p-6">
+        <div
+          id="lab-detail"
+          className="campus-rise scroll-mt-16 space-y-6 rounded-3xl border border-slate-700/80 bg-slate-950 p-4 shadow-2xl sm:p-8"
+        >
           <Button
-            variant="outline"
+            variant="ghost"
+            className="-ml-2 rounded-full text-slate-300 hover:bg-slate-800 hover:text-white"
             disabled={busy}
             onClick={() => {
               if (
@@ -209,10 +274,19 @@ export function OratoryLab({
           >
             <ArrowLeft aria-hidden="true" /> Volver a la biblioteca
           </Button>
-          <div className="space-y-1">
-            <h2 className="break-words font-display text-2xl">{video.title}</h2>
-            <p className="text-sm text-gold">{labTypes[video.classification]}</p>
-            <p className="text-sm text-muted-foreground">
+          <div className="space-y-2">
+            <div className="flex flex-wrap items-center gap-2">
+              <TypeBadge type={video.classification} />
+              {video.featured && (
+                <span className="inline-flex items-center gap-1 text-xs font-medium text-amber-200">
+                  <Star aria-hidden="true" className="size-3.5 fill-current" /> Destacado
+                </span>
+              )}
+            </div>
+            <h2 className="break-words font-editorial text-[1.8rem] font-semibold leading-tight text-white sm:text-[2.3rem]">
+              {video.title}
+            </h2>
+            <p className="text-sm text-slate-400">
               {video.category_ids
                 .map((id) => categories.get(id))
                 .filter(Boolean)
@@ -222,7 +296,7 @@ export function OratoryLab({
           <iframe
             key={seek ?? "start"}
             id="lab-player"
-            className="aspect-video w-full rounded-md bg-background"
+            className="aspect-video w-full rounded-2xl bg-black shadow-2xl ring-1 ring-white/10"
             src={
               seek === null
                 ? youtubeEmbed(video)
@@ -233,26 +307,27 @@ export function OratoryLab({
             allow="encrypted-media; picture-in-picture; fullscreen"
             allowFullScreen
           />
-          <Button asChild variant="outline">
-            <a
-              href={
-                youtubeWatch(video.youtube_id) +
-                (video.start_seconds ? "&t=" + video.start_seconds : "")
-              }
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Ver en YouTube <ExternalLink aria-hidden="true" className="size-4" />
-            </a>
-          </Button>
-          <div className="flex flex-wrap gap-2">
+          <div className="flex flex-wrap gap-2 [&>*]:rounded-full [&>*]:border-slate-600 [&>*]:bg-slate-900 [&>*]:text-slate-100 hover:[&>*]:bg-slate-800">
+            <Button asChild variant="outline">
+              <a
+                href={
+                  youtubeWatch(video.youtube_id) +
+                  (video.start_seconds ? "&t=" + video.start_seconds : "")
+                }
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Ver en YouTube <ExternalLink aria-hidden="true" className="size-4" />
+              </a>
+            </Button>
             <Button
               variant="outline"
               disabled={busy}
               aria-pressed={!!state?.viewed_at}
               onClick={() => void update({ viewed: !state?.viewed_at })}
             >
-              {state?.viewed_at ? "Marcar como pendiente" : "Marcar como visto"}
+              <Check aria-hidden="true" className={state?.viewed_at ? "text-emerald-300" : ""} />
+              {state?.viewed_at ? "Visto · marcar pendiente" : "Marcar como visto"}
             </Button>
             <Button
               variant="outline"
@@ -260,16 +335,26 @@ export function OratoryLab({
               aria-pressed={!!state?.favorite}
               onClick={() => void update({ favorite: !state?.favorite })}
             >
-              {state?.favorite ? "Quitar de favoritos" : "Guardar en favoritos"}
+              <Heart
+                aria-hidden="true"
+                className={state?.favorite ? "fill-rose-400 text-rose-400" : ""}
+              />
+              {state?.favorite ? "En favoritos" : "Guardar en favoritos"}
             </Button>
           </div>
           {video.description && (
-            <p className="whitespace-pre-wrap break-words">{video.description}</p>
+            <p className="max-w-[68ch] whitespace-pre-wrap break-words text-[1.0625rem] leading-[1.75] text-slate-200">
+              {video.description}
+            </p>
           )}
           {video.observation && (
-            <div>
-              <h3 className="font-semibold">Qué observar</h3>
-              <p className="mt-1 whitespace-pre-wrap break-words">{video.observation}</p>
+            <div className="rounded-2xl border-l-2 border-amber-300/80 bg-amber-200/[0.04] px-5 py-4">
+              <h3 className="text-xs font-semibold uppercase tracking-[0.14em] text-amber-200">
+                Qué observar
+              </h3>
+              <p className="mt-1.5 whitespace-pre-wrap break-words text-slate-100">
+                {video.observation}
+              </p>
             </div>
           )}
           {(() => {
@@ -287,24 +372,32 @@ export function OratoryLab({
             ) : null;
           })()}
           <form
-            className="space-y-3 border-t border-border pt-4"
+            className="space-y-3 rounded-2xl border border-slate-700/80 bg-slate-900/60 p-5"
             onSubmit={(event) => {
               event.preventDefault();
               void update({ reflection });
             }}
           >
             <div className="flex items-center justify-between gap-3">
-              <Label htmlFor="lab-reflection">Mi reflexión</Label>
+              <Label
+                htmlFor="lab-reflection"
+                className="font-editorial text-xl font-semibold text-white"
+              >
+                Mi reflexión
+              </Label>
               <Button
                 type="submit"
-                className="min-h-11 shrink-0"
+                className="min-h-11 shrink-0 rounded-full bg-amber-300 px-5 font-semibold text-slate-950 hover:bg-amber-200"
                 disabled={busy || reflection.trim() === (state?.reflection ?? "")}
               >
                 Guardar
               </Button>
             </div>
             {video.question && (
-              <p id="lab-reflection-question" className="whitespace-pre-wrap break-words">
+              <p
+                id="lab-reflection-question"
+                className="whitespace-pre-wrap break-words text-slate-200"
+              >
                 {video.question}
               </p>
             )}
@@ -314,10 +407,11 @@ export function OratoryLab({
               disabled={busy}
               rows={5}
               maxLength={5000}
+              className="rounded-xl border-slate-700 bg-slate-950/70 text-base text-white"
               value={reflection}
               onChange={(event) => setReflection(event.currentTarget.value)}
             />
-            <p className="text-sm text-muted-foreground">
+            <p className="text-sm text-slate-400">
               {preview
                 ? "Esta reflexión solo se guarda en la simulación."
                 : "Tu instructor puede consultar lo que guardes."}
@@ -330,19 +424,22 @@ export function OratoryLab({
         catalog &&
         (catalog.videos.length === 0 ? (
           <div
-            className="space-y-3 rounded-xl border border-border bg-card p-6 sm:p-8"
+            className="space-y-3 rounded-3xl border border-slate-700/80 bg-slate-950 p-6 sm:p-8"
             role="status"
           >
             <Film aria-hidden="true" className="size-6 text-gold" />
-            <h2 className="font-display text-xl">Próximamente en la Videoteca</h2>
-            <p className="max-w-xl text-muted-foreground">
+            <h2 className="font-editorial text-2xl font-semibold">Próximamente en la Videoteca</h2>
+            <p className="max-w-xl text-slate-300">
               Pronto encontrarás nuevos recursos audiovisuales para observar y analizar cómo
               comunican otras personas.
             </p>
           </div>
         ) : (
           <>
-            <nav aria-label="Vistas de la biblioteca" className="flex flex-wrap gap-2">
+            <nav
+              aria-label="Vistas de la biblioteca"
+              className="inline-flex flex-wrap gap-1 rounded-full border border-slate-700 bg-slate-950/80 p-1"
+            >
               {(
                 [
                   ["all", "Biblioteca"],
@@ -350,31 +447,44 @@ export function OratoryLab({
                   ["history", "Historial"],
                 ] as const
               ).map(([value, label]) => (
-                <Button
+                <button
+                  type="button"
                   key={value}
-                  variant={view === value ? "default" : "outline"}
                   aria-pressed={view === value}
                   onClick={() => setView(value)}
+                  className={`h-10 rounded-full px-5 text-sm font-semibold transition ${view === value ? "bg-amber-300 text-slate-950 shadow" : "text-slate-300 hover:text-white"}`}
                 >
                   {label}
-                </Button>
+                </button>
               ))}
             </nav>
-            <div className="grid gap-3 sm:grid-cols-3">
+            <div className="grid gap-3 rounded-2xl border border-slate-800 bg-slate-950/60 p-4 sm:grid-cols-[1.4fr_1fr_1fr]">
               <div className="space-y-2">
-                <Label htmlFor="lab-search">Buscar videos</Label>
-                <Input
-                  type="search"
-                  id="lab-search"
-                  value={search}
-                  onChange={(event) => setSearch(event.currentTarget.value)}
-                />
+                <Label htmlFor="lab-search" className="text-slate-300">
+                  Buscar videos
+                </Label>
+                <div className="relative">
+                  <Search
+                    aria-hidden="true"
+                    className="pointer-events-none absolute left-3 top-1/2 size-4 -translate-y-1/2 text-slate-500"
+                  />
+                  <Input
+                    type="search"
+                    id="lab-search"
+                    placeholder="Tema, título o idea"
+                    className="h-11 rounded-xl border-slate-700 bg-slate-950/70 pl-9 text-white placeholder:text-slate-500"
+                    value={search}
+                    onChange={(event) => setSearch(event.currentTarget.value)}
+                  />
+                </div>
               </div>
               <div className="min-w-0 space-y-2">
-                <Label htmlFor="lab-category">Categoría</Label>
+                <Label htmlFor="lab-category" className="text-slate-300">
+                  Categoría
+                </Label>
                 <select
                   id="lab-category"
-                  className="block w-full rounded-md border border-input bg-background p-2 text-sm"
+                  className={field}
                   value={category}
                   onChange={(event) => setCategory(event.currentTarget.value)}
                 >
@@ -387,10 +497,12 @@ export function OratoryLab({
                 </select>
               </div>
               <div className="min-w-0 space-y-2">
-                <Label htmlFor="lab-classification">Tipo de ejemplo</Label>
+                <Label htmlFor="lab-classification" className="text-slate-300">
+                  Tipo de ejemplo
+                </Label>
                 <select
                   id="lab-classification"
-                  className="block w-full rounded-md border border-input bg-background p-2 text-sm"
+                  className={field}
                   value={classification}
                   onChange={(event) => setClassification(event.currentTarget.value)}
                 >
@@ -404,24 +516,39 @@ export function OratoryLab({
               </div>
             </div>
             {!filtered.length && (
-              <p className="text-muted-foreground">No hay videos en esta vista.</p>
+              <p className="rounded-2xl border border-dashed border-slate-700 px-5 py-8 text-center text-slate-400">
+                No hay videos en esta vista.
+              </p>
             )}
-            <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
               {filtered.map((item) => (
                 <button
                   key={item.id}
                   type="button"
                   onClick={() => openVideo(item.id)}
-                  className="min-w-0 overflow-hidden rounded-xl border border-border bg-card text-left hover:border-gold/60 focus-visible:outline-2 focus-visible:outline-gold"
+                  className="group min-w-0 overflow-hidden rounded-2xl border border-slate-800 bg-slate-950 text-left shadow-lg transition duration-300 hover:-translate-y-1 hover:border-amber-200/40 hover:shadow-2xl focus-visible:outline-2 focus-visible:outline-amber-200"
                 >
                   <VideoThumbnail video={item} />
-                  <div className="space-y-2 p-4">
-                    <p className="text-xs text-gold">
-                      {labTypes[item.classification]}
-                      {item.featured ? " · Destacado" : ""}
-                    </p>
-                    <h2 className="break-words font-display text-lg">{item.title}</h2>
-                    <p className="break-words text-xs text-muted-foreground">
+                  <div className="space-y-2.5 p-5">
+                    <div className="flex flex-wrap items-center gap-2">
+                      <TypeBadge type={item.classification} />
+                      {item.featured && (
+                        <Star
+                          aria-label="Destacado"
+                          className="size-3.5 fill-amber-300 text-amber-300"
+                        />
+                      )}
+                      {activity.get(item.id)?.favorite && (
+                        <Heart
+                          aria-label="Favorito"
+                          className="size-3.5 fill-rose-400 text-rose-400"
+                        />
+                      )}
+                    </div>
+                    <h2 className="break-words font-editorial text-xl font-semibold leading-snug text-white">
+                      {item.title}
+                    </h2>
+                    <p className="break-words text-xs text-slate-400">
                       {item.category_ids
                         .map((id) => categories.get(id))
                         .filter(Boolean)

@@ -19,17 +19,20 @@ export function LabAnalysisView({
   return (
     <section
       aria-labelledby="lab-analysis-title"
-      className="space-y-5 rounded-xl border border-border bg-secondary/40 p-4 sm:p-6"
+      className="space-y-6 rounded-2xl border border-amber-200/20 bg-gradient-to-b from-slate-900 to-slate-950 p-5 sm:p-7"
     >
       <div className="space-y-2">
-        <p className="text-xs font-semibold uppercase tracking-[0.14em] text-gold">
+        <p className="text-xs font-semibold uppercase tracking-[0.14em] text-amber-200">
           Análisis profesional
         </p>
-        <h3 id="lab-analysis-title" className="font-display text-xl leading-snug sm:text-2xl">
+        <h3
+          id="lab-analysis-title"
+          className="font-editorial text-2xl font-semibold leading-snug text-white sm:text-[1.9rem]"
+        >
           {analysis.verdict}
         </h3>
         {analysis.summary && (
-          <p className="whitespace-pre-wrap break-words text-muted-foreground">
+          <p className="max-w-[68ch] whitespace-pre-wrap break-words leading-relaxed text-slate-300">
             {analysis.summary}
           </p>
         )}
@@ -37,13 +40,15 @@ export function LabAnalysisView({
 
       {analysis.scores.length > 0 && (
         <div className="space-y-3">
-          <h4 className="font-semibold">Evaluación por criterio</h4>
+          <h4 className="text-xs font-semibold uppercase tracking-[0.14em] text-slate-400">
+            Evaluación por criterio
+          </h4>
           <ul className="space-y-3">
             {analysis.scores.map(({ criterion, score, comment }) => (
               <li key={criterion} className="space-y-1">
                 <div className="flex items-center justify-between gap-3 text-sm">
                   <span className="font-medium">{criterion}</span>
-                  <span className="tabular-nums text-muted-foreground">{score} de 5</span>
+                  <span className="tabular-nums text-slate-400">{score} de 5</span>
                 </div>
                 <div
                   className="h-2 overflow-hidden rounded-full bg-border"
@@ -51,11 +56,11 @@ export function LabAnalysisView({
                   aria-label={`${criterion}: ${score} de 5`}
                 >
                   <div
-                    className="h-full rounded-full bg-gold"
+                    className="h-full rounded-full bg-gradient-to-r from-amber-200 to-amber-400"
                     style={{ width: `${score * 20}%` }}
                   />
                 </div>
-                {comment && <p className="text-sm text-muted-foreground">{comment}</p>}
+                {comment && <p className="text-sm text-slate-400">{comment}</p>}
               </li>
             ))}
           </ul>
@@ -64,14 +69,16 @@ export function LabAnalysisView({
 
       {analysis.moments.length > 0 && (
         <div className="space-y-2">
-          <h4 className="font-semibold">Momentos clave</h4>
+          <h4 className="text-xs font-semibold uppercase tracking-[0.14em] text-slate-400">
+            Momentos clave
+          </h4>
           <ol className="space-y-2">
             {analysis.moments.map(({ seconds, kind, note }) => (
               <li key={`${seconds}-${note}`} className="flex gap-3">
                 <button
                   type="button"
                   onClick={() => onSeek(seconds)}
-                  className="inline-flex min-h-9 shrink-0 items-center gap-1 rounded-md border border-border px-2 text-sm tabular-nums hover:border-gold"
+                  className="inline-flex min-h-9 shrink-0 items-center gap-1 rounded-full border border-slate-600 bg-slate-900 px-3 text-sm tabular-nums text-slate-100 hover:border-amber-200"
                   aria-label={`Ver desde ${asClock(seconds)}`}
                 >
                   <PlayCircle aria-hidden="true" className="size-4" />
@@ -99,7 +106,9 @@ export function LabAnalysisView({
         <div className="grid gap-4 sm:grid-cols-2">
           {analysis.imitate.length > 0 && (
             <div>
-              <h4 className="font-semibold">Lo que puedes imitar</h4>
+              <h4 className="text-xs font-semibold uppercase tracking-[0.14em] text-slate-400">
+                Lo que puedes imitar
+              </h4>
               <ul className="mt-2 list-disc space-y-1 pl-5 text-sm">
                 {analysis.imitate.map((item) => (
                   <li key={item}>{item}</li>
@@ -109,7 +118,9 @@ export function LabAnalysisView({
           )}
           {analysis.avoid.length > 0 && (
             <div>
-              <h4 className="font-semibold">Lo que conviene evitar</h4>
+              <h4 className="text-xs font-semibold uppercase tracking-[0.14em] text-slate-400">
+                Lo que conviene evitar
+              </h4>
               <ul className="mt-2 list-disc space-y-1 pl-5 text-sm">
                 {analysis.avoid.map((item) => (
                   <li key={item}>{item}</li>
@@ -122,12 +133,14 @@ export function LabAnalysisView({
 
       {analysis.exercise && (
         <div className="rounded-lg border border-gold/40 p-4">
-          <h4 className="font-semibold">Ejercicio para practicar</h4>
+          <h4 className="text-xs font-semibold uppercase tracking-[0.14em] text-slate-400">
+            Ejercicio para practicar
+          </h4>
           <p className="mt-1 whitespace-pre-wrap break-words text-sm">{analysis.exercise}</p>
         </div>
       )}
 
-      <p className="text-xs text-muted-foreground">{basisNote[analysis.basis]}</p>
+      <p className="text-xs text-slate-400">{basisNote[analysis.basis]}</p>
     </section>
   );
 }
