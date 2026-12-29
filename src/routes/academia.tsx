@@ -56,6 +56,7 @@ import { useEffect, useRef, useState, type ReactNode } from "react";
 import { PageShell, SectionLabel } from "@/components/site/PageShell";
 import { WhatsAppButton } from "@/components/site/WhatsAppButton";
 import { CoursePlans, PriceHeader } from "@/components/academy/CoursePlans";
+import { CurrencySwitch } from "@/components/academy/CurrencySwitch";
 import { useCurrency } from "@/hooks/use-currency";
 import {
   Carousel,
@@ -255,6 +256,12 @@ const COMPARISON: { label: string; self: string; live: string }[] = [
 ];
 
 type Currency = "mxn" | "usd";
+/** Both currencies, the selected one first: "$1,400 MXN + IVA · US$92.00" or the reverse. */
+function dual(mxn: number, usd: number, currency: Currency) {
+  const pesos = `${paymentAmount(mxn, "mxn")} MXN + IVA`;
+  const dollars = paymentAmount(usd, "usd");
+  return currency === "mxn" ? `${pesos} · ${dollars}` : `${dollars} · ${pesos}`;
+}
 const ZOOM_PAIR_PLAN = COURSE_MODALITIES[1].plans[1];
 /** Resumen de las dos modalidades en "Elige tu curso": qué incluye cada una, sin ambigüedad. */
 const PLAN_SUMMARIES: {
@@ -280,7 +287,7 @@ const PLAN_SUMMARIES: {
       "6 meses de acceso: 3 para tus clases y 3 para repasar",
     ],
     note: (currency) =>
-      `¿Quieres más tiempo en vivo? Sesión individual adicional: ${paymentAmount(EXTRA_SESSION[currency], currency)}${currency === "mxn" ? " MXN + IVA" : ""}.`,
+      `¿Quieres más tiempo en vivo? Sesión individual adicional de 60 min: ${dual(EXTRA_SESSION.mxn, EXTRA_SESSION.usd, currency)}.`,
   },
   {
     title: "Mentoría personalizada 1 a 1",
@@ -301,7 +308,7 @@ const PLAN_SUMMARIES: {
       "6 meses de acceso: 3 para tus clases y 3 para repasar",
     ],
     note: (currency) =>
-      `¿Vienen juntos? En pareja, ${paymentAmount(planTotal(ZOOM_PAIR_PLAN, currency), currency)} por persona; en grupo de 3 a 6, ${paymentAmount(planTotal(ZOOM_GROUP_FROM_PLAN, currency), currency)} por persona${currency === "mxn" ? " (MXN + IVA)" : ""}. El presencial tiene su propio precio.`,
+      `¿Vienen juntos? En pareja, ${dual(planTotal(ZOOM_PAIR_PLAN, "mxn"), planTotal(ZOOM_PAIR_PLAN, "usd"), currency)} por persona. En grupo de 3 a 6, ${dual(planTotal(ZOOM_GROUP_FROM_PLAN, "mxn"), planTotal(ZOOM_GROUP_FROM_PLAN, "usd"), currency)} por persona. El presencial en Guadalajara tiene su propio precio.`,
   },
 ];
 
@@ -538,7 +545,8 @@ function Academia() {
             clases, las mismas modalidades y el mismo precio.
           </p>
           {/* Precio común a todos los cursos: se muestra una vez, no en cada tarjeta. */}
-          <div className="mt-6 grid gap-4 md:grid-cols-2">
+          <CurrencySwitch className="mt-6" />
+          <div className="mt-4 grid gap-4 md:grid-cols-2">
             {PLAN_SUMMARIES.map((plan) => (
               <article
                 key={plan.title}
@@ -555,12 +563,17 @@ function Academia() {
                     {paymentAmount(plan.price[currency], currency)}
                   </span>{" "}
                   <span className="text-sm">
-                    {currency === "mxn" ? "MXN + IVA" : ""} · curso completo de 12 clases
+                    {currency === "mxn" ? "MXN + IVA · " : "· "}curso completo de 12 clases
                   </span>
                 </p>
+                <p className="mt-1 font-medium text-foreground">
+                  {currency === "mxn"
+                    ? paymentAmount(plan.price.usd, "usd")
+                    : `${paymentAmount(plan.price.mxn, "mxn")} MXN + IVA`}
+                </p>
                 <p className="mt-1 text-sm text-muted-foreground">
-                  2 pagos de {paymentAmount(plan.payment[currency], currency)}, antes de las clases
-                  1 y 6
+                  2 pagos de {dual(plan.payment.mxn, plan.payment.usd, currency)}, antes de las
+                  clases 1 y 6
                 </p>
                 <ul className="mt-4 space-y-2 border-t border-border pt-4 text-sm">
                   {plan.includes.map((item) => (
@@ -1118,7 +1131,12 @@ function Academia() {
                         <dd className="font-display text-lg text-gold">
                           {paymentAmount(mode[currency][format.id], currency)}{" "}
                           <span className="text-xs">
-                            {currency === "mxn" ? "MXN al mes" : "al mes"}
+                            {currency === "mxn" ? "MXN + IVA al mes" : "al mes"}
+                          </span>
+                          <span className="block text-right font-sans text-xs text-muted-foreground">
+                            {currency === "mxn"
+                              ? paymentAmount(mode.usd[format.id], "usd")
+                              : `${paymentAmount(mode.mxn[format.id], "mxn")} MXN + IVA`}
                           </span>
                         </dd>
                       </div>
