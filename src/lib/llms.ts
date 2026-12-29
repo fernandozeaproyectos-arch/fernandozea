@@ -93,7 +93,7 @@ ${courseText}
 
 ## Modalidades e inversión (mismo precio para cualquier curso)
 ${modalityText}
-Todos los cursos son personalizados. La modalidad autodidacta, a diferencia de los cursos solo grabados, incluye tres sesiones individuales en vivo con el maestro (clases 1, 6 y 12). Si se inscriben juntas 2 personas, cada una paga 30 % menos que el personalizado; de 3 a 6 personas, 50 % menos. ${ACCESS_POLICY} ${CLASS_POLICY} Sesión individual adicional para autodidactas: ${paymentAmount(EXTRA_SESSION.mxn, "mxn")} MXN más IVA (${paymentAmount(EXTRA_SESSION.usd, "usd")}). Precios vigentes hasta el 28 de febrero de 2027. ${TAX_NOTE} Se emite factura en México y se aceptan dólares por PayPal o ARQ.
+Todos los cursos son personalizados. La modalidad autodidacta, a diferencia de los cursos solo grabados, incluye tres sesiones individuales en vivo con el maestro (clases 1, 6 y 12). Si se inscriben juntas 2 personas, cada una paga 30 % menos que el personalizado; de 3 a 6 personas, 50 % menos. Más de 6 personas o empresas: cotización especial. ${ACCESS_POLICY} ${CLASS_POLICY} Sesión individual adicional para autodidactas: ${paymentAmount(EXTRA_SESSION.mxn, "mxn")} MXN más IVA (${paymentAmount(EXTRA_SESSION.usd, "usd")}). Precios vigentes hasta el 28 de febrero de 2027. ${TAX_NOTE} Se emite factura en México y se aceptan dólares por PayPal o ARQ.
 
 ## Qué incluye cada curso
 ${INCLUDED.map((item) => `- ${item.title}${item.soon ? " (próximamente)" : ""}: ${item.detail}`).join("\n")}

@@ -130,6 +130,9 @@ export const ZOOM_PERSONAL_MXN = planTotal(ZOOM_PERSONAL_PLAN, "mxn");
 export const ZOOM_PERSONAL_USD = planTotal(ZOOM_PERSONAL_PLAN, "usd");
 /** Mentoría por Zoom en grupo propio de 3 a 6: el precio por persona más bajo de la mentoría. */
 export const ZOOM_GROUP_FROM_PLAN = COURSE_MODALITIES[1].plans[2];
+export const IN_PERSON_PERSONAL_PLAN = COURSE_MODALITIES[2].plans[0];
+export const IN_PERSON_PAIR_PLAN = COURSE_MODALITIES[2].plans[1];
+export const IN_PERSON_GROUP_PLAN = COURSE_MODALITIES[2].plans[2];
 export const ZOOM_GROUP_FROM_MXN = planTotal(ZOOM_GROUP_FROM_PLAN, "mxn");
 export const ZOOM_GROUP_FROM_USD = planTotal(ZOOM_GROUP_FROM_PLAN, "usd");
 /** Descuentos por persona al formar un grupo cerrado (sobre el personalizado). */
@@ -138,7 +141,7 @@ export const GROUP_DISCOUNTS = [
   { people: "3 a 6 personas", percent: 50 },
 ] as const;
 export const GROUP_DISCOUNT_NOTE =
-  "¿Vienen en grupo? Si se inscriben juntas 2 personas, cada una paga 30 % menos; de 3 a 6 personas, 50 % menos. Toman las clases juntas, en el horario que acuerden.";
+  "¿Vienen en grupo? Si se inscriben juntas 2 personas, cada una paga 30 % menos; de 3 a 6 personas, 50 % menos. Toman las clases juntas, en el horario que acuerden. Más de 6 personas o empresas: cotización especial.";
 
 /**
  * Entrenamiento Continuo · Club de Oratoria (mensualidad, 4 clases, abierto al público).
@@ -175,7 +178,7 @@ const usdFormat = new Intl.NumberFormat("en-US", {
 });
 
 /** Sesión individual adicional para la modalidad autodidacta (60 min por Zoom). */
-export const EXTRA_SESSION = { mxn: 1400, usd: 92 } as const;
+export const EXTRA_SESSION = { mxn: 1500, usd: 99 } as const;
 
 /** Fecha hasta la que están vigentes los precios publicados (ISO, para datos estructurados). */
 export const PRICES_VALID_UNTIL = "2027-02-28";

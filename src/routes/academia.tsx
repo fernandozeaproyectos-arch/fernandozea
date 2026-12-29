@@ -16,6 +16,9 @@ import {
   CONTINUOUS_MODALITIES,
   EXTRA_SESSION,
   ZOOM_GROUP_FROM_MXN,
+  IN_PERSON_GROUP_PLAN,
+  IN_PERSON_PAIR_PLAN,
+  IN_PERSON_PERSONAL_PLAN,
   ZOOM_GROUP_FROM_PLAN,
   ZOOM_GROUP_FROM_USD,
   ZOOM_PERSONAL_MXN,
@@ -24,6 +27,7 @@ import {
   bothCurrencies,
   paymentAmount,
   planTotal,
+  type CoursePlan,
 } from "@/lib/academy-pricing";
 import {
   ACADEMY_DESCRIPTION,
@@ -49,9 +53,11 @@ import {
   CreditCard,
   Laptop,
   LogIn,
+  MapPin,
   Pause,
   Play,
   UserRound,
+  Video,
 } from "lucide-react";
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import { PageShell, SectionLabel } from "@/components/site/PageShell";
@@ -273,52 +279,71 @@ function dual(mxn: number, usd: number, currency: Currency) {
   return currency === "mxn" ? `${pesos} · ${dollars}` : `${dollars} · ${pesos}`;
 }
 const ZOOM_PAIR_PLAN = COURSE_MODALITIES[1].plans[1];
-/** Resumen de las dos modalidades en "Elige tu curso": qué incluye cada una, sin ambigüedad. */
+const COMMON_INCLUDES = [
+  "Coach Interactivo: 20 análisis al mes",
+  "Laboratorio de Retórica, Estudio de Voz, Mi Repertorio y Videoteca",
+  "Examen final y diploma con folio",
+  "6 meses de acceso: 3 para tus clases y 3 para repasar",
+];
+const ordinalClasses = (plan: CoursePlan) => {
+  const classes = plan.payments.map((payment) => payment.beforeClass);
+  return `${classes.slice(0, -1).join(", ")} y ${classes[classes.length - 1]}`;
+};
+const groupNote = (pair: CoursePlan, group: CoursePlan, currency: Currency) =>
+  `¿Vienen juntos? En pareja, ${dual(planTotal(pair, "mxn"), planTotal(pair, "usd"), currency)} por persona. En grupo de 3 a 6, ${dual(planTotal(group, "mxn"), planTotal(group, "usd"), currency)} por persona. Más de 6 personas o empresas: cotización especial.`;
+/** Resumen de las tres modalidades en "Elige tu curso": qué incluye cada una, sin ambigüedad. */
 const PLAN_SUMMARIES: {
   title: string;
   fit: string;
+  badge?: string;
   featured?: boolean;
-  price: Record<Currency, number>;
-  payment: Record<Currency, number>;
+  icon: typeof Laptop;
+  plan: CoursePlan;
   includes: string[];
-  note?: (currency: Currency) => string;
+  note: (currency: Currency) => string;
 }[] = [
   {
     title: "Autodidacta",
     fit: "Para avanzar a tu ritmo, en tu horario.",
-    price: { mxn: AUTODIDACTA_MXN, usd: AUTODIDACTA_USD },
-    payment: { mxn: AUTODIDACTA_PLAN.payments[0].mxn, usd: AUTODIDACTA_PLAN.payments[0].usd },
+    icon: Laptop,
+    plan: AUTODIDACTA_PLAN,
     includes: [
       "Las 12 clases en el campus interactivo, a tu ritmo",
       "3 sesiones individuales en vivo con tu maestro (clases 1, 6 y 12), 60 min por Zoom",
       "Coach Interactivo: 12 análisis al mes",
-      "Laboratorio de Retórica, Estudio de Voz, Mi Repertorio y Videoteca",
-      "Examen final y diploma con folio",
-      "6 meses de acceso: 3 para tus clases y 3 para repasar",
+      ...COMMON_INCLUDES.slice(1),
     ],
     note: (currency) =>
       `¿Quieres más tiempo en vivo? Sesión individual adicional de 60 min: ${dual(EXTRA_SESSION.mxn, EXTRA_SESSION.usd, currency)}.`,
   },
   {
-    title: "Mentoría personalizada 1 a 1",
-    fit: "Para avanzar más rápido, con tu maestro en cada clase.",
+    title: "Mentoría personalizada por Zoom",
+    fit: "Tu maestro en cada clase, desde cualquier país.",
+    badge: "Desde cualquier país",
     featured: true,
-    price: { mxn: ZOOM_PERSONAL_MXN, usd: ZOOM_PERSONAL_USD },
-    payment: {
-      mxn: ZOOM_PERSONAL_PLAN.payments[0].mxn,
-      usd: ZOOM_PERSONAL_PLAN.payments[0].usd,
-    },
+    icon: Video,
+    plan: ZOOM_PERSONAL_PLAN,
     includes: [
-      "Las 12 clases en vivo con tu maestro, 60 min por Zoom (75 min presencial en Guadalajara, Zona Providencia)",
+      "Las 12 clases en vivo 1 a 1 con tu maestro, 60 min por Zoom",
       "Retroalimentación personal en cada clase",
       "Todo el campus interactivo",
-      "Coach Interactivo: 20 análisis al mes",
-      "Laboratorio de Retórica, Estudio de Voz, Mi Repertorio y Videoteca",
-      "Examen final y diploma con folio",
-      "6 meses de acceso: 3 para tus clases y 3 para repasar",
+      ...COMMON_INCLUDES,
     ],
-    note: (currency) =>
-      `¿Vienen juntos? En pareja, ${dual(planTotal(ZOOM_PAIR_PLAN, "mxn"), planTotal(ZOOM_PAIR_PLAN, "usd"), currency)} por persona. En grupo de 3 a 6, ${dual(planTotal(ZOOM_GROUP_FROM_PLAN, "mxn"), planTotal(ZOOM_GROUP_FROM_PLAN, "usd"), currency)} por persona. El presencial en Guadalajara (Zona Providencia) tiene su propio precio.`,
+    note: (currency) => groupNote(ZOOM_PAIR_PLAN, ZOOM_GROUP_FROM_PLAN, currency),
+  },
+  {
+    title: "Mentoría personalizada presencial",
+    fit: "Tu maestro en persona, en Guadalajara (Zona Providencia).",
+    badge: "Solo en Guadalajara",
+    icon: MapPin,
+    plan: IN_PERSON_PERSONAL_PLAN,
+    includes: [
+      "Las 12 clases en persona 1 a 1 con tu maestro, 75 min, en la Zona Providencia de Guadalajara",
+      "Retroalimentación personal en cada clase",
+      "Todo el campus interactivo",
+      ...COMMON_INCLUDES,
+    ],
+    note: (currency) => groupNote(IN_PERSON_PAIR_PLAN, IN_PERSON_GROUP_PLAN, currency),
   },
 ];
 
@@ -633,14 +658,15 @@ function Academia() {
                 </p>
                 <p className="mt-2 max-w-xl text-sm leading-relaxed text-muted-foreground">
                   Cualquiera de los seis cursos, en la modalidad que prefieras. Mismo precio para
-                  todos.
+                  todos los cursos.
                 </p>
               </div>
               <CurrencySwitch />
             </div>
-            <div className="mt-6 grid gap-5 md:grid-cols-2">
+            <div className="mt-6 grid items-start gap-5 lg:grid-cols-3">
               {PLAN_SUMMARIES.map((plan) => {
-                const Icon = plan.featured ? UserRound : Laptop;
+                const Icon = plan.icon;
+                const first = plan.plan.payments[0];
                 return (
                   <article
                     key={plan.title}
@@ -648,9 +674,9 @@ function Academia() {
                       plan.featured ? "border-gold ring-1 ring-gold/40" : "border-border"
                     }`}
                   >
-                    {plan.featured && (
+                    {plan.badge && (
                       <span className="absolute -top-3 right-6 rounded-full bg-gold px-3 py-1 text-xs font-medium text-background">
-                        Más acompañamiento
+                        {plan.badge}
                       </span>
                     )}
                     <div className="flex items-center gap-3">
@@ -665,19 +691,19 @@ function Academia() {
                     <div className="mt-5 rounded-md bg-card/60 p-4 text-center">
                       <p className="font-display leading-none text-gold">
                         <span className="text-4xl tabular-nums">
-                          {paymentAmount(plan.price[currency], currency)}
+                          {paymentAmount(planTotal(plan.plan, currency), currency)}
                         </span>{" "}
                         <span className="text-sm">{currency === "mxn" ? "MXN + IVA" : ""}</span>
                       </p>
                       <p className="mt-2 text-sm font-medium text-foreground">
                         {currency === "mxn"
-                          ? paymentAmount(plan.price.usd, "usd")
-                          : `${paymentAmount(plan.price.mxn, "mxn")} MXN + IVA`}{" "}
+                          ? paymentAmount(planTotal(plan.plan, "usd"), "usd")
+                          : `${paymentAmount(planTotal(plan.plan, "mxn"), "mxn")} MXN + IVA`}{" "}
                         · curso completo de 12 clases
                       </p>
                       <p className="mt-1 text-xs text-muted-foreground">
-                        2 pagos de {dual(plan.payment.mxn, plan.payment.usd, currency)}, antes de
-                        las clases 1 y 6
+                        {plan.plan.payments.length} pagos de {dual(first.mxn, first.usd, currency)},
+                        antes de las clases {ordinalClasses(plan.plan)}
                       </p>
                     </div>
                     <details className="group mt-5 border-t border-border pt-4">
@@ -697,11 +723,9 @@ function Academia() {
                           </li>
                         ))}
                       </ul>
-                      {plan.note && (
-                        <p className="mt-4 rounded-md bg-card/60 p-3 text-sm leading-relaxed text-muted-foreground">
-                          {plan.note(currency)}
-                        </p>
-                      )}
+                      <p className="mt-4 rounded-md bg-card/60 p-3 text-sm leading-relaxed text-muted-foreground">
+                        {plan.note(currency)}
+                      </p>
                     </details>
                   </article>
                 );

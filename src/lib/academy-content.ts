@@ -191,7 +191,7 @@ export const ACADEMY_FAQ = [
   {
     question: "¿Hay descuento si nos inscribimos varias personas?",
     answer:
-      "Sí. Si se inscriben juntas 2 personas, cada una paga 30 % menos que el personalizado; si son de 3 a 6 personas, cada una paga 50 % menos. Toman las 12 clases juntas, en el horario que acuerden, como su propio grupo. Para empresas o grupos de más de 6 personas preparamos una propuesta a la medida.",
+      "Sí. Si se inscriben juntas 2 personas, cada una paga 30 % menos que el personalizado; si son de 3 a 6 personas, cada una paga 50 % menos. Toman las 12 clases juntas, en el horario que acuerden, como su propio grupo. Para empresas o grupos de más de 6 personas preparamos una propuesta a la medida. Si son más de 6 personas o una empresa, preparamos una cotización especial.",
   },
   {
     question: "¿Qué pasa en las clases en vivo de la modalidad autodidacta?",
