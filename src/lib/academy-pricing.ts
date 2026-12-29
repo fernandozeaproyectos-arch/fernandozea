@@ -143,9 +143,9 @@ const usdFormat = new Intl.NumberFormat("en-US", {
 });
 
 /** Fecha hasta la que están vigentes los precios publicados (ISO, para datos estructurados). */
-export const PRICES_VALID_UNTIL = "2026-12-31";
+export const PRICES_VALID_UNTIL = "2027-02-28";
 /** Texto de vigencia, visible junto a cada tabla de precios. */
-export const PRICE_VALIDITY_NOTE = "Precios vigentes hasta el 31 de diciembre de 2026.";
+export const PRICE_VALIDITY_NOTE = "Precios vigentes hasta el 28 de febrero de 2027.";
 
 /** $4,840 · US$158.00 (los dólares siempre con dos decimales). */
 export function paymentAmount(amount: number, currency: "mxn" | "usd") {
