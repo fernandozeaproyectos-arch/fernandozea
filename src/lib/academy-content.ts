@@ -1,13 +1,19 @@
 /** Textos de la página de la Academia que también usan los datos estructurados y llms.txt. */
 import { TRAJECTORY } from "./site-metrics";
-import { AUTODIDACTA_MXN, ZOOM_GROUP_COURSE_MXN, paymentAmount } from "./academy-pricing";
+import {
+  AUTODIDACTA_MXN,
+  AUTODIDACTA_USD,
+  ZOOM_GROUP_COURSE_MXN,
+  ZOOM_GROUP_COURSE_USD,
+  paymentAmount,
+} from "./academy-pricing";
 
 export const ACADEMY_PHILOSOPHY =
   "Desarrolla una comunicación auténtica, segura y convincente a través de un entrenamiento que transforma tu manera de expresarte.";
 export const ACADEMY_MOTTO = "Pensar. Cuestionar. Comunicar.";
 
 /** Descripción para buscadores: cursos, modalidad autodidacta y filosofía. */
-export const ACADEMY_DESCRIPTION = `Cursos de oratoria y hablar en público del Método Fernando Zea: Habla con Impacto, Conversaciones que Conectan, El Arte de Convencer, Comunica como Líder, Comunicación que Vende y La Voz de una Reina (oratoria para certámenes de belleza). Autodidacta con clases en vivo desde ${paymentAmount(AUTODIDACTA_MXN, "mxn")} MXN o mentoría en vivo. ${ACADEMY_MOTTO}`;
+export const ACADEMY_DESCRIPTION = `Cursos de oratoria y hablar en público del Método Fernando Zea: Habla con Impacto, Conversaciones que Conectan, El Arte de Convencer, Comunica como Líder, Comunicación que Vende y La Voz de una Reina (oratoria para certámenes de belleza). Autodidacta con clases en vivo desde ${paymentAmount(AUTODIDACTA_MXN, "mxn")} MXN (${paymentAmount(AUTODIDACTA_USD, "usd")}) o mentoría en vivo. ${ACADEMY_MOTTO}`;
 
 export const INSTRUCTOR = {
   name: "Fernando Zea",
@@ -152,8 +158,7 @@ export const ACADEMY_FAQ = [
   },
   {
     question: "¿Puedo tomar el curso desde fuera de México?",
-    answer:
-      "Sí. Las modalidades por Zoom se toman desde cualquier país y se aceptan pagos en dólares estadounidenses mediante PayPal o ARQ.",
+    answer: `Sí. Las modalidades por Zoom se toman desde cualquier país, incluido Estados Unidos, y pagas en dólares estadounidenses mediante PayPal o ARQ: autodidacta con clases en vivo ${paymentAmount(AUTODIDACTA_USD, "usd")} y mentoría en vivo por Zoom desde ${paymentAmount(ZOOM_GROUP_COURSE_USD, "usd")} por el curso completo, en 2 pagos. Los precios en dólares ya incluyen la comisión por el cobro internacional.`,
   },
   {
     question: "¿Qué es la Videoteca de Oratoria?",

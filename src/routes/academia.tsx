@@ -9,9 +9,12 @@ import {
 } from "@/lib/academy-courses";
 import {
   AUTODIDACTA_MXN,
+  AUTODIDACTA_USD,
   CONTINUOUS_FORMATS,
   CONTINUOUS_MODALITIES,
   ZOOM_GROUP_COURSE_MXN,
+  ZOOM_GROUP_COURSE_USD,
+  bothCurrencies,
   paymentAmount,
 } from "@/lib/academy-pricing";
 import {
@@ -32,7 +35,8 @@ import { ArrowRight, Check, ChevronDown, LogIn, Pause, Play } from "lucide-react
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import { PageShell, SectionLabel } from "@/components/site/PageShell";
 import { WhatsAppButton } from "@/components/site/WhatsAppButton";
-import { CoursePlans, PriceValidityNote } from "@/components/academy/CoursePlans";
+import { CoursePlans, PriceHeader } from "@/components/academy/CoursePlans";
+import { useCurrency } from "@/hooks/use-currency";
 import {
   Carousel,
   CarouselContent,
@@ -185,8 +189,8 @@ const COMPARISON: { label: string; self: string; live: string }[] = [
   { label: "Pagos", self: "2 pagos (clases 1 y 6)", live: "Zoom: 2 pagos · Presencial: 3" },
   {
     label: "Inversión",
-    self: `${paymentAmount(AUTODIDACTA_MXN, "mxn")} MXN`,
-    live: `Desde ${paymentAmount(ZOOM_GROUP_COURSE_MXN, "mxn")} MXN`,
+    self: bothCurrencies(AUTODIDACTA_MXN, AUTODIDACTA_USD),
+    live: `Desde ${bothCurrencies(ZOOM_GROUP_COURSE_MXN, ZOOM_GROUP_COURSE_USD)}`,
   },
 ];
 
@@ -201,6 +205,7 @@ function Heading({ id, children }: { id: string; children: ReactNode }) {
 }
 
 function Academia() {
+  const [currency] = useCurrency();
   const [testimonialApi, setTestimonialApi] = useState<CarouselApi>();
   const [testimonialRange, setTestimonialRange] = useState("1");
   useEffect(() => {
@@ -308,11 +313,14 @@ function Academia() {
             </p>
             <div className="mt-7 border-l-2 border-gold py-1 pl-4 sm:pl-5">
               <p className="font-display text-2xl text-gold">
-                Desde {paymentAmount(AUTODIDACTA_MXN, "mxn")} MXN
+                Desde {paymentAmount(AUTODIDACTA_MXN, "mxn")} MXN{" "}
+                <span className="whitespace-nowrap text-lg">
+                  · {paymentAmount(AUTODIDACTA_USD, "usd")}
+                </span>
               </p>
               <p className="mt-1 text-sm leading-relaxed text-foreground">
                 Autodidacta con tres clases en vivo con tu maestro · Mentoría en vivo desde{" "}
-                {paymentAmount(ZOOM_GROUP_COURSE_MXN, "mxn")} MXN · 12 clases
+                {bothCurrencies(ZOOM_GROUP_COURSE_MXN, ZOOM_GROUP_COURSE_USD)} · 12 clases
               </p>
             </div>
             <div
@@ -374,7 +382,7 @@ function Academia() {
               <span className="font-display text-2xl text-gold">
                 {paymentAmount(AUTODIDACTA_MXN, "mxn")}
               </span>{" "}
-              MXN · tres clases en vivo con tu maestro
+              MXN · {paymentAmount(AUTODIDACTA_USD, "usd")} · tres clases en vivo con tu maestro
             </p>
             <p className="text-sm">
               <span className="block text-xs font-medium uppercase tracking-wide text-muted-foreground">
@@ -384,7 +392,7 @@ function Academia() {
               <span className="font-display text-2xl text-gold">
                 {paymentAmount(ZOOM_GROUP_COURSE_MXN, "mxn")}
               </span>{" "}
-              MXN · las 12 clases en vivo
+              MXN · {paymentAmount(ZOOM_GROUP_COURSE_USD, "usd")} · las 12 clases en vivo
             </p>
             <a
               href="#modalidades"
@@ -805,9 +813,9 @@ function Academia() {
               <div>
                 <h3 className="font-medium">Pagos internacionales</h3>
                 <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
-                  Se aceptan dólares estadounidenses mediante PayPal o ARQ. Los precios en dólares
-                  son tarifas independientes de los precios en pesos mexicanos. Las posibles
-                  comisiones de procesamiento se informarán antes de confirmar el pago.
+                  Si vives fuera de México, pagas en dólares estadounidenses mediante PayPal o ARQ.
+                  Los precios en dólares son tarifas propias, no una conversión del día, y ya
+                  incluyen la comisión por el cobro internacional: no hay cargos adicionales.
                 </p>
               </div>
             </div>
@@ -862,7 +870,7 @@ function Academia() {
               curso de 12 clases te da mejor precio por clase.
             </p>
             <div className="mt-6">
-              <PriceValidityNote />
+              <PriceHeader />
             </div>
             <div className="grid gap-4 sm:grid-cols-2" aria-label="Modalidades del entrenamiento">
               {CONTINUOUS_MODALITIES.map((mode) => (
@@ -889,8 +897,10 @@ function Academia() {
                           </span>
                         </dt>
                         <dd className="font-display text-lg text-gold">
-                          {paymentAmount(mode.mxn[format.id], "mxn")}{" "}
-                          <span className="text-xs">MXN al mes</span>
+                          {paymentAmount(mode[currency][format.id], currency)}{" "}
+                          <span className="text-xs">
+                            {currency === "mxn" ? "MXN al mes" : "al mes"}
+                          </span>
                         </dd>
                       </div>
                     ))}

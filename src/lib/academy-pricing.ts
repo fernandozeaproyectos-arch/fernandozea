@@ -8,6 +8,8 @@
  *  - Presencial solo en Guadalajara, Jalisco, México.
  *  - Autodidacta: 20 % menos que el Zoom semipersonalizado ($6,050 → $4,840 MXN).
  *  - Vigencia: PRICES_VALID_UNTIL. Al cambiar precios, actualizar también esa fecha.
+ *  - Dólares: tarifas propias, redondeadas hacia arriba a dólares enteros porque cubren la
+ *    comisión que se cobra a la Academia al recibir pagos en dólares (PayPal o ARQ).
  */
 
 export type Payment = { mxn: number; usd: number; beforeClass: number };
@@ -109,11 +111,14 @@ export const AUTODIDACTA_PLAN = COURSE_MODALITIES[0].plans[0];
 export const AUTODIDACTA_MXN = planTotal(AUTODIDACTA_PLAN, "mxn");
 export const ZOOM_GROUP_PLAN = COURSE_MODALITIES[1].plans[1];
 export const ZOOM_GROUP_COURSE_MXN = planTotal(ZOOM_GROUP_PLAN, "mxn");
+export const AUTODIDACTA_USD = planTotal(AUTODIDACTA_PLAN, "usd");
+export const ZOOM_GROUP_COURSE_USD = planTotal(ZOOM_GROUP_PLAN, "usd");
 
 /**
  * Entrenamiento Continuo · Club de Oratoria (mensualidad, 4 clases, abierto al público).
  * Regla: el precio por clase es alrededor de 10 % mayor que en el curso equivalente,
  * para que el curso completo siempre sea la opción con mejor precio por clase.
+ * Dólares: misma relación peso-dólar que el curso equivalente, redondeada hacia arriba.
  */
 export const CONTINUOUS_MODALITIES = [
   {
@@ -121,12 +126,14 @@ export const CONTINUOUS_MODALITIES = [
     type: "online",
     minutes: 60,
     mxn: { personalized: 6090, group: 2190 },
+    usd: { personalized: 376, group: 143 },
   },
   {
     title: "Presencial · Guadalajara",
     type: "inPerson",
     minutes: 75,
     mxn: { personalized: 8790, group: 3090 },
+    usd: { personalized: 554, group: 203 },
   },
 ] as const;
 
@@ -150,6 +157,11 @@ export const PRICE_VALIDITY_NOTE = "Precios vigentes hasta el 28 de febrero de 2
 /** $4,840 · US$158.00 (los dólares siempre con dos decimales). */
 export function paymentAmount(amount: number, currency: "mxn" | "usd") {
   return currency === "usd" ? `US$${usdFormat.format(amount)}` : `$${mxnFormat.format(amount)}`;
+}
+
+/** "$4,840 MXN · US$316.00": el precio en las dos monedas, para textos breves. */
+export function bothCurrencies(mxn: number, usd: number) {
+  return `${paymentAmount(mxn, "mxn")} MXN · ${paymentAmount(usd, "usd")}`;
 }
 
 /** "antes de las clases 1 y 6" */

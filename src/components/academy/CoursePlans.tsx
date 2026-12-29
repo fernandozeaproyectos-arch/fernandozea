@@ -7,6 +7,8 @@ import {
   paymentSchedule,
   planTotal,
 } from "@/lib/academy-pricing";
+import { useCurrency } from "@/hooks/use-currency";
+import { CurrencySwitch } from "./CurrencySwitch";
 
 const ICONS: Record<CourseModality["id"], typeof Video> = {
   autodidacta: Laptop,
@@ -19,9 +21,11 @@ const ICONS: Record<CourseModality["id"], typeof Video> = {
  * `detailed` muestra cada pago en pesos y dólares; sin él, solo totales y calendario de pagos.
  */
 export function CoursePlans({ detailed = false }: { detailed?: boolean }) {
+  const [currency] = useCurrency();
+  const other = currency === "mxn" ? "usd" : "mxn";
   return (
     <div>
-      <PriceValidityNote />
+      <PriceHeader />
       <div className="grid items-start gap-4 lg:grid-cols-3 lg:gap-5">
         {COURSE_MODALITIES.map((mode) => {
           const Icon = ICONS[mode.id];
@@ -64,13 +68,17 @@ export function CoursePlans({ detailed = false }: { detailed?: boolean }) {
                   )}
                   <p className="mt-1 font-display leading-tight text-gold">
                     <span className="text-3xl tabular-nums">
-                      {paymentAmount(planTotal(plan, "mxn"), "mxn")}
+                      {paymentAmount(planTotal(plan, currency), currency)}
                     </span>{" "}
-                    <span className="text-sm">MXN · curso completo</span>
+                    <span className="text-sm">
+                      {currency === "mxn" ? "MXN · curso completo" : "· curso completo"}
+                    </span>
                   </p>
                   <p className="mt-1 text-sm text-muted-foreground">
-                    {plan.payments.length} pagos {paymentSchedule(plan)} ·{" "}
-                    {paymentAmount(planTotal(plan, "usd"), "usd")} en total
+                    {plan.payments.length} pagos de{" "}
+                    {paymentAmount(plan.payments[0][currency], currency)} {paymentSchedule(plan)} ·{" "}
+                    {paymentAmount(planTotal(plan, other), other)}
+                    {other === "mxn" ? " MXN" : ""}
                   </p>
                   {detailed && (
                     <details className="group mt-2 text-sm">
@@ -111,4 +119,14 @@ export function CoursePlans({ detailed = false }: { detailed?: boolean }) {
 /** Vigencia de los precios (cursos y Entrenamiento Continuo). */
 export function PriceValidityNote() {
   return <p className="mb-4 text-sm text-muted-foreground">{PRICE_VALIDITY_NOTE}</p>;
+}
+
+/** Vigencia y selector de moneda, sobre cada tabla de precios. */
+export function PriceHeader() {
+  return (
+    <div className="mb-4 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center sm:justify-between">
+      <p className="text-sm text-muted-foreground">{PRICE_VALIDITY_NOTE}</p>
+      <CurrencySwitch className="self-start" />
+    </div>
+  );
 }

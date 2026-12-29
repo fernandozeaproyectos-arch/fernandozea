@@ -65,7 +65,7 @@ export function llmsTxt() {
 
   const continuousText = CONTINUOUS_MODALITIES.map(
     (mode) =>
-      `- ${mode.title} (${mode.minutes} min por clase): semipersonalizado ${paymentAmount(mode.mxn.group, "mxn")} MXN al mes; personalizado ${paymentAmount(mode.mxn.personalized, "mxn")} MXN al mes.`,
+      `- ${mode.title} (${mode.minutes} min por clase): semipersonalizado ${paymentAmount(mode.mxn.group, "mxn")} MXN o ${paymentAmount(mode.usd.group, "usd")} al mes; personalizado ${paymentAmount(mode.mxn.personalized, "mxn")} MXN o ${paymentAmount(mode.usd.personalized, "usd")} al mes.`,
   ).join("\n");
 
   return `# ${academyName}

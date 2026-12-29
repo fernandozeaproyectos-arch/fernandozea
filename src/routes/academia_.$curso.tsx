@@ -16,12 +16,16 @@ import {
 } from "@/lib/academy-courses";
 import {
   AUTODIDACTA_MXN,
+  AUTODIDACTA_USD,
   CONTINUOUS_MODALITIES,
   FORMATS,
   paymentAmount,
   ZOOM_GROUP_COURSE_MXN,
+  ZOOM_GROUP_COURSE_USD,
+  bothCurrencies,
 } from "@/lib/academy-pricing";
-import { CoursePlans, PriceValidityNote } from "@/components/academy/CoursePlans";
+import { CoursePlans, PriceHeader } from "@/components/academy/CoursePlans";
+import { useCurrency } from "@/hooks/use-currency";
 import { getSyllabus, isLiveForAll } from "@/lib/academy-syllabus";
 import { publicSeo, siteUrl, structuredData } from "@/lib/public-seo";
 
@@ -113,7 +117,10 @@ function AcademyCoursePage() {
   // Las páginas de enfoque muestran el plan de estudios del curso al que pertenecen.
   const syllabus = getSyllabus(course.parent?.slug ?? course.slug);
   const continuous = "continuous" in course && course.continuous;
-  const price = continuous ? CONTINUOUS_MODALITIES[0].mxn.group : AUTODIDACTA_MXN;
+  const price = continuous
+    ? bothCurrencies(CONTINUOUS_MODALITIES[0].mxn.group, CONTINUOUS_MODALITIES[0].usd.group)
+    : bothCurrencies(AUTODIDACTA_MXN, AUTODIDACTA_USD);
+  const [currency] = useCurrency();
 
   return (
     <PageShell palette="academy">
@@ -163,13 +170,11 @@ function AcademyCoursePage() {
             </p>
             <p className="mt-5 border-l-2 border-gold pl-4 text-sm text-foreground">
               <strong className="block text-lg font-medium text-gold">
-                {continuous
-                  ? `${paymentAmount(price, "mxn")} MXN al mes`
-                  : `Desde ${paymentAmount(price, "mxn")} MXN por el curso completo`}
+                {continuous ? `${price} al mes` : `Desde ${price} por el curso completo`}
               </strong>
               {continuous
                 ? "Por persona en Zoom semipersonalizado · 4 clases por mensualidad"
-                : `Autodidacta con tres clases en vivo con tu maestro · Mentoría en vivo desde ${paymentAmount(ZOOM_GROUP_COURSE_MXN, "mxn")} MXN · 12 clases`}
+                : `Autodidacta con tres clases en vivo con tu maestro · Mentoría en vivo desde ${bothCurrencies(ZOOM_GROUP_COURSE_MXN, ZOOM_GROUP_COURSE_USD)} · 12 clases`}
             </p>
             {course.parent && (
               <p className="mt-5 max-w-2xl rounded-md border border-gold/40 p-4 text-sm leading-relaxed">
@@ -367,7 +372,7 @@ function AcademyCoursePage() {
           {continuous ? (
             <>
               <div className="mt-8">
-                <PriceValidityNote />
+                <PriceHeader />
               </div>
               <div className="grid gap-4 md:grid-cols-2">
                 {CONTINUOUS_MODALITIES.map((mode) => {
@@ -397,7 +402,8 @@ function AcademyCoursePage() {
                               </span>
                             </dt>
                             <dd className="font-medium text-gold">
-                              {paymentAmount(mode.mxn[format.id], "mxn")} MXN
+                              {paymentAmount(mode[currency][format.id], currency)}
+                              {currency === "mxn" ? " MXN" : ""}
                             </dd>
                           </div>
                         ))}
@@ -416,7 +422,7 @@ function AcademyCoursePage() {
             Tarifas por persona {continuous ? "por mensualidad" : "por el curso completo"}.
             {continuous
               ? " La Academia confirma tu primera clase individual o tu lugar en un grupo activo por WhatsApp."
-              : " Consulta cada pago en pesos y dólares y las condiciones de facturación en la página de la Academia."}
+              : " Si vives fuera de México pagas en dólares, con la comisión internacional ya incluida. Consulta cada pago y las condiciones de facturación en la página de la Academia."}
           </p>
           {!continuous && (
             <p className="mt-2 text-sm text-muted-foreground">
