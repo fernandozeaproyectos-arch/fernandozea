@@ -144,12 +144,43 @@ export const Route = createFileRoute("/academia")({
             })),
           },
           ...academyTestimonials.map(testimonialSchema),
+          {
+            "@type": "VideoObject",
+            "@id": `${ACADEMY_URL}#trailer`,
+            name: TRAILER.title,
+            description:
+              "Recorrido de 52 segundos por la plataforma de la Academia: cursos, clases, Laboratorio de Retórica, Estudio de Voz, Mi Repertorio, dinámicas y testimonios de alumnas.",
+            thumbnailUrl: siteUrl + TRAILER.horizontal.poster,
+            contentUrl: siteUrl + TRAILER.horizontal.video,
+            uploadDate: TRAILER.uploadDate,
+            duration: "PT52S",
+            width: 1280,
+            height: 720,
+            inLanguage: "es",
+            transcript: TRAILER.transcript,
+          },
         ],
       }),
     ],
   }),
   component: Academia,
 });
+
+/** Trailer de la Academia (52 s). El texto sirve como transcripción para buscadores e IA. */
+const TRAILER = {
+  title: `Trailer de la ${academyName}`,
+  uploadDate: "2026-12-29",
+  horizontal: {
+    video: "/academia/trailer/trailer-horizontal.mp4",
+    poster: "/academia/trailer/trailer-horizontal.webp",
+  },
+  vertical: {
+    video: "/academia/trailer/trailer-vertical.mp4",
+    poster: "/academia/trailer/trailer-vertical.webp",
+  },
+  transcript:
+    "Tienes una idea. Tienes 60 segundos. Y todos te están mirando. ¿Qué dices? Hablar bien no es un don. Se entrena. Academia de Oratoria. Todo lo que necesitas para transformar tu comunicación: 6 cursos especializados, 12 clases por curso, evaluación diagnóstica, Laboratorio de Retórica con 56 recursos, dinámicas y juegos, Estudio de Voz con dicción y teleprompter, Mi Repertorio, anexos interactivos, Videoteca de Oratoria, Coach Interactivo y certificado con folio verificable. Pensar. Cuestionar. Comunicar. Testimonios reales: Andrea Limón, alumna de la Academia: “…porque aprender a comunicarte también es aprender a potenciar tu presencia”. Fernando Zea, coach de oratoria desde 2018. Tu voz puede cambiarlo todo. Autodidacta, mentoría en vivo por Zoom y presencial en Guadalajara. fernandozea.com/academia",
+};
 
 const METHOD = [
   {
@@ -338,6 +369,13 @@ function Academia() {
                   Ver modalidades e inversión
                 </a>
               </Button>
+              <a
+                href="#trailer"
+                className="inline-flex min-h-11 items-center gap-2 text-sm text-gold hover:underline"
+              >
+                <Play aria-hidden="true" className="size-4" />
+                Ver el trailer · 52 s
+              </a>
             </div>
             <div className="mt-6 flex flex-col gap-3 rounded-lg border border-gold/40 bg-card/70 px-4 py-3 sm:flex-row sm:items-center sm:justify-between">
               <p className="text-sm text-foreground">
@@ -361,6 +399,51 @@ function Academia() {
               <li key={item}>{item}</li>
             ))}
           </ul>
+        </div>
+      </section>
+
+      {/* 1b. Trailer: recorrido por la plataforma (horizontal en pantallas medianas y grandes,
+          vertical en celular). preload="none": solo se descarga el que la persona reproduce. */}
+      <section
+        id="trailer"
+        aria-labelledby="trailer-titulo"
+        className="scroll-mt-28 border-b border-border py-12 sm:py-14 lg:py-20"
+      >
+        <div className="container-px mx-auto max-w-7xl">
+          <SectionLabel>Recorre la Academia</SectionLabel>
+          <Heading id="trailer-titulo">Una plataforma completa para entrenar tu voz</Heading>
+          <p className="mt-3 max-w-2xl leading-relaxed text-muted-foreground">
+            En 52 segundos: los cursos, las clases, el Laboratorio de Retórica, el Estudio de Voz,
+            Mi Repertorio, las dinámicas y lo que cuentan nuestras alumnas.
+          </p>
+          <div className="mt-8">
+            <video
+              aria-label={TRAILER.title}
+              className="mx-auto hidden aspect-video w-full max-w-5xl rounded-md border border-border bg-black shadow-2xl md:block"
+              controls
+              playsInline
+              preload="none"
+              poster={TRAILER.horizontal.poster}
+              width={1280}
+              height={720}
+            >
+              <source src={TRAILER.horizontal.video} type="video/mp4" />
+              <a href={TRAILER.horizontal.video}>Abrir el trailer</a>
+            </video>
+            <video
+              aria-label={TRAILER.title}
+              className="mx-auto aspect-[9/16] w-full max-w-sm rounded-md border border-border bg-black shadow-2xl md:hidden"
+              controls
+              playsInline
+              preload="none"
+              poster={TRAILER.vertical.poster}
+              width={720}
+              height={1280}
+            >
+              <source src={TRAILER.vertical.video} type="video/mp4" />
+              <a href={TRAILER.vertical.video}>Abrir el trailer</a>
+            </video>
+          </div>
         </div>
       </section>
 
