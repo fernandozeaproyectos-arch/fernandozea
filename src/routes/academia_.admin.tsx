@@ -1,4 +1,6 @@
 import { OratoryLabAdmin } from "@/components/campus/OratoryLabAdmin";
+
+const RhetoricAdmin = lazy(() => import("@/components/retorica/RhetoricAdmin"));
 import {
   deletedSectionIndex,
   sectionTitleIndex,
@@ -22,7 +24,7 @@ import { ManualReader } from "@/components/campus/ManualReader";
 import { ClassAccess, InstructorStudio } from "@/components/campus/InstructorStudio";
 import { StudentRecord } from "@/components/campus/CertificatePanels";
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { useEffect, useRef, useState, type FormEvent } from "react";
+import { lazy, Suspense, useEffect, useRef, useState, type FormEvent } from "react";
 import { Button } from "@/components/ui/button";
 import { Label } from "@/components/ui/label";
 import { Textarea } from "@/components/ui/textarea";
@@ -120,9 +122,9 @@ async function adminRequest<T>(
 }
 
 function Admin() {
-  const [view, setView] = useState<"applicants" | "questions" | "reading" | "evaluation" | "lab">(
-    "applicants",
-  );
+  const [view, setView] = useState<
+    "applicants" | "questions" | "reading" | "evaluation" | "lab" | "rhetoric"
+  >("applicants");
   return (
     <main data-academy-mobile className="mx-auto max-w-6xl space-y-8 px-5 py-10 sm:px-8">
       <header data-campus-motion data-campus-masthead className="space-y-3">
@@ -195,6 +197,14 @@ function Admin() {
         >
           Videoteca de Oratoria
         </Button>
+        <Button
+          variant={view === "rhetoric" ? "default" : "outline"}
+          aria-pressed={view === "rhetoric"}
+          onClick={() => setView("rhetoric")}
+          className="whitespace-normal"
+        >
+          Laboratorio de Retórica
+        </Button>
       </nav>
       {view === "applicants" ? (
         <Applicants />
@@ -204,6 +214,10 @@ function Admin() {
         <ReadingEditor />
       ) : view === "lab" ? (
         <OratoryLabAdmin />
+      ) : view === "rhetoric" ? (
+        <Suspense fallback={<p className="text-sm text-muted-foreground">Cargando…</p>}>
+          <RhetoricAdmin />
+        </Suspense>
       ) : (
         <InstructorStudio />
       )}
