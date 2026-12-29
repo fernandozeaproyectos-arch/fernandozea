@@ -429,8 +429,9 @@ function AcademyCoursePage() {
           </p>
           {!continuous && (
             <p className="mt-2 text-sm text-muted-foreground">
-              Las clases presenciales se imparten solo en Guadalajara, Jalisco, México. Para
-              empresas, instituciones y grupos grandes diseñamos programas con precios especiales.
+              Las clases presenciales se imparten solo en la Zona Providencia de Guadalajara,
+              Jalisco, México. Para empresas, instituciones y grupos grandes diseñamos programas con
+              precios especiales.
             </p>
           )}
           <div
@@ -439,7 +440,7 @@ function AcademyCoursePage() {
           >
             <WhatsAppButton
               motion
-              message={`Hola, me interesa ${course.parent ? `${course.parent.label} (enfoque ${course.label})` : course.title}.\n\nModalidad (${continuous ? "Zoom o presencial en Guadalajara" : "autodidacta, Zoom o presencial en Guadalajara"}): ${continuous ? "" : "\nFormato (personalizado 1 a 1, en pareja o en grupo de 3 a 6): "}`}
+              message={`Hola, me interesa ${course.parent ? `${course.parent.label} (enfoque ${course.label})` : course.title}.\n\nModalidad (${continuous ? "Zoom o presencial en Guadalajara (Zona Providencia)" : "autodidacta, Zoom o presencial en Guadalajara (Zona Providencia)"}): ${continuous ? "" : "\nFormato (personalizado 1 a 1, en pareja o en grupo de 3 a 6): "}`}
             >
               Solicitar inscripción por WhatsApp
             </WhatsAppButton>

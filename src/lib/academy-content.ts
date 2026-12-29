@@ -213,12 +213,12 @@ export const ACADEMY_FAQ = [
   {
     question: "¿Cuánto dura cada clase?",
     answer:
-      "Las clases por Zoom duran 60 minutos y las presenciales, que se imparten en Guadalajara, Jalisco, México, duran 75 minutos.",
+      "Las clases por Zoom duran 60 minutos y las presenciales, que se imparten en la Zona Providencia de Guadalajara, Jalisco, México, duran 75 minutos.",
   },
   {
     question: "¿Dónde se imparten las clases presenciales?",
     answer:
-      "La modalidad presencial se imparte únicamente en Guadalajara, Jalisco, México. Desde cualquier otra ciudad o país puedes tomar el curso por Zoom, en modalidad autodidacta o en mentoría personalizada.",
+      "La modalidad presencial se imparte únicamente en la Zona Providencia de Guadalajara, Jalisco, México. Desde cualquier otra ciudad o país puedes tomar el curso por Zoom, en modalidad autodidacta o en mentoría personalizada.",
   },
   {
     question: "¿Cómo se paga el curso?",

@@ -5,7 +5,7 @@
  * Reglas de pago:
  *  - Zoom (autodidacta y mentoría): 2 pagos, antes de la clase 1 y antes de la clase 6.
  *  - Presencial: 3 pagos, antes de las clases 1, 4 y 8.
- *  - Presencial solo en Guadalajara, Jalisco, México.
+ *  - Presencial solo en la Zona Providencia de Guadalajara, Jalisco, México.
  *  - Cursos personalizados: no hay grupos abiertos. Quien forma su propio grupo cerrado obtiene
  *    descuento por persona sobre el personalizado: 2 personas 30 %, de 3 a 6 personas 50 %.
  *  - Autodidacta: $6,490 MXN, con tres sesiones individuales en vivo (clases 1, 6 y 12).
@@ -87,9 +87,9 @@ export const COURSE_MODALITIES: CourseModality[] = [
   },
   {
     id: "presencial",
-    title: "Mentoría personalizada — Presencial (Guadalajara)",
+    title: "Mentoría personalizada — Presencial (Guadalajara, Zona Providencia)",
     summary:
-      "Las 12 clases en vivo y en persona en Guadalajara, Jalisco, México, personalizadas: práctica guiada y retroalimentación.",
+      "Las 12 clases en vivo y en persona en la Zona Providencia de Guadalajara, Jalisco, México, personalizadas: práctica guiada y retroalimentación.",
     minutes: 75,
     liveClasses: "12 clases en vivo",
     plans: [
@@ -155,7 +155,7 @@ export const CONTINUOUS_MODALITIES = [
     usd: { personalized: 376 },
   },
   {
-    title: "Presencial · Guadalajara",
+    title: "Presencial · Guadalajara, Zona Providencia",
     type: "inPerson",
     minutes: 75,
     mxn: { personalized: 8790 },

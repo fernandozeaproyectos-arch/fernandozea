@@ -200,7 +200,7 @@ const TRAILER = {
     poster: "/academia/trailer/trailer-vertical.webp",
   },
   transcript:
-    "Tienes una idea. Tienes 60 segundos. Y todos te están mirando. ¿Qué dices? Hablar bien no es un don. Se entrena. Academia de Oratoria. Todo lo que necesitas para transformar tu comunicación: 6 cursos especializados, 12 clases por curso, evaluación diagnóstica, Laboratorio de Retórica con 56 recursos, dinámicas y juegos, Estudio de Voz con dicción y teleprompter, Mi Repertorio, anexos interactivos, Videoteca de Oratoria, Coach Interactivo y certificado con folio verificable. Pensar. Cuestionar. Comunicar. Testimonios reales: Andrea Limón, alumna de la Academia: “…porque aprender a comunicarte también es aprender a potenciar tu presencia”. Fernando Zea, coach de oratoria desde 2018. Tu voz puede cambiarlo todo. Autodidacta, mentoría en vivo por Zoom y presencial en Guadalajara. fernandozea.com/academia",
+    "Tienes una idea. Tienes 60 segundos. Y todos te están mirando. ¿Qué dices? Hablar bien no es un don. Se entrena. Academia de Oratoria. Todo lo que necesitas para transformar tu comunicación: 6 cursos especializados, 12 clases por curso, evaluación diagnóstica, Laboratorio de Retórica con 56 recursos, dinámicas y juegos, Estudio de Voz con dicción y teleprompter, Mi Repertorio, anexos interactivos, Videoteca de Oratoria, Coach Interactivo y certificado con folio verificable. Pensar. Cuestionar. Comunicar. Testimonios reales: Andrea Limón, alumna de la Academia: “…porque aprender a comunicarte también es aprender a potenciar tu presencia”. Fernando Zea, coach de oratoria desde 2018. Tu voz puede cambiarlo todo. Autodidacta, mentoría en vivo por Zoom y presencial en Guadalajara (Zona Providencia). fernandozea.com/academia",
 };
 
 const METHOD = [
@@ -229,7 +229,7 @@ const COMPARISON: { label: string; self: string; live: string }[] = [
   {
     label: "Duración en vivo",
     self: "60 min por Zoom",
-    live: "60 min Zoom · 75 min presencial en Guadalajara",
+    live: "60 min Zoom · 75 min presencial en Guadalajara (Zona Providencia)",
   },
   {
     label: "Retroalimentación",
@@ -299,7 +299,7 @@ const PLAN_SUMMARIES: {
       usd: ZOOM_PERSONAL_PLAN.payments[0].usd,
     },
     includes: [
-      "Las 12 clases en vivo con tu maestro, 60 min por Zoom (75 min presencial en Guadalajara - Zona Providencia)",
+      "Las 12 clases en vivo con tu maestro, 60 min por Zoom (75 min presencial en Guadalajara, Zona Providencia)",
       "Retroalimentación personal en cada clase",
       "Todo el campus interactivo",
       "Coach Interactivo: 20 análisis al mes",
@@ -308,7 +308,7 @@ const PLAN_SUMMARIES: {
       "6 meses de acceso: 3 para tus clases y 3 para repasar",
     ],
     note: (currency) =>
-      `¿Vienen juntos? En pareja, ${dual(planTotal(ZOOM_PAIR_PLAN, "mxn"), planTotal(ZOOM_PAIR_PLAN, "usd"), currency)} por persona. En grupo de 3 a 6, ${dual(planTotal(ZOOM_GROUP_FROM_PLAN, "mxn"), planTotal(ZOOM_GROUP_FROM_PLAN, "usd"), currency)} por persona. El presencial en Guadalajara tiene su propio precio.`,
+      `¿Vienen juntos? En pareja, ${dual(planTotal(ZOOM_PAIR_PLAN, "mxn"), planTotal(ZOOM_PAIR_PLAN, "usd"), currency)} por persona. En grupo de 3 a 6, ${dual(planTotal(ZOOM_GROUP_FROM_PLAN, "mxn"), planTotal(ZOOM_GROUP_FROM_PLAN, "usd"), currency)} por persona. El presencial en Guadalajara (Zona Providencia) tiene su propio precio.`,
   },
 ];
 
@@ -649,7 +649,7 @@ function Academia() {
                       </Link>
                     </Button>
                     <WhatsAppButton
-                      message={`Hola, me interesa ${course.label}.\n\nModalidad (autodidacta, Zoom o presencial en Guadalajara): \nFormato (personalizado 1 a 1, en pareja o en grupo de 3 a 6): `}
+                      message={`Hola, me interesa ${course.label}.\n\nModalidad (autodidacta, Zoom o presencial en Guadalajara, Zona Providencia): \nFormato (personalizado 1 a 1, en pareja o en grupo de 3 a 6): `}
                     >
                       Solicitar inscripción
                     </WhatsAppButton>
@@ -971,7 +971,7 @@ function Academia() {
               {
                 icon: CreditCard,
                 title: "Pagos por etapas",
-                text: "Por Zoom, 2 pagos: antes de las clases 1 y 6. Presencial (solo en Guadalajara), 3 parcialidades sin recargos. Cada bloque de clases se abre al cubrir su pago.",
+                text: "Por Zoom, 2 pagos: antes de las clases 1 y 6. Presencial (solo en Guadalajara, Zona Providencia), 3 parcialidades sin recargos. Cada bloque de clases se abre al cubrir su pago.",
               },
               {
                 icon: UserRound,
@@ -1003,7 +1003,7 @@ function Academia() {
             <WhatsAppButton
               motion
               message={
-                "Hola, me interesa un curso de la Academia de Oratoria.\n\nCurso (Habla con Impacto, Conversaciones que Conectan, El Arte de Convencer, Comunica como Líder, Comunicación que Vende o La Voz de una Reina): \nModalidad (autodidacta, Zoom o presencial en Guadalajara): \nFormato (personalizado 1 a 1, en pareja o en grupo de 3 a 6): "
+                "Hola, me interesa un curso de la Academia de Oratoria.\n\nCurso (Habla con Impacto, Conversaciones que Conectan, El Arte de Convencer, Comunica como Líder, Comunicación que Vende o La Voz de una Reina): \nModalidad (autodidacta, Zoom o presencial en Guadalajara, Zona Providencia): \nFormato (personalizado 1 a 1, en pareja o en grupo de 3 a 6): "
               }
             >
               Solicitar inscripción por WhatsApp
@@ -1152,7 +1152,7 @@ function Academia() {
               <WhatsAppButton
                 motion
                 message={
-                  "Hola, quiero inscribirme al Club de Oratoria (Entrenamiento Continuo). ¿Podemos confirmar mi primera clase?\n\nModalidad (Zoom o presencial en Guadalajara): \n¿Has tomado antes un curso de oratoria? (cuál): "
+                  "Hola, quiero inscribirme al Club de Oratoria (Entrenamiento Continuo). ¿Podemos confirmar mi primera clase?\n\nModalidad (Zoom o presencial en Guadalajara, Zona Providencia): \n¿Has tomado antes un curso de oratoria? (cuál): "
                 }
               >
                 Inscribirme al Club
