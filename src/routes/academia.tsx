@@ -179,7 +179,7 @@ const COMPARISON: { label: string; self: string; live: string }[] = [
   { label: "Campus, fichas, anexos y Videoteca", self: "Incluido", live: "Incluido" },
   {
     label: "Coach Interactivo",
-    self: "8 análisis al mes",
+    self: "12 análisis al mes",
     live: "20 análisis al mes",
   },
   { label: "Pagos", self: "2 pagos (clases 1 y 6)", live: "Zoom: 2 pagos · Presencial: 3" },

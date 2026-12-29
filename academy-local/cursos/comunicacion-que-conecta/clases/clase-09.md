@@ -80,7 +80,7 @@ Total aproximado: 40 minutos.
 1. **Elige tu conversación real (3 min).** Una que hayas pospuesto, con alguien de tu trabajo, familia o pareja. Debe ser real y de intensidad moderada: no empieces por la más dolorosa.
 2. **Mapa de las tres conversaciones (10 min).** Escribe en dos columnas, tu visión y la que imaginas de la otra persona: qué pasó, qué siente cada quien, qué identidad está en juego para cada uno. Marca qué información te falta.
 3. **Guion de apertura (5 min).** Redacta tu primera frase describiendo la diferencia de visiones e invitando a conversar. Léela en voz alta hasta que suene natural.
-4. **Ensayo grabado (10 min).** Pide a alguien de confianza que interprete a la otra persona, o **Este ejercicio es tu entrega: grábalo y entrégalo en la siguiente diapositiva.** graba las dos voces tú mismo. Practica los cuatro tiempos en cinco minutos como máximo. Sube la grabación al **Coach Interactivo** y revisa: ¿preguntaste más de lo que afirmaste?, ¿cerraste con un acuerdo concreto?
+4. **Ensayo grabado (10 min).** Pide a alguien de confianza que interprete a la otra persona, o graba las dos voces tú mismo. Practica los cuatro tiempos en cinco minutos como máximo. Sube la grabación al **Coach Interactivo** y revisa: ¿preguntaste más de lo que afirmaste?, ¿cerraste con un acuerdo concreto? **Este ejercicio es tu entrega: grábalo y entrégalo en la siguiente diapositiva.**
 5. **Retroalimentación situación, conducta e impacto (7 min).** Escribe dos: una de reconocimiento (algo que alguien hizo bien) y una de mejora. La de reconocimiento también lleva conducta e impacto; “buen trabajo” no enseña nada.
 6. **Pide retroalimentación (5 min).** Envía hoy a una persona una pregunta concreta: “¿Qué es una cosa que hago en las juntas que te gustaría que hiciera distinto?”. Cuando responda, solo agradece y pregunta un ejemplo.
 
@@ -160,4 +160,4 @@ conducta e impacto para ti mismo sobre tu ensayo.
 
 **Cómo entregarla:** la diapositiva que sigue al paso 4 del entrenamiento abre la grabadora con esta consigna. Si no la entregaste ahí, presiona **Siguiente** para hacerlo ahora. Ahí verás esta consigna; graba con la cámara del campus o sube tu video y presiona **Entregar grabación**. Puedes ensayar las veces que quieras, pero solo entregas una toma.
 
-**Cómo se revisa:** el Coach Interactivo puede darte un reporte al instante. Tu instructora o instructor revisa tu entrega con la rúbrica del curso y te envía un informe de evaluación, que también sirve de base para la sesión en vivo. Entregar la práctica de cada clase es requisito para tu diploma.
+**Cómo se revisa:** el Coach Interactivo analiza tu entrega al instante (ritmo, pausas, muletillas, mensaje y estructura). En autodidacta, tu instructor evalúa tu avance en vivo en las clases 1, 6 y 12; en la mentoría en vivo, además revisa cada entrega con la rúbrica del curso y te envía un informe. Entregar la práctica de cada clase es requisito para tu diploma.

@@ -74,7 +74,7 @@ Total aproximado: 40 minutos, más la consulta a tres personas durante la semana
 3. **Comparación (5 min).** Coloca lado a lado tus palabras y las recibidas. ¿Qué coincide?, ¿qué te sorprende?, ¿qué conducta tuya explica la diferencia?
 4. **FODA personal (10 min).** Completa los cuatro cuadrantes con al menos tres elementos cada uno. Después escribe dos cruces: una fortaleza que aproveche una oportunidad y una acción que proteja una debilidad frente a una amenaza.
 5. **Auditoría digital (10 min).** Busca tu nombre en un buscador y revisa tus perfiles. Califica de 1 a 5: fotografía actual y profesional, descripción clara, publicaciones coherentes con tus tres palabras. Define tres cambios concretos.
-6. **Tus presentaciones (10 min).** Escribe tu versión de 30 segundos y la de 2 minutos. Grábalas con **Este ejercicio es tu entrega: grábalo y entrégalo en la siguiente diapositiva.** cronómetro y súbelas al **Coach Interactivo**: revisa duración, muletillas y si tu tono transmite calidez además de competencia.
+6. **Tus presentaciones (10 min).** Escribe tu versión de 30 segundos y la de 2 minutos. Grábalas con cronómetro y súbelas al **Coach Interactivo**: revisa duración, muletillas y si tu tono transmite calidez además de competencia. **Este ejercicio es tu entrega: grábalo y entrégalo en la siguiente diapositiva.**
 
 ## Mi práctica
 
@@ -150,4 +150,4 @@ natural.
 
 **Cómo entregarla:** la diapositiva que sigue al paso 6 del entrenamiento abre la grabadora con esta consigna. Si no la entregaste ahí, presiona **Siguiente** para hacerlo ahora. Ahí verás esta consigna; graba con la cámara del campus o sube tu video y presiona **Entregar grabación**. Puedes ensayar las veces que quieras, pero solo entregas una toma.
 
-**Cómo se revisa:** el Coach Interactivo puede darte un reporte al instante. Tu instructora o instructor revisa tu entrega con la rúbrica del curso y te envía un informe de evaluación, que también sirve de base para la sesión en vivo. Entregar la práctica de cada clase es requisito para tu diploma.
+**Cómo se revisa:** el Coach Interactivo analiza tu entrega al instante (ritmo, pausas, muletillas, mensaje y estructura). En autodidacta, tu instructor evalúa tu avance en vivo en las clases 1, 6 y 12; en la mentoría en vivo, además revisa cada entrega con la rúbrica del curso y te envía un informe. Entregar la práctica de cada clase es requisito para tu diploma.

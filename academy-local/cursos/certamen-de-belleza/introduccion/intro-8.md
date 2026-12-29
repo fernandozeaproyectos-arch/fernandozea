@@ -21,11 +21,11 @@ La práctica de la clase 1 empieza con tu autopresentación: quién eres, a qué
 
 **Cómo se revisan tus prácticas**
 
-Cada clase termina con **Tu entrega**: una grabación breve con una consigna, una duración y lo que se observa especialmente. La entregas en **Ir a la práctica oral**. El Coach Interactivo puede darte un reporte al instante, y tu instructora o instructor revisa cada entrega con la rúbrica y te envía un informe de evaluación. Ese informe también sirve de base para la sesión en vivo, para trabajar justo lo que necesitas.
+Cada clase termina con **Tu entrega**: una grabación breve con una consigna, una duración y lo que se observa especialmente. La entregas en **Ir a la práctica oral**. El Coach Interactivo analiza cada entrega al instante. En autodidacta, tu instructor evalúa tu avance en vivo en las clases 1, 6 y 12; en la mentoría en vivo, además revisa cada entrega con la rúbrica y te envía un informe para trabajar justo lo que necesitas.
 
 **La rúbrica**
 
-Tu instructora o instructor califica del 1 al 5 los mismos cinco criterios en cada práctica y en tu simulación final:
+Tu instructora o instructor y tú usan los mismos cinco criterios, del 1 al 5, en cada práctica y en tu simulación final:
 
 - Claridad de idea: tu mensaje central se entiende en una frase.
 - Estructura: apertura, desarrollo y cierre reconocibles.

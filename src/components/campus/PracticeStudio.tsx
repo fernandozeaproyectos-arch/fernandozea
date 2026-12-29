@@ -534,7 +534,7 @@ export function PracticeStudio({
         attempt.submitted_at
           ? "Ya habías entregado esta actividad. Conserva el nuevo video como toma de práctica."
           : question?.id === assignmentId
-            ? "Entrega recibida. Tu instructora o instructor la revisará y te enviará tu informe de evaluación."
+            ? "Entrega recibida. Quedó registrada para tu diploma; analízala con el Coach Interactivo y llévala a tu próxima clase en vivo."
             : "Grabación entregada. Tu instructor podrá revisarla desde su panel.",
       );
     } catch (error) {
@@ -829,9 +829,10 @@ export function PracticeStudio({
             </Button>
           )}
           <p className="max-w-2xl text-sm text-slate-300">
-            Graba tu respuesta y entrégala. El Coach Interactivo puede darte un reporte al instante;
-            tu instructora o instructor la revisa con la rúbrica del curso y te envía tu informe de
-            evaluación. Esta entrega cuenta para tu diploma.
+            Graba tu respuesta y entrégala. El Coach Interactivo la analiza al instante. En
+            autodidacta, tu instructor evalúa tu avance en vivo en las clases 1, 6 y 12; en la
+            mentoría en vivo, además revisa cada entrega y te envía un informe. Esta entrega cuenta
+            para tu diploma.
           </p>
           <button
             type="button"

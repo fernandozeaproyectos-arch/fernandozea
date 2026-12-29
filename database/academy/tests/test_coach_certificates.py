@@ -69,6 +69,7 @@ GRANT EXECUTE ON FUNCTION auth.uid() TO anon, authenticated, service_role;
             cls.sql(f"INSERT INTO public.academy_enrollments(id,student_id,program_id,status) "
                     f"VALUES ('{uid(n)}','{uid(student)}','{uid(program)}','{status}');")
         cls.sql((MIGRATIONS / "0008_academy_coach_certificates.sql").read_text())
+        cls.sql((MIGRATIONS / "0009_academy_coach_self_paced_limit.sql").read_text())
         cls.sql(f"UPDATE public.academy_enrollments SET modality='mentoria' WHERE student_id='{uid(MENTORED)}';")
 
     @classmethod
@@ -115,8 +116,8 @@ GRANT EXECUTE ON FUNCTION auth.uid() TO anon, authenticated, service_role;
             [f"SELECT public.academy_coach_reserve('{uid(PROGRAM)}', 1::smallint, 'Pregunta');"] * count), user)
 
     def test_monthly_limit_by_modality(self):
-        self.assertTrue(self.reserve_many(SELF_PACED, 8)[0])
-        ok, error = self.reserve_many(SELF_PACED, 9)
+        self.assertTrue(self.reserve_many(SELF_PACED, 12)[0])
+        ok, error = self.reserve_many(SELF_PACED, 13)
         self.assertFalse(ok)
         self.assertIn("54000", error)
         self.assertTrue(self.reserve_many(MENTORED, 20)[0])

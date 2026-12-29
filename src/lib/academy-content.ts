@@ -106,7 +106,7 @@ export const INCLUDED: { title: string; detail: string; soon?: boolean }[] = [
   {
     title: "Coach Interactivo del Método Fernando Zea",
     detail:
-      "Herramienta de práctica que analiza tu ritmo, tus pausas, tus muletillas, tu mensaje y tu estructura para que llegues a clase con más preparación. Autodidacta: 8 análisis al mes; mentoría: 20.",
+      "Herramienta de práctica que analiza tu ritmo, tus pausas, tus muletillas, tu mensaje y tu estructura para que llegues a clase con más preparación. Autodidacta: 12 análisis al mes; mentoría: 20.",
   },
   {
     title: "Diploma con folio y código QR",

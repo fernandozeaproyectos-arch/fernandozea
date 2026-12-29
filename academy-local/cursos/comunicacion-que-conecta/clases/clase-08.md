@@ -81,7 +81,7 @@ Total aproximado: 35 minutos.
 2. **Respiración de regulación (5 min).** Practica el suspiro cíclico: inhala por la nariz, añade una segunda inhalación corta para llenar los pulmones y exhala lento por la boca, más largo que la inhalación. Repite durante cinco minutos con cronómetro. Si te mareas, detente y respira normal.
 3. **Bitácora emocional de una conversación tensa (10 min).** Recuerda una conversación reciente que se complicó. Completa: ¿qué ocurrió (hecho)?, ¿qué sentí en el cuerpo?, ¿qué emoción era?, ¿qué me dije en ese momento?, ¿qué respondí?, ¿en cuál de los cuatro momentos pude intervenir?
 4. **Reescribir una creencia (10 min).** Elige una creencia que te frene al hablar (“si pongo un límite me van a dejar de querer”). Busca evidencia a favor y en contra. Escribe una creencia alternativa realista, no un eslogan positivo: “Algunas personas pueden molestarse al principio; las relaciones sanas aguantan un límite dicho con respeto”.
-5. **Grabación (5 min).** Grábate respondiendo a una provocación que alguien te lee en voz alta (o **Este ejercicio es tu entrega: grábalo y entrégalo en la siguiente diapositiva.** que tú grabas antes): primero pausa y exhalación, después la frase puente y tu respuesta. Sube el video al **Coach Interactivo** y observa si tu ritmo y tu tono reflejan calma o prisa.
+5. **Grabación (5 min).** Grábate respondiendo a una provocación que alguien te lee en voz alta (o que tú grabas antes): primero pausa y exhalación, después la frase puente y tu respuesta. Sube el video al **Coach Interactivo** y observa si tu ritmo y tu tono reflejan calma o prisa. **Este ejercicio es tu entrega: grábalo y entrégalo en la siguiente diapositiva.**
 
 ## Mi práctica
 
@@ -161,4 +161,4 @@ tu bitácora lo que aprendiste.
 
 **Cómo entregarla:** la diapositiva que sigue al paso 5 del entrenamiento abre la grabadora con esta consigna. Si no la entregaste ahí, presiona **Siguiente** para hacerlo ahora. Ahí verás esta consigna; graba con la cámara del campus o sube tu video y presiona **Entregar grabación**. Puedes ensayar las veces que quieras, pero solo entregas una toma.
 
-**Cómo se revisa:** el Coach Interactivo puede darte un reporte al instante. Tu instructora o instructor revisa tu entrega con la rúbrica del curso y te envía un informe de evaluación, que también sirve de base para la sesión en vivo. Entregar la práctica de cada clase es requisito para tu diploma.
+**Cómo se revisa:** el Coach Interactivo analiza tu entrega al instante (ritmo, pausas, muletillas, mensaje y estructura). En autodidacta, tu instructor evalúa tu avance en vivo en las clases 1, 6 y 12; en la mentoría en vivo, además revisa cada entrega con la rúbrica del curso y te envía un informe. Entregar la práctica de cada clase es requisito para tu diploma.

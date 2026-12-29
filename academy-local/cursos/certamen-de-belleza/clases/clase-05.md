@@ -57,7 +57,7 @@ Prepara desde hoy tu **banco de ejemplos**: cinco experiencias breves de tu vida
 
 - **Murdock (1962)** mostró el efecto de posición serial: recordamos mejor lo que se dice al principio y al final. Por eso tu primera frase y tu cierre son los lugares más valiosos de una respuesta.
 - **Minto (1987)** popularizó en consultoría el principio de la pirámide: presentar primero la conclusión y después los argumentos que la sostienen, porque así la audiencia sabe qué hacer con cada dato.
-- **Small, Loewenstein y Slovic (2007)** encontraron que las personas donaron más al conocer la historia de una niña concreta que al leer estadísticas sobre millones de personas. Una historia conecta; un dato sostiene. Lo ideal es unirlos.
+- **Small, Loewenstein y Slovic (2007)** encontraron que las personas donaron más al conocer la historia de una niña concreta que al leer estadísticas sobre millones de personas. Y algo que sorprende: cuando a la historia le agregaron las estadísticas, las donaciones bajaron. Una historia conecta; el dato frío puede enfriarla. Si usas un dato, que sea uno solo, breve y al servicio de la historia, no una lista de cifras.
 
 **Mito:** “Una respuesta larga demuestra que sabes más”. Una respuesta clara, que llega rápido al punto y lo sostiene con un ejemplo, demuestra más criterio que una que da vueltas.
 
@@ -122,11 +122,11 @@ b) Evitas el dato o lo mencionas de forma general, citando la fuente que sí rec
 c) Inventas una fuente para que suene convincente.
 R: b · Un dato inventado puede costarte la credibilidad; es mejor ser precisa o general y honesta.
 
-P: ¿Por qué conviene combinar una historia con un dato?
-a) Porque así la respuesta dura más.
-b) Porque el jurado prefiere siempre las historias.
-c) Porque la historia conecta y el dato sostiene; juntos convencen más.
-R: c · La evidencia muestra que lo concreto conecta y que el dato verificado da solidez.
+P: En tu respuesta sobre tu causa, cuentas la historia de una niña y luego quieres agregar cinco estadísticas. Según la evidencia, ¿qué te conviene?
+a) Agregar las cinco: entre más datos, más credibilidad.
+b) Dejar que la historia lleve el peso y, si acaso, sumar un solo dato breve a su servicio.
+c) Quitar la historia y quedarte con las cifras, que son más objetivas.
+R: b · En el estudio de Small, Loewenstein y Slovic, sumar estadísticas a la historia redujo las donaciones: el dato frío enfría la emoción.
 
 ## Mi fortaleza de hoy y mi siguiente mejora
 
@@ -171,4 +171,4 @@ Sesión para la **mentoría en vivo** (Zoom 60 min o presencial 75 min). Si estu
 
 **Cómo entregarla:** la diapositiva que sigue al paso 5 del entrenamiento abre la grabadora con esta consigna. Si no la entregaste ahí, presiona **Siguiente** para hacerlo ahora. Ahí verás esta consigna; graba con la cámara del campus o sube tu video y presiona **Entregar grabación**. Puedes ensayar las veces que quieras, pero solo entregas una toma.
 
-**Cómo se revisa:** el Coach Interactivo puede darte un reporte al instante. Tu instructora o instructor revisa tu entrega con la rúbrica del curso y te envía un informe de evaluación, que también sirve de base para la sesión en vivo. Entregar la práctica de cada clase es requisito para tu diploma.
+**Cómo se revisa:** el Coach Interactivo analiza tu entrega al instante (ritmo, pausas, muletillas, mensaje y estructura). En autodidacta, tu instructor evalúa tu avance en vivo en las clases 1, 6 y 12; en la mentoría en vivo, además revisa cada entrega con la rúbrica del curso y te envía un informe. Entregar la práctica de cada clase es requisito para tu diploma.
