@@ -1,4 +1,4 @@
-import { useRef, useState } from "react";
+import { lazy, Suspense, useRef, useState } from "react";
 import { Link } from "@tanstack/react-router";
 import { Button } from "@/components/ui/button";
 import { useAcademyAnswers } from "@/hooks/use-academy-answers";
@@ -9,9 +9,11 @@ import {
   practiceLevels,
   type ContinuousCourse,
 } from "@/lib/continuous-program";
-import { Film, ArrowLeft } from "lucide-react";
+import { Film, ArrowLeft, Sparkles } from "lucide-react";
 import { GuidedActivity } from "./GuidedActivity";
 import { OratoryLab } from "./OratoryLab";
+
+const RhetoricLab = lazy(() => import("@/components/retorica/RhetoricLab"));
 
 const legacyKeys = new Map<string, string>();
 const noIndexedReferences = new Set<string>();
@@ -39,6 +41,7 @@ export function ContinuousReader({
   const [index, setIndex] = useState(false);
   // The Oratory Lab is shared by every course: same catalog, opened from any reader.
   const [showLab, setShowLab] = useState(false);
+  const [showRhetoric, setShowRhetoric] = useState(false);
   const [labPending, setLabPending] = useState(false);
   const heading = useRef<HTMLHeadingElement>(null);
   const allSessions = course.cycles.flatMap(({ sessions }) => sessions);
@@ -115,11 +118,27 @@ export function ContinuousReader({
                 if (labPending && !window.confirm("¿Salir de la Videoteca con cambios pendientes?"))
                   return;
                 setShowLab(!showLab);
+                setShowRhetoric(false);
                 setIndex(false);
               }}
             >
               {showLab ? <ArrowLeft aria-hidden="true" /> : <Film aria-hidden="true" />}
               {showLab ? "Volver al entrenamiento" : "Videoteca de Oratoria"}
+            </Button>
+            <Button
+              variant={showRhetoric ? "outline" : "default"}
+              disabled={locked}
+              aria-pressed={showRhetoric}
+              onClick={() => {
+                if (labPending && !window.confirm("¿Salir de la Videoteca con cambios pendientes?"))
+                  return;
+                setShowRhetoric(!showRhetoric);
+                setShowLab(false);
+                setIndex(false);
+              }}
+            >
+              {showRhetoric ? <ArrowLeft aria-hidden="true" /> : <Sparkles aria-hidden="true" />}
+              {showRhetoric ? "Volver al entrenamiento" : "Laboratorio de Retórica"}
             </Button>
             <Button
               variant="outline"
@@ -139,7 +158,7 @@ export function ContinuousReader({
               disabled={locked}
               aria-controls="continuo-temario"
               aria-expanded={index}
-              hidden={showLab}
+              hidden={showLab || showRhetoric}
               className="lg:hidden"
               onClick={() => setIndex(!index)}
             >
@@ -149,7 +168,21 @@ export function ContinuousReader({
         </div>
       </header>
       {showLab && <OratoryLab onPending={setLabPending} />}
-      <div hidden={showLab} className="mx-auto grid max-w-7xl lg:grid-cols-[16rem_minmax(0,1fr)]">
+      {showRhetoric && (
+        <Suspense
+          fallback={
+            <p className="px-6 py-16 text-center text-slate-300">
+              Abriendo el Laboratorio de Retórica…
+            </p>
+          }
+        >
+          <RhetoricLab />
+        </Suspense>
+      )}
+      <div
+        hidden={showLab || showRhetoric}
+        className="mx-auto grid max-w-7xl lg:grid-cols-[16rem_minmax(0,1fr)]"
+      >
         <nav
           id="continuo-temario"
           aria-label="Temario de entrenamiento continuo"

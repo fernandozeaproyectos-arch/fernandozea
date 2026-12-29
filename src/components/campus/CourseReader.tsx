@@ -1,6 +1,8 @@
 import { GuidedActivity } from "./GuidedActivity";
 import type { GuidedReference } from "./types";
 import { OratoryLab } from "./OratoryLab";
+
+const RhetoricLab = lazy(() => import("@/components/retorica/RhetoricLab"));
 import { usePageMotion } from "@/hooks/use-page-motion";
 import { ReadingText } from "./ReadingText";
 import { ParticipantProfile } from "./ParticipantProfile";
@@ -17,11 +19,12 @@ import { PracticeStudio } from "./PracticeStudio";
 import { AnnexWorkspace } from "./AnnexTools";
 import { annexToolKind } from "./annex-tools";
 import { narrationSpeeds, SlideBody, slideSegments, useNarrator } from "./SlideBody";
-import { useEffect, useMemo, useRef, useState, type CSSProperties } from "react";
+import { lazy, Suspense, useEffect, useMemo, useRef, useState, type CSSProperties } from "react";
 import {
   ArrowLeft,
   ArrowRight,
   BookOpen,
+  Sparkles,
   Check,
   CheckCircle2,
   Circle,
@@ -272,6 +275,7 @@ export function CourseReader({
     });
   }
   const [showLab, setShowLab] = useState(false);
+  const [showRhetoric, setShowRhetoric] = useState(false);
   const [labPending, setLabPending] = useState(false);
   const [showProfile, setShowProfile] = useState(false);
   const [savedProfileName, setSavedProfileName] = useState<string>();
@@ -667,7 +671,6 @@ export function CourseReader({
           : "Vas muy bien. Sigue con la siguiente sección.",
       );
     lastDone.current = milestone;
-    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [percent]);
   const saveStatus = (
     <p
@@ -1007,12 +1010,30 @@ export function CourseReader({
               if (labPending && !window.confirm("¿Salir de la Videoteca con cambios pendientes?"))
                 return;
               setShowLab(!showLab);
+              setShowRhetoric(false);
               setShowIndex(false);
               setShowProfile(false);
             }}
           >
             {showLab ? <ArrowLeft aria-hidden="true" /> : <Film aria-hidden="true" />}
             {showLab ? "Volver al curso" : "Videoteca de Oratoria"}
+          </Button>
+          <Button
+            variant={showRhetoric ? "outline" : "default"}
+            className="col-span-3 w-full sm:w-auto"
+            disabled={practiceInProgress}
+            aria-pressed={showRhetoric}
+            onClick={() => {
+              if (labPending && !window.confirm("¿Salir de la Videoteca con cambios pendientes?"))
+                return;
+              setShowRhetoric(!showRhetoric);
+              setShowLab(false);
+              setShowIndex(false);
+              setShowProfile(false);
+            }}
+          >
+            {showRhetoric ? <ArrowLeft aria-hidden="true" /> : <Sparkles aria-hidden="true" />}
+            {showRhetoric ? "Volver al curso" : "Laboratorio de Retórica"}
           </Button>
           {onLogout && (
             <Button
@@ -1055,15 +1076,26 @@ export function CourseReader({
         </div>
       )}
       {showLab && <OratoryLab onPending={setLabPending} preview={preview} />}
-      {studentManual && !showLab && (
+      {showRhetoric && (
+        <Suspense
+          fallback={
+            <p className="px-6 py-16 text-center text-slate-300">
+              Abriendo el Laboratorio de Retórica…
+            </p>
+          }
+        >
+          <RhetoricLab preview={preview} />
+        </Suspense>
+      )}
+      {studentManual && !showLab && !showRhetoric && (
         <div className="mx-auto max-w-6xl px-4 py-5 sm:px-8">
           <ManualReader kind="participant" />
         </div>
       )}
       <div
-        hidden={showLab}
+        hidden={showLab || showRhetoric}
         className={
-          showLab
+          showLab || showRhetoric
             ? "hidden"
             : showIndex
               ? "mx-auto grid max-w-[120rem] lg:grid-cols-[17rem_minmax(0,1fr)] 2xl:grid-cols-[19rem_minmax(0,1fr)]"
