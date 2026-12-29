@@ -1076,23 +1076,7 @@
      "text": "**Cómo se trabaja:** en el inicio, el instructor presenta el método Pensar. Cuestionar. Comunicar., la rúbrica de conversación del curso y cómo usar el campus y el Coach Interactivo. Después, cada persona presenta en un minuto parte de su diagnóstico: la relación que quiere mejorar y su meta principal. El instructor y el grupo devuelven una observación concreta y una pregunta que ayude a afinar la meta. En la versión presencial se suma un breve ejercicio en parejas. Al cierre te llevas tu meta ajustada y la tarea de la clase 2."
     }
    ],
-   "quiz": [
-    {
-     "question": "Una persona se califica con 9 en escucha, pero no recuerda ninguna conversación en la que alguien le haya dicho que se sintió comprendido. ¿Qué le conviene hacer?",
-     "answer": "Buscar evidencia concreta, contrastar con su grabación y ajustar la calificación si hace falta.",
-     "why": "La autopercepción falla con frecuencia (Kruger y Dunning, 1999). El mapa sirve si cada número se apoya en situaciones reales, no en impresiones ni en falsa modestia."
-    },
-    {
-     "question": "¿Cuál de estas metas está escrita en términos observables?",
-     "answer": "“En las comidas de los domingos voy a preguntar ‘¿cómo te fue?’ y escuchar sin mirar el celular hasta que la otra persona termine.”",
-     "why": "Dice cuándo, qué conducta y cómo se comprueba. Las metas específicas orientan mejor el desempeño que las generales (Locke y Latham, 2002)."
-    },
-    {
-     "question": "Antes de pedir un aumento, alguien piensa: “Seguro me van a decir que no, aquí nunca valoran mi trabajo”. ¿Qué etapa del método le ayuda más en ese momento?",
-     "answer": "Cuestionar: revisar si esa idea es un hecho o una suposición.",
-     "why": "“Seguro dirá que no” es una predicción, no un hecho. Cuestionar la historia permite preparar la conversación en lugar de evitarla."
-    }
-   ],
+   "quiz": [],
    "assignment": {
     "prompt": "Autopresentación: preséntate (tu nombre, a qué te dedicas y qué te trajo al curso), cuenta en qué relación concreta quieres comunicarte mejor, una fortaleza que ya tienes y una mejora que buscas.",
     "duration": "de 1 min 40 s a 2 min 10 s.",
@@ -1237,23 +1221,7 @@
      "text": "**Si estudias en autodidacta:** haz la misma práctica por tu cuenta. Elige un malentendido de tu auditoría, graba el mensaje original leído en voz alta y luego tu versión mejorada, y autoevalúate con la rúbrica de conversación: claridad de la petición, tono, respeto y siguiente paso."
     }
    ],
-   "quiz": [
-    {
-     "question": "Tienes que decirle a un cliente que su pedido llegará con una semana de retraso y sabes que está molesto por un problema anterior. ¿Qué canal conviene más?",
-     "answer": "Una llamada para explicar y escuchar, seguida de un correo que confirme lo acordado.",
-     "why": "Es un mensaje con carga emocional; necesita un canal rico, con voz y respuesta inmediata (Daft y Lengel, 1986). El correo posterior aporta el registro."
-    },
-    {
-     "question": "Escribes en el grupo de trabajo “Excelente idea, como siempre” y una colega se ofende porque lo leyó como sarcasmo. ¿Qué explica mejor lo ocurrido?",
-     "answer": "Que el texto no transmite el tono y tendemos a sobreestimar cuánto se entiende (Kruger, Epley y colegas, 2005).",
-     "why": "Quien escribe oye su tono en la cabeza; quien lee solo tiene el texto y lo interpreta a su manera. Si el tono importa, hay que hacerlo explícito o cambiar de canal."
-    },
-    {
-     "question": "Un médico explica un tratamiento con términos técnicos a un paciente que asiente pero no entiende. Según Schramm, ¿qué falló?",
-     "answer": "La zona compartida entre sus campos de experiencia era pequeña y no la amplió con palabras comunes ni comprobó comprensión.",
-     "why": "Cada persona interpreta desde su experiencia. Quien comunica es responsable de buscar la zona común y confirmar que el mensaje llegó."
-    }
-   ],
+   "quiz": [],
    "assignment": {
     "prompt": "Transmite en voz alta el mensaje que reescribiste esta semana, como si lo dejaras en un audio a esa persona.",
     "duration": "de 50 a 70 segundos.",
@@ -1398,23 +1366,7 @@
      "text": "**Si estudias en autodidacta:** haz el mismo ejercicio por tu cuenta. Graba tu mensaje vago y tu versión clara, y luego tu escalera de inferencias dicha en voz alta. Autoevalúate con la rúbrica de conversación y pide a una persona de confianza que te resuma lo que entendió de tu petición."
     }
    ],
-   "quiz": [
-    {
-     "question": "Un compañero llega tarde a dos juntas seguidas y piensas: “No le importa este proyecto”. ¿Qué conviene hacer antes de hablar con él?",
-     "answer": "Bajar la escalera: separar el dato (llegó tarde dos veces) de la conclusión y preguntarle qué pasó.",
-     "why": "“No le importa” es una conclusión de lo alto de la escalera (Argyris, 1990). Compartir el dato y preguntar abre la conversación sin acusar."
-    },
-    {
-     "question": "Terminas de explicar un procedimiento a una persona nueva en el equipo. ¿Cuál es la mejor forma de comprobar que te entendió?",
-     "answer": "Pedirle que te explique con sus palabras cómo lo va a hacer.",
-     "why": "Casi todos responden “sí” a “¿quedó claro?”. La maldición del conocimiento hace que quien explica sobreestime lo que se entendió (Camerer, Loewenstein y Weber, 1989); el resumen lo revela."
-    },
-    {
-     "question": "¿Cuál de estas peticiones es más clara?",
-     "answer": "“¿Puedes llamar tú hoy antes de las tres al proveedor de papel para confirmar la entrega del jueves?”",
-     "why": "Se dirige a una persona concreta y dice qué y para cuándo. Las otras dos dejan a cada persona interpretar quién actúa, qué hacer y en qué plazo."
-    }
-   ],
+   "quiz": [],
    "assignment": {
     "prompt": "Baja la escalera de inferencias: dile a la persona lo que observaste, tu interpretación como hipótesis y una pregunta genuina.",
     "duration": "de 1 min 30 s a 2 min.",
@@ -1561,23 +1513,7 @@
      "text": "**Si estudias en autodidacta:** graba tus cuatro intenciones, pide a una persona de confianza que las identifique y autoevalúate con la rúbrica de conversación en el criterio de tono y cuerpo congruentes."
     }
    ],
-   "quiz": [
-    {
-     "question": "En una capacitación, el instructor afirma que “solo el 7 % de lo que dices importa; lo demás es cuerpo y tono”. ¿Qué es lo más correcto?",
-     "answer": "Es una generalización indebida: Mehrabian lo midió solo para sentimientos y actitudes con señales contradictorias.",
-     "why": "El propio Mehrabian limitó sus porcentajes a mensajes de agrado o desagrado con señales incongruentes. Las palabras importan; la congruencia también."
-    },
-    {
-     "question": "Durante una conversación, tu compañero cruza los brazos. ¿Qué conviene hacer?",
-     "answer": "Observar otras señales y el contexto, y si te queda duda, preguntar cómo ve lo que propones.",
-     "why": "Un gesto aislado no tiene significado fijo; incluso las expresiones del rostro son una guía poco fiable de lo que alguien siente (Barrett y colegas, 2019). Preguntar es más preciso que interpretar."
-    },
-    {
-     "question": "Conversas con un colega de otro país y notas que cada vez que te acercas él da un paso atrás. ¿Qué indica mejor la proxémica?",
-     "answer": "Que su distancia cómoda es mayor, probablemente por cultura o costumbre, y conviene respetarla.",
-     "why": "Hall (1966) mostró que las distancias de conversación varían entre culturas. Ajustarte a la del otro comunica respeto."
-    }
-   ],
+   "quiz": [],
    "assignment": {
     "prompt": "Cuenta una noticia que te alegra de verdad y luego una que te preocupa, como si hablaras con alguien cercano.",
     "duration": "de 1 min 30 s a 2 min.",
@@ -1722,23 +1658,7 @@
      "text": "**Si estudias en autodidacta:** haz el ejercicio de 3 minutos con una persona de confianza, graba el audio con su permiso y autoevalúate con la rúbrica de conversación. Usa el conteo de interrupciones, paráfrasis y preguntas como tu evidencia."
     }
    ],
-   "quiz": [
-    {
-     "question": "Un colaborador te dice: “Siento que mis ideas nunca se toman en cuenta en las juntas”. ¿Cuál respuesta muestra escucha activa?",
-     "answer": "“Suena a que sientes que no te toman en cuenta. ¿En qué junta lo notaste más?”",
-     "why": "Valida la emoción y abre con una pregunta. La primera corrige al otro, y la tercera desvía la conversación hacia ti (Rogers y Farson, 1957)."
-    },
-    {
-     "question": "Tu pareja está molesta porque cancelaste un plan, y tú consideras que tenías un motivo válido. ¿Qué significa validar en ese caso?",
-     "answer": "Reconocer que su molestia tiene sentido desde su punto de vista, sin renunciar a explicar tu motivo después.",
-     "why": "Validar reconoce la emoción, no cambia los hechos ni exige ceder. Primero escuchas; después explicas."
-    },
-    {
-     "question": "En un curso te recomiendan imitar discretamente la postura y los gestos del cliente para ganarte su confianza. ¿Qué es lo más acertado?",
-     "answer": "La imitación que se asocia con agrado es sutil y suele surgir de la atención genuina; copiar a propósito distrae y puede notarse.",
-     "why": "Chartrand y Bargh (1999) estudiaron una imitación tan sutil que nadie la notaba. La sintonía es efecto de escuchar, no una técnica para manipular."
-    }
-   ],
+   "quiz": [],
    "assignment": {
     "prompt": "Escucha activa: resume con tus palabras lo que te contó alguien esta semana, valida su emoción y termina con una pregunta abierta.",
     "duration": "de 1 min a 2 min.",
@@ -1890,19 +1810,44 @@
    ],
    "quiz": [
     {
-     "question": "Un colega te pide por cuarta vez que hagas su parte del reporte. Ya le dijiste que no y vuelve a insistir con nuevos argumentos. ¿Qué respuesta es asertiva?",
-     "answer": "“Entiendo que estás presionado. Aun así, no voy a poder hacerlo.”",
-     "why": "Aplica el disco rayado (Smith, 1975): reconoce al otro y repite el no sin nuevas justificaciones. La primera respuesta es pasiva y la tercera, agresiva."
+     "question": "Una amiga te dice que no le sirve practicar conversaciones en voz alta porque ella “es visual” y solo aprende viendo videos. ¿Qué le responderías con base en el curso?",
+     "answer": "Que adaptar el aprendizaje a supuestos estilos no tiene respaldo y que las habilidades de comunicación se aprenden haciéndolas.",
+     "why": "La revisión de la evidencia no encontró respaldo para enseñar según estilos visual, auditivo o kinestésico; las habilidades de comunicación se aprenden practicándolas, con retroalimentación."
     },
     {
-     "question": "En una junta, alguien dice que tu propuesta “no tiene ni pies ni cabeza”. ¿Cuál es la respuesta más asertiva?",
-     "answer": "“Puede que no la haya explicado bien. ¿Qué parte te parece más débil? Me interesa revisarla.”",
-     "why": "Es un banco de niebla: reconoce la parte posible de la crítica y abre la conversación sin atacar. La primera es pasivo-agresiva y la tercera, agresiva."
+     "question": "Antes de enviar un correo importante a tu director, revisas quién lo dice, qué dice, a quién, por qué canal… ¿Qué pregunta solemos olvidar y es la más importante?",
+     "answer": "¿Con qué efecto?, es decir, qué quiero que pase después.",
+     "why": "En la secuencia de cinco preguntas, la última, ¿con qué efecto?, es la que más se olvida; comunicar es lograr que algo llegue y produzca un efecto, no solo decirlo."
     },
     {
-     "question": "Una persona dice: “Yo soy muy asertiva: le digo a cada quien sus verdades en la cara, me duela a quien me duela”. ¿Qué es lo más preciso?",
-     "answer": "Describe un estilo más cercano a la agresividad: la asertividad incluye respetar los derechos y necesidades del otro.",
-     "why": "Alberti y Emmons (1970) definen la asertividad como expresarte sin violar los derechos de los demás. Y el exceso de asertividad también se evalúa mal (Ames y Flynn, 2007)."
+     "question": "Debes explicarle un proceso técnico a un cliente de otra generación y otra profesión. ¿Qué implica el modelo del campo de experiencia?",
+     "answer": "Que la zona donde sus experiencias se tocan es más pequeña, así que necesitas explicar más, con ejemplos de su mundo, y buscar su retroalimentación.",
+     "why": "Cada persona interpreta desde su historia, cultura y vocabulario, y solo nos entendemos donde esos campos se tocan; con alguien muy distinto a ti esa zona es menor y debes compensar con más contexto y comprobación."
+    },
+    {
+     "question": "Le escribiste a un colega hace tres días y no ha respondido. Ya piensas que no está de acuerdo con tu propuesta. ¿Qué haces?",
+     "answer": "Le dices: “Vi que no respondiste mi correo en tres días. Me quedé pensando que quizá no estabas de acuerdo. ¿Es así o pasó otra cosa?”.",
+     "why": "Subiste la escalera de inferencias del dato a una conclusión; la salida es bajarla en voz alta: compartir el dato, decir tu interpretación como interpretación y preguntar, en lugar de actuar como si fuera un hecho."
+    },
+    {
+     "question": "Eres experta en tu área y capacitas a una persona nueva. Terminas tu explicación y preguntas “¿quedó claro?”; te dice que sí. ¿Qué deberías hacer?",
+     "answer": "Pedirle que te cuente con sus palabras cómo hará el proceso, porque quien domina un tema calcula mal cuánto se entendió.",
+     "why": "La maldición del conocimiento hace que quien sabe dé por sabidos pasos básicos; comprobar con un resumen no es desconfiar del otro, es corregir un sesgo propio, y a “¿quedó claro?” casi todos responden que sí."
+    },
+    {
+     "question": "En una negociación, la otra parte cruza los brazos y desvía la mirada cuando mencionas el precio. ¿Qué conclusión es la más sensata?",
+     "answer": "Que un gesto aislado no prueba nada: observas el conjunto y los cambios en su conducta, y le preguntas cómo ve la propuesta.",
+     "why": "Ningún gesto tiene un significado fijo y las personas distinguen mentira de verdad apenas por encima del azar; leer conjuntos de señales en contexto y preguntar evita diagnósticos equivocados."
+    },
+    {
+     "question": "Un curso en línea te enseña a “copiar los gestos del otro para que confíe en ti”. ¿Qué dice la evidencia que viste?",
+     "answer": "Que la sintonía surge sutil al prestar atención genuina; copiarla a propósito puede notarse y percibirse como manipulación.",
+     "why": "Las personas tienden a imitarse sin darse cuenta y ser imitado de forma sutil se asocia con agrado, pero en esos estudios nadie lo notaba; la imitación mecánica distrae de escuchar y convierte la conversación en una maniobra."
+    },
+    {
+     "question": "Tu jefe te dice con molestia: “Llegas tarde muy seguido”. Es cierto que llegaste tarde dos veces esta semana. ¿Qué respuesta usa la técnica del banco de niebla?",
+     "answer": "“Puede ser que haya llegado tarde varias veces. Hablemos de cómo resolverlo.”",
+     "why": "El banco de niebla reconoce la parte de verdad de una crítica sin aceptarlo todo ni contraatacar; negar o acusar es agresivo y descalificarte a ti mismo es pasivo."
     }
    ],
    "assignment": {
@@ -2059,23 +2004,7 @@
      "text": "**Autodidacta.** Haz el mismo ejercicio con una persona de confianza que interprete a tu interlocutor, o grábate respondiendo a una crítica leída en voz alta. Autoevalúate con la rúbrica del curso y guarda tu calificación para ver tu avance hacia el proyecto final."
     }
    ],
-   "quiz": [
-    {
-     "question": "Quieres hablar con un colega que interrumpe en las juntas. ¿Qué frase es una observación?",
-     "answer": "“En la junta de hoy me interrumpiste tres veces antes de terminar mi propuesta”.",
-     "why": "Describe lo que una cámara habría registrado, sin adjetivos ni generalizaciones; las otras dos son evaluaciones que invitan a defenderse."
-    },
-    {
-     "question": "Una amiga dice: “Me siento abandonada por ti”. ¿Cómo lo interpretas con lo visto en clase?",
-     "answer": "Es una interpretación sobre lo que tú hiciste; detrás puede haber tristeza o soledad y una necesidad de cercanía.",
-     "why": "“Abandonada” describe lo que cree que le hicieron; escuchar la emoción y la necesidad de fondo te permite responder sin defenderte."
-    },
-    {
-     "question": "Le pides a tu pareja que te acompañe esta noche a una cena de trabajo. Te responde que no podrá y tú le dejas de hablar el resto del día. ¿Qué ocurrió?",
-     "answer": "Fue una exigencia: el “no” recibió un castigo.",
-     "why": "La diferencia entre petición y exigencia se ve en la reacción ante el “no”. Una petición admite negociar otra estrategia para la misma necesidad."
-    }
-   ],
+   "quiz": [],
    "assignment": {
     "prompt": "Di tu mensaje de cuatro partes (hecho, emoción, necesidad y petición) como si la persona estuviera frente a ti.",
     "duration": "de 40 a 70 segundos.",
@@ -2229,23 +2158,7 @@
      "text": "**Autodidacta.** Pide a alguien de confianza que te lea tres provocaciones distintas y grábate respondiendo con pausa, nombre de la emoción y frase puente. Autoevalúate con la rúbrica y anota en tu bitácora lo que aprendiste."
     }
    ],
-   "quiz": [
-    {
-     "question": "Antes de pedir un aumento sientes el corazón acelerado. ¿Qué te conviene decirte según la evidencia?",
-     "answer": "“Estoy entusiasmado, tengo energía para esta conversación”.",
-     "why": "En los estudios de Brooks (2014), reinterpretar la activación como entusiasmo mejoró el desempeño más que decirse “siento calma”."
-    },
-    {
-     "question": "Una persona de tu equipo no te saluda en la mañana y pasas el día con la idea de que tiene algo contra ti. ¿Dónde está la clave para cambiar cómo te sientes?",
-     "answer": "En la creencia: revisar si hay evidencia de que está molesto o si hay otras explicaciones.",
-     "why": "En el esquema A-B-C, la creencia es la que produce la emoción; cuestionarla con evidencia cambia la consecuencia."
-    },
-    {
-     "question": "Después de una discusión, alguien te recomienda golpear un cojín para “sacar el enojo”. ¿Qué responde la evidencia?",
-     "answer": "Desahogarse así puede aumentar el enojo; es mejor nombrar la emoción, respirar y reinterpretar.",
-     "why": "Bushman (2002) encontró más enojo y agresividad tras desahogarse golpeando; regular no es descargar."
-    }
-   ],
+   "quiz": [],
    "assignment": {
     "prompt": "Responde a una provocación: pausa y exhalación, una frase puente y tu respuesta serena.",
     "duration": "de 40 a 90 segundos.",
@@ -2397,23 +2310,7 @@
      "text": "**Autodidacta.** Ensaya tu conversación grabada con una persona de confianza o en voz alta frente a la cámara. Autoevalúate con la rúbrica completa y escribe una retroalimentación de situación, conducta e impacto para ti mismo sobre tu ensayo."
     }
    ],
-   "quiz": [
-    {
-     "question": "Vas a hablar con tu socio porque sientes que trabajas más que él. ¿Cuál es la mejor apertura?",
-     "answer": "“Creo que vemos distinto cómo se reparte el trabajo. Quiero entender tu visión y contarte la mía”.",
-     "why": "Describe la diferencia como un observador neutral e invita a conversar; la primera acusa y la tercera evita el tema."
-    },
-    {
-     "question": "Un colaborador dice algo que te molesta en una junta. ¿Qué retroalimentación sigue la estructura de la clase?",
-     "answer": "“En la junta de hoy, cuando dijiste ‘eso no va a funcionar’ sin dar razones, el equipo dejó de proponer ideas. ¿Qué te preocupaba de la propuesta?”.",
-     "why": "Incluye situación, conducta observable, impacto y una pregunta; las otras califican la personalidad y, según Kluger y DeNisi (1996), eso puede empeorar el desempeño."
-    },
-    {
-     "question": "Te dan una crítica y tu primera reacción es pensar “eso no es cierto”. ¿Qué te conviene hacer?",
-     "answer": "Pedir un ejemplo concreto y buscar qué parte podría ser útil, aunque no estés de acuerdo con todo.",
-     "why": "Stone y Heen (2014) sugieren entender antes de evaluar: pedir ejemplos convierte una etiqueta en información útil."
-    }
-   ],
+   "quiz": [],
    "assignment": {
     "prompt": "Ensayo de tu conversación difícil: apertura y los primeros tiempos, hasta proponer un acuerdo.",
     "duration": "de 2 min a 3 min.",
@@ -2566,23 +2463,7 @@
      "text": "**Autodidacta.** Practica tu primer escalón con una persona de confianza o grábate simulándolo. Autoevalúate con la rúbrica, anota tu nivel de incomodidad antes y después y decide si repites el escalón o subes al siguiente."
     }
    ],
-   "quiz": [
-    {
-     "question": "Te da pánico hablar en público y decides empezar por dar la conferencia principal del congreso de tu empresa. ¿Qué opinas?",
-     "answer": "Es un salto a la zona de pánico; conviene una escalera de retos graduados en la zona de aprendizaje.",
-     "why": "Las experiencias de dominio graduadas construyen autoeficacia (Bandura, 1977); el salto al pánico suele reforzar el miedo."
-    },
-    {
-     "question": "Antes de una entrevista, alguien te recomienda dos minutos de postura de poder para elevar tu testosterona. ¿Qué es cierto?",
-     "answer": "Los efectos hormonales no se replicaron; lo que construye confianza es la preparación y la práctica.",
-     "why": "Ranehill et al. (2015) no replicaron los cambios hormonales; la postura puede darte más comodidad, pero no sustituye el entrenamiento."
-    },
-    {
-     "question": "Tras una presentación con errores te dices: “Eres un desastre, nunca vas a aprender”. ¿Qué respuesta refleja autocompasión?",
-     "answer": "“Me trabé en la segunda parte; a cualquiera le pasa. La próxima vez ensayo esa sección en voz alta”.",
-     "why": "Combina amabilidad, humanidad compartida y una mejora concreta (Neff, 2003); la opción a es autocomplacencia y la c es evitación."
-    }
-   ],
+   "quiz": [],
    "assignment": {
     "prompt": "Cuenta un error que cometiste al comunicarte y lo que aprendiste, con tono sereno y sin justificarte.",
     "duration": "de 1 min 40 s a 2 min 10 s.",
@@ -2735,23 +2616,7 @@
      "text": "**Autodidacta.** Practica tus presentaciones con una persona de confianza y pídele sus tres palabras al terminar. Autoevalúate con la rúbrica y ajusta tu versión de 30 segundos hasta que suene natural."
     }
    ],
-   "quiz": [
-    {
-     "question": "Tu perfil profesional dice que eres “empático y colaborativo”, pero en los grupos de trabajo respondes con mensajes secos y tardíos. ¿Qué pasa con tu reputación?",
-     "answer": "Las personas creen más a la conducta que al discurso; la incoherencia resta confianza.",
-     "why": "La marca personal es la coherencia entre lo que dices, haces y muestras; cuando chocan, la conducta gana."
-    },
-    {
-     "question": "En una reunión de negocios te presentas enumerando tus logros durante tres minutos sin preguntar nada. ¿Qué conviene ajustar?",
-     "answer": "Acortar, mostrar para quién trabajas y qué te mueve, y devolver la conversación con una pregunta.",
-     "why": "La calidez se evalúa primero (Fiske, Cuddy y Glick, 2007); una buena presentación combina competencia con interés genuino por la otra persona."
-    },
-    {
-     "question": "Quieres ampliar tu red de contactos en tu sector. ¿Qué estrategia es más coherente con el curso?",
-     "answer": "Escuchar con interés, recordar lo que te contaron y dar seguimiento aportando algo útil.",
-     "why": "Las relaciones se construyen con interés genuino, escucha y reciprocidad, no con volumen ni peticiones prematuras."
-    }
-   ],
+   "quiz": [],
    "assignment": {
     "prompt": "Tu presentación de dos minutos: quién eres, qué aportas y cómo quieres que te recuerden.",
     "duration": "de 1 min 40 s a 2 min 10 s.",
@@ -2909,19 +2774,34 @@
    ],
    "quiz": [
     {
-     "question": "En tu simulación final, la otra persona sube el tono y te acusa de exagerar. ¿Qué respuesta integra mejor el curso?",
-     "answer": "Hacer una pausa, parafrasear su molestia y volver a tu petición con calma.",
-     "why": "Combina regulación (pausa), escucha (paráfrasis) y firmeza (sostener la petición) sin atacar ni huir."
+     "question": "Tu pareja revisa el celular cada vez que le cuentas algo de tu día. Quieres decírselo sin acusar. ¿Qué frase nombra una emoción real y no una interpretación?",
+     "answer": "“Cuando me cuentas algo mientras revisas el celular, me siento triste y un poco solo.”",
+     "why": "“Siento que me ignoras” o “siento que no te importa” son falsos sentimientos: describen lo que crees que el otro te hace; tristeza y soledad nombran lo que ocurre dentro de ti, y ligarlas a un hecho concreto abre la conversación."
     },
     {
-     "question": "Al comparar tu mapa final con el inicial, tus calificaciones subieron en todas las competencias, pero en el video sigues sin cerrar con un acuerdo. ¿Qué conviene hacer?",
-     "answer": "Contrastar el mapa con la grabación y la rúbrica, y poner el cierre con acuerdo como meta de tu plan.",
-     "why": "La autopercepción necesita referencias externas (Kruger y Dunning, 1999); la grabación muestra la conducta y define la siguiente mejora."
+     "question": "Le pides a tu hermano: “¿Podrías avisarme si no vas a llegar a la comida del domingo?”. Él responde que no puede comprometerse. ¿Qué indica que tu frase era una exigencia y no una petición?",
+     "answer": "Que respondes con reproches o culpa porque te dijo que no.",
+     "why": "La diferencia entre petición y exigencia no está en las palabras, sino en lo que pasa si la otra persona dice que no; si respondes con castigo o culpa, era una exigencia."
     },
     {
-     "question": "Llevas tres semanas practicando un hábito nuevo, fallas dos días y piensas que ya no sirvió. ¿Qué dice la evidencia?",
-     "answer": "Formar un hábito suele tomar más tiempo y un tropiezo aislado no lo arruina; conviene retomarlo.",
-     "why": "Lally et al. (2010) encontraron una mediana de 66 días y que fallar una vez no afectó de forma importante el proceso."
+     "question": "Tu jefe no ha respondido tu propuesta en una semana y empiezas a pensar “no valgo para este puesto”; ya estás redactando un correo defensivo. ¿Qué haces primero según el curso?",
+     "answer": "Identificas que entre el acontecimiento y tu reacción hay una creencia, la cuestionas y buscas otras explicaciones posibles antes de escribir.",
+     "why": "En el esquema A-B-C la consecuencia depende de la creencia, no solo del acontecimiento; cuestionar la historia que te cuentas es el punto de mayor poder, mientras que suprimir o evitar empeora los resultados a largo plazo."
+    },
+    {
+     "question": "Tú y tu socia discuten porque sientes que ella se llevó el crédito del proyecto. Vas a tener la conversación. ¿Cuál es la mejor apertura?",
+     "answer": "“Tú y yo vemos distinto cómo se presentó el proyecto ante la dirección. Me gustaría entender tu punto de vista y contarte el mío.”",
+     "why": "Abrir describiendo la diferencia como un observador neutral e invitar a ambas versiones evita la pelea por quién tiene razón; además, que algo te haya afectado no prueba la intención de la otra persona."
+    },
+    {
+     "question": "En una entrevista de trabajo te preguntan: “Cuéntame de un error profesional”. ¿Qué respuesta muestra vulnerabilidad con criterio?",
+     "answer": "“Acepté un plazo sin consultar al equipo; aprendí a validar tiempos antes de comprometerme y desde entonces lo hago.”",
+     "why": "Vulnerabilidad no es contarlo todo a todos: es compartir lo pertinente, con propósito; reconocer un error real y lo que aprendiste genera confianza, mientras que el falso defecto o negar errores se perciben como evasión."
+    },
+    {
+     "question": "Terminas el curso y te propones parafrasear antes de opinar en cada junta. A las tres semanas aún te cuesta y un día se te olvidó por completo. ¿Qué conclusión es la correcta?",
+     "answer": "Que es normal: un hábito suele tardar meses en volverse automático y saltarse un día aislado no arruina el proceso, así que mantienes tu práctica semanal.",
+     "why": "El tiempo para automatizar una conducta tuvo una mediana de 66 días, con mucha variación, y un tropiezo aislado no rompió el proceso; la mejora sostenida depende de práctica deliberada y constante, no de una cifra mágica."
     }
    ],
    "assignment": {

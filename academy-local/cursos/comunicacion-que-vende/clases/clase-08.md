@@ -92,26 +92,6 @@ Un contador que atiende a pequeños negocios quiere conseguir clientes por redes
 - **Lo que practicaste:** definir tu marca, crear temas y un plan de cuatro semanas, revisar tu integridad y grabar un video corto.
 - **En la siguiente clase:** aprenderás a llenar tus eventos, talleres y cursos en línea y presenciales.
 
-## Comprueba lo aprendido
-
-P: Tienes 300 seguidores y casi todos son tu cliente ideal. Otro profesional tiene 50,000 de todo tipo. ¿Qué es más probable?
-a) Que el otro venda siempre más.
-b) Que tu público, aunque pequeño, convierta mejor porque es el adecuado.
-c) Que los seguidores no importen.
-R: b · Una audiencia pequeña y específica suele generar más ventas que una grande y dispersa.
-
-P: ¿Cuál de estos videos tiene más probabilidades de construir confianza con tu cliente ideal?
-a) Una frase motivacional general con música.
-b) Un video de 45 segundos que resuelve una duda concreta con un ejemplo y te invita a escribir.
-c) Una promoción con descuento cada día.
-R: b · El contenido útil y concreto muestra competencia y calidez. La promoción constante cansa y la frase genérica no te distingue.
-
-P: Un servicio te ofrece comprar 10,000 seguidores para “dar más credibilidad”. ¿Qué te conviene?
-a) Comprarlos, porque todos lo hacen.
-b) No hacerlo: no son clientes, distorsionan tus datos y dañan tu credibilidad si se descubre.
-c) Comprar solo 1,000.
-R: b · Los seguidores comprados no compran, no pasan la prueba de la luz y pueden destruir la confianza en tu marca.
-
 ## Mi fortaleza de hoy y mi siguiente mejora
 
 ? Mi fortaleza de hoy fue…

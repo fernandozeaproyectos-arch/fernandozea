@@ -106,25 +106,50 @@ Total aproximado: 60 minutos, en uno o dos días.
 - **Lo que practicaste:** la simulación de una conversación difícil, tu mensaje de tres minutos y tu plan de práctica.
 - **Lo que sigue:** el Club de Oratoria es el espacio para seguir practicando cada mes con retroalimentación.
 
-## Comprueba lo aprendido
+## Evaluación final
+Esta evaluación integra todo el curso, con énfasis en las clases 7 a 12: hablar sin herir, emociones, conversaciones difíciles, confianza, reputación y tu proyecto final. Cada pregunta es un caso: decide como lo haría alguien que ya domina el método.
 
-P: En tu simulación final, la otra persona sube el tono y te acusa de exagerar. ¿Qué respuesta integra mejor el curso?
-a) Hacer una pausa, parafrasear su molestia y volver a tu petición con calma.
-b) Subir también el tono para no parecer débil.
-c) Dar por terminada la conversación y cambiar de tema.
-R: a · Combina regulación (pausa), escucha (paráfrasis) y firmeza (sostener la petición) sin atacar ni huir.
+P: Tu pareja revisa el celular cada vez que le cuentas algo de tu día. Quieres decírselo sin acusar. ¿Qué frase nombra una emoción real y no una interpretación?
+a) “Siento que no te importa nada de lo que te cuento ni lo que me pasa cuando llego a casa después del trabajo.”
+b) “Cuando me cuentas algo mientras revisas el celular, me siento triste y un poco solo.”
+c) “Siento que me ignoras a propósito.”
+d) “Siento que nunca me pones atención cuando hablo.”
+R: b · “Siento que me ignoras” o “siento que no te importa” son falsos sentimientos: describen lo que crees que el otro te hace; tristeza y soledad nombran lo que ocurre dentro de ti, y ligarlas a un hecho concreto abre la conversación.
 
-P: Al comparar tu mapa final con el inicial, tus calificaciones subieron en todas las competencias, pero en el video sigues sin cerrar con un acuerdo. ¿Qué conviene hacer?
-a) Confiar en el mapa, porque refleja cómo te sientes.
-b) Contrastar el mapa con la grabación y la rúbrica, y poner el cierre con acuerdo como meta de tu plan.
-c) Repetir el video hasta que salga perfecto.
-R: b · La autopercepción necesita referencias externas (Kruger y Dunning, 1999); la grabación muestra la conducta y define la siguiente mejora.
+P: Le pides a tu hermano: “¿Podrías avisarme si no vas a llegar a la comida del domingo?”. Él responde que no puede comprometerse. ¿Qué indica que tu frase era una exigencia y no una petición?
+a) Que la dijiste con tono amable y usaste “podrías”.
+b) Que incluiste una acción concreta y realizable.
+c) Que la planteaste en positivo, diciendo lo que sí quieres.
+d) Que respondes con reproches o culpa porque te dijo que no.
+R: d · La diferencia entre petición y exigencia no está en las palabras, sino en lo que pasa si la otra persona dice que no; si respondes con castigo o culpa, era una exigencia.
 
-P: Llevas tres semanas practicando un hábito nuevo, fallas dos días y piensas que ya no sirvió. ¿Qué dice la evidencia?
-a) Si no se formó en 21 días, ya no se formará.
-b) Hay que empezar de cero con un hábito diferente.
-c) Formar un hábito suele tomar más tiempo y un tropiezo aislado no lo arruina; conviene retomarlo.
-R: c · Lally et al. (2010) encontraron una mediana de 66 días y que fallar una vez no afectó de forma importante el proceso.
+P: Tu jefe no ha respondido tu propuesta en una semana y empiezas a pensar “no valgo para este puesto”; ya estás redactando un correo defensivo. ¿Qué haces primero según el curso?
+a) Identificas que entre el acontecimiento y tu reacción hay una creencia, la cuestionas y buscas otras explicaciones posibles antes de escribir.
+b) Envías el correo defensivo, porque expresar lo que sientes es lo más honesto.
+c) Suprimes lo que sientes y actúas como si nada pasara hasta que responda.
+d) Dejas de mandarle propuestas para no exponerte a otro rechazo.
+R: a · En el esquema A-B-C la consecuencia depende de la creencia, no solo del acontecimiento; cuestionar la historia que te cuentas es el punto de mayor poder, mientras que suprimir o evitar empeora los resultados a largo plazo.
+
+P: Tú y tu socia discuten porque sientes que ella se llevó el crédito del proyecto. Vas a tener la conversación. ¿Cuál es la mejor apertura?
+a) “Quiero que reconozcas que te llevaste el crédito de algo que hice yo.”
+b) “Sé que no lo hiciste con mala intención, pero me lastimaste mucho y necesito que lo sepas antes de que sigamos trabajando juntas en otro proyecto.”
+c) “Tú y yo vemos distinto cómo se presentó el proyecto ante la dirección. Me gustaría entender tu punto de vista y contarte el mío.”
+d) “No quiero pelear, pero necesito decirte todo lo que me molestó estos meses.”
+R: c · Abrir describiendo la diferencia como un observador neutral e invitar a ambas versiones evita la pelea por quién tiene razón; además, que algo te haya afectado no prueba la intención de la otra persona.
+
+P: En una entrevista de trabajo te preguntan: “Cuéntame de un error profesional”. ¿Qué respuesta muestra vulnerabilidad con criterio?
+a) Contar a detalle un momento difícil de tu vida personal, como una pérdida familiar, para mostrar que eres auténtico y cercano.
+b) “Acepté un plazo sin consultar al equipo; aprendí a validar tiempos antes de comprometerme y desde entonces lo hago.”
+c) “Mi mayor error es ser demasiado perfeccionista y exigente conmigo.”
+d) “No recuerdo un error importante; siempre preparo todo con mucho cuidado.”
+R: b · Vulnerabilidad no es contarlo todo a todos: es compartir lo pertinente, con propósito; reconocer un error real y lo que aprendiste genera confianza, mientras que el falso defecto o negar errores se perciben como evasión.
+
+P: Terminas el curso y te propones parafrasear antes de opinar en cada junta. A las tres semanas aún te cuesta y un día se te olvidó por completo. ¿Qué conclusión es la correcta?
+a) Que es normal: un hábito suele tardar meses en volverse automático y saltarse un día aislado no arruina el proceso, así que mantienes tu práctica semanal.
+b) Que si en 21 días no se volvió automático, esta técnica no es para ti.
+c) Que debes empezar de cero el conteo cada vez que falles un día.
+d) Que conviene dejarlo y retomarlo cuando tengas más tiempo y motivación.
+R: a · El tiempo para automatizar una conducta tuvo una mediana de 66 días, con mucha variación, y un tropiezo aislado no rompió el proceso; la mejora sostenida depende de práctica deliberada y constante, no de una cifra mágica.
 
 ## Mi fortaleza de hoy y mi siguiente mejora
 

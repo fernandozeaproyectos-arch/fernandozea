@@ -99,25 +99,64 @@ Mientras lo ves, observa:
 - **Lo que practicaste:** tres tipos de cierre y el Reto 1 “Preséntate con impacto”, grabado y evaluado con la rúbrica.
 - **En la siguiente clase:** trabajarás la mirada, los gestos y el uso del espacio.
 
-## Comprueba lo aprendido
+## Evaluación de mitad de curso
+Esta evaluación revisa lo que trabajaste en las clases 1 a 6: punto de partida, nervios y audiencia, mensaje y pensamiento crítico, historias, aperturas, estructura y cierres. Responde pensando en cómo lo aplicarías hoy.
 
-P: Terminaste tu presentación y abriste una ronda de preguntas. La última pregunta fue difícil y tu respuesta no quedó del todo clara. ¿Qué haces?
-a) Agradeces y te retiras.
-b) Respondes y vuelves a cerrar con tu mensaje central en una frase.
-c) Pides otra pregunta para compensar.
-R: b · Volver a cerrar después de las preguntas asegura que la última idea que escuche la audiencia sea tu mensaje.
+P: Después de tu primera grabación sientes que lo hiciste “bastante bien”, pero la rúbrica marca varias áreas débiles. ¿Qué explica mejor esta diferencia?
+a) La rúbrica es demasiado exigente para alguien que apenas empieza y conviene ajustarla a tu nivel para no desanimarte desde el inicio.
+b) Cuando aún no dominas una habilidad, te faltan criterios para evaluarte y tiendes a sobrestimar tu nivel.
+c) Tu sensación es más confiable que una grabación, porque solo tú sabes lo que querías decir.
+d) Las grabaciones distorsionan la voz y la imagen, por eso no conviene tomarlas en serio.
+R: b · Quienes tienen menor desempeño suelen sobrestimar su nivel porque les faltan los criterios para juzgarlo; la rúbrica y la grabación te dan esos criterios y te llevan de “creo que lo hago así” a “veo lo que hago”.
 
-P: ¿Cuál de estas llamadas a la acción tiene más probabilidad de cumplirse?
-a) “Ojalá lo piensen”.
-b) “Apoyen esta iniciativa”.
-c) “Firmen hoy la lista y asistan el primer sábado del mes”.
-R: c · Una acción concreta, posible y con fecha facilita pasar de la intención a la conducta.
+P: A media presentación pierdes una palabra y sientes que te ruborizas. Sigues hablando, pero estás convencido de que todos lo notaron. ¿Qué dice la evidencia?
+a) Que lo mejor es disculparte y explicar que estás nervioso para recuperar la empatía.
+b) Que el público suele notar cada error, por lo que conviene detenerte, disculparte y empezar la frase de nuevo para que todo quede claro.
+c) Que tendemos a creer que nuestros nervios y errores se notan mucho más de lo que el público realmente percibe.
+d) Que un error así arruina tu credibilidad y es mejor terminar cuanto antes.
+R: c · El efecto foco y la ilusión de transparencia muestran que sobrestimamos cuánto se notan nuestros errores y nervios; saberlo de antemano incluso mejora la evaluación de los discursos.
 
-P: Según la regla del pico y el final, ¿qué recuerda más la audiencia de tu presentación?
-a) El promedio de todo lo que dijiste.
-b) El momento más intenso y cómo terminaste.
-c) La cantidad de datos que mostraste.
-R: b · La experiencia se recuerda por su punto más intenso y por su final, no por el promedio.
+P: Te aterra hablar en público y en dos meses debes presentar en un congreso. ¿Qué plan construye confianza de forma más eficaz?
+a) Evitar exponerte hasta el congreso para no reforzar experiencias negativas.
+b) Preparar a fondo solo el discurso del congreso, ensayándolo muchas veces, porque es la única presentación que de verdad importa.
+c) Tomar un curso intensivo de un fin de semana justo antes del evento.
+d) Hablar en situaciones pequeñas y frecuentes que aumenten de dificultad poco a poco hasta el congreso.
+R: d · La confianza se construye como la condición física, con exposición gradual; si tu único entrenamiento es el gran discurso, cada vez será igual de difícil.
+
+P: En tu presentación dices: “Las ventas bajaron 12 % en marzo porque subimos el precio”. ¿Cómo clasificas la segunda parte de la frase?
+a) Como una inferencia: conecta un dato con una conclusión que debes poder sostener.
+b) Como un hecho, porque está acompañada de una cifra precisa.
+c) Como una opinión, porque expresa una valoración negativa del mes.
+d) Como un dato verificable, porque cualquiera puede consultar las ventas de marzo.
+R: a · “Bajaron 12 %” es un hecho verificable, pero “porque subimos el precio” es una inferencia que une el dato con una causa; las tres formas son válidas, pero debes saber cuál usas para no afirmar lo que solo supones.
+
+P: Encuentras en un sitio web desconocido un dato impactante que encaja perfecto con tu propuesta. ¿Qué haces antes de usarlo?
+a) Lo usas si el sitio se ve profesional y cita un estudio.
+b) Buscas en otras pestañas qué dicen otras fuentes sobre ese sitio y ese dato, y lo confirmas en dos fuentes independientes.
+c) Lees con calma toda la página, revisas su diseño, sus referencias y su argumentación para evaluar con cuidado si el sitio es confiable.
+d) Lo usas aclarando “según un estudio”, sin necesidad de nombrar autor ni año.
+R: b · La lectura lateral, comparar con otras fuentes fuera de la página, es lo que hacen quienes verifican datos y les permite acertar más y en menos tiempo; además, que el dato confirme lo que ya crees es justo cuando el sesgo de confirmación es más peligroso.
+
+P: Quieres ilustrar tu propuesta con una historia, pero no tienes un caso real a la mano. ¿Qué es lo correcto?
+a) Inventar una anécdota creíble y contarla como propia, porque una historia personal conecta más y nadie podrá comprobar los detalles.
+b) Contar el caso de un conocido sin pedir permiso, cambiando algunos detalles.
+c) Construir un ejemplo hipotético y decirlo con claridad: “Imagina a una persona que…”.
+d) Prescindir de historias y usar solo datos, porque las historias restan seriedad.
+R: c · Puedes usar ejemplos hipotéticos si lo dices abiertamente; presentar como real una anécdota inventada puede funcionar una vez, pero cuando se descubre destruye tu credibilidad, y renunciar a las historias te quita su poder de conexión.
+
+P: En una junta de 15 minutos propones cambiar el proveedor de software. Tu audiencia es la dirección. ¿Qué estructura conviene?
+a) Pasado, presente y futuro, empezando por la historia de la empresa con sus proveedores.
+b) Un recorrido cronológico de tu investigación, de los primeros hallazgos a los últimos, dejando la recomendación para el final como conclusión.
+c) Todos los hallazgos que encontraste, para demostrar lo exhaustivo de tu análisis.
+d) Conclusión primero y después problema, solución y beneficio, con un máximo de tres ideas.
+R: d · Para proponer funciona problema, solución y beneficio, y en contextos profesionales la conclusión va primero; guardar la recomendación para el final hace que mucha gente se desconecte, y más de tres ideas se vuelve difícil de recordar.
+
+P: Presentaste un plan de capacitación y quieres que tu equipo actúe. ¿Cuál es el mejor cierre?
+a) “Revisen el calendario de capacitación y confirmen su grupo antes del viernes.”
+b) “Piénsenlo con calma y me dicen qué les parece cuando puedan.”
+c) “Bueno, eso es todo, ¿alguna pregunta?”
+d) “Por último, les comparto otros tres datos que no alcancé a mencionar.”
+R: a · Una llamada a la acción concreta, posible y con fecha convierte la intención en conducta; “piénsenlo” no pide nada, “eso es todo” se apaga solo y el cierre no debe abrir información nueva.
 
 ## Mi fortaleza de hoy y mi siguiente mejora
 

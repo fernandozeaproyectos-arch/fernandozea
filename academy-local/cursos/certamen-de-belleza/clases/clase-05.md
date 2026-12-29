@@ -108,26 +108,6 @@ Mientras lo ves, observa:
 - **Lo que practicaste:** respuestas en tres partes, cinco aperturas para un mismo tema, tu ficha de fuente y tu frase comodín.
 - **En la siguiente clase:** entrenarás tu agilidad mental para pensar con claridad bajo presión.
 
-## Comprueba lo aprendido
-
-P: Te preguntan “¿Qué significa para ti ser una líder?”. ¿Cómo conviene empezar?
-a) Con tu postura en una frase y después la razón y un ejemplo.
-b) Explicando primero todos los tipos de liderazgo que existen.
-c) Agradeciendo la pregunta y diciendo que es muy interesante.
-R: a · Responder primero le da al jurado tu idea desde el inicio.
-
-P: Quieres usar una estadística, pero no recuerdas la cifra exacta. ¿Qué haces?
-a) Dices un número aproximado con seguridad.
-b) Evitas el dato o lo mencionas de forma general, citando la fuente que sí recuerdas.
-c) Inventas una fuente para que suene convincente.
-R: b · Un dato inventado puede costarte la credibilidad; es mejor ser precisa o general y honesta.
-
-P: En tu respuesta sobre tu causa, cuentas la historia de una niña y luego quieres agregar cinco estadísticas. Según la evidencia, ¿qué te conviene?
-a) Agregar las cinco: entre más datos, más credibilidad.
-b) Dejar que la historia lleve el peso y, si acaso, sumar un solo dato breve a su servicio.
-c) Quitar la historia y quedarte con las cifras, que son más objetivas.
-R: b · En el estudio de Small, Loewenstein y Slovic, sumar estadísticas a la historia redujo las donaciones: el dato frío enfría la emoción.
-
 ## Mi fortaleza de hoy y mi siguiente mejora
 
 ? Mi fortaleza de hoy fue…

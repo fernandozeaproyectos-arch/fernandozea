@@ -141,11 +141,26 @@ export type CourseQuiz = {
   explanation: string;
 };
 
+export type ExamKind = "diagnostico" | "mitad" | "final";
+export type CourseExam = { kind: ExamKind; title: string; intro: string; questions: CourseQuiz[] };
+
+/** "## Evaluación …" opens one of the course's three graded exams. */
+export function examKind(heading: string): ExamKind | null {
+  const text = heading.trim().toLowerCase();
+  if (!text.startsWith("evaluación")) return null;
+  if (text.includes("diagnóstic")) return "diagnostico";
+  if (text.includes("mitad")) return "mitad";
+  if (text.includes("final")) return "final";
+  return null;
+}
+
 export type CourseSlide = {
   /** Reading blocks; on a field or quiz slide, the short lead-in shown above it. */
   blocks: number[];
   field?: CourseField;
   quiz?: CourseQuiz;
+  /** A graded exam: all its questions in one slide, scored at the end. */
+  exam?: CourseExam;
   /** The short lead-in shown above a field or quiz (a section title, a one-line instruction). */
   lead?: number[];
   /** A recording slide right after a training step that asks to record. */
@@ -202,7 +217,7 @@ function withRecordings(unit: CourseUnit, slides: CourseSlide[]): CourseSlide[] 
   if (trainingEnd < 0) trainingEnd = unit.blocks.length;
   const result: CourseSlide[] = [];
   for (const slide of slides) {
-    if (slide.field || slide.quiz) {
+    if (slide.field || slide.quiz || slide.exam) {
       result.push(slide);
       continue;
     }
@@ -266,8 +281,12 @@ export function isSubheading(text: string) {
   return /^\*\*[^*]+\*\*$/.test(text.trim());
 }
 
-function quizAt(unit: CourseUnit, index: number): { quiz: CourseQuiz; end: number } | null {
-  if (unit.kind !== "session") return null;
+function quizAt(
+  unit: CourseUnit,
+  index: number,
+  anyKind = false,
+): { quiz: CourseQuiz; end: number } | null {
+  if (unit.kind !== "session" && !anyKind) return null;
   const question = unit.blocks[index];
   if (question?.kind !== "paragraph" || optionPattern.test(question.text)) return null;
   const options: CourseQuiz["options"] = [];
@@ -326,6 +345,7 @@ export function courseSlides(
       previous &&
       !previous.field &&
       !previous.quiz &&
+      !previous.exam &&
       length(reading) < 260 &&
       length(previous.blocks) + length(reading) <= slideBudget * 1.3 &&
       !reading.some((index) => unit.blocks[index].kind === "heading")
@@ -363,6 +383,32 @@ export function courseSlides(
       index <= 15
     )
       continue;
+    const kind = block.kind === "heading" ? examKind(block.text) : null;
+    if (kind) {
+      flushReading();
+      const questions: CourseQuiz[] = [];
+      const blocks = [index];
+      let intro = "";
+      let cursor = index + 1;
+      while (cursor < unit.blocks.length && unit.blocks[cursor].kind !== "heading") {
+        const found = quizAt(unit, cursor, true);
+        if (found) {
+          questions.push(found.quiz);
+          for (let position = cursor; position <= found.end; position++) blocks.push(position);
+          cursor = found.end + 1;
+          continue;
+        }
+        if (!questions.length)
+          intro = intro ? `${intro} ${unit.blocks[cursor].text}` : unit.blocks[cursor].text;
+        blocks.push(cursor);
+        cursor++;
+      }
+      if (questions.length) {
+        slides.push({ blocks, exam: { kind, title: block.text, intro, questions } });
+        index = cursor - 1;
+        continue;
+      }
+    }
     const quiz = quizAt(unit, index);
     if (quiz) {
       const lead = takeLead();
@@ -467,8 +513,10 @@ export function courseSlides(
     previous &&
     !last.field &&
     !last.quiz &&
+    !last.exam &&
     !previous.field &&
     !previous.quiz &&
+    !previous.exam &&
     length(last.blocks) < 160 &&
     length(previous.blocks) + length(last.blocks) <= slideBudget * 1.3 &&
     !last.blocks.some((index) => unit.blocks[index].kind === "heading")

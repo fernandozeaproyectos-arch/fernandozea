@@ -101,26 +101,6 @@ Mientras lo ves, observa:
 - **Lo que practicaste:** calentamiento vocal, respiración para hablar, lectura con marcas y un mismo texto en tres versiones.
 - **En la siguiente clase:** reducirás tus muletillas, usarás pausas naturales y entrenarás tu escucha.
 
-## Comprueba lo aprendido
-
-P: Al grabarte notas que tu frase más importante pasa desapercibida. ¿Qué ajuste ayuda más?
-a) Decir toda la presentación más fuerte.
-b) Hacer una pausa antes de la frase, bajar el ritmo y enfatizar las palabras clave.
-c) Repetir la frase tres veces seguidas.
-R: b · La pausa y el énfasis señalan al jurado qué es lo importante.
-
-P: ¿Qué cambia principalmente al pasar de una entrevista privada a un auditorio?
-a) Nada; la voz debe sonar igual en todos los escenarios.
-b) Solo el vestuario y la postura.
-c) El volumen sube, el ritmo baja y las pausas se alargan.
-R: c · En un espacio grande la audiencia necesita más volumen y más tiempo para seguirte.
-
-P: ¿Cuál es la forma correcta de usar el ejercicio del lápiz entre los dientes?
-a) Como ejercicio opcional, breve y sin apretar, que no sustituye la práctica normal.
-b) Durante horas, hasta que duela, para que funcione.
-c) Como único ejercicio de dicción del curso.
-R: a · Es un apoyo opcional; la articulación se entrena con calentamiento, práctica y escucha de tus grabaciones.
-
 ## Mi fortaleza de hoy y mi siguiente mejora
 
 ? Mi fortaleza de hoy fue…

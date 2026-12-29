@@ -103,26 +103,6 @@ Mientras lo ves, observa:
 - **Lo que practicaste:** tu inventario de credibilidad y un discurso persuasivo de tres minutos que responde una objeción.
 - **En la siguiente clase:** pasarás del guion a un mapa de palabras clave y practicarás la improvisación.
 
-## Comprueba lo aprendido
-
-P: Tu propuesta tiene un costo alto que la audiencia seguramente notará. ¿Qué te conviene hacer?
-a) No mencionarlo y esperar que nadie pregunte.
-b) Mencionarlo, explicar por qué vale la pena y cómo se puede manejar.
-c) Mencionarlo rápido al final para que no se note.
-R: b · Presentar el argumento contrario y refutarlo es más persuasivo que ignorarlo.
-
-P: Tu audiencia tiene poco tiempo y poco interés en el tema. Según el modelo de probabilidad de elaboración, ¿qué pasa?
-a) Analiza con cuidado cada argumento.
-b) Se guía más por señales superficiales, así que debes hacer que el tema le importe.
-c) Rechaza cualquier propuesta.
-R: b · Con baja motivación, la audiencia procesa menos; conectar el tema con sus intereses aumenta la atención a tus argumentos.
-
-P: ¿En qué paso de la secuencia de Monroe describes cómo será la situación si se adopta tu propuesta?
-a) Necesidad.
-b) Satisfacción.
-c) Visualización.
-R: c · La visualización ayuda a la audiencia a imaginar el resultado, positivo o negativo, antes de pedirle actuar.
-
 ## Mi fortaleza de hoy y mi siguiente mejora
 
 ? Mi fortaleza de hoy fue…

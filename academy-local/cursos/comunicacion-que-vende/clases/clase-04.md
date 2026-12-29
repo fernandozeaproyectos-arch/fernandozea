@@ -85,26 +85,6 @@ Una coach de carrera ofrece sesiones de orientación profesional.
 - **Lo que practicaste:** traducir características a beneficios y trabajos, escribir tu propuesta de valor y grabarla con su prueba.
 - **En la siguiente clase:** aprenderás a usar los principios de la influencia con ética en tus ventas.
 
-## Comprueba lo aprendido
-
-P: ¿Cuál de estas frases es una propuesta de valor más fuerte?
-a) “Ofrezco servicios de calidad para todo tipo de personas.”
-b) “Ayudo a emprendedores que venden en línea a responder mensajes en minutos y no en días, mediante un sistema de respuestas que su equipo aprende en una tarde.”
-c) “Somos los mejores del mercado.”
-R: b · Es específica sobre el cliente, el problema, el resultado y el cómo. Las otras dos podrían decirlas cualquiera.
-
-P: Tu producto tiene doce características. Tienes dos minutos con un cliente. ¿Qué haces?
-a) Mencionas las doce rápidamente.
-b) Eliges los dos o tres beneficios que más le importan a ese cliente según lo que te contó.
-c) Le das un folleto y le pides que lo lea.
-R: b · El cliente necesita saber qué gana él. Elegir los beneficios que le importan demuestra que escuchaste.
-
-P: Un cliente obtuvo un resultado excepcional con tu servicio. ¿Cómo lo usas como testimonio?
-a) Lo presentas como el resultado que obtendrá cualquier persona.
-b) Pides su autorización y aclaras que es un caso destacado, junto con el resultado típico.
-c) Lo usas sin preguntarle, porque es cierto.
-R: b · Un testimonio honesto es real, autorizado y no se presenta como garantía cuando no es el resultado típico.
-
 ## Mi fortaleza de hoy y mi siguiente mejora
 
 ? Mi fortaleza de hoy fue…

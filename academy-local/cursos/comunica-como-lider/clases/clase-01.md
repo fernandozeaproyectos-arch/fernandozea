@@ -107,26 +107,6 @@ Guarda tu grabación y tus calificaciones: son tu punto de comparación para la 
 - **Lo que practicaste:** grabaste tu autopresentación y un diagnóstico sobre un proyecto real, y los calificaste con la rúbrica del curso.
 - **En la siguiente clase:** aprenderás a ordenar cualquier mensaje de trabajo con la conclusión primero.
 
-## Comprueba lo aprendido
-
-P: Tienes cinco minutos en la junta para pedir más presupuesto. ¿Cómo te conviene empezar?
-a) Con la historia completa del proyecto para que entiendan el contexto.
-b) Con la cantidad que necesitas, para qué y qué pasa si se aprueba.
-c) Con una broma para relajar el ambiente y luego los antecedentes.
-R: b · Quien decide necesita saber primero qué se le pide y por qué. El contexto llega después, si lo piden.
-
-P: Un colega muy preparado expone con datos impecables, pero el equipo lo describe como “frío” y nadie se compromete con sus propuestas. ¿Qué dimensión le conviene reforzar?
-a) Competencia: necesita más datos.
-b) Calidez: mostrar que entiende y le importan las preocupaciones del equipo.
-c) Ninguna: el problema es del equipo.
-R: b · Percibimos a las personas por calidez y competencia. Con mucha competencia y poca calidez se gana respeto, pero no compromiso.
-
-P: Terminas una presentación de avance con “eso es todo, gracias”. ¿Qué le faltó?
-a) Un cierre más emotivo.
-b) Una decisión o acción concreta: qué se aprueba, quién lo hace y para cuándo.
-c) Repetir los antecedentes.
-R: b · En el trabajo, una presentación sin siguiente paso deja el tema en el aire. Cierra con una decisión, un responsable y una fecha.
-
 ## Mi fortaleza de hoy y mi siguiente mejora
 
 ? Mi fortaleza de hoy fue…

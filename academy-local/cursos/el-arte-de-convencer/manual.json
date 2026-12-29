@@ -267,70 +267,6 @@
     },
     {
      "kind": "heading",
-     "text": "Comprueba lo aprendido"
-    },
-    {
-     "kind": "paragraph",
-     "text": "Un vendedor te dice que “solo quedan dos lugares” para un taller, aunque sabe que hay veinte disponibles. ¿Cómo se clasifica según la prueba de la luz?"
-    },
-    {
-     "kind": "paragraph",
-     "text": "a) Persuasión, porque solo usa la emoción para motivar."
-    },
-    {
-     "kind": "paragraph",
-     "text": "b) Manipulación, porque necesita que no sepas la verdad para que funcione."
-    },
-    {
-     "kind": "paragraph",
-     "text": "c) Persuasión, porque no dijo nada sobre el contenido del taller."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Respuesta: b) La urgencia falsa solo funciona si ocultas la realidad. Si la audiencia supiera lo que hiciste, no lo aceptaría."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Presentas una propuesta llena de cifras correctas, pero tu equipo la recibe con frialdad y nadie se compromete. ¿Qué es lo más probable que falte?"
-    },
-    {
-     "kind": "paragraph",
-     "text": "a) Más cifras para reforzar la lógica."
-    },
-    {
-     "kind": "paragraph",
-     "text": "b) Conectar la propuesta con lo que le importa al equipo y mostrar tu compromiso con él."
-    },
-    {
-     "kind": "paragraph",
-     "text": "c) Hablar con más autoridad para imponer la decisión."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Respuesta: b) Los datos sostienen la idea, pero sin emoción legítima ni credibilidad (calidez y competencia) la gente no se mueve."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Estás preparando tu diagnóstico y piensas exagerar un poco un riesgo para que tu propuesta suene más urgente. ¿Qué te conviene hacer?"
-    },
-    {
-     "kind": "paragraph",
-     "text": "a) Exagerarlo, porque así funciona la persuasión."
-    },
-    {
-     "kind": "paragraph",
-     "text": "b) Presentar el riesgo real con su dato y explicar por qué importa."
-    },
-    {
-     "kind": "paragraph",
-     "text": "c) Evitar mencionar cualquier riesgo."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Respuesta: b) Un riesgo real bien explicado persuade y pasa la prueba de la luz; exagerarlo destruye tu credibilidad cuando alguien lo verifica."
-    },
-    {
-     "kind": "heading",
      "text": "Mi fortaleza de hoy y mi siguiente mejora"
     },
     {
@@ -422,38 +358,7 @@
      "text": "**Cómo se revisa:** el Coach Interactivo analiza tu entrega al instante (ritmo, pausas, muletillas, mensaje y estructura). En autodidacta, tu instructor evalúa tu avance en vivo en las clases 1, 6 y 12; en la mentoría en vivo, además revisa cada entrega con la rúbrica del curso y te envía un informe. Entregar la práctica de cada clase es requisito para tu diploma."
     }
    ],
-   "quiz": [
-    {
-     "question": "Un vendedor te dice que “solo quedan dos lugares” para un taller, aunque sabe que hay veinte disponibles. ¿Cómo se clasifica según la prueba de la luz?",
-     "options": [
-      "Persuasión, porque solo usa la emoción para motivar.",
-      "Manipulación, porque necesita que no sepas la verdad para que funcione.",
-      "Persuasión, porque no dijo nada sobre el contenido del taller."
-     ],
-     "answer": "b",
-     "explanation": "La urgencia falsa solo funciona si ocultas la realidad. Si la audiencia supiera lo que hiciste, no lo aceptaría."
-    },
-    {
-     "question": "Presentas una propuesta llena de cifras correctas, pero tu equipo la recibe con frialdad y nadie se compromete. ¿Qué es lo más probable que falte?",
-     "options": [
-      "Más cifras para reforzar la lógica.",
-      "Conectar la propuesta con lo que le importa al equipo y mostrar tu compromiso con él.",
-      "Hablar con más autoridad para imponer la decisión."
-     ],
-     "answer": "b",
-     "explanation": "Los datos sostienen la idea, pero sin emoción legítima ni credibilidad (calidez y competencia) la gente no se mueve."
-    },
-    {
-     "question": "Estás preparando tu diagnóstico y piensas exagerar un poco un riesgo para que tu propuesta suene más urgente. ¿Qué te conviene hacer?",
-     "options": [
-      "Exagerarlo, porque así funciona la persuasión.",
-      "Presentar el riesgo real con su dato y explicar por qué importa.",
-      "Evitar mencionar cualquier riesgo."
-     ],
-     "answer": "b",
-     "explanation": "Un riesgo real bien explicado persuade y pasa la prueba de la luz; exagerarlo destruye tu credibilidad cuando alguien lo verifica."
-    }
-   ],
+   "quiz": [],
    "assignment": {
     "prompt": "Autopresentación y diagnóstico: preséntate en unos 20 segundos (tu nombre, a qué te dedicas y qué te trajo al curso) y después convence a la persona real que tienes en mente de la idea que elegiste, con tu conclusión, una razón y lo que ella gana.",
     "minSeconds": 90,
@@ -682,70 +587,6 @@
     },
     {
      "kind": "heading",
-     "text": "Comprueba lo aprendido"
-    },
-    {
-     "kind": "paragraph",
-     "text": "Vas a proponer a tu equipo un cambio que modificará su horario de trabajo. ¿Qué tipo de mensaje tiene más probabilidad de funcionar?"
-    },
-    {
-     "kind": "paragraph",
-     "text": "a) Uno breve y entusiasta, con la frase “confíen en mí”."
-    },
-    {
-     "kind": "paragraph",
-     "text": "b) Uno con razones claras, datos verificables y respuesta a sus dudas, porque el tema les afecta directamente."
-    },
-    {
-     "kind": "paragraph",
-     "text": "c) Uno que destaque que la mayoría de las empresas ya lo hace."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Respuesta: b) Cuando el tema afecta directamente a la audiencia, tiende a procesarlo por la ruta central y analiza la calidad de los argumentos."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Convences a todo tu equipo de una idea, pero la directora la rechaza en cinco minutos. ¿Qué parte del análisis de audiencia probablemente faltó?"
-    },
-    {
-     "kind": "paragraph",
-     "text": "a) Identificar quién decide y qué le importa a esa persona."
-    },
-    {
-     "kind": "paragraph",
-     "text": "b) Agregar más emoción a la presentación."
-    },
-    {
-     "kind": "paragraph",
-     "text": "c) Hacer la presentación más larga."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Respuesta: a) Persuadir al grupo equivocado es un error frecuente. Primero identifica quién decide y qué necesita oír."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Al preparar tu mapa de empatía descubres que tu propuesta le genera a tu audiencia un costo que no habías considerado. ¿Qué haces?"
-    },
-    {
-     "kind": "paragraph",
-     "text": "a) Ocultar el costo para no debilitar la propuesta."
-    },
-    {
-     "kind": "paragraph",
-     "text": "b) Ajustar la propuesta o presentar el costo con honestidad y explicar por qué vale la pena."
-    },
-    {
-     "kind": "paragraph",
-     "text": "c) Cambiar de audiencia hasta encontrar a alguien que no lo note."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Respuesta: b) Cuestionar tu propia idea es parte del método. Ocultar el costo no pasaría la prueba de la luz."
-    },
-    {
-     "kind": "heading",
      "text": "Mi fortaleza de hoy y mi siguiente mejora"
     },
     {
@@ -837,38 +678,7 @@
      "text": "**Cómo se revisa:** el Coach Interactivo analiza tu entrega al instante (ritmo, pausas, muletillas, mensaje y estructura). En autodidacta, tu instructor evalúa tu avance en vivo en las clases 1, 6 y 12; en la mentoría en vivo, además revisa cada entrega con la rúbrica del curso y te envía un informe. Entregar la práctica de cada clase es requisito para tu diploma."
     }
    ],
-   "quiz": [
-    {
-     "question": "Vas a proponer a tu equipo un cambio que modificará su horario de trabajo. ¿Qué tipo de mensaje tiene más probabilidad de funcionar?",
-     "options": [
-      "Uno breve y entusiasta, con la frase “confíen en mí”.",
-      "Uno con razones claras, datos verificables y respuesta a sus dudas, porque el tema les afecta directamente.",
-      "Uno que destaque que la mayoría de las empresas ya lo hace."
-     ],
-     "answer": "b",
-     "explanation": "Cuando el tema afecta directamente a la audiencia, tiende a procesarlo por la ruta central y analiza la calidad de los argumentos."
-    },
-    {
-     "question": "Convences a todo tu equipo de una idea, pero la directora la rechaza en cinco minutos. ¿Qué parte del análisis de audiencia probablemente faltó?",
-     "options": [
-      "Identificar quién decide y qué le importa a esa persona.",
-      "Agregar más emoción a la presentación.",
-      "Hacer la presentación más larga."
-     ],
-     "answer": "a",
-     "explanation": "Persuadir al grupo equivocado es un error frecuente. Primero identifica quién decide y qué necesita oír."
-    },
-    {
-     "question": "Al preparar tu mapa de empatía descubres que tu propuesta le genera a tu audiencia un costo que no habías considerado. ¿Qué haces?",
-     "options": [
-      "Ocultar el costo para no debilitar la propuesta.",
-      "Ajustar la propuesta o presentar el costo con honestidad y explicar por qué vale la pena.",
-      "Cambiar de audiencia hasta encontrar a alguien que no lo note."
-     ],
-     "answer": "b",
-     "explanation": "Cuestionar tu propia idea es parte del método. Ocultar el costo no pasaría la prueba de la luz."
-    }
-   ],
+   "quiz": [],
    "assignment": {
     "prompt": "Explica tu propuesta empezando por lo que gana tu audiencia y respondiendo a la objeción más fuerte.",
     "minSeconds": 50,
@@ -1105,70 +915,6 @@
     },
     {
      "kind": "heading",
-     "text": "Comprueba lo aprendido"
-    },
-    {
-     "kind": "paragraph",
-     "text": "Tienes cinco minutos con un director para proponer un proyecto. ¿Cómo empiezas?"
-    },
-    {
-     "kind": "paragraph",
-     "text": "a) Con la historia de cómo surgió la idea, para generar interés."
-    },
-    {
-     "kind": "paragraph",
-     "text": "b) Con la propuesta y lo que necesitas de él, y después las razones."
-    },
-    {
-     "kind": "paragraph",
-     "text": "c) Con todos los datos del diagnóstico para que vea que estudiaste el tema."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Respuesta: b) Con poco tiempo, la conclusión primero permite que quien decide entienda de inmediato qué se le pide y evalúe las razones con ese contexto."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Preparaste ocho razones a favor de tu propuesta. ¿Qué te conviene hacer al presentarla oralmente?"
-    },
-    {
-     "kind": "paragraph",
-     "text": "a) Decir las ocho para demostrar que tu propuesta es muy sólida."
-    },
-    {
-     "kind": "paragraph",
-     "text": "b) Agruparlas en tres familias o elegir las tres más fuertes."
-    },
-    {
-     "kind": "paragraph",
-     "text": "c) Decirlas rápido para que alcance el tiempo."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Respuesta: b) La memoria de trabajo mantiene alrededor de cuatro unidades a la vez. Más ideas sueltas se pierden y diluyen las más fuertes."
-    },
-    {
-     "kind": "paragraph",
-     "text": "En una junta, explicas tu propuesta y notas que la gente se pierde a la mitad. ¿Qué recurso ayuda más en ese momento?"
-    },
-    {
-     "kind": "paragraph",
-     "text": "a) Una señal de ruta y una recapitulación breve: “Llevamos dos razones; falta la última”."
-    },
-    {
-     "kind": "paragraph",
-     "text": "b) Hablar más rápido para terminar antes."
-    },
-    {
-     "kind": "paragraph",
-     "text": "c) Agregar un dato nuevo que sorprenda."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Respuesta: a) Al hablar, la audiencia no puede volver atrás. Las señales de ruta le muestran dónde está y le devuelven el mapa."
-    },
-    {
-     "kind": "heading",
      "text": "Mi fortaleza de hoy y mi siguiente mejora"
     },
     {
@@ -1268,38 +1014,7 @@
      "text": "**Cómo se revisa:** el Coach Interactivo analiza tu entrega al instante (ritmo, pausas, muletillas, mensaje y estructura). En autodidacta, tu instructor evalúa tu avance en vivo en las clases 1, 6 y 12; en la mentoría en vivo, además revisa cada entrega con la rúbrica del curso y te envía un informe. Entregar la práctica de cada clase es requisito para tu diploma."
     }
    ],
-   "quiz": [
-    {
-     "question": "Tienes cinco minutos con un director para proponer un proyecto. ¿Cómo empiezas?",
-     "options": [
-      "Con la historia de cómo surgió la idea, para generar interés.",
-      "Con la propuesta y lo que necesitas de él, y después las razones.",
-      "Con todos los datos del diagnóstico para que vea que estudiaste el tema."
-     ],
-     "answer": "b",
-     "explanation": "Con poco tiempo, la conclusión primero permite que quien decide entienda de inmediato qué se le pide y evalúe las razones con ese contexto."
-    },
-    {
-     "question": "Preparaste ocho razones a favor de tu propuesta. ¿Qué te conviene hacer al presentarla oralmente?",
-     "options": [
-      "Decir las ocho para demostrar que tu propuesta es muy sólida.",
-      "Agruparlas en tres familias o elegir las tres más fuertes.",
-      "Decirlas rápido para que alcance el tiempo."
-     ],
-     "answer": "b",
-     "explanation": "La memoria de trabajo mantiene alrededor de cuatro unidades a la vez. Más ideas sueltas se pierden y diluyen las más fuertes."
-    },
-    {
-     "question": "En una junta, explicas tu propuesta y notas que la gente se pierde a la mitad. ¿Qué recurso ayuda más en ese momento?",
-     "options": [
-      "Una señal de ruta y una recapitulación breve: “Llevamos dos razones; falta la última”.",
-      "Hablar más rápido para terminar antes.",
-      "Agregar un dato nuevo que sorprenda."
-     ],
-     "answer": "a",
-     "explanation": "Al hablar, la audiencia no puede volver atrás. Las señales de ruta le muestran dónde está y le devuelven el mapa."
-    }
-   ],
+   "quiz": [],
    "assignment": {
     "prompt": "Tu mensaje en pirámide: conclusión en la primera frase, señales de ruta, recapitulación y una petición concreta.",
     "minSeconds": 50,
@@ -1568,70 +1283,6 @@
     },
     {
      "kind": "heading",
-     "text": "Comprueba lo aprendido"
-    },
-    {
-     "kind": "paragraph",
-     "text": "Presentas datos correctos y verificables, pero tu jefe sigue sin aceptar tu propuesta. ¿Dónde está probablemente el desacuerdo?"
-    },
-    {
-     "kind": "paragraph",
-     "text": "a) En la garantía: la regla que conecta tus datos con tu conclusión."
-    },
-    {
-     "kind": "paragraph",
-     "text": "b) En la cantidad de datos: necesitas el doble."
-    },
-    {
-     "kind": "paragraph",
-     "text": "c) En tu tono de voz."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Respuesta: a) Si tu audiencia no comparte la regla que une los datos con la conclusión, los datos no bastan. Hazla explícita y respáldala."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Un anuncio de un suplemento cita a un actor famoso que asegura que “cambió su vida”. ¿Cómo evalúas esa fuente?"
-    },
-    {
-     "kind": "paragraph",
-     "text": "a) Es confiable, porque es una persona reconocida."
-    },
-    {
-     "kind": "paragraph",
-     "text": "b) Es una falsa autoridad: no es experto en salud y además tiene un interés económico."
-    },
-    {
-     "kind": "paragraph",
-     "text": "c) Es válida si lo dice con mucha seguridad."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Respuesta: b) Ser reconocido en un campo no da autoridad en otro, y el pago por el anuncio es un conflicto de interés."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Tu argumento depende de cuatro pasos encadenados. Un colega demuestra que el segundo paso es dudoso. ¿Qué te conviene?"
-    },
-    {
-     "kind": "paragraph",
-     "text": "a) Insistir en los otros pasos para que nadie note el problema."
-    },
-    {
-     "kind": "paragraph",
-     "text": "b) Reconocer el problema y fortalecer la conclusión con una razón independiente que no dependa de esa cadena."
-    },
-    {
-     "kind": "paragraph",
-     "text": "c) Agregar dos pasos más a la cadena."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Respuesta: b) Las cadenas son tan fuertes como su eslabón más débil. Las razones convergentes hacen que tu conclusión resista aunque una falle."
-    },
-    {
-     "kind": "heading",
      "text": "Mi fortaleza de hoy y mi siguiente mejora"
     },
     {
@@ -1727,38 +1378,7 @@
      "text": "**Cómo se revisa:** el Coach Interactivo analiza tu entrega al instante (ritmo, pausas, muletillas, mensaje y estructura). En autodidacta, tu instructor evalúa tu avance en vivo en las clases 1, 6 y 12; en la mentoría en vivo, además revisa cada entrega con la rúbrica del curso y te envía un informe. Entregar la práctica de cada clase es requisito para tu diploma."
     }
    ],
-   "quiz": [
-    {
-     "question": "Presentas datos correctos y verificables, pero tu jefe sigue sin aceptar tu propuesta. ¿Dónde está probablemente el desacuerdo?",
-     "options": [
-      "En la garantía: la regla que conecta tus datos con tu conclusión.",
-      "En la cantidad de datos: necesitas el doble.",
-      "En tu tono de voz."
-     ],
-     "answer": "a",
-     "explanation": "Si tu audiencia no comparte la regla que une los datos con la conclusión, los datos no bastan. Hazla explícita y respáldala."
-    },
-    {
-     "question": "Un anuncio de un suplemento cita a un actor famoso que asegura que “cambió su vida”. ¿Cómo evalúas esa fuente?",
-     "options": [
-      "Es confiable, porque es una persona reconocida.",
-      "Es una falsa autoridad: no es experto en salud y además tiene un interés económico.",
-      "Es válida si lo dice con mucha seguridad."
-     ],
-     "answer": "b",
-     "explanation": "Ser reconocido en un campo no da autoridad en otro, y el pago por el anuncio es un conflicto de interés."
-    },
-    {
-     "question": "Tu argumento depende de cuatro pasos encadenados. Un colega demuestra que el segundo paso es dudoso. ¿Qué te conviene?",
-     "options": [
-      "Insistir en los otros pasos para que nadie note el problema.",
-      "Reconocer el problema y fortalecer la conclusión con una razón independiente que no dependa de esa cadena.",
-      "Agregar dos pasos más a la cadena."
-     ],
-     "answer": "b",
-     "explanation": "Las cadenas son tan fuertes como su eslabón más débil. Las razones convergentes hacen que tu conclusión resista aunque una falle."
-    }
-   ],
+   "quiz": [],
    "assignment": {
     "prompt": "Tu argumento completo con las seis piezas de Toulmin, en voz alta.",
     "minSeconds": 80,
@@ -2007,70 +1627,6 @@
     },
     {
      "kind": "heading",
-     "text": "Comprueba lo aprendido"
-    },
-    {
-     "kind": "paragraph",
-     "text": "En una junta, alguien responde a tu propuesta: “Claro, como tú no tienes hijos, no entiendes lo que es trabajar con horarios fijos”. ¿Qué tipo de falacia es y cómo respondes?"
-    },
-    {
-     "kind": "paragraph",
-     "text": "a) Hombre de paja; respondes atacando su experiencia."
-    },
-    {
-     "kind": "paragraph",
-     "text": "b) Contra la persona; respondes regresando al argumento: “Puede ser; revisemos si los datos del horario sostienen o no la propuesta”."
-    },
-    {
-     "kind": "paragraph",
-     "text": "c) Efecto de arrastre; respondes que todos están de acuerdo contigo."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Respuesta: b) Ataca a quien argumenta, no al argumento. Volver al tema con calma desactiva la falacia sin escalar el conflicto."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Un banco anuncia: “9 de cada 10 clientes aprueban nuestro servicio”. Otro dice: “Uno de cada diez clientes está insatisfecho”. ¿Qué está pasando?"
-    },
-    {
-     "kind": "paragraph",
-     "text": "a) El primer banco tiene mejor servicio."
-    },
-    {
-     "kind": "paragraph",
-     "text": "b) Es el mismo dato con diferente encuadre; conviene buscar otra información para comparar."
-    },
-    {
-     "kind": "paragraph",
-     "text": "c) El segundo banco miente."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Respuesta: b) Los números son equivalentes. El encuadre cambia la impresión, no los hechos."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Detectas que el argumento de un colega usa una generalización apresurada. ¿Qué conclusión es correcta?"
-    },
-    {
-     "kind": "paragraph",
-     "text": "a) Su conclusión es falsa."
-    },
-    {
-     "kind": "paragraph",
-     "text": "b) Ese razonamiento no basta para probar su conclusión; hacen falta más casos o mejores datos."
-    },
-    {
-     "kind": "paragraph",
-     "text": "c) No vale la pena seguir hablando con él."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Respuesta: b) Una falacia invalida el razonamiento, no necesariamente la conclusión. Pide mejores razones en lugar de descartar la idea."
-    },
-    {
-     "kind": "heading",
      "text": "Mi fortaleza de hoy y mi siguiente mejora"
     },
     {
@@ -2162,38 +1718,7 @@
      "text": "**Cómo se revisa:** el Coach Interactivo analiza tu entrega al instante (ritmo, pausas, muletillas, mensaje y estructura). En autodidacta, tu instructor evalúa tu avance en vivo en las clases 1, 6 y 12; en la mentoría en vivo, además revisa cada entrega con la rúbrica del curso y te envía un informe. Entregar la práctica de cada clase es requisito para tu diploma."
     }
    ],
-   "quiz": [
-    {
-     "question": "En una junta, alguien responde a tu propuesta: “Claro, como tú no tienes hijos, no entiendes lo que es trabajar con horarios fijos”. ¿Qué tipo de falacia es y cómo respondes?",
-     "options": [
-      "Hombre de paja; respondes atacando su experiencia.",
-      "Contra la persona; respondes regresando al argumento: “Puede ser; revisemos si los datos del horario sostienen o no la propuesta”.",
-      "Efecto de arrastre; respondes que todos están de acuerdo contigo."
-     ],
-     "answer": "b",
-     "explanation": "Ataca a quien argumenta, no al argumento. Volver al tema con calma desactiva la falacia sin escalar el conflicto."
-    },
-    {
-     "question": "Un banco anuncia: “9 de cada 10 clientes aprueban nuestro servicio”. Otro dice: “Uno de cada diez clientes está insatisfecho”. ¿Qué está pasando?",
-     "options": [
-      "El primer banco tiene mejor servicio.",
-      "Es el mismo dato con diferente encuadre; conviene buscar otra información para comparar.",
-      "El segundo banco miente."
-     ],
-     "answer": "b",
-     "explanation": "Los números son equivalentes. El encuadre cambia la impresión, no los hechos."
-    },
-    {
-     "question": "Detectas que el argumento de un colega usa una generalización apresurada. ¿Qué conclusión es correcta?",
-     "options": [
-      "Su conclusión es falsa.",
-      "Ese razonamiento no basta para probar su conclusión; hacen falta más casos o mejores datos.",
-      "No vale la pena seguir hablando con él."
-     ],
-     "answer": "b",
-     "explanation": "Una falacia invalida el razonamiento, no necesariamente la conclusión. Pide mejores razones en lugar de descartar la idea."
-    }
-   ],
+   "quiz": [],
    "assignment": {
     "prompt": "Explica qué intenta provocar el mensaje que analizaste, qué falacias o encuadres usa y cómo lo detectaste.",
     "minSeconds": 80,
@@ -2438,67 +1963,203 @@
     },
     {
      "kind": "heading",
-     "text": "Comprueba lo aprendido"
+     "text": "Evaluación de mitad de curso"
     },
     {
      "kind": "paragraph",
-     "text": "Quieres convencer a tu municipio de instalar un semáforo y tienes la historia de un accidente grave en ese cruce. ¿Cómo la usas con integridad?"
+     "text": "Esta evaluación revisa lo que trabajaste en las clases 1 a 6: persuadir sin manipular, tu audiencia, la arquitectura del mensaje, argumentos sólidos, falacias y encuadres, e historias que convencen. Responde pensando en cómo lo aplicarías hoy."
     },
     {
      "kind": "paragraph",
-     "text": "a) La cuentas como si ocurriera cada semana para generar urgencia."
+     "text": "Presentaste a tu equipo una propuesta con datos impecables, pero nadie se entusiasmó y todo siguió igual. Según los tres caminos de Aristóteles, ¿qué te faltó probablemente?"
     },
     {
      "kind": "paragraph",
-     "text": "b) La cuentas tal como pasó y la acompañas con el dato real de incidentes en ese cruce."
+     "text": "a) Más datos y gráficas, porque la lógica bien documentada es lo único que de verdad convence a un equipo profesional."
     },
     {
      "kind": "paragraph",
-     "text": "c) La omites porque las historias son manipulación."
+     "text": "b) Recordarles tu experiencia en el área para que confíen en tu criterio."
     },
     {
      "kind": "paragraph",
-     "text": "Respuesta: b) La historia da rostro al problema y el dato muestra su dimensión real. Exagerar la frecuencia sería usar la disponibilidad para engañar."
+     "text": "c) Conectar la propuesta con lo que a tu equipo le importa: el camino de la emoción."
     },
     {
      "kind": "paragraph",
-     "text": "Tu discurso tiene una historia muy emotiva, pero al terminar la audiencia no sabe qué propones. ¿Qué falló?"
+     "text": "d) Un tono más dramático para que sintieran la urgencia del problema."
     },
     {
      "kind": "paragraph",
-     "text": "a) La historia no estaba conectada con un mensaje ni con una llamada a la acción concreta."
+     "text": "Respuesta: c) Solo lógica suena frío y no mueve a nadie; el pathos no es dramatismo, es conectar la idea con lo que a la gente le importa, y apelar solo a tu credibilidad pide fe en lugar de razones."
     },
     {
      "kind": "paragraph",
-     "text": "b) La historia era demasiado corta."
+     "text": "Al llenar el mapa de empatía de tu cliente descubres que tu propuesta, tal como está, no le conviene. ¿Qué haces?"
     },
     {
      "kind": "paragraph",
-     "text": "c) Faltaron más estadísticas al principio."
+     "text": "a) Cuestionas tu propuesta y la ajustas o reconsideras antes de defenderla."
     },
     {
      "kind": "paragraph",
-     "text": "Respuesta: a) Una historia persuasiva sirve a un argumento. Sin mensaje y sin petición clara, conmueve pero no mueve."
+     "text": "b) Buscas qué miedos del cliente puedes usar para que la acepte de todos modos."
     },
     {
      "kind": "paragraph",
-     "text": "Después de contar tu historia, piensas leer una tabla con diez cifras. ¿Qué te conviene?"
+     "text": "c) La presentas igual, porque tu trabajo es convencer al cliente, no decidir por él qué le conviene o qué no."
     },
     {
      "kind": "paragraph",
-     "text": "a) Leer las diez para que nadie dude."
+     "text": "d) Omites del mapa la parte que no te conviene para no desanimarte."
     },
     {
      "kind": "paragraph",
-     "text": "b) Elegir una cifra clara y conectarla con el personaje de la historia."
+     "text": "Respuesta: a) El mapa de empatía no sirve para encontrar “botones” que apretar, sino para que la propuesta responda a necesidades reales; si no le conviene a esa audiencia, esa también es una respuesta valiosa."
     },
     {
      "kind": "paragraph",
-     "text": "c) No dar ninguna evidencia para no romper la emoción."
+     "text": "Tienes siete razones para justificar la compra de un nuevo sistema y solo diez minutos para presentarlas en voz alta. ¿Qué haces?"
     },
     {
      "kind": "paragraph",
-     "text": "Respuesta: b) Demasiados números pueden enfriar el efecto de la historia; ninguno deja el caso sin respaldo. Una cifra bien conectada integra emoción y lógica."
+     "text": "a) Las presentas todas, una por una, porque más razones demuestran que analizaste a fondo y te protegen de cualquier objeción."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) Presentas las siete rápido, para que alcance el tiempo."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) Escoges una sola razón, la más fuerte, y descartas el resto."
+    },
+    {
+     "kind": "paragraph",
+     "text": "d) Las agrupas en tres familias o eliges las más fuertes, con una conclusión arriba y señales de ruta."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: d) Para ideas nuevas escuchadas una sola vez el límite práctico ronda las cuatro unidades; una conclusión con dos a cuatro ideas de apoyo, agrupadas y anunciadas, es lo que la audiencia puede seguir."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Tienes tres razones sólidas para tu propuesta y un colega te sugiere añadir otras cuatro “por si acaso”, aunque son débiles. ¿Qué dice la evidencia?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) Que conviene añadirlas, porque cada razón adicional suma un poco de convencimiento y cubre a quienes no compartan las primeras."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) Que pueden debilitar el conjunto: la información que no aporta diluye la fuerza de los argumentos buenos."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) Que da igual, porque la audiencia solo recuerda la primera razón."
+    },
+    {
+     "kind": "paragraph",
+     "text": "d) Que conviene añadirlas al inicio para que las fuertes queden al final."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: b) El efecto de dilución muestra que agregar información poco relevante hace que se saquen conclusiones menos firmes de la relevante, y ante una audiencia atenta un argumento flojo resta."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Para tu presentación encuentras un estudio que dice que un suplemento mejora la concentración. Lo financió la empresa que lo vende y no tiene autores identificables. ¿Qué haces?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) No lo usas como prueba: quién lo dice, cómo lo sabe y qué gana son señales de alerta."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) Lo usas, porque cualquier estudio es mejor que ningún dato."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) Lo usas aclarando que es “un estudio reciente”, sin mencionar quién lo financió, porque el dato en sí es lo que importa."
+    },
+    {
+     "kind": "paragraph",
+     "text": "d) Lo usas si una celebridad conocida también recomienda el suplemento."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: a) Las cuatro preguntas de la fuente (quién, cómo lo sabe, qué gana y cuándo) revelan un conflicto de interés y la falta de método; sumar a una celebridad que no es experta en el tema solo añade una falsa autoridad."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Un compañero defiende una buena idea, pero su argumento incluye un ataque personal a quien piensa distinto. ¿Cuál es la conclusión correcta?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) Que su idea es falsa, porque se apoya en una falacia."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) Que su idea es verdadera, porque al menos la defiende con convicción."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) Que ese razonamiento no prueba la conclusión, pero ella podría ser cierta; conviene preguntar qué otras razones hay."
+    },
+    {
+     "kind": "paragraph",
+     "text": "d) Que lo correcto es decirle en público “eso es una falacia”, para cerrar la discusión rápido y que el grupo no se confunda."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: c) Señalar una falacia muestra que ese razonamiento no prueba la conclusión, no que la conclusión sea falsa (la “falacia de la falacia”); preguntar por otras razones mantiene la conversación productiva."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Un médico te dice que un tratamiento “tiene 90 % de éxito” y otro que “falla en uno de cada diez casos”. ¿Qué está pasando?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) Uno de los dos está mintiendo, porque los datos no coinciden."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) Es la misma información con distinto encuadre, y el encuadre puede cambiar la decisión aunque los números sean idénticos."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) El segundo médico es más honesto, porque los datos negativos siempre son más confiables."
+    },
+    {
+     "kind": "paragraph",
+     "text": "d) El primer médico está usando una falacia de autoridad."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: b) El encuadre elige qué parte de la verdad se ilumina; describir lo mismo como éxito o como fracaso puede invertir preferencias, como mostró el experimento de vidas salvadas frente a vidas perdidas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Contaste la historia de una madre que encontró empleo gracias a tu programa, y ahora quieres sumar evidencia. ¿Cómo integras los datos?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) Agregas una tabla con todas las cifras del programa al final de la historia, para que la audiencia vea la evidencia completa y compare."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) No agregas ningún dato, porque los números siempre enfrían la emoción."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) Empiezas con todas las estadísticas y dejas la historia para el cierre."
+    },
+    {
+     "kind": "paragraph",
+     "text": "d) Una cifra clara conectada al personaje (“como ella, una de cada cuatro participantes…”) y después tu llamada a la acción."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: d) Una avalancha de cifras puede apagar el efecto de la historia, pero quitar la evidencia la deja sin sustento; la solución es integrar una cifra clara, conectada al personaje, y cerrar con una petición."
     },
     {
      "kind": "heading",
@@ -2599,34 +2260,92 @@
    ],
    "quiz": [
     {
-     "question": "Quieres convencer a tu municipio de instalar un semáforo y tienes la historia de un accidente grave en ese cruce. ¿Cómo la usas con integridad?",
+     "question": "Presentaste a tu equipo una propuesta con datos impecables, pero nadie se entusiasmó y todo siguió igual. Según los tres caminos de Aristóteles, ¿qué te faltó probablemente?",
      "options": [
-      "La cuentas como si ocurriera cada semana para generar urgencia.",
-      "La cuentas tal como pasó y la acompañas con el dato real de incidentes en ese cruce.",
-      "La omites porque las historias son manipulación."
+      "Más datos y gráficas, porque la lógica bien documentada es lo único que de verdad convence a un equipo profesional.",
+      "Recordarles tu experiencia en el área para que confíen en tu criterio.",
+      "Conectar la propuesta con lo que a tu equipo le importa: el camino de la emoción.",
+      "Un tono más dramático para que sintieran la urgencia del problema."
      ],
-     "answer": "b",
-     "explanation": "La historia da rostro al problema y el dato muestra su dimensión real. Exagerar la frecuencia sería usar la disponibilidad para engañar."
+     "answer": "c",
+     "explanation": "Solo lógica suena frío y no mueve a nadie; el pathos no es dramatismo, es conectar la idea con lo que a la gente le importa, y apelar solo a tu credibilidad pide fe en lugar de razones."
     },
     {
-     "question": "Tu discurso tiene una historia muy emotiva, pero al terminar la audiencia no sabe qué propones. ¿Qué falló?",
+     "question": "Al llenar el mapa de empatía de tu cliente descubres que tu propuesta, tal como está, no le conviene. ¿Qué haces?",
      "options": [
-      "La historia no estaba conectada con un mensaje ni con una llamada a la acción concreta.",
-      "La historia era demasiado corta.",
-      "Faltaron más estadísticas al principio."
+      "Cuestionas tu propuesta y la ajustas o reconsideras antes de defenderla.",
+      "Buscas qué miedos del cliente puedes usar para que la acepte de todos modos.",
+      "La presentas igual, porque tu trabajo es convencer al cliente, no decidir por él qué le conviene o qué no.",
+      "Omites del mapa la parte que no te conviene para no desanimarte."
      ],
      "answer": "a",
-     "explanation": "Una historia persuasiva sirve a un argumento. Sin mensaje y sin petición clara, conmueve pero no mueve."
+     "explanation": "El mapa de empatía no sirve para encontrar “botones” que apretar, sino para que la propuesta responda a necesidades reales; si no le conviene a esa audiencia, esa también es una respuesta valiosa."
     },
     {
-     "question": "Después de contar tu historia, piensas leer una tabla con diez cifras. ¿Qué te conviene?",
+     "question": "Tienes siete razones para justificar la compra de un nuevo sistema y solo diez minutos para presentarlas en voz alta. ¿Qué haces?",
      "options": [
-      "Leer las diez para que nadie dude.",
-      "Elegir una cifra clara y conectarla con el personaje de la historia.",
-      "No dar ninguna evidencia para no romper la emoción."
+      "Las presentas todas, una por una, porque más razones demuestran que analizaste a fondo y te protegen de cualquier objeción.",
+      "Presentas las siete rápido, para que alcance el tiempo.",
+      "Escoges una sola razón, la más fuerte, y descartas el resto.",
+      "Las agrupas en tres familias o eliges las más fuertes, con una conclusión arriba y señales de ruta."
+     ],
+     "answer": "d",
+     "explanation": "Para ideas nuevas escuchadas una sola vez el límite práctico ronda las cuatro unidades; una conclusión con dos a cuatro ideas de apoyo, agrupadas y anunciadas, es lo que la audiencia puede seguir."
+    },
+    {
+     "question": "Tienes tres razones sólidas para tu propuesta y un colega te sugiere añadir otras cuatro “por si acaso”, aunque son débiles. ¿Qué dice la evidencia?",
+     "options": [
+      "Que conviene añadirlas, porque cada razón adicional suma un poco de convencimiento y cubre a quienes no compartan las primeras.",
+      "Que pueden debilitar el conjunto: la información que no aporta diluye la fuerza de los argumentos buenos.",
+      "Que da igual, porque la audiencia solo recuerda la primera razón.",
+      "Que conviene añadirlas al inicio para que las fuertes queden al final."
      ],
      "answer": "b",
-     "explanation": "Demasiados números pueden enfriar el efecto de la historia; ninguno deja el caso sin respaldo. Una cifra bien conectada integra emoción y lógica."
+     "explanation": "El efecto de dilución muestra que agregar información poco relevante hace que se saquen conclusiones menos firmes de la relevante, y ante una audiencia atenta un argumento flojo resta."
+    },
+    {
+     "question": "Para tu presentación encuentras un estudio que dice que un suplemento mejora la concentración. Lo financió la empresa que lo vende y no tiene autores identificables. ¿Qué haces?",
+     "options": [
+      "No lo usas como prueba: quién lo dice, cómo lo sabe y qué gana son señales de alerta.",
+      "Lo usas, porque cualquier estudio es mejor que ningún dato.",
+      "Lo usas aclarando que es “un estudio reciente”, sin mencionar quién lo financió, porque el dato en sí es lo que importa.",
+      "Lo usas si una celebridad conocida también recomienda el suplemento."
+     ],
+     "answer": "a",
+     "explanation": "Las cuatro preguntas de la fuente (quién, cómo lo sabe, qué gana y cuándo) revelan un conflicto de interés y la falta de método; sumar a una celebridad que no es experta en el tema solo añade una falsa autoridad."
+    },
+    {
+     "question": "Un compañero defiende una buena idea, pero su argumento incluye un ataque personal a quien piensa distinto. ¿Cuál es la conclusión correcta?",
+     "options": [
+      "Que su idea es falsa, porque se apoya en una falacia.",
+      "Que su idea es verdadera, porque al menos la defiende con convicción.",
+      "Que ese razonamiento no prueba la conclusión, pero ella podría ser cierta; conviene preguntar qué otras razones hay.",
+      "Que lo correcto es decirle en público “eso es una falacia”, para cerrar la discusión rápido y que el grupo no se confunda."
+     ],
+     "answer": "c",
+     "explanation": "Señalar una falacia muestra que ese razonamiento no prueba la conclusión, no que la conclusión sea falsa (la “falacia de la falacia”); preguntar por otras razones mantiene la conversación productiva."
+    },
+    {
+     "question": "Un médico te dice que un tratamiento “tiene 90 % de éxito” y otro que “falla en uno de cada diez casos”. ¿Qué está pasando?",
+     "options": [
+      "Uno de los dos está mintiendo, porque los datos no coinciden.",
+      "Es la misma información con distinto encuadre, y el encuadre puede cambiar la decisión aunque los números sean idénticos.",
+      "El segundo médico es más honesto, porque los datos negativos siempre son más confiables.",
+      "El primer médico está usando una falacia de autoridad."
+     ],
+     "answer": "b",
+     "explanation": "El encuadre elige qué parte de la verdad se ilumina; describir lo mismo como éxito o como fracaso puede invertir preferencias, como mostró el experimento de vidas salvadas frente a vidas perdidas."
+    },
+    {
+     "question": "Contaste la historia de una madre que encontró empleo gracias a tu programa, y ahora quieres sumar evidencia. ¿Cómo integras los datos?",
+     "options": [
+      "Agregas una tabla con todas las cifras del programa al final de la historia, para que la audiencia vea la evidencia completa y compare.",
+      "No agregas ningún dato, porque los números siempre enfrían la emoción.",
+      "Empiezas con todas las estadísticas y dejas la historia para el cierre.",
+      "Una cifra clara conectada al personaje (“como ella, una de cada cuatro participantes…”) y después tu llamada a la acción."
+     ],
+     "answer": "d",
+     "explanation": "Una avalancha de cifras puede apagar el efecto de la historia, pero quitar la evidencia la deja sin sustento; la solución es integrar una cifra clara, conectada al personaje, y cerrar con una petición."
     }
    ],
    "assignment": {
@@ -2921,70 +2640,6 @@
     },
     {
      "kind": "heading",
-     "text": "Comprueba lo aprendido"
-    },
-    {
-     "kind": "paragraph",
-     "text": "Tienes 40 historias anotadas por fecha y mañana debes hablar sobre la importancia de escuchar a los clientes. ¿Qué cambio te habría ahorrado más tiempo?"
-    },
-    {
-     "kind": "paragraph",
-     "text": "a) Haber escrito cada historia completa en lugar de en tres líneas."
-    },
-    {
-     "kind": "paragraph",
-     "text": "b) Haber indexado cada historia por el mensaje que demuestra."
-    },
-    {
-     "kind": "paragraph",
-     "text": "c) Haber guardado solo historias recientes."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Respuesta: b) El banco sirve cuando buscas por la idea que necesitas probar; la fecha o el tema no te dicen qué historia sostiene tu mensaje."
-    },
-    {
-     "kind": "paragraph",
-     "text": "En un video vertical empiezas con: “Antes de contarte esto, déjame explicarte el contexto de mi empresa”. ¿Qué es lo más probable y qué harías?"
-    },
-    {
-     "kind": "paragraph",
-     "text": "a) El público se queda por cortesía; no cambiaría nada."
-    },
-    {
-     "kind": "paragraph",
-     "text": "b) Muchos se van antes de llegar al conflicto; abriría con el momento de mayor tensión."
-    },
-    {
-     "kind": "paragraph",
-     "text": "c) El público necesita contexto; lo alargaría para que se entienda mejor."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Respuesta: b) En pantallas de teléfono la decisión de quedarse se toma al inicio; el gancho honesto da una razón para seguir y el contexto se añade después, en una frase."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Un colega te contó una experiencia personal dolorosa que ilustra perfectamente tu mensaje. ¿Qué haces?"
-    },
-    {
-     "kind": "paragraph",
-     "text": "a) La cuentas tal cual porque el mensaje es valioso."
-    },
-    {
-     "kind": "paragraph",
-     "text": "b) La cuentas como si te hubiera pasado a ti para que tenga más fuerza."
-    },
-    {
-     "kind": "paragraph",
-     "text": "c) Le pides permiso o cambias los detalles que lo identifiquen, y dices que no es tuya."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Respuesta: c) La historia debe pasar la prueba de la luz de la clase 1: contarla de forma honesta, sin apropiarte de vivencias ajenas ni exponer a nadie."
-    },
-    {
-     "kind": "heading",
      "text": "Mi fortaleza de hoy y mi siguiente mejora"
     },
     {
@@ -3060,38 +2715,7 @@
      "text": "**Cómo se revisa:** el Coach Interactivo analiza tu entrega al instante (ritmo, pausas, muletillas, mensaje y estructura). En autodidacta, tu instructor evalúa tu avance en vivo en las clases 1, 6 y 12; en la mentoría en vivo, además revisa cada entrega con la rúbrica del curso y te envía un informe. Entregar la práctica de cada clase es requisito para tu diploma."
     }
    ],
-   "quiz": [
-    {
-     "question": "Tienes 40 historias anotadas por fecha y mañana debes hablar sobre la importancia de escuchar a los clientes. ¿Qué cambio te habría ahorrado más tiempo?",
-     "options": [
-      "Haber escrito cada historia completa en lugar de en tres líneas.",
-      "Haber indexado cada historia por el mensaje que demuestra.",
-      "Haber guardado solo historias recientes."
-     ],
-     "answer": "b",
-     "explanation": "El banco sirve cuando buscas por la idea que necesitas probar; la fecha o el tema no te dicen qué historia sostiene tu mensaje."
-    },
-    {
-     "question": "En un video vertical empiezas con: “Antes de contarte esto, déjame explicarte el contexto de mi empresa”. ¿Qué es lo más probable y qué harías?",
-     "options": [
-      "El público se queda por cortesía; no cambiaría nada.",
-      "Muchos se van antes de llegar al conflicto; abriría con el momento de mayor tensión.",
-      "El público necesita contexto; lo alargaría para que se entienda mejor."
-     ],
-     "answer": "b",
-     "explanation": "En pantallas de teléfono la decisión de quedarse se toma al inicio; el gancho honesto da una razón para seguir y el contexto se añade después, en una frase."
-    },
-    {
-     "question": "Un colega te contó una experiencia personal dolorosa que ilustra perfectamente tu mensaje. ¿Qué haces?",
-     "options": [
-      "La cuentas tal cual porque el mensaje es valioso.",
-      "La cuentas como si te hubiera pasado a ti para que tenga más fuerza.",
-      "Le pides permiso o cambias los detalles que lo identifiquen, y dices que no es tuya."
-     ],
-     "answer": "c",
-     "explanation": "La historia debe pasar la prueba de la luz de la clase 1: contarla de forma honesta, sin apropiarte de vivencias ajenas ni exponer a nadie."
-    }
-   ],
+   "quiz": [],
    "assignment": {
     "prompt": "Cuenta una historia de tu banco en su versión de dos minutos, empezando por el momento de mayor tensión.",
     "minSeconds": 100,
@@ -3340,70 +2964,6 @@
     },
     {
      "kind": "heading",
-     "text": "Comprueba lo aprendido"
-    },
-    {
-     "kind": "paragraph",
-     "text": "Tu curso tiene cupo ilimitado, pero un colega te sugiere poner “últimos 5 lugares” para acelerar las inscripciones. ¿Qué haces?"
-    },
-    {
-     "kind": "paragraph",
-     "text": "a) Lo pones porque todos lo hacen y nadie lo verifica."
-    },
-    {
-     "kind": "paragraph",
-     "text": "b) No lo pones; si quieres usar escasez, comunicas una fecha de cierre real o un beneficio limitado que exista."
-    },
-    {
-     "kind": "paragraph",
-     "text": "c) Lo pones solo la última semana."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Respuesta: b) La escasez solo es ética cuando es verdadera; fabricarla rompe la prueba de la luz y la confianza cuando se descubre."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Un vendedor te dice primero que el auto cuesta 600,000 pesos y luego te ofrece “una oferta especial” de 480,000. ¿Qué sesgo debes vigilar?"
-    },
-    {
-     "kind": "paragraph",
-     "text": "a) El anclaje: la primera cifra hace que la segunda parezca barata, aunque no sepas si es un buen precio."
-    },
-    {
-     "kind": "paragraph",
-     "text": "b) La reciprocidad: te está regalando algo."
-    },
-    {
-     "kind": "paragraph",
-     "text": "c) La unidad: te trata como parte de su comunidad."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Respuesta: a) El primer número funciona como ancla; compara con precios de mercado."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Un artículo afirma que mostrar la palabra “éxito” en una diapositiva durante medio segundo hace que el público vote a favor de tu propuesta. ¿Qué haces?"
-    },
-    {
-     "kind": "paragraph",
-     "text": "a) Lo aplicas en tu siguiente presentación."
-    },
-    {
-     "kind": "paragraph",
-     "text": "b) Lo compartes con tu equipo como técnica avanzada."
-    },
-    {
-     "kind": "paragraph",
-     "text": "c) Lo tomas con escepticismo: muchos efectos de activación inconsciente no se han replicado, y no pasaría la prueba de la luz."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Respuesta: c) La evidencia de este tipo de efectos es débil y, además, una influencia oculta contradice la ética del curso."
-    },
-    {
-     "kind": "heading",
      "text": "Mi fortaleza de hoy y mi siguiente mejora"
     },
     {
@@ -3487,38 +3047,7 @@
      "text": "**Cómo se revisa:** el Coach Interactivo analiza tu entrega al instante (ritmo, pausas, muletillas, mensaje y estructura). En autodidacta, tu instructor evalúa tu avance en vivo en las clases 1, 6 y 12; en la mentoría en vivo, además revisa cada entrega con la rúbrica del curso y te envía un informe. Entregar la práctica de cada clase es requisito para tu diploma."
     }
    ],
-   "quiz": [
-    {
-     "question": "Tu curso tiene cupo ilimitado, pero un colega te sugiere poner “últimos 5 lugares” para acelerar las inscripciones. ¿Qué haces?",
-     "options": [
-      "Lo pones porque todos lo hacen y nadie lo verifica.",
-      "No lo pones; si quieres usar escasez, comunicas una fecha de cierre real o un beneficio limitado que exista.",
-      "Lo pones solo la última semana."
-     ],
-     "answer": "b",
-     "explanation": "La escasez solo es ética cuando es verdadera; fabricarla rompe la prueba de la luz y la confianza cuando se descubre."
-    },
-    {
-     "question": "Un vendedor te dice primero que el auto cuesta 600,000 pesos y luego te ofrece “una oferta especial” de 480,000. ¿Qué sesgo debes vigilar?",
-     "options": [
-      "El anclaje: la primera cifra hace que la segunda parezca barata, aunque no sepas si es un buen precio.",
-      "La reciprocidad: te está regalando algo.",
-      "La unidad: te trata como parte de su comunidad."
-     ],
-     "answer": "a",
-     "explanation": "El primer número funciona como ancla; compara con precios de mercado."
-    },
-    {
-     "question": "Un artículo afirma que mostrar la palabra “éxito” en una diapositiva durante medio segundo hace que el público vote a favor de tu propuesta. ¿Qué haces?",
-     "options": [
-      "Lo aplicas en tu siguiente presentación.",
-      "Lo compartes con tu equipo como técnica avanzada.",
-      "Lo tomas con escepticismo: muchos efectos de activación inconsciente no se han replicado, y no pasaría la prueba de la luz."
-     ],
-     "answer": "c",
-     "explanation": "La evidencia de este tipo de efectos es débil y, además, una influencia oculta contradice la ética del curso."
-    }
-   ],
+   "quiz": [],
    "assignment": {
     "prompt": "Tu propuesta con la influencia usada de forma transparente: que suene a invitación, no a presión.",
     "minSeconds": 80,
@@ -3775,70 +3304,6 @@
     },
     {
      "kind": "heading",
-     "text": "Comprueba lo aprendido"
-    },
-    {
-     "kind": "paragraph",
-     "text": "Tienes 3 minutos frente a un comité que no conoce el problema que quieres resolver. Empiezas a explicar tu solución desde el primer minuto. ¿Qué es lo más probable?"
-    },
-    {
-     "kind": "paragraph",
-     "text": "a) El comité valora que vayas directo al punto."
-    },
-    {
-     "kind": "paragraph",
-     "text": "b) El comité no siente la necesidad y tu solución parece innecesaria; debiste construir el problema primero."
-    },
-    {
-     "kind": "paragraph",
-     "text": "c) El comité te pide más detalles técnicos de la solución."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Respuesta: b) Sin necesidad sentida, la solución no tiene a qué responder; en la secuencia de Monroe la necesidad va antes de la satisfacción. La conclusión primero funciona mejor cuando la audiencia ya conoce el problema."
-    },
-    {
-     "kind": "paragraph",
-     "text": "En una junta te preguntan de improviso por qué conviene cambiar de proveedor. ¿Qué estructura usas?"
-    },
-    {
-     "kind": "paragraph",
-     "text": "a) PREP: tu respuesta, la razón, un ejemplo y repites la respuesta."
-    },
-    {
-     "kind": "paragraph",
-     "text": "b) La secuencia completa de Monroe con visualización."
-    },
-    {
-     "kind": "paragraph",
-     "text": "c) Una lista de todas las ventajas que recuerdes."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Respuesta: a) Para respuestas cortas, PREP da una idea clara en menos de un minuto; Monroe es para propuestas completas y una lista larga diluye los argumentos fuertes."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Te objetan: “Eso ya se intentó hace dos años y no funcionó”. ¿Cuál es la mejor primera respuesta?"
-    },
-    {
-     "kind": "paragraph",
-     "text": "a) “Esta vez es diferente, confíen en mí.”"
-    },
-    {
-     "kind": "paragraph",
-     "text": "b) “Eso no tiene nada que ver.”"
-    },
-    {
-     "kind": "paragraph",
-     "text": "c) “Tiene razón en revisarlo. ¿Qué fue lo que no funcionó entonces?”"
-    },
-    {
-     "kind": "paragraph",
-     "text": "Respuesta: c) Reconocer y aclarar antes de responder te permite conocer la objeción real y contestarla con evidencia, en lugar de discutir a ciegas."
-    },
-    {
-     "kind": "heading",
      "text": "Mi fortaleza de hoy y mi siguiente mejora"
     },
     {
@@ -3914,38 +3379,7 @@
      "text": "**Cómo se revisa:** el Coach Interactivo analiza tu entrega al instante (ritmo, pausas, muletillas, mensaje y estructura). En autodidacta, tu instructor evalúa tu avance en vivo en las clases 1, 6 y 12; en la mentoría en vivo, además revisa cada entrega con la rúbrica del curso y te envía un informe. Entregar la práctica de cada clase es requisito para tu diploma."
     }
    ],
-   "quiz": [
-    {
-     "question": "Tienes 3 minutos frente a un comité que no conoce el problema que quieres resolver. Empiezas a explicar tu solución desde el primer minuto. ¿Qué es lo más probable?",
-     "options": [
-      "El comité valora que vayas directo al punto.",
-      "El comité no siente la necesidad y tu solución parece innecesaria; debiste construir el problema primero.",
-      "El comité te pide más detalles técnicos de la solución."
-     ],
-     "answer": "b",
-     "explanation": "Sin necesidad sentida, la solución no tiene a qué responder; en la secuencia de Monroe la necesidad va antes de la satisfacción. La conclusión primero funciona mejor cuando la audiencia ya conoce el problema."
-    },
-    {
-     "question": "En una junta te preguntan de improviso por qué conviene cambiar de proveedor. ¿Qué estructura usas?",
-     "options": [
-      "PREP: tu respuesta, la razón, un ejemplo y repites la respuesta.",
-      "La secuencia completa de Monroe con visualización.",
-      "Una lista de todas las ventajas que recuerdes."
-     ],
-     "answer": "a",
-     "explanation": "Para respuestas cortas, PREP da una idea clara en menos de un minuto; Monroe es para propuestas completas y una lista larga diluye los argumentos fuertes."
-    },
-    {
-     "question": "Te objetan: “Eso ya se intentó hace dos años y no funcionó”. ¿Cuál es la mejor primera respuesta?",
-     "options": [
-      "“Esta vez es diferente, confíen en mí.”",
-      "“Eso no tiene nada que ver.”",
-      "“Tiene razón en revisarlo. ¿Qué fue lo que no funcionó entonces?”"
-     ],
-     "answer": "c",
-     "explanation": "Reconocer y aclarar antes de responder te permite conocer la objeción real y contestarla con evidencia, en lugar de discutir a ciegas."
-    }
-   ],
+   "quiz": [],
    "assignment": {
     "prompt": "Tu propuesta con la secuencia de Monroe: de la atención a una acción concreta con fecha.",
     "minSeconds": 150,
@@ -4210,70 +3644,6 @@
     },
     {
      "kind": "heading",
-     "text": "Comprueba lo aprendido"
-    },
-    {
-     "kind": "paragraph",
-     "text": "Pides a tu equipo quedarse dos horas extra el viernes y das como razón: “porque necesitamos quedarnos”. Nadie acepta. ¿Qué explica la evidencia?"
-    },
-    {
-     "kind": "paragraph",
-     "text": "a) El “porque” funciona en peticiones pequeñas; en peticiones costosas la gente analiza la razón y necesita una real."
-    },
-    {
-     "kind": "paragraph",
-     "text": "b) La palabra “porque” ya no funciona en el trabajo."
-    },
-    {
-     "kind": "paragraph",
-     "text": "c) Debiste repetir “porque” varias veces."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Respuesta: a) En el estudio de Langer y colegas, la razón vacía solo funcionó con peticiones pequeñas; para algo costoso se necesita una razón concreta y verdadera."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Un compañero cierra así: “O aprobamos este sistema hoy, o la empresa quiebra”. Existen al menos otras dos opciones razonables. ¿Qué está pasando?"
-    },
-    {
-     "kind": "paragraph",
-     "text": "a) Usa bien la antítesis para generar urgencia."
-    },
-    {
-     "kind": "paragraph",
-     "text": "b) Usa una antítesis que se convierte en falso dilema porque oculta alternativas reales."
-    },
-    {
-     "kind": "paragraph",
-     "text": "c) Usa una tríada incompleta."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Respuesta: b) El contraste en dos polos solo es legítimo cuando de verdad no hay más opciones; ocultar alternativas es una falacia."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Vas a presentar resultados que todavía tienen un margen de incertidumbre. ¿Cuál frase es más creíble y honesta?"
-    },
-    {
-     "kind": "paragraph",
-     "text": "a) “Siempre que hacemos esto, las ventas suben.”"
-    },
-    {
-     "kind": "paragraph",
-     "text": "b) “Bueno, no sé, a lo mejor podría ser que las ventas suban un poco, perdón si me equivoco.”"
-    },
-    {
-     "kind": "paragraph",
-     "text": "c) “En dos de tres pruebas las ventas subieron 6 %; la tercera aún no termina.”"
-    },
-    {
-     "kind": "paragraph",
-     "text": "Respuesta: c) Es precisa: afirma con firmeza lo que se sabe, sin absolutos falsos ni atenuantes que diluyen el mensaje."
-    },
-    {
-     "kind": "heading",
      "text": "Mi fortaleza de hoy y mi siguiente mejora"
     },
     {
@@ -4353,38 +3723,7 @@
      "text": "**Cómo se revisa:** el Coach Interactivo analiza tu entrega al instante (ritmo, pausas, muletillas, mensaje y estructura). En autodidacta, tu instructor evalúa tu avance en vivo en las clases 1, 6 y 12; en la mentoría en vivo, además revisa cada entrega con la rúbrica del curso y te envía un informe. Entregar la práctica de cada clase es requisito para tu diploma."
     }
    ],
-   "quiz": [
-    {
-     "question": "Pides a tu equipo quedarse dos horas extra el viernes y das como razón: “porque necesitamos quedarnos”. Nadie acepta. ¿Qué explica la evidencia?",
-     "options": [
-      "El “porque” funciona en peticiones pequeñas; en peticiones costosas la gente analiza la razón y necesita una real.",
-      "La palabra “porque” ya no funciona en el trabajo.",
-      "Debiste repetir “porque” varias veces."
-     ],
-     "answer": "a",
-     "explanation": "En el estudio de Langer y colegas, la razón vacía solo funcionó con peticiones pequeñas; para algo costoso se necesita una razón concreta y verdadera."
-    },
-    {
-     "question": "Un compañero cierra así: “O aprobamos este sistema hoy, o la empresa quiebra”. Existen al menos otras dos opciones razonables. ¿Qué está pasando?",
-     "options": [
-      "Usa bien la antítesis para generar urgencia.",
-      "Usa una antítesis que se convierte en falso dilema porque oculta alternativas reales.",
-      "Usa una tríada incompleta."
-     ],
-     "answer": "b",
-     "explanation": "El contraste en dos polos solo es legítimo cuando de verdad no hay más opciones; ocultar alternativas es una falacia."
-    },
-    {
-     "question": "Vas a presentar resultados que todavía tienen un margen de incertidumbre. ¿Cuál frase es más creíble y honesta?",
-     "options": [
-      "“Siempre que hacemos esto, las ventas suben.”",
-      "“Bueno, no sé, a lo mejor podría ser que las ventas suban un poco, perdón si me equivoco.”",
-      "“En dos de tres pruebas las ventas subieron 6 %; la tercera aún no termina.”"
-     ],
-     "answer": "c",
-     "explanation": "Es precisa: afirma con firmeza lo que se sabe, sin absolutos falsos ni atenuantes que diluyen el mensaje."
-    }
-   ],
+   "quiz": [],
    "assignment": {
     "prompt": "Tu párrafo reescrito con figuras retóricas, imágenes concretas, un «porque» explícito y tu frase que se recuerda.",
     "minSeconds": 50,
@@ -4657,70 +3996,6 @@
     },
     {
      "kind": "heading",
-     "text": "Comprueba lo aprendido"
-    },
-    {
-     "kind": "paragraph",
-     "text": "En una discusión sobre trabajo remoto, tu colega dice que reduce la colaboración. Respondes: “Entonces, según tú, la gente en casa no hace nada”. ¿Qué hiciste?"
-    },
-    {
-     "kind": "paragraph",
-     "text": "a) Construiste la versión más fuerte de su postura."
-    },
-    {
-     "kind": "paragraph",
-     "text": "b) Atacaste un hombre de paja: una caricatura que tu colega no defendió."
-    },
-    {
-     "kind": "paragraph",
-     "text": "c) Usaste un puente para regresar a tu mensaje."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Respuesta: b) Exageraste su argumento para derribarlo; lo correcto era preguntar, reformular y responder a su preocupación real."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Tu reunión de una hora terminó con buen ambiente, pero nadie sabe qué sigue. ¿Qué faltó?"
-    },
-    {
-     "kind": "paragraph",
-     "text": "a) Más tiempo para que todos opinaran."
-    },
-    {
-     "kind": "paragraph",
-     "text": "b) Decisiones dichas en voz alta, responsables con nombre y fecha, y un mensaje de seguimiento."
-    },
-    {
-     "kind": "paragraph",
-     "text": "c) Una presentación más visual."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Respuesta: b) Una reunión persuade cuando convierte la conversación en compromisos concretos y verificables."
-    },
-    {
-     "kind": "paragraph",
-     "text": "En una videollamada, un cliente pregunta con molestia: “¿Por qué deberíamos pagar más que el año pasado?”. ¿Cuál respuesta aplica mejor el método?"
-    },
-    {
-     "kind": "paragraph",
-     "text": "a) “Esa no es la pregunta correcta; hablemos de la calidad.”"
-    },
-    {
-     "kind": "paragraph",
-     "text": "b) Una pausa, “Es lógico que lo pregunte”, la razón concreta del aumento y luego el puente al valor que recibe."
-    },
-    {
-     "kind": "paragraph",
-     "text": "c) Responder rápido y con firmeza para no mostrar duda."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Respuesta: b) Pausar, reconocer y contestar primero mantiene la credibilidad; el puente al mensaje funciona solo después de responder."
-    },
-    {
-     "kind": "heading",
      "text": "Mi fortaleza de hoy y mi siguiente mejora"
     },
     {
@@ -4808,38 +4083,7 @@
      "text": "**Cómo se revisa:** el Coach Interactivo analiza tu entrega al instante (ritmo, pausas, muletillas, mensaje y estructura). En autodidacta, tu instructor evalúa tu avance en vivo en las clases 1, 6 y 12; en la mentoría en vivo, además revisa cada entrega con la rúbrica del curso y te envía un informe. Entregar la práctica de cada clase es requisito para tu diploma."
     }
    ],
-   "quiz": [
-    {
-     "question": "En una discusión sobre trabajo remoto, tu colega dice que reduce la colaboración. Respondes: “Entonces, según tú, la gente en casa no hace nada”. ¿Qué hiciste?",
-     "options": [
-      "Construiste la versión más fuerte de su postura.",
-      "Atacaste un hombre de paja: una caricatura que tu colega no defendió.",
-      "Usaste un puente para regresar a tu mensaje."
-     ],
-     "answer": "b",
-     "explanation": "Exageraste su argumento para derribarlo; lo correcto era preguntar, reformular y responder a su preocupación real."
-    },
-    {
-     "question": "Tu reunión de una hora terminó con buen ambiente, pero nadie sabe qué sigue. ¿Qué faltó?",
-     "options": [
-      "Más tiempo para que todos opinaran.",
-      "Decisiones dichas en voz alta, responsables con nombre y fecha, y un mensaje de seguimiento.",
-      "Una presentación más visual."
-     ],
-     "answer": "b",
-     "explanation": "Una reunión persuade cuando convierte la conversación en compromisos concretos y verificables."
-    },
-    {
-     "question": "En una videollamada, un cliente pregunta con molestia: “¿Por qué deberíamos pagar más que el año pasado?”. ¿Cuál respuesta aplica mejor el método?",
-     "options": [
-      "“Esa no es la pregunta correcta; hablemos de la calidad.”",
-      "Una pausa, “Es lógico que lo pregunte”, la razón concreta del aumento y luego el puente al valor que recibe.",
-      "Responder rápido y con firmeza para no mostrar duda."
-     ],
-     "answer": "b",
-     "explanation": "Pausar, reconocer y contestar primero mantiene la credibilidad; el puente al mensaje funciona solo después de responder."
-    }
-   ],
+   "quiz": [],
    "assignment": {
     "prompt": "Expón la versión más fuerte de la postura contraria a la tuya y después responde con tu argumento.",
     "minSeconds": 90,
@@ -5128,67 +4372,155 @@
     },
     {
      "kind": "heading",
-     "text": "Comprueba lo aprendido"
+     "text": "Evaluación final"
     },
     {
      "kind": "paragraph",
-     "text": "Tu propuesta final emociona mucho, pero al terminar la dirección pregunta: “¿Y qué necesitas de nosotros?”. ¿Qué faltó?"
+     "text": "Esta evaluación integra todo el curso, con énfasis en las clases 7 a 12: banco de historias, psicología de la influencia, estructuras para la acción, lenguaje memorable, influencia diaria y los tres registros del proyecto final. Cada pregunta es un caso: decide como lo haría alguien que ya domina el método."
     },
     {
      "kind": "paragraph",
-     "text": "a) Una historia más emotiva."
+     "text": "Mañana debes convencer a un cliente de que vale la pena escuchar a sus usuarios, y no se te ocurre ninguna historia. ¿Qué sistema te habría resuelto el problema?"
     },
     {
      "kind": "paragraph",
-     "text": "b) La petición concreta: qué, quién y cuándo."
+     "text": "a) Un banco de historias indexado por lo que cada una demuestra, con fichas y versiones de 30 segundos, 2 y 5 minutos."
     },
     {
      "kind": "paragraph",
-     "text": "c) Más datos en la diapositiva."
+     "text": "b) Una carpeta con tus historias ordenadas por fecha y lugar, para encontrarlas fácilmente según cuándo y dónde ocurrieron en tu vida."
     },
     {
      "kind": "paragraph",
-     "text": "Respuesta: b) En el registro de proponer, el cierre debe dejar claro qué decisión se pide; inspirar no sustituye a pedir."
+     "text": "c) Memorizar cada semana una historia famosa de un libro de negocios."
     },
     {
      "kind": "paragraph",
-     "text": "En el registro de enseñar incluyes nueve estadísticas para demostrar que sabes del tema. ¿Qué consecuencia es más probable?"
+     "text": "d) Esperar a que surja la inspiración la noche anterior, porque las historias espontáneas suenan más auténticas."
     },
     {
      "kind": "paragraph",
-     "text": "a) El público recuerda menos, porque la memoria de trabajo se satura y los datos fuertes se diluyen entre los débiles."
+     "text": "Respuesta: a) Las historias no faltan, falta un sistema: buscarlas por el mensaje que prueban (“escuchar al cliente”) y tenerlas ensayadas en varias duraciones te da material cuando lo necesitas."
     },
     {
      "kind": "paragraph",
-     "text": "b) El público confía más en ti por la cantidad de datos."
+     "text": "Tu propuesta de eficiencia energética le ahorraría a la empresa 20,000 pesos al mes, cifra que verificaste. ¿Cuál es la forma honesta de aprovechar la aversión a la pérdida?"
     },
     {
      "kind": "paragraph",
-     "text": "c) No cambia nada si hablas rápido."
+     "text": "a) Decir que “están perdiendo una fortuna cada mes”, para que el miedo los mueva."
     },
     {
      "kind": "paragraph",
-     "text": "Respuesta: a) Enseñar exige seleccionar: pocas ideas agrupadas y los datos más sólidos, como viste en las clases 3 y 4."
+     "text": "b) Presentar solo los beneficios y ocultar el costo de instalación, para no frenar una decisión que de todos modos le conviene a la empresa."
     },
     {
      "kind": "paragraph",
-     "text": "Después del curso decides practicar todo un fin de semana antes de tu próxima presentación importante, dentro de seis meses. ¿Qué te recomienda la evidencia?"
+     "text": "c) Decir “hoy dejan de aprovechar 20,000 pesos al mes”, con la cifra verificable e incluyendo el costo de instalación."
     },
     {
      "kind": "paragraph",
-     "text": "a) Es suficiente si la práctica es intensa."
+     "text": "d) Inflar la cifra a 50,000 pesos, porque una pérdida grande pesa más."
     },
     {
      "kind": "paragraph",
-     "text": "b) Mejor práctica breve y espaciada cada semana, con grabación y retroalimentación."
+     "text": "Respuesta: c) Puedes presentar un dato como pérdida si es verdadero y completo; el encuadre honesto ilumina una consecuencia real, mientras que exagerar el riesgo o esconder la otra mitad cruza a la manipulación."
     },
     {
      "kind": "paragraph",
-     "text": "c) Esperar a que surja la oportunidad para practicar en situación real."
+     "text": "Al presentar tu propuesta, el director financiero dice: “Esto es demasiado caro”. ¿Cómo respondes?"
     },
     {
      "kind": "paragraph",
-     "text": "Respuesta: b) La práctica espaciada y deliberada produce mejor retención y mejora que concentrarla en un solo bloque."
+     "text": "a) Le explicas de inmediato todas las razones por las que no es caro, para no perder impulso."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) Reconoces que es una preocupación razonable, preguntas si le preocupa el costo inicial o el total, respondes con evidencia y verificas si eso resuelve su duda."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) Bajas el precio en ese momento para que acepte la propuesta."
+    },
+    {
+     "kind": "paragraph",
+     "text": "d) Le dices que la calidad cuesta y que las demás áreas ya están de acuerdo."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: b) Una objeción es una señal de interés: reconocer, aclarar, responder con evidencia y verificar; responder sin aclarar puede atacar una objeción que no es la real, y apelar a que otros ya aceptaron es efecto de arrastre."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Necesitas que otra área te preste a dos analistas durante un mes, una petición grande. ¿Qué aprendiste sobre el efecto del “porque”?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) Que cualquier razón funciona, aunque sea vacía, porque basta con decir “porque” para que la gente acepte casi cualquier petición, grande o pequeña."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) Que es mejor no dar razones, para no abrir la discusión."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) Que conviene dar muchas razones, aunque algunas sean débiles, para cubrir todos los frentes."
+    },
+    {
+     "kind": "paragraph",
+     "text": "d) Que en peticiones importantes la razón tiene que ser buena: “porque” abre la puerta, pero la evidencia la mantiene abierta."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: d) En el experimento de la fotocopiadora, una razón vacía funcionó para pocas copias, pero para muchas solo la razón real aumentó la aceptación; y sumar razones débiles diluye las fuertes."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Convocas a una reunión para resolver un problema con un proveedor. ¿Cuál es el mejor planteamiento?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) Propósito con verbo (“Decidir qué proveedor contratamos”), agenda en preguntas, decisiones en voz alta, responsables con fecha y resumen el mismo día."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) “Hablar del proveedor”, sin agenda, para que la conversación fluya con libertad."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) Invitar a todas las áreas posibles, aunque no tengan que decidir nada, para que nadie se sienta excluido y todos den su opinión sobre cada uno de los proveedores."
+    },
+    {
+     "kind": "paragraph",
+     "text": "d) Presentar tu postura durante toda la reunión y pedir comentarios por correo después."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: a) Una reunión útil termina en decisiones: propósito, agenda, decisiones, responsables y seguimiento; sin algo que decidir, quizá no necesitas reunión, y la investigación recomienda invitar solo a quien hace falta."
+    },
+    {
+     "kind": "paragraph",
+     "text": "En tu proyecto final presentas un tema en tres registros. Para el registro “Proponer” frente a una directora, ¿qué debe incluir tu presentación?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) Una historia emotiva de tu banco, los valores en juego y una invitación general a comprometerse."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) La conclusión primero, tres ideas agrupadas, ejemplos y una ronda de preguntas para que entienda el tema."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) El problema con evidencia y costo de no actuar, la propuesta de valor en una frase, la evidencia más fuerte, la objeción principal respondida y una petición concreta."
+    },
+    {
+     "kind": "paragraph",
+     "text": "d) Todos los datos disponibles, para que la directora tenga la información completa antes de decidir."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: c) Proponer busca que alguien con poder de decisión diga sí a algo concreto; inspirar se centra en valores e historia y enseñar en estructura y ejemplos, y la evidencia debe ser la más fuerte, no la más abundante."
     },
     {
      "kind": "heading",
@@ -5285,34 +4617,70 @@
    ],
    "quiz": [
     {
-     "question": "Tu propuesta final emociona mucho, pero al terminar la dirección pregunta: “¿Y qué necesitas de nosotros?”. ¿Qué faltó?",
+     "question": "Mañana debes convencer a un cliente de que vale la pena escuchar a sus usuarios, y no se te ocurre ninguna historia. ¿Qué sistema te habría resuelto el problema?",
      "options": [
-      "Una historia más emotiva.",
-      "La petición concreta: qué, quién y cuándo.",
-      "Más datos en la diapositiva."
-     ],
-     "answer": "b",
-     "explanation": "En el registro de proponer, el cierre debe dejar claro qué decisión se pide; inspirar no sustituye a pedir."
-    },
-    {
-     "question": "En el registro de enseñar incluyes nueve estadísticas para demostrar que sabes del tema. ¿Qué consecuencia es más probable?",
-     "options": [
-      "El público recuerda menos, porque la memoria de trabajo se satura y los datos fuertes se diluyen entre los débiles.",
-      "El público confía más en ti por la cantidad de datos.",
-      "No cambia nada si hablas rápido."
+      "Un banco de historias indexado por lo que cada una demuestra, con fichas y versiones de 30 segundos, 2 y 5 minutos.",
+      "Una carpeta con tus historias ordenadas por fecha y lugar, para encontrarlas fácilmente según cuándo y dónde ocurrieron en tu vida.",
+      "Memorizar cada semana una historia famosa de un libro de negocios.",
+      "Esperar a que surja la inspiración la noche anterior, porque las historias espontáneas suenan más auténticas."
      ],
      "answer": "a",
-     "explanation": "Enseñar exige seleccionar: pocas ideas agrupadas y los datos más sólidos, como viste en las clases 3 y 4."
+     "explanation": "Las historias no faltan, falta un sistema: buscarlas por el mensaje que prueban (“escuchar al cliente”) y tenerlas ensayadas en varias duraciones te da material cuando lo necesitas."
     },
     {
-     "question": "Después del curso decides practicar todo un fin de semana antes de tu próxima presentación importante, dentro de seis meses. ¿Qué te recomienda la evidencia?",
+     "question": "Tu propuesta de eficiencia energética le ahorraría a la empresa 20,000 pesos al mes, cifra que verificaste. ¿Cuál es la forma honesta de aprovechar la aversión a la pérdida?",
      "options": [
-      "Es suficiente si la práctica es intensa.",
-      "Mejor práctica breve y espaciada cada semana, con grabación y retroalimentación.",
-      "Esperar a que surja la oportunidad para practicar en situación real."
+      "Decir que “están perdiendo una fortuna cada mes”, para que el miedo los mueva.",
+      "Presentar solo los beneficios y ocultar el costo de instalación, para no frenar una decisión que de todos modos le conviene a la empresa.",
+      "Decir “hoy dejan de aprovechar 20,000 pesos al mes”, con la cifra verificable e incluyendo el costo de instalación.",
+      "Inflar la cifra a 50,000 pesos, porque una pérdida grande pesa más."
+     ],
+     "answer": "c",
+     "explanation": "Puedes presentar un dato como pérdida si es verdadero y completo; el encuadre honesto ilumina una consecuencia real, mientras que exagerar el riesgo o esconder la otra mitad cruza a la manipulación."
+    },
+    {
+     "question": "Al presentar tu propuesta, el director financiero dice: “Esto es demasiado caro”. ¿Cómo respondes?",
+     "options": [
+      "Le explicas de inmediato todas las razones por las que no es caro, para no perder impulso.",
+      "Reconoces que es una preocupación razonable, preguntas si le preocupa el costo inicial o el total, respondes con evidencia y verificas si eso resuelve su duda.",
+      "Bajas el precio en ese momento para que acepte la propuesta.",
+      "Le dices que la calidad cuesta y que las demás áreas ya están de acuerdo."
      ],
      "answer": "b",
-     "explanation": "La práctica espaciada y deliberada produce mejor retención y mejora que concentrarla en un solo bloque."
+     "explanation": "Una objeción es una señal de interés: reconocer, aclarar, responder con evidencia y verificar; responder sin aclarar puede atacar una objeción que no es la real, y apelar a que otros ya aceptaron es efecto de arrastre."
+    },
+    {
+     "question": "Necesitas que otra área te preste a dos analistas durante un mes, una petición grande. ¿Qué aprendiste sobre el efecto del “porque”?",
+     "options": [
+      "Que cualquier razón funciona, aunque sea vacía, porque basta con decir “porque” para que la gente acepte casi cualquier petición, grande o pequeña.",
+      "Que es mejor no dar razones, para no abrir la discusión.",
+      "Que conviene dar muchas razones, aunque algunas sean débiles, para cubrir todos los frentes.",
+      "Que en peticiones importantes la razón tiene que ser buena: “porque” abre la puerta, pero la evidencia la mantiene abierta."
+     ],
+     "answer": "d",
+     "explanation": "En el experimento de la fotocopiadora, una razón vacía funcionó para pocas copias, pero para muchas solo la razón real aumentó la aceptación; y sumar razones débiles diluye las fuertes."
+    },
+    {
+     "question": "Convocas a una reunión para resolver un problema con un proveedor. ¿Cuál es el mejor planteamiento?",
+     "options": [
+      "Propósito con verbo (“Decidir qué proveedor contratamos”), agenda en preguntas, decisiones en voz alta, responsables con fecha y resumen el mismo día.",
+      "“Hablar del proveedor”, sin agenda, para que la conversación fluya con libertad.",
+      "Invitar a todas las áreas posibles, aunque no tengan que decidir nada, para que nadie se sienta excluido y todos den su opinión sobre cada uno de los proveedores.",
+      "Presentar tu postura durante toda la reunión y pedir comentarios por correo después."
+     ],
+     "answer": "a",
+     "explanation": "Una reunión útil termina en decisiones: propósito, agenda, decisiones, responsables y seguimiento; sin algo que decidir, quizá no necesitas reunión, y la investigación recomienda invitar solo a quien hace falta."
+    },
+    {
+     "question": "En tu proyecto final presentas un tema en tres registros. Para el registro “Proponer” frente a una directora, ¿qué debe incluir tu presentación?",
+     "options": [
+      "Una historia emotiva de tu banco, los valores en juego y una invitación general a comprometerse.",
+      "La conclusión primero, tres ideas agrupadas, ejemplos y una ronda de preguntas para que entienda el tema.",
+      "El problema con evidencia y costo de no actuar, la propuesta de valor en una frase, la evidencia más fuerte, la objeción principal respondida y una petición concreta.",
+      "Todos los datos disponibles, para que la directora tenga la información completa antes de decidir."
+     ],
+     "answer": "c",
+     "explanation": "Proponer busca que alguien con poder de decisión diga sí a algo concreto; inspirar se centra en valores e historia y enseñar en estructura y ejemplos, y la evidencia debe ser la más fuerte, no la más abundante."
     }
    ],
    "assignment": {
@@ -5949,6 +5317,373 @@
     {
      "kind": "prompt",
      "text": "¿Qué requisito del diploma te va a costar más trabajo y cómo te vas a organizar para cumplirlo?"
+    }
+   ]
+  },
+  {
+   "id": "intro-9",
+   "kind": "introduction",
+   "title": "Evaluación diagnóstica",
+   "blocks": [
+    {
+     "kind": "heading",
+     "text": "Evaluación diagnóstica"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Este es tu punto de partida: no cuenta para tu calificación, así que responde sin consultar nada y con lo que hoy harías de verdad para convencer a alguien. Al final del curso volverás a estas mismas preguntas para ver cuánto avanzaste."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Quieres que tu equipo se inscriba a una capacitación y piensas decir “solo hay inscripciones hasta mañana”, aunque en realidad no hay fecha límite. ¿Cómo evalúas esa táctica?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) Es válida, porque la capacitación de verdad le conviene al equipo y un poco de urgencia solo ayuda a que no lo pospongan."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) Es manipulación: no te sentirías en paz si tu equipo supiera que inventaste la fecha."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) Es aceptable si después extiendes el plazo para quien no alcanzó."
+    },
+    {
+     "kind": "paragraph",
+     "text": "d) Es una técnica normal de persuasión que usan todas las empresas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: b) La prueba de la luz pregunta si estarías en paz con que tu audiencia supiera exactamente lo que hiciste y por qué; una urgencia inventada solo funciona si se oculta, y que el fin sea bueno no vuelve honesto el medio."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Propones un cambio de horario que afectará directamente a todo tu equipo, y tendrán una hora para discutirlo. ¿En qué te conviene invertir más?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) En proyectar mucha seguridad, porque la confianza de quien habla es lo que más convence."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) En mencionar que otras empresas del sector ya lo hicieron con éxito, para que vean que es una tendencia probada y pierdan el miedo al cambio."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) En frases memorables y un tono entusiasta que contagie al grupo."
+    },
+    {
+     "kind": "paragraph",
+     "text": "d) En argumentos sólidos y datos verificables, porque con un tema que les afecta y tiempo para pensarlo analizarán el fondo."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: d) Cuando el tema afecta directamente y hay tiempo, la audiencia procesa por la ruta central y la calidad de los argumentos determina su opinión; las señales periféricas pesan más cuando el tema no les toca."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Tienes cinco minutos con tu directora para pedir presupuesto para un proyecto. ¿Cómo empiezas?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) Con tu propuesta en la primera frase y después las razones que la sostienen."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) Con el contexto y los antecedentes del problema, para llegar a tu propuesta al final."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) Con el recorrido de tu investigación, para que vea todo el trabajo que hiciste."
+    },
+    {
+     "kind": "paragraph",
+     "text": "d) Con una pregunta abierta sobre cómo ve ella el área, para que la idea parezca suya."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: a) Mientras la audiencia no conoce tu conclusión, no sabe qué hacer con tus datos; decir primero de qué se trata le da una estructura para acomodar lo que sigue y es la base de la pirámide de ideas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Presentas datos sólidos de que hubo emergencias en la oficina sin nadie capacitado, pero tu jefe sigue sin aceptar que se necesite un curso de primeros auxilios. ¿Qué es lo más probable?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) Que te faltaron más datos, así que conviene añadir todas las cifras y estudios que encuentres hasta que ya no pueda negarlo."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) Que tu jefe no entiende de seguridad y no tiene caso insistir."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) Que no comparte la regla que conecta tus datos con tu conclusión, y debes hacerla explícita y respaldarla."
+    },
+    {
+     "kind": "paragraph",
+     "text": "d) Que necesitas decir que el curso “garantiza” cero accidentes para que lo tome en serio."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: c) Casi todos los desacuerdos serios están en la garantía, la regla que une datos y conclusión; si tu audiencia no la comparte, ningún dato la convence, y un absoluto como “garantiza” invita a buscar el contraejemplo."
+    },
+    {
+     "kind": "paragraph",
+     "text": "En una junta, un directivo dice: “O aprobamos este plan hoy o es que no nos importa el futuro de la empresa”. ¿Qué falacia es?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) Pendiente resbaladiza."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) Falso dilema."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) Contra la persona."
+    },
+    {
+     "kind": "paragraph",
+     "text": "d) Efecto de arrastre."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: b) Presenta solo dos opciones cuando hay más, como ajustar el plan o aprobarlo después; la pendiente resbaladiza encadena consecuencias extremas, el ataque a la persona va contra quien argumenta y el arrastre apela a lo que hace la mayoría."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Para pedir que se simplifique un trámite, tienes la historia de un cliente que esperó dos años, aunque el promedio real es de tres semanas. ¿Cómo la usas?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) La cuentas, aclaras que es un caso extremo y la acompañas del dato que muestra la proporción real."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) La cuentas como ejemplo típico, sin aclarar nada más, porque una historia vívida convence mucho más que cualquier cifra o promedio."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) La descartas, porque las historias no son evidencia seria."
+    },
+    {
+     "kind": "paragraph",
+     "text": "d) La cuentas y dices que “todos tardan años”, porque así la audiencia sentirá la urgencia."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: a) Un caso vívido parece más común de lo que es y presentarlo como típico es tapar los datos con una historia; la prueba de la luz exige aclarar si es representativo y mostrar la proporción real."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Vendes lugares para un taller en un salón con cupo para 30 personas. ¿Qué mensaje usa el principio de escasez de forma ética?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) “¡Últimos lugares!”, desde el primer día de ventas, para generar urgencia."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) “Solo para personas seleccionadas”, aunque en realidad cualquiera puede inscribirse si paga a tiempo."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) “Quedan pocos lugares”, sin especificar cuántos ni por qué."
+    },
+    {
+     "kind": "paragraph",
+     "text": "d) “Te aviso que quedan diez lugares porque el salón tiene cupo para treinta.”"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: d) Escasez solo verdadera: avisar de un límite real y decir por qué existe pasa la prueba de la luz; fabricar o exagerar la escasez explota un atajo mental con información falsa."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Vas a proponer un programa de bienestar a un comité que no cree que exista un problema de agotamiento en la empresa. ¿Qué estructura conviene?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) Conclusión primero, porque en contextos profesionales siempre funciona mejor que cualquier otra estructura, sin importar lo que sepa la audiencia."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) PREP, porque es la forma más breve de presentar una idea."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) La secuencia de Monroe: atención, necesidad con evidencia, solución, visualización y acción concreta."
+    },
+    {
+     "kind": "paragraph",
+     "text": "d) Una lista de beneficios del programa, para que vean todo lo que ganan."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: c) Monroe conviene cuando la audiencia todavía no siente el problema: si propones la solución antes de que exista la necesidad, la solución no tiene a qué responder; la conclusión primero sirve cuando el problema ya se conoce o hay poco tiempo."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Vas a presentar ante el consejo y piensas empezar con: “No soy experta en esto y perdón por quitarles tiempo, pero a lo mejor les interesa…”. ¿Qué te recomienda el curso?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) Quitar las justificaciones y los atenuantes que sobran, decir con firmeza lo que sabes y señalar con claridad lo que no."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) Mantenerlo, porque mostrar humildad siempre genera simpatía."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) Sustituirlo por “les garantizo que esto cambiará todo”, para sonar segura."
+    },
+    {
+     "kind": "paragraph",
+     "text": "d) Empezar con una queja sobre el poco tiempo que tuviste para prepararte, para bajar expectativas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: a) Los titubeos, atenuantes y justificaciones hacen que el mismo contenido se perciba como menos creíble; la meta no es fingir certeza con absolutos, sino ser precisa: firme en lo que sabes y clara en lo que no."
+    },
+    {
+     "kind": "paragraph",
+     "text": "En una discusión, un colega rechaza tu propuesta de trabajo híbrido. ¿Qué haces antes de responder?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) Resumes su postura en una frase sencilla y la refutas punto por punto."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) Le preguntas qué le hace pensar eso, reformulas su preocupación hasta que diga “sí, es eso” y reconoces en qué coinciden."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) Le recuerdas que la mayoría del equipo ya está a favor de tu propuesta."
+    },
+    {
+     "kind": "paragraph",
+     "text": "d) Señalas que su postura es anticuada, para que reconsidere rápido."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: b) Construir la versión más fuerte de la postura contraria antes de responder te da credibilidad; refutar una caricatura es un hombre de paja, apelar a la mayoría es efecto de arrastre y descalificar ataca a la persona."
+    }
+   ],
+   "quiz": [
+    {
+     "question": "Quieres que tu equipo se inscriba a una capacitación y piensas decir “solo hay inscripciones hasta mañana”, aunque en realidad no hay fecha límite. ¿Cómo evalúas esa táctica?",
+     "options": [
+      "Es válida, porque la capacitación de verdad le conviene al equipo y un poco de urgencia solo ayuda a que no lo pospongan.",
+      "Es manipulación: no te sentirías en paz si tu equipo supiera que inventaste la fecha.",
+      "Es aceptable si después extiendes el plazo para quien no alcanzó.",
+      "Es una técnica normal de persuasión que usan todas las empresas."
+     ],
+     "answer": "b",
+     "explanation": "La prueba de la luz pregunta si estarías en paz con que tu audiencia supiera exactamente lo que hiciste y por qué; una urgencia inventada solo funciona si se oculta, y que el fin sea bueno no vuelve honesto el medio."
+    },
+    {
+     "question": "Propones un cambio de horario que afectará directamente a todo tu equipo, y tendrán una hora para discutirlo. ¿En qué te conviene invertir más?",
+     "options": [
+      "En proyectar mucha seguridad, porque la confianza de quien habla es lo que más convence.",
+      "En mencionar que otras empresas del sector ya lo hicieron con éxito, para que vean que es una tendencia probada y pierdan el miedo al cambio.",
+      "En frases memorables y un tono entusiasta que contagie al grupo.",
+      "En argumentos sólidos y datos verificables, porque con un tema que les afecta y tiempo para pensarlo analizarán el fondo."
+     ],
+     "answer": "d",
+     "explanation": "Cuando el tema afecta directamente y hay tiempo, la audiencia procesa por la ruta central y la calidad de los argumentos determina su opinión; las señales periféricas pesan más cuando el tema no les toca."
+    },
+    {
+     "question": "Tienes cinco minutos con tu directora para pedir presupuesto para un proyecto. ¿Cómo empiezas?",
+     "options": [
+      "Con tu propuesta en la primera frase y después las razones que la sostienen.",
+      "Con el contexto y los antecedentes del problema, para llegar a tu propuesta al final.",
+      "Con el recorrido de tu investigación, para que vea todo el trabajo que hiciste.",
+      "Con una pregunta abierta sobre cómo ve ella el área, para que la idea parezca suya."
+     ],
+     "answer": "a",
+     "explanation": "Mientras la audiencia no conoce tu conclusión, no sabe qué hacer con tus datos; decir primero de qué se trata le da una estructura para acomodar lo que sigue y es la base de la pirámide de ideas."
+    },
+    {
+     "question": "Presentas datos sólidos de que hubo emergencias en la oficina sin nadie capacitado, pero tu jefe sigue sin aceptar que se necesite un curso de primeros auxilios. ¿Qué es lo más probable?",
+     "options": [
+      "Que te faltaron más datos, así que conviene añadir todas las cifras y estudios que encuentres hasta que ya no pueda negarlo.",
+      "Que tu jefe no entiende de seguridad y no tiene caso insistir.",
+      "Que no comparte la regla que conecta tus datos con tu conclusión, y debes hacerla explícita y respaldarla.",
+      "Que necesitas decir que el curso “garantiza” cero accidentes para que lo tome en serio."
+     ],
+     "answer": "c",
+     "explanation": "Casi todos los desacuerdos serios están en la garantía, la regla que une datos y conclusión; si tu audiencia no la comparte, ningún dato la convence, y un absoluto como “garantiza” invita a buscar el contraejemplo."
+    },
+    {
+     "question": "En una junta, un directivo dice: “O aprobamos este plan hoy o es que no nos importa el futuro de la empresa”. ¿Qué falacia es?",
+     "options": [
+      "Pendiente resbaladiza.",
+      "Falso dilema.",
+      "Contra la persona.",
+      "Efecto de arrastre."
+     ],
+     "answer": "b",
+     "explanation": "Presenta solo dos opciones cuando hay más, como ajustar el plan o aprobarlo después; la pendiente resbaladiza encadena consecuencias extremas, el ataque a la persona va contra quien argumenta y el arrastre apela a lo que hace la mayoría."
+    },
+    {
+     "question": "Para pedir que se simplifique un trámite, tienes la historia de un cliente que esperó dos años, aunque el promedio real es de tres semanas. ¿Cómo la usas?",
+     "options": [
+      "La cuentas, aclaras que es un caso extremo y la acompañas del dato que muestra la proporción real.",
+      "La cuentas como ejemplo típico, sin aclarar nada más, porque una historia vívida convence mucho más que cualquier cifra o promedio.",
+      "La descartas, porque las historias no son evidencia seria.",
+      "La cuentas y dices que “todos tardan años”, porque así la audiencia sentirá la urgencia."
+     ],
+     "answer": "a",
+     "explanation": "Un caso vívido parece más común de lo que es y presentarlo como típico es tapar los datos con una historia; la prueba de la luz exige aclarar si es representativo y mostrar la proporción real."
+    },
+    {
+     "question": "Vendes lugares para un taller en un salón con cupo para 30 personas. ¿Qué mensaje usa el principio de escasez de forma ética?",
+     "options": [
+      "“¡Últimos lugares!”, desde el primer día de ventas, para generar urgencia.",
+      "“Solo para personas seleccionadas”, aunque en realidad cualquiera puede inscribirse si paga a tiempo.",
+      "“Quedan pocos lugares”, sin especificar cuántos ni por qué.",
+      "“Te aviso que quedan diez lugares porque el salón tiene cupo para treinta.”"
+     ],
+     "answer": "d",
+     "explanation": "Escasez solo verdadera: avisar de un límite real y decir por qué existe pasa la prueba de la luz; fabricar o exagerar la escasez explota un atajo mental con información falsa."
+    },
+    {
+     "question": "Vas a proponer un programa de bienestar a un comité que no cree que exista un problema de agotamiento en la empresa. ¿Qué estructura conviene?",
+     "options": [
+      "Conclusión primero, porque en contextos profesionales siempre funciona mejor que cualquier otra estructura, sin importar lo que sepa la audiencia.",
+      "PREP, porque es la forma más breve de presentar una idea.",
+      "La secuencia de Monroe: atención, necesidad con evidencia, solución, visualización y acción concreta.",
+      "Una lista de beneficios del programa, para que vean todo lo que ganan."
+     ],
+     "answer": "c",
+     "explanation": "Monroe conviene cuando la audiencia todavía no siente el problema: si propones la solución antes de que exista la necesidad, la solución no tiene a qué responder; la conclusión primero sirve cuando el problema ya se conoce o hay poco tiempo."
+    },
+    {
+     "question": "Vas a presentar ante el consejo y piensas empezar con: “No soy experta en esto y perdón por quitarles tiempo, pero a lo mejor les interesa…”. ¿Qué te recomienda el curso?",
+     "options": [
+      "Quitar las justificaciones y los atenuantes que sobran, decir con firmeza lo que sabes y señalar con claridad lo que no.",
+      "Mantenerlo, porque mostrar humildad siempre genera simpatía.",
+      "Sustituirlo por “les garantizo que esto cambiará todo”, para sonar segura.",
+      "Empezar con una queja sobre el poco tiempo que tuviste para prepararte, para bajar expectativas."
+     ],
+     "answer": "a",
+     "explanation": "Los titubeos, atenuantes y justificaciones hacen que el mismo contenido se perciba como menos creíble; la meta no es fingir certeza con absolutos, sino ser precisa: firme en lo que sabes y clara en lo que no."
+    },
+    {
+     "question": "En una discusión, un colega rechaza tu propuesta de trabajo híbrido. ¿Qué haces antes de responder?",
+     "options": [
+      "Resumes su postura en una frase sencilla y la refutas punto por punto.",
+      "Le preguntas qué le hace pensar eso, reformulas su preocupación hasta que diga “sí, es eso” y reconoces en qué coinciden.",
+      "Le recuerdas que la mayoría del equipo ya está a favor de tu propuesta.",
+      "Señalas que su postura es anticuada, para que reconsidere rápido."
+     ],
+     "answer": "b",
+     "explanation": "Construir la versión más fuerte de la postura contraria antes de responder te da credibilidad; refutar una caricatura es un hombre de paja, apelar a la mayoría es efecto de arrastre y descalificar ataca a la persona."
     }
    ]
   }

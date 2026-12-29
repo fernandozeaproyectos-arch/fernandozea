@@ -101,26 +101,6 @@ Mientras lo ves, observa:
 - **Lo que practicaste:** un simulacro de reunión, la versión más fuerte de la postura contraria y el manejo de interrupciones.
 - **En la siguiente clase:** presentarás tu proyecto final en tres registros.
 
-## Comprueba lo aprendido
-
-P: En una discusión sobre trabajo remoto, tu colega dice que reduce la colaboración. Respondes: “Entonces, según tú, la gente en casa no hace nada”. ¿Qué hiciste?
-a) Construiste la versión más fuerte de su postura.
-b) Atacaste un hombre de paja: una caricatura que tu colega no defendió.
-c) Usaste un puente para regresar a tu mensaje.
-R: b · Exageraste su argumento para derribarlo; lo correcto era preguntar, reformular y responder a su preocupación real.
-
-P: Tu reunión de una hora terminó con buen ambiente, pero nadie sabe qué sigue. ¿Qué faltó?
-a) Más tiempo para que todos opinaran.
-b) Decisiones dichas en voz alta, responsables con nombre y fecha, y un mensaje de seguimiento.
-c) Una presentación más visual.
-R: b · Una reunión persuade cuando convierte la conversación en compromisos concretos y verificables.
-
-P: En una videollamada, un cliente pregunta con molestia: “¿Por qué deberíamos pagar más que el año pasado?”. ¿Cuál respuesta aplica mejor el método?
-a) “Esa no es la pregunta correcta; hablemos de la calidad.”
-b) Una pausa, “Es lógico que lo pregunte”, la razón concreta del aumento y luego el puente al valor que recibe.
-c) Responder rápido y con firmeza para no mostrar duda.
-R: b · Pausar, reconocer y contestar primero mantiene la credibilidad; el puente al mensaje funciona solo después de responder.
-
 ## Mi fortaleza de hoy y mi siguiente mejora
 
 ? Mi fortaleza de hoy fue…

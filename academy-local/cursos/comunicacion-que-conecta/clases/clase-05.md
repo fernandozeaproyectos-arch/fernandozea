@@ -90,26 +90,6 @@ Mientras lo ves, observa:
 - **Lo que practicaste:** un ejercicio de escucha de tres minutos en pareja, preguntas abiertas y una validación al día.
 - **En la siguiente clase:** aprenderás a ser firme sin dejar de ser respetuoso.
 
-## Comprueba lo aprendido
-
-P: Un colaborador te dice: “Siento que mis ideas nunca se toman en cuenta en las juntas”. ¿Cuál respuesta muestra escucha activa?
-a) “No es cierto, la semana pasada aprobamos una de tus propuestas.”
-b) “Suena a que sientes que no te toman en cuenta. ¿En qué junta lo notaste más?”
-c) “A mí también me pasa, no te preocupes.”
-R: b · Valida la emoción y abre con una pregunta. La primera corrige al otro, y la tercera desvía la conversación hacia ti (Rogers y Farson, 1957).
-
-P: Tu pareja está molesta porque cancelaste un plan, y tú consideras que tenías un motivo válido. ¿Qué significa validar en ese caso?
-a) Darle la razón y pedir disculpas aunque no estés de acuerdo.
-b) Reconocer que su molestia tiene sentido desde su punto de vista, sin renunciar a explicar tu motivo después.
-c) Explicar tu motivo primero para que entienda que no hay razón para molestarse.
-R: b · Validar reconoce la emoción, no cambia los hechos ni exige ceder. Primero escuchas; después explicas.
-
-P: En un curso te recomiendan imitar discretamente la postura y los gestos del cliente para ganarte su confianza. ¿Qué es lo más acertado?
-a) Hacerlo siempre, porque está demostrado que funciona.
-b) La imitación que se asocia con agrado es sutil y suele surgir de la atención genuina; copiar a propósito distrae y puede notarse.
-c) Hacer lo contrario a lo que hace el cliente para mostrar personalidad.
-R: b · Chartrand y Bargh (1999) estudiaron una imitación tan sutil que nadie la notaba. La sintonía es efecto de escuchar, no una técnica para manipular.
-
 ## Mi fortaleza de hoy y mi siguiente mejora
 
 ? Mi fortaleza de hoy fue…

@@ -103,25 +103,50 @@ Su plan de 90 días: diez conversaciones por semana, dos videos útiles por sema
 - **Lo que practicaste:** preparar, ensayar y grabar tu presentación de venta final, compararla con tu diagnóstico y diseñar tu plan comercial de 90 días.
 - **Lo que sigue:** tu Entrenamiento Continuo en el Club de Oratoria y, si quieres profundizar, El Arte de Convencer para la persuasión y Comunica como Líder para presentar en el trabajo.
 
-## Comprueba lo aprendido
+## Evaluación final
+Esta evaluación integra todo el curso, con énfasis en las clases 7 a 12: objeciones y cierre, marca personal, eventos, experiencias memorables, venta desde el escenario y tu plan comercial. Cada pregunta es un caso: decide como lo haría alguien que ya domina el método.
 
-P: Al comparar tu proyecto final con tu diagnóstico, ¿qué conclusión es más útil?
-a) “Ahora vendo mucho mejor.”
-b) “En el diagnóstico hablé de mí 90 segundos y no hice ninguna petición; hoy empecé por la situación del cliente y cerré con un siguiente paso concreto.”
-c) “Me sentí más cómodo.”
-R: b · Un avance con evidencia concreta te permite saber qué funcionó y qué seguir practicando.
+P: Terminas tu propuesta y el cliente dice: “Lo voy a pensar”. ¿Qué haces?
+a) “Claro. Para ayudarte a pensarlo, ¿qué es lo que más te hace dudar?”, y si prefiere pensarlo, acuerdan una fecha de seguimiento.
+b) Insistes en que decida ahora, porque “lo voy a pensar” casi siempre es un no.
+c) Le ofreces un descuento para que decida en ese momento.
+d) Le agradeces y no vuelves a contactarlo para no parecer insistente.
+R: a · “Lo voy a pensar” puede ser una duda real o un no amable; preguntar con naturalidad descubre la duda, y un seguimiento respetuoso en la fecha acordada recupera muchas ventas que la presión perdería.
 
-P: ¿Cuál de estas metas es más útil para tu plan de 90 días?
-a) “Vender mucho más.”
-b) “Si es lunes a las 9:00, entonces escribo a cinco posibles clientes; si es domingo a las 18:00, reviso mi bitácora y ajusto.”
-c) “Publicar cuando tenga inspiración.”
-R: b · Las intenciones de implementación con situación y acción concretas se cumplen con más frecuencia que las metas generales.
+P: Una dueña de negocio te dice: “Me gusta, pero lo tengo que consultar con mi socio”. ¿Cuál es la mejor respuesta?
+a) “¿No puedes decidir tú sola? La propuesta es muy clara.”
+b) “Si decides hoy sin consultarlo, te respeto el precio especial.”
+c) “Claro, es lógico. ¿Qué preguntas crees que tendrá tu socio? Te envío la información o platico con ambos.”
+d) “Perfecto, cuando lo consulten me avisan; no quiero presionarte, así que espero a que tú me escribas cuando tengan una respuesta.”
+R: c · “Lo tengo que consultar” es una objeción legítima; anticipar las dudas de quien decide y ofrecer información o una conversación con esa persona ayuda a decidir sin presionar.
 
-P: En tu proyecto final, un cliente te pregunta si puedes garantizarle un resultado que no depende solo de ti. ¿Qué respondes?
-a) “Sí, garantizado.”
-b) Explicas qué resultados suelen obtener tus clientes, de qué depende y qué parte depende de ti, y qué garantía real ofreces.
-c) Cambias de tema.
-R: b · La honestidad sobre lo que controlas protege tu reputación y genera la confianza que trae clientes de regreso.
+P: Planeas un mes de contenido para atraer clientes a tus asesorías financieras. ¿Qué mezcla es la más adecuada?
+a) La mayoría invitaciones a contratar, porque el objetivo final es vender.
+b) Sobre todo contenido que enseña, responde dudas y muestra cómo trabajas, con invitaciones claras pero menos frecuentes.
+c) Frases motivacionales generales sobre el dinero, que suelen tener más alcance.
+d) Diez publicaciones la primera semana para ganar impulso y visibilidad con el algoritmo, y después pausar unas semanas para preparar más contenido.
+R: b · El contenido útil antes que el promocional construye confianza: enseña, responde, muestra e invita, en ese orden de frecuencia; la constancia sostenible vale más que una ráfaga, y lo concreto se recuerda más que lo genérico.
+
+P: Tienes un negocio de venta directa e invitas a una amiga a una presentación. ¿Cuál es la invitación correcta?
+a) “Ven a una reunión social en mi casa, va a estar muy divertida.”
+b) “Ven a conocer cómo ganar 50,000 pesos al mes trabajando desde casa, como lo están logrando muchas personas de nuestro equipo en todo el país.”
+c) “Te invito a escuchar algo que te va a cambiar la vida; no te puedo decir más.”
+d) “Es la presentación de una oportunidad de negocio; si se habla de ganancias, te mostraré lo que gana una persona típica.”
+R: d · Al invitar a una presentación de negocio se dice desde el inicio qué es, sin disfrazarla de reunión social ni prometer ingresos; las autoridades de protección al consumidor exigen que las cifras representen a los participantes típicos.
+
+P: En tu transmisión en vivo vas a presentar tu programa. Un colega te sugiere mostrar un “precio normal” de 20,000 pesos tachado junto al precio real de 8,000, aunque nunca lo has cobrado a 20,000. ¿Qué haces?
+a) Presentas una oferta transparente: qué incluye, para quién es y para quién no, precio real, condiciones y garantía.
+b) Usas el precio tachado, porque hace que la oferta parezca más atractiva y la diferencia de precio motiva a decidir durante la transmisión.
+c) Usas el precio tachado solo durante la transmisión en vivo y lo quitas en la grabación.
+d) Dices que el precio sube a 20,000 mañana, para crear urgencia.
+R: a · Un precio “de referencia” que nunca se cobró es una señal de alerta de venta engañosa; la oferta transparente, que dice incluso para quién no es, filtra a las personas correctas y genera confianza.
+
+P: Diseñas tu plan comercial de 90 días. ¿Cuál tiene más respaldo según lo que aprendiste?
+a) “Voy a vender el triple que el trimestre pasado”, como única meta para motivarte.
+b) Esperar a sentirte con más confianza antes de empezar a contactar clientes.
+c) Metas de actividad semanales escritas como “si es martes a las 9, entonces hago tres seguimientos”, un evento al mes, una revisión semanal en tu bitácora y una meta de resultado basada en tus números reales.
+d) Concentrar todo tu esfuerzo comercial en una sola semana intensa al final del trimestre.
+R: c · Las intenciones de implementación “si X, entonces Y” aumentan el cumplimiento, las metas de actividad dependen de ti y la revisión constante permite ajustar; la confianza se construye con logros pequeños, no esperando a sentirla.
 
 ## Mi fortaleza de hoy y mi siguiente mejora
 

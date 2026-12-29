@@ -88,26 +88,6 @@ Se registran 22 personas y llegan 18.
 - **Lo que practicaste:** diseñar el recorrido de tu evento, escribir invitaciones y recordatorios, y grabar la presentación de tu evento.
 - **En la siguiente clase:** aprenderás a diseñar experiencias que se recuerdan, se aprenden y se recomiendan.
 
-## Comprueba lo aprendido
-
-P: Se registraron 50 personas a tu evento en línea, pero sueles tener poca asistencia. ¿Qué acción tiene más impacto?
-a) Publicar más anuncios para conseguir 100 registros.
-b) Enviar recordatorios en momentos clave y pedir a cada persona que planee desde dónde se conectará.
-c) Cambiar el nombre del evento.
-R: b · Entre el registro y el evento se pierde la mayor parte de la asistencia. Los recordatorios y los planes concretos ayudan a convertir la intención en asistencia.
-
-P: ¿Cuál de estas invitaciones tiene más probabilidades de funcionar?
-a) “¡No te lo pierdas! Gran evento este sábado.”
-b) “Hola, Ana: pensé en ti porque me contaste que vas a presentar tu proyecto a inversionistas. El sábado doy un taller de cuatro horas donde sales con tu presentación lista. ¿Te aparto un lugar?”
-c) Un enlace sin texto.
-R: b · La invitación personal con una razón, un beneficio concreto y una pregunta fácil genera más respuesta que un mensaje genérico.
-
-P: Invitas a conocidos a una presentación de una oportunidad de negocio. ¿Qué es lo correcto?
-a) Decir que es una reunión de amigos para que asistan.
-b) Decir desde el inicio que es una presentación de negocio y no prometer ingresos sin mostrar lo que gana una persona típica.
-c) Mostrar solo los casos de quienes ganan más.
-R: b · La transparencia sobre lo que es la reunión y sobre los ingresos típicos es lo ético y protege tu reputación.
-
 ## Mi fortaleza de hoy y mi siguiente mejora
 
 ? Mi fortaleza de hoy fue…

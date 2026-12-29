@@ -109,26 +109,6 @@ Mientras lo ves, observa:
 - **Lo que practicaste:** rondas de 60 y 30 segundos con cronómetro, la caza de frases vacías, tus frases de cierre y tu pregunta final grabada.
 - **En la siguiente clase:** harás tu simulación final y diseñarás tu plan de práctica para seguir creciendo.
 
-## Comprueba lo aprendido
-
-P: Te preguntan qué cambiarías del mundo y tienes 30 segundos. ¿Qué estrategia es mejor?
-a) Mencionar varios problemas para mostrar que conoces muchos temas.
-b) Elegir una sola idea, sostenerla con un recurso y cerrar con una frase propia.
-c) Agradecer la pregunta y hablar de tu experiencia en el certamen.
-R: b · En poco tiempo, una idea bien desarrollada se recuerda más que muchas mencionadas.
-
-P: ¿Por qué es tan importante el cierre de tu respuesta?
-a) Porque el jurado solo escucha el final.
-b) Porque es el momento para agradecer.
-c) Porque lo último que dices pesa mucho en cómo se recuerda tu respuesta.
-R: c · La investigación sobre memoria muestra que el final influye mucho en lo que recordamos.
-
-P: Te dan 30 segundos para responder. ¿Para cuánto tiempo conviene entrenar?
-a) Para unos 25 segundos, de modo que tu cierre no quede cortado.
-b) Para 40 segundos, porque suelen dar tiempo extra.
-c) Para 30 exactos, sin margen.
-R: a · Terminar un poco antes protege tu frase de cierre.
-
 ## Mi fortaleza de hoy y mi siguiente mejora
 
 ? Mi fortaleza de hoy fue…

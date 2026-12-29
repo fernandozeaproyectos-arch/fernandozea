@@ -100,26 +100,6 @@ Mientras lo ves, observa:
 - **Lo que practicaste:** traducir tres datos reales, rediseñar una gráfica y presentar con la regla de tres pasos.
 - **En la siguiente clase:** aprenderás a diseñar diapositivas que ayudan a tu mensaje en lugar de competir con él.
 
-## Comprueba lo aprendido
-
-P: Quieres mostrar cómo cambiaron las ventas mes a mes durante el año. ¿Qué gráfica conviene?
-a) Una gráfica de pastel con doce rebanadas.
-b) Una gráfica de líneas con los doce meses.
-c) Una tabla con todas las cifras.
-R: b · Para mostrar una tendencia en el tiempo, la línea es la forma más clara. Un pastel con doce partes no permite comparar.
-
-P: Tu dato es “la rotación de personal fue de 22 % anual”. ¿Cuál es la mejor traducción para dirección?
-a) “Una rotación de 22 % anual”.
-b) “Cada año se va más de una de cada cinco personas que contratamos; es como reemplazar a todo el equipo de ventas cada año”, si el tamaño del equipo lo confirma.
-c) “Una rotación preocupante”.
-R: b · La proporción y la comparación con algo conocido hacen imaginable el dato. Solo usa la comparación si es exacta.
-
-P: Una diferencia entre dos sucursales es pequeña, pero quieres que se vea grande. ¿Qué haces?
-a) Cortas el eje vertical para que la diferencia parezca enorme.
-b) Muestras la diferencia real y explicas por qué, aunque sea pequeña, importa.
-c) Usas una gráfica en 3D.
-R: b · Exagerar visualmente una diferencia puede funcionar un día y destruir tu credibilidad cuando alguien lo note. Explica por qué la diferencia importa.
-
 ## Mi fortaleza de hoy y mi siguiente mejora
 
 ? Mi fortaleza de hoy fue…

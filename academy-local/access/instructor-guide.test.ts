@@ -28,7 +28,8 @@ test("every course guide carries what the instructor needs from each class", () 
       expect(common).toContain(title);
     for (const session of guide.sessions) {
       expect(session.goals.length).toBeGreaterThanOrEqual(3);
-      expect(session.quiz.length).toBeGreaterThanOrEqual(3);
+      // The graded exams: midterm in class 6, final in class 12.
+      expect(session.quiz.length).toBe(session.number === 6 ? 8 : session.number === 12 ? 6 : 0);
       for (const item of session.quiz) expect(item.answer.length).toBeGreaterThan(3);
       expect(session.assignment.prompt.length).toBeGreaterThan(10);
       expect(session.studentPlan.length).toBeGreaterThan(0);

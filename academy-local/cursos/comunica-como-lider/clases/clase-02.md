@@ -83,26 +83,6 @@ En 20 segundos, el director sabe cómo va, por qué y qué puede hacer.
 - **Lo que practicaste:** construir la pirámide de tu proyecto, responder preguntas de pasillo en 30 segundos y grabar tu mensaje ordenado.
 - **En la siguiente clase:** aprenderás a adaptar tu mensaje a quien decide y a las personas que influyen en la decisión.
 
-## Comprueba lo aprendido
-
-P: Tu idea principal es “Quiero hablar del nuevo sistema de nómina”. ¿Qué problema tiene?
-a) Es demasiado corta.
-b) Es un tema, no una afirmación: no dice qué piensas ni qué necesitas.
-c) No tiene datos.
-R: b · Una idea principal afirma algo: “Recomiendo posponer el nuevo sistema de nómina un mes para capacitar a las sucursales”. Un tema solo anuncia de qué vas a hablar.
-
-P: Tienes nueve razones para justificar un cambio. ¿Qué te conviene hacer?
-a) Decir las nueve para que vean que lo pensaste bien.
-b) Agruparlas en tres categorías y presentar las categorías con su mejor evidencia.
-c) Decir solo la primera.
-R: b · La memoria de trabajo de quien escucha es limitada. Tres grupos con su mejor evidencia se recuerdan y se evalúan mejor que nueve puntos sueltos.
-
-P: Tu director te pregunta en el elevador si el proyecto va a estar a tiempo. ¿Cuál es la mejor respuesta?
-a) “Depende de varios factores; déjame contarte cómo empezamos…”.
-b) “Va a tener una semana de retraso por el proveedor; ya tengo un plan para recuperar tres días y te lo mando hoy”.
-c) “Todo bien, no te preocupes”.
-R: b · Conclusión primero, honesta y con un siguiente paso. La primera hace esperar; la tercera oculta un riesgo que después dañará tu credibilidad.
-
 ## Mi fortaleza de hoy y mi siguiente mejora
 
 ? Mi fortaleza de hoy fue…

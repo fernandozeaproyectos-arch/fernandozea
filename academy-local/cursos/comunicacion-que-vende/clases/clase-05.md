@@ -76,26 +76,6 @@ Un organizador promociona un taller de finanzas personales.
 - **Lo que practicaste:** auditar tus mensajes, corregir lo que no pasaba la prueba y grabar una presentación con influencia ética.
 - **En la siguiente clase:** integrarás todo en tu reto intermedio: una presentación de venta completa con una objeción.
 
-## Comprueba lo aprendido
-
-P: Tu taller tiene cupo para 30 personas y llevas 12 inscritos. ¿Cuál es un uso honesto de la escasez?
-a) “¡Últimos tres lugares!”
-b) “El cupo es de 30 personas para poder atender a cada participante; cerramos inscripciones el viernes.”
-c) No mencionar el cupo.
-R: b · La escasez real (cupo y fecha verdaderos) funciona aunque el cliente conozca toda la información. La primera es falsa.
-
-P: ¿Cuál de estas acciones pasa la prueba de la luz?
-a) Publicar reseñas escritas por tu equipo con nombres inventados.
-b) Mostrar tres testimonios reales y autorizados, aclarando que los resultados varían.
-c) Decir que tienes 10,000 clientes cuando tienes 500.
-R: b · Solo los testimonios reales, autorizados y presentados con honestidad funcionarían igual si el cliente supiera cómo se obtuvieron.
-
-P: Al cerrar una conversación de venta, le dices al cliente: “Tú decides; si no es para ti, no pasa nada”. ¿Qué efecto suele tener?
-a) Reduce las ventas porque suena inseguro.
-b) Reduce la sensación de presión y, en promedio, aumenta la disposición a aceptar.
-c) No tiene ningún efecto.
-R: b · Recordar la libertad de decidir es ético y, según la evidencia, suele aumentar la aceptación frente a no mencionarla.
-
 ## Mi fortaleza de hoy y mi siguiente mejora
 
 ? Mi fortaleza de hoy fue…

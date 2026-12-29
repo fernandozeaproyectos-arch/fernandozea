@@ -106,26 +106,6 @@ Guarda tu toma, tu reporte y tus calificaciones: volverás a ellos en las clases
 - **Lo que practicaste:** grabaste tu diagnóstico de 60 segundos, lo calificaste con la rúbrica y escribiste tres metas.
 - **En la siguiente clase:** aprenderás a usar los nervios a tu favor y a conocer a tu audiencia antes de hablar.
 
-## Comprueba lo aprendido
-
-P: Te das cuenta de que en tu diagnóstico hablaste muy rápido y casi no hiciste pausas. ¿Qué es lo más útil hacer ahora?
-a) Borrar la grabación y repetirla hasta que salga bien.
-b) Guardarla como línea base y convertir lo que viste en una meta observable.
-c) Ignorarla, porque el primer intento nunca cuenta.
-R: b · La línea base sirve precisamente para comparar. Borrarla te quita la evidencia de tu avance.
-
-P: ¿Cuál de estas metas es más fácil de entrenar y comprobar?
-a) “Quiero ser una persona más carismática”.
-b) “Quiero sentirme bien cuando hablo”.
-c) “Quiero presentar dos minutos sin leer y con menos de cinco muletillas por minuto”.
-R: c · Una meta específica indica qué practicar y cómo saber si lo lograste.
-
-P: Según la investigación sobre práctica deliberada, ¿qué hace que hablar en público mejore con el tiempo?
-a) Hablar muchas veces, aunque nadie te dé retroalimentación.
-b) Practicar un aspecto concreto, recibir retroalimentación y repetir.
-c) Tener una personalidad extrovertida desde la infancia.
-R: b · La mejora viene de ejercicios con intención y retroalimentación, no solo de la cantidad de horas.
-
 ## Mi fortaleza de hoy y mi siguiente mejora
 
 ? Mi fortaleza de hoy fue…

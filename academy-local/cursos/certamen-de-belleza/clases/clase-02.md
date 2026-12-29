@@ -97,26 +97,6 @@ Mientras lo ves, observa:
 - **Lo que practicaste:** la respiración 4-6, tu postura estable, tu escalera de exposición y tu presentación en tres versiones.
 - **En la siguiente clase:** entrenarás tu voz, tu respiración, tu dicción y tu ritmo.
 
-## Comprueba lo aprendido
-
-P: Minutos antes de tu entrevista sientes el corazón acelerado. ¿Qué te ayuda más según la evidencia?
-a) Decirte “tranquila, tranquila” e intentar no sentir nada.
-b) Reinterpretar la activación como entusiasmo y respirar lento antes de entrar.
-c) Pedir que te cambien el turno para calmarte.
-R: b · Reinterpretar la activación y respirar lento ayuda más que intentar suprimir los nervios.
-
-P: ¿Qué es la ilusión de transparencia?
-a) Creer que los demás notan nuestros nervios mucho más de lo que realmente perciben.
-b) La capacidad del jurado de detectar cualquier emoción.
-c) Mostrar abiertamente lo que sientes para ganar empatía.
-R: a · Los nervios se notan menos de lo que creemos; las conductas visibles son las que se entrenan.
-
-P: ¿Cuál es la mejor forma de construir seguridad antes del certamen?
-a) Esperar a sentirte segura para empezar a practicar.
-b) Practicar solo el día anterior para que todo esté fresco.
-c) Exponerte a situaciones de dificultad creciente, varias veces antes del certamen.
-R: c · La exposición gradual y frecuente enseña a tu cuerpo que puede hacerlo.
-
 ## Mi fortaleza de hoy y mi siguiente mejora
 
 ? Mi fortaleza de hoy fue…

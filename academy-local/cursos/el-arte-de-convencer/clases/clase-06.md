@@ -96,25 +96,64 @@ Este es tu **reto integrador**: reúne audiencia, pirámide, argumento, revisió
 - **Lo que practicaste:** el reto integrador: un discurso de dos minutos con historia, evidencia y llamada a la acción.
 - **En la siguiente clase:** construirás tu propio banco de historias.
 
-## Comprueba lo aprendido
+## Evaluación de mitad de curso
+Esta evaluación revisa lo que trabajaste en las clases 1 a 6: persuadir sin manipular, tu audiencia, la arquitectura del mensaje, argumentos sólidos, falacias y encuadres, e historias que convencen. Responde pensando en cómo lo aplicarías hoy.
 
-P: Quieres convencer a tu municipio de instalar un semáforo y tienes la historia de un accidente grave en ese cruce. ¿Cómo la usas con integridad?
-a) La cuentas como si ocurriera cada semana para generar urgencia.
-b) La cuentas tal como pasó y la acompañas con el dato real de incidentes en ese cruce.
-c) La omites porque las historias son manipulación.
-R: b · La historia da rostro al problema y el dato muestra su dimensión real. Exagerar la frecuencia sería usar la disponibilidad para engañar.
+P: Presentaste a tu equipo una propuesta con datos impecables, pero nadie se entusiasmó y todo siguió igual. Según los tres caminos de Aristóteles, ¿qué te faltó probablemente?
+a) Más datos y gráficas, porque la lógica bien documentada es lo único que de verdad convence a un equipo profesional.
+b) Recordarles tu experiencia en el área para que confíen en tu criterio.
+c) Conectar la propuesta con lo que a tu equipo le importa: el camino de la emoción.
+d) Un tono más dramático para que sintieran la urgencia del problema.
+R: c · Solo lógica suena frío y no mueve a nadie; el pathos no es dramatismo, es conectar la idea con lo que a la gente le importa, y apelar solo a tu credibilidad pide fe en lugar de razones.
 
-P: Tu discurso tiene una historia muy emotiva, pero al terminar la audiencia no sabe qué propones. ¿Qué falló?
-a) La historia no estaba conectada con un mensaje ni con una llamada a la acción concreta.
-b) La historia era demasiado corta.
-c) Faltaron más estadísticas al principio.
-R: a · Una historia persuasiva sirve a un argumento. Sin mensaje y sin petición clara, conmueve pero no mueve.
+P: Al llenar el mapa de empatía de tu cliente descubres que tu propuesta, tal como está, no le conviene. ¿Qué haces?
+a) Cuestionas tu propuesta y la ajustas o reconsideras antes de defenderla.
+b) Buscas qué miedos del cliente puedes usar para que la acepte de todos modos.
+c) La presentas igual, porque tu trabajo es convencer al cliente, no decidir por él qué le conviene o qué no.
+d) Omites del mapa la parte que no te conviene para no desanimarte.
+R: a · El mapa de empatía no sirve para encontrar “botones” que apretar, sino para que la propuesta responda a necesidades reales; si no le conviene a esa audiencia, esa también es una respuesta valiosa.
 
-P: Después de contar tu historia, piensas leer una tabla con diez cifras. ¿Qué te conviene?
-a) Leer las diez para que nadie dude.
-b) Elegir una cifra clara y conectarla con el personaje de la historia.
-c) No dar ninguna evidencia para no romper la emoción.
-R: b · Demasiados números pueden enfriar el efecto de la historia; ninguno deja el caso sin respaldo. Una cifra bien conectada integra emoción y lógica.
+P: Tienes siete razones para justificar la compra de un nuevo sistema y solo diez minutos para presentarlas en voz alta. ¿Qué haces?
+a) Las presentas todas, una por una, porque más razones demuestran que analizaste a fondo y te protegen de cualquier objeción.
+b) Presentas las siete rápido, para que alcance el tiempo.
+c) Escoges una sola razón, la más fuerte, y descartas el resto.
+d) Las agrupas en tres familias o eliges las más fuertes, con una conclusión arriba y señales de ruta.
+R: d · Para ideas nuevas escuchadas una sola vez el límite práctico ronda las cuatro unidades; una conclusión con dos a cuatro ideas de apoyo, agrupadas y anunciadas, es lo que la audiencia puede seguir.
+
+P: Tienes tres razones sólidas para tu propuesta y un colega te sugiere añadir otras cuatro “por si acaso”, aunque son débiles. ¿Qué dice la evidencia?
+a) Que conviene añadirlas, porque cada razón adicional suma un poco de convencimiento y cubre a quienes no compartan las primeras.
+b) Que pueden debilitar el conjunto: la información que no aporta diluye la fuerza de los argumentos buenos.
+c) Que da igual, porque la audiencia solo recuerda la primera razón.
+d) Que conviene añadirlas al inicio para que las fuertes queden al final.
+R: b · El efecto de dilución muestra que agregar información poco relevante hace que se saquen conclusiones menos firmes de la relevante, y ante una audiencia atenta un argumento flojo resta.
+
+P: Para tu presentación encuentras un estudio que dice que un suplemento mejora la concentración. Lo financió la empresa que lo vende y no tiene autores identificables. ¿Qué haces?
+a) No lo usas como prueba: quién lo dice, cómo lo sabe y qué gana son señales de alerta.
+b) Lo usas, porque cualquier estudio es mejor que ningún dato.
+c) Lo usas aclarando que es “un estudio reciente”, sin mencionar quién lo financió, porque el dato en sí es lo que importa.
+d) Lo usas si una celebridad conocida también recomienda el suplemento.
+R: a · Las cuatro preguntas de la fuente (quién, cómo lo sabe, qué gana y cuándo) revelan un conflicto de interés y la falta de método; sumar a una celebridad que no es experta en el tema solo añade una falsa autoridad.
+
+P: Un compañero defiende una buena idea, pero su argumento incluye un ataque personal a quien piensa distinto. ¿Cuál es la conclusión correcta?
+a) Que su idea es falsa, porque se apoya en una falacia.
+b) Que su idea es verdadera, porque al menos la defiende con convicción.
+c) Que ese razonamiento no prueba la conclusión, pero ella podría ser cierta; conviene preguntar qué otras razones hay.
+d) Que lo correcto es decirle en público “eso es una falacia”, para cerrar la discusión rápido y que el grupo no se confunda.
+R: c · Señalar una falacia muestra que ese razonamiento no prueba la conclusión, no que la conclusión sea falsa (la “falacia de la falacia”); preguntar por otras razones mantiene la conversación productiva.
+
+P: Un médico te dice que un tratamiento “tiene 90 % de éxito” y otro que “falla en uno de cada diez casos”. ¿Qué está pasando?
+a) Uno de los dos está mintiendo, porque los datos no coinciden.
+b) Es la misma información con distinto encuadre, y el encuadre puede cambiar la decisión aunque los números sean idénticos.
+c) El segundo médico es más honesto, porque los datos negativos siempre son más confiables.
+d) El primer médico está usando una falacia de autoridad.
+R: b · El encuadre elige qué parte de la verdad se ilumina; describir lo mismo como éxito o como fracaso puede invertir preferencias, como mostró el experimento de vidas salvadas frente a vidas perdidas.
+
+P: Contaste la historia de una madre que encontró empleo gracias a tu programa, y ahora quieres sumar evidencia. ¿Cómo integras los datos?
+a) Agregas una tabla con todas las cifras del programa al final de la historia, para que la audiencia vea la evidencia completa y compare.
+b) No agregas ningún dato, porque los números siempre enfrían la emoción.
+c) Empiezas con todas las estadísticas y dejas la historia para el cierre.
+d) Una cifra clara conectada al personaje (“como ella, una de cada cuatro participantes…”) y después tu llamada a la acción.
+R: d · Una avalancha de cifras puede apagar el efecto de la historia, pero quitar la evidencia la deja sin sustento; la solución es integrar una cifra clara, conectada al personaje, y cerrar con una petición.
 
 ## Mi fortaleza de hoy y mi siguiente mejora
 

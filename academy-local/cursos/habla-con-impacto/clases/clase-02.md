@@ -90,26 +90,6 @@ Mientras lo ves, observa:
 - **Lo que practicaste:** la respiración 4-6, tu escalera de exposición y la ficha de audiencia, y grabaste un mensaje adaptado.
 - **En la siguiente clase:** convertirás un tema en un mensaje claro y aprenderás a verificar lo que dices.
 
-## Comprueba lo aprendido
-
-P: Minutos antes de presentar sientes el corazón acelerado. Según la investigación, ¿qué te conviene decirte?
-a) “Tengo que calmarme ya”.
-b) “Esta energía me ayuda: mi cuerpo se está preparando”.
-c) “Seguro todo el público nota que tengo nervios”.
-R: b · Reinterpretar la activación como energía útil mejora el desempeño más que intentar suprimirla.
-
-P: Después de tu presentación te preocupa que todo el público haya notado que te temblaba la voz. ¿Qué explica mejor esa preocupación?
-a) La ilusión de transparencia: los nervios se perciben mucho menos de lo que creemos.
-b) Que el público siempre detecta cualquier error.
-c) Que no tienes talento para hablar en público.
-R: a · Creemos que nuestros nervios son evidentes, pero el público rara vez los nota con la intensidad que imaginamos.
-
-P: Vas a explicar un proyecto técnico a personas de otra área. ¿Qué pregunta de tu ficha de audiencia es la más importante?
-a) ¿Qué saben del tema y qué les preocupa?
-b) ¿Cuánta información técnica puedo incluir?
-c) ¿Cómo me voy a ver frente a ellas?
-R: a · Adaptar el mensaje depende de lo que la audiencia ya sabe y de lo que le importa.
-
 ## Mi fortaleza de hoy y mi siguiente mejora
 
 ? Mi fortaleza de hoy fue…

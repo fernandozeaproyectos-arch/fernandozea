@@ -96,26 +96,6 @@ Una experta en finanzas personales da una conferencia gratuita en línea de 60 m
 - **Lo que practicaste:** estructurar tu presentación, elegir lo que enseñarás, escribir tu oferta transparente y grabarla en tres minutos.
 - **En la siguiente clase:** presentarás tu proyecto final y diseñarás tu plan comercial de 90 días.
 
-## Comprueba lo aprendido
-
-P: En tu conferencia de una hora, ¿cuánto tiempo conviene dedicar a enseñar contenido útil?
-a) Lo mínimo, para que la gente compre el programa.
-b) La mayor parte, con contenido que puedan aplicar aunque no compren.
-c) Nada: la conferencia es solo para vender.
-R: b · Enseñar de verdad demuestra tu valor y aplica la reciprocidad de forma honesta. Guardar todo para quien paga genera desconfianza.
-
-P: ¿Cuál de estas ofertas es transparente?
-a) “Valor real: $15,000. Hoy solo $1,500, únicamente los próximos 10 minutos.” (el precio de $15,000 nunca se cobró)
-b) “El programa cuesta $4,500; si te inscribes antes del viernes, $3,900, como en cada edición. Si después de la primera semana no es para ti, te devolvemos tu dinero.”
-c) “El precio te lo digo en privado.”
-R: b · Precio real, fecha real y condiciones claras. La primera usa un precio de referencia falso y presión de tiempo.
-
-P: Desde el escenario dices: “Este programa no es para ti si buscas resultados en una semana”. ¿Qué efecto tiene?
-a) Pierdes ventas sin razón.
-b) Filtras a las personas correctas y aumentas la confianza de quienes sí son tu cliente.
-c) Ninguno.
-R: b · Decir para quién no es tu oferta muestra honestidad, reduce devoluciones y atrae a quien realmente se beneficiará.
-
 ## Mi fortaleza de hoy y mi siguiente mejora
 
 ? Mi fortaleza de hoy fue…

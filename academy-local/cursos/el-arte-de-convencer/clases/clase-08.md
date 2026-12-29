@@ -92,26 +92,6 @@ Mientras lo ves, observa:
 - **Lo que practicaste:** auditar mensajes reales, aplicar la prueba de la luz y rediseñar uno de tus mensajes.
 - **En la siguiente clase:** usarás estructuras que mueven a la acción.
 
-## Comprueba lo aprendido
-
-P: Tu curso tiene cupo ilimitado, pero un colega te sugiere poner “últimos 5 lugares” para acelerar las inscripciones. ¿Qué haces?
-a) Lo pones porque todos lo hacen y nadie lo verifica.
-b) No lo pones; si quieres usar escasez, comunicas una fecha de cierre real o un beneficio limitado que exista.
-c) Lo pones solo la última semana.
-R: b · La escasez solo es ética cuando es verdadera; fabricarla rompe la prueba de la luz y la confianza cuando se descubre.
-
-P: Un vendedor te dice primero que el auto cuesta 600,000 pesos y luego te ofrece “una oferta especial” de 480,000. ¿Qué sesgo debes vigilar?
-a) El anclaje: la primera cifra hace que la segunda parezca barata, aunque no sepas si es un buen precio.
-b) La reciprocidad: te está regalando algo.
-c) La unidad: te trata como parte de su comunidad.
-R: a · El primer número funciona como ancla; compara con precios de mercado.
-
-P: Un artículo afirma que mostrar la palabra “éxito” en una diapositiva durante medio segundo hace que el público vote a favor de tu propuesta. ¿Qué haces?
-a) Lo aplicas en tu siguiente presentación.
-b) Lo compartes con tu equipo como técnica avanzada.
-c) Lo tomas con escepticismo: muchos efectos de activación inconsciente no se han replicado, y no pasaría la prueba de la luz.
-R: c · La evidencia de este tipo de efectos es débil y, además, una influencia oculta contradice la ética del curso.
-
 ## Mi fortaleza de hoy y mi siguiente mejora
 
 ? Mi fortaleza de hoy fue…

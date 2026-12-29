@@ -106,26 +106,6 @@ Mientras lo ves, observa:
 - **Lo que practicaste:** escribir títulos como afirmaciones, elegir evidencia visual, separar el documento de respaldo y presentar sin leer.
 - **En la siguiente clase:** integrarás todo lo aprendido en tu reto intermedio: presentar resultados ante un comité.
 
-## Comprueba lo aprendido
-
-P: Tu diapositiva dice “Resultados del trimestre” y tiene ocho viñetas. ¿Cuál es el mejor cambio?
-a) Reducir el tamaño de la letra para que quepa todo.
-b) Escribir como título la conclusión principal, mostrar una evidencia visual y llevar el resto a un documento de respaldo.
-c) Agregar una animación para cada viñeta.
-R: b · Un título que afirma la conclusión y una sola evidencia visual se entienden mejor. El detalle no se pierde: va al documento de respaldo.
-
-P: Mientras presentas, la pantalla muestra exactamente el texto que estás diciendo. ¿Qué principio no estás respetando?
-a) Señalización.
-b) Redundancia: la audiencia lee y escucha lo mismo, y ambas cosas compiten.
-c) Segmentación.
-R: b · Cuando el texto en pantalla duplica la narración, la audiencia procesa peor. Deja en pantalla la evidencia y di tú la explicación.
-
-P: Te piden que tu presentación “también sirva como documento” para quien no asistió. ¿Qué haces?
-a) Llenar las diapositivas de texto para que se entiendan solas.
-b) Preparar diapositivas para presentar y un documento breve de respaldo para consultar.
-c) No hacer diapositivas.
-R: b · Una sola pieza no puede ser buena presentación y buen documento al mismo tiempo. Separarlas mejora las dos.
-
 ## Mi fortaleza de hoy y mi siguiente mejora
 
 ? Mi fortaleza de hoy fue…

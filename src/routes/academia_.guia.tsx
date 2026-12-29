@@ -249,27 +249,29 @@ function InstructorGuidePage() {
           ) : (
             <Card title="Guía de sesión en preparación">
               <p>
-                Mientras tanto, guíate con el plan que ve el alumnado, las respuestas del
-                cuestionario y la entrega de esta clase.
+                Mientras tanto, guíate con el plan que ve el alumnado, la evaluación (en las clases
+                6 y 12) y la entrega de esta clase.
               </p>
             </Card>
           )}
           <Card title="Lo que ve el alumnado sobre la sesión en vivo">
             <Blocks blocks={session.studentPlan} />
           </Card>
-          <Card title="Respuestas del cuestionario">
-            <ol className="list-decimal space-y-3 pl-5">
-              {session.quiz.map((item) => (
-                <li key={item.question}>
-                  <p>{item.question}</p>
-                  <p>
-                    <strong>Respuesta:</strong> {item.answer}
-                  </p>
-                  {item.why && <p className="text-muted-foreground">{item.why}</p>}
-                </li>
-              ))}
-            </ol>
-          </Card>
+          {session.quiz.length > 0 && (
+            <Card title="Respuestas de la evaluación">
+              <ol className="list-decimal space-y-3 pl-5">
+                {session.quiz.map((item) => (
+                  <li key={item.question}>
+                    <p>{item.question}</p>
+                    <p>
+                      <strong>Respuesta:</strong> {item.answer}
+                    </p>
+                    {item.why && <p className="text-muted-foreground">{item.why}</p>}
+                  </li>
+                ))}
+              </ol>
+            </Card>
+          )}
           <Card title="Entrega de la clase">
             <dl className="space-y-2">
               <div>

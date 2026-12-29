@@ -107,26 +107,6 @@ Total aproximado: 35 minutos.
 - **Lo que practicaste:** tu escalera de conversaciones con fecha, la reescritura de tu diálogo interno y una grabación.
 - **En la siguiente clase:** trabajarás tu marca personal y tu reputación.
 
-## Comprueba lo aprendido
-
-P: Te da pánico hablar en público y decides empezar por dar la conferencia principal del congreso de tu empresa. ¿Qué opinas?
-a) Es lo mejor: cuanto mayor el reto, más rápido se pierde el miedo.
-b) Es un salto a la zona de pánico; conviene una escalera de retos graduados en la zona de aprendizaje.
-c) Es mejor no hablar en público hasta que el miedo desaparezca solo.
-R: b · Las experiencias de dominio graduadas construyen autoeficacia (Bandura, 1977); el salto al pánico suele reforzar el miedo.
-
-P: Antes de una entrevista, alguien te recomienda dos minutos de postura de poder para elevar tu testosterona. ¿Qué es cierto?
-a) Los efectos hormonales no se replicaron; lo que construye confianza es la preparación y la práctica.
-b) Es la técnica con más evidencia para ganar seguridad.
-c) Solo funciona si la postura se mantiene diez minutos.
-R: a · Ranehill et al. (2015) no replicaron los cambios hormonales; la postura puede darte más comodidad, pero no sustituye el entrenamiento.
-
-P: Tras una presentación con errores te dices: “Eres un desastre, nunca vas a aprender”. ¿Qué respuesta refleja autocompasión?
-a) “Estuvo perfecto, no hay nada que mejorar”.
-b) “Me trabé en la segunda parte; a cualquiera le pasa. La próxima vez ensayo esa sección en voz alta”.
-c) “Mejor ya no presento”.
-R: b · Combina amabilidad, humanidad compartida y una mejora concreta (Neff, 2003); la opción a es autocomplacencia y la c es evitación.
-
 ## Mi fortaleza de hoy y mi siguiente mejora
 
 ? Mi fortaleza de hoy fue…

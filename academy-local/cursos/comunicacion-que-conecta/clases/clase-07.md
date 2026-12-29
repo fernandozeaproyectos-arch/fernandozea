@@ -91,26 +91,6 @@ Cronómetro a la mano. Total aproximado: 35 minutos.
 - **Lo que practicaste:** detectar evaluaciones, transformar seis reproches y aplicarlo a una situación real grabada.
 - **En la siguiente clase:** trabajarás con las emociones que aparecen en una conversación tensa.
 
-## Comprueba lo aprendido
-
-P: Quieres hablar con un colega que interrumpe en las juntas. ¿Qué frase es una observación?
-a) “Eres muy irrespetuoso cuando hablo”.
-b) “En la junta de hoy me interrumpiste tres veces antes de terminar mi propuesta”.
-c) “Siempre quieres ser el centro de atención”.
-R: b · Describe lo que una cámara habría registrado, sin adjetivos ni generalizaciones; las otras dos son evaluaciones que invitan a defenderse.
-
-P: Una amiga dice: “Me siento abandonada por ti”. ¿Cómo lo interpretas con lo visto en clase?
-a) Es una interpretación sobre lo que tú hiciste; detrás puede haber tristeza o soledad y una necesidad de cercanía.
-b) Es la emoción exacta que siente y no hay nada más que explorar.
-c) Es una petición clara que debes cumplir de inmediato.
-R: a · “Abandonada” describe lo que cree que le hicieron; escuchar la emoción y la necesidad de fondo te permite responder sin defenderte.
-
-P: Le pides a tu pareja que te acompañe esta noche a una cena de trabajo. Te responde que no podrá y tú le dejas de hablar el resto del día. ¿Qué ocurrió?
-a) Fue una petición bien hecha, porque era concreta.
-b) Fue una exigencia: el “no” recibió un castigo.
-c) Fue un hecho mal descrito.
-R: b · La diferencia entre petición y exigencia se ve en la reacción ante el “no”. Una petición admite negociar otra estrategia para la misma necesidad.
-
 ## Mi fortaleza de hoy y mi siguiente mejora
 
 ? Mi fortaleza de hoy fue…

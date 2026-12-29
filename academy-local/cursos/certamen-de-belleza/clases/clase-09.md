@@ -102,26 +102,6 @@ Mientras lo ves o lo lees, observa:
 - **Lo que practicaste:** tus tres mensajes clave, tu causa en siete formatos, simulaciones de radio y televisión y un video vertical de 30 segundos.
 - **En la siguiente clase:** entrenarás la entrevista con el jurado y las repreguntas difíciles.
 
-## Comprueba lo aprendido
-
-P: Vas a grabar un video de 30 segundos sobre tu causa. ¿Dónde va la idea principal?
-a) En los primeros tres segundos.
-b) Al final, como sorpresa.
-c) No importa, si el video se ve bien.
-R: a · En los videos cortos la atención se decide al inicio.
-
-P: En una entrevista de radio, ¿qué ajuste es más importante?
-a) Usar muchos gestos con las manos.
-b) Que la voz cargue todo el mensaje: describir, sonreír al hablar y evitar referencias visuales.
-c) Hablar lo más rápido posible para aprovechar el tiempo.
-R: b · En radio no hay imagen; la voz y las descripciones hacen todo el trabajo.
-
-P: En una entrevista con medios te preguntan algo fuera de tema. ¿Qué haces?
-a) Te niegas a responder.
-b) Hablas solo de tu causa sin responder.
-c) Respondes brevemente y vuelves con naturalidad a uno de tus mensajes clave.
-R: c · Responder y regresar a tus mensajes mantiene tu credibilidad y tu enfoque.
-
 ## Mi fortaleza de hoy y mi siguiente mejora
 
 ? Mi fortaleza de hoy fue…

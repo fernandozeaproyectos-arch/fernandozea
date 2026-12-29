@@ -89,26 +89,6 @@ Mientras lo ves, observa:
 - **Lo que practicaste:** el mapa de empatía de tu audiencia real, la ruta que usará y tus tres objeciones principales.
 - **En la siguiente clase:** ordenarás tu mensaje para que se entienda desde la primera frase.
 
-## Comprueba lo aprendido
-
-P: Vas a proponer a tu equipo un cambio que modificará su horario de trabajo. ¿Qué tipo de mensaje tiene más probabilidad de funcionar?
-a) Uno breve y entusiasta, con la frase “confíen en mí”.
-b) Uno con razones claras, datos verificables y respuesta a sus dudas, porque el tema les afecta directamente.
-c) Uno que destaque que la mayoría de las empresas ya lo hace.
-R: b · Cuando el tema afecta directamente a la audiencia, tiende a procesarlo por la ruta central y analiza la calidad de los argumentos.
-
-P: Convences a todo tu equipo de una idea, pero la directora la rechaza en cinco minutos. ¿Qué parte del análisis de audiencia probablemente faltó?
-a) Identificar quién decide y qué le importa a esa persona.
-b) Agregar más emoción a la presentación.
-c) Hacer la presentación más larga.
-R: a · Persuadir al grupo equivocado es un error frecuente. Primero identifica quién decide y qué necesita oír.
-
-P: Al preparar tu mapa de empatía descubres que tu propuesta le genera a tu audiencia un costo que no habías considerado. ¿Qué haces?
-a) Ocultar el costo para no debilitar la propuesta.
-b) Ajustar la propuesta o presentar el costo con honestidad y explicar por qué vale la pena.
-c) Cambiar de audiencia hasta encontrar a alguien que no lo note.
-R: b · Cuestionar tu propia idea es parte del método. Ocultar el costo no pasaría la prueba de la luz.
-
 ## Mi fortaleza de hoy y mi siguiente mejora
 
 ? Mi fortaleza de hoy fue…

@@ -96,26 +96,6 @@ Mientras lo ves, observa:
 - **Lo que practicaste:** analizar un mensaje real, detectar sus falacias y su encuadre, y reescribirlo de forma neutral.
 - **En la siguiente clase:** usarás historias para convencer.
 
-## Comprueba lo aprendido
-
-P: En una junta, alguien responde a tu propuesta: “Claro, como tú no tienes hijos, no entiendes lo que es trabajar con horarios fijos”. ¿Qué tipo de falacia es y cómo respondes?
-a) Hombre de paja; respondes atacando su experiencia.
-b) Contra la persona; respondes regresando al argumento: “Puede ser; revisemos si los datos del horario sostienen o no la propuesta”.
-c) Efecto de arrastre; respondes que todos están de acuerdo contigo.
-R: b · Ataca a quien argumenta, no al argumento. Volver al tema con calma desactiva la falacia sin escalar el conflicto.
-
-P: Un banco anuncia: “9 de cada 10 clientes aprueban nuestro servicio”. Otro dice: “Uno de cada diez clientes está insatisfecho”. ¿Qué está pasando?
-a) El primer banco tiene mejor servicio.
-b) Es el mismo dato con diferente encuadre; conviene buscar otra información para comparar.
-c) El segundo banco miente.
-R: b · Los números son equivalentes. El encuadre cambia la impresión, no los hechos.
-
-P: Detectas que el argumento de un colega usa una generalización apresurada. ¿Qué conclusión es correcta?
-a) Su conclusión es falsa.
-b) Ese razonamiento no basta para probar su conclusión; hacen falta más casos o mejores datos.
-c) No vale la pena seguir hablando con él.
-R: b · Una falacia invalida el razonamiento, no necesariamente la conclusión. Pide mejores razones en lugar de descartar la idea.
-
 ## Mi fortaleza de hoy y mi siguiente mejora
 
 ? Mi fortaleza de hoy fue…

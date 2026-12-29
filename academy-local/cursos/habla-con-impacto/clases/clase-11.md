@@ -111,26 +111,6 @@ Mientras lo ves, observa:
 - **Lo que practicaste:** tus cinco preguntas temidas, el simulador de preguntas y un video vertical de 45 segundos.
 - **En la siguiente clase:** presentarás tu proyecto final y diseñarás tu plan de práctica para el año.
 
-## Comprueba lo aprendido
-
-P: Te hacen una pregunta cuya respuesta no conoces. ¿Qué es lo más profesional?
-a) Responder algo general para no quedar mal.
-b) Decir que no tienes el dato, comprometerte a verificarlo y cumplir.
-c) Pasar a otra pregunta sin comentar.
-R: b · Reconocer el límite con un compromiso concreto protege tu integridad, una de las fuentes de credibilidad.
-
-P: Durante una videollamada, ¿hacia dónde debes mirar para que la audiencia sienta contacto visual?
-a) A la pantalla, donde están las caras.
-b) Al lente de la cámara.
-c) A tus notas.
-R: b · El lente funciona como la mirada de tu audiencia; mirarlo genera la sensación de contacto visual.
-
-P: ¿En qué orden van los pasos para responder una pregunta difícil?
-a) Puentear al mensaje, reconocer, responder y escuchar.
-b) Escuchar completa, reconocer, responder directo y puentear al mensaje.
-c) Responder directo, escuchar y reconocer.
-R: b · Primero se escucha y se reconoce la preocupación; después se responde de forma directa y al final se conecta con el mensaje.
-
 ## Mi fortaleza de hoy y mi siguiente mejora
 
 ? Mi fortaleza de hoy fue…

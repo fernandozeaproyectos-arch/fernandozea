@@ -87,26 +87,6 @@ Una analista de calidad encuentra a la directora de operaciones al salir de una 
 - **Lo que practicaste:** escribir y recortar tu pitch, buscar imágenes concretas, preparar la versión larga y grabar tu pitch de 60 segundos.
 - **En la siguiente clase:** aprenderás a responder preguntas difíciles y objeciones sin perder el control ni la credibilidad.
 
-## Comprueba lo aprendido
-
-P: Tienes 60 segundos con el director general en un evento. ¿Qué petición te conviene hacer?
-a) Que apruebe tu proyecto completo con su presupuesto.
-b) Una reunión breve para mostrarle los datos.
-c) Ninguna: solo darte a conocer.
-R: b · En un pitch breve, la petición pequeña y concreta tiene más probabilidades de aceptarse y abre la puerta a la decisión mayor.
-
-P: Tu pitch dice: “Mi propuesta va a revolucionar por completo la forma en que trabajamos”. ¿Qué riesgo tiene?
-a) Ninguno: muestra entusiasmo.
-b) Una promesa exagerada despierta desconfianza; es mejor un beneficio concreto y verificable.
-c) Es demasiado corto.
-R: b · Las afirmaciones grandilocuentes restan credibilidad. Un beneficio concreto, como horas ahorradas o devoluciones evitadas, convence más.
-
-P: Te piden presentar tu idea en cinco minutos y solo tienes el pitch de 60 segundos. ¿Qué haces?
-a) Hablar más despacio el pitch de 60 segundos.
-b) Mantener las cinco piezas y profundizar cada una: historia del problema, cómo funciona, evidencia y objeción, beneficios con números, y petición con costos y fechas.
-c) Agregar temas nuevos para llenar el tiempo.
-R: b · El pitch largo es el mismo pitch con más profundidad en cada pieza, no uno distinto.
-
 ## Mi fortaleza de hoy y mi siguiente mejora
 
 ? Mi fortaleza de hoy fue…

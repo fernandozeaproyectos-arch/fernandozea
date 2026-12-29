@@ -70,21 +70,21 @@ def section(text: str, title: str) -> str:
 
 
 def quiz(text: str) -> list[dict]:
-    body = section(text, "Comprueba lo aprendido")
+    body = section(text, "Evaluación") or section(text, "Comprueba lo aprendido")
     questions = []
     for block in re.split(r"\n\s*\n", body):
         lines: list[str] = []
         for line in (raw.strip() for raw in block.splitlines()):
             if not line:
                 continue
-            if lines and not re.match(r"^(P:|R:|[abc]\)\s)", line):
+            if lines and not re.match(r"^(P:|R:|[abcd]\)\s)", line):
                 lines[-1] += " " + line
             else:
                 lines.append(line)
         if not lines or not lines[0].startswith("P:"):
             continue
         options = {
-            line[0]: line[3:].strip() for line in lines if re.match(r"^[abc]\)\s", line)
+            line[0]: line[3:].strip() for line in lines if re.match(r"^[abcd]\)\s", line)
         }
         answer = next((line[2:].strip() for line in lines if line.startswith("R:")), "")
         letter, _, why = answer.partition("·")

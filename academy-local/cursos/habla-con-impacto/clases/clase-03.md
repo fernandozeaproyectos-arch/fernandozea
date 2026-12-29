@@ -94,26 +94,6 @@ Mientras lo ves, observa:
 - **Lo que practicaste:** escribiste tu mensaje central, lo dijiste en 30 segundos, clasificaste afirmaciones y verificaste un dato.
 - **En la siguiente clase:** unirás emoción, razón e historias para que tu mensaje se recuerde.
 
-## Comprueba lo aprendido
-
-P: “Las ventas bajaron porque subimos el precio”. ¿Qué tipo de afirmación es?
-a) Un hecho verificable.
-b) Una inferencia que conecta un dato con una causa.
-c) Una opinión personal sin relación con los datos.
-R: b · Que las ventas bajaron es un hecho; que fue por el precio es una inferencia que necesita sustento.
-
-P: Encuentras un dato sorprendente en un sitio que no conoces. ¿Qué haces primero?
-a) Lo citas, porque el sitio se ve profesional.
-b) Abres otras fuentes para ver qué dicen sobre ese sitio y ese dato.
-c) Lo descartas, porque nada en internet es confiable.
-R: b · La lectura lateral consiste en comprobar fuera de la página qué tan confiable es la fuente y el dato.
-
-P: Tu compañera, especialista en finanzas, explica un tema y nadie le entiende, aunque ella cree que fue muy clara. ¿Qué lo explica mejor?
-a) La maldición del conocimiento.
-b) El sesgo de confirmación.
-c) La ilusión de transparencia.
-R: a · Cuando dominamos un tema, olvidamos cómo se ve desde fuera y omitimos pasos que para nosotros son obvios.
-
 ## Mi fortaleza de hoy y mi siguiente mejora
 
 ? Mi fortaleza de hoy fue…

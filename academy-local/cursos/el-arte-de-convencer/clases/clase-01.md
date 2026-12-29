@@ -108,26 +108,6 @@ Guarda la grabación y tus calificaciones: son tu punto de comparación para la 
 - **Lo que practicaste:** grabaste tu autopresentación y un diagnóstico de persuasión sin guion, y los calificaste con la rúbrica del curso.
 - **En la siguiente clase:** conocerás a fondo a la persona o al grupo que quieres convencer.
 
-## Comprueba lo aprendido
-
-P: Un vendedor te dice que “solo quedan dos lugares” para un taller, aunque sabe que hay veinte disponibles. ¿Cómo se clasifica según la prueba de la luz?
-a) Persuasión, porque solo usa la emoción para motivar.
-b) Manipulación, porque necesita que no sepas la verdad para que funcione.
-c) Persuasión, porque no dijo nada sobre el contenido del taller.
-R: b · La urgencia falsa solo funciona si ocultas la realidad. Si la audiencia supiera lo que hiciste, no lo aceptaría.
-
-P: Presentas una propuesta llena de cifras correctas, pero tu equipo la recibe con frialdad y nadie se compromete. ¿Qué es lo más probable que falte?
-a) Más cifras para reforzar la lógica.
-b) Conectar la propuesta con lo que le importa al equipo y mostrar tu compromiso con él.
-c) Hablar con más autoridad para imponer la decisión.
-R: b · Los datos sostienen la idea, pero sin emoción legítima ni credibilidad (calidez y competencia) la gente no se mueve.
-
-P: Estás preparando tu diagnóstico y piensas exagerar un poco un riesgo para que tu propuesta suene más urgente. ¿Qué te conviene hacer?
-a) Exagerarlo, porque así funciona la persuasión.
-b) Presentar el riesgo real con su dato y explicar por qué importa.
-c) Evitar mencionar cualquier riesgo.
-R: b · Un riesgo real bien explicado persuade y pasa la prueba de la luz; exagerarlo destruye tu credibilidad cuando alguien lo verifica.
-
 ## Mi fortaleza de hoy y mi siguiente mejora
 
 ? Mi fortaleza de hoy fue…

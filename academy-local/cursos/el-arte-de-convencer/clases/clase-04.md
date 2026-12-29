@@ -104,26 +104,6 @@ Mientras lo ves, observa:
 - **Lo que practicaste:** construir tu argumento completo, revisar tus fuentes y someterlo a una prueba de estrés.
 - **En la siguiente clase:** aprenderás a detectar falacias y trampas del lenguaje.
 
-## Comprueba lo aprendido
-
-P: Presentas datos correctos y verificables, pero tu jefe sigue sin aceptar tu propuesta. ¿Dónde está probablemente el desacuerdo?
-a) En la garantía: la regla que conecta tus datos con tu conclusión.
-b) En la cantidad de datos: necesitas el doble.
-c) En tu tono de voz.
-R: a · Si tu audiencia no comparte la regla que une los datos con la conclusión, los datos no bastan. Hazla explícita y respáldala.
-
-P: Un anuncio de un suplemento cita a un actor famoso que asegura que “cambió su vida”. ¿Cómo evalúas esa fuente?
-a) Es confiable, porque es una persona reconocida.
-b) Es una falsa autoridad: no es experto en salud y además tiene un interés económico.
-c) Es válida si lo dice con mucha seguridad.
-R: b · Ser reconocido en un campo no da autoridad en otro, y el pago por el anuncio es un conflicto de interés.
-
-P: Tu argumento depende de cuatro pasos encadenados. Un colega demuestra que el segundo paso es dudoso. ¿Qué te conviene?
-a) Insistir en los otros pasos para que nadie note el problema.
-b) Reconocer el problema y fortalecer la conclusión con una razón independiente que no dependa de esa cadena.
-c) Agregar dos pasos más a la cadena.
-R: b · Las cadenas son tan fuertes como su eslabón más débil. Las razones convergentes hacen que tu conclusión resista aunque una falle.
-
 ## Mi fortaleza de hoy y mi siguiente mejora
 
 ? Mi fortaleza de hoy fue…

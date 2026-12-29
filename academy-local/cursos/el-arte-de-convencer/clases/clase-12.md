@@ -104,25 +104,50 @@ Mientras lo ves, observa:
 - **Lo que practicaste:** tres grabaciones del mismo tema en tres registros y tu plan para seguir creciendo.
 - **Lo que sigue:** el Club de Oratoria es el espacio para seguir practicando cada mes con retroalimentación.
 
-## Comprueba lo aprendido
+## Evaluación final
+Esta evaluación integra todo el curso, con énfasis en las clases 7 a 12: banco de historias, psicología de la influencia, estructuras para la acción, lenguaje memorable, influencia diaria y los tres registros del proyecto final. Cada pregunta es un caso: decide como lo haría alguien que ya domina el método.
 
-P: Tu propuesta final emociona mucho, pero al terminar la dirección pregunta: “¿Y qué necesitas de nosotros?”. ¿Qué faltó?
-a) Una historia más emotiva.
-b) La petición concreta: qué, quién y cuándo.
-c) Más datos en la diapositiva.
-R: b · En el registro de proponer, el cierre debe dejar claro qué decisión se pide; inspirar no sustituye a pedir.
+P: Mañana debes convencer a un cliente de que vale la pena escuchar a sus usuarios, y no se te ocurre ninguna historia. ¿Qué sistema te habría resuelto el problema?
+a) Un banco de historias indexado por lo que cada una demuestra, con fichas y versiones de 30 segundos, 2 y 5 minutos.
+b) Una carpeta con tus historias ordenadas por fecha y lugar, para encontrarlas fácilmente según cuándo y dónde ocurrieron en tu vida.
+c) Memorizar cada semana una historia famosa de un libro de negocios.
+d) Esperar a que surja la inspiración la noche anterior, porque las historias espontáneas suenan más auténticas.
+R: a · Las historias no faltan, falta un sistema: buscarlas por el mensaje que prueban (“escuchar al cliente”) y tenerlas ensayadas en varias duraciones te da material cuando lo necesitas.
 
-P: En el registro de enseñar incluyes nueve estadísticas para demostrar que sabes del tema. ¿Qué consecuencia es más probable?
-a) El público recuerda menos, porque la memoria de trabajo se satura y los datos fuertes se diluyen entre los débiles.
-b) El público confía más en ti por la cantidad de datos.
-c) No cambia nada si hablas rápido.
-R: a · Enseñar exige seleccionar: pocas ideas agrupadas y los datos más sólidos, como viste en las clases 3 y 4.
+P: Tu propuesta de eficiencia energética le ahorraría a la empresa 20,000 pesos al mes, cifra que verificaste. ¿Cuál es la forma honesta de aprovechar la aversión a la pérdida?
+a) Decir que “están perdiendo una fortuna cada mes”, para que el miedo los mueva.
+b) Presentar solo los beneficios y ocultar el costo de instalación, para no frenar una decisión que de todos modos le conviene a la empresa.
+c) Decir “hoy dejan de aprovechar 20,000 pesos al mes”, con la cifra verificable e incluyendo el costo de instalación.
+d) Inflar la cifra a 50,000 pesos, porque una pérdida grande pesa más.
+R: c · Puedes presentar un dato como pérdida si es verdadero y completo; el encuadre honesto ilumina una consecuencia real, mientras que exagerar el riesgo o esconder la otra mitad cruza a la manipulación.
 
-P: Después del curso decides practicar todo un fin de semana antes de tu próxima presentación importante, dentro de seis meses. ¿Qué te recomienda la evidencia?
-a) Es suficiente si la práctica es intensa.
-b) Mejor práctica breve y espaciada cada semana, con grabación y retroalimentación.
-c) Esperar a que surja la oportunidad para practicar en situación real.
-R: b · La práctica espaciada y deliberada produce mejor retención y mejora que concentrarla en un solo bloque.
+P: Al presentar tu propuesta, el director financiero dice: “Esto es demasiado caro”. ¿Cómo respondes?
+a) Le explicas de inmediato todas las razones por las que no es caro, para no perder impulso.
+b) Reconoces que es una preocupación razonable, preguntas si le preocupa el costo inicial o el total, respondes con evidencia y verificas si eso resuelve su duda.
+c) Bajas el precio en ese momento para que acepte la propuesta.
+d) Le dices que la calidad cuesta y que las demás áreas ya están de acuerdo.
+R: b · Una objeción es una señal de interés: reconocer, aclarar, responder con evidencia y verificar; responder sin aclarar puede atacar una objeción que no es la real, y apelar a que otros ya aceptaron es efecto de arrastre.
+
+P: Necesitas que otra área te preste a dos analistas durante un mes, una petición grande. ¿Qué aprendiste sobre el efecto del “porque”?
+a) Que cualquier razón funciona, aunque sea vacía, porque basta con decir “porque” para que la gente acepte casi cualquier petición, grande o pequeña.
+b) Que es mejor no dar razones, para no abrir la discusión.
+c) Que conviene dar muchas razones, aunque algunas sean débiles, para cubrir todos los frentes.
+d) Que en peticiones importantes la razón tiene que ser buena: “porque” abre la puerta, pero la evidencia la mantiene abierta.
+R: d · En el experimento de la fotocopiadora, una razón vacía funcionó para pocas copias, pero para muchas solo la razón real aumentó la aceptación; y sumar razones débiles diluye las fuertes.
+
+P: Convocas a una reunión para resolver un problema con un proveedor. ¿Cuál es el mejor planteamiento?
+a) Propósito con verbo (“Decidir qué proveedor contratamos”), agenda en preguntas, decisiones en voz alta, responsables con fecha y resumen el mismo día.
+b) “Hablar del proveedor”, sin agenda, para que la conversación fluya con libertad.
+c) Invitar a todas las áreas posibles, aunque no tengan que decidir nada, para que nadie se sienta excluido y todos den su opinión sobre cada uno de los proveedores.
+d) Presentar tu postura durante toda la reunión y pedir comentarios por correo después.
+R: a · Una reunión útil termina en decisiones: propósito, agenda, decisiones, responsables y seguimiento; sin algo que decidir, quizá no necesitas reunión, y la investigación recomienda invitar solo a quien hace falta.
+
+P: En tu proyecto final presentas un tema en tres registros. Para el registro “Proponer” frente a una directora, ¿qué debe incluir tu presentación?
+a) Una historia emotiva de tu banco, los valores en juego y una invitación general a comprometerse.
+b) La conclusión primero, tres ideas agrupadas, ejemplos y una ronda de preguntas para que entienda el tema.
+c) El problema con evidencia y costo de no actuar, la propuesta de valor en una frase, la evidencia más fuerte, la objeción principal respondida y una petición concreta.
+d) Todos los datos disponibles, para que la directora tenga la información completa antes de decidir.
+R: c · Proponer busca que alguien con poder de decisión diga sí a algo concreto; inspirar se centra en valores e historia y enseñar en estructura y ejemplos, y la evidencia debe ser la más fuerte, no la más abundante.
 
 ## Mi fortaleza de hoy y mi siguiente mejora
 

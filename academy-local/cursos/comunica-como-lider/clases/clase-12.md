@@ -100,25 +100,50 @@ Al comparar, su calificación en “Conclusión primero” subió de 2 a 5, y su
 - **Lo que practicaste:** preparar, ensayar y grabar tu presentación ejecutiva final, compararla con tu diagnóstico y diseñar tu plan de 90 días.
 - **Lo que sigue:** tu Entrenamiento Continuo en el Club de Oratoria y, si quieres profundizar, El Arte de Convencer para la persuasión y Conversaciones que Conectan para las conversaciones uno a uno.
 
-## Comprueba lo aprendido
+## Evaluación final
+Esta evaluación integra todo el curso, con énfasis en las clases 7 a 12: presentaciones en línea e híbridas, reuniones, pitch, preguntas difíciles, malas noticias y tu plan de liderazgo. Cada pregunta es un caso: decide como lo haría alguien que ya domina el método.
 
-P: Al comparar tu proyecto final con tu diagnóstico, ¿qué tipo de conclusión es más útil?
-a) “Me siento mucho más seguro.”
-b) “Mi decisión aparece en el segundo 10 y en el diagnóstico aparecía en el minuto 1:20.”
-c) “Todo salió mejor.”
-R: b · Un avance con evidencia concreta te permite saber qué funcionó y qué seguir practicando. Las impresiones generales no se pueden medir ni repetir.
+P: Conduces una presentación híbrida: ocho personas en la sala y seis conectadas. Llega la ronda de preguntas. ¿Qué haces?
+a) Das la palabra primero a una persona conectada, repites en voz alta las preguntas de la sala antes de responder y compartes los materiales en pantalla.
+b) Respondes primero a la sala, porque las personas presentes son las que más participan.
+c) Pides a las personas conectadas que escriban sus dudas en el chat para responderlas por correo después.
+d) Respondes las preguntas de la sala de inmediato, sin repetirlas, para ahorrar tiempo.
+R: a · En formato híbrido las personas conectadas se vuelven invisibles con facilidad; preguntarles primero, repetir lo que se dice en la sala y compartir en pantalla las mantiene incluidas.
 
-P: ¿Cuál de estos planes tiene más probabilidades de cumplirse?
-a) “Voy a practicar más mis presentaciones.”
-b) “Si es el primer lunes del mes a las 8:00, entonces preparo mi presentación del mes con el Planificador y me grabo.”
-c) “Cuando tenga tiempo, voy a revisar mis grabaciones.”
-R: b · Las intenciones de implementación, con situación y acción concretas, se cumplen con más frecuencia que las intenciones generales.
+P: En tus juntas de equipo, cuando pides opiniones, todos terminan apoyando lo que dijo primero el gerente. ¿Qué cambias?
+a) Pides que el gerente hable primero, para que el equipo tenga una referencia clara y la conversación no se disperse en ideas sin rumbo ni prioridad.
+b) Dejas de pedir opiniones y decides tú para no perder tiempo.
+c) Pides que cada quien piense y escriba sus ideas antes de discutir, y abres la ronda empezando por quien tiene menos jerarquía.
+d) Pides opiniones por correo después de la junta, sin conversación.
+R: c · Empezar por quien tiene menos jerarquía evita que el grupo se alinee con el jefe, y pensar por separado antes de discutir genera más ideas; agradecer la discrepancia construye la seguridad psicológica para seguir hablando.
 
-P: En tu proyecto final, el comité pregunta algo que no esperabas y no sabes la respuesta exacta. ¿Qué haces?
-a) Respondes con seguridad aunque no estés seguro.
-b) Confirmas la pregunta, explicas lo que sí sabes y te comprometes a enviar el dato con una fecha.
-c) Dices que la pregunta no viene al caso.
-R: b · Los cuatro pasos y la honestidad con un compromiso concreto protegen tu credibilidad incluso ante lo inesperado.
+P: En el pitch de tu proyecto, el director pregunta si funcionará con los clientes internacionales. Aún no lo has probado con ellos. ¿Qué respondes?
+a) “Sin duda funcionará igual; es el mismo proceso, y los clientes internacionales tienen necesidades muy parecidas a las nacionales.”
+b) “Todavía no lo he probado con clientes internacionales; por eso propongo un piloto con dos cuentas antes de ampliarlo.”
+c) “Es una muy buena pregunta”, y pasas a hablar de los beneficios generales del proyecto.
+d) “Eso no es lo importante ahora; lo resolveremos más adelante.”
+R: b · Reconocer un límite de tu propuesta suele aumentar tu credibilidad, mientras que las promesas infladas despiertan desconfianza y cambiar de tema es una evasión que un directivo atento detecta.
+
+P: Un gerente te dice con tono molesto: “¿Cuánto nos va a costar esto y por qué tardaron tanto la vez pasada?”. ¿Cómo respondes?
+a) Le pides que baje el tono antes de responder, para marcar un límite.
+b) Respondes primero sobre el retraso pasado, defendiendo a tu equipo con detalle.
+c) Das una respuesta general que cubra ambos temas a la vez, para no alargarte.
+d) “Escucho dos preguntas: el costo y el retraso anterior. Empiezo por el costo…”, respondes al contenido y no al tono, y reconoces la preocupación legítima.
+R: d · Las preguntas que mezclan varias se separan, y ante una pregunta hostil se responde al contenido, no al tono, reconociendo lo legítimo sin defenderte de más ni devolver el ataque.
+
+P: Vas a anunciar que el equipo pasará a trabajar con un nuevo sistema de gestión. ¿Cómo lo comunicas?
+a) Explicas por qué cambian, qué cambia y desde cuándo, qué no cambia y qué sigue, y lo repites en reunión, correo y uno a uno.
+b) Envías un correo detallado con el manual del sistema, la fecha de inicio y una liga para dudas, para que cada quien lo revise a su ritmo.
+c) Lo anuncias una vez en la junta general con un eslogan motivador.
+d) Esperas a que el sistema esté instalado para anunciarlo y evitar resistencia anticipada.
+R: a · Las personas resisten menos un cambio cuando entienden el porqué y saben qué esperar; lo que tú procesaste durante semanas tu equipo lo escucha por primera vez, y los líderes suelen comunicarlo mucho menos de lo necesario y por un solo medio.
+
+P: Terminas el curso y quieres conservar lo que lograste. ¿Qué plan tiene más respaldo?
+a) Repasar tus apuntes del curso cada vez que tengas una presentación importante.
+b) Proponerte “presentar mejor” de ahora en adelante y confiar en que la experiencia que vayas acumulando en cada junta y cada presentación te hará mejorar sola.
+c) Un plan de 90 días con días y horas: una presentación real grabada al mes, una reunión semanal con agenda en preguntas, un pitch y una revisión mensuales.
+d) Tomar otro curso intensivo dentro de un año para refrescar todo de golpe.
+R: c · Las intenciones con día, hora y situación concreta se cumplen más que las intenciones generales, y el avance sostenido viene de la práctica deliberada con retroalimentación, no de la experiencia acumulada ni del repaso de apuntes.
 
 ## Mi fortaleza de hoy y mi siguiente mejora
 

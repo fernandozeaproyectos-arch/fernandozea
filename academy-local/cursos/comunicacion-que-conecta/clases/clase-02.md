@@ -92,26 +92,6 @@ Mientras lo ves, observa:
 - **Lo que practicaste:** una auditoría de tus conversaciones de una semana, la reescritura de un mensaje y una regla personal de canal.
 - **En la siguiente clase:** aprenderás a ser claro y a comprobar que te entendieron.
 
-## Comprueba lo aprendido
-
-P: Tienes que decirle a un cliente que su pedido llegará con una semana de retraso y sabes que está molesto por un problema anterior. ¿Qué canal conviene más?
-a) Un correo breve, para que quede registro y no haya discusión.
-b) Una llamada para explicar y escuchar, seguida de un correo que confirme lo acordado.
-c) Un mensaje de chat con un emoji para suavizar la noticia.
-R: b · Es un mensaje con carga emocional; necesita un canal rico, con voz y respuesta inmediata (Daft y Lengel, 1986). El correo posterior aporta el registro.
-
-P: Escribes en el grupo de trabajo “Excelente idea, como siempre” y una colega se ofende porque lo leyó como sarcasmo. ¿Qué explica mejor lo ocurrido?
-a) Que la colega es demasiado sensible.
-b) Que el texto no transmite el tono y tendemos a sobreestimar cuánto se entiende (Kruger, Epley y colegas, 2005).
-c) Que los mensajes de grupo siempre generan conflicto.
-R: b · Quien escribe oye su tono en la cabeza; quien lee solo tiene el texto y lo interpreta a su manera. Si el tono importa, hay que hacerlo explícito o cambiar de canal.
-
-P: Un médico explica un tratamiento con términos técnicos a un paciente que asiente pero no entiende. Según Schramm, ¿qué falló?
-a) El canal, porque debió enviarlo por escrito.
-b) La zona compartida entre sus campos de experiencia era pequeña y no la amplió con palabras comunes ni comprobó comprensión.
-c) Nada: el paciente debió preguntar.
-R: b · Cada persona interpreta desde su experiencia. Quien comunica es responsable de buscar la zona común y confirmar que el mensaje llegó.
-
 ## Mi fortaleza de hoy y mi siguiente mejora
 
 ? Mi fortaleza de hoy fue…

@@ -101,26 +101,6 @@ Mientras lo ves, observa:
 - **Lo que practicaste:** cinco aperturas distintas, elegiste la mejor y grabaste un discurso de dos minutos con estructura.
 - **En la siguiente clase:** diseñarás cierres memorables y presentarás tu primer reto integrador.
 
-## Comprueba lo aprendido
-
-P: Vas a proponer un cambio a la dirección de tu empresa. ¿Qué estructura te conviene?
-a) Pasado, presente y futuro.
-b) Problema, solución y beneficio, con la conclusión al inicio.
-c) Una lista de todos los datos que encontraste.
-R: b · Para proponer, la audiencia necesita entender el problema, tu solución y lo que gana, y saber desde el inicio a dónde vas.
-
-P: ¿Por qué conviene limitar tu presentación a tres ideas principales?
-a) Porque la memoria de trabajo sostiene pocas unidades de información a la vez.
-b) Porque así la presentación dura menos.
-c) Porque los números impares se recuerdan mejor.
-R: a · La investigación sobre memoria de trabajo muestra que retenemos pocas ideas al mismo tiempo.
-
-P: ¿Qué hace una buena frase puente después de la apertura?
-a) Agradece al público por asistir.
-b) Le da a la audiencia un mapa de lo que viene.
-c) Repite la apertura con otras palabras.
-R: b · El mapa ayuda a la audiencia a seguir tu recorrido sin esfuerzo.
-
 ## Mi fortaleza de hoy y mi siguiente mejora
 
 ? Mi fortaleza de hoy fue…

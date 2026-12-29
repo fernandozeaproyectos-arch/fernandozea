@@ -736,6 +736,7 @@ test("the introduction reads welcome, starting point and base tools, and retains
     "intro-3",
     "intro-4",
     "intro-7-diagnostico",
+    "intro-9",
     "intro-6",
     "intro-6-contexto",
     "intro-7",

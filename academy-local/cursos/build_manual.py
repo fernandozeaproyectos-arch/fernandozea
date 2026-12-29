@@ -38,11 +38,22 @@ REQUIRED_SECTIONS = [
     "Ejemplo",
     "Entrenamiento",
     "Mi práctica",
-    "Comprueba lo aprendido",
     "Mi fortaleza de hoy y mi siguiente mejora",
 ]
 LIVE_SECTION = "Para la sesión en vivo"
 LIVE_FOR_ALL = {1, 6, 12}
+# The course has three graded exams: the diagnostic (introduccion/intro-9.md), the midterm in
+# class 6 and the final in class 12. The other classes carry no quiz.
+EXAMS = {6: "Evaluación de mitad de curso", 12: "Evaluación final"}
+DIAGNOSTIC = "Evaluación diagnóstica"
+
+
+def check_questions(path: Path, quiz: list[dict]) -> None:
+    for q in quiz:
+        if len(q["options"]) != 4 or not q["answer"] or not q["explanation"]:
+            raise ValueError(f"{path}: cada pregunta de evaluación necesita 4 opciones, respuesta y explicación")
+        if q["answer"] not in "abcd":
+            raise ValueError(f"{path}: respuesta inválida {q['answer']!r}")
 
 
 def rich(text: str) -> str:
@@ -122,12 +133,12 @@ def parse_class(path: Path) -> dict:
         raise ValueError(f"{path}: faltan secciones {missing}")
     if LIVE_SECTION not in sections:
         raise ValueError(f"{path}: falta '{LIVE_SECTION}'")
-    if not quiz or any(len(q["options"]) < 3 or not q["answer"] or not q["explanation"] for q in quiz):
-        raise ValueError(f"{path}: cada pregunta del quiz necesita 3 opciones, respuesta y explicación")
-    for q in quiz:
-        letters = "abcd"[: len(q["options"])]
-        if q["answer"] not in letters:
-            raise ValueError(f"{path}: respuesta inválida {q['answer']!r}")
+    if number in EXAMS:
+        if EXAMS[number] not in sections or not quiz:
+            raise ValueError(f"{path}: la clase {number} necesita '## {EXAMS[number]}' con sus preguntas")
+    elif quiz:
+        raise ValueError(f"{path}: solo las clases 6 y 12 llevan evaluación")
+    check_questions(path, quiz)
     assignment = parse_assignment(path)
     return {
         "id": f"clase-{number:02d}",
@@ -192,6 +203,8 @@ def parse_page(path: Path, kind: str) -> dict:
         title = plain(title_line[2:])
     blocks: list[dict] = []
     paragraph: list[str] = []
+    quiz: list[dict] = []
+    current: dict | None = None
 
     def flush() -> None:
         if paragraph:
@@ -202,6 +215,22 @@ def parse_page(path: Path, kind: str) -> dict:
         line = raw.strip()
         if not line:
             flush()
+        elif line.startswith("P: "):
+            flush()
+            current = {"question": line[3:].strip(), "options": [], "answer": "", "explanation": ""}
+            quiz.append(current)
+            blocks.append({"kind": "paragraph", "text": line[3:].strip()})
+        elif re.match(r"[a-d]\) ", line) and current is not None:
+            flush()
+            current["options"].append(line[3:].strip())
+            blocks.append({"kind": "paragraph", "text": line})
+        elif line.startswith("R: ") and current is not None:
+            flush()
+            answer, _, explanation = line[3:].partition(" · ")
+            current["answer"] = answer.strip()
+            current["explanation"] = explanation.strip()
+            blocks.append({"kind": "paragraph", "text": f"Respuesta: {answer.strip()}) {explanation.strip()}"})
+            current = None
         elif line.startswith("## ") or line.startswith("### "):
             flush()
             blocks.append({"kind": "heading", "text": plain(line.lstrip("#"))})
@@ -219,7 +248,11 @@ def parse_page(path: Path, kind: str) -> dict:
     flush()
     if not blocks:
         raise ValueError(f"{path}: la página está vacía")
-    return {"id": path.stem, "kind": kind, "title": title, "blocks": blocks}
+    check_questions(path, quiz)
+    page = {"id": path.stem, "kind": kind, "title": title, "blocks": blocks}
+    if quiz:
+        page["quiz"] = quiz
+    return page
 
 
 def build(course_dir: Path) -> dict:

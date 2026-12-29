@@ -52,7 +52,7 @@ test("the initial assessment hides the final comparison until course completion"
   expect(complete.flatMap(({ blocks }) => blocks)).toContain(11);
 });
 
-test("prepared classes group by section, keep lead-ins with activities and make the quiz interactive", () => {
+test("prepared classes group by section, keep lead-ins with activities and grade the exams", () => {
   for (const slug of [
     "certamen-de-belleza",
     "habla-con-impacto",
@@ -71,10 +71,14 @@ test("prepared classes group by section, keep lead-ins with activities and make 
       unit.blocks.forEach((_, index) => {
         if (!courseFields(unit, index)?.length) expect(shown.has(index)).toBe(true);
       });
-      expect(slides.filter(({ quiz }) => quiz)).toHaveLength(unit.quiz.length);
+      // Only classes 6 and 12 carry a graded exam, with all their questions in one slide.
+      const exams = slides.filter(({ exam }) => exam);
+      expect(exams).toHaveLength(unit.quiz.length ? 1 : 0);
+      if (exams[0]) expect(exams[0].exam!.questions).toHaveLength(unit.quiz.length);
+      expect(slides.filter(({ quiz }) => quiz)).toHaveLength(0);
       // No slide is only a title.
-      for (const { blocks, field, quiz, record } of slides)
-        if (!field && !quiz && !record)
+      for (const { blocks, field, quiz, exam, record } of slides)
+        if (!field && !quiz && !exam && !record)
           expect(blocks.some((index) => unit.blocks[index].kind !== "heading")).toBe(true);
       // Every slide that asks to record is followed by the recorder; one of them is the assignment.
       slides.forEach((slide, position) => {

@@ -100,26 +100,6 @@ Mientras lo ves, observa:
 - **Lo que practicaste:** tu mapa de audiencia, la prueba del extraño y dos versiones del mismo mensaje.
 - **En la siguiente clase:** aprenderás a presentar datos que cualquier persona entiende y recuerda.
 
-## Comprueba lo aprendido
-
-P: Tu propuesta convenció al director, pero el equipo operativo la recibe con resistencia y la implementación se atrasa. ¿Qué faltó probablemente?
-a) Más datos para el director.
-b) Tomar en cuenta las preocupaciones de quien ejecuta: esfuerzo, viabilidad y participación.
-c) Presentar con más energía.
-R: b · Quien ejecuta tiene preocupaciones distintas a las de quien decide. Ignorarlas convierte una aprobación en un proyecto estancado.
-
-P: Explicas tu proyecto y usas cinco siglas de tu área. Nadie pregunta nada. ¿Qué es lo más probable?
-a) Que todos entendieron perfectamente.
-b) Que varias personas se perdieron y no quisieron interrumpir.
-c) Que el tema no les interesa.
-R: b · La maldición del conocimiento hace que lo obvio para ti parezca obvio para todos. El silencio no confirma que te entendieron.
-
-P: Debes presentar el mismo proyecto a finanzas y al equipo que lo hará. ¿Qué cambia entre una versión y otra?
-a) La conclusión.
-b) El énfasis, el nivel de detalle y las objeciones que anticipas; la conclusión es la misma.
-c) Nada: una buena presentación sirve para todos.
-R: b · Cambiar la conclusión según la audiencia daña tu credibilidad. Lo que adaptas es qué destacas y qué preguntas respondes.
-
 ## Mi fortaleza de hoy y mi siguiente mejora
 
 ? Mi fortaleza de hoy fue…

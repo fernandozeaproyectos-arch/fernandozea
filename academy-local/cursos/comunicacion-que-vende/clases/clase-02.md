@@ -82,26 +82,6 @@ Un fotógrafo de eventos envía diez propuestas y recibe ocho respuestas negativ
 - **Lo que practicaste:** reinterpretar un rechazo, diseñar tres hábitos medibles y grabar tu respuesta a un “no”.
 - **En la siguiente clase:** aprenderás a conversar con tu cliente para entender su situación antes de proponer.
 
-## Comprueba lo aprendido
-
-P: Después de tres respuestas negativas seguidas, piensas: “Nunca voy a saber vender”. ¿Qué estilo explicativo estás usando?
-a) Optimista: temporal y específico.
-b) Pesimista: permanente y personal.
-c) Realista.
-R: b · Explicar el rechazo como permanente y personal se asocia con vender menos y abandonar más. Revisa si es temporal y sobre la situación.
-
-P: ¿Cuál de estas metas depende completamente de ti?
-a) “Este mes venderé 20 inscripciones.”
-b) “Esta semana tendré cinco conversaciones con posibles clientes y responderé en menos de 24 horas.”
-c) “Este mes me irá mejor.”
-R: b · Las metas de actividad dependen de ti y, sostenidas en el tiempo, producen resultados. Las metas de resultado también importan, pero no las controlas por completo.
-
-P: Un programa te promete que ganarás una cantidad fija al mes si sigues su método. ¿Qué te conviene hacer?
-a) Creerlo, porque lo dicen con seguridad.
-b) Pedir evidencia de cuántas personas lo logran realmente y en qué condiciones.
-c) Inscribirte antes de que se acabe la promoción.
-R: b · Los resultados en ventas dependen de muchas variables. Una promesa de ingresos sin evidencia sobre el promedio de participantes es una señal de alerta.
-
 ## Mi fortaleza de hoy y mi siguiente mejora
 
 ? Mi fortaleza de hoy fue…

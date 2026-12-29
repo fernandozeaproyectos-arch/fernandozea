@@ -110,25 +110,50 @@ Mientras lo ves, observa:
 - **Lo que practicaste:** tu proyecto final de cinco minutos, la comparación con tu diagnóstico y tu plan de doce meses.
 - **Lo que sigue:** el Club de Oratoria es el espacio para seguir practicando cada mes con retroalimentación.
 
-## Comprueba lo aprendido
+## Evaluación final
+Esta evaluación integra todo el curso, con énfasis en las clases 7 a 12: cuerpo, voz, credibilidad, ensayo, preguntas difíciles, cámara y tu plan de práctica. Cada pregunta es un caso: decide como lo haría alguien que ya domina el método.
 
-P: ¿Qué forma de práctica produce un aprendizaje más duradero según la investigación sobre la práctica espaciada?
-a) Una sesión larga e intensa antes de cada presentación.
-b) Sesiones breves y regulares distribuidas en el tiempo.
-c) Practicar solo cuando hay una presentación importante.
-R: b · Distribuir la práctica en el tiempo produce aprendizaje más duradero que concentrarla.
+P: Darás una presentación clave por videollamada. Un colega te recomienda “dos minutos de pose de superhéroe” antes de conectarte y mirar las caras en pantalla para conectar. ¿Qué haces?
+a) Ensayas en voz alta y, durante la llamada, miras al lente con la ventana de participantes justo debajo de la cámara.
+b) Haces la pose de poder dos minutos, porque eleva la testosterona y baja el cortisol, y te dará la seguridad que necesitas frente a la cámara.
+c) Miras a los participantes en la pantalla durante toda la llamada para leer sus reacciones.
+d) Mantienes las manos fuera de cuadro y quietas para que la imagen se vea más profesional.
+R: a · En cámara, el lente es la mirada de tu audiencia; las “poses de poder” no replicaron sus efectos hormonales en una muestra más grande, y los gestos visibles ayudan tanto al público como a ti a pensar.
 
-P: ¿Cuál de estas frases es una intención de implementación bien formulada?
-a) “Voy a practicar más oratoria este año”.
-b) “Si es miércoles al terminar la comida, entonces responderé una pregunta al azar en voz alta en mi oficina”.
-c) “Quiero ser una persona que habla muy bien en público”.
-R: b · Una intención de implementación asocia una acción concreta a un momento y un lugar específicos.
+P: En una reunión te piden sin aviso tu opinión sobre trabajar cuatro días a la semana. Tienes 60 segundos. ¿Cómo respondes?
+a) Explicas primero el contexto y los antecedentes del tema, para que todos entiendan de dónde viene, y al final das tu postura.
+b) Dices que no conoces el tema a fondo y pides tiempo para preparar una respuesta.
+c) Das tu respuesta en una frase, explicas por qué, la ilustras con un ejemplo y cierras repitiéndola.
+d) Hablas con rapidez para cubrir todos los argumentos a favor y en contra que se te ocurran.
+R: c · Improvisar es tener estructuras listas: idea, razón, ejemplo, idea; además, “aceptar y construir” te lleva a conectar lo que sí sabes con la pregunta en lugar de bloquearte.
 
-P: El Coach Interactivo analiza tomas de hasta tres minutos y tu proyecto final dura cinco. ¿Cómo comparas tu progreso?
-a) No se puede comparar.
-b) Analizas un fragmento de tres minutos y lo comparas con tu diagnóstico en los mismos indicadores.
-c) Hablas más rápido para que quepa en tres minutos.
-R: b · Comparar en las mismas condiciones y con los mismos indicadores permite ver tu progreso real.
+P: Debes convencer a tu comunidad de vecinos de instalar paneles solares. ¿Cuál es el orden de la secuencia de Monroe que te enseña el curso?
+a) Necesidad, atención, visualización, satisfacción y acción.
+b) Atención, necesidad, satisfacción, visualización y acción.
+c) Atención, satisfacción, necesidad, acción y visualización.
+d) Satisfacción, necesidad, atención, visualización y acción.
+R: b · Primero enganchas, luego muestras el problema que les importa, presentas tu solución, describes cómo será con y sin ella y pides algo concreto y con fecha; alterar el orden presenta soluciones antes de que la audiencia sienta la necesidad.
+
+P: Preparas tu proyecto final y un asistente de inteligencia artificial te sugiere una estadística muy contundente, sin fuente, que haría brillar tu argumento. ¿Qué haces?
+a) La usas tal cual, porque las herramientas de IA se entrenan con información confiable.
+b) La usas, pero aclaras “según la inteligencia artificial” para cubrirte.
+c) Le pides a la misma herramienta que te dé la fuente y, si la da, la citas sin revisarla.
+d) No la usas hasta verificarla en una fuente original; si no la encuentras, la descartas.
+R: d · La IA puede producir información que suena convincente y es falsa, incluidas fuentes inventadas; todo dato se verifica en una fuente original, y la IA sirve para preparar, no para inventar evidencia.
+
+P: Al final de tu presentación alguien dice con molestia: “Este proyecto va a costar el doble de lo que dices, como siempre pasa aquí”. Sabes que su cifra es incorrecta. ¿Cómo respondes?
+a) Escuchas completo, reconoces la preocupación, corriges la premisa con el dato real y su fuente, y puenteas a tu mensaje.
+b) Repites su pregunta textual para que todo el público la escuche bien y luego explicas con datos por qué está equivocado y cuál es la cifra correcta.
+c) Pasas directamente a tu mensaje central para no darle protagonismo a un comentario hostil.
+d) Subes el volumen y el ritmo para mostrar firmeza frente a la crítica.
+R: a · Ante una pregunta hostil con premisa falsa respondes al fondo y no al tono, corriges con respeto y luego puenteas; esquivar la pregunta se detecta y daña tu credibilidad, y repetir palabras agresivas las amplifica.
+
+P: Terminaste el curso y quieres no perder lo que lograste. ¿Qué plan tiene más respaldo?
+a) Repasar todas las clases, volver a ver tus grabaciones y rehacer los ejercicios en un fin de semana intensivo cada seis meses, para refrescar todo de golpe.
+b) Esperar a que surja una presentación importante para volver a practicar.
+c) Grabar dos minutos cada semana con la regla “si es lunes a las 8, grabo en el campus”, revisar cada mes con el Coach y buscar tres oportunidades reales.
+d) Confiar en que, como ya tomaste un curso, la habilidad se mantendrá sola.
+R: c · La práctica distribuida produce aprendizaje más duradero que las sesiones intensas, y las intenciones de implementación “si X, entonces Y” aumentan la probabilidad de cumplir; la oratoria, como un deporte, se pierde si dejas de practicar.
 
 ## Mi fortaleza de hoy y mi siguiente mejora
 

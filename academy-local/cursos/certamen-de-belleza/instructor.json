@@ -1104,23 +1104,7 @@
      ]
     }
    ],
-   "quiz": [
-    {
-     "question": "Al ver tu diagnóstico notas que miraste al piso varias veces. ¿Qué es lo más útil hacer ahora?",
-     "answer": "Guardarla como punto de partida y convertir lo que viste en una meta observable.",
-     "why": "La grabación inicial sirve para comparar. Sin ella no tendrás evidencia de tu avance."
-    },
-    {
-     "question": "¿Cuál de estas metas es más fácil de entrenar y comprobar?",
-     "answer": "“Quiero presentarme en 45 segundos sin muletillas y mirando a las tres zonas del jurado”.",
-     "why": "Una meta específica indica qué practicar y cómo saber si lo lograste."
-    },
-    {
-     "question": "Según la investigación sobre primeras impresiones, ¿qué conviene preparar antes de entrar a una entrevista?",
-     "answer": "Postura, mirada, sonrisa y una primera frase segura, porque el juicio inicial ocurre en segundos.",
-     "why": "El jurado se forma una impresión muy rápido; lo que haces en los primeros segundos también comunica."
-    }
-   ],
+   "quiz": [],
    "assignment": {
     "prompt": "Autopresentación: preséntate como si estuvieras frente al jurado: quién eres, qué te importa y qué quieres aportar con este certamen.",
     "duration": "de 40 a 50 segundos.",
@@ -1295,23 +1279,7 @@
      ]
     }
    ],
-   "quiz": [
-    {
-     "question": "Minutos antes de tu entrevista sientes el corazón acelerado. ¿Qué te ayuda más según la evidencia?",
-     "answer": "Reinterpretar la activación como entusiasmo y respirar lento antes de entrar.",
-     "why": "Reinterpretar la activación y respirar lento ayuda más que intentar suprimir los nervios."
-    },
-    {
-     "question": "¿Qué es la ilusión de transparencia?",
-     "answer": "Creer que los demás notan nuestros nervios mucho más de lo que realmente perciben.",
-     "why": "Los nervios se notan menos de lo que creemos; las conductas visibles son las que se entrenan."
-    },
-    {
-     "question": "¿Cuál es la mejor forma de construir seguridad antes del certamen?",
-     "answer": "Exponerte a situaciones de dificultad creciente, varias veces antes del certamen.",
-     "why": "La exposición gradual y frecuente enseña a tu cuerpo que puede hacerlo."
-    }
-   ],
+   "quiz": [],
    "assignment": {
     "prompt": "Tu presentación de 45 segundos aplicando la corrección que elegiste entre tus versiones de 15 y 30 segundos.",
     "duration": "de 40 a 50 segundos.",
@@ -1486,23 +1454,7 @@
      ]
     }
    ],
-   "quiz": [
-    {
-     "question": "Al grabarte notas que tu frase más importante pasa desapercibida. ¿Qué ajuste ayuda más?",
-     "answer": "Hacer una pausa antes de la frase, bajar el ritmo y enfatizar las palabras clave.",
-     "why": "La pausa y el énfasis señalan al jurado qué es lo importante."
-    },
-    {
-     "question": "¿Qué cambia principalmente al pasar de una entrevista privada a un auditorio?",
-     "answer": "El volumen sube, el ritmo baja y las pausas se alargan.",
-     "why": "En un espacio grande la audiencia necesita más volumen y más tiempo para seguirte."
-    },
-    {
-     "question": "¿Cuál es la forma correcta de usar el ejercicio del lápiz entre los dientes?",
-     "answer": "Como ejercicio opcional, breve y sin apretar, que no sustituye la práctica normal.",
-     "why": "Es un apoyo opcional; la articulación se entrena con calentamiento, práctica y escucha de tus grabaciones."
-    }
-   ],
+   "quiz": [],
    "assignment": {
     "prompt": "Lee tu párrafo con marcas en la versión de auditorio: volumen, ritmo lento y pausas en tus palabras clave.",
     "duration": "de 40 a 70 segundos.",
@@ -1676,23 +1628,7 @@
      ]
     }
    ],
-   "quiz": [
-    {
-     "question": "Notas que dices “este” muchas veces cuando piensas. ¿Qué es lo más efectivo?",
-     "answer": "Sustituir la muletilla por una pausa breve con la mirada sostenida.",
-     "why": "La pausa ocupa el lugar de la muletilla y transmite control."
-    },
-    {
-     "question": "El jurado empieza a hacerte una pregunta larga. ¿Qué conviene hacer?",
-     "answer": "Escuchar la pregunta completa, hacer una pausa y, si hace falta, parafrasearla.",
-     "why": "Escuchar completo te permite responder la pregunta exacta."
-    },
-    {
-     "question": "¿Cuál es la mejor forma de empezar a reducir tus muletillas?",
-     "answer": "Grabarte, contar cuáles usas y trabajar primero la más frecuente.",
-     "why": "Detectar y priorizar una sola muletilla hace el cambio manejable y medible."
-    }
-   ],
+   "quiz": [],
    "assignment": {
     "prompt": "Responde «¿Qué te motivó a participar en este certamen?» sustituyendo tus muletillas por pausas.",
     "duration": "de 40 a 60 segundos.",
@@ -1868,23 +1804,7 @@
      ]
     }
    ],
-   "quiz": [
-    {
-     "question": "Te preguntan “¿Qué significa para ti ser una líder?”. ¿Cómo conviene empezar?",
-     "answer": "Con tu postura en una frase y después la razón y un ejemplo.",
-     "why": "Responder primero le da al jurado tu idea desde el inicio."
-    },
-    {
-     "question": "Quieres usar una estadística, pero no recuerdas la cifra exacta. ¿Qué haces?",
-     "answer": "Evitas el dato o lo mencionas de forma general, citando la fuente que sí recuerdas.",
-     "why": "Un dato inventado puede costarte la credibilidad; es mejor ser precisa o general y honesta."
-    },
-    {
-     "question": "¿Por qué conviene combinar una historia con un dato?",
-     "answer": "Porque la historia conecta y el dato sostiene; juntos convencen más.",
-     "why": "La evidencia muestra que lo concreto conecta y que el dato verificado da solidez."
-    }
-   ],
+   "quiz": [],
    "assignment": {
     "prompt": "Responde «¿Qué es el éxito para ti?» con el recurso que mejor se adapta a ti: respuesta, razón y ejemplo.",
     "duration": "de 40 a 50 segundos.",
@@ -2061,19 +1981,44 @@
    ],
    "quiz": [
     {
-     "question": "Te hacen una pregunta distinta a la que habías preparado. ¿Qué conviene hacer?",
-     "answer": "Hacer una pausa, elegir una estructura breve y conectar la pregunta con tus ideas.",
-     "why": "Una estructura te permite organizar una respuesta nueva en segundos."
+     "question": "Grabas tu presentación diagnóstica y sientes que “te salió bien”, pero la rúbrica marca varias áreas por mejorar. ¿Qué te conviene creer?",
+     "answer": "La grabación y la rúbrica, porque con poca práctica tendemos a sobreestimar nuestro desempeño.",
+     "why": "Quienes tienen menos práctica suelen sobreestimar su desempeño; la grabación y la rúbrica valen más que la sensación de “me salió bien”, y lo que llamamos carisma es la suma de hábitos entrenados."
     },
     {
-     "question": "Te preguntan sobre un tema que no conoces. ¿Cuál es la mejor salida?",
-     "answer": "Reconocerlo, compartir el principio con el que lo analizarías y conectar con algo que conoces.",
-     "why": "La honestidad y el criterio valen más que una respuesta inventada."
+     "question": "En una simulación, al tomar el micrófono sientes que la voz te tiembla. ¿Qué haces en ese momento?",
+     "answer": "Bajas el ritmo y apoyas la voz en la respiración, sabiendo que el temblor se nota menos de lo que sientes.",
+     "why": "Lo que se entrena es la conducta, no la sensación: bajar el ritmo y apoyar la voz en el aire estabiliza el sonido, y la ilusión de transparencia te recuerda que tus nervios se notan mucho menos de lo que crees."
     },
     {
-     "question": "Según la investigación, ¿cuál es la forma más efectiva de prepararte para preguntas inesperadas?",
-     "answer": "Practicar en voz alta respondiendo preguntas al azar.",
-     "why": "Recuperar la información en voz alta fija mejor el aprendizaje que releer."
+     "question": "Faltan tres meses para tu certamen y quieres construir seguridad. ¿Qué escalera de exposición es la más útil?",
+     "answer": "Subir de situaciones pequeñas y frecuentes hasta otras parecidas a la final: luces, público desconocido y tiempo límite.",
+     "why": "La confianza se construye por escalones y la escalera debe terminar en condiciones parecidas al certamen; si tu único entrenamiento es el día de la final, cada vez será igual de difícil."
+    },
+    {
+     "question": "Vas a decir el mismo texto sobre tu causa en una conversación con una autoridad y después en un auditorio de 500 personas. ¿Qué cambias en el auditorio?",
+     "answer": "Subes el volumen, bajas el ritmo y alargas las pausas para que la sala alcance a seguirte.",
+     "why": "Cada escenario pide un ajuste: en auditorio sube el volumen, baja el ritmo y las pausas se alargan; acelerar o subir el tono por nervios hace que el mensaje se entienda menos."
+    },
+    {
+     "question": "Al contar tus muletillas descubres que usas “este”, “o sea” y “literal”, además de tocarte el cabello. ¿Por dónde empiezas?",
+     "answer": "Por la más frecuente, sustituyéndola con una pausa breve cuando sientas que viene.",
+     "why": "El método es detectar, elegir una y sustituir; trabajar todas a la vez dispersa el esfuerzo, y la pausa, no la velocidad, es lo que reemplaza el silencio incómodo que llenan las muletillas."
+    },
+    {
+     "question": "Quieres mencionar en tu entrevista cuántas niñas no asisten a la escuela, pero no recuerdas la cifra exacta. ¿Qué haces?",
+     "answer": "Dices “según la UNESCO, millones de niñas no asisten a la escuela”, sin inventar un número.",
+     "why": "Un dato inventado o mal citado te cuesta credibilidad en segundos, sobre todo frente a un jurado que conoce el tema; es mejor una referencia general con fuente que una cifra precisa pero falsa."
+    },
+    {
+     "question": "Para hablar de tu causa tienes una historia conmovedora de una niña de tu programa y una lista de cinco estadísticas. ¿Cómo las combinas?",
+     "answer": "Cuentas la historia y, si usas un dato, que sea uno solo, breve y al servicio de la historia.",
+     "why": "La evidencia del curso muestra que una historia concreta mueve más que las cifras y que, al agregarle estadísticas, la respuesta bajó; un solo dato breve sostiene sin enfriar la conexión."
+    },
+    {
+     "question": "El jurado te pide hablar de cómo ha cambiado tu proyecto social desde que empezaste. Te quedas en blanco. ¿Qué estructura te saca del bloqueo?",
+     "answer": "Antes, ahora y después: “Antes pensaba…, ahora entiendo…, por eso quiero…”.",
+     "why": "“Antes, ahora, después” está hecha para hablar de un cambio o de tu proyecto; preparar estructuras en lugar de textos te permite adaptarte cuando la pregunta no es la que esperabas."
     }
    ],
    "assignment": {
@@ -2250,23 +2195,7 @@
      ]
     }
    ],
-   "quiz": [
-    {
-     "question": "“Todas las jóvenes de mi generación piensan igual”. ¿Qué tipo de afirmación es?",
-     "answer": "Una generalización que debería cuestionarse con evidencia.",
-     "why": "Es una generalización; antes de usarla conviene preguntarte cómo lo sabes."
-    },
-    {
-     "question": "Te preguntan tu postura sobre un tema polémico. ¿Qué estrategia es más sólida?",
-     "answer": "Exponer la mejor versión de la postura contraria y después explicar la tuya.",
-     "why": "Reconocer la otra postura demuestra criterio y hace más creíble tu argumento."
-    },
-    {
-     "question": "¿Qué es el sesgo de confirmación?",
-     "answer": "La tendencia a buscar y recordar la información que confirma lo que ya pensamos.",
-     "why": "Por eso conviene buscar a propósito argumentos que contradigan tu postura."
-    }
-   ],
+   "quiz": [],
    "assignment": {
     "prompt": "Debate guiado: expón la mejor versión de la postura contraria y después tu postura con su razón y su ejemplo.",
     "duration": "de 50 a 70 segundos.",
@@ -2442,23 +2371,7 @@
      ]
     }
    ],
-   "quiz": [
-    {
-     "question": "Respondes una pregunta del jurado sobre la violencia contra las mujeres. ¿Qué expresión es más congruente?",
-     "answer": "Una expresión seria y serena, acorde con el tema.",
-     "why": "La expresión debe acompañar el contenido; sonreír ante un tema grave resta credibilidad."
-    },
-    {
-     "question": "En la entrevista hay cinco personas en el jurado y solo una te hizo la pregunta. ¿A quién miras?",
-     "answer": "A quien preguntó al inicio y después al resto del panel, una idea por persona.",
-     "why": "Incluir a todo el jurado hace que cada persona se sienta parte de tu respuesta."
-    },
-    {
-     "question": "¿Qué concluyó en realidad el estudio de Mehrabian (1971)?",
-     "answer": "Que cuando palabras y tono se contradicen al expresar sentimientos, la gente duda de las palabras.",
-     "why": "Su estudio fue sobre sentimientos e incongruencia, no sobre toda la comunicación."
-    }
-   ],
+   "quiz": [],
    "assignment": {
     "prompt": "Tu presentación de 45 segundos de pie, cuidando mirada, manos, sonrisa y postura.",
     "duration": "de 40 a 50 segundos.",
@@ -2633,23 +2546,7 @@
      ]
     }
    ],
-   "quiz": [
-    {
-     "question": "Vas a grabar un video de 30 segundos sobre tu causa. ¿Dónde va la idea principal?",
-     "answer": "En los primeros tres segundos.",
-     "why": "En los videos cortos la atención se decide al inicio."
-    },
-    {
-     "question": "En una entrevista de radio, ¿qué ajuste es más importante?",
-     "answer": "Que la voz cargue todo el mensaje: describir, sonreír al hablar y evitar referencias visuales.",
-     "why": "En radio no hay imagen; la voz y las descripciones hacen todo el trabajo."
-    },
-    {
-     "question": "En una entrevista con medios te preguntan algo fuera de tema. ¿Qué haces?",
-     "answer": "Respondes brevemente y vuelves con naturalidad a uno de tus mensajes clave.",
-     "why": "Responder y regresar a tus mensajes mantiene tu credibilidad y tu enfoque."
-    }
-   ],
+   "quiz": [],
    "assignment": {
     "prompt": "Video vertical sobre tu causa: la idea principal en los primeros tres segundos, una sola idea y una invitación al final.",
     "duration": "de 25 a 35 segundos.",
@@ -2823,23 +2720,7 @@
      ]
     }
    ],
-   "quiz": [
-    {
-     "question": "El jurado te hace una repregunta que contradice tu respuesta anterior. ¿Qué haces?",
-     "answer": "Pensar, reconocer lo que tenga de razón y responder con calma.",
-     "why": "Una repregunta es una oportunidad para mostrar criterio, no un ataque."
-    },
-    {
-     "question": "Terminaste tu respuesta y hay un silencio. ¿Qué conviene hacer?",
-     "answer": "Cerrar con una frase clara y esperar con serenidad la siguiente pregunta.",
-     "why": "Alargar la respuesta por nervios suele debilitarla."
-    },
-    {
-     "question": "¿De dónde salen la mayoría de las preguntas de la entrevista privada?",
-     "answer": "De tu ficha de inscripción, tu historia y tu causa.",
-     "why": "Revisar tu ficha como si fueras el jurado te prepara para la mayoría de las preguntas."
-    }
-   ],
+   "quiz": [],
    "assignment": {
     "prompt": "Responde «¿Por qué deberíamos elegirte a ti?» con el método de cuatro pasos.",
     "duration": "de 45 a 60 segundos.",
@@ -3014,23 +2895,7 @@
      ]
     }
    ],
-   "quiz": [
-    {
-     "question": "Te preguntan qué cambiarías del mundo y tienes 30 segundos. ¿Qué estrategia es mejor?",
-     "answer": "Elegir una sola idea, sostenerla con un recurso y cerrar con una frase propia.",
-     "why": "En poco tiempo, una idea bien desarrollada se recuerda más que muchas mencionadas."
-    },
-    {
-     "question": "¿Por qué es tan importante el cierre de tu respuesta?",
-     "answer": "Porque lo último que dices pesa mucho en cómo se recuerda tu respuesta.",
-     "why": "La investigación sobre memoria muestra que el final influye mucho en lo que recordamos."
-    },
-    {
-     "question": "Te dan 30 segundos para responder. ¿Para cuánto tiempo conviene entrenar?",
-     "answer": "Para unos 25 segundos, de modo que tu cierre no quede cortado.",
-     "why": "Terminar un poco antes protege tu frase de cierre."
-    }
-   ],
+   "quiz": [],
    "assignment": {
     "prompt": "Pregunta final: responde una pregunta al azar del Anexo A como si estuvieras en el escenario.",
     "duration": "de 35 a 45 segundos.",
@@ -3208,19 +3073,34 @@
    ],
    "quiz": [
     {
-     "question": "Faltan cuatro semanas para tu certamen. ¿Qué plan de práctica es más efectivo?",
-     "answer": "Sesiones breves varios días a la semana, con ejercicios y horarios definidos.",
-     "why": "La práctica distribuida y planeada fija mejor lo aprendido."
+     "question": "Preparas tu postura sobre el uso de redes sociales en adolescentes y notas que solo has leído artículos que confirman lo que ya pensabas. ¿Qué haces antes de la entrevista?",
+     "answer": "Te haces las preguntas socráticas, como “¿qué diría quien piensa distinto?” y “¿qué me haría cambiar de opinión?”, y buscas la mejor versión de la postura contraria.",
+     "why": "Leer solo lo que te da la razón es sesgo de confirmación; las preguntas socráticas activan el pensamiento lento y te preparan para reconocer la otra postura con respeto, que es lo que demuestra criterio."
     },
     {
-     "question": "¿Para qué sirve comparar tu diagnóstico con tu simulación final?",
-     "answer": "Para ver con evidencia qué cambió y decidir qué seguir entrenando.",
-     "why": "La comparación con la misma rúbrica muestra tu avance y tus siguientes prioridades."
+     "question": "Te entrevistan en vivo en un programa de radio sobre tu proyecto de huertos escolares. ¿Qué ajuste es el más importante?",
+     "answer": "Describir con imágenes verbales lo que haces y sonreír al hablar, porque nadie te ve.",
+     "why": "En radio la voz carga todo el mensaje: describe, evita referencias visuales y deja que la sonrisa se escuche; cada medio cambia la forma de recibir una idea y adaptarte a él es parte de comunicar bien."
     },
     {
-     "question": "¿Cuál de estas intenciones tiene más probabilidad de cumplirse?",
-     "answer": "“Los lunes a las 8 p. m. practico la pregunta final durante 15 minutos”.",
-     "why": "Definir cuándo, dónde y qué harás aumenta la probabilidad de cumplirlo."
+     "question": "En la entrevista privada dices que quieres ampliar tu programa a todo el estado. Un jurado repregunta: “¿Y si no tuvieras presupuesto?”. ¿Cómo respondes?",
+     "answer": "Agradeces con la mirada, piensas un momento, reconoces lo que tiene de razón y respondes con calma qué harías.",
+     "why": "Una repregunta no es un ataque, es una oportunidad para mostrar criterio; prometer lo que no tienes es inventar, repetir no responde y ponerte a la defensiva resta credibilidad."
+    },
+    {
+     "question": "Terminas tu respuesta a “¿por qué deberíamos elegirte?” con una frase clara, pero el jurado se queda en silencio unos segundos. ¿Qué haces?",
+     "answer": "Guardas silencio, sostienes la mirada con calma y esperas la siguiente pregunta.",
+     "why": "El cuarto paso del método es cerrar y entregar la palabra: terminar con una frase clara y guardar silencio; seguir hablando por nervios diluye tu cierre y transmite inseguridad."
+    },
+    {
+     "question": "En la pregunta final te dan 30 segundos. ¿Cómo entrenas y respondes?",
+     "answer": "Entrenas para terminar en unos 25 segundos con postura, desarrollo con un recurso y un cierre propio, sin frases de relleno.",
+     "why": "Si te cortan pierdes tu frase más importante, y por la regla del pico y el final el cierre pesa mucho en la memoria; las frases vacías las ha escuchado el jurado cientos de veces y no dicen nada tuyo."
+    },
+    {
+     "question": "Faltan 30 días para tu certamen. ¿Qué plan te prepara mejor según lo que aprendiste?",
+     "answer": "Una pregunta de la ruleta grabada cada día con día y hora fijos, una simulación completa por semana y, la víspera, solo repasar tu primera frase, respirar y dormir.",
+     "why": "La práctica distribuida fija mejor que la concentrada y las intenciones de implementación con día y hora aumentan el cumplimiento; la víspera no se aprende nada nuevo, y el jurado te evalúa en presentación, entrevista y pregunta final."
     }
    ],
    "assignment": {

@@ -98,26 +98,6 @@ Mientras lo ves, observa:
 - **Lo que practicaste:** reescribir con figuras, limpiar hábitos que restan credibilidad y crear tu frase que se recuerda.
 - **En la siguiente clase:** llevarás la persuasión a reuniones, debates y conversaciones del día a día.
 
-## Comprueba lo aprendido
-
-P: Pides a tu equipo quedarse dos horas extra el viernes y das como razón: “porque necesitamos quedarnos”. Nadie acepta. ¿Qué explica la evidencia?
-a) El “porque” funciona en peticiones pequeñas; en peticiones costosas la gente analiza la razón y necesita una real.
-b) La palabra “porque” ya no funciona en el trabajo.
-c) Debiste repetir “porque” varias veces.
-R: a · En el estudio de Langer y colegas, la razón vacía solo funcionó con peticiones pequeñas; para algo costoso se necesita una razón concreta y verdadera.
-
-P: Un compañero cierra así: “O aprobamos este sistema hoy, o la empresa quiebra”. Existen al menos otras dos opciones razonables. ¿Qué está pasando?
-a) Usa bien la antítesis para generar urgencia.
-b) Usa una antítesis que se convierte en falso dilema porque oculta alternativas reales.
-c) Usa una tríada incompleta.
-R: b · El contraste en dos polos solo es legítimo cuando de verdad no hay más opciones; ocultar alternativas es una falacia.
-
-P: Vas a presentar resultados que todavía tienen un margen de incertidumbre. ¿Cuál frase es más creíble y honesta?
-a) “Siempre que hacemos esto, las ventas suben.”
-b) “Bueno, no sé, a lo mejor podría ser que las ventas suban un poco, perdón si me equivoco.”
-c) “En dos de tres pruebas las ventas subieron 6 %; la tercera aún no termina.”
-R: c · Es precisa: afirma con firmeza lo que se sabe, sin absolutos falsos ni atenuantes que diluyen el mensaje.
-
 ## Mi fortaleza de hoy y mi siguiente mejora
 
 ? Mi fortaleza de hoy fue…

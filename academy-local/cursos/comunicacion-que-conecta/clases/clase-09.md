@@ -99,26 +99,6 @@ Total aproximado: 40 minutos.
 - **Lo que practicaste:** el mapa de tu conversación real, tu guion de apertura y un ensayo grabado.
 - **En la siguiente clase:** construirás una confianza auténtica con práctica real.
 
-## Comprueba lo aprendido
-
-P: Vas a hablar con tu socio porque sientes que trabajas más que él. ¿Cuál es la mejor apertura?
-a) “Tenemos que hablar de por qué nunca haces tu parte”.
-b) “Creo que vemos distinto cómo se reparte el trabajo. Quiero entender tu visión y contarte la mía”.
-c) “No es nada grave, pero… bueno, olvídalo”.
-R: b · Describe la diferencia como un observador neutral e invita a conversar; la primera acusa y la tercera evita el tema.
-
-P: Un colaborador dice algo que te molesta en una junta. ¿Qué retroalimentación sigue la estructura de la clase?
-a) “Eres muy negativo y desmotivas al equipo”.
-b) “Siempre tienes una mala actitud”.
-c) “En la junta de hoy, cuando dijiste ‘eso no va a funcionar’ sin dar razones, el equipo dejó de proponer ideas. ¿Qué te preocupaba de la propuesta?”.
-R: c · Incluye situación, conducta observable, impacto y una pregunta; las otras califican la personalidad y, según Kluger y DeNisi (1996), eso puede empeorar el desempeño.
-
-P: Te dan una crítica y tu primera reacción es pensar “eso no es cierto”. ¿Qué te conviene hacer?
-a) Explicar de inmediato por qué se equivoca.
-b) Pedir un ejemplo concreto y buscar qué parte podría ser útil, aunque no estés de acuerdo con todo.
-c) Aceptarla toda sin preguntar para evitar conflicto.
-R: b · Stone y Heen (2014) sugieren entender antes de evaluar: pedir ejemplos convierte una etiqueta en información útil.
-
 ## Mi fortaleza de hoy y mi siguiente mejora
 
 ? Mi fortaleza de hoy fue…

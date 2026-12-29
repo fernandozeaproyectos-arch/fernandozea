@@ -251,70 +251,6 @@
     },
     {
      "kind": "heading",
-     "text": "Comprueba lo aprendido"
-    },
-    {
-     "kind": "paragraph",
-     "text": "Un cliente te pregunta si tu servicio le garantiza un resultado que depende de muchos factores. ¿Qué respondes?"
-    },
-    {
-     "kind": "paragraph",
-     "text": "a) “Sí, garantizado”, para no perder la venta."
-    },
-    {
-     "kind": "paragraph",
-     "text": "b) Explicas qué resultados suelen obtener tus clientes, de qué depende y qué parte depende de ti."
-    },
-    {
-     "kind": "paragraph",
-     "text": "c) Cambias de tema."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Respuesta: b) Prometer lo que no controlas puede cerrar una venta hoy y destruir tu reputación mañana. La honestidad sobre lo que depende de ti genera confianza."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Dices “últimos dos lugares” cada vez que promocionas tu taller, aunque nunca se llena. ¿Cómo se clasifica según la prueba de la luz?"
-    },
-    {
-     "kind": "paragraph",
-     "text": "a) Es una técnica válida de urgencia."
-    },
-    {
-     "kind": "paragraph",
-     "text": "b) Es presión engañosa: solo funciona si el cliente no sabe la verdad."
-    },
-    {
-     "kind": "paragraph",
-     "text": "c) Es aceptable porque todos lo hacen."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Respuesta: b) La escasez inventada no pasa la prueba de la luz. Si el cliente supiera que siempre hay lugares, dejaría de confiar en ti."
-    },
-    {
-     "kind": "paragraph",
-     "text": "En tu diagnóstico, hablaste dos minutos de tu producto y nunca mencionaste al cliente. ¿Qué criterio de la rúbrica necesitas reforzar primero?"
-    },
-    {
-     "kind": "paragraph",
-     "text": "a) Cierre con siguiente paso."
-    },
-    {
-     "kind": "paragraph",
-     "text": "b) Enfoque en el cliente: su situación y lo que gana."
-    },
-    {
-     "kind": "paragraph",
-     "text": "c) Ninguno: describir bien el producto es lo más importante."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Respuesta: b) El cliente compra la solución a su situación, no la descripción de tu producto. Empieza por él."
-    },
-    {
-     "kind": "heading",
      "text": "Mi fortaleza de hoy y mi siguiente mejora"
     },
     {
@@ -410,38 +346,7 @@
      "text": "**Cómo se revisa:** el Coach Interactivo analiza tu entrega al instante (ritmo, pausas, muletillas, mensaje y estructura). En autodidacta, tu instructor evalúa tu avance en vivo en las clases 1, 6 y 12; en la mentoría en vivo, además revisa cada entrega con la rúbrica del curso y te envía un informe. Entregar la práctica de cada clase es requisito para tu diploma."
     }
    ],
-   "quiz": [
-    {
-     "question": "Un cliente te pregunta si tu servicio le garantiza un resultado que depende de muchos factores. ¿Qué respondes?",
-     "options": [
-      "“Sí, garantizado”, para no perder la venta.",
-      "Explicas qué resultados suelen obtener tus clientes, de qué depende y qué parte depende de ti.",
-      "Cambias de tema."
-     ],
-     "answer": "b",
-     "explanation": "Prometer lo que no controlas puede cerrar una venta hoy y destruir tu reputación mañana. La honestidad sobre lo que depende de ti genera confianza."
-    },
-    {
-     "question": "Dices “últimos dos lugares” cada vez que promocionas tu taller, aunque nunca se llena. ¿Cómo se clasifica según la prueba de la luz?",
-     "options": [
-      "Es una técnica válida de urgencia.",
-      "Es presión engañosa: solo funciona si el cliente no sabe la verdad.",
-      "Es aceptable porque todos lo hacen."
-     ],
-     "answer": "b",
-     "explanation": "La escasez inventada no pasa la prueba de la luz. Si el cliente supiera que siempre hay lugares, dejaría de confiar en ti."
-    },
-    {
-     "question": "En tu diagnóstico, hablaste dos minutos de tu producto y nunca mencionaste al cliente. ¿Qué criterio de la rúbrica necesitas reforzar primero?",
-     "options": [
-      "Cierre con siguiente paso.",
-      "Enfoque en el cliente: su situación y lo que gana.",
-      "Ninguno: describir bien el producto es lo más importante."
-     ],
-     "answer": "b",
-     "explanation": "El cliente compra la solución a su situación, no la descripción de tu producto. Empieza por él."
-    }
-   ],
+   "quiz": [],
    "assignment": {
     "prompt": "Autopresentación y diagnóstico: preséntate en unos 20 segundos (tu nombre, qué vendes y qué te trajo al curso) y después presenta lo que vendes a tu cliente ideal, con para quién es, qué problema resuelve, una prueba de que funciona y lo que le pides al final.",
     "minSeconds": 100,
@@ -654,70 +559,6 @@
     },
     {
      "kind": "heading",
-     "text": "Comprueba lo aprendido"
-    },
-    {
-     "kind": "paragraph",
-     "text": "Después de tres respuestas negativas seguidas, piensas: “Nunca voy a saber vender”. ¿Qué estilo explicativo estás usando?"
-    },
-    {
-     "kind": "paragraph",
-     "text": "a) Optimista: temporal y específico."
-    },
-    {
-     "kind": "paragraph",
-     "text": "b) Pesimista: permanente y personal."
-    },
-    {
-     "kind": "paragraph",
-     "text": "c) Realista."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Respuesta: b) Explicar el rechazo como permanente y personal se asocia con vender menos y abandonar más. Revisa si es temporal y sobre la situación."
-    },
-    {
-     "kind": "paragraph",
-     "text": "¿Cuál de estas metas depende completamente de ti?"
-    },
-    {
-     "kind": "paragraph",
-     "text": "a) “Este mes venderé 20 inscripciones.”"
-    },
-    {
-     "kind": "paragraph",
-     "text": "b) “Esta semana tendré cinco conversaciones con posibles clientes y responderé en menos de 24 horas.”"
-    },
-    {
-     "kind": "paragraph",
-     "text": "c) “Este mes me irá mejor.”"
-    },
-    {
-     "kind": "paragraph",
-     "text": "Respuesta: b) Las metas de actividad dependen de ti y, sostenidas en el tiempo, producen resultados. Las metas de resultado también importan, pero no las controlas por completo."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Un programa te promete que ganarás una cantidad fija al mes si sigues su método. ¿Qué te conviene hacer?"
-    },
-    {
-     "kind": "paragraph",
-     "text": "a) Creerlo, porque lo dicen con seguridad."
-    },
-    {
-     "kind": "paragraph",
-     "text": "b) Pedir evidencia de cuántas personas lo logran realmente y en qué condiciones."
-    },
-    {
-     "kind": "paragraph",
-     "text": "c) Inscribirte antes de que se acabe la promoción."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Respuesta: b) Los resultados en ventas dependen de muchas variables. Una promesa de ingresos sin evidencia sobre el promedio de participantes es una señal de alerta."
-    },
-    {
-     "kind": "heading",
      "text": "Mi fortaleza de hoy y mi siguiente mejora"
     },
     {
@@ -813,38 +654,7 @@
      "text": "**Cómo se revisa:** el Coach Interactivo analiza tu entrega al instante (ritmo, pausas, muletillas, mensaje y estructura). En autodidacta, tu instructor evalúa tu avance en vivo en las clases 1, 6 y 12; en la mentoría en vivo, además revisa cada entrega con la rúbrica del curso y te envía un informe. Entregar la práctica de cada clase es requisito para tu diploma."
     }
    ],
-   "quiz": [
-    {
-     "question": "Después de tres respuestas negativas seguidas, piensas: “Nunca voy a saber vender”. ¿Qué estilo explicativo estás usando?",
-     "options": [
-      "Optimista: temporal y específico.",
-      "Pesimista: permanente y personal.",
-      "Realista."
-     ],
-     "answer": "b",
-     "explanation": "Explicar el rechazo como permanente y personal se asocia con vender menos y abandonar más. Revisa si es temporal y sobre la situación."
-    },
-    {
-     "question": "¿Cuál de estas metas depende completamente de ti?",
-     "options": [
-      "“Este mes venderé 20 inscripciones.”",
-      "“Esta semana tendré cinco conversaciones con posibles clientes y responderé en menos de 24 horas.”",
-      "“Este mes me irá mejor.”"
-     ],
-     "answer": "b",
-     "explanation": "Las metas de actividad dependen de ti y, sostenidas en el tiempo, producen resultados. Las metas de resultado también importan, pero no las controlas por completo."
-    },
-    {
-     "question": "Un programa te promete que ganarás una cantidad fija al mes si sigues su método. ¿Qué te conviene hacer?",
-     "options": [
-      "Creerlo, porque lo dicen con seguridad.",
-      "Pedir evidencia de cuántas personas lo logran realmente y en qué condiciones.",
-      "Inscribirte antes de que se acabe la promoción."
-     ],
-     "answer": "b",
-     "explanation": "Los resultados en ventas dependen de muchas variables. Una promesa de ingresos sin evidencia sobre el promedio de participantes es una señal de alerta."
-    }
-   ],
+   "quiz": [],
    "assignment": {
     "prompt": "Tu respuesta a un “no”: agradece, pregunta qué faltó, deja la puerta abierta y explica qué aprendiste de ese rechazo.",
     "minSeconds": 60,
@@ -1061,70 +871,6 @@
     },
     {
      "kind": "heading",
-     "text": "Comprueba lo aprendido"
-    },
-    {
-     "kind": "paragraph",
-     "text": "Un posible cliente te llama y tú le explicas durante diez minutos todo lo que ofreces. Al final dice que lo pensará. ¿Qué faltó probablemente?"
-    },
-    {
-     "kind": "paragraph",
-     "text": "a) Explicar con más detalle el producto."
-    },
-    {
-     "kind": "paragraph",
-     "text": "b) Preguntar primero por su situación, su problema y lo que quiere lograr."
-    },
-    {
-     "kind": "paragraph",
-     "text": "c) Ofrecer un descuento."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Respuesta: b) Sin entender al cliente, hablas de cosas que tal vez no le importan. Las preguntas te dicen qué necesita escuchar."
-    },
-    {
-     "kind": "paragraph",
-     "text": "¿Cuál de estas es una pregunta de impacto?"
-    },
-    {
-     "kind": "paragraph",
-     "text": "a) “¿Cuántas personas trabajan en su empresa?”"
-    },
-    {
-     "kind": "paragraph",
-     "text": "b) “¿Qué le cuesta a su empresa que los vendedores nuevos tarden tres meses en cerrar su primera venta?”"
-    },
-    {
-     "kind": "paragraph",
-     "text": "c) “¿Le interesa nuestro programa?”"
-    },
-    {
-     "kind": "paragraph",
-     "text": "Respuesta: b) Las preguntas de impacto ayudan al cliente a dimensionar lo que significa su problema. La primera es de situación y la tercera pide una decisión antes de tiempo."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Durante la conversación descubres que la persona no tiene el problema que tú resuelves. ¿Qué haces?"
-    },
-    {
-     "kind": "paragraph",
-     "text": "a) Intentar venderle de todas formas."
-    },
-    {
-     "kind": "paragraph",
-     "text": "b) Decírselo con honestidad y, si puedes, recomendarle otra opción."
-    },
-    {
-     "kind": "paragraph",
-     "text": "c) Terminar la llamada sin explicación."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Respuesta: b) La honestidad ahorra tiempo a los dos y construye una reputación que trae recomendaciones."
-    },
-    {
-     "kind": "heading",
      "text": "Mi fortaleza de hoy y mi siguiente mejora"
     },
     {
@@ -1220,38 +966,7 @@
      "text": "**Cómo se revisa:** el Coach Interactivo analiza tu entrega al instante (ritmo, pausas, muletillas, mensaje y estructura). En autodidacta, tu instructor evalúa tu avance en vivo en las clases 1, 6 y 12; en la mentoría en vivo, además revisa cada entrega con la rúbrica del curso y te envía un informe. Entregar la práctica de cada clase es requisito para tu diploma."
     }
    ],
-   "quiz": [
-    {
-     "question": "Un posible cliente te llama y tú le explicas durante diez minutos todo lo que ofreces. Al final dice que lo pensará. ¿Qué faltó probablemente?",
-     "options": [
-      "Explicar con más detalle el producto.",
-      "Preguntar primero por su situación, su problema y lo que quiere lograr.",
-      "Ofrecer un descuento."
-     ],
-     "answer": "b",
-     "explanation": "Sin entender al cliente, hablas de cosas que tal vez no le importan. Las preguntas te dicen qué necesita escuchar."
-    },
-    {
-     "question": "¿Cuál de estas es una pregunta de impacto?",
-     "options": [
-      "“¿Cuántas personas trabajan en su empresa?”",
-      "“¿Qué le cuesta a su empresa que los vendedores nuevos tarden tres meses en cerrar su primera venta?”",
-      "“¿Le interesa nuestro programa?”"
-     ],
-     "answer": "b",
-     "explanation": "Las preguntas de impacto ayudan al cliente a dimensionar lo que significa su problema. La primera es de situación y la tercera pide una decisión antes de tiempo."
-    },
-    {
-     "question": "Durante la conversación descubres que la persona no tiene el problema que tú resuelves. ¿Qué haces?",
-     "options": [
-      "Intentar venderle de todas formas.",
-      "Decírselo con honestidad y, si puedes, recomendarle otra opción.",
-      "Terminar la llamada sin explicación."
-     ],
-     "answer": "b",
-     "explanation": "La honestidad ahorra tiempo a los dos y construye una reputación que trae recomendaciones."
-    }
-   ],
+   "quiz": [],
    "assignment": {
     "prompt": "Una conversación simulada: cuatro preguntas (situación, problema, impacto y resultado deseado) y un resumen de lo que escuchaste.",
     "minSeconds": 70,
@@ -1468,70 +1183,6 @@
     },
     {
      "kind": "heading",
-     "text": "Comprueba lo aprendido"
-    },
-    {
-     "kind": "paragraph",
-     "text": "¿Cuál de estas frases es una propuesta de valor más fuerte?"
-    },
-    {
-     "kind": "paragraph",
-     "text": "a) “Ofrezco servicios de calidad para todo tipo de personas.”"
-    },
-    {
-     "kind": "paragraph",
-     "text": "b) “Ayudo a emprendedores que venden en línea a responder mensajes en minutos y no en días, mediante un sistema de respuestas que su equipo aprende en una tarde.”"
-    },
-    {
-     "kind": "paragraph",
-     "text": "c) “Somos los mejores del mercado.”"
-    },
-    {
-     "kind": "paragraph",
-     "text": "Respuesta: b) Es específica sobre el cliente, el problema, el resultado y el cómo. Las otras dos podrían decirlas cualquiera."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Tu producto tiene doce características. Tienes dos minutos con un cliente. ¿Qué haces?"
-    },
-    {
-     "kind": "paragraph",
-     "text": "a) Mencionas las doce rápidamente."
-    },
-    {
-     "kind": "paragraph",
-     "text": "b) Eliges los dos o tres beneficios que más le importan a ese cliente según lo que te contó."
-    },
-    {
-     "kind": "paragraph",
-     "text": "c) Le das un folleto y le pides que lo lea."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Respuesta: b) El cliente necesita saber qué gana él. Elegir los beneficios que le importan demuestra que escuchaste."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Un cliente obtuvo un resultado excepcional con tu servicio. ¿Cómo lo usas como testimonio?"
-    },
-    {
-     "kind": "paragraph",
-     "text": "a) Lo presentas como el resultado que obtendrá cualquier persona."
-    },
-    {
-     "kind": "paragraph",
-     "text": "b) Pides su autorización y aclaras que es un caso destacado, junto con el resultado típico."
-    },
-    {
-     "kind": "paragraph",
-     "text": "c) Lo usas sin preguntarle, porque es cierto."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Respuesta: b) Un testimonio honesto es real, autorizado y no se presenta como garantía cuando no es el resultado típico."
-    },
-    {
-     "kind": "heading",
      "text": "Mi fortaleza de hoy y mi siguiente mejora"
     },
     {
@@ -1627,38 +1278,7 @@
      "text": "**Cómo se revisa:** el Coach Interactivo analiza tu entrega al instante (ritmo, pausas, muletillas, mensaje y estructura). En autodidacta, tu instructor evalúa tu avance en vivo en las clases 1, 6 y 12; en la mentoría en vivo, además revisa cada entrega con la rúbrica del curso y te envía un informe. Entregar la práctica de cada clase es requisito para tu diploma."
     }
    ],
-   "quiz": [
-    {
-     "question": "¿Cuál de estas frases es una propuesta de valor más fuerte?",
-     "options": [
-      "“Ofrezco servicios de calidad para todo tipo de personas.”",
-      "“Ayudo a emprendedores que venden en línea a responder mensajes en minutos y no en días, mediante un sistema de respuestas que su equipo aprende en una tarde.”",
-      "“Somos los mejores del mercado.”"
-     ],
-     "answer": "b",
-     "explanation": "Es específica sobre el cliente, el problema, el resultado y el cómo. Las otras dos podrían decirlas cualquiera."
-    },
-    {
-     "question": "Tu producto tiene doce características. Tienes dos minutos con un cliente. ¿Qué haces?",
-     "options": [
-      "Mencionas las doce rápidamente.",
-      "Eliges los dos o tres beneficios que más le importan a ese cliente según lo que te contó.",
-      "Le das un folleto y le pides que lo lea."
-     ],
-     "answer": "b",
-     "explanation": "El cliente necesita saber qué gana él. Elegir los beneficios que le importan demuestra que escuchaste."
-    },
-    {
-     "question": "Un cliente obtuvo un resultado excepcional con tu servicio. ¿Cómo lo usas como testimonio?",
-     "options": [
-      "Lo presentas como el resultado que obtendrá cualquier persona.",
-      "Pides su autorización y aclaras que es un caso destacado, junto con el resultado típico.",
-      "Lo usas sin preguntarle, porque es cierto."
-     ],
-     "answer": "b",
-     "explanation": "Un testimonio honesto es real, autorizado y no se presenta como garantía cuando no es el resultado típico."
-    }
-   ],
+   "quiz": [],
    "assignment": {
     "prompt": "Tu propuesta de valor en una frase, con su prueba más sólida, como si alguien te preguntara en un evento a qué te dedicas.",
     "minSeconds": 40,
@@ -1859,70 +1479,6 @@
     },
     {
      "kind": "heading",
-     "text": "Comprueba lo aprendido"
-    },
-    {
-     "kind": "paragraph",
-     "text": "Tu taller tiene cupo para 30 personas y llevas 12 inscritos. ¿Cuál es un uso honesto de la escasez?"
-    },
-    {
-     "kind": "paragraph",
-     "text": "a) “¡Últimos tres lugares!”"
-    },
-    {
-     "kind": "paragraph",
-     "text": "b) “El cupo es de 30 personas para poder atender a cada participante; cerramos inscripciones el viernes.”"
-    },
-    {
-     "kind": "paragraph",
-     "text": "c) No mencionar el cupo."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Respuesta: b) La escasez real (cupo y fecha verdaderos) funciona aunque el cliente conozca toda la información. La primera es falsa."
-    },
-    {
-     "kind": "paragraph",
-     "text": "¿Cuál de estas acciones pasa la prueba de la luz?"
-    },
-    {
-     "kind": "paragraph",
-     "text": "a) Publicar reseñas escritas por tu equipo con nombres inventados."
-    },
-    {
-     "kind": "paragraph",
-     "text": "b) Mostrar tres testimonios reales y autorizados, aclarando que los resultados varían."
-    },
-    {
-     "kind": "paragraph",
-     "text": "c) Decir que tienes 10,000 clientes cuando tienes 500."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Respuesta: b) Solo los testimonios reales, autorizados y presentados con honestidad funcionarían igual si el cliente supiera cómo se obtuvieron."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Al cerrar una conversación de venta, le dices al cliente: “Tú decides; si no es para ti, no pasa nada”. ¿Qué efecto suele tener?"
-    },
-    {
-     "kind": "paragraph",
-     "text": "a) Reduce las ventas porque suena inseguro."
-    },
-    {
-     "kind": "paragraph",
-     "text": "b) Reduce la sensación de presión y, en promedio, aumenta la disposición a aceptar."
-    },
-    {
-     "kind": "paragraph",
-     "text": "c) No tiene ningún efecto."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Respuesta: b) Recordar la libertad de decidir es ético y, según la evidencia, suele aumentar la aceptación frente a no mencionarla."
-    },
-    {
-     "kind": "heading",
      "text": "Mi fortaleza de hoy y mi siguiente mejora"
     },
     {
@@ -2018,38 +1574,7 @@
      "text": "**Cómo se revisa:** el Coach Interactivo analiza tu entrega al instante (ritmo, pausas, muletillas, mensaje y estructura). En autodidacta, tu instructor evalúa tu avance en vivo en las clases 1, 6 y 12; en la mentoría en vivo, además revisa cada entrega con la rúbrica del curso y te envía un informe. Entregar la práctica de cada clase es requisito para tu diploma."
     }
    ],
-   "quiz": [
-    {
-     "question": "Tu taller tiene cupo para 30 personas y llevas 12 inscritos. ¿Cuál es un uso honesto de la escasez?",
-     "options": [
-      "“¡Últimos tres lugares!”",
-      "“El cupo es de 30 personas para poder atender a cada participante; cerramos inscripciones el viernes.”",
-      "No mencionar el cupo."
-     ],
-     "answer": "b",
-     "explanation": "La escasez real (cupo y fecha verdaderos) funciona aunque el cliente conozca toda la información. La primera es falsa."
-    },
-    {
-     "question": "¿Cuál de estas acciones pasa la prueba de la luz?",
-     "options": [
-      "Publicar reseñas escritas por tu equipo con nombres inventados.",
-      "Mostrar tres testimonios reales y autorizados, aclarando que los resultados varían.",
-      "Decir que tienes 10,000 clientes cuando tienes 500."
-     ],
-     "answer": "b",
-     "explanation": "Solo los testimonios reales, autorizados y presentados con honestidad funcionarían igual si el cliente supiera cómo se obtuvieron."
-    },
-    {
-     "question": "Al cerrar una conversación de venta, le dices al cliente: “Tú decides; si no es para ti, no pasa nada”. ¿Qué efecto suele tener?",
-     "options": [
-      "Reduce las ventas porque suena inseguro.",
-      "Reduce la sensación de presión y, en promedio, aumenta la disposición a aceptar.",
-      "No tiene ningún efecto."
-     ],
-     "answer": "b",
-     "explanation": "Recordar la libertad de decidir es ético y, según la evidencia, suele aumentar la aceptación frente a no mencionarla."
-    }
-   ],
+   "quiz": [],
    "assignment": {
     "prompt": "Tu presentación de venta con dos principios de influencia usados de forma verdadera y una frase que recuerde al cliente que es libre de decidir.",
     "minSeconds": 70,
@@ -2266,67 +1791,203 @@
     },
     {
      "kind": "heading",
-     "text": "Comprueba lo aprendido"
+     "text": "Evaluación de mitad de curso"
     },
     {
      "kind": "paragraph",
-     "text": "Sabes que la objeción más común a tu servicio es el precio. ¿Qué te conviene hacer en tu presentación?"
+     "text": "Esta evaluación revisa lo que trabajaste en las clases 1 a 6: vender como ayuda a decidir, mentalidad y hábitos, conversación, propuesta de valor, influencia ética y tu presentación de venta. Responde pensando en cómo lo aplicarías hoy."
     },
     {
      "kind": "paragraph",
-     "text": "a) Evitar hablar del precio hasta el final y esperar que no pregunten."
+     "text": "Un colega anuncia cada lunes un descuento “solo por hoy” en su curso. ¿Cómo lo evalúas con la prueba de la luz?"
     },
     {
      "kind": "paragraph",
-     "text": "b) Nombrar la objeción y responderla con honestidad: qué incluye, qué evita y por qué vale lo que cuesta."
+     "text": "a) Es válido, porque el descuento sí existe ese lunes que lo anuncia y el cliente siempre es libre de comprar o no comprar."
     },
     {
      "kind": "paragraph",
-     "text": "c) Bajar el precio antes de que lo pidan."
+     "text": "b) Es una práctica normal del mercado y los clientes ya la esperan."
     },
     {
      "kind": "paragraph",
-     "text": "Respuesta: b) Mencionar el argumento contrario y responderlo suele ser más persuasivo que ignorarlo, y muestra que no tienes nada que esconder."
+     "text": "c) No la pasa: no estaría en paz si sus clientes supieran que el “solo por hoy” se repite cada semana."
     },
     {
      "kind": "paragraph",
-     "text": "En tu reto, ¿con qué conviene empezar?"
+     "text": "d) Es aceptable mientras el curso realmente sea bueno."
     },
     {
      "kind": "paragraph",
-     "text": "a) Con tu experiencia y tus títulos."
+     "text": "Respuesta: c) La prueba de la luz pregunta si estarías en paz con que el cliente supiera exactamente lo que hiciste y por qué; una urgencia que se repite cada semana es presión inventada, y las personas reaccionan en contra cuando la detectan."
     },
     {
      "kind": "paragraph",
-     "text": "b) Con la situación del cliente, mostrando que entiendes lo que te contó."
+     "text": "Este mes quieres vender más consultorías. ¿Qué meta te conviene registrar en tu bitácora semanal?"
     },
     {
      "kind": "paragraph",
-     "text": "c) Con el precio."
+     "text": "a) “Tendré cinco conversaciones con posibles clientes y responderé a cada interesado en menos de 24 horas.”"
     },
     {
      "kind": "paragraph",
-     "text": "Respuesta: b) Empezar por el cliente demuestra que escuchaste y lo mantiene atento. Tu experiencia es una prueba que aparece después."
+     "text": "b) “Venderé diez consultorías este mes.”"
     },
     {
      "kind": "paragraph",
-     "text": "Tu presentación suena memorizada y rígida. ¿Qué te conviene cambiar en tu preparación?"
+     "text": "c) “Tendré una mentalidad imparable, no aceptaré un no y cerraré cada conversación con una venta, pase lo que pase.”"
     },
     {
      "kind": "paragraph",
-     "text": "a) Memorizar el texto con más precisión."
+     "text": "d) “Seré el consultor número uno de mi ciudad.”"
     },
     {
      "kind": "paragraph",
-     "text": "b) Ensayar la estructura y las ideas en voz alta, con tus palabras, y memorizar solo el primer minuto y los datos."
+     "text": "Respuesta: a) No controlas cuántas personas te compran, pero sí lo que haces cada semana; las metas de actividad concretas se cumplen más y te permiten ver qué produce resultados."
     },
     {
      "kind": "paragraph",
-     "text": "c) Dejar de ensayar para sonar espontáneo."
+     "text": "Al inicio de la conversación, una persona te pregunta: “¿Cuánto cuesta?”. ¿Qué respondes?"
     },
     {
      "kind": "paragraph",
-     "text": "Respuesta: b) Memorizar el texto completo suena rígido; no ensayar suena desordenado. Ensayar la estructura con tus palabras suena natural."
+     "text": "a) Le pides que espere al final de la conversación, porque primero necesita entender todo el valor antes de escuchar cualquier cifra."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) Le das el precio exacto del paquete más completo y esperas su reacción."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) Le dices que depende y cambias de tema para no asustarla."
+    },
+    {
+     "kind": "paragraph",
+     "text": "d) Le das un rango honesto, explicas de qué depende y le preguntas qué busca para recomendarle la opción correcta."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: d) Esconder el precio genera desconfianza y darlo sin contexto hace que se decida con información incompleta; un rango honesto con una pregunta mantiene la confianza y la conversación."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Una clienta te explica durante varios minutos sus problemas para capacitar a su equipo nuevo. ¿Qué haces antes de proponer?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) Le presentas de inmediato tu programa, ya que ella explicó lo suficiente."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) Resumes: “Si entiendo bien, lo que más te preocupa es que tu equipo nuevo tarda dos meses en vender solo y quieres reducirlo a la mitad. ¿Es así?”."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) Le cuentas el caso de otro cliente con un problema parecido para mostrar tu experiencia."
+    },
+    {
+     "kind": "paragraph",
+     "text": "d) Le preguntas por más datos de su empresa, como número de empleados y sucursales."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: b) El resumen demuestra que escuchaste y te permite corregir antes de proponer; contar tu caso cambia el foco hacia ti y las preguntas de situación en exceso aburren."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Uno de tus clientes bajó 15 kilos con tu programa, aunque el resultado típico es de 4 a 6. Quieres usar su testimonio. ¿Cómo lo haces?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) Con su autorización, aclarando que es un resultado excepcional y cuál es el resultado típico."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) Lo publicas como ejemplo de lo que cualquiera puede lograr con disciplina, porque el resultado es real y está bien documentado."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) Lo publicas sin su nombre, para no tener que pedirle autorización."
+    },
+    {
+     "kind": "paragraph",
+     "text": "d) Mejor inventas un testimonio con un resultado intermedio que parezca más creíble."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: a) Un testimonio solo es válido si es real, autorizado y representa un resultado típico o se aclara que no lo es; presentar lo excepcional como típico o inventar testimonios es publicidad engañosa."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Escribes tu propuesta de valor: “Ayudo a las personas a ser mejores”. ¿Qué prueba no pasa?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) La de ser verdadera, porque no puedes demostrarla."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) La de ser diferente, porque otros dicen lo mismo, aunque es lo bastante específica."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) La de ser específica: no dice a quién ayudas, con qué problema ni qué resultado concreto ofreces."
+    },
+    {
+     "kind": "paragraph",
+     "text": "d) Ninguna: es una buena propuesta porque aplica a cualquier persona."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: c) Una propuesta de valor fuerte dice a quién ayudas, con qué problema, qué resultado y cómo; cuanto más concreto el cliente y el resultado, más fuerte, y una frase que aplica a todos no le habla a nadie."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Al final de tu propuesta, ¿qué frase tiene respaldo para aumentar la disposición del cliente a aceptar?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) “Esta oportunidad no se va a repetir en todo el año; tienes que decidir ahora o perderás tu lugar con el descuento.”"
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) “Tú decides; si no es para ti, no pasa nada. ¿Te reservo el lugar del sábado?”"
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) “Ya me dijiste que sí te interesa, así que lo lógico es que compres.”"
+    },
+    {
+     "kind": "paragraph",
+     "text": "d) “Todos los que lo pensaron demasiado se arrepintieron.”"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: b) Recordar a la persona que es libre de decidir aumentó en promedio la aceptación y reduce la presión; la urgencia de “ahora o nunca” y usar sus “sí” para acorralarla son versiones tramposas de la influencia."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Repasas tu grabación diagnóstica y notas que pasaste los primeros 90 segundos hablando de ti y de tu empresa. ¿Cómo debe empezar tu presentación de venta del reto intermedio?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) Con tu trayectoria resumida y tus principales logros, porque el cliente necesita confiar en ti antes de escuchar cualquier propuesta de venta."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) Con el precio, para no hacer perder tiempo al cliente."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) Con todas las características de tu producto, para que vea su valor completo."
+    },
+    {
+     "kind": "paragraph",
+     "text": "d) Con la situación del cliente: “Me contaste que…”, mostrando que entiendes lo que aprendiste al preguntar."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: d) La estructura del reto empieza por la conexión con la situación del cliente y su problema e impacto; las conversaciones exitosas dedican más tiempo a entender al cliente que a describir el producto o a quien vende."
     },
     {
      "kind": "heading",
@@ -2423,34 +2084,92 @@
    ],
    "quiz": [
     {
-     "question": "Sabes que la objeción más común a tu servicio es el precio. ¿Qué te conviene hacer en tu presentación?",
+     "question": "Un colega anuncia cada lunes un descuento “solo por hoy” en su curso. ¿Cómo lo evalúas con la prueba de la luz?",
      "options": [
-      "Evitar hablar del precio hasta el final y esperar que no pregunten.",
-      "Nombrar la objeción y responderla con honestidad: qué incluye, qué evita y por qué vale lo que cuesta.",
-      "Bajar el precio antes de que lo pidan."
+      "Es válido, porque el descuento sí existe ese lunes que lo anuncia y el cliente siempre es libre de comprar o no comprar.",
+      "Es una práctica normal del mercado y los clientes ya la esperan.",
+      "No la pasa: no estaría en paz si sus clientes supieran que el “solo por hoy” se repite cada semana.",
+      "Es aceptable mientras el curso realmente sea bueno."
      ],
-     "answer": "b",
-     "explanation": "Mencionar el argumento contrario y responderlo suele ser más persuasivo que ignorarlo, y muestra que no tienes nada que esconder."
+     "answer": "c",
+     "explanation": "La prueba de la luz pregunta si estarías en paz con que el cliente supiera exactamente lo que hiciste y por qué; una urgencia que se repite cada semana es presión inventada, y las personas reaccionan en contra cuando la detectan."
     },
     {
-     "question": "En tu reto, ¿con qué conviene empezar?",
+     "question": "Este mes quieres vender más consultorías. ¿Qué meta te conviene registrar en tu bitácora semanal?",
      "options": [
-      "Con tu experiencia y tus títulos.",
-      "Con la situación del cliente, mostrando que entiendes lo que te contó.",
-      "Con el precio."
+      "“Tendré cinco conversaciones con posibles clientes y responderé a cada interesado en menos de 24 horas.”",
+      "“Venderé diez consultorías este mes.”",
+      "“Tendré una mentalidad imparable, no aceptaré un no y cerraré cada conversación con una venta, pase lo que pase.”",
+      "“Seré el consultor número uno de mi ciudad.”"
      ],
-     "answer": "b",
-     "explanation": "Empezar por el cliente demuestra que escuchaste y lo mantiene atento. Tu experiencia es una prueba que aparece después."
+     "answer": "a",
+     "explanation": "No controlas cuántas personas te compran, pero sí lo que haces cada semana; las metas de actividad concretas se cumplen más y te permiten ver qué produce resultados."
     },
     {
-     "question": "Tu presentación suena memorizada y rígida. ¿Qué te conviene cambiar en tu preparación?",
+     "question": "Al inicio de la conversación, una persona te pregunta: “¿Cuánto cuesta?”. ¿Qué respondes?",
      "options": [
-      "Memorizar el texto con más precisión.",
-      "Ensayar la estructura y las ideas en voz alta, con tus palabras, y memorizar solo el primer minuto y los datos.",
-      "Dejar de ensayar para sonar espontáneo."
+      "Le pides que espere al final de la conversación, porque primero necesita entender todo el valor antes de escuchar cualquier cifra.",
+      "Le das el precio exacto del paquete más completo y esperas su reacción.",
+      "Le dices que depende y cambias de tema para no asustarla.",
+      "Le das un rango honesto, explicas de qué depende y le preguntas qué busca para recomendarle la opción correcta."
+     ],
+     "answer": "d",
+     "explanation": "Esconder el precio genera desconfianza y darlo sin contexto hace que se decida con información incompleta; un rango honesto con una pregunta mantiene la confianza y la conversación."
+    },
+    {
+     "question": "Una clienta te explica durante varios minutos sus problemas para capacitar a su equipo nuevo. ¿Qué haces antes de proponer?",
+     "options": [
+      "Le presentas de inmediato tu programa, ya que ella explicó lo suficiente.",
+      "Resumes: “Si entiendo bien, lo que más te preocupa es que tu equipo nuevo tarda dos meses en vender solo y quieres reducirlo a la mitad. ¿Es así?”.",
+      "Le cuentas el caso de otro cliente con un problema parecido para mostrar tu experiencia.",
+      "Le preguntas por más datos de su empresa, como número de empleados y sucursales."
      ],
      "answer": "b",
-     "explanation": "Memorizar el texto completo suena rígido; no ensayar suena desordenado. Ensayar la estructura con tus palabras suena natural."
+     "explanation": "El resumen demuestra que escuchaste y te permite corregir antes de proponer; contar tu caso cambia el foco hacia ti y las preguntas de situación en exceso aburren."
+    },
+    {
+     "question": "Uno de tus clientes bajó 15 kilos con tu programa, aunque el resultado típico es de 4 a 6. Quieres usar su testimonio. ¿Cómo lo haces?",
+     "options": [
+      "Con su autorización, aclarando que es un resultado excepcional y cuál es el resultado típico.",
+      "Lo publicas como ejemplo de lo que cualquiera puede lograr con disciplina, porque el resultado es real y está bien documentado.",
+      "Lo publicas sin su nombre, para no tener que pedirle autorización.",
+      "Mejor inventas un testimonio con un resultado intermedio que parezca más creíble."
+     ],
+     "answer": "a",
+     "explanation": "Un testimonio solo es válido si es real, autorizado y representa un resultado típico o se aclara que no lo es; presentar lo excepcional como típico o inventar testimonios es publicidad engañosa."
+    },
+    {
+     "question": "Escribes tu propuesta de valor: “Ayudo a las personas a ser mejores”. ¿Qué prueba no pasa?",
+     "options": [
+      "La de ser verdadera, porque no puedes demostrarla.",
+      "La de ser diferente, porque otros dicen lo mismo, aunque es lo bastante específica.",
+      "La de ser específica: no dice a quién ayudas, con qué problema ni qué resultado concreto ofreces.",
+      "Ninguna: es una buena propuesta porque aplica a cualquier persona."
+     ],
+     "answer": "c",
+     "explanation": "Una propuesta de valor fuerte dice a quién ayudas, con qué problema, qué resultado y cómo; cuanto más concreto el cliente y el resultado, más fuerte, y una frase que aplica a todos no le habla a nadie."
+    },
+    {
+     "question": "Al final de tu propuesta, ¿qué frase tiene respaldo para aumentar la disposición del cliente a aceptar?",
+     "options": [
+      "“Esta oportunidad no se va a repetir en todo el año; tienes que decidir ahora o perderás tu lugar con el descuento.”",
+      "“Tú decides; si no es para ti, no pasa nada. ¿Te reservo el lugar del sábado?”",
+      "“Ya me dijiste que sí te interesa, así que lo lógico es que compres.”",
+      "“Todos los que lo pensaron demasiado se arrepintieron.”"
+     ],
+     "answer": "b",
+     "explanation": "Recordar a la persona que es libre de decidir aumentó en promedio la aceptación y reduce la presión; la urgencia de “ahora o nunca” y usar sus “sí” para acorralarla son versiones tramposas de la influencia."
+    },
+    {
+     "question": "Repasas tu grabación diagnóstica y notas que pasaste los primeros 90 segundos hablando de ti y de tu empresa. ¿Cómo debe empezar tu presentación de venta del reto intermedio?",
+     "options": [
+      "Con tu trayectoria resumida y tus principales logros, porque el cliente necesita confiar en ti antes de escuchar cualquier propuesta de venta.",
+      "Con el precio, para no hacer perder tiempo al cliente.",
+      "Con todas las características de tu producto, para que vea su valor completo.",
+      "Con la situación del cliente: “Me contaste que…”, mostrando que entiendes lo que aprendiste al preguntar."
+     ],
+     "answer": "d",
+     "explanation": "La estructura del reto empieza por la conexión con la situación del cliente y su problema e impacto; las conversaciones exitosas dedican más tiempo a entender al cliente que a describir el producto o a quien vende."
     }
    ],
    "assignment": {
@@ -2681,70 +2400,6 @@
     },
     {
      "kind": "heading",
-     "text": "Comprueba lo aprendido"
-    },
-    {
-     "kind": "paragraph",
-     "text": "Un cliente dice “está caro”. ¿Cuál es el mejor primer paso?"
-    },
-    {
-     "kind": "paragraph",
-     "text": "a) Ofrecer un descuento de inmediato."
-    },
-    {
-     "kind": "paragraph",
-     "text": "b) Reconocer y preguntar con qué lo está comparando o qué le haría sentir que vale la pena."
-    },
-    {
-     "kind": "paragraph",
-     "text": "c) Explicar que es barato comparado con la competencia."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Respuesta: b) “Caro” puede significar muchas cosas. Preguntar te permite responder a la preocupación real, no a la que supones."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Al cerrar, el cliente parece dudar. ¿Qué frase respeta su libertad y mantiene un siguiente paso?"
-    },
-    {
-     "kind": "paragraph",
-     "text": "a) “Si no decides hoy, pierdes el precio.” (cuando no es verdad)"
-    },
-    {
-     "kind": "paragraph",
-     "text": "b) “¿Te reservo el lugar del sábado? Si prefieres pensarlo, te escribo el lunes; tú decides.”"
-    },
-    {
-     "kind": "paragraph",
-     "text": "c) “Entonces, ¿no te interesa?”"
-    },
-    {
-     "kind": "paragraph",
-     "text": "Respuesta: b) Propone un siguiente paso concreto y respeta la decisión. La presión falsa genera resistencia; la pregunta negativa cierra la puerta."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Un cliente dice “lo voy a pensar” y quedan en hablar el lunes. ¿Qué te conviene hacer?"
-    },
-    {
-     "kind": "paragraph",
-     "text": "a) Escribirle todos los días para no perderlo."
-    },
-    {
-     "kind": "paragraph",
-     "text": "b) Escribirle el lunes, como acordaron, con una pregunta concreta, y respetar su respuesta."
-    },
-    {
-     "kind": "paragraph",
-     "text": "c) No volver a escribirle: si quiere, te buscará."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Respuesta: b) El seguimiento acordado es servicio; la insistencia diaria es presión; no dar seguimiento deja perder ventas que el cliente sí quería."
-    },
-    {
-     "kind": "heading",
      "text": "Mi fortaleza de hoy y mi siguiente mejora"
     },
     {
@@ -2840,38 +2495,7 @@
      "text": "**Cómo se revisa:** el Coach Interactivo analiza tu entrega al instante (ritmo, pausas, muletillas, mensaje y estructura). En autodidacta, tu instructor evalúa tu avance en vivo en las clases 1, 6 y 12; en la mentoría en vivo, además revisa cada entrega con la rúbrica del curso y te envía un informe. Entregar la práctica de cada clase es requisito para tu diploma."
     }
    ],
-   "quiz": [
-    {
-     "question": "Un cliente dice “está caro”. ¿Cuál es el mejor primer paso?",
-     "options": [
-      "Ofrecer un descuento de inmediato.",
-      "Reconocer y preguntar con qué lo está comparando o qué le haría sentir que vale la pena.",
-      "Explicar que es barato comparado con la competencia."
-     ],
-     "answer": "b",
-     "explanation": "“Caro” puede significar muchas cosas. Preguntar te permite responder a la preocupación real, no a la que supones."
-    },
-    {
-     "question": "Al cerrar, el cliente parece dudar. ¿Qué frase respeta su libertad y mantiene un siguiente paso?",
-     "options": [
-      "“Si no decides hoy, pierdes el precio.” (cuando no es verdad)",
-      "“¿Te reservo el lugar del sábado? Si prefieres pensarlo, te escribo el lunes; tú decides.”",
-      "“Entonces, ¿no te interesa?”"
-     ],
-     "answer": "b",
-     "explanation": "Propone un siguiente paso concreto y respeta la decisión. La presión falsa genera resistencia; la pregunta negativa cierra la puerta."
-    },
-    {
-     "question": "Un cliente dice “lo voy a pensar” y quedan en hablar el lunes. ¿Qué te conviene hacer?",
-     "options": [
-      "Escribirle todos los días para no perderlo.",
-      "Escribirle el lunes, como acordaron, con una pregunta concreta, y respetar su respuesta.",
-      "No volver a escribirle: si quiere, te buscará."
-     ],
-     "answer": "b",
-     "explanation": "El seguimiento acordado es servicio; la insistencia diaria es presión; no dar seguimiento deja perder ventas que el cliente sí quería."
-    }
-   ],
+   "quiz": [],
    "assignment": {
     "prompt": "El cliente dice “está caro” o “lo voy a pensar”: respóndele con los cuatro pasos y termina con tu cierre con siguiente paso y libertad de decidir.",
     "minSeconds": 70,
@@ -3116,70 +2740,6 @@
     },
     {
      "kind": "heading",
-     "text": "Comprueba lo aprendido"
-    },
-    {
-     "kind": "paragraph",
-     "text": "Tienes 300 seguidores y casi todos son tu cliente ideal. Otro profesional tiene 50,000 de todo tipo. ¿Qué es más probable?"
-    },
-    {
-     "kind": "paragraph",
-     "text": "a) Que el otro venda siempre más."
-    },
-    {
-     "kind": "paragraph",
-     "text": "b) Que tu público, aunque pequeño, convierta mejor porque es el adecuado."
-    },
-    {
-     "kind": "paragraph",
-     "text": "c) Que los seguidores no importen."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Respuesta: b) Una audiencia pequeña y específica suele generar más ventas que una grande y dispersa."
-    },
-    {
-     "kind": "paragraph",
-     "text": "¿Cuál de estos videos tiene más probabilidades de construir confianza con tu cliente ideal?"
-    },
-    {
-     "kind": "paragraph",
-     "text": "a) Una frase motivacional general con música."
-    },
-    {
-     "kind": "paragraph",
-     "text": "b) Un video de 45 segundos que resuelve una duda concreta con un ejemplo y te invita a escribir."
-    },
-    {
-     "kind": "paragraph",
-     "text": "c) Una promoción con descuento cada día."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Respuesta: b) El contenido útil y concreto muestra competencia y calidez. La promoción constante cansa y la frase genérica no te distingue."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Un servicio te ofrece comprar 10,000 seguidores para “dar más credibilidad”. ¿Qué te conviene?"
-    },
-    {
-     "kind": "paragraph",
-     "text": "a) Comprarlos, porque todos lo hacen."
-    },
-    {
-     "kind": "paragraph",
-     "text": "b) No hacerlo: no son clientes, distorsionan tus datos y dañan tu credibilidad si se descubre."
-    },
-    {
-     "kind": "paragraph",
-     "text": "c) Comprar solo 1,000."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Respuesta: b) Los seguidores comprados no compran, no pasan la prueba de la luz y pueden destruir la confianza en tu marca."
-    },
-    {
-     "kind": "heading",
      "text": "Mi fortaleza de hoy y mi siguiente mejora"
     },
     {
@@ -3275,38 +2835,7 @@
      "text": "**Cómo se revisa:** el Coach Interactivo analiza tu entrega al instante (ritmo, pausas, muletillas, mensaje y estructura). En autodidacta, tu instructor evalúa tu avance en vivo en las clases 1, 6 y 12; en la mentoría en vivo, además revisa cada entrega con la rúbrica del curso y te envía un informe. Entregar la práctica de cada clase es requisito para tu diploma."
     }
    ],
-   "quiz": [
-    {
-     "question": "Tienes 300 seguidores y casi todos son tu cliente ideal. Otro profesional tiene 50,000 de todo tipo. ¿Qué es más probable?",
-     "options": [
-      "Que el otro venda siempre más.",
-      "Que tu público, aunque pequeño, convierta mejor porque es el adecuado.",
-      "Que los seguidores no importen."
-     ],
-     "answer": "b",
-     "explanation": "Una audiencia pequeña y específica suele generar más ventas que una grande y dispersa."
-    },
-    {
-     "question": "¿Cuál de estos videos tiene más probabilidades de construir confianza con tu cliente ideal?",
-     "options": [
-      "Una frase motivacional general con música.",
-      "Un video de 45 segundos que resuelve una duda concreta con un ejemplo y te invita a escribir.",
-      "Una promoción con descuento cada día."
-     ],
-     "answer": "b",
-     "explanation": "El contenido útil y concreto muestra competencia y calidez. La promoción constante cansa y la frase genérica no te distingue."
-    },
-    {
-     "question": "Un servicio te ofrece comprar 10,000 seguidores para “dar más credibilidad”. ¿Qué te conviene?",
-     "options": [
-      "Comprarlos, porque todos lo hacen.",
-      "No hacerlo: no son clientes, distorsionan tus datos y dañan tu credibilidad si se descubre.",
-      "Comprar solo 1,000."
-     ],
-     "answer": "b",
-     "explanation": "Los seguidores comprados no compran, no pasan la prueba de la luz y pueden destruir la confianza en tu marca."
-    }
-   ],
+   "quiz": [],
    "assignment": {
     "prompt": "Un video corto que enseñe algo útil a tu cliente ideal: gancho, una sola idea con un ejemplo y una invitación clara.",
     "minSeconds": 40,
@@ -3539,70 +3068,6 @@
     },
     {
      "kind": "heading",
-     "text": "Comprueba lo aprendido"
-    },
-    {
-     "kind": "paragraph",
-     "text": "Se registraron 50 personas a tu evento en línea, pero sueles tener poca asistencia. ¿Qué acción tiene más impacto?"
-    },
-    {
-     "kind": "paragraph",
-     "text": "a) Publicar más anuncios para conseguir 100 registros."
-    },
-    {
-     "kind": "paragraph",
-     "text": "b) Enviar recordatorios en momentos clave y pedir a cada persona que planee desde dónde se conectará."
-    },
-    {
-     "kind": "paragraph",
-     "text": "c) Cambiar el nombre del evento."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Respuesta: b) Entre el registro y el evento se pierde la mayor parte de la asistencia. Los recordatorios y los planes concretos ayudan a convertir la intención en asistencia."
-    },
-    {
-     "kind": "paragraph",
-     "text": "¿Cuál de estas invitaciones tiene más probabilidades de funcionar?"
-    },
-    {
-     "kind": "paragraph",
-     "text": "a) “¡No te lo pierdas! Gran evento este sábado.”"
-    },
-    {
-     "kind": "paragraph",
-     "text": "b) “Hola, Ana: pensé en ti porque me contaste que vas a presentar tu proyecto a inversionistas. El sábado doy un taller de cuatro horas donde sales con tu presentación lista. ¿Te aparto un lugar?”"
-    },
-    {
-     "kind": "paragraph",
-     "text": "c) Un enlace sin texto."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Respuesta: b) La invitación personal con una razón, un beneficio concreto y una pregunta fácil genera más respuesta que un mensaje genérico."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Invitas a conocidos a una presentación de una oportunidad de negocio. ¿Qué es lo correcto?"
-    },
-    {
-     "kind": "paragraph",
-     "text": "a) Decir que es una reunión de amigos para que asistan."
-    },
-    {
-     "kind": "paragraph",
-     "text": "b) Decir desde el inicio que es una presentación de negocio y no prometer ingresos sin mostrar lo que gana una persona típica."
-    },
-    {
-     "kind": "paragraph",
-     "text": "c) Mostrar solo los casos de quienes ganan más."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Respuesta: b) La transparencia sobre lo que es la reunión y sobre los ingresos típicos es lo ético y protege tu reputación."
-    },
-    {
-     "kind": "heading",
      "text": "Mi fortaleza de hoy y mi siguiente mejora"
     },
     {
@@ -3698,38 +3163,7 @@
      "text": "**Cómo se revisa:** el Coach Interactivo analiza tu entrega al instante (ritmo, pausas, muletillas, mensaje y estructura). En autodidacta, tu instructor evalúa tu avance en vivo en las clases 1, 6 y 12; en la mentoría en vivo, además revisa cada entrega con la rúbrica del curso y te envía un informe. Entregar la práctica de cada clase es requisito para tu diploma."
     }
    ],
-   "quiz": [
-    {
-     "question": "Se registraron 50 personas a tu evento en línea, pero sueles tener poca asistencia. ¿Qué acción tiene más impacto?",
-     "options": [
-      "Publicar más anuncios para conseguir 100 registros.",
-      "Enviar recordatorios en momentos clave y pedir a cada persona que planee desde dónde se conectará.",
-      "Cambiar el nombre del evento."
-     ],
-     "answer": "b",
-     "explanation": "Entre el registro y el evento se pierde la mayor parte de la asistencia. Los recordatorios y los planes concretos ayudan a convertir la intención en asistencia."
-    },
-    {
-     "question": "¿Cuál de estas invitaciones tiene más probabilidades de funcionar?",
-     "options": [
-      "“¡No te lo pierdas! Gran evento este sábado.”",
-      "“Hola, Ana: pensé en ti porque me contaste que vas a presentar tu proyecto a inversionistas. El sábado doy un taller de cuatro horas donde sales con tu presentación lista. ¿Te aparto un lugar?”",
-      "Un enlace sin texto."
-     ],
-     "answer": "b",
-     "explanation": "La invitación personal con una razón, un beneficio concreto y una pregunta fácil genera más respuesta que un mensaje genérico."
-    },
-    {
-     "question": "Invitas a conocidos a una presentación de una oportunidad de negocio. ¿Qué es lo correcto?",
-     "options": [
-      "Decir que es una reunión de amigos para que asistan.",
-      "Decir desde el inicio que es una presentación de negocio y no prometer ingresos sin mostrar lo que gana una persona típica.",
-      "Mostrar solo los casos de quienes ganan más."
-     ],
-     "answer": "b",
-     "explanation": "La transparencia sobre lo que es la reunión y sobre los ingresos típicos es lo ético y protege tu reputación."
-    }
-   ],
+   "quiz": [],
    "assignment": {
     "prompt": "La presentación de tu evento en un minuto: para quién es, qué se llevarán, cuándo y cómo inscribirse.",
     "minSeconds": 50,
@@ -3970,70 +3404,6 @@
     },
     {
      "kind": "heading",
-     "text": "Comprueba lo aprendido"
-    },
-    {
-     "kind": "paragraph",
-     "text": "Tu taller tuvo un buen contenido, pero terminó de forma apresurada porque se acabó el tiempo. ¿Qué efecto es probable?"
-    },
-    {
-     "kind": "paragraph",
-     "text": "a) Ninguno: lo importante es el contenido."
-    },
-    {
-     "kind": "paragraph",
-     "text": "b) Que el recuerdo de la experiencia sea peor, porque el final tiene un peso especial en cómo se recuerda."
-    },
-    {
-     "kind": "paragraph",
-     "text": "c) Que las personas recuerden más el contenido."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Respuesta: b) Según la regla del pico y el final, el cierre influye mucho en el recuerdo de toda la experiencia. Protege el tiempo del cierre."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Quieres que tus alumnos recuerden lo que enseñaste dentro de un mes. ¿Qué es más efectivo?"
-    },
-    {
-     "kind": "paragraph",
-     "text": "a) Repetirles la explicación al final."
-    },
-    {
-     "kind": "paragraph",
-     "text": "b) Pedirles que recuerden y apliquen lo aprendido con preguntas y ejercicios, y repetirlo en varias sesiones."
-    },
-    {
-     "kind": "paragraph",
-     "text": "c) Darles las diapositivas para que las relean."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Respuesta: b) Practicar recordando y repartir la práctica fortalecen la memoria más que releer o repetir la explicación."
-    },
-    {
-     "kind": "paragraph",
-     "text": "¿Cuál de estas estructuras favorece más el aprendizaje en un taller de tres horas?"
-    },
-    {
-     "kind": "paragraph",
-     "text": "a) Dos horas y media de exposición y media hora de preguntas."
-    },
-    {
-     "kind": "paragraph",
-     "text": "b) Bloques cortos de idea seguidos de práctica y retroalimentación."
-    },
-    {
-     "kind": "paragraph",
-     "text": "c) Una sola actividad larga sin explicación."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Respuesta: b) El aprendizaje activo, con práctica después de cada idea, produce mejores resultados que la exposición prolongada."
-    },
-    {
-     "kind": "heading",
      "text": "Mi fortaleza de hoy y mi siguiente mejora"
     },
     {
@@ -4129,38 +3499,7 @@
      "text": "**Cómo se revisa:** el Coach Interactivo analiza tu entrega al instante (ritmo, pausas, muletillas, mensaje y estructura). En autodidacta, tu instructor evalúa tu avance en vivo en las clases 1, 6 y 12; en la mentoría en vivo, además revisa cada entrega con la rúbrica del curso y te envía un informe. Entregar la práctica de cada clase es requisito para tu diploma."
     }
    ],
-   "quiz": [
-    {
-     "question": "Tu taller tuvo un buen contenido, pero terminó de forma apresurada porque se acabó el tiempo. ¿Qué efecto es probable?",
-     "options": [
-      "Ninguno: lo importante es el contenido.",
-      "Que el recuerdo de la experiencia sea peor, porque el final tiene un peso especial en cómo se recuerda.",
-      "Que las personas recuerden más el contenido."
-     ],
-     "answer": "b",
-     "explanation": "Según la regla del pico y el final, el cierre influye mucho en el recuerdo de toda la experiencia. Protege el tiempo del cierre."
-    },
-    {
-     "question": "Quieres que tus alumnos recuerden lo que enseñaste dentro de un mes. ¿Qué es más efectivo?",
-     "options": [
-      "Repetirles la explicación al final.",
-      "Pedirles que recuerden y apliquen lo aprendido con preguntas y ejercicios, y repetirlo en varias sesiones.",
-      "Darles las diapositivas para que las relean."
-     ],
-     "answer": "b",
-     "explanation": "Practicar recordando y repartir la práctica fortalecen la memoria más que releer o repetir la explicación."
-    },
-    {
-     "question": "¿Cuál de estas estructuras favorece más el aprendizaje en un taller de tres horas?",
-     "options": [
-      "Dos horas y media de exposición y media hora de preguntas.",
-      "Bloques cortos de idea seguidos de práctica y retroalimentación.",
-      "Una sola actividad larga sin explicación."
-     ],
-     "answer": "b",
-     "explanation": "El aprendizaje activo, con práctica después de cada idea, produce mejores resultados que la exposición prolongada."
-    }
-   ],
+   "quiz": [],
    "assignment": {
     "prompt": "La apertura de tu taller o evento: conecta con el problema de tu audiencia y di con claridad lo que se llevarán.",
     "minSeconds": 70,
@@ -4425,70 +3764,6 @@
     },
     {
      "kind": "heading",
-     "text": "Comprueba lo aprendido"
-    },
-    {
-     "kind": "paragraph",
-     "text": "En tu conferencia de una hora, ¿cuánto tiempo conviene dedicar a enseñar contenido útil?"
-    },
-    {
-     "kind": "paragraph",
-     "text": "a) Lo mínimo, para que la gente compre el programa."
-    },
-    {
-     "kind": "paragraph",
-     "text": "b) La mayor parte, con contenido que puedan aplicar aunque no compren."
-    },
-    {
-     "kind": "paragraph",
-     "text": "c) Nada: la conferencia es solo para vender."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Respuesta: b) Enseñar de verdad demuestra tu valor y aplica la reciprocidad de forma honesta. Guardar todo para quien paga genera desconfianza."
-    },
-    {
-     "kind": "paragraph",
-     "text": "¿Cuál de estas ofertas es transparente?"
-    },
-    {
-     "kind": "paragraph",
-     "text": "a) “Valor real: $15,000. Hoy solo $1,500, únicamente los próximos 10 minutos.” (el precio de $15,000 nunca se cobró)"
-    },
-    {
-     "kind": "paragraph",
-     "text": "b) “El programa cuesta $4,500; si te inscribes antes del viernes, $3,900, como en cada edición. Si después de la primera semana no es para ti, te devolvemos tu dinero.”"
-    },
-    {
-     "kind": "paragraph",
-     "text": "c) “El precio te lo digo en privado.”"
-    },
-    {
-     "kind": "paragraph",
-     "text": "Respuesta: b) Precio real, fecha real y condiciones claras. La primera usa un precio de referencia falso y presión de tiempo."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Desde el escenario dices: “Este programa no es para ti si buscas resultados en una semana”. ¿Qué efecto tiene?"
-    },
-    {
-     "kind": "paragraph",
-     "text": "a) Pierdes ventas sin razón."
-    },
-    {
-     "kind": "paragraph",
-     "text": "b) Filtras a las personas correctas y aumentas la confianza de quienes sí son tu cliente."
-    },
-    {
-     "kind": "paragraph",
-     "text": "c) Ninguno."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Respuesta: b) Decir para quién no es tu oferta muestra honestidad, reduce devoluciones y atrae a quien realmente se beneficiará."
-    },
-    {
-     "kind": "heading",
      "text": "Mi fortaleza de hoy y mi siguiente mejora"
     },
     {
@@ -4584,38 +3859,7 @@
      "text": "**Cómo se revisa:** el Coach Interactivo analiza tu entrega al instante (ritmo, pausas, muletillas, mensaje y estructura). En autodidacta, tu instructor evalúa tu avance en vivo en las clases 1, 6 y 12; en la mentoría en vivo, además revisa cada entrega con la rúbrica del curso y te envía un informe. Entregar la práctica de cada clase es requisito para tu diploma."
     }
    ],
-   "quiz": [
-    {
-     "question": "En tu conferencia de una hora, ¿cuánto tiempo conviene dedicar a enseñar contenido útil?",
-     "options": [
-      "Lo mínimo, para que la gente compre el programa.",
-      "La mayor parte, con contenido que puedan aplicar aunque no compren.",
-      "Nada: la conferencia es solo para vender."
-     ],
-     "answer": "b",
-     "explanation": "Enseñar de verdad demuestra tu valor y aplica la reciprocidad de forma honesta. Guardar todo para quien paga genera desconfianza."
-    },
-    {
-     "question": "¿Cuál de estas ofertas es transparente?",
-     "options": [
-      "“Valor real: $15,000. Hoy solo $1,500, únicamente los próximos 10 minutos.” (el precio de $15,000 nunca se cobró)",
-      "“El programa cuesta $4,500; si te inscribes antes del viernes, $3,900, como en cada edición. Si después de la primera semana no es para ti, te devolvemos tu dinero.”",
-      "“El precio te lo digo en privado.”"
-     ],
-     "answer": "b",
-     "explanation": "Precio real, fecha real y condiciones claras. La primera usa un precio de referencia falso y presión de tiempo."
-    },
-    {
-     "question": "Desde el escenario dices: “Este programa no es para ti si buscas resultados en una semana”. ¿Qué efecto tiene?",
-     "options": [
-      "Pierdes ventas sin razón.",
-      "Filtras a las personas correctas y aumentas la confianza de quienes sí son tu cliente.",
-      "Ninguno."
-     ],
-     "answer": "b",
-     "explanation": "Decir para quién no es tu oferta muestra honestidad, reduce devoluciones y atrae a quien realmente se beneficiará."
-    }
-   ],
+   "quiz": [],
    "assignment": {
     "prompt": "Tu oferta desde el escenario o en línea, en tres minutos: transición desde el contenido, qué es, qué incluye, para quién es y para quién no, precio y condiciones, y cómo inscribirse.",
     "minSeconds": 150,
@@ -4908,67 +4152,155 @@
     },
     {
      "kind": "heading",
-     "text": "Comprueba lo aprendido"
+     "text": "Evaluación final"
     },
     {
      "kind": "paragraph",
-     "text": "Al comparar tu proyecto final con tu diagnóstico, ¿qué conclusión es más útil?"
+     "text": "Esta evaluación integra todo el curso, con énfasis en las clases 7 a 12: objeciones y cierre, marca personal, eventos, experiencias memorables, venta desde el escenario y tu plan comercial. Cada pregunta es un caso: decide como lo haría alguien que ya domina el método."
     },
     {
      "kind": "paragraph",
-     "text": "a) “Ahora vendo mucho mejor.”"
+     "text": "Terminas tu propuesta y el cliente dice: “Lo voy a pensar”. ¿Qué haces?"
     },
     {
      "kind": "paragraph",
-     "text": "b) “En el diagnóstico hablé de mí 90 segundos y no hice ninguna petición; hoy empecé por la situación del cliente y cerré con un siguiente paso concreto.”"
+     "text": "a) “Claro. Para ayudarte a pensarlo, ¿qué es lo que más te hace dudar?”, y si prefiere pensarlo, acuerdan una fecha de seguimiento."
     },
     {
      "kind": "paragraph",
-     "text": "c) “Me sentí más cómodo.”"
+     "text": "b) Insistes en que decida ahora, porque “lo voy a pensar” casi siempre es un no."
     },
     {
      "kind": "paragraph",
-     "text": "Respuesta: b) Un avance con evidencia concreta te permite saber qué funcionó y qué seguir practicando."
+     "text": "c) Le ofreces un descuento para que decida en ese momento."
     },
     {
      "kind": "paragraph",
-     "text": "¿Cuál de estas metas es más útil para tu plan de 90 días?"
+     "text": "d) Le agradeces y no vuelves a contactarlo para no parecer insistente."
     },
     {
      "kind": "paragraph",
-     "text": "a) “Vender mucho más.”"
+     "text": "Respuesta: a) “Lo voy a pensar” puede ser una duda real o un no amable; preguntar con naturalidad descubre la duda, y un seguimiento respetuoso en la fecha acordada recupera muchas ventas que la presión perdería."
     },
     {
      "kind": "paragraph",
-     "text": "b) “Si es lunes a las 9:00, entonces escribo a cinco posibles clientes; si es domingo a las 18:00, reviso mi bitácora y ajusto.”"
+     "text": "Una dueña de negocio te dice: “Me gusta, pero lo tengo que consultar con mi socio”. ¿Cuál es la mejor respuesta?"
     },
     {
      "kind": "paragraph",
-     "text": "c) “Publicar cuando tenga inspiración.”"
+     "text": "a) “¿No puedes decidir tú sola? La propuesta es muy clara.”"
     },
     {
      "kind": "paragraph",
-     "text": "Respuesta: b) Las intenciones de implementación con situación y acción concretas se cumplen con más frecuencia que las metas generales."
+     "text": "b) “Si decides hoy sin consultarlo, te respeto el precio especial.”"
     },
     {
      "kind": "paragraph",
-     "text": "En tu proyecto final, un cliente te pregunta si puedes garantizarle un resultado que no depende solo de ti. ¿Qué respondes?"
+     "text": "c) “Claro, es lógico. ¿Qué preguntas crees que tendrá tu socio? Te envío la información o platico con ambos.”"
     },
     {
      "kind": "paragraph",
-     "text": "a) “Sí, garantizado.”"
+     "text": "d) “Perfecto, cuando lo consulten me avisan; no quiero presionarte, así que espero a que tú me escribas cuando tengan una respuesta.”"
     },
     {
      "kind": "paragraph",
-     "text": "b) Explicas qué resultados suelen obtener tus clientes, de qué depende y qué parte depende de ti, y qué garantía real ofreces."
+     "text": "Respuesta: c) “Lo tengo que consultar” es una objeción legítima; anticipar las dudas de quien decide y ofrecer información o una conversación con esa persona ayuda a decidir sin presionar."
     },
     {
      "kind": "paragraph",
-     "text": "c) Cambias de tema."
+     "text": "Planeas un mes de contenido para atraer clientes a tus asesorías financieras. ¿Qué mezcla es la más adecuada?"
     },
     {
      "kind": "paragraph",
-     "text": "Respuesta: b) La honestidad sobre lo que controlas protege tu reputación y genera la confianza que trae clientes de regreso."
+     "text": "a) La mayoría invitaciones a contratar, porque el objetivo final es vender."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) Sobre todo contenido que enseña, responde dudas y muestra cómo trabajas, con invitaciones claras pero menos frecuentes."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) Frases motivacionales generales sobre el dinero, que suelen tener más alcance."
+    },
+    {
+     "kind": "paragraph",
+     "text": "d) Diez publicaciones la primera semana para ganar impulso y visibilidad con el algoritmo, y después pausar unas semanas para preparar más contenido."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: b) El contenido útil antes que el promocional construye confianza: enseña, responde, muestra e invita, en ese orden de frecuencia; la constancia sostenible vale más que una ráfaga, y lo concreto se recuerda más que lo genérico."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Tienes un negocio de venta directa e invitas a una amiga a una presentación. ¿Cuál es la invitación correcta?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) “Ven a una reunión social en mi casa, va a estar muy divertida.”"
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) “Ven a conocer cómo ganar 50,000 pesos al mes trabajando desde casa, como lo están logrando muchas personas de nuestro equipo en todo el país.”"
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) “Te invito a escuchar algo que te va a cambiar la vida; no te puedo decir más.”"
+    },
+    {
+     "kind": "paragraph",
+     "text": "d) “Es la presentación de una oportunidad de negocio; si se habla de ganancias, te mostraré lo que gana una persona típica.”"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: d) Al invitar a una presentación de negocio se dice desde el inicio qué es, sin disfrazarla de reunión social ni prometer ingresos; las autoridades de protección al consumidor exigen que las cifras representen a los participantes típicos."
+    },
+    {
+     "kind": "paragraph",
+     "text": "En tu transmisión en vivo vas a presentar tu programa. Un colega te sugiere mostrar un “precio normal” de 20,000 pesos tachado junto al precio real de 8,000, aunque nunca lo has cobrado a 20,000. ¿Qué haces?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) Presentas una oferta transparente: qué incluye, para quién es y para quién no, precio real, condiciones y garantía."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) Usas el precio tachado, porque hace que la oferta parezca más atractiva y la diferencia de precio motiva a decidir durante la transmisión."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) Usas el precio tachado solo durante la transmisión en vivo y lo quitas en la grabación."
+    },
+    {
+     "kind": "paragraph",
+     "text": "d) Dices que el precio sube a 20,000 mañana, para crear urgencia."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: a) Un precio “de referencia” que nunca se cobró es una señal de alerta de venta engañosa; la oferta transparente, que dice incluso para quién no es, filtra a las personas correctas y genera confianza."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Diseñas tu plan comercial de 90 días. ¿Cuál tiene más respaldo según lo que aprendiste?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) “Voy a vender el triple que el trimestre pasado”, como única meta para motivarte."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) Esperar a sentirte con más confianza antes de empezar a contactar clientes."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) Metas de actividad semanales escritas como “si es martes a las 9, entonces hago tres seguimientos”, un evento al mes, una revisión semanal en tu bitácora y una meta de resultado basada en tus números reales."
+    },
+    {
+     "kind": "paragraph",
+     "text": "d) Concentrar todo tu esfuerzo comercial en una sola semana intensa al final del trimestre."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: c) Las intenciones de implementación “si X, entonces Y” aumentan el cumplimiento, las metas de actividad dependen de ti y la revisión constante permite ajustar; la confianza se construye con logros pequeños, no esperando a sentirla."
     },
     {
      "kind": "heading",
@@ -5069,34 +4401,70 @@
    ],
    "quiz": [
     {
-     "question": "Al comparar tu proyecto final con tu diagnóstico, ¿qué conclusión es más útil?",
+     "question": "Terminas tu propuesta y el cliente dice: “Lo voy a pensar”. ¿Qué haces?",
      "options": [
-      "“Ahora vendo mucho mejor.”",
-      "“En el diagnóstico hablé de mí 90 segundos y no hice ninguna petición; hoy empecé por la situación del cliente y cerré con un siguiente paso concreto.”",
-      "“Me sentí más cómodo.”"
+      "“Claro. Para ayudarte a pensarlo, ¿qué es lo que más te hace dudar?”, y si prefiere pensarlo, acuerdan una fecha de seguimiento.",
+      "Insistes en que decida ahora, porque “lo voy a pensar” casi siempre es un no.",
+      "Le ofreces un descuento para que decida en ese momento.",
+      "Le agradeces y no vuelves a contactarlo para no parecer insistente."
      ],
-     "answer": "b",
-     "explanation": "Un avance con evidencia concreta te permite saber qué funcionó y qué seguir practicando."
+     "answer": "a",
+     "explanation": "“Lo voy a pensar” puede ser una duda real o un no amable; preguntar con naturalidad descubre la duda, y un seguimiento respetuoso en la fecha acordada recupera muchas ventas que la presión perdería."
     },
     {
-     "question": "¿Cuál de estas metas es más útil para tu plan de 90 días?",
+     "question": "Una dueña de negocio te dice: “Me gusta, pero lo tengo que consultar con mi socio”. ¿Cuál es la mejor respuesta?",
      "options": [
-      "“Vender mucho más.”",
-      "“Si es lunes a las 9:00, entonces escribo a cinco posibles clientes; si es domingo a las 18:00, reviso mi bitácora y ajusto.”",
-      "“Publicar cuando tenga inspiración.”"
+      "“¿No puedes decidir tú sola? La propuesta es muy clara.”",
+      "“Si decides hoy sin consultarlo, te respeto el precio especial.”",
+      "“Claro, es lógico. ¿Qué preguntas crees que tendrá tu socio? Te envío la información o platico con ambos.”",
+      "“Perfecto, cuando lo consulten me avisan; no quiero presionarte, así que espero a que tú me escribas cuando tengan una respuesta.”"
      ],
-     "answer": "b",
-     "explanation": "Las intenciones de implementación con situación y acción concretas se cumplen con más frecuencia que las metas generales."
+     "answer": "c",
+     "explanation": "“Lo tengo que consultar” es una objeción legítima; anticipar las dudas de quien decide y ofrecer información o una conversación con esa persona ayuda a decidir sin presionar."
     },
     {
-     "question": "En tu proyecto final, un cliente te pregunta si puedes garantizarle un resultado que no depende solo de ti. ¿Qué respondes?",
+     "question": "Planeas un mes de contenido para atraer clientes a tus asesorías financieras. ¿Qué mezcla es la más adecuada?",
      "options": [
-      "“Sí, garantizado.”",
-      "Explicas qué resultados suelen obtener tus clientes, de qué depende y qué parte depende de ti, y qué garantía real ofreces.",
-      "Cambias de tema."
+      "La mayoría invitaciones a contratar, porque el objetivo final es vender.",
+      "Sobre todo contenido que enseña, responde dudas y muestra cómo trabajas, con invitaciones claras pero menos frecuentes.",
+      "Frases motivacionales generales sobre el dinero, que suelen tener más alcance.",
+      "Diez publicaciones la primera semana para ganar impulso y visibilidad con el algoritmo, y después pausar unas semanas para preparar más contenido."
      ],
      "answer": "b",
-     "explanation": "La honestidad sobre lo que controlas protege tu reputación y genera la confianza que trae clientes de regreso."
+     "explanation": "El contenido útil antes que el promocional construye confianza: enseña, responde, muestra e invita, en ese orden de frecuencia; la constancia sostenible vale más que una ráfaga, y lo concreto se recuerda más que lo genérico."
+    },
+    {
+     "question": "Tienes un negocio de venta directa e invitas a una amiga a una presentación. ¿Cuál es la invitación correcta?",
+     "options": [
+      "“Ven a una reunión social en mi casa, va a estar muy divertida.”",
+      "“Ven a conocer cómo ganar 50,000 pesos al mes trabajando desde casa, como lo están logrando muchas personas de nuestro equipo en todo el país.”",
+      "“Te invito a escuchar algo que te va a cambiar la vida; no te puedo decir más.”",
+      "“Es la presentación de una oportunidad de negocio; si se habla de ganancias, te mostraré lo que gana una persona típica.”"
+     ],
+     "answer": "d",
+     "explanation": "Al invitar a una presentación de negocio se dice desde el inicio qué es, sin disfrazarla de reunión social ni prometer ingresos; las autoridades de protección al consumidor exigen que las cifras representen a los participantes típicos."
+    },
+    {
+     "question": "En tu transmisión en vivo vas a presentar tu programa. Un colega te sugiere mostrar un “precio normal” de 20,000 pesos tachado junto al precio real de 8,000, aunque nunca lo has cobrado a 20,000. ¿Qué haces?",
+     "options": [
+      "Presentas una oferta transparente: qué incluye, para quién es y para quién no, precio real, condiciones y garantía.",
+      "Usas el precio tachado, porque hace que la oferta parezca más atractiva y la diferencia de precio motiva a decidir durante la transmisión.",
+      "Usas el precio tachado solo durante la transmisión en vivo y lo quitas en la grabación.",
+      "Dices que el precio sube a 20,000 mañana, para crear urgencia."
+     ],
+     "answer": "a",
+     "explanation": "Un precio “de referencia” que nunca se cobró es una señal de alerta de venta engañosa; la oferta transparente, que dice incluso para quién no es, filtra a las personas correctas y genera confianza."
+    },
+    {
+     "question": "Diseñas tu plan comercial de 90 días. ¿Cuál tiene más respaldo según lo que aprendiste?",
+     "options": [
+      "“Voy a vender el triple que el trimestre pasado”, como única meta para motivarte.",
+      "Esperar a sentirte con más confianza antes de empezar a contactar clientes.",
+      "Metas de actividad semanales escritas como “si es martes a las 9, entonces hago tres seguimientos”, un evento al mes, una revisión semanal en tu bitácora y una meta de resultado basada en tus números reales.",
+      "Concentrar todo tu esfuerzo comercial en una sola semana intensa al final del trimestre."
+     ],
+     "answer": "c",
+     "explanation": "Las intenciones de implementación “si X, entonces Y” aumentan el cumplimiento, las metas de actividad dependen de ti y la revisión constante permite ajustar; la confianza se construye con logros pequeños, no esperando a sentirla."
     }
    ],
    "assignment": {
@@ -5733,6 +5101,373 @@
     {
      "kind": "prompt",
      "text": "¿Qué requisito del diploma te va a costar más trabajo y cómo te vas a organizar para cumplirlo?"
+    }
+   ]
+  },
+  {
+   "id": "intro-9",
+   "kind": "introduction",
+   "title": "Evaluación diagnóstica",
+   "blocks": [
+    {
+     "kind": "heading",
+     "text": "Evaluación diagnóstica"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Este es tu punto de partida: no cuenta para tu calificación, así que responde sin consultar nada y con lo que hoy harías de verdad al vender. Al final del curso volverás a estas mismas preguntas para ver cuánto avanzaste."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Llevas una semana ofreciendo tu taller y tres personas te dijeron “no por ahora”. ¿Cuál es la interpretación más útil?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) Que tu taller no es bueno y conviene cambiarlo por completo, con otro nombre y otro precio, antes de seguir ofreciéndolo a más personas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) Que probablemente es un “no” temporal y sobre la situación, y que vale la pena revisar qué puedes aprender de cada conversación."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) Que no tienes talento para vender y es mejor que otra persona lo ofrezca por ti."
+    },
+    {
+     "kind": "paragraph",
+     "text": "d) Que esas personas no valoran tu trabajo y no vale la pena volver a contactarlas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: b) Interpretar el rechazo como temporal y específico se asoció con más ventas y menos abandono; “no por ahora” no es “nunca”, y casi siempre tiene que ver con el momento, el presupuesto o la necesidad del cliente."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Una posible clienta te escribe interesada en tu servicio de consultoría. ¿Cómo empiezas la conversación?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) Le envías tu catálogo completo de servicios para que vea todo lo que ofreces."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) Le explicas tu trayectoria, tus certificaciones y los clientes con los que has trabajado, para que confíe en ti desde el primer mensaje."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) Le ofreces un descuento de entrada para cerrar antes de que compare con otros."
+    },
+    {
+     "kind": "paragraph",
+     "text": "d) Le preguntas cómo resuelve hoy lo que necesita, qué le cuesta más, qué impacto tiene y qué le gustaría lograr."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: d) Las conversaciones de venta exitosas incluyen más preguntas sobre problemas e implicaciones y menos descripción temprana del producto; cuando la clienta describe el impacto con sus palabras, ya no tienes que convencerla de que tiene un problema."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Vendes un taller de presentaciones de ocho horas con manual incluido. ¿Qué frase conecta mejor con tu cliente?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) “Deja de sentir pánico antes de presentar ante tu jefe y logra que tus ideas se aprueben.”"
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) “Es un taller de ocho horas con manual impreso y certificado de participación.”"
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) “Es el taller más completo del mercado, con la mejor metodología.”"
+    },
+    {
+     "kind": "paragraph",
+     "text": "d) “Incluye doce módulos, cuarenta ejercicios prácticos, acceso a una plataforma digital y asesoría por correo durante un mes.”"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: a) Las personas no compran características: contratan productos para avanzar en algo que les importa; hablar del trabajo por resolver hace que el cliente se reconozca, mientras que la lista de características le deja la traducción a él."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Tu página de venta tiene una cuenta regresiva de “oferta termina en 24 horas” que se reinicia cada día. ¿Qué te recomienda el curso?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) Mantenerla, porque la escasez es un principio de influencia comprobado por décadas de investigación y aumenta las ventas en línea."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) Cambiarla por “últimos lugares”, que suena menos agresivo."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) Quitarla y comunicar solo límites reales: el cupo real del taller o la fecha real de cierre de inscripciones."
+    },
+    {
+     "kind": "paragraph",
+     "text": "d) Mantenerla solo para clientes nuevos, que no notarán que se reinicia."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: c) La escasez real funciona aunque el cliente la conozca; la falsa solo funciona si no lo sabe, no pasa la prueba de la luz y, cuando se detecta, empeora la evaluación del mensaje y de quien vende."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Sabes que casi todos tus clientes dudan del precio de tu programa. En tu presentación, ¿qué haces con esa objeción?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) Evitas mencionar el precio hasta el final, para que primero vean todo el valor."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) La nombras tú (“seguramente te preguntas si vale lo que cuesta”) y la respondes con honestidad."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) La mencionas de pasada, sin responderla, para mostrar que no tienes nada que esconder y que confías en el valor de tu programa."
+    },
+    {
+     "kind": "paragraph",
+     "text": "d) Ofreces un descuento antes de que el cliente lo pida, para quitar la objeción del camino."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: b) Los mensajes que mencionan el argumento contrario y lo refutan son más persuasivos; mencionarlo sin refutarlo es lo menos eficaz, y bajar el precio sin razón enseña que tu precio no era real."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Un cliente te dice: “Está caro”. ¿Cuál es tu mejor primera respuesta?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) “Entiendo, es una inversión importante. ¿Con qué lo estás comparando?”"
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) “Si te decides hoy, te hago 20 % de descuento.”"
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) “Es que la calidad cuesta; los otros son más baratos porque usan materiales y procesos de menor calidad.”"
+    },
+    {
+     "kind": "paragraph",
+     "text": "d) “Es el precio justo; muchos clientes ya lo pagaron sin problema.”"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: a) “Está caro” puede significar que no ve el valor, que no tiene presupuesto ahora, que compara con otra opción o que debe justificarlo; antes de responder, averigua cuál es la preocupación real."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Quieres construir tu marca personal como nutrióloga para atraer pacientes. ¿Qué estrategia es más eficaz?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) Comprar seguidores para que tu perfil se vea con autoridad desde el inicio."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) Publicar sobre todo promociones y descuentos, para que te contacten pronto."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) Buscar un video viral, aunque el tema no tenga relación con tu especialidad."
+    },
+    {
+     "kind": "paragraph",
+     "text": "d) Publicar con constancia contenido útil para tu paciente ideal: consejos, respuestas a dudas frecuentes y tu forma de trabajar."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: d) Mil seguidores que son tu cliente ideal valen más que cien mil que no lo son; la constancia con contenido útil construye confianza, la viralidad atrae a personas que no son tu cliente y comprar seguidores daña tu integridad."
+    },
+    {
+     "kind": "paragraph",
+     "text": "A tu taller en línea se registraron 80 personas, pero sueles tener poca asistencia. ¿Qué haces entre el registro y el evento?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) Nada: si se registraron, ya tienen la intención de llegar."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) Una publicación general en redes el día del evento recordando que existe."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) Una confirmación con los datos y botón de calendario, un recordatorio días antes, otro el mismo día y pedir que planeen desde dónde se conectarán."
+    },
+    {
+     "kind": "paragraph",
+     "text": "d) Un correo diario hasta el evento con todos los detalles del programa."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: c) El registro es una intención, no una asistencia; los recordatorios en momentos clave aumentan la asistencia y pedir un plan concreto convierte la intención en acción."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Darás una conferencia de una hora y al final presentarás tu programa de mentoría. ¿Cómo distribuyes el tiempo?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) La mayor parte enseñando contenido útil que la audiencia pueda aplicar aunque no te compre, y después una oferta transparente."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) Poco contenido y mucho tiempo para la oferta, porque lo realmente valioso debe quedar reservado para quienes paguen el programa de mentoría."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) Solo contenido, sin oferta, para que nadie se sienta presionado."
+    },
+    {
+     "kind": "paragraph",
+     "text": "d) Una oferta con precio especial “solo para los que decidan en los próximos 10 minutos”."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: a) Enseñar de verdad es la aplicación honesta de la reciprocidad y demuestra que vale la pena trabajar contigo; el “ahora o nunca” provoca reactancia, y no ofrecer nada priva de la opción a quien sí lo necesita."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Diseñas un taller presencial de tres horas. ¿Qué te ayuda más a que la gente aprenda y lo recomiende?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) Una exposición muy completa de tres horas, para cubrir todo el contenido."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) Bloques cortos de idea seguidos de práctica, un momento cumbre con un ejercicio integrador y un cierre memorable con un compromiso."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) Terminar con una sesión de preguntas abierta hasta que se acabe el tiempo."
+    },
+    {
+     "kind": "paragraph",
+     "text": "d) Entregar al inicio un manual extenso para que lo relean en casa."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: b) Recordamos sobre todo el momento más intenso y el final, y aprender haciendo y practicar recordando fijan más que escuchar o releer; una gran exposición sin práctica se olvida en pocos días."
+    }
+   ],
+   "quiz": [
+    {
+     "question": "Llevas una semana ofreciendo tu taller y tres personas te dijeron “no por ahora”. ¿Cuál es la interpretación más útil?",
+     "options": [
+      "Que tu taller no es bueno y conviene cambiarlo por completo, con otro nombre y otro precio, antes de seguir ofreciéndolo a más personas.",
+      "Que probablemente es un “no” temporal y sobre la situación, y que vale la pena revisar qué puedes aprender de cada conversación.",
+      "Que no tienes talento para vender y es mejor que otra persona lo ofrezca por ti.",
+      "Que esas personas no valoran tu trabajo y no vale la pena volver a contactarlas."
+     ],
+     "answer": "b",
+     "explanation": "Interpretar el rechazo como temporal y específico se asoció con más ventas y menos abandono; “no por ahora” no es “nunca”, y casi siempre tiene que ver con el momento, el presupuesto o la necesidad del cliente."
+    },
+    {
+     "question": "Una posible clienta te escribe interesada en tu servicio de consultoría. ¿Cómo empiezas la conversación?",
+     "options": [
+      "Le envías tu catálogo completo de servicios para que vea todo lo que ofreces.",
+      "Le explicas tu trayectoria, tus certificaciones y los clientes con los que has trabajado, para que confíe en ti desde el primer mensaje.",
+      "Le ofreces un descuento de entrada para cerrar antes de que compare con otros.",
+      "Le preguntas cómo resuelve hoy lo que necesita, qué le cuesta más, qué impacto tiene y qué le gustaría lograr."
+     ],
+     "answer": "d",
+     "explanation": "Las conversaciones de venta exitosas incluyen más preguntas sobre problemas e implicaciones y menos descripción temprana del producto; cuando la clienta describe el impacto con sus palabras, ya no tienes que convencerla de que tiene un problema."
+    },
+    {
+     "question": "Vendes un taller de presentaciones de ocho horas con manual incluido. ¿Qué frase conecta mejor con tu cliente?",
+     "options": [
+      "“Deja de sentir pánico antes de presentar ante tu jefe y logra que tus ideas se aprueben.”",
+      "“Es un taller de ocho horas con manual impreso y certificado de participación.”",
+      "“Es el taller más completo del mercado, con la mejor metodología.”",
+      "“Incluye doce módulos, cuarenta ejercicios prácticos, acceso a una plataforma digital y asesoría por correo durante un mes.”"
+     ],
+     "answer": "a",
+     "explanation": "Las personas no compran características: contratan productos para avanzar en algo que les importa; hablar del trabajo por resolver hace que el cliente se reconozca, mientras que la lista de características le deja la traducción a él."
+    },
+    {
+     "question": "Tu página de venta tiene una cuenta regresiva de “oferta termina en 24 horas” que se reinicia cada día. ¿Qué te recomienda el curso?",
+     "options": [
+      "Mantenerla, porque la escasez es un principio de influencia comprobado por décadas de investigación y aumenta las ventas en línea.",
+      "Cambiarla por “últimos lugares”, que suena menos agresivo.",
+      "Quitarla y comunicar solo límites reales: el cupo real del taller o la fecha real de cierre de inscripciones.",
+      "Mantenerla solo para clientes nuevos, que no notarán que se reinicia."
+     ],
+     "answer": "c",
+     "explanation": "La escasez real funciona aunque el cliente la conozca; la falsa solo funciona si no lo sabe, no pasa la prueba de la luz y, cuando se detecta, empeora la evaluación del mensaje y de quien vende."
+    },
+    {
+     "question": "Sabes que casi todos tus clientes dudan del precio de tu programa. En tu presentación, ¿qué haces con esa objeción?",
+     "options": [
+      "Evitas mencionar el precio hasta el final, para que primero vean todo el valor.",
+      "La nombras tú (“seguramente te preguntas si vale lo que cuesta”) y la respondes con honestidad.",
+      "La mencionas de pasada, sin responderla, para mostrar que no tienes nada que esconder y que confías en el valor de tu programa.",
+      "Ofreces un descuento antes de que el cliente lo pida, para quitar la objeción del camino."
+     ],
+     "answer": "b",
+     "explanation": "Los mensajes que mencionan el argumento contrario y lo refutan son más persuasivos; mencionarlo sin refutarlo es lo menos eficaz, y bajar el precio sin razón enseña que tu precio no era real."
+    },
+    {
+     "question": "Un cliente te dice: “Está caro”. ¿Cuál es tu mejor primera respuesta?",
+     "options": [
+      "“Entiendo, es una inversión importante. ¿Con qué lo estás comparando?”",
+      "“Si te decides hoy, te hago 20 % de descuento.”",
+      "“Es que la calidad cuesta; los otros son más baratos porque usan materiales y procesos de menor calidad.”",
+      "“Es el precio justo; muchos clientes ya lo pagaron sin problema.”"
+     ],
+     "answer": "a",
+     "explanation": "“Está caro” puede significar que no ve el valor, que no tiene presupuesto ahora, que compara con otra opción o que debe justificarlo; antes de responder, averigua cuál es la preocupación real."
+    },
+    {
+     "question": "Quieres construir tu marca personal como nutrióloga para atraer pacientes. ¿Qué estrategia es más eficaz?",
+     "options": [
+      "Comprar seguidores para que tu perfil se vea con autoridad desde el inicio.",
+      "Publicar sobre todo promociones y descuentos, para que te contacten pronto.",
+      "Buscar un video viral, aunque el tema no tenga relación con tu especialidad.",
+      "Publicar con constancia contenido útil para tu paciente ideal: consejos, respuestas a dudas frecuentes y tu forma de trabajar."
+     ],
+     "answer": "d",
+     "explanation": "Mil seguidores que son tu cliente ideal valen más que cien mil que no lo son; la constancia con contenido útil construye confianza, la viralidad atrae a personas que no son tu cliente y comprar seguidores daña tu integridad."
+    },
+    {
+     "question": "A tu taller en línea se registraron 80 personas, pero sueles tener poca asistencia. ¿Qué haces entre el registro y el evento?",
+     "options": [
+      "Nada: si se registraron, ya tienen la intención de llegar.",
+      "Una publicación general en redes el día del evento recordando que existe.",
+      "Una confirmación con los datos y botón de calendario, un recordatorio días antes, otro el mismo día y pedir que planeen desde dónde se conectarán.",
+      "Un correo diario hasta el evento con todos los detalles del programa."
+     ],
+     "answer": "c",
+     "explanation": "El registro es una intención, no una asistencia; los recordatorios en momentos clave aumentan la asistencia y pedir un plan concreto convierte la intención en acción."
+    },
+    {
+     "question": "Darás una conferencia de una hora y al final presentarás tu programa de mentoría. ¿Cómo distribuyes el tiempo?",
+     "options": [
+      "La mayor parte enseñando contenido útil que la audiencia pueda aplicar aunque no te compre, y después una oferta transparente.",
+      "Poco contenido y mucho tiempo para la oferta, porque lo realmente valioso debe quedar reservado para quienes paguen el programa de mentoría.",
+      "Solo contenido, sin oferta, para que nadie se sienta presionado.",
+      "Una oferta con precio especial “solo para los que decidan en los próximos 10 minutos”."
+     ],
+     "answer": "a",
+     "explanation": "Enseñar de verdad es la aplicación honesta de la reciprocidad y demuestra que vale la pena trabajar contigo; el “ahora o nunca” provoca reactancia, y no ofrecer nada priva de la opción a quien sí lo necesita."
+    },
+    {
+     "question": "Diseñas un taller presencial de tres horas. ¿Qué te ayuda más a que la gente aprenda y lo recomiende?",
+     "options": [
+      "Una exposición muy completa de tres horas, para cubrir todo el contenido.",
+      "Bloques cortos de idea seguidos de práctica, un momento cumbre con un ejercicio integrador y un cierre memorable con un compromiso.",
+      "Terminar con una sesión de preguntas abierta hasta que se acabe el tiempo.",
+      "Entregar al inicio un manual extenso para que lo relean en casa."
+     ],
+     "answer": "b",
+     "explanation": "Recordamos sobre todo el momento más intenso y el final, y aprender haciendo y practicar recordando fijan más que escuchar o releer; una gran exposición sin práctica se olvida en pocos días."
     }
    ]
   }

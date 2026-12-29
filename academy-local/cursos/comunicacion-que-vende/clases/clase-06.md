@@ -81,25 +81,64 @@ Una diseñadora de interiores presenta su servicio a una pareja que remodelará 
 - **Lo que practicaste:** preparar, ensayar y grabar tu presentación de venta completa, y compararla con tu diagnóstico.
 - **En la siguiente clase:** aprenderás a responder objeciones y cerrar sin presionar.
 
-## Comprueba lo aprendido
+## Evaluación de mitad de curso
+Esta evaluación revisa lo que trabajaste en las clases 1 a 6: vender como ayuda a decidir, mentalidad y hábitos, conversación, propuesta de valor, influencia ética y tu presentación de venta. Responde pensando en cómo lo aplicarías hoy.
 
-P: Sabes que la objeción más común a tu servicio es el precio. ¿Qué te conviene hacer en tu presentación?
-a) Evitar hablar del precio hasta el final y esperar que no pregunten.
-b) Nombrar la objeción y responderla con honestidad: qué incluye, qué evita y por qué vale lo que cuesta.
-c) Bajar el precio antes de que lo pidan.
-R: b · Mencionar el argumento contrario y responderlo suele ser más persuasivo que ignorarlo, y muestra que no tienes nada que esconder.
+P: Un colega anuncia cada lunes un descuento “solo por hoy” en su curso. ¿Cómo lo evalúas con la prueba de la luz?
+a) Es válido, porque el descuento sí existe ese lunes que lo anuncia y el cliente siempre es libre de comprar o no comprar.
+b) Es una práctica normal del mercado y los clientes ya la esperan.
+c) No la pasa: no estaría en paz si sus clientes supieran que el “solo por hoy” se repite cada semana.
+d) Es aceptable mientras el curso realmente sea bueno.
+R: c · La prueba de la luz pregunta si estarías en paz con que el cliente supiera exactamente lo que hiciste y por qué; una urgencia que se repite cada semana es presión inventada, y las personas reaccionan en contra cuando la detectan.
 
-P: En tu reto, ¿con qué conviene empezar?
-a) Con tu experiencia y tus títulos.
-b) Con la situación del cliente, mostrando que entiendes lo que te contó.
-c) Con el precio.
-R: b · Empezar por el cliente demuestra que escuchaste y lo mantiene atento. Tu experiencia es una prueba que aparece después.
+P: Este mes quieres vender más consultorías. ¿Qué meta te conviene registrar en tu bitácora semanal?
+a) “Tendré cinco conversaciones con posibles clientes y responderé a cada interesado en menos de 24 horas.”
+b) “Venderé diez consultorías este mes.”
+c) “Tendré una mentalidad imparable, no aceptaré un no y cerraré cada conversación con una venta, pase lo que pase.”
+d) “Seré el consultor número uno de mi ciudad.”
+R: a · No controlas cuántas personas te compran, pero sí lo que haces cada semana; las metas de actividad concretas se cumplen más y te permiten ver qué produce resultados.
 
-P: Tu presentación suena memorizada y rígida. ¿Qué te conviene cambiar en tu preparación?
-a) Memorizar el texto con más precisión.
-b) Ensayar la estructura y las ideas en voz alta, con tus palabras, y memorizar solo el primer minuto y los datos.
-c) Dejar de ensayar para sonar espontáneo.
-R: b · Memorizar el texto completo suena rígido; no ensayar suena desordenado. Ensayar la estructura con tus palabras suena natural.
+P: Al inicio de la conversación, una persona te pregunta: “¿Cuánto cuesta?”. ¿Qué respondes?
+a) Le pides que espere al final de la conversación, porque primero necesita entender todo el valor antes de escuchar cualquier cifra.
+b) Le das el precio exacto del paquete más completo y esperas su reacción.
+c) Le dices que depende y cambias de tema para no asustarla.
+d) Le das un rango honesto, explicas de qué depende y le preguntas qué busca para recomendarle la opción correcta.
+R: d · Esconder el precio genera desconfianza y darlo sin contexto hace que se decida con información incompleta; un rango honesto con una pregunta mantiene la confianza y la conversación.
+
+P: Una clienta te explica durante varios minutos sus problemas para capacitar a su equipo nuevo. ¿Qué haces antes de proponer?
+a) Le presentas de inmediato tu programa, ya que ella explicó lo suficiente.
+b) Resumes: “Si entiendo bien, lo que más te preocupa es que tu equipo nuevo tarda dos meses en vender solo y quieres reducirlo a la mitad. ¿Es así?”.
+c) Le cuentas el caso de otro cliente con un problema parecido para mostrar tu experiencia.
+d) Le preguntas por más datos de su empresa, como número de empleados y sucursales.
+R: b · El resumen demuestra que escuchaste y te permite corregir antes de proponer; contar tu caso cambia el foco hacia ti y las preguntas de situación en exceso aburren.
+
+P: Uno de tus clientes bajó 15 kilos con tu programa, aunque el resultado típico es de 4 a 6. Quieres usar su testimonio. ¿Cómo lo haces?
+a) Con su autorización, aclarando que es un resultado excepcional y cuál es el resultado típico.
+b) Lo publicas como ejemplo de lo que cualquiera puede lograr con disciplina, porque el resultado es real y está bien documentado.
+c) Lo publicas sin su nombre, para no tener que pedirle autorización.
+d) Mejor inventas un testimonio con un resultado intermedio que parezca más creíble.
+R: a · Un testimonio solo es válido si es real, autorizado y representa un resultado típico o se aclara que no lo es; presentar lo excepcional como típico o inventar testimonios es publicidad engañosa.
+
+P: Escribes tu propuesta de valor: “Ayudo a las personas a ser mejores”. ¿Qué prueba no pasa?
+a) La de ser verdadera, porque no puedes demostrarla.
+b) La de ser diferente, porque otros dicen lo mismo, aunque es lo bastante específica.
+c) La de ser específica: no dice a quién ayudas, con qué problema ni qué resultado concreto ofreces.
+d) Ninguna: es una buena propuesta porque aplica a cualquier persona.
+R: c · Una propuesta de valor fuerte dice a quién ayudas, con qué problema, qué resultado y cómo; cuanto más concreto el cliente y el resultado, más fuerte, y una frase que aplica a todos no le habla a nadie.
+
+P: Al final de tu propuesta, ¿qué frase tiene respaldo para aumentar la disposición del cliente a aceptar?
+a) “Esta oportunidad no se va a repetir en todo el año; tienes que decidir ahora o perderás tu lugar con el descuento.”
+b) “Tú decides; si no es para ti, no pasa nada. ¿Te reservo el lugar del sábado?”
+c) “Ya me dijiste que sí te interesa, así que lo lógico es que compres.”
+d) “Todos los que lo pensaron demasiado se arrepintieron.”
+R: b · Recordar a la persona que es libre de decidir aumentó en promedio la aceptación y reduce la presión; la urgencia de “ahora o nunca” y usar sus “sí” para acorralarla son versiones tramposas de la influencia.
+
+P: Repasas tu grabación diagnóstica y notas que pasaste los primeros 90 segundos hablando de ti y de tu empresa. ¿Cómo debe empezar tu presentación de venta del reto intermedio?
+a) Con tu trayectoria resumida y tus principales logros, porque el cliente necesita confiar en ti antes de escuchar cualquier propuesta de venta.
+b) Con el precio, para no hacer perder tiempo al cliente.
+c) Con todas las características de tu producto, para que vea su valor completo.
+d) Con la situación del cliente: “Me contaste que…”, mostrando que entiendes lo que aprendiste al preguntar.
+R: d · La estructura del reto empieza por la conexión con la situación del cliente y su problema e impacto; las conversaciones exitosas dedican más tiempo a entender al cliente que a describir el producto o a quien vende.
 
 ## Mi fortaleza de hoy y mi siguiente mejora
 

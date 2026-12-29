@@ -97,26 +97,6 @@ Total aproximado: 35 minutos.
 - **Lo que practicaste:** tu vocabulario emocional, la respiración de regulación y la reescritura de una creencia que te limita.
 - **En la siguiente clase:** prepararás una conversación difícil y aprenderás a dar retroalimentación.
 
-## Comprueba lo aprendido
-
-P: Antes de pedir un aumento sientes el corazón acelerado. ¿Qué te conviene decirte según la evidencia?
-a) “Estoy entusiasmado, tengo energía para esta conversación”.
-b) “Cálmate, no pasa nada”, repetido hasta que se te quite.
-c) Nada: es mejor ignorar lo que sientes.
-R: a · En los estudios de Brooks (2014), reinterpretar la activación como entusiasmo mejoró el desempeño más que decirse “siento calma”.
-
-P: Una persona de tu equipo no te saluda en la mañana y pasas el día con la idea de que tiene algo contra ti. ¿Dónde está la clave para cambiar cómo te sientes?
-a) En el acontecimiento: exigirle que te salude.
-b) En la creencia: revisar si hay evidencia de que está molesto o si hay otras explicaciones.
-c) En la consecuencia: aguantar la ansiedad hasta que pase.
-R: b · En el esquema A-B-C, la creencia es la que produce la emoción; cuestionarla con evidencia cambia la consecuencia.
-
-P: Después de una discusión, alguien te recomienda golpear un cojín para “sacar el enojo”. ¿Qué responde la evidencia?
-a) Es la mejor forma de liberar tensión.
-b) Desahogarse así puede aumentar el enojo; es mejor nombrar la emoción, respirar y reinterpretar.
-c) Funciona solo si se hace con mucha fuerza.
-R: b · Bushman (2002) encontró más enojo y agresividad tras desahogarse golpeando; regular no es descargar.
-
 ## Mi fortaleza de hoy y mi siguiente mejora
 
 ? Mi fortaleza de hoy fue…

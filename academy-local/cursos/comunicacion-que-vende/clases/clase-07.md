@@ -85,26 +85,6 @@ Un instructor de inglés para ejecutivos presenta un curso de tres meses. El cli
 - **Lo que practicaste:** preparar respuestas a tus cinco objeciones, tu cierre y tu seguimiento, y grabar una objeción con su cierre.
 - **En la siguiente clase:** aprenderás a construir una marca personal y contenido que atrae a tu cliente ideal.
 
-## Comprueba lo aprendido
-
-P: Un cliente dice “está caro”. ¿Cuál es el mejor primer paso?
-a) Ofrecer un descuento de inmediato.
-b) Reconocer y preguntar con qué lo está comparando o qué le haría sentir que vale la pena.
-c) Explicar que es barato comparado con la competencia.
-R: b · “Caro” puede significar muchas cosas. Preguntar te permite responder a la preocupación real, no a la que supones.
-
-P: Al cerrar, el cliente parece dudar. ¿Qué frase respeta su libertad y mantiene un siguiente paso?
-a) “Si no decides hoy, pierdes el precio.” (cuando no es verdad)
-b) “¿Te reservo el lugar del sábado? Si prefieres pensarlo, te escribo el lunes; tú decides.”
-c) “Entonces, ¿no te interesa?”
-R: b · Propone un siguiente paso concreto y respeta la decisión. La presión falsa genera resistencia; la pregunta negativa cierra la puerta.
-
-P: Un cliente dice “lo voy a pensar” y quedan en hablar el lunes. ¿Qué te conviene hacer?
-a) Escribirle todos los días para no perderlo.
-b) Escribirle el lunes, como acordaron, con una pregunta concreta, y respetar su respuesta.
-c) No volver a escribirle: si quiere, te buscará.
-R: b · El seguimiento acordado es servicio; la insistencia diaria es presión; no dar seguimiento deja perder ventas que el cliente sí quería.
-
 ## Mi fortaleza de hoy y mi siguiente mejora
 
 ? Mi fortaleza de hoy fue…

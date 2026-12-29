@@ -112,26 +112,6 @@ Mientras lo ves, observa:
 - **Lo que practicaste:** tu mapa de palabras clave, respuestas a temas al azar y el Reto 3 “Convénceme”.
 - **En la siguiente clase:** responderás preguntas difíciles y hablarás frente a cámara.
 
-## Comprueba lo aprendido
-
-P: Un asistente de inteligencia artificial te da una estadística perfecta para tu discurso, pero sin fuente. ¿Qué haces?
-a) La usas, porque estas herramientas tienen acceso a mucha información.
-b) La buscas en una fuente original y solo la usas si la encuentras.
-c) La usas y mencionas que la obtuviste de una inteligencia artificial.
-R: b · Estas herramientas pueden producir datos falsos que suenan convincentes; todo dato se verifica en su fuente.
-
-P: ¿Cuál es la forma más efectiva de ensayar un discurso?
-a) Releer el guion varias veces en silencio.
-b) Decirlo en voz alta sin ver las notas y revisar después qué olvidaste.
-c) Memorizarlo palabra por palabra.
-R: b · Practicar la recuperación fortalece la memoria más que releer, y te permite recuperarte de los olvidos.
-
-P: Te hacen una pregunta inesperada sobre un tema que conoces poco. ¿Qué estructura te ayuda a responder en 60 segundos?
-a) Explicar todo lo que sabes del tema general.
-b) Idea, razón, ejemplo e idea.
-c) Decir que no sabes y pasar a otra pregunta.
-R: b · Una estructura breve te permite ordenar lo que sí sabes y conectarlo con la pregunta.
-
 ## Mi fortaleza de hoy y mi siguiente mejora
 
 ? Mi fortaleza de hoy fue…

@@ -89,26 +89,6 @@ Un capacitador da un taller de servicio al cliente de tres horas.
 - **Lo que practicaste:** diseñar tu experiencia completa, integrar técnicas de aprendizaje, diseñar tu cierre y grabar tu apertura.
 - **En la siguiente clase:** aprenderás a presentar tu oferta desde el escenario y en línea con ética.
 
-## Comprueba lo aprendido
-
-P: Tu taller tuvo un buen contenido, pero terminó de forma apresurada porque se acabó el tiempo. ¿Qué efecto es probable?
-a) Ninguno: lo importante es el contenido.
-b) Que el recuerdo de la experiencia sea peor, porque el final tiene un peso especial en cómo se recuerda.
-c) Que las personas recuerden más el contenido.
-R: b · Según la regla del pico y el final, el cierre influye mucho en el recuerdo de toda la experiencia. Protege el tiempo del cierre.
-
-P: Quieres que tus alumnos recuerden lo que enseñaste dentro de un mes. ¿Qué es más efectivo?
-a) Repetirles la explicación al final.
-b) Pedirles que recuerden y apliquen lo aprendido con preguntas y ejercicios, y repetirlo en varias sesiones.
-c) Darles las diapositivas para que las relean.
-R: b · Practicar recordando y repartir la práctica fortalecen la memoria más que releer o repetir la explicación.
-
-P: ¿Cuál de estas estructuras favorece más el aprendizaje en un taller de tres horas?
-a) Dos horas y media de exposición y media hora de preguntas.
-b) Bloques cortos de idea seguidos de práctica y retroalimentación.
-c) Una sola actividad larga sin explicación.
-R: b · El aprendizaje activo, con práctica después de cada idea, produce mejores resultados que la exposición prolongada.
-
 ## Mi fortaleza de hoy y mi siguiente mejora
 
 ? Mi fortaleza de hoy fue…

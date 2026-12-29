@@ -109,26 +109,6 @@ Guarda tu toma, tu reporte y tus calificaciones: vas a compararlos en la clase 1
 - **Lo que practicaste:** grabaste tu presentación diagnóstica de 45 segundos, la calificaste con la rúbrica y escribiste tres metas.
 - **En la siguiente clase:** aprenderás a convertir los nervios en energía y a construir tu seguridad paso a paso.
 
-## Comprueba lo aprendido
-
-P: Al ver tu diagnóstico notas que miraste al piso varias veces. ¿Qué es lo más útil hacer ahora?
-a) Borrar la grabación y repetirla hasta que salga perfecta.
-b) Guardarla como punto de partida y convertir lo que viste en una meta observable.
-c) Ignorarla, porque en el certamen te sentirás distinta.
-R: b · La grabación inicial sirve para comparar. Sin ella no tendrás evidencia de tu avance.
-
-P: ¿Cuál de estas metas es más fácil de entrenar y comprobar?
-a) “Quiero verme más segura”.
-b) “Quiero que el jurado me quiera”.
-c) “Quiero presentarme en 45 segundos sin muletillas y mirando a las tres zonas del jurado”.
-R: c · Una meta específica indica qué practicar y cómo saber si lo lograste.
-
-P: Según la investigación sobre primeras impresiones, ¿qué conviene preparar antes de entrar a una entrevista?
-a) Solo la respuesta a la pregunta final.
-b) Postura, mirada, sonrisa y una primera frase segura, porque el juicio inicial ocurre en segundos.
-c) Nada: la primera impresión no influye en la evaluación.
-R: b · El jurado se forma una impresión muy rápido; lo que haces en los primeros segundos también comunica.
-
 ## Mi fortaleza de hoy y mi siguiente mejora
 
 ? Mi fortaleza de hoy fue…

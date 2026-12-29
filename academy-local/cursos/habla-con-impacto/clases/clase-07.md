@@ -92,26 +92,6 @@ Mientras lo ves, observa:
 - **Lo que practicaste:** el ejercicio de mirada, gestos con propósito y un video de cuerpo completo revisado con la rúbrica.
 - **En la siguiente clase:** entrenarás tu voz, tus pausas y la reducción de muletillas.
 
-## Comprueba lo aprendido
-
-P: Alguien te dice que “el 93 % de la comunicación es no verbal”. ¿Qué respondes?
-a) Que es cierto, por eso las palabras importan poco.
-b) Que esa cifra viene de estudios muy específicos sobre mensajes contradictorios y no se aplica a cualquier discurso.
-c) Que en realidad el 100 % es no verbal.
-R: b · Mehrabian estudió situaciones concretas; su propio autor aclaró que la fórmula no describe la comunicación en general.
-
-P: En una videollamada importante, ¿hacia dónde conviene mirar mientras hablas?
-a) A las caras de las personas en la pantalla.
-b) Al lente de la cámara, con la ventana de las personas justo debajo.
-c) A tus notas, para no perderte.
-R: b · Para quien te ve, mirar al lente equivale a mirarle a los ojos.
-
-P: Te cuesta dejar de tocarte la cara cuando hablas. ¿Qué estrategia funciona mejor?
-a) Darle a tus manos gestos útiles que ilustren tu mensaje.
-b) Poner las manos detrás de la espalda todo el tiempo.
-c) Sostener algo entre las manos para que no se muevan.
-R: a · Los gestos que distraen se sustituyen con gestos que acompañan el mensaje, no se esconden.
-
 ## Mi fortaleza de hoy y mi siguiente mejora
 
 ? Mi fortaleza de hoy fue…

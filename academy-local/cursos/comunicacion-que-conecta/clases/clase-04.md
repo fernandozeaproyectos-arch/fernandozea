@@ -80,26 +80,6 @@ Mientras lo ves, observa:
 - **Lo que practicaste:** decir una misma frase con cuatro intenciones y comprobar si otra persona las reconoce.
 - **En la siguiente clase:** aprenderás a escuchar para comprender, no para responder.
 
-## Comprueba lo aprendido
-
-P: En una capacitación, el instructor afirma que “solo el 7 % de lo que dices importa; lo demás es cuerpo y tono”. ¿Qué es lo más correcto?
-a) Es correcto para cualquier tipo de comunicación.
-b) Es una generalización indebida: Mehrabian lo midió solo para sentimientos y actitudes con señales contradictorias.
-c) Es falso porque el cuerpo no comunica nada.
-R: b · El propio Mehrabian limitó sus porcentajes a mensajes de agrado o desagrado con señales incongruentes. Las palabras importan; la congruencia también.
-
-P: Durante una conversación, tu compañero cruza los brazos. ¿Qué conviene hacer?
-a) Concluir que está a la defensiva y cambiar de tema.
-b) Observar otras señales y el contexto, y si te queda duda, preguntar cómo ve lo que propones.
-c) Cruzar también los brazos para crear sintonía.
-R: b · Un gesto aislado no tiene significado fijo; incluso las expresiones del rostro son una guía poco fiable de lo que alguien siente (Barrett y colegas, 2019). Preguntar es más preciso que interpretar.
-
-P: Conversas con un colega de otro país y notas que cada vez que te acercas él da un paso atrás. ¿Qué indica mejor la proxémica?
-a) Que le caes mal y debes terminar la conversación.
-b) Que su distancia cómoda es mayor, probablemente por cultura o costumbre, y conviene respetarla.
-c) Que debes acercarte más para demostrar confianza.
-R: b · Hall (1966) mostró que las distancias de conversación varían entre culturas. Ajustarte a la del otro comunica respeto.
-
 ## Mi fortaleza de hoy y mi siguiente mejora
 
 ? Mi fortaleza de hoy fue…

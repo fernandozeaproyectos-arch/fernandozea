@@ -99,26 +99,6 @@ Guarda tu grabación y tus calificaciones: son tu punto de comparación para la 
 - **Lo que practicaste:** grabaste tu autopresentación y tu presentación de venta, y las calificaste con la rúbrica del curso.
 - **En la siguiente clase:** trabajarás la mentalidad y los hábitos que sostienen a quien vende, incluido el manejo del rechazo.
 
-## Comprueba lo aprendido
-
-P: Un cliente te pregunta si tu servicio le garantiza un resultado que depende de muchos factores. ¿Qué respondes?
-a) “Sí, garantizado”, para no perder la venta.
-b) Explicas qué resultados suelen obtener tus clientes, de qué depende y qué parte depende de ti.
-c) Cambias de tema.
-R: b · Prometer lo que no controlas puede cerrar una venta hoy y destruir tu reputación mañana. La honestidad sobre lo que depende de ti genera confianza.
-
-P: Dices “últimos dos lugares” cada vez que promocionas tu taller, aunque nunca se llena. ¿Cómo se clasifica según la prueba de la luz?
-a) Es una técnica válida de urgencia.
-b) Es presión engañosa: solo funciona si el cliente no sabe la verdad.
-c) Es aceptable porque todos lo hacen.
-R: b · La escasez inventada no pasa la prueba de la luz. Si el cliente supiera que siempre hay lugares, dejaría de confiar en ti.
-
-P: En tu diagnóstico, hablaste dos minutos de tu producto y nunca mencionaste al cliente. ¿Qué criterio de la rúbrica necesitas reforzar primero?
-a) Cierre con siguiente paso.
-b) Enfoque en el cliente: su situación y lo que gana.
-c) Ninguno: describir bien el producto es lo más importante.
-R: b · El cliente compra la solución a su situación, no la descripción de tu producto. Empieza por él.
-
 ## Mi fortaleza de hoy y mi siguiente mejora
 
 ? Mi fortaleza de hoy fue…

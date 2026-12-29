@@ -97,26 +97,6 @@ Mientras lo ves, observa:
 - **Lo que practicaste:** preparar tu espacio, comparar la mirada a pantalla y a cámara, diseñar interacciones y grabar tu apertura en línea.
 - **En la siguiente clase:** aprenderás a preparar y conducir reuniones que terminan en decisiones.
 
-## Comprueba lo aprendido
-
-P: Tienes una presentación importante en línea y solo puedes mejorar una cosa de tu equipo técnico. ¿Cuál conviene priorizar?
-a) Un fondo virtual elegante.
-b) El audio: audífonos con micrófono o un micrófono externo.
-c) Una cámara de mayor resolución.
-R: b · La calidad del audio influye en cómo se evalúa a quien habla. Un buen audio con imagen regular funciona mejor que lo contrario.
-
-P: En una reunión híbrida, alguien de la sala hace una pregunta. ¿Qué te conviene hacer antes de responder?
-a) Responder rápido para no perder tiempo.
-b) Repetir la pregunta para que la escuchen las personas conectadas.
-c) Pedir que la escriban en el chat.
-R: b · Quien está conectado suele no escuchar bien a la sala. Repetir la pregunta lo incluye en la conversación.
-
-P: Llevas quince minutos presentando en línea y nadie ha hablado. ¿Qué haces?
-a) Seguir hasta el final y preguntar si hay dudas.
-b) Hacer una pregunta directa a una persona por su nombre o pedir una respuesta breve en el chat.
-c) Hablar más rápido para terminar antes.
-R: b · En línea la atención se pierde más rápido. Invitar a participar de forma concreta reactiva al grupo.
-
 ## Mi fortaleza de hoy y mi siguiente mejora
 
 ? Mi fortaleza de hoy fue…

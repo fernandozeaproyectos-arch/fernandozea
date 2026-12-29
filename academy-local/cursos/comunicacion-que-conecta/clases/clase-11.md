@@ -91,26 +91,6 @@ Total aproximado: 40 minutos, más la consulta a tres personas durante la semana
 - **Lo que practicaste:** comparar tus tres palabras con las de otras personas, tu FODA personal, tu auditoría digital y tus presentaciones.
 - **En la siguiente clase:** cerrarás el curso con la conversación que transforma.
 
-## Comprueba lo aprendido
-
-P: Tu perfil profesional dice que eres “empático y colaborativo”, pero en los grupos de trabajo respondes con mensajes secos y tardíos. ¿Qué pasa con tu reputación?
-a) Pesa más lo que dice el perfil, porque es lo primero que ven.
-b) Las personas creen más a la conducta que al discurso; la incoherencia resta confianza.
-c) No importa, la reputación digital y la real son independientes.
-R: b · La marca personal es la coherencia entre lo que dices, haces y muestras; cuando chocan, la conducta gana.
-
-P: En una reunión de negocios te presentas enumerando tus logros durante tres minutos sin preguntar nada. ¿Qué conviene ajustar?
-a) Nada: demostrar competencia es lo único que cuenta.
-b) Agregar más logros para impresionar más.
-c) Acortar, mostrar para quién trabajas y qué te mueve, y devolver la conversación con una pregunta.
-R: c · La calidez se evalúa primero (Fiske, Cuddy y Glick, 2007); una buena presentación combina competencia con interés genuino por la otra persona.
-
-P: Quieres ampliar tu red de contactos en tu sector. ¿Qué estrategia es más coherente con el curso?
-a) Repartir el mayor número posible de tarjetas en cada evento.
-b) Escuchar con interés, recordar lo que te contaron y dar seguimiento aportando algo útil.
-c) Escribir a todos pidiendo trabajo o clientes de inmediato.
-R: b · Las relaciones se construyen con interés genuino, escucha y reciprocidad, no con volumen ni peticiones prematuras.
-
 ## Mi fortaleza de hoy y mi siguiente mejora
 
 ? Mi fortaleza de hoy fue…

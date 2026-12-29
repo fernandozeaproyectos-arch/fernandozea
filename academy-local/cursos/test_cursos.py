@@ -41,8 +41,14 @@ class WrittenCourses(unittest.TestCase):
                 self.assertEqual([u["sessionNumber"] for u in data["units"]], list(range(1, 13)))
                 live = [u["sessionNumber"] for u in data["units"] if u["liveForAll"]]
                 self.assertEqual(live, [1, 6, 12])
+                exams = {u["sessionNumber"]: len(u["quiz"]) for u in data["units"] if u["quiz"]}
+                self.assertEqual(sorted(exams), [6, 12])
+                self.assertGreaterEqual(exams[6], 8)
+                self.assertGreaterEqual(exams[12], 6)
+                diagnostic = [p for p in data.get("introduction", []) if p.get("quiz")]
+                self.assertEqual(len(diagnostic), 1)
+                self.assertGreaterEqual(len(diagnostic[0]["quiz"]), 10)
                 for unit in data["units"]:
-                    self.assertGreaterEqual(len(unit["quiz"]), 3, unit["id"])
                     prompts = [b for b in unit["blocks"] if b["kind"] == "prompt"]
                     self.assertGreaterEqual(len(prompts), 3, unit["id"])
                     words = sum(len(b["text"].split()) for b in unit["blocks"])

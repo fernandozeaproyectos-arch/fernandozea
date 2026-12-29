@@ -283,70 +283,6 @@
     },
     {
      "kind": "heading",
-     "text": "Comprueba lo aprendido"
-    },
-    {
-     "kind": "paragraph",
-     "text": "Al ver tu diagnóstico notas que miraste al piso varias veces. ¿Qué es lo más útil hacer ahora?"
-    },
-    {
-     "kind": "paragraph",
-     "text": "a) Borrar la grabación y repetirla hasta que salga perfecta."
-    },
-    {
-     "kind": "paragraph",
-     "text": "b) Guardarla como punto de partida y convertir lo que viste en una meta observable."
-    },
-    {
-     "kind": "paragraph",
-     "text": "c) Ignorarla, porque en el certamen te sentirás distinta."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Respuesta: b) La grabación inicial sirve para comparar. Sin ella no tendrás evidencia de tu avance."
-    },
-    {
-     "kind": "paragraph",
-     "text": "¿Cuál de estas metas es más fácil de entrenar y comprobar?"
-    },
-    {
-     "kind": "paragraph",
-     "text": "a) “Quiero verme más segura”."
-    },
-    {
-     "kind": "paragraph",
-     "text": "b) “Quiero que el jurado me quiera”."
-    },
-    {
-     "kind": "paragraph",
-     "text": "c) “Quiero presentarme en 45 segundos sin muletillas y mirando a las tres zonas del jurado”."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Respuesta: c) Una meta específica indica qué practicar y cómo saber si lo lograste."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Según la investigación sobre primeras impresiones, ¿qué conviene preparar antes de entrar a una entrevista?"
-    },
-    {
-     "kind": "paragraph",
-     "text": "a) Solo la respuesta a la pregunta final."
-    },
-    {
-     "kind": "paragraph",
-     "text": "b) Postura, mirada, sonrisa y una primera frase segura, porque el juicio inicial ocurre en segundos."
-    },
-    {
-     "kind": "paragraph",
-     "text": "c) Nada: la primera impresión no influye en la evaluación."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Respuesta: b) El jurado se forma una impresión muy rápido; lo que haces en los primeros segundos también comunica."
-    },
-    {
-     "kind": "heading",
      "text": "Mi fortaleza de hoy y mi siguiente mejora"
     },
     {
@@ -442,38 +378,7 @@
      "text": "**Cómo se revisa:** el Coach Interactivo analiza tu entrega al instante (ritmo, pausas, muletillas, mensaje y estructura). En autodidacta, tu instructor evalúa tu avance en vivo en las clases 1, 6 y 12; en la mentoría en vivo, además revisa cada entrega con la rúbrica del curso y te envía un informe. Entregar la práctica de cada clase es requisito para tu diploma."
     }
    ],
-   "quiz": [
-    {
-     "question": "Al ver tu diagnóstico notas que miraste al piso varias veces. ¿Qué es lo más útil hacer ahora?",
-     "options": [
-      "Borrar la grabación y repetirla hasta que salga perfecta.",
-      "Guardarla como punto de partida y convertir lo que viste en una meta observable.",
-      "Ignorarla, porque en el certamen te sentirás distinta."
-     ],
-     "answer": "b",
-     "explanation": "La grabación inicial sirve para comparar. Sin ella no tendrás evidencia de tu avance."
-    },
-    {
-     "question": "¿Cuál de estas metas es más fácil de entrenar y comprobar?",
-     "options": [
-      "“Quiero verme más segura”.",
-      "“Quiero que el jurado me quiera”.",
-      "“Quiero presentarme en 45 segundos sin muletillas y mirando a las tres zonas del jurado”."
-     ],
-     "answer": "c",
-     "explanation": "Una meta específica indica qué practicar y cómo saber si lo lograste."
-    },
-    {
-     "question": "Según la investigación sobre primeras impresiones, ¿qué conviene preparar antes de entrar a una entrevista?",
-     "options": [
-      "Solo la respuesta a la pregunta final.",
-      "Postura, mirada, sonrisa y una primera frase segura, porque el juicio inicial ocurre en segundos.",
-      "Nada: la primera impresión no influye en la evaluación."
-     ],
-     "answer": "b",
-     "explanation": "El jurado se forma una impresión muy rápido; lo que haces en los primeros segundos también comunica."
-    }
-   ],
+   "quiz": [],
    "assignment": {
     "prompt": "Autopresentación: preséntate como si estuvieras frente al jurado: quién eres, qué te importa y qué quieres aportar con este certamen.",
     "minSeconds": 40,
@@ -722,70 +627,6 @@
     },
     {
      "kind": "heading",
-     "text": "Comprueba lo aprendido"
-    },
-    {
-     "kind": "paragraph",
-     "text": "Minutos antes de tu entrevista sientes el corazón acelerado. ¿Qué te ayuda más según la evidencia?"
-    },
-    {
-     "kind": "paragraph",
-     "text": "a) Decirte “tranquila, tranquila” e intentar no sentir nada."
-    },
-    {
-     "kind": "paragraph",
-     "text": "b) Reinterpretar la activación como entusiasmo y respirar lento antes de entrar."
-    },
-    {
-     "kind": "paragraph",
-     "text": "c) Pedir que te cambien el turno para calmarte."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Respuesta: b) Reinterpretar la activación y respirar lento ayuda más que intentar suprimir los nervios."
-    },
-    {
-     "kind": "paragraph",
-     "text": "¿Qué es la ilusión de transparencia?"
-    },
-    {
-     "kind": "paragraph",
-     "text": "a) Creer que los demás notan nuestros nervios mucho más de lo que realmente perciben."
-    },
-    {
-     "kind": "paragraph",
-     "text": "b) La capacidad del jurado de detectar cualquier emoción."
-    },
-    {
-     "kind": "paragraph",
-     "text": "c) Mostrar abiertamente lo que sientes para ganar empatía."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Respuesta: a) Los nervios se notan menos de lo que creemos; las conductas visibles son las que se entrenan."
-    },
-    {
-     "kind": "paragraph",
-     "text": "¿Cuál es la mejor forma de construir seguridad antes del certamen?"
-    },
-    {
-     "kind": "paragraph",
-     "text": "a) Esperar a sentirte segura para empezar a practicar."
-    },
-    {
-     "kind": "paragraph",
-     "text": "b) Practicar solo el día anterior para que todo esté fresco."
-    },
-    {
-     "kind": "paragraph",
-     "text": "c) Exponerte a situaciones de dificultad creciente, varias veces antes del certamen."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Respuesta: c) La exposición gradual y frecuente enseña a tu cuerpo que puede hacerlo."
-    },
-    {
-     "kind": "heading",
      "text": "Mi fortaleza de hoy y mi siguiente mejora"
     },
     {
@@ -885,38 +726,7 @@
      "text": "**Cómo se revisa:** el Coach Interactivo analiza tu entrega al instante (ritmo, pausas, muletillas, mensaje y estructura). En autodidacta, tu instructor evalúa tu avance en vivo en las clases 1, 6 y 12; en la mentoría en vivo, además revisa cada entrega con la rúbrica del curso y te envía un informe. Entregar la práctica de cada clase es requisito para tu diploma."
     }
    ],
-   "quiz": [
-    {
-     "question": "Minutos antes de tu entrevista sientes el corazón acelerado. ¿Qué te ayuda más según la evidencia?",
-     "options": [
-      "Decirte “tranquila, tranquila” e intentar no sentir nada.",
-      "Reinterpretar la activación como entusiasmo y respirar lento antes de entrar.",
-      "Pedir que te cambien el turno para calmarte."
-     ],
-     "answer": "b",
-     "explanation": "Reinterpretar la activación y respirar lento ayuda más que intentar suprimir los nervios."
-    },
-    {
-     "question": "¿Qué es la ilusión de transparencia?",
-     "options": [
-      "Creer que los demás notan nuestros nervios mucho más de lo que realmente perciben.",
-      "La capacidad del jurado de detectar cualquier emoción.",
-      "Mostrar abiertamente lo que sientes para ganar empatía."
-     ],
-     "answer": "a",
-     "explanation": "Los nervios se notan menos de lo que creemos; las conductas visibles son las que se entrenan."
-    },
-    {
-     "question": "¿Cuál es la mejor forma de construir seguridad antes del certamen?",
-     "options": [
-      "Esperar a sentirte segura para empezar a practicar.",
-      "Practicar solo el día anterior para que todo esté fresco.",
-      "Exponerte a situaciones de dificultad creciente, varias veces antes del certamen."
-     ],
-     "answer": "c",
-     "explanation": "La exposición gradual y frecuente enseña a tu cuerpo que puede hacerlo."
-    }
-   ],
+   "quiz": [],
    "assignment": {
     "prompt": "Tu presentación de 45 segundos aplicando la corrección que elegiste entre tus versiones de 15 y 30 segundos.",
     "minSeconds": 40,
@@ -1173,70 +983,6 @@
     },
     {
      "kind": "heading",
-     "text": "Comprueba lo aprendido"
-    },
-    {
-     "kind": "paragraph",
-     "text": "Al grabarte notas que tu frase más importante pasa desapercibida. ¿Qué ajuste ayuda más?"
-    },
-    {
-     "kind": "paragraph",
-     "text": "a) Decir toda la presentación más fuerte."
-    },
-    {
-     "kind": "paragraph",
-     "text": "b) Hacer una pausa antes de la frase, bajar el ritmo y enfatizar las palabras clave."
-    },
-    {
-     "kind": "paragraph",
-     "text": "c) Repetir la frase tres veces seguidas."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Respuesta: b) La pausa y el énfasis señalan al jurado qué es lo importante."
-    },
-    {
-     "kind": "paragraph",
-     "text": "¿Qué cambia principalmente al pasar de una entrevista privada a un auditorio?"
-    },
-    {
-     "kind": "paragraph",
-     "text": "a) Nada; la voz debe sonar igual en todos los escenarios."
-    },
-    {
-     "kind": "paragraph",
-     "text": "b) Solo el vestuario y la postura."
-    },
-    {
-     "kind": "paragraph",
-     "text": "c) El volumen sube, el ritmo baja y las pausas se alargan."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Respuesta: c) En un espacio grande la audiencia necesita más volumen y más tiempo para seguirte."
-    },
-    {
-     "kind": "paragraph",
-     "text": "¿Cuál es la forma correcta de usar el ejercicio del lápiz entre los dientes?"
-    },
-    {
-     "kind": "paragraph",
-     "text": "a) Como ejercicio opcional, breve y sin apretar, que no sustituye la práctica normal."
-    },
-    {
-     "kind": "paragraph",
-     "text": "b) Durante horas, hasta que duela, para que funcione."
-    },
-    {
-     "kind": "paragraph",
-     "text": "c) Como único ejercicio de dicción del curso."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Respuesta: a) Es un apoyo opcional; la articulación se entrena con calentamiento, práctica y escucha de tus grabaciones."
-    },
-    {
-     "kind": "heading",
      "text": "Mi fortaleza de hoy y mi siguiente mejora"
     },
     {
@@ -1332,38 +1078,7 @@
      "text": "**Cómo se revisa:** el Coach Interactivo analiza tu entrega al instante (ritmo, pausas, muletillas, mensaje y estructura). En autodidacta, tu instructor evalúa tu avance en vivo en las clases 1, 6 y 12; en la mentoría en vivo, además revisa cada entrega con la rúbrica del curso y te envía un informe. Entregar la práctica de cada clase es requisito para tu diploma."
     }
    ],
-   "quiz": [
-    {
-     "question": "Al grabarte notas que tu frase más importante pasa desapercibida. ¿Qué ajuste ayuda más?",
-     "options": [
-      "Decir toda la presentación más fuerte.",
-      "Hacer una pausa antes de la frase, bajar el ritmo y enfatizar las palabras clave.",
-      "Repetir la frase tres veces seguidas."
-     ],
-     "answer": "b",
-     "explanation": "La pausa y el énfasis señalan al jurado qué es lo importante."
-    },
-    {
-     "question": "¿Qué cambia principalmente al pasar de una entrevista privada a un auditorio?",
-     "options": [
-      "Nada; la voz debe sonar igual en todos los escenarios.",
-      "Solo el vestuario y la postura.",
-      "El volumen sube, el ritmo baja y las pausas se alargan."
-     ],
-     "answer": "c",
-     "explanation": "En un espacio grande la audiencia necesita más volumen y más tiempo para seguirte."
-    },
-    {
-     "question": "¿Cuál es la forma correcta de usar el ejercicio del lápiz entre los dientes?",
-     "options": [
-      "Como ejercicio opcional, breve y sin apretar, que no sustituye la práctica normal.",
-      "Durante horas, hasta que duela, para que funcione.",
-      "Como único ejercicio de dicción del curso."
-     ],
-     "answer": "a",
-     "explanation": "Es un apoyo opcional; la articulación se entrena con calentamiento, práctica y escucha de tus grabaciones."
-    }
-   ],
+   "quiz": [],
    "assignment": {
     "prompt": "Lee tu párrafo con marcas en la versión de auditorio: volumen, ritmo lento y pausas en tus palabras clave.",
     "minSeconds": 40,
@@ -1604,70 +1319,6 @@
     },
     {
      "kind": "heading",
-     "text": "Comprueba lo aprendido"
-    },
-    {
-     "kind": "paragraph",
-     "text": "Notas que dices “este” muchas veces cuando piensas. ¿Qué es lo más efectivo?"
-    },
-    {
-     "kind": "paragraph",
-     "text": "a) Hablar más rápido para no dejar espacios."
-    },
-    {
-     "kind": "paragraph",
-     "text": "b) Sustituir la muletilla por una pausa breve con la mirada sostenida."
-    },
-    {
-     "kind": "paragraph",
-     "text": "c) Memorizar toda la respuesta para no tener que pensar."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Respuesta: b) La pausa ocupa el lugar de la muletilla y transmite control."
-    },
-    {
-     "kind": "paragraph",
-     "text": "El jurado empieza a hacerte una pregunta larga. ¿Qué conviene hacer?"
-    },
-    {
-     "kind": "paragraph",
-     "text": "a) Empezar a responder en cuanto entiendes el tema."
-    },
-    {
-     "kind": "paragraph",
-     "text": "b) Escuchar la pregunta completa, hacer una pausa y, si hace falta, parafrasearla."
-    },
-    {
-     "kind": "paragraph",
-     "text": "c) Responder lo que ya tenías preparado, aunque no sea exactamente lo que preguntaron."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Respuesta: b) Escuchar completo te permite responder la pregunta exacta."
-    },
-    {
-     "kind": "paragraph",
-     "text": "¿Cuál es la mejor forma de empezar a reducir tus muletillas?"
-    },
-    {
-     "kind": "paragraph",
-     "text": "a) Corregir todas al mismo tiempo desde hoy."
-    },
-    {
-     "kind": "paragraph",
-     "text": "b) Pedir a otra persona que te interrumpa cada vez que digas una."
-    },
-    {
-     "kind": "paragraph",
-     "text": "c) Grabarte, contar cuáles usas y trabajar primero la más frecuente."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Respuesta: c) Detectar y priorizar una sola muletilla hace el cambio manejable y medible."
-    },
-    {
-     "kind": "heading",
      "text": "Mi fortaleza de hoy y mi siguiente mejora"
     },
     {
@@ -1763,38 +1414,7 @@
      "text": "**Cómo se revisa:** el Coach Interactivo analiza tu entrega al instante (ritmo, pausas, muletillas, mensaje y estructura). En autodidacta, tu instructor evalúa tu avance en vivo en las clases 1, 6 y 12; en la mentoría en vivo, además revisa cada entrega con la rúbrica del curso y te envía un informe. Entregar la práctica de cada clase es requisito para tu diploma."
     }
    ],
-   "quiz": [
-    {
-     "question": "Notas que dices “este” muchas veces cuando piensas. ¿Qué es lo más efectivo?",
-     "options": [
-      "Hablar más rápido para no dejar espacios.",
-      "Sustituir la muletilla por una pausa breve con la mirada sostenida.",
-      "Memorizar toda la respuesta para no tener que pensar."
-     ],
-     "answer": "b",
-     "explanation": "La pausa ocupa el lugar de la muletilla y transmite control."
-    },
-    {
-     "question": "El jurado empieza a hacerte una pregunta larga. ¿Qué conviene hacer?",
-     "options": [
-      "Empezar a responder en cuanto entiendes el tema.",
-      "Escuchar la pregunta completa, hacer una pausa y, si hace falta, parafrasearla.",
-      "Responder lo que ya tenías preparado, aunque no sea exactamente lo que preguntaron."
-     ],
-     "answer": "b",
-     "explanation": "Escuchar completo te permite responder la pregunta exacta."
-    },
-    {
-     "question": "¿Cuál es la mejor forma de empezar a reducir tus muletillas?",
-     "options": [
-      "Corregir todas al mismo tiempo desde hoy.",
-      "Pedir a otra persona que te interrumpa cada vez que digas una.",
-      "Grabarte, contar cuáles usas y trabajar primero la más frecuente."
-     ],
-     "answer": "c",
-     "explanation": "Detectar y priorizar una sola muletilla hace el cambio manejable y medible."
-    }
-   ],
+   "quiz": [],
    "assignment": {
     "prompt": "Responde «¿Qué te motivó a participar en este certamen?» sustituyendo tus muletillas por pausas.",
     "minSeconds": 40,
@@ -2067,70 +1687,6 @@
     },
     {
      "kind": "heading",
-     "text": "Comprueba lo aprendido"
-    },
-    {
-     "kind": "paragraph",
-     "text": "Te preguntan “¿Qué significa para ti ser una líder?”. ¿Cómo conviene empezar?"
-    },
-    {
-     "kind": "paragraph",
-     "text": "a) Con tu postura en una frase y después la razón y un ejemplo."
-    },
-    {
-     "kind": "paragraph",
-     "text": "b) Explicando primero todos los tipos de liderazgo que existen."
-    },
-    {
-     "kind": "paragraph",
-     "text": "c) Agradeciendo la pregunta y diciendo que es muy interesante."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Respuesta: a) Responder primero le da al jurado tu idea desde el inicio."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Quieres usar una estadística, pero no recuerdas la cifra exacta. ¿Qué haces?"
-    },
-    {
-     "kind": "paragraph",
-     "text": "a) Dices un número aproximado con seguridad."
-    },
-    {
-     "kind": "paragraph",
-     "text": "b) Evitas el dato o lo mencionas de forma general, citando la fuente que sí recuerdas."
-    },
-    {
-     "kind": "paragraph",
-     "text": "c) Inventas una fuente para que suene convincente."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Respuesta: b) Un dato inventado puede costarte la credibilidad; es mejor ser precisa o general y honesta."
-    },
-    {
-     "kind": "paragraph",
-     "text": "En tu respuesta sobre tu causa, cuentas la historia de una niña y luego quieres agregar cinco estadísticas. Según la evidencia, ¿qué te conviene?"
-    },
-    {
-     "kind": "paragraph",
-     "text": "a) Agregar las cinco: entre más datos, más credibilidad."
-    },
-    {
-     "kind": "paragraph",
-     "text": "b) Dejar que la historia lleve el peso y, si acaso, sumar un solo dato breve a su servicio."
-    },
-    {
-     "kind": "paragraph",
-     "text": "c) Quitar la historia y quedarte con las cifras, que son más objetivas."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Respuesta: b) En el estudio de Small, Loewenstein y Slovic, sumar estadísticas a la historia redujo las donaciones: el dato frío enfría la emoción."
-    },
-    {
-     "kind": "heading",
      "text": "Mi fortaleza de hoy y mi siguiente mejora"
     },
     {
@@ -2226,38 +1782,7 @@
      "text": "**Cómo se revisa:** el Coach Interactivo analiza tu entrega al instante (ritmo, pausas, muletillas, mensaje y estructura). En autodidacta, tu instructor evalúa tu avance en vivo en las clases 1, 6 y 12; en la mentoría en vivo, además revisa cada entrega con la rúbrica del curso y te envía un informe. Entregar la práctica de cada clase es requisito para tu diploma."
     }
    ],
-   "quiz": [
-    {
-     "question": "Te preguntan “¿Qué significa para ti ser una líder?”. ¿Cómo conviene empezar?",
-     "options": [
-      "Con tu postura en una frase y después la razón y un ejemplo.",
-      "Explicando primero todos los tipos de liderazgo que existen.",
-      "Agradeciendo la pregunta y diciendo que es muy interesante."
-     ],
-     "answer": "a",
-     "explanation": "Responder primero le da al jurado tu idea desde el inicio."
-    },
-    {
-     "question": "Quieres usar una estadística, pero no recuerdas la cifra exacta. ¿Qué haces?",
-     "options": [
-      "Dices un número aproximado con seguridad.",
-      "Evitas el dato o lo mencionas de forma general, citando la fuente que sí recuerdas.",
-      "Inventas una fuente para que suene convincente."
-     ],
-     "answer": "b",
-     "explanation": "Un dato inventado puede costarte la credibilidad; es mejor ser precisa o general y honesta."
-    },
-    {
-     "question": "En tu respuesta sobre tu causa, cuentas la historia de una niña y luego quieres agregar cinco estadísticas. Según la evidencia, ¿qué te conviene?",
-     "options": [
-      "Agregar las cinco: entre más datos, más credibilidad.",
-      "Dejar que la historia lleve el peso y, si acaso, sumar un solo dato breve a su servicio.",
-      "Quitar la historia y quedarte con las cifras, que son más objetivas."
-     ],
-     "answer": "b",
-     "explanation": "En el estudio de Small, Loewenstein y Slovic, sumar estadísticas a la historia redujo las donaciones: el dato frío enfría la emoción."
-    }
-   ],
+   "quiz": [],
    "assignment": {
     "prompt": "Responde «¿Qué es el éxito para ti?» con el recurso que mejor se adapta a ti: respuesta, razón y ejemplo.",
     "minSeconds": 40,
@@ -2506,67 +2031,203 @@
     },
     {
      "kind": "heading",
-     "text": "Comprueba lo aprendido"
+     "text": "Evaluación de mitad de curso"
     },
     {
      "kind": "paragraph",
-     "text": "Te hacen una pregunta distinta a la que habías preparado. ¿Qué conviene hacer?"
+     "text": "Esta evaluación revisa lo que trabajaste en las clases 1 a 6: primera impresión, seguridad, voz, muletillas, mensajes claros y agilidad mental. Responde pensando en cómo lo aplicarías en tu certamen."
     },
     {
      "kind": "paragraph",
-     "text": "a) Recitar la respuesta preparada aunque no corresponda."
+     "text": "Grabas tu presentación diagnóstica y sientes que “te salió bien”, pero la rúbrica marca varias áreas por mejorar. ¿Qué te conviene creer?"
     },
     {
      "kind": "paragraph",
-     "text": "b) Hacer una pausa, elegir una estructura breve y conectar la pregunta con tus ideas."
+     "text": "a) Tu sensación, porque tú sabes mejor que nadie lo que quisiste transmitir."
     },
     {
      "kind": "paragraph",
-     "text": "c) Pedir otra pregunta."
+     "text": "b) La grabación y la rúbrica, porque con poca práctica tendemos a sobreestimar nuestro desempeño."
     },
     {
      "kind": "paragraph",
-     "text": "Respuesta: b) Una estructura te permite organizar una respuesta nueva en segundos."
+     "text": "c) Ninguna de las dos por ahora: es mejor esperar a sentirte más segura para evaluarte."
     },
     {
      "kind": "paragraph",
-     "text": "Te preguntan sobre un tema que no conoces. ¿Cuál es la mejor salida?"
+     "text": "d) La rúbrica solo en lo técnico, porque el carisma y la presencia escénica no se pueden medir con ninguna herramienta."
     },
     {
      "kind": "paragraph",
-     "text": "a) Reconocerlo, compartir el principio con el que lo analizarías y conectar con algo que conoces."
+     "text": "Respuesta: b) Quienes tienen menos práctica suelen sobreestimar su desempeño; la grabación y la rúbrica valen más que la sensación de “me salió bien”, y lo que llamamos carisma es la suma de hábitos entrenados."
     },
     {
      "kind": "paragraph",
-     "text": "b) Inventar un dato para no quedar mal."
+     "text": "En una simulación, al tomar el micrófono sientes que la voz te tiembla. ¿Qué haces en ese momento?"
     },
     {
      "kind": "paragraph",
-     "text": "c) Quedarte en silencio hasta que pase el tiempo."
+     "text": "a) Te disculpas con el jurado, explicas que estás un poco nerviosa y vuelves a empezar la respuesta desde el principio con calma."
     },
     {
      "kind": "paragraph",
-     "text": "Respuesta: a) La honestidad y el criterio valen más que una respuesta inventada."
+     "text": "b) Aceleras para terminar pronto y que el temblor dure lo menos posible."
     },
     {
      "kind": "paragraph",
-     "text": "Según la investigación, ¿cuál es la forma más efectiva de prepararte para preguntas inesperadas?"
+     "text": "c) Bajas el ritmo y apoyas la voz en la respiración, sabiendo que el temblor se nota menos de lo que sientes."
     },
     {
      "kind": "paragraph",
-     "text": "a) Releer tus notas muchas veces."
+     "text": "d) Subes el volumen al máximo para que el temblor no se perciba."
     },
     {
      "kind": "paragraph",
-     "text": "b) Memorizar un texto para cada posible pregunta."
+     "text": "Respuesta: c) Lo que se entrena es la conducta, no la sensación: bajar el ritmo y apoyar la voz en el aire estabiliza el sonido, y la ilusión de transparencia te recuerda que tus nervios se notan mucho menos de lo que crees."
     },
     {
      "kind": "paragraph",
-     "text": "c) Practicar en voz alta respondiendo preguntas al azar."
+     "text": "Faltan tres meses para tu certamen y quieres construir seguridad. ¿Qué escalera de exposición es la más útil?"
     },
     {
      "kind": "paragraph",
-     "text": "Respuesta: c) Recuperar la información en voz alta fija mejor el aprendizaje que releer."
+     "text": "a) Practicar solo frente al espejo hasta sentirte totalmente lista para el público."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) Ensayar únicamente con tu familia, que te da confianza y no te juzga."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) Esperar al ensayo general para enfrentar por primera vez luces y público."
+    },
+    {
+     "kind": "paragraph",
+     "text": "d) Subir de situaciones pequeñas y frecuentes hasta otras parecidas a la final: luces, público desconocido y tiempo límite."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: d) La confianza se construye por escalones y la escalera debe terminar en condiciones parecidas al certamen; si tu único entrenamiento es el día de la final, cada vez será igual de difícil."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Vas a decir el mismo texto sobre tu causa en una conversación con una autoridad y después en un auditorio de 500 personas. ¿Qué cambias en el auditorio?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) Subes el volumen, bajas el ritmo y alargas las pausas para que la sala alcance a seguirte."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) Hablas más rápido para mantener la energía del público."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) Mantienes exactamente la misma voz, el mismo volumen y el mismo ritmo, para sonar auténtica y natural en ambos lugares."
+    },
+    {
+     "kind": "paragraph",
+     "text": "d) Subes el tono de voz para proyectar más seguridad y autoridad."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: a) Cada escenario pide un ajuste: en auditorio sube el volumen, baja el ritmo y las pausas se alargan; acelerar o subir el tono por nervios hace que el mensaje se entienda menos."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Al contar tus muletillas descubres que usas “este”, “o sea” y “literal”, además de tocarte el cabello. ¿Por dónde empiezas?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) Por todas a la vez, para corregirlas lo antes posible."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) Por las corporales, como tocarte el cabello, porque el jurado se fija sobre todo en lo que ve y no tanto en lo que escucha."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) Por la más frecuente, sustituyéndola con una pausa breve cuando sientas que viene."
+    },
+    {
+     "kind": "paragraph",
+     "text": "d) Por hablar más rápido, para que no quede espacio para las muletillas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: c) El método es detectar, elegir una y sustituir; trabajar todas a la vez dispersa el esfuerzo, y la pausa, no la velocidad, es lo que reemplaza el silencio incómodo que llenan las muletillas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Quieres mencionar en tu entrevista cuántas niñas no asisten a la escuela, pero no recuerdas la cifra exacta. ¿Qué haces?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) Das una cifra aproximada que suene creíble, porque un número preciso impresiona más."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) Dices “según la UNESCO, millones de niñas no asisten a la escuela”, sin inventar un número."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) Omites cualquier referencia a datos para no arriesgarte."
+    },
+    {
+     "kind": "paragraph",
+     "text": "d) Dices “según un estudio” y das el número que recuerdes, aunque no estés segura, porque una cifra concreta suena más preparada."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: b) Un dato inventado o mal citado te cuesta credibilidad en segundos, sobre todo frente a un jurado que conoce el tema; es mejor una referencia general con fuente que una cifra precisa pero falsa."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Para hablar de tu causa tienes una historia conmovedora de una niña de tu programa y una lista de cinco estadísticas. ¿Cómo las combinas?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) Cuentas la historia y, si usas un dato, que sea uno solo, breve y al servicio de la historia."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) Cuentas la historia y después presentas las cinco estadísticas para demostrar el tamaño del problema."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) Presentas solo las estadísticas, porque los datos son más serios que las historias."
+    },
+    {
+     "kind": "paragraph",
+     "text": "d) Empiezas con las cinco estadísticas para mostrar la magnitud del problema y terminas con la historia para cerrar con emoción."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: a) La evidencia del curso muestra que una historia concreta mueve más que las cifras y que, al agregarle estadísticas, la respuesta bajó; un solo dato breve sostiene sin enfriar la conexión."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El jurado te pide hablar de cómo ha cambiado tu proyecto social desde que empezaste. Te quedas en blanco. ¿Qué estructura te saca del bloqueo?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) Respuesta memorizada palabra por palabra sobre tu proyecto, aunque no responda exactamente."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) Qué pasa, por qué importa y qué propones, aunque la pregunta sea sobre tu experiencia."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) Una lista de todos los logros de tu proyecto, en orden cronológico, para demostrar cuánto has trabajado desde que empezaste."
+    },
+    {
+     "kind": "paragraph",
+     "text": "d) Antes, ahora y después: “Antes pensaba…, ahora entiendo…, por eso quiero…”."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: d) “Antes, ahora, después” está hecha para hablar de un cambio o de tu proyecto; preparar estructuras en lugar de textos te permite adaptarte cuando la pregunta no es la que esperabas."
     },
     {
      "kind": "heading",
@@ -2667,34 +2328,92 @@
    ],
    "quiz": [
     {
-     "question": "Te hacen una pregunta distinta a la que habías preparado. ¿Qué conviene hacer?",
+     "question": "Grabas tu presentación diagnóstica y sientes que “te salió bien”, pero la rúbrica marca varias áreas por mejorar. ¿Qué te conviene creer?",
      "options": [
-      "Recitar la respuesta preparada aunque no corresponda.",
-      "Hacer una pausa, elegir una estructura breve y conectar la pregunta con tus ideas.",
-      "Pedir otra pregunta."
+      "Tu sensación, porque tú sabes mejor que nadie lo que quisiste transmitir.",
+      "La grabación y la rúbrica, porque con poca práctica tendemos a sobreestimar nuestro desempeño.",
+      "Ninguna de las dos por ahora: es mejor esperar a sentirte más segura para evaluarte.",
+      "La rúbrica solo en lo técnico, porque el carisma y la presencia escénica no se pueden medir con ninguna herramienta."
      ],
      "answer": "b",
-     "explanation": "Una estructura te permite organizar una respuesta nueva en segundos."
+     "explanation": "Quienes tienen menos práctica suelen sobreestimar su desempeño; la grabación y la rúbrica valen más que la sensación de “me salió bien”, y lo que llamamos carisma es la suma de hábitos entrenados."
     },
     {
-     "question": "Te preguntan sobre un tema que no conoces. ¿Cuál es la mejor salida?",
+     "question": "En una simulación, al tomar el micrófono sientes que la voz te tiembla. ¿Qué haces en ese momento?",
      "options": [
-      "Reconocerlo, compartir el principio con el que lo analizarías y conectar con algo que conoces.",
-      "Inventar un dato para no quedar mal.",
-      "Quedarte en silencio hasta que pase el tiempo."
-     ],
-     "answer": "a",
-     "explanation": "La honestidad y el criterio valen más que una respuesta inventada."
-    },
-    {
-     "question": "Según la investigación, ¿cuál es la forma más efectiva de prepararte para preguntas inesperadas?",
-     "options": [
-      "Releer tus notas muchas veces.",
-      "Memorizar un texto para cada posible pregunta.",
-      "Practicar en voz alta respondiendo preguntas al azar."
+      "Te disculpas con el jurado, explicas que estás un poco nerviosa y vuelves a empezar la respuesta desde el principio con calma.",
+      "Aceleras para terminar pronto y que el temblor dure lo menos posible.",
+      "Bajas el ritmo y apoyas la voz en la respiración, sabiendo que el temblor se nota menos de lo que sientes.",
+      "Subes el volumen al máximo para que el temblor no se perciba."
      ],
      "answer": "c",
-     "explanation": "Recuperar la información en voz alta fija mejor el aprendizaje que releer."
+     "explanation": "Lo que se entrena es la conducta, no la sensación: bajar el ritmo y apoyar la voz en el aire estabiliza el sonido, y la ilusión de transparencia te recuerda que tus nervios se notan mucho menos de lo que crees."
+    },
+    {
+     "question": "Faltan tres meses para tu certamen y quieres construir seguridad. ¿Qué escalera de exposición es la más útil?",
+     "options": [
+      "Practicar solo frente al espejo hasta sentirte totalmente lista para el público.",
+      "Ensayar únicamente con tu familia, que te da confianza y no te juzga.",
+      "Esperar al ensayo general para enfrentar por primera vez luces y público.",
+      "Subir de situaciones pequeñas y frecuentes hasta otras parecidas a la final: luces, público desconocido y tiempo límite."
+     ],
+     "answer": "d",
+     "explanation": "La confianza se construye por escalones y la escalera debe terminar en condiciones parecidas al certamen; si tu único entrenamiento es el día de la final, cada vez será igual de difícil."
+    },
+    {
+     "question": "Vas a decir el mismo texto sobre tu causa en una conversación con una autoridad y después en un auditorio de 500 personas. ¿Qué cambias en el auditorio?",
+     "options": [
+      "Subes el volumen, bajas el ritmo y alargas las pausas para que la sala alcance a seguirte.",
+      "Hablas más rápido para mantener la energía del público.",
+      "Mantienes exactamente la misma voz, el mismo volumen y el mismo ritmo, para sonar auténtica y natural en ambos lugares.",
+      "Subes el tono de voz para proyectar más seguridad y autoridad."
+     ],
+     "answer": "a",
+     "explanation": "Cada escenario pide un ajuste: en auditorio sube el volumen, baja el ritmo y las pausas se alargan; acelerar o subir el tono por nervios hace que el mensaje se entienda menos."
+    },
+    {
+     "question": "Al contar tus muletillas descubres que usas “este”, “o sea” y “literal”, además de tocarte el cabello. ¿Por dónde empiezas?",
+     "options": [
+      "Por todas a la vez, para corregirlas lo antes posible.",
+      "Por las corporales, como tocarte el cabello, porque el jurado se fija sobre todo en lo que ve y no tanto en lo que escucha.",
+      "Por la más frecuente, sustituyéndola con una pausa breve cuando sientas que viene.",
+      "Por hablar más rápido, para que no quede espacio para las muletillas."
+     ],
+     "answer": "c",
+     "explanation": "El método es detectar, elegir una y sustituir; trabajar todas a la vez dispersa el esfuerzo, y la pausa, no la velocidad, es lo que reemplaza el silencio incómodo que llenan las muletillas."
+    },
+    {
+     "question": "Quieres mencionar en tu entrevista cuántas niñas no asisten a la escuela, pero no recuerdas la cifra exacta. ¿Qué haces?",
+     "options": [
+      "Das una cifra aproximada que suene creíble, porque un número preciso impresiona más.",
+      "Dices “según la UNESCO, millones de niñas no asisten a la escuela”, sin inventar un número.",
+      "Omites cualquier referencia a datos para no arriesgarte.",
+      "Dices “según un estudio” y das el número que recuerdes, aunque no estés segura, porque una cifra concreta suena más preparada."
+     ],
+     "answer": "b",
+     "explanation": "Un dato inventado o mal citado te cuesta credibilidad en segundos, sobre todo frente a un jurado que conoce el tema; es mejor una referencia general con fuente que una cifra precisa pero falsa."
+    },
+    {
+     "question": "Para hablar de tu causa tienes una historia conmovedora de una niña de tu programa y una lista de cinco estadísticas. ¿Cómo las combinas?",
+     "options": [
+      "Cuentas la historia y, si usas un dato, que sea uno solo, breve y al servicio de la historia.",
+      "Cuentas la historia y después presentas las cinco estadísticas para demostrar el tamaño del problema.",
+      "Presentas solo las estadísticas, porque los datos son más serios que las historias.",
+      "Empiezas con las cinco estadísticas para mostrar la magnitud del problema y terminas con la historia para cerrar con emoción."
+     ],
+     "answer": "a",
+     "explanation": "La evidencia del curso muestra que una historia concreta mueve más que las cifras y que, al agregarle estadísticas, la respuesta bajó; un solo dato breve sostiene sin enfriar la conexión."
+    },
+    {
+     "question": "El jurado te pide hablar de cómo ha cambiado tu proyecto social desde que empezaste. Te quedas en blanco. ¿Qué estructura te saca del bloqueo?",
+     "options": [
+      "Respuesta memorizada palabra por palabra sobre tu proyecto, aunque no responda exactamente.",
+      "Qué pasa, por qué importa y qué propones, aunque la pregunta sea sobre tu experiencia.",
+      "Una lista de todos los logros de tu proyecto, en orden cronológico, para demostrar cuánto has trabajado desde que empezaste.",
+      "Antes, ahora y después: “Antes pensaba…, ahora entiendo…, por eso quiero…”."
+     ],
+     "answer": "d",
+     "explanation": "“Antes, ahora, después” está hecha para hablar de un cambio o de tu proyecto; preparar estructuras en lugar de textos te permite adaptarte cuando la pregunta no es la que esperabas."
     }
    ],
    "assignment": {
@@ -2977,70 +2696,6 @@
     },
     {
      "kind": "heading",
-     "text": "Comprueba lo aprendido"
-    },
-    {
-     "kind": "paragraph",
-     "text": "“Todas las jóvenes de mi generación piensan igual”. ¿Qué tipo de afirmación es?"
-    },
-    {
-     "kind": "paragraph",
-     "text": "a) Un hecho comprobado."
-    },
-    {
-     "kind": "paragraph",
-     "text": "b) Una generalización que debería cuestionarse con evidencia."
-    },
-    {
-     "kind": "paragraph",
-     "text": "c) Una estadística oficial."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Respuesta: b) Es una generalización; antes de usarla conviene preguntarte cómo lo sabes."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Te preguntan tu postura sobre un tema polémico. ¿Qué estrategia es más sólida?"
-    },
-    {
-     "kind": "paragraph",
-     "text": "a) Exponer la mejor versión de la postura contraria y después explicar la tuya."
-    },
-    {
-     "kind": "paragraph",
-     "text": "b) Evitar responder para no comprometerte."
-    },
-    {
-     "kind": "paragraph",
-     "text": "c) Descalificar a quienes piensan distinto."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Respuesta: a) Reconocer la otra postura demuestra criterio y hace más creíble tu argumento."
-    },
-    {
-     "kind": "paragraph",
-     "text": "¿Qué es el sesgo de confirmación?"
-    },
-    {
-     "kind": "paragraph",
-     "text": "a) La tendencia a cambiar de opinión con facilidad."
-    },
-    {
-     "kind": "paragraph",
-     "text": "b) Confirmar cada dato con dos fuentes."
-    },
-    {
-     "kind": "paragraph",
-     "text": "c) La tendencia a buscar y recordar la información que confirma lo que ya pensamos."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Respuesta: c) Por eso conviene buscar a propósito argumentos que contradigan tu postura."
-    },
-    {
-     "kind": "heading",
      "text": "Mi fortaleza de hoy y mi siguiente mejora"
     },
     {
@@ -3136,38 +2791,7 @@
      "text": "**Cómo se revisa:** el Coach Interactivo analiza tu entrega al instante (ritmo, pausas, muletillas, mensaje y estructura). En autodidacta, tu instructor evalúa tu avance en vivo en las clases 1, 6 y 12; en la mentoría en vivo, además revisa cada entrega con la rúbrica del curso y te envía un informe. Entregar la práctica de cada clase es requisito para tu diploma."
     }
    ],
-   "quiz": [
-    {
-     "question": "“Todas las jóvenes de mi generación piensan igual”. ¿Qué tipo de afirmación es?",
-     "options": [
-      "Un hecho comprobado.",
-      "Una generalización que debería cuestionarse con evidencia.",
-      "Una estadística oficial."
-     ],
-     "answer": "b",
-     "explanation": "Es una generalización; antes de usarla conviene preguntarte cómo lo sabes."
-    },
-    {
-     "question": "Te preguntan tu postura sobre un tema polémico. ¿Qué estrategia es más sólida?",
-     "options": [
-      "Exponer la mejor versión de la postura contraria y después explicar la tuya.",
-      "Evitar responder para no comprometerte.",
-      "Descalificar a quienes piensan distinto."
-     ],
-     "answer": "a",
-     "explanation": "Reconocer la otra postura demuestra criterio y hace más creíble tu argumento."
-    },
-    {
-     "question": "¿Qué es el sesgo de confirmación?",
-     "options": [
-      "La tendencia a cambiar de opinión con facilidad.",
-      "Confirmar cada dato con dos fuentes.",
-      "La tendencia a buscar y recordar la información que confirma lo que ya pensamos."
-     ],
-     "answer": "c",
-     "explanation": "Por eso conviene buscar a propósito argumentos que contradigan tu postura."
-    }
-   ],
+   "quiz": [],
    "assignment": {
     "prompt": "Debate guiado: expón la mejor versión de la postura contraria y después tu postura con su razón y su ejemplo.",
     "minSeconds": 50,
@@ -3416,70 +3040,6 @@
     },
     {
      "kind": "heading",
-     "text": "Comprueba lo aprendido"
-    },
-    {
-     "kind": "paragraph",
-     "text": "Respondes una pregunta del jurado sobre la violencia contra las mujeres. ¿Qué expresión es más congruente?"
-    },
-    {
-     "kind": "paragraph",
-     "text": "a) Sonreír todo el tiempo para verte amable."
-    },
-    {
-     "kind": "paragraph",
-     "text": "b) Una expresión seria y serena, acorde con el tema."
-    },
-    {
-     "kind": "paragraph",
-     "text": "c) Mirar al piso para mostrar respeto."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Respuesta: b) La expresión debe acompañar el contenido; sonreír ante un tema grave resta credibilidad."
-    },
-    {
-     "kind": "paragraph",
-     "text": "En la entrevista hay cinco personas en el jurado y solo una te hizo la pregunta. ¿A quién miras?"
-    },
-    {
-     "kind": "paragraph",
-     "text": "a) Solo a quien preguntó."
-    },
-    {
-     "kind": "paragraph",
-     "text": "b) A ninguna en particular, para no incomodar."
-    },
-    {
-     "kind": "paragraph",
-     "text": "c) A quien preguntó al inicio y después al resto del panel, una idea por persona."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Respuesta: c) Incluir a todo el jurado hace que cada persona se sienta parte de tu respuesta."
-    },
-    {
-     "kind": "paragraph",
-     "text": "¿Qué concluyó en realidad el estudio de Mehrabian (1971)?"
-    },
-    {
-     "kind": "paragraph",
-     "text": "a) Que el 93 % de toda comunicación es no verbal."
-    },
-    {
-     "kind": "paragraph",
-     "text": "b) Que cuando palabras y tono se contradicen al expresar sentimientos, la gente duda de las palabras."
-    },
-    {
-     "kind": "paragraph",
-     "text": "c) Que las palabras no importan en una entrevista."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Respuesta: b) Su estudio fue sobre sentimientos e incongruencia, no sobre toda la comunicación."
-    },
-    {
-     "kind": "heading",
      "text": "Mi fortaleza de hoy y mi siguiente mejora"
     },
     {
@@ -3579,38 +3139,7 @@
      "text": "**Cómo se revisa:** el Coach Interactivo analiza tu entrega al instante (ritmo, pausas, muletillas, mensaje y estructura). En autodidacta, tu instructor evalúa tu avance en vivo en las clases 1, 6 y 12; en la mentoría en vivo, además revisa cada entrega con la rúbrica del curso y te envía un informe. Entregar la práctica de cada clase es requisito para tu diploma."
     }
    ],
-   "quiz": [
-    {
-     "question": "Respondes una pregunta del jurado sobre la violencia contra las mujeres. ¿Qué expresión es más congruente?",
-     "options": [
-      "Sonreír todo el tiempo para verte amable.",
-      "Una expresión seria y serena, acorde con el tema.",
-      "Mirar al piso para mostrar respeto."
-     ],
-     "answer": "b",
-     "explanation": "La expresión debe acompañar el contenido; sonreír ante un tema grave resta credibilidad."
-    },
-    {
-     "question": "En la entrevista hay cinco personas en el jurado y solo una te hizo la pregunta. ¿A quién miras?",
-     "options": [
-      "Solo a quien preguntó.",
-      "A ninguna en particular, para no incomodar.",
-      "A quien preguntó al inicio y después al resto del panel, una idea por persona."
-     ],
-     "answer": "c",
-     "explanation": "Incluir a todo el jurado hace que cada persona se sienta parte de tu respuesta."
-    },
-    {
-     "question": "¿Qué concluyó en realidad el estudio de Mehrabian (1971)?",
-     "options": [
-      "Que el 93 % de toda comunicación es no verbal.",
-      "Que cuando palabras y tono se contradicen al expresar sentimientos, la gente duda de las palabras.",
-      "Que las palabras no importan en una entrevista."
-     ],
-     "answer": "b",
-     "explanation": "Su estudio fue sobre sentimientos e incongruencia, no sobre toda la comunicación."
-    }
-   ],
+   "quiz": [],
    "assignment": {
     "prompt": "Tu presentación de 45 segundos de pie, cuidando mirada, manos, sonrisa y postura.",
     "minSeconds": 40,
@@ -3875,70 +3404,6 @@
     },
     {
      "kind": "heading",
-     "text": "Comprueba lo aprendido"
-    },
-    {
-     "kind": "paragraph",
-     "text": "Vas a grabar un video de 30 segundos sobre tu causa. ¿Dónde va la idea principal?"
-    },
-    {
-     "kind": "paragraph",
-     "text": "a) En los primeros tres segundos."
-    },
-    {
-     "kind": "paragraph",
-     "text": "b) Al final, como sorpresa."
-    },
-    {
-     "kind": "paragraph",
-     "text": "c) No importa, si el video se ve bien."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Respuesta: a) En los videos cortos la atención se decide al inicio."
-    },
-    {
-     "kind": "paragraph",
-     "text": "En una entrevista de radio, ¿qué ajuste es más importante?"
-    },
-    {
-     "kind": "paragraph",
-     "text": "a) Usar muchos gestos con las manos."
-    },
-    {
-     "kind": "paragraph",
-     "text": "b) Que la voz cargue todo el mensaje: describir, sonreír al hablar y evitar referencias visuales."
-    },
-    {
-     "kind": "paragraph",
-     "text": "c) Hablar lo más rápido posible para aprovechar el tiempo."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Respuesta: b) En radio no hay imagen; la voz y las descripciones hacen todo el trabajo."
-    },
-    {
-     "kind": "paragraph",
-     "text": "En una entrevista con medios te preguntan algo fuera de tema. ¿Qué haces?"
-    },
-    {
-     "kind": "paragraph",
-     "text": "a) Te niegas a responder."
-    },
-    {
-     "kind": "paragraph",
-     "text": "b) Hablas solo de tu causa sin responder."
-    },
-    {
-     "kind": "paragraph",
-     "text": "c) Respondes brevemente y vuelves con naturalidad a uno de tus mensajes clave."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Respuesta: c) Responder y regresar a tus mensajes mantiene tu credibilidad y tu enfoque."
-    },
-    {
-     "kind": "heading",
      "text": "Mi fortaleza de hoy y mi siguiente mejora"
     },
     {
@@ -4034,38 +3499,7 @@
      "text": "**Cómo se revisa:** el Coach Interactivo analiza tu entrega al instante (ritmo, pausas, muletillas, mensaje y estructura). En autodidacta, tu instructor evalúa tu avance en vivo en las clases 1, 6 y 12; en la mentoría en vivo, además revisa cada entrega con la rúbrica del curso y te envía un informe. Entregar la práctica de cada clase es requisito para tu diploma."
     }
    ],
-   "quiz": [
-    {
-     "question": "Vas a grabar un video de 30 segundos sobre tu causa. ¿Dónde va la idea principal?",
-     "options": [
-      "En los primeros tres segundos.",
-      "Al final, como sorpresa.",
-      "No importa, si el video se ve bien."
-     ],
-     "answer": "a",
-     "explanation": "En los videos cortos la atención se decide al inicio."
-    },
-    {
-     "question": "En una entrevista de radio, ¿qué ajuste es más importante?",
-     "options": [
-      "Usar muchos gestos con las manos.",
-      "Que la voz cargue todo el mensaje: describir, sonreír al hablar y evitar referencias visuales.",
-      "Hablar lo más rápido posible para aprovechar el tiempo."
-     ],
-     "answer": "b",
-     "explanation": "En radio no hay imagen; la voz y las descripciones hacen todo el trabajo."
-    },
-    {
-     "question": "En una entrevista con medios te preguntan algo fuera de tema. ¿Qué haces?",
-     "options": [
-      "Te niegas a responder.",
-      "Hablas solo de tu causa sin responder.",
-      "Respondes brevemente y vuelves con naturalidad a uno de tus mensajes clave."
-     ],
-     "answer": "c",
-     "explanation": "Responder y regresar a tus mensajes mantiene tu credibilidad y tu enfoque."
-    }
-   ],
+   "quiz": [],
    "assignment": {
     "prompt": "Video vertical sobre tu causa: la idea principal en los primeros tres segundos, una sola idea y una invitación al final.",
     "minSeconds": 25,
@@ -4334,70 +3768,6 @@
     },
     {
      "kind": "heading",
-     "text": "Comprueba lo aprendido"
-    },
-    {
-     "kind": "paragraph",
-     "text": "El jurado te hace una repregunta que contradice tu respuesta anterior. ¿Qué haces?"
-    },
-    {
-     "kind": "paragraph",
-     "text": "a) Repetir tu respuesta con más fuerza."
-    },
-    {
-     "kind": "paragraph",
-     "text": "b) Pensar, reconocer lo que tenga de razón y responder con calma."
-    },
-    {
-     "kind": "paragraph",
-     "text": "c) Cambiar por completo de opinión para quedar bien."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Respuesta: b) Una repregunta es una oportunidad para mostrar criterio, no un ataque."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Terminaste tu respuesta y hay un silencio. ¿Qué conviene hacer?"
-    },
-    {
-     "kind": "paragraph",
-     "text": "a) Seguir hablando para llenar el silencio."
-    },
-    {
-     "kind": "paragraph",
-     "text": "b) Preguntar si tu respuesta fue buena."
-    },
-    {
-     "kind": "paragraph",
-     "text": "c) Cerrar con una frase clara y esperar con serenidad la siguiente pregunta."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Respuesta: c) Alargar la respuesta por nervios suele debilitarla."
-    },
-    {
-     "kind": "paragraph",
-     "text": "¿De dónde salen la mayoría de las preguntas de la entrevista privada?"
-    },
-    {
-     "kind": "paragraph",
-     "text": "a) De tu ficha de inscripción, tu historia y tu causa."
-    },
-    {
-     "kind": "paragraph",
-     "text": "b) De temas que nadie puede anticipar."
-    },
-    {
-     "kind": "paragraph",
-     "text": "c) Solo de noticias internacionales."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Respuesta: a) Revisar tu ficha como si fueras el jurado te prepara para la mayoría de las preguntas."
-    },
-    {
-     "kind": "heading",
      "text": "Mi fortaleza de hoy y mi siguiente mejora"
     },
     {
@@ -4493,38 +3863,7 @@
      "text": "**Cómo se revisa:** el Coach Interactivo analiza tu entrega al instante (ritmo, pausas, muletillas, mensaje y estructura). En autodidacta, tu instructor evalúa tu avance en vivo en las clases 1, 6 y 12; en la mentoría en vivo, además revisa cada entrega con la rúbrica del curso y te envía un informe. Entregar la práctica de cada clase es requisito para tu diploma."
     }
    ],
-   "quiz": [
-    {
-     "question": "El jurado te hace una repregunta que contradice tu respuesta anterior. ¿Qué haces?",
-     "options": [
-      "Repetir tu respuesta con más fuerza.",
-      "Pensar, reconocer lo que tenga de razón y responder con calma.",
-      "Cambiar por completo de opinión para quedar bien."
-     ],
-     "answer": "b",
-     "explanation": "Una repregunta es una oportunidad para mostrar criterio, no un ataque."
-    },
-    {
-     "question": "Terminaste tu respuesta y hay un silencio. ¿Qué conviene hacer?",
-     "options": [
-      "Seguir hablando para llenar el silencio.",
-      "Preguntar si tu respuesta fue buena.",
-      "Cerrar con una frase clara y esperar con serenidad la siguiente pregunta."
-     ],
-     "answer": "c",
-     "explanation": "Alargar la respuesta por nervios suele debilitarla."
-    },
-    {
-     "question": "¿De dónde salen la mayoría de las preguntas de la entrevista privada?",
-     "options": [
-      "De tu ficha de inscripción, tu historia y tu causa.",
-      "De temas que nadie puede anticipar.",
-      "Solo de noticias internacionales."
-     ],
-     "answer": "a",
-     "explanation": "Revisar tu ficha como si fueras el jurado te prepara para la mayoría de las preguntas."
-    }
-   ],
+   "quiz": [],
    "assignment": {
     "prompt": "Responde «¿Por qué deberíamos elegirte a ti?» con el método de cuatro pasos.",
     "minSeconds": 45,
@@ -4801,70 +4140,6 @@
     },
     {
      "kind": "heading",
-     "text": "Comprueba lo aprendido"
-    },
-    {
-     "kind": "paragraph",
-     "text": "Te preguntan qué cambiarías del mundo y tienes 30 segundos. ¿Qué estrategia es mejor?"
-    },
-    {
-     "kind": "paragraph",
-     "text": "a) Mencionar varios problemas para mostrar que conoces muchos temas."
-    },
-    {
-     "kind": "paragraph",
-     "text": "b) Elegir una sola idea, sostenerla con un recurso y cerrar con una frase propia."
-    },
-    {
-     "kind": "paragraph",
-     "text": "c) Agradecer la pregunta y hablar de tu experiencia en el certamen."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Respuesta: b) En poco tiempo, una idea bien desarrollada se recuerda más que muchas mencionadas."
-    },
-    {
-     "kind": "paragraph",
-     "text": "¿Por qué es tan importante el cierre de tu respuesta?"
-    },
-    {
-     "kind": "paragraph",
-     "text": "a) Porque el jurado solo escucha el final."
-    },
-    {
-     "kind": "paragraph",
-     "text": "b) Porque es el momento para agradecer."
-    },
-    {
-     "kind": "paragraph",
-     "text": "c) Porque lo último que dices pesa mucho en cómo se recuerda tu respuesta."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Respuesta: c) La investigación sobre memoria muestra que el final influye mucho en lo que recordamos."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Te dan 30 segundos para responder. ¿Para cuánto tiempo conviene entrenar?"
-    },
-    {
-     "kind": "paragraph",
-     "text": "a) Para unos 25 segundos, de modo que tu cierre no quede cortado."
-    },
-    {
-     "kind": "paragraph",
-     "text": "b) Para 40 segundos, porque suelen dar tiempo extra."
-    },
-    {
-     "kind": "paragraph",
-     "text": "c) Para 30 exactos, sin margen."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Respuesta: a) Terminar un poco antes protege tu frase de cierre."
-    },
-    {
-     "kind": "heading",
      "text": "Mi fortaleza de hoy y mi siguiente mejora"
     },
     {
@@ -4960,38 +4235,7 @@
      "text": "**Cómo se revisa:** el Coach Interactivo analiza tu entrega al instante (ritmo, pausas, muletillas, mensaje y estructura). En autodidacta, tu instructor evalúa tu avance en vivo en las clases 1, 6 y 12; en la mentoría en vivo, además revisa cada entrega con la rúbrica del curso y te envía un informe. Entregar la práctica de cada clase es requisito para tu diploma."
     }
    ],
-   "quiz": [
-    {
-     "question": "Te preguntan qué cambiarías del mundo y tienes 30 segundos. ¿Qué estrategia es mejor?",
-     "options": [
-      "Mencionar varios problemas para mostrar que conoces muchos temas.",
-      "Elegir una sola idea, sostenerla con un recurso y cerrar con una frase propia.",
-      "Agradecer la pregunta y hablar de tu experiencia en el certamen."
-     ],
-     "answer": "b",
-     "explanation": "En poco tiempo, una idea bien desarrollada se recuerda más que muchas mencionadas."
-    },
-    {
-     "question": "¿Por qué es tan importante el cierre de tu respuesta?",
-     "options": [
-      "Porque el jurado solo escucha el final.",
-      "Porque es el momento para agradecer.",
-      "Porque lo último que dices pesa mucho en cómo se recuerda tu respuesta."
-     ],
-     "answer": "c",
-     "explanation": "La investigación sobre memoria muestra que el final influye mucho en lo que recordamos."
-    },
-    {
-     "question": "Te dan 30 segundos para responder. ¿Para cuánto tiempo conviene entrenar?",
-     "options": [
-      "Para unos 25 segundos, de modo que tu cierre no quede cortado.",
-      "Para 40 segundos, porque suelen dar tiempo extra.",
-      "Para 30 exactos, sin margen."
-     ],
-     "answer": "a",
-     "explanation": "Terminar un poco antes protege tu frase de cierre."
-    }
-   ],
+   "quiz": [],
    "assignment": {
     "prompt": "Pregunta final: responde una pregunta al azar del Anexo A como si estuvieras en el escenario.",
     "minSeconds": 35,
@@ -5244,67 +4488,155 @@
     },
     {
      "kind": "heading",
-     "text": "Comprueba lo aprendido"
+     "text": "Evaluación final"
     },
     {
      "kind": "paragraph",
-     "text": "Faltan cuatro semanas para tu certamen. ¿Qué plan de práctica es más efectivo?"
+     "text": "Esta evaluación integra todo el curso, con énfasis en las clases 7 a 12: criterio y debate, lenguaje corporal, medios, entrevista, pregunta final y tu plan hacia el certamen. Cada pregunta es un caso: decide como lo haría una candidata preparada."
     },
     {
      "kind": "paragraph",
-     "text": "a) Practicar todo el día anterior al certamen."
+     "text": "Preparas tu postura sobre el uso de redes sociales en adolescentes y notas que solo has leído artículos que confirman lo que ya pensabas. ¿Qué haces antes de la entrevista?"
     },
     {
      "kind": "paragraph",
-     "text": "b) Sesiones breves varios días a la semana, con ejercicios y horarios definidos."
+     "text": "a) Nada: si tu postura es firme, eso es lo que el jurado quiere ver."
     },
     {
      "kind": "paragraph",
-     "text": "c) Esperar a sentirte inspirada para practicar."
+     "text": "b) Memorizas los mejores argumentos de esos artículos para sonar más convincente."
     },
     {
      "kind": "paragraph",
-     "text": "Respuesta: b) La práctica distribuida y planeada fija mejor lo aprendido."
+     "text": "c) Te haces las preguntas socráticas, como “¿qué diría quien piensa distinto?” y “¿qué me haría cambiar de opinión?”, y buscas la mejor versión de la postura contraria."
     },
     {
      "kind": "paragraph",
-     "text": "¿Para qué sirve comparar tu diagnóstico con tu simulación final?"
+     "text": "d) Cambias tu postura por la contraria para mostrar que tienes una mente abierta."
     },
     {
      "kind": "paragraph",
-     "text": "a) Para ver con evidencia qué cambió y decidir qué seguir entrenando."
+     "text": "Respuesta: c) Leer solo lo que te da la razón es sesgo de confirmación; las preguntas socráticas activan el pensamiento lento y te preparan para reconocer la otra postura con respeto, que es lo que demuestra criterio."
     },
     {
      "kind": "paragraph",
-     "text": "b) Para demostrar que ya no necesitas practicar."
+     "text": "Te entrevistan en vivo en un programa de radio sobre tu proyecto de huertos escolares. ¿Qué ajuste es el más importante?"
     },
     {
      "kind": "paragraph",
-     "text": "c) Para borrar la grabación de la clase 1."
+     "text": "a) Describir con imágenes verbales lo que haces y sonreír al hablar, porque nadie te ve."
     },
     {
      "kind": "paragraph",
-     "text": "Respuesta: a) La comparación con la misma rúbrica muestra tu avance y tus siguientes prioridades."
+     "text": "b) Señalar tus fotos en redes sociales para que la audiencia las busque mientras hablas."
     },
     {
      "kind": "paragraph",
-     "text": "¿Cuál de estas intenciones tiene más probabilidad de cumplirse?"
+     "text": "c) Hablar como en un auditorio, con mucho volumen y pausas muy largas."
     },
     {
      "kind": "paragraph",
-     "text": "a) “Voy a practicar más”."
+     "text": "d) Leer un texto preparado palabra por palabra para no equivocarte, ya que en radio nadie verá que estás leyendo."
     },
     {
      "kind": "paragraph",
-     "text": "b) “Ojalá tenga tiempo para practicar”."
+     "text": "Respuesta: a) En radio la voz carga todo el mensaje: describe, evita referencias visuales y deja que la sonrisa se escuche; cada medio cambia la forma de recibir una idea y adaptarte a él es parte de comunicar bien."
     },
     {
      "kind": "paragraph",
-     "text": "c) “Los lunes a las 8 p. m. practico la pregunta final durante 15 minutos”."
+     "text": "En la entrevista privada dices que quieres ampliar tu programa a todo el estado. Un jurado repregunta: “¿Y si no tuvieras presupuesto?”. ¿Cómo respondes?"
     },
     {
      "kind": "paragraph",
-     "text": "Respuesta: c) Definir cuándo, dónde y qué harás aumenta la probabilidad de cumplirlo."
+     "text": "a) Le aseguras que conseguirás patrocinadores y el apoyo del gobierno estatal, aunque todavía no tengas ningún compromiso firme de su parte."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) Repites tu propuesta original con más énfasis, para mostrar convicción."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) Te defiendes explicando que el presupuesto no es responsabilidad de una candidata."
+    },
+    {
+     "kind": "paragraph",
+     "text": "d) Agradeces con la mirada, piensas un momento, reconoces lo que tiene de razón y respondes con calma qué harías."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: d) Una repregunta no es un ataque, es una oportunidad para mostrar criterio; prometer lo que no tienes es inventar, repetir no responde y ponerte a la defensiva resta credibilidad."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Terminas tu respuesta a “¿por qué deberíamos elegirte?” con una frase clara, pero el jurado se queda en silencio unos segundos. ¿Qué haces?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) Sigues hablando y agregas más razones para llenar el silencio."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) Guardas silencio, sostienes la mirada con calma y esperas la siguiente pregunta."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) Preguntas al jurado si tu respuesta fue suficiente o si quieren que la amplíes con otro ejemplo de tu experiencia."
+    },
+    {
+     "kind": "paragraph",
+     "text": "d) Repites tu respuesta con otras palabras para asegurarte de que quedó clara."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: b) El cuarto paso del método es cerrar y entregar la palabra: terminar con una frase clara y guardar silencio; seguir hablando por nervios diluye tu cierre y transmite inseguridad."
+    },
+    {
+     "kind": "paragraph",
+     "text": "En la pregunta final te dan 30 segundos. ¿Cómo entrenas y respondes?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) Entrenas para terminar en unos 25 segundos con postura, desarrollo con un recurso y un cierre propio, sin frases de relleno."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) Empiezas con “Es una excelente pregunta” para ganar unos segundos de reflexión."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) Usas los 30 segundos completos y, si te cortan, el jurado entiende que tenías más que decir."
+    },
+    {
+     "kind": "paragraph",
+     "text": "d) Cierras con “todos debemos unirnos para luchar por nuestros sueños”, porque es una idea universal."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: a) Si te cortan pierdes tu frase más importante, y por la regla del pico y el final el cierre pesa mucho en la memoria; las frases vacías las ha escuchado el jurado cientos de veces y no dicen nada tuyo."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Faltan 30 días para tu certamen. ¿Qué plan te prepara mejor según lo que aprendiste?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) Practicar poco las primeras semanas y hacer un maratón de ensayos los últimos tres días."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) Estudiar temas nuevos de actualidad la víspera para llegar con información fresca."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) Una pregunta de la ruleta grabada cada día con día y hora fijos, una simulación completa por semana y, la víspera, solo repasar tu primera frase, respirar y dormir."
+    },
+    {
+     "kind": "paragraph",
+     "text": "d) Ensayar solo la pregunta final, porque es el momento que más pesa en la calificación."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: c) La práctica distribuida fija mejor que la concentrada y las intenciones de implementación con día y hora aumentan el cumplimiento; la víspera no se aprende nada nuevo, y el jurado te evalúa en presentación, entrevista y pregunta final."
     },
     {
      "kind": "heading",
@@ -5405,34 +4737,70 @@
    ],
    "quiz": [
     {
-     "question": "Faltan cuatro semanas para tu certamen. ¿Qué plan de práctica es más efectivo?",
+     "question": "Preparas tu postura sobre el uso de redes sociales en adolescentes y notas que solo has leído artículos que confirman lo que ya pensabas. ¿Qué haces antes de la entrevista?",
      "options": [
-      "Practicar todo el día anterior al certamen.",
-      "Sesiones breves varios días a la semana, con ejercicios y horarios definidos.",
-      "Esperar a sentirte inspirada para practicar."
-     ],
-     "answer": "b",
-     "explanation": "La práctica distribuida y planeada fija mejor lo aprendido."
-    },
-    {
-     "question": "¿Para qué sirve comparar tu diagnóstico con tu simulación final?",
-     "options": [
-      "Para ver con evidencia qué cambió y decidir qué seguir entrenando.",
-      "Para demostrar que ya no necesitas practicar.",
-      "Para borrar la grabación de la clase 1."
-     ],
-     "answer": "a",
-     "explanation": "La comparación con la misma rúbrica muestra tu avance y tus siguientes prioridades."
-    },
-    {
-     "question": "¿Cuál de estas intenciones tiene más probabilidad de cumplirse?",
-     "options": [
-      "“Voy a practicar más”.",
-      "“Ojalá tenga tiempo para practicar”.",
-      "“Los lunes a las 8 p. m. practico la pregunta final durante 15 minutos”."
+      "Nada: si tu postura es firme, eso es lo que el jurado quiere ver.",
+      "Memorizas los mejores argumentos de esos artículos para sonar más convincente.",
+      "Te haces las preguntas socráticas, como “¿qué diría quien piensa distinto?” y “¿qué me haría cambiar de opinión?”, y buscas la mejor versión de la postura contraria.",
+      "Cambias tu postura por la contraria para mostrar que tienes una mente abierta."
      ],
      "answer": "c",
-     "explanation": "Definir cuándo, dónde y qué harás aumenta la probabilidad de cumplirlo."
+     "explanation": "Leer solo lo que te da la razón es sesgo de confirmación; las preguntas socráticas activan el pensamiento lento y te preparan para reconocer la otra postura con respeto, que es lo que demuestra criterio."
+    },
+    {
+     "question": "Te entrevistan en vivo en un programa de radio sobre tu proyecto de huertos escolares. ¿Qué ajuste es el más importante?",
+     "options": [
+      "Describir con imágenes verbales lo que haces y sonreír al hablar, porque nadie te ve.",
+      "Señalar tus fotos en redes sociales para que la audiencia las busque mientras hablas.",
+      "Hablar como en un auditorio, con mucho volumen y pausas muy largas.",
+      "Leer un texto preparado palabra por palabra para no equivocarte, ya que en radio nadie verá que estás leyendo."
+     ],
+     "answer": "a",
+     "explanation": "En radio la voz carga todo el mensaje: describe, evita referencias visuales y deja que la sonrisa se escuche; cada medio cambia la forma de recibir una idea y adaptarte a él es parte de comunicar bien."
+    },
+    {
+     "question": "En la entrevista privada dices que quieres ampliar tu programa a todo el estado. Un jurado repregunta: “¿Y si no tuvieras presupuesto?”. ¿Cómo respondes?",
+     "options": [
+      "Le aseguras que conseguirás patrocinadores y el apoyo del gobierno estatal, aunque todavía no tengas ningún compromiso firme de su parte.",
+      "Repites tu propuesta original con más énfasis, para mostrar convicción.",
+      "Te defiendes explicando que el presupuesto no es responsabilidad de una candidata.",
+      "Agradeces con la mirada, piensas un momento, reconoces lo que tiene de razón y respondes con calma qué harías."
+     ],
+     "answer": "d",
+     "explanation": "Una repregunta no es un ataque, es una oportunidad para mostrar criterio; prometer lo que no tienes es inventar, repetir no responde y ponerte a la defensiva resta credibilidad."
+    },
+    {
+     "question": "Terminas tu respuesta a “¿por qué deberíamos elegirte?” con una frase clara, pero el jurado se queda en silencio unos segundos. ¿Qué haces?",
+     "options": [
+      "Sigues hablando y agregas más razones para llenar el silencio.",
+      "Guardas silencio, sostienes la mirada con calma y esperas la siguiente pregunta.",
+      "Preguntas al jurado si tu respuesta fue suficiente o si quieren que la amplíes con otro ejemplo de tu experiencia.",
+      "Repites tu respuesta con otras palabras para asegurarte de que quedó clara."
+     ],
+     "answer": "b",
+     "explanation": "El cuarto paso del método es cerrar y entregar la palabra: terminar con una frase clara y guardar silencio; seguir hablando por nervios diluye tu cierre y transmite inseguridad."
+    },
+    {
+     "question": "En la pregunta final te dan 30 segundos. ¿Cómo entrenas y respondes?",
+     "options": [
+      "Entrenas para terminar en unos 25 segundos con postura, desarrollo con un recurso y un cierre propio, sin frases de relleno.",
+      "Empiezas con “Es una excelente pregunta” para ganar unos segundos de reflexión.",
+      "Usas los 30 segundos completos y, si te cortan, el jurado entiende que tenías más que decir.",
+      "Cierras con “todos debemos unirnos para luchar por nuestros sueños”, porque es una idea universal."
+     ],
+     "answer": "a",
+     "explanation": "Si te cortan pierdes tu frase más importante, y por la regla del pico y el final el cierre pesa mucho en la memoria; las frases vacías las ha escuchado el jurado cientos de veces y no dicen nada tuyo."
+    },
+    {
+     "question": "Faltan 30 días para tu certamen. ¿Qué plan te prepara mejor según lo que aprendiste?",
+     "options": [
+      "Practicar poco las primeras semanas y hacer un maratón de ensayos los últimos tres días.",
+      "Estudiar temas nuevos de actualidad la víspera para llegar con información fresca.",
+      "Una pregunta de la ruleta grabada cada día con día y hora fijos, una simulación completa por semana y, la víspera, solo repasar tu primera frase, respirar y dormir.",
+      "Ensayar solo la pregunta final, porque es el momento que más pesa en la calificación."
+     ],
+     "answer": "c",
+     "explanation": "La práctica distribuida fija mejor que la concentrada y las intenciones de implementación con día y hora aumentan el cumplimiento; la víspera no se aprende nada nuevo, y el jurado te evalúa en presentación, entrevista y pregunta final."
     }
    ],
    "assignment": {
@@ -5789,6 +5157,373 @@
     {
      "kind": "prompt",
      "text": "¿Qué requisito del diploma te va a costar más trabajo y cómo te vas a organizar para cumplirlo?"
+    }
+   ]
+  },
+  {
+   "id": "intro-9",
+   "kind": "introduction",
+   "title": "Evaluación diagnóstica",
+   "blocks": [
+    {
+     "kind": "heading",
+     "text": "Evaluación diagnóstica"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Este es tu punto de partida: no cuenta para tu calificación, así que responde sin consultar nada y con lo que hoy harías de verdad frente al jurado. Al final del curso volverás a estas mismas preguntas para ver cuánto avanzaste."
+    },
+    {
+     "kind": "paragraph",
+     "text": "En la presentación oficial tienes que decir tu nombre y una frase sobre ti. ¿Qué inicio hará que el jurado te recuerde?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) “Soy Mariana, tengo 22 años, estudio Administración en la universidad de mi estado y me encanta viajar y leer.”"
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) “Soy Mariana y represento a una comunidad que convirtió un basurero en un parque.”"
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) “Soy Mariana y estoy muy emocionada y agradecida de estar aquí con todas ustedes.”"
+    },
+    {
+     "kind": "paragraph",
+     "text": "d) “Soy Mariana y mi sueño desde niña siempre ha sido llevar esta corona.”"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: b) La primera frase debe decir una idea que solo tú puedes decir; los datos de currículum, el agradecimiento y el sueño genérico los dicen casi todas las participantes y no dejan nada propio en la memoria del jurado."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Estás tras bambalinas a punto de salir a la final; sientes el corazón acelerado y las manos frías. ¿Qué te ayuda más según la evidencia?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) Repetirte “cálmate, no estés nerviosa” hasta que la sensación desaparezca."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) Repasar mentalmente, una por una, todas las respuestas que memorizaste para llegar segura de no olvidar ninguna frase importante."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) Pensar que si el jurado nota tus nervios perderás puntos, para obligarte a concentrarte."
+    },
+    {
+     "kind": "paragraph",
+     "text": "d) Hacer tres respiraciones lentas 4-6, bajar los hombros y decirte “estoy emocionada, mi cuerpo se está preparando”."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: d) Reinterpretar la activación como entusiasmo funciona mejor que intentar calmarse, y la respiración lenta se asocia con mayor calma; además, los nervios se notan mucho menos de lo que crees."
+    },
+    {
+     "kind": "paragraph",
+     "text": "En el ensayo general te dan el micrófono de mano y notas que tu voz se oye débil en el auditorio. ¿Qué ajuste es el correcto?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) Sostener el micrófono a unos cinco centímetros de la boca, siempre a la misma distancia, y apoyar el volumen en la respiración."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) Subir el tono de voz para sonar más fuerte y segura, y acercar el micrófono a los labios cada vez que quieras dar énfasis a una idea."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) Hablar más rápido para transmitir energía y llenar el espacio."
+    },
+    {
+     "kind": "paragraph",
+     "text": "d) Alejar el micrófono y gritar un poco para que el sonido sea más natural."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: a) El micrófono amplifica lo que haces: con distancia constante y volumen que nace de la respiración suenas firme; subir el tono por nervios o acelerar hace que todo el auditorio escuche tu inseguridad."
+    },
+    {
+     "kind": "paragraph",
+     "text": "En la entrevista privada, una jurada empieza una pregunta y tú ya sabes de qué va. ¿Qué haces?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) Empiezas a responder en cuanto entiendes el tema para mostrar agilidad mental."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) Sonríes y asientes con energía mientras piensas tu respuesta en paralelo."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) Escuchas la pregunta completa, haces una pausa breve y, si hace falta, la parafraseas antes de responder."
+    },
+    {
+     "kind": "paragraph",
+     "text": "d) Contestas con la respuesta que ya tenías memorizada sobre ese tema, porque así evitas titubeos y muletillas frente al jurado."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: c) Escuchar completo, pausar y parafrasear evita contestar otra cosa y demuestra respeto; adelantarte hace que pierdas matices y termines respondiendo una pregunta que no te hicieron."
+    },
+    {
+     "kind": "paragraph",
+     "text": "El jurado te pregunta: “¿Qué significa para ti el liderazgo?”. ¿Cuál es el mejor inicio?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) “Es una muy buena pregunta. El liderazgo es algo muy importante en la sociedad actual…”"
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) “Para mí, liderar es hacer que otras personas crean que pueden. Lo aprendí coordinando a quince voluntarias…”"
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) “Hay muchas definiciones de liderazgo y todas son válidas; depende de cada persona, de su historia, de su cultura y de su contexto…”"
+    },
+    {
+     "kind": "paragraph",
+     "text": "d) “El liderazgo es un concepto que ha cambiado mucho a lo largo de la historia…”"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: b) Responde primero: tu postura en la primera frase y enseguida un ejemplo real; los rodeos y las generalidades consumen tu tiempo y, cuando llegas a la idea, ya perdió fuerza."
+    },
+    {
+     "kind": "paragraph",
+     "text": "En la entrevista te preguntan tu opinión sobre una reforma de ley que no conoces bien. ¿Cuál es la mejor respuesta?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) Reconocer que no la conoces a fondo, compartir el principio con el que la evaluarías y conectar con algo que sí conoces."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) Dar una opinión segura y detallada sobre la reforma, porque admitir frente al jurado que no sabes algo siempre te resta puntos."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) Decir solo “no conozco esa ley” y esperar la siguiente pregunta."
+    },
+    {
+     "kind": "paragraph",
+     "text": "d) Cambiar de tema hacia tu causa social, sin mencionar la ley."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: a) Inventar es peor que reconocer lo que no sabes; la salida honesta y elegante muestra cómo piensas, mientras que quedarte en “no sé” o esquivar la pregunta deja al jurado sin nada que evaluar."
+    },
+    {
+     "kind": "paragraph",
+     "text": "En la pregunta final te piden tu postura sobre un tema que divide opiniones. ¿Qué respuesta demuestra más criterio?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) La que defiende tu postura con fuerza y usa “todos” y “nunca” para sonar convencida."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) La que evita tomar postura para no incomodar a ningún miembro del jurado."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) La que señala los errores de quienes piensan distinto para reforzar tu argumento."
+    },
+    {
+     "kind": "paragraph",
+     "text": "d) La que reconoce primero la mejor versión de la postura contraria y después explica la tuya con respeto."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: d) Reconocer la otra postura antes de dar la tuya demuestra madurez y te da credibilidad; los absolutos son fáciles de cuestionar, descalificar resta respeto y no tomar postura no muestra criterio."
+    },
+    {
+     "kind": "paragraph",
+     "text": "En la entrevista te preguntan sobre la violencia contra las mujeres en tu estado. ¿Qué expresión acompaña mejor tu respuesta?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) Tu sonrisa de escenario, porque el jurado espera verte radiante en todo momento."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) Una sonrisa leve y constante durante toda la respuesta, para no verte tensa ni insegura frente a un tema tan delicado."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) Una expresión seria y empática, con la sonrisa solo cuando lo que dices la justifique."
+    },
+    {
+     "kind": "paragraph",
+     "text": "d) Un rostro neutro e inexpresivo para no exagerar tus emociones."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: c) La sonrisa auténtica sigue al contenido; sonreír al hablar de un tema doloroso resta credibilidad, y el jurado reconoce la sonrisa fija que no cambia con lo que dices."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Te invitan a un noticiero de televisión para hablar de tu causa. ¿Cómo te preparas?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) Defines tus tres mensajes clave y entrenas respuestas de 15 a 30 segundos que digan lo importante desde el inicio."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) Preparas una explicación completa y detallada de tu causa, con antecedentes y cifras, para que no quede ninguna duda en la audiencia."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) Te concentras sobre todo en tu imagen, porque en televisión lo visual es lo que cuenta."
+    },
+    {
+     "kind": "paragraph",
+     "text": "d) Improvisas para sonar natural, ya que preparar mensajes te hará sonar ensayada."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: a) En televisión las ideas deben estar listas en segundos: si te interrumpen, ya dijiste lo importante; los mensajes clave te dan un hilo al que volver, y la imagen ayuda pero no sustituye al mensaje."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Te dan 45 segundos para la pregunta final. ¿Qué estructura te da la mejor oportunidad?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) Tres ideas distintas, para demostrar que conoces el tema desde varios ángulos."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) Tu postura en una frase, una razón con un recurso de impacto y un cierre breve que regrese a tu idea."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) Agradecer la pregunta, dar contexto del tema para mostrar que lo conoces y terminar con “por eso quiero ser reina”."
+    },
+    {
+     "kind": "paragraph",
+     "text": "d) Una historia emotiva lo más larga posible, para conmover al jurado hasta el último segundo."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: b) En 45 segundos solo cabe una idea central: postura, desarrollo y cierre que se pueda repetir; tres temas se diluyen, las frases de relleno no dicen nada propio y apurar el final arriesga tu mejor frase."
+    }
+   ],
+   "quiz": [
+    {
+     "question": "En la presentación oficial tienes que decir tu nombre y una frase sobre ti. ¿Qué inicio hará que el jurado te recuerde?",
+     "options": [
+      "“Soy Mariana, tengo 22 años, estudio Administración en la universidad de mi estado y me encanta viajar y leer.”",
+      "“Soy Mariana y represento a una comunidad que convirtió un basurero en un parque.”",
+      "“Soy Mariana y estoy muy emocionada y agradecida de estar aquí con todas ustedes.”",
+      "“Soy Mariana y mi sueño desde niña siempre ha sido llevar esta corona.”"
+     ],
+     "answer": "b",
+     "explanation": "La primera frase debe decir una idea que solo tú puedes decir; los datos de currículum, el agradecimiento y el sueño genérico los dicen casi todas las participantes y no dejan nada propio en la memoria del jurado."
+    },
+    {
+     "question": "Estás tras bambalinas a punto de salir a la final; sientes el corazón acelerado y las manos frías. ¿Qué te ayuda más según la evidencia?",
+     "options": [
+      "Repetirte “cálmate, no estés nerviosa” hasta que la sensación desaparezca.",
+      "Repasar mentalmente, una por una, todas las respuestas que memorizaste para llegar segura de no olvidar ninguna frase importante.",
+      "Pensar que si el jurado nota tus nervios perderás puntos, para obligarte a concentrarte.",
+      "Hacer tres respiraciones lentas 4-6, bajar los hombros y decirte “estoy emocionada, mi cuerpo se está preparando”."
+     ],
+     "answer": "d",
+     "explanation": "Reinterpretar la activación como entusiasmo funciona mejor que intentar calmarse, y la respiración lenta se asocia con mayor calma; además, los nervios se notan mucho menos de lo que crees."
+    },
+    {
+     "question": "En el ensayo general te dan el micrófono de mano y notas que tu voz se oye débil en el auditorio. ¿Qué ajuste es el correcto?",
+     "options": [
+      "Sostener el micrófono a unos cinco centímetros de la boca, siempre a la misma distancia, y apoyar el volumen en la respiración.",
+      "Subir el tono de voz para sonar más fuerte y segura, y acercar el micrófono a los labios cada vez que quieras dar énfasis a una idea.",
+      "Hablar más rápido para transmitir energía y llenar el espacio.",
+      "Alejar el micrófono y gritar un poco para que el sonido sea más natural."
+     ],
+     "answer": "a",
+     "explanation": "El micrófono amplifica lo que haces: con distancia constante y volumen que nace de la respiración suenas firme; subir el tono por nervios o acelerar hace que todo el auditorio escuche tu inseguridad."
+    },
+    {
+     "question": "En la entrevista privada, una jurada empieza una pregunta y tú ya sabes de qué va. ¿Qué haces?",
+     "options": [
+      "Empiezas a responder en cuanto entiendes el tema para mostrar agilidad mental.",
+      "Sonríes y asientes con energía mientras piensas tu respuesta en paralelo.",
+      "Escuchas la pregunta completa, haces una pausa breve y, si hace falta, la parafraseas antes de responder.",
+      "Contestas con la respuesta que ya tenías memorizada sobre ese tema, porque así evitas titubeos y muletillas frente al jurado."
+     ],
+     "answer": "c",
+     "explanation": "Escuchar completo, pausar y parafrasear evita contestar otra cosa y demuestra respeto; adelantarte hace que pierdas matices y termines respondiendo una pregunta que no te hicieron."
+    },
+    {
+     "question": "El jurado te pregunta: “¿Qué significa para ti el liderazgo?”. ¿Cuál es el mejor inicio?",
+     "options": [
+      "“Es una muy buena pregunta. El liderazgo es algo muy importante en la sociedad actual…”",
+      "“Para mí, liderar es hacer que otras personas crean que pueden. Lo aprendí coordinando a quince voluntarias…”",
+      "“Hay muchas definiciones de liderazgo y todas son válidas; depende de cada persona, de su historia, de su cultura y de su contexto…”",
+      "“El liderazgo es un concepto que ha cambiado mucho a lo largo de la historia…”"
+     ],
+     "answer": "b",
+     "explanation": "Responde primero: tu postura en la primera frase y enseguida un ejemplo real; los rodeos y las generalidades consumen tu tiempo y, cuando llegas a la idea, ya perdió fuerza."
+    },
+    {
+     "question": "En la entrevista te preguntan tu opinión sobre una reforma de ley que no conoces bien. ¿Cuál es la mejor respuesta?",
+     "options": [
+      "Reconocer que no la conoces a fondo, compartir el principio con el que la evaluarías y conectar con algo que sí conoces.",
+      "Dar una opinión segura y detallada sobre la reforma, porque admitir frente al jurado que no sabes algo siempre te resta puntos.",
+      "Decir solo “no conozco esa ley” y esperar la siguiente pregunta.",
+      "Cambiar de tema hacia tu causa social, sin mencionar la ley."
+     ],
+     "answer": "a",
+     "explanation": "Inventar es peor que reconocer lo que no sabes; la salida honesta y elegante muestra cómo piensas, mientras que quedarte en “no sé” o esquivar la pregunta deja al jurado sin nada que evaluar."
+    },
+    {
+     "question": "En la pregunta final te piden tu postura sobre un tema que divide opiniones. ¿Qué respuesta demuestra más criterio?",
+     "options": [
+      "La que defiende tu postura con fuerza y usa “todos” y “nunca” para sonar convencida.",
+      "La que evita tomar postura para no incomodar a ningún miembro del jurado.",
+      "La que señala los errores de quienes piensan distinto para reforzar tu argumento.",
+      "La que reconoce primero la mejor versión de la postura contraria y después explica la tuya con respeto."
+     ],
+     "answer": "d",
+     "explanation": "Reconocer la otra postura antes de dar la tuya demuestra madurez y te da credibilidad; los absolutos son fáciles de cuestionar, descalificar resta respeto y no tomar postura no muestra criterio."
+    },
+    {
+     "question": "En la entrevista te preguntan sobre la violencia contra las mujeres en tu estado. ¿Qué expresión acompaña mejor tu respuesta?",
+     "options": [
+      "Tu sonrisa de escenario, porque el jurado espera verte radiante en todo momento.",
+      "Una sonrisa leve y constante durante toda la respuesta, para no verte tensa ni insegura frente a un tema tan delicado.",
+      "Una expresión seria y empática, con la sonrisa solo cuando lo que dices la justifique.",
+      "Un rostro neutro e inexpresivo para no exagerar tus emociones."
+     ],
+     "answer": "c",
+     "explanation": "La sonrisa auténtica sigue al contenido; sonreír al hablar de un tema doloroso resta credibilidad, y el jurado reconoce la sonrisa fija que no cambia con lo que dices."
+    },
+    {
+     "question": "Te invitan a un noticiero de televisión para hablar de tu causa. ¿Cómo te preparas?",
+     "options": [
+      "Defines tus tres mensajes clave y entrenas respuestas de 15 a 30 segundos que digan lo importante desde el inicio.",
+      "Preparas una explicación completa y detallada de tu causa, con antecedentes y cifras, para que no quede ninguna duda en la audiencia.",
+      "Te concentras sobre todo en tu imagen, porque en televisión lo visual es lo que cuenta.",
+      "Improvisas para sonar natural, ya que preparar mensajes te hará sonar ensayada."
+     ],
+     "answer": "a",
+     "explanation": "En televisión las ideas deben estar listas en segundos: si te interrumpen, ya dijiste lo importante; los mensajes clave te dan un hilo al que volver, y la imagen ayuda pero no sustituye al mensaje."
+    },
+    {
+     "question": "Te dan 45 segundos para la pregunta final. ¿Qué estructura te da la mejor oportunidad?",
+     "options": [
+      "Tres ideas distintas, para demostrar que conoces el tema desde varios ángulos.",
+      "Tu postura en una frase, una razón con un recurso de impacto y un cierre breve que regrese a tu idea.",
+      "Agradecer la pregunta, dar contexto del tema para mostrar que lo conoces y terminar con “por eso quiero ser reina”.",
+      "Una historia emotiva lo más larga posible, para conmover al jurado hasta el último segundo."
+     ],
+     "answer": "b",
+     "explanation": "En 45 segundos solo cabe una idea central: postura, desarrollo y cierre que se pueda repetir; tres temas se diluyen, las frases de relleno no dicen nada propio y apurar el final arriesga tu mejor frase."
     }
    ]
   }

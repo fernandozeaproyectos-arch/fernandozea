@@ -104,26 +104,6 @@ Mientras lo ves, observa:
 - **Lo que practicaste:** calentamiento vocal, lectura con marcas y el Reto 2 “Lo que me importa”, medido con el Coach Interactivo.
 - **En la siguiente clase:** aprenderás a construir credibilidad y a persuadir paso a paso.
 
-## Comprueba lo aprendido
-
-P: El Coach Interactivo te indica que hablaste a 190 palabras por minuto. ¿Qué te conviene practicar?
-a) Agregar pausas después de cada idea importante.
-b) Hablar más fuerte para compensar.
-c) Quitar contenido sin cambiar el ritmo.
-R: a · Las pausas bajan tu ritmo de manera natural y le dan tiempo a la audiencia para procesar.
-
-P: Notas que tus muletillas aparecen sobre todo al pasar de una idea a otra. ¿Qué estrategia es más efectiva?
-a) Hablar más rápido en esas partes.
-b) Preparar tus transiciones y hacer una pausa en lugar de la muletilla.
-c) Repetir la idea anterior para ganar tiempo.
-R: b · Las muletillas aparecen cuando el cerebro planea; una transición preparada y una pausa resuelven esa necesidad.
-
-P: ¿Qué función tienen las pausas según la investigación sobre el habla espontánea?
-a) Indican que la persona no domina el tema.
-b) Aparecen de forma natural cuando planeamos lo que vamos a decir.
-c) Deben evitarse siempre porque aburren.
-R: b · Las pausas son parte normal de la planeación del habla; usarlas con intención mejora la claridad.
-
 ## Mi fortaleza de hoy y mi siguiente mejora
 
 ? Mi fortaleza de hoy fue…

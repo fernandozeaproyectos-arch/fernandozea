@@ -94,26 +94,6 @@ Mientras lo ves, observa:
 - **Lo que practicaste:** contar tus muletillas, la pausa de dos segundos, una segunda toma y el ejercicio de escuchar y parafrasear.
 - **En la siguiente clase:** aprenderás a responder primero y a desarrollar tus ideas con cinco recursos de impacto.
 
-## Comprueba lo aprendido
-
-P: Notas que dices “este” muchas veces cuando piensas. ¿Qué es lo más efectivo?
-a) Hablar más rápido para no dejar espacios.
-b) Sustituir la muletilla por una pausa breve con la mirada sostenida.
-c) Memorizar toda la respuesta para no tener que pensar.
-R: b · La pausa ocupa el lugar de la muletilla y transmite control.
-
-P: El jurado empieza a hacerte una pregunta larga. ¿Qué conviene hacer?
-a) Empezar a responder en cuanto entiendes el tema.
-b) Escuchar la pregunta completa, hacer una pausa y, si hace falta, parafrasearla.
-c) Responder lo que ya tenías preparado, aunque no sea exactamente lo que preguntaron.
-R: b · Escuchar completo te permite responder la pregunta exacta.
-
-P: ¿Cuál es la mejor forma de empezar a reducir tus muletillas?
-a) Corregir todas al mismo tiempo desde hoy.
-b) Pedir a otra persona que te interrumpa cada vez que digas una.
-c) Grabarte, contar cuáles usas y trabajar primero la más frecuente.
-R: c · Detectar y priorizar una sola muletilla hace el cambio manejable y medible.
-
 ## Mi fortaleza de hoy y mi siguiente mejora
 
 ? Mi fortaleza de hoy fue…

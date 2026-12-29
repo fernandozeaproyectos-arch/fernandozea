@@ -104,26 +104,6 @@ Mientras lo ves, observa:
 - **Lo que practicaste:** auditar tus reuniones, escribir una agenda en preguntas, diseñar la participación y grabar la apertura y el cierre.
 - **En la siguiente clase:** aprenderás a presentar una idea o un proyecto en 60 segundos y en cinco minutos.
 
-## Comprueba lo aprendido
-
-P: Tu reunión semanal consiste en que cada persona lee su avance. ¿Qué cambio tiene más impacto?
-a) Hacerla más larga para que todos tengan tiempo.
-b) Pedir los avances por escrito antes y usar la reunión para decidir lo que necesita conversación.
-c) Cancelar todas las reuniones.
-R: b · Leer información que podría enviarse por escrito consume la reunión. El tiempo juntos se aprovecha para decidir y resolver.
-
-P: En una reunión, el director da su opinión primero y después nadie lo contradice. ¿Qué te conviene hacer la próxima vez?
-a) Pedir que el director hable primero para orientar al grupo.
-b) Recoger opiniones en ronda empezando por quien tiene menos jerarquía, o pedir que todos escriban su postura antes de discutir.
-c) Votar a mano alzada después de que hable el director.
-R: b · Cuando la persona de más jerarquía habla primero, los demás tienden a alinearse. Invertir el orden o pedir opiniones por escrito protege la diversidad de ideas.
-
-P: La reunión terminó con una buena conversación, pero una semana después nadie hizo nada. ¿Qué faltó?
-a) Más tiempo de conversación.
-b) Cerrar con acuerdos explícitos: qué se decidió, quién lo hace y para cuándo, enviados por escrito.
-c) Una presentación más visual.
-R: b · Sin responsables ni fechas, las buenas conversaciones no se convierten en acciones.
-
 ## Mi fortaleza de hoy y mi siguiente mejora
 
 ? Mi fortaleza de hoy fue…

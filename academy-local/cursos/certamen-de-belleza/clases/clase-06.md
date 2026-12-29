@@ -99,25 +99,64 @@ Mientras lo ves, observa:
 - **Lo que practicaste:** asociación inmediata, historias con palabras al azar, temas al azar, cambio de tema y la grabación de tu avance.
 - **En la siguiente clase:** aprenderás a reconocer sesgos, a cuestionar tus ideas y a debatir con respeto.
 
-## Comprueba lo aprendido
+## Evaluación de mitad de curso
+Esta evaluación revisa lo que trabajaste en las clases 1 a 6: primera impresión, seguridad, voz, muletillas, mensajes claros y agilidad mental. Responde pensando en cómo lo aplicarías en tu certamen.
 
-P: Te hacen una pregunta distinta a la que habías preparado. ¿Qué conviene hacer?
-a) Recitar la respuesta preparada aunque no corresponda.
-b) Hacer una pausa, elegir una estructura breve y conectar la pregunta con tus ideas.
-c) Pedir otra pregunta.
-R: b · Una estructura te permite organizar una respuesta nueva en segundos.
+P: Grabas tu presentación diagnóstica y sientes que “te salió bien”, pero la rúbrica marca varias áreas por mejorar. ¿Qué te conviene creer?
+a) Tu sensación, porque tú sabes mejor que nadie lo que quisiste transmitir.
+b) La grabación y la rúbrica, porque con poca práctica tendemos a sobreestimar nuestro desempeño.
+c) Ninguna de las dos por ahora: es mejor esperar a sentirte más segura para evaluarte.
+d) La rúbrica solo en lo técnico, porque el carisma y la presencia escénica no se pueden medir con ninguna herramienta.
+R: b · Quienes tienen menos práctica suelen sobreestimar su desempeño; la grabación y la rúbrica valen más que la sensación de “me salió bien”, y lo que llamamos carisma es la suma de hábitos entrenados.
 
-P: Te preguntan sobre un tema que no conoces. ¿Cuál es la mejor salida?
-a) Reconocerlo, compartir el principio con el que lo analizarías y conectar con algo que conoces.
-b) Inventar un dato para no quedar mal.
-c) Quedarte en silencio hasta que pase el tiempo.
-R: a · La honestidad y el criterio valen más que una respuesta inventada.
+P: En una simulación, al tomar el micrófono sientes que la voz te tiembla. ¿Qué haces en ese momento?
+a) Te disculpas con el jurado, explicas que estás un poco nerviosa y vuelves a empezar la respuesta desde el principio con calma.
+b) Aceleras para terminar pronto y que el temblor dure lo menos posible.
+c) Bajas el ritmo y apoyas la voz en la respiración, sabiendo que el temblor se nota menos de lo que sientes.
+d) Subes el volumen al máximo para que el temblor no se perciba.
+R: c · Lo que se entrena es la conducta, no la sensación: bajar el ritmo y apoyar la voz en el aire estabiliza el sonido, y la ilusión de transparencia te recuerda que tus nervios se notan mucho menos de lo que crees.
 
-P: Según la investigación, ¿cuál es la forma más efectiva de prepararte para preguntas inesperadas?
-a) Releer tus notas muchas veces.
-b) Memorizar un texto para cada posible pregunta.
-c) Practicar en voz alta respondiendo preguntas al azar.
-R: c · Recuperar la información en voz alta fija mejor el aprendizaje que releer.
+P: Faltan tres meses para tu certamen y quieres construir seguridad. ¿Qué escalera de exposición es la más útil?
+a) Practicar solo frente al espejo hasta sentirte totalmente lista para el público.
+b) Ensayar únicamente con tu familia, que te da confianza y no te juzga.
+c) Esperar al ensayo general para enfrentar por primera vez luces y público.
+d) Subir de situaciones pequeñas y frecuentes hasta otras parecidas a la final: luces, público desconocido y tiempo límite.
+R: d · La confianza se construye por escalones y la escalera debe terminar en condiciones parecidas al certamen; si tu único entrenamiento es el día de la final, cada vez será igual de difícil.
+
+P: Vas a decir el mismo texto sobre tu causa en una conversación con una autoridad y después en un auditorio de 500 personas. ¿Qué cambias en el auditorio?
+a) Subes el volumen, bajas el ritmo y alargas las pausas para que la sala alcance a seguirte.
+b) Hablas más rápido para mantener la energía del público.
+c) Mantienes exactamente la misma voz, el mismo volumen y el mismo ritmo, para sonar auténtica y natural en ambos lugares.
+d) Subes el tono de voz para proyectar más seguridad y autoridad.
+R: a · Cada escenario pide un ajuste: en auditorio sube el volumen, baja el ritmo y las pausas se alargan; acelerar o subir el tono por nervios hace que el mensaje se entienda menos.
+
+P: Al contar tus muletillas descubres que usas “este”, “o sea” y “literal”, además de tocarte el cabello. ¿Por dónde empiezas?
+a) Por todas a la vez, para corregirlas lo antes posible.
+b) Por las corporales, como tocarte el cabello, porque el jurado se fija sobre todo en lo que ve y no tanto en lo que escucha.
+c) Por la más frecuente, sustituyéndola con una pausa breve cuando sientas que viene.
+d) Por hablar más rápido, para que no quede espacio para las muletillas.
+R: c · El método es detectar, elegir una y sustituir; trabajar todas a la vez dispersa el esfuerzo, y la pausa, no la velocidad, es lo que reemplaza el silencio incómodo que llenan las muletillas.
+
+P: Quieres mencionar en tu entrevista cuántas niñas no asisten a la escuela, pero no recuerdas la cifra exacta. ¿Qué haces?
+a) Das una cifra aproximada que suene creíble, porque un número preciso impresiona más.
+b) Dices “según la UNESCO, millones de niñas no asisten a la escuela”, sin inventar un número.
+c) Omites cualquier referencia a datos para no arriesgarte.
+d) Dices “según un estudio” y das el número que recuerdes, aunque no estés segura, porque una cifra concreta suena más preparada.
+R: b · Un dato inventado o mal citado te cuesta credibilidad en segundos, sobre todo frente a un jurado que conoce el tema; es mejor una referencia general con fuente que una cifra precisa pero falsa.
+
+P: Para hablar de tu causa tienes una historia conmovedora de una niña de tu programa y una lista de cinco estadísticas. ¿Cómo las combinas?
+a) Cuentas la historia y, si usas un dato, que sea uno solo, breve y al servicio de la historia.
+b) Cuentas la historia y después presentas las cinco estadísticas para demostrar el tamaño del problema.
+c) Presentas solo las estadísticas, porque los datos son más serios que las historias.
+d) Empiezas con las cinco estadísticas para mostrar la magnitud del problema y terminas con la historia para cerrar con emoción.
+R: a · La evidencia del curso muestra que una historia concreta mueve más que las cifras y que, al agregarle estadísticas, la respuesta bajó; un solo dato breve sostiene sin enfriar la conexión.
+
+P: El jurado te pide hablar de cómo ha cambiado tu proyecto social desde que empezaste. Te quedas en blanco. ¿Qué estructura te saca del bloqueo?
+a) Respuesta memorizada palabra por palabra sobre tu proyecto, aunque no responda exactamente.
+b) Qué pasa, por qué importa y qué propones, aunque la pregunta sea sobre tu experiencia.
+c) Una lista de todos los logros de tu proyecto, en orden cronológico, para demostrar cuánto has trabajado desde que empezaste.
+d) Antes, ahora y después: “Antes pensaba…, ahora entiendo…, por eso quiero…”.
+R: d · “Antes, ahora, después” está hecha para hablar de un cambio o de tu proyecto; preparar estructuras en lugar de textos te permite adaptarte cuando la pregunta no es la que esperabas.
 
 ## Mi fortaleza de hoy y mi siguiente mejora
 

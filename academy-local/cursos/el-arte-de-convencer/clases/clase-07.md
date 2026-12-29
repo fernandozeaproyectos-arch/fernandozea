@@ -105,26 +105,6 @@ Mientras lo ves, observa:
 - **Lo que practicaste:** tu inventario de historias, tu índice por mensaje y una historia contada en tres duraciones y en video vertical.
 - **En la siguiente clase:** conocerás la psicología de la influencia y dónde está su límite ético.
 
-## Comprueba lo aprendido
-
-P: Tienes 40 historias anotadas por fecha y mañana debes hablar sobre la importancia de escuchar a los clientes. ¿Qué cambio te habría ahorrado más tiempo?
-a) Haber escrito cada historia completa en lugar de en tres líneas.
-b) Haber indexado cada historia por el mensaje que demuestra.
-c) Haber guardado solo historias recientes.
-R: b · El banco sirve cuando buscas por la idea que necesitas probar; la fecha o el tema no te dicen qué historia sostiene tu mensaje.
-
-P: En un video vertical empiezas con: “Antes de contarte esto, déjame explicarte el contexto de mi empresa”. ¿Qué es lo más probable y qué harías?
-a) El público se queda por cortesía; no cambiaría nada.
-b) Muchos se van antes de llegar al conflicto; abriría con el momento de mayor tensión.
-c) El público necesita contexto; lo alargaría para que se entienda mejor.
-R: b · En pantallas de teléfono la decisión de quedarse se toma al inicio; el gancho honesto da una razón para seguir y el contexto se añade después, en una frase.
-
-P: Un colega te contó una experiencia personal dolorosa que ilustra perfectamente tu mensaje. ¿Qué haces?
-a) La cuentas tal cual porque el mensaje es valioso.
-b) La cuentas como si te hubiera pasado a ti para que tenga más fuerza.
-c) Le pides permiso o cambias los detalles que lo identifiquen, y dices que no es tuya.
-R: c · La historia debe pasar la prueba de la luz de la clase 1: contarla de forma honesta, sin apropiarte de vivencias ajenas ni exponer a nadie.
-
 ## Mi fortaleza de hoy y mi siguiente mejora
 
 ? Mi fortaleza de hoy fue…

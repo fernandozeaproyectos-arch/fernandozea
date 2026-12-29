@@ -108,25 +108,64 @@ Saca el promedio de cada grupo: 1 a 3 (pasivo), 4 a 6 (agresivo), 7 y 8 (pasivo-
 - **Lo que practicaste:** tus tres frases asertivas y el reto integrador: la conversación que habías postergado, grabada y evaluada.
 - **En la siguiente clase:** aprenderás a decir lo difícil sin herir.
 
-## Comprueba lo aprendido
+## Evaluación de mitad de curso
+Esta evaluación revisa lo que trabajaste en las clases 1 a 6: tu mapa de comunicación, cómo viaja un mensaje, claridad, lenguaje no verbal, escucha y asertividad. Responde pensando en cómo lo aplicarías hoy.
 
-P: Un colega te pide por cuarta vez que hagas su parte del reporte. Ya le dijiste que no y vuelve a insistir con nuevos argumentos. ¿Qué respuesta es asertiva?
-a) “Está bien, lo hago, pero es la última vez.”
-b) “Entiendo que estás presionado. Aun así, no voy a poder hacerlo.”
-c) “¿Otra vez? Deberías organizarte mejor.”
-R: b · Aplica el disco rayado (Smith, 1975): reconoce al otro y repite el no sin nuevas justificaciones. La primera respuesta es pasiva y la tercera, agresiva.
+P: Una amiga te dice que no le sirve practicar conversaciones en voz alta porque ella “es visual” y solo aprende viendo videos. ¿Qué le responderías con base en el curso?
+a) Que tiene razón: si es visual, conviene que solo vea ejemplos de buenas conversaciones en video y evite practicar en voz alta con otras personas.
+b) Que haga un test para confirmar su estilo antes de decidir cómo practicar.
+c) Que adaptar el aprendizaje a supuestos estilos no tiene respaldo y que las habilidades de comunicación se aprenden haciéndolas.
+d) Que combine videos con lecturas, pero sin practicar en voz alta para no incomodarse.
+R: c · La revisión de la evidencia no encontró respaldo para enseñar según estilos visual, auditivo o kinestésico; las habilidades de comunicación se aprenden practicándolas, con retroalimentación.
 
-P: En una junta, alguien dice que tu propuesta “no tiene ni pies ni cabeza”. ¿Cuál es la respuesta más asertiva?
-a) Guardar silencio y luego comentar con otros que esa persona nunca aporta nada.
-b) “Puede que no la haya explicado bien. ¿Qué parte te parece más débil? Me interesa revisarla.”
-c) “Pues la tuya tampoco es brillante.”
-R: b · Es un banco de niebla: reconoce la parte posible de la crítica y abre la conversación sin atacar. La primera es pasivo-agresiva y la tercera, agresiva.
+P: Antes de enviar un correo importante a tu director, revisas quién lo dice, qué dice, a quién, por qué canal… ¿Qué pregunta solemos olvidar y es la más importante?
+a) ¿Con qué efecto?, es decir, qué quiero que pase después.
+b) ¿Con qué palabras exactas?, para sonar más profesional.
+c) ¿A qué hora?, para que lo lea en el mejor momento del día.
+d) ¿Con copia a quién?, para que quede constancia.
+R: a · En la secuencia de cinco preguntas, la última, ¿con qué efecto?, es la que más se olvida; comunicar es lograr que algo llegue y produzca un efecto, no solo decirlo.
 
-P: Una persona dice: “Yo soy muy asertiva: le digo a cada quien sus verdades en la cara, me duela a quien me duela”. ¿Qué es lo más preciso?
-a) Tiene razón: la asertividad es decir todo sin filtro.
-b) Describe un estilo más cercano a la agresividad: la asertividad incluye respetar los derechos y necesidades del otro.
-c) Es asertiva solo si lo dice con una sonrisa.
-R: b · Alberti y Emmons (1970) definen la asertividad como expresarte sin violar los derechos de los demás. Y el exceso de asertividad también se evalúa mal (Ames y Flynn, 2007).
+P: Debes explicarle un proceso técnico a un cliente de otra generación y otra profesión. ¿Qué implica el modelo del campo de experiencia?
+a) Que basta con hablar más despacio para que entienda.
+b) Que conviene usar los términos técnicos correctos para demostrar tu dominio del tema.
+c) Que es responsabilidad del cliente preguntar lo que no entienda.
+d) Que la zona donde sus experiencias se tocan es más pequeña, así que necesitas explicar más, con ejemplos de su mundo, y buscar su retroalimentación.
+R: d · Cada persona interpreta desde su historia, cultura y vocabulario, y solo nos entendemos donde esos campos se tocan; con alguien muy distinto a ti esa zona es menor y debes compensar con más contexto y comprobación.
+
+P: Le escribiste a un colega hace tres días y no ha respondido. Ya piensas que no está de acuerdo con tu propuesta. ¿Qué haces?
+a) Le escribes a su jefe para que intervenga antes de que el proyecto se retrase.
+b) Le dices: “Vi que no respondiste mi correo en tres días. Me quedé pensando que quizá no estabas de acuerdo. ¿Es así o pasó otra cosa?”.
+c) Asumes que no está de acuerdo y preparas argumentos para convencerlo.
+d) Dejas de incluirlo en los siguientes correos para no presionarlo.
+R: b · Subiste la escalera de inferencias del dato a una conclusión; la salida es bajarla en voz alta: compartir el dato, decir tu interpretación como interpretación y preguntar, en lugar de actuar como si fuera un hecho.
+
+P: Eres experta en tu área y capacitas a una persona nueva. Terminas tu explicación y preguntas “¿quedó claro?”; te dice que sí. ¿Qué deberías hacer?
+a) Pedirle que te cuente con sus palabras cómo hará el proceso, porque quien domina un tema calcula mal cuánto se entendió.
+b) Confiar en su respuesta: si tuviera dudas, las habría dicho.
+c) Repetir la explicación completa una segunda vez, más despacio y con otras palabras, por si acaso le quedó alguna duda sin resolver.
+d) Enviarle un manual detallado para que lo estudie por su cuenta.
+R: a · La maldición del conocimiento hace que quien sabe dé por sabidos pasos básicos; comprobar con un resumen no es desconfiar del otro, es corregir un sesgo propio, y a “¿quedó claro?” casi todos responden que sí.
+
+P: En una negociación, la otra parte cruza los brazos y desvía la mirada cuando mencionas el precio. ¿Qué conclusión es la más sensata?
+a) Que está mintiendo sobre su presupuesto, porque desviar la mirada y cruzar los brazos son las señales clásicas del engaño en una negociación.
+b) Que está a la defensiva y debes bajar el precio de inmediato.
+c) Que un gesto aislado no prueba nada: observas el conjunto y los cambios en su conducta, y le preguntas cómo ve la propuesta.
+d) Que no le interesa tu propuesta y conviene cerrar la reunión pronto.
+R: c · Ningún gesto tiene un significado fijo y las personas distinguen mentira de verdad apenas por encima del azar; leer conjuntos de señales en contexto y preguntar evita diagnósticos equivocados.
+
+P: Un curso en línea te enseña a “copiar los gestos del otro para que confíe en ti”. ¿Qué dice la evidencia que viste?
+a) Que funciona siempre que lo hagas de forma constante durante toda la conversación.
+b) Que la sintonía surge sutil al prestar atención genuina; copiarla a propósito puede notarse y percibirse como manipulación.
+c) Que funciona mejor si copias también el tono de voz, el ritmo y las palabras exactas del otro, para que la sintonía sea completa.
+d) Que no tiene ningún efecto, porque las personas no se imitan entre sí.
+R: b · Las personas tienden a imitarse sin darse cuenta y ser imitado de forma sutil se asocia con agrado, pero en esos estudios nadie lo notaba; la imitación mecánica distrae de escuchar y convierte la conversación en una maniobra.
+
+P: Tu jefe te dice con molestia: “Llegas tarde muy seguido”. Es cierto que llegaste tarde dos veces esta semana. ¿Qué respuesta usa la técnica del banco de niebla?
+a) “Eso no es cierto; casi siempre llego antes que los demás y me quedo más tarde que nadie.”
+b) “Usted también llega tarde a veces y nadie le dice nada.”
+c) “Tiene razón, soy un desastre con los horarios; perdóneme.”
+d) “Puede ser que haya llegado tarde varias veces. Hablemos de cómo resolverlo.”
+R: d · El banco de niebla reconoce la parte de verdad de una crítica sin aceptarlo todo ni contraatacar; negar o acusar es agresivo y descalificarte a ti mismo es pasivo.
 
 ## Mi fortaleza de hoy y mi siguiente mejora
 

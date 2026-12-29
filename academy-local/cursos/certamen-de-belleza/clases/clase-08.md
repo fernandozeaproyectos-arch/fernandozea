@@ -99,26 +99,6 @@ Mientras lo ves, observa:
 - **Lo que practicaste:** tu video sin sonido, la mirada por zonas, manos con propósito y tu presentación de pie y sentada.
 - **En la siguiente clase:** adaptarás tu comunicación al escenario, la radio, la televisión, el directo y los videos cortos.
 
-## Comprueba lo aprendido
-
-P: Respondes una pregunta del jurado sobre la violencia contra las mujeres. ¿Qué expresión es más congruente?
-a) Sonreír todo el tiempo para verte amable.
-b) Una expresión seria y serena, acorde con el tema.
-c) Mirar al piso para mostrar respeto.
-R: b · La expresión debe acompañar el contenido; sonreír ante un tema grave resta credibilidad.
-
-P: En la entrevista hay cinco personas en el jurado y solo una te hizo la pregunta. ¿A quién miras?
-a) Solo a quien preguntó.
-b) A ninguna en particular, para no incomodar.
-c) A quien preguntó al inicio y después al resto del panel, una idea por persona.
-R: c · Incluir a todo el jurado hace que cada persona se sienta parte de tu respuesta.
-
-P: ¿Qué concluyó en realidad el estudio de Mehrabian (1971)?
-a) Que el 93 % de toda comunicación es no verbal.
-b) Que cuando palabras y tono se contradicen al expresar sentimientos, la gente duda de las palabras.
-c) Que las palabras no importan en una entrevista.
-R: b · Su estudio fue sobre sentimientos e incongruencia, no sobre toda la comunicación.
-
 ## Mi fortaleza de hoy y mi siguiente mejora
 
 ? Mi fortaleza de hoy fue…

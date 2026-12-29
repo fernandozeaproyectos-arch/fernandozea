@@ -105,26 +105,6 @@ Mientras lo ves, observa:
 - **Lo que practicaste:** tus diez preguntas probables, el simulador de entrevista con repreguntas y tu respuesta a “¿por qué deberíamos elegirte?”.
 - **En la siguiente clase:** prepararás la pregunta final: criterio, impacto y síntesis en tiempo limitado.
 
-## Comprueba lo aprendido
-
-P: El jurado te hace una repregunta que contradice tu respuesta anterior. ¿Qué haces?
-a) Repetir tu respuesta con más fuerza.
-b) Pensar, reconocer lo que tenga de razón y responder con calma.
-c) Cambiar por completo de opinión para quedar bien.
-R: b · Una repregunta es una oportunidad para mostrar criterio, no un ataque.
-
-P: Terminaste tu respuesta y hay un silencio. ¿Qué conviene hacer?
-a) Seguir hablando para llenar el silencio.
-b) Preguntar si tu respuesta fue buena.
-c) Cerrar con una frase clara y esperar con serenidad la siguiente pregunta.
-R: c · Alargar la respuesta por nervios suele debilitarla.
-
-P: ¿De dónde salen la mayoría de las preguntas de la entrevista privada?
-a) De tu ficha de inscripción, tu historia y tu causa.
-b) De temas que nadie puede anticipar.
-c) Solo de noticias internacionales.
-R: a · Revisar tu ficha como si fueras el jurado te prepara para la mayoría de las preguntas.
-
 ## Mi fortaleza de hoy y mi siguiente mejora
 
 ? Mi fortaleza de hoy fue…

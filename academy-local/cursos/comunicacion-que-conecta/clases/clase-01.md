@@ -109,26 +109,6 @@ Mientras lo ves, observa:
 - **Lo que practicaste:** calificaste tus ocho competencias, grabaste un diagnóstico de dos minutos y escribiste tres metas observables.
 - **En la siguiente clase:** entenderás cómo viaja un mensaje y por qué se pierde en el camino.
 
-## Comprueba lo aprendido
-
-P: Una persona se califica con 9 en escucha, pero no recuerda ninguna conversación en la que alguien le haya dicho que se sintió comprendido. ¿Qué le conviene hacer?
-a) Mantener el 9, porque nadie conoce su forma de escuchar mejor que ella.
-b) Buscar evidencia concreta, contrastar con su grabación y ajustar la calificación si hace falta.
-c) Bajar todas sus calificaciones para no parecer presumida.
-R: b · La autopercepción falla con frecuencia (Kruger y Dunning, 1999). El mapa sirve si cada número se apoya en situaciones reales, no en impresiones ni en falsa modestia.
-
-P: ¿Cuál de estas metas está escrita en términos observables?
-a) “Quiero ser más empático con mi familia.”
-b) “Voy a comunicarme mejor en general.”
-c) “En las comidas de los domingos voy a preguntar ‘¿cómo te fue?’ y escuchar sin mirar el celular hasta que la otra persona termine.”
-R: c · Dice cuándo, qué conducta y cómo se comprueba. Las metas específicas orientan mejor el desempeño que las generales (Locke y Latham, 2002).
-
-P: Antes de pedir un aumento, alguien piensa: “Seguro me van a decir que no, aquí nunca valoran mi trabajo”. ¿Qué etapa del método le ayuda más en ese momento?
-a) Cuestionar: revisar si esa idea es un hecho o una suposición.
-b) Comunicar: decirlo rápido para quitárselo de encima.
-c) Ninguna: es mejor no pedir nada si ya sabe la respuesta.
-R: a · “Seguro dirá que no” es una predicción, no un hecho. Cuestionar la historia permite preparar la conversación en lugar de evitarla.
-
 ## Mi fortaleza de hoy y mi siguiente mejora
 
 ? Mi fortaleza de hoy fue…

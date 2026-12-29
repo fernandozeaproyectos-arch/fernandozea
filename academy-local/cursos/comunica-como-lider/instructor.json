@@ -1102,23 +1102,7 @@
      ]
     }
    ],
-   "quiz": [
-    {
-     "question": "Tienes cinco minutos en la junta para pedir más presupuesto. ¿Cómo te conviene empezar?",
-     "answer": "Con la cantidad que necesitas, para qué y qué pasa si se aprueba.",
-     "why": "Quien decide necesita saber primero qué se le pide y por qué. El contexto llega después, si lo piden."
-    },
-    {
-     "question": "Un colega muy preparado expone con datos impecables, pero el equipo lo describe como “frío” y nadie se compromete con sus propuestas. ¿Qué dimensión le conviene reforzar?",
-     "answer": "Calidez: mostrar que entiende y le importan las preocupaciones del equipo.",
-     "why": "Percibimos a las personas por calidez y competencia. Con mucha competencia y poca calidez se gana respeto, pero no compromiso."
-    },
-    {
-     "question": "Terminas una presentación de avance con “eso es todo, gracias”. ¿Qué le faltó?",
-     "answer": "Una decisión o acción concreta: qué se aprueba, quién lo hace y para cuándo.",
-     "why": "En el trabajo, una presentación sin siguiente paso deja el tema en el aire. Cierra con una decisión, un responsable y una fecha."
-    }
-   ],
+   "quiz": [],
    "assignment": {
     "prompt": "Autopresentación y diagnóstico: preséntate en unos 20 segundos (tu nombre, tu puesto y qué te trajo al curso) y después presenta tu proyecto real a la persona que decide, con la decisión que buscas, la razón principal, un dato y el siguiente paso.",
     "duration": "de 1 min 40 s a 2 min 10 s.",
@@ -1288,23 +1272,7 @@
      "text": "**Autodidacta:** haz el mismo ejercicio por tu cuenta. Escribe cinco preguntas difíciles sobre tu proyecto, respóndelas en voz alta con el cronómetro en 30 segundos y autoevalúate con el criterio “Conclusión primero” de la rúbrica."
     }
    ],
-   "quiz": [
-    {
-     "question": "Tu idea principal es “Quiero hablar del nuevo sistema de nómina”. ¿Qué problema tiene?",
-     "answer": "Es un tema, no una afirmación: no dice qué piensas ni qué necesitas.",
-     "why": "Una idea principal afirma algo: “Recomiendo posponer el nuevo sistema de nómina un mes para capacitar a las sucursales”. Un tema solo anuncia de qué vas a hablar."
-    },
-    {
-     "question": "Tienes nueve razones para justificar un cambio. ¿Qué te conviene hacer?",
-     "answer": "Agruparlas en tres categorías y presentar las categorías con su mejor evidencia.",
-     "why": "La memoria de trabajo de quien escucha es limitada. Tres grupos con su mejor evidencia se recuerdan y se evalúan mejor que nueve puntos sueltos."
-    },
-    {
-     "question": "Tu director te pregunta en el elevador si el proyecto va a estar a tiempo. ¿Cuál es la mejor respuesta?",
-     "answer": "“Va a tener una semana de retraso por el proveedor; ya tengo un plan para recuperar tres días y te lo mando hoy”.",
-     "why": "Conclusión primero, honesta y con un siguiente paso. La primera hace esperar; la tercera oculta un riesgo que después dañará tu credibilidad."
-    }
-   ],
+   "quiz": [],
    "assignment": {
     "prompt": "Tu mensaje en pirámide: introducción breve, idea principal, tres razones agrupadas y tu petición.",
     "duration": "de 1 min 10 s a 1 min 40 s.",
@@ -1474,23 +1442,7 @@
      "text": "**Autodidacta:** haz el mismo ejercicio por tu cuenta. Graba tu mensaje dos veces, una para quien decide y otra para quien ejecuta, y compáralas. Autoevalúate con el criterio “Adaptación a quien decide” de la rúbrica."
     }
    ],
-   "quiz": [
-    {
-     "question": "Tu propuesta convenció al director, pero el equipo operativo la recibe con resistencia y la implementación se atrasa. ¿Qué faltó probablemente?",
-     "answer": "Tomar en cuenta las preocupaciones de quien ejecuta: esfuerzo, viabilidad y participación.",
-     "why": "Quien ejecuta tiene preocupaciones distintas a las de quien decide. Ignorarlas convierte una aprobación en un proyecto estancado."
-    },
-    {
-     "question": "Explicas tu proyecto y usas cinco siglas de tu área. Nadie pregunta nada. ¿Qué es lo más probable?",
-     "answer": "Que varias personas se perdieron y no quisieron interrumpir.",
-     "why": "La maldición del conocimiento hace que lo obvio para ti parezca obvio para todos. El silencio no confirma que te entendieron."
-    },
-    {
-     "question": "Debes presentar el mismo proyecto a finanzas y al equipo que lo hará. ¿Qué cambia entre una versión y otra?",
-     "answer": "El énfasis, el nivel de detalle y las objeciones que anticipas; la conclusión es la misma.",
-     "why": "Cambiar la conclusión según la audiencia daña tu credibilidad. Lo que adaptas es qué destacas y qué preguntas respondes."
-    }
-   ],
+   "quiz": [],
    "assignment": {
     "prompt": "Tu propuesta para la persona que decide: conclusión, lo que gana, la objeción que anticipas con su respuesta y tu petición.",
     "duration": "de 1 min 10 s a 1 min 40 s.",
@@ -1661,23 +1613,7 @@
      "text": "**Autodidacta:** haz el mismo ejercicio por tu cuenta. Muestra tu gráfica a alguien durante cinco segundos y pregúntale qué conclusión vio. Autoevalúate con el criterio “Evidencia clara” de la rúbrica."
     }
    ],
-   "quiz": [
-    {
-     "question": "Quieres mostrar cómo cambiaron las ventas mes a mes durante el año. ¿Qué gráfica conviene?",
-     "answer": "Una gráfica de líneas con los doce meses.",
-     "why": "Para mostrar una tendencia en el tiempo, la línea es la forma más clara. Un pastel con doce partes no permite comparar."
-    },
-    {
-     "question": "Tu dato es “la rotación de personal fue de 22 % anual”. ¿Cuál es la mejor traducción para dirección?",
-     "answer": "“Cada año se va más de una de cada cinco personas que contratamos; es como reemplazar a todo el equipo de ventas cada año”, si el tamaño del equipo lo confirma.",
-     "why": "La proporción y la comparación con algo conocido hacen imaginable el dato. Solo usa la comparación si es exacta."
-    },
-    {
-     "question": "Una diferencia entre dos sucursales es pequeña, pero quieres que se vea grande. ¿Qué haces?",
-     "answer": "Muestras la diferencia real y explicas por qué, aunque sea pequeña, importa.",
-     "why": "Exagerar visualmente una diferencia puede funcionar un día y destruir tu credibilidad cuando alguien lo note. Explica por qué la diferencia importa."
-    }
-   ],
+   "quiz": [],
    "assignment": {
     "prompt": "Tus tres datos más importantes, cada uno con su fuente, lo que significa en palabras de tu audiencia y lo que implica para tu propuesta.",
     "duration": "de 1 min 10 s a 1 min 40 s.",
@@ -1849,23 +1785,7 @@
      "text": "**Autodidacta:** haz el mismo ejercicio por tu cuenta. Muestra tus títulos a alguien sin explicarle nada y pídele que te diga cuál es tu propuesta. Autoevalúate con el criterio “Estructura y tiempo” de la rúbrica."
     }
    ],
-   "quiz": [
-    {
-     "question": "Tu diapositiva dice “Resultados del trimestre” y tiene ocho viñetas. ¿Cuál es el mejor cambio?",
-     "answer": "Escribir como título la conclusión principal, mostrar una evidencia visual y llevar el resto a un documento de respaldo.",
-     "why": "Un título que afirma la conclusión y una sola evidencia visual se entienden mejor. El detalle no se pierde: va al documento de respaldo."
-    },
-    {
-     "question": "Mientras presentas, la pantalla muestra exactamente el texto que estás diciendo. ¿Qué principio no estás respetando?",
-     "answer": "Redundancia: la audiencia lee y escucha lo mismo, y ambas cosas compiten.",
-     "why": "Cuando el texto en pantalla duplica la narración, la audiencia procesa peor. Deja en pantalla la evidencia y di tú la explicación."
-    },
-    {
-     "question": "Te piden que tu presentación “también sirva como documento” para quien no asistió. ¿Qué haces?",
-     "answer": "Preparar diapositivas para presentar y un documento breve de respaldo para consultar.",
-     "why": "Una sola pieza no puede ser buena presentación y buen documento al mismo tiempo. Separarlas mejora las dos."
-    }
-   ],
+   "quiz": [],
    "assignment": {
     "prompt": "Tu propuesta en dos minutos con tres a cinco diapositivas de afirmación y evidencia, sin leerlas.",
     "duration": "de 1 min 40 s a 2 min 10 s.",
@@ -2034,19 +1954,44 @@
    ],
    "quiz": [
     {
-     "question": "En tu presentación, un miembro del comité pregunta algo cuya respuesta no conoces. ¿Qué haces?",
-     "answer": "Dices que no lo tienes en este momento, explicas qué sí sabes y te comprometes a enviarlo en una fecha concreta.",
-     "why": "Evadir una pregunta puede pasar desapercibido a veces, pero un comité atento lo nota y evalúa peor a quien lo hace. La honestidad con un compromiso concreto protege tu credibilidad."
+     "question": "Un colega es técnicamente brillante, pero en las juntas habla solo de cifras, interrumpe y no pregunta nada a los demás. Sus propuestas se aprueban poco. ¿Qué explica mejor su situación?",
+     "answer": "Que se le percibe con alta competencia pero poca calidez, y conviene que muestre también respeto por el tiempo y las preocupaciones de los demás.",
+     "why": "Juzgamos a los demás por calidez y competencia; quien solo muestra competencia puede parecer frío o lejano, y la meta es equilibrar preparación visible con respeto genuino por el grupo."
     },
     {
-     "question": "Tu proyecto tiene un riesgo importante que el comité todavía no conoce. ¿Cuándo conviene mencionarlo?",
-     "answer": "Dentro de tu presentación, con el plan para manejarlo.",
-     "why": "Nombrar el riesgo tú mismo, con un plan, muestra competencia y honestidad. Si el comité lo descubre después, pierde confianza en todo lo demás."
+     "question": "Escribes la idea principal de tu presentación: “El inventario de temporada”. ¿Qué problema tiene?",
+     "answer": "Es un tema y no una afirmación: no dice qué quieres que la audiencia sepa, decida o haga.",
+     "why": "La idea principal debe ser una afirmación que quepa en una frase, como “Necesitamos reducir el inventario de temporada en 20 % antes de octubre”; un tema solo anuncia de qué hablarás."
     },
     {
-     "question": "Tienes tres días para preparar tu presentación ante el consejo. ¿Qué forma de ensayo da mejores resultados?",
-     "answer": "Ensayarla en voz alta, cronometrada, grabarte y corregir un aspecto en cada ensayo.",
-     "why": "La práctica deliberada (en voz alta, con retroalimentación y un objetivo de mejora por ensayo) produce más avance que repasar en la mente o memorizar un texto."
+     "question": "Tu audiencia necesita algo de contexto antes de tu recomendación. ¿Cuál es el orden correcto de la introducción breve?",
+     "answer": "Situación que todos conocen, complicación que cambió algo, pregunta que eso genera e inmediatamente tu respuesta.",
+     "why": "Situación, complicación y pregunta dan el contexto en tres frases y enseguida llega la respuesta; los antecedentes extensos hacen esperar a quien tiene poco tiempo."
+    },
+    {
+     "question": "Llevas diez años en el área de sistemas y vas a explicar un cambio técnico a todo el personal. ¿Cómo evitas perder a tu audiencia?",
+     "answer": "Ensayas frente a alguien ajeno a tu área para que te diga en qué momento se perdió, y traduces siglas y abstracciones a consecuencias concretas.",
+     "why": "La maldición del conocimiento hace que quien domina un tema dé por obvio lo que no lo es; la prueba del extraño revela los pasos omitidos, y “el pedido llega en dos días en lugar de cinco” se entiende mejor que “optimizar procesos”."
+    },
+    {
+     "question": "Tu propuesta de nuevo sistema de turnos convenció a la dirección y se aprobó, pero fracasó en la operación porque los supervisores no la adoptaron. ¿Qué faltó?",
+     "answer": "Considerar a quienes ejecutan: si era viable, cuánto esfuerzo implicaba y si se les tomó en cuenta.",
+     "why": "En casi toda decisión hay quien decide, quien influye y quien ejecuta; una propuesta que convence a quien decide, pero ignora a quien ejecuta, se aprueba y luego fracasa."
+    },
+    {
+     "question": "Quieres mostrar cómo han cambiado las quejas de clientes mes a mes durante el último año. ¿Qué gráfica eliges y cómo la titulas?",
+     "answer": "Una gráfica de líneas con el título “Las quejas bajaron a la mitad desde que cambiamos el proceso”.",
+     "why": "Para una tendencia en el tiempo se usan líneas, y el título debe decir la conclusión; el 3D y los colores decorativos restan tinta de datos, y un título de tema obliga a la audiencia a descifrar el mensaje."
+    },
+    {
+     "question": "Uno de tus datos no favorece tu propuesta: el costo del primer año sube 15 %. ¿Qué haces?",
+     "answer": "Lo presentas y explicas qué harás al respecto.",
+     "why": "Elegir solo los datos favorables, cortar ejes o mezclar periodos puede ganar una junta y perder tu credibilidad para siempre; presentar el dato desfavorable con un plan la refuerza."
+    },
+    {
+     "question": "Tu presentación tiene 25 diapositivas llenas de texto que lees en voz alta, porque “así nadie se pierde”. ¿Qué te recomienda el curso?",
+     "answer": "Dejar en pantalla solo afirmaciones con evidencia visual y llevar el detalle a un documento de respaldo que entregas aparte.",
+     "why": "Si hablas y la audiencia lee lo mismo, compiten (principio de redundancia); las diapositivas sirven para presentar y el documento de respaldo para consultar, y mezclarlos produce pantallas ilegibles."
     }
    ],
    "assignment": {
@@ -2219,23 +2164,7 @@
      "text": "**Autodidacta:** haz el mismo ejercicio por tu cuenta. Graba una videollamada de cinco minutos contigo mismo con tu presentación compartida y revisa si miraste a la cámara en los momentos importantes. Autoevalúate con el criterio “Presencia” de la rúbrica."
     }
    ],
-   "quiz": [
-    {
-     "question": "Tienes una presentación importante en línea y solo puedes mejorar una cosa de tu equipo técnico. ¿Cuál conviene priorizar?",
-     "answer": "El audio: audífonos con micrófono o un micrófono externo.",
-     "why": "La calidad del audio influye en cómo se evalúa a quien habla. Un buen audio con imagen regular funciona mejor que lo contrario."
-    },
-    {
-     "question": "En una reunión híbrida, alguien de la sala hace una pregunta. ¿Qué te conviene hacer antes de responder?",
-     "answer": "Repetir la pregunta para que la escuchen las personas conectadas.",
-     "why": "Quien está conectado suele no escuchar bien a la sala. Repetir la pregunta lo incluye en la conversación."
-    },
-    {
-     "question": "Llevas quince minutos presentando en línea y nadie ha hablado. ¿Qué haces?",
-     "answer": "Hacer una pregunta directa a una persona por su nombre o pedir una respuesta breve en el chat.",
-     "why": "En línea la atención se pierde más rápido. Invitar a participar de forma concreta reactiva al grupo."
-    }
-   ],
+   "quiz": [],
    "assignment": {
     "prompt": "Tu apertura en línea: espacio preparado, mirada a la cámara, conclusión de tu propuesta y una interacción con tu equipo.",
     "duration": "de 1 min 10 s a 1 min 40 s.",
@@ -2407,23 +2336,7 @@
      "text": "**Autodidacta:** haz el mismo ejercicio por tu cuenta. Aplica tu agenda en preguntas en una reunión real de tu trabajo esta semana y registra al final cuántos acuerdos con responsable y fecha lograste. Autoevalúate con el criterio “Petición concreta” de la rúbrica."
     }
    ],
-   "quiz": [
-    {
-     "question": "Tu reunión semanal consiste en que cada persona lee su avance. ¿Qué cambio tiene más impacto?",
-     "answer": "Pedir los avances por escrito antes y usar la reunión para decidir lo que necesita conversación.",
-     "why": "Leer información que podría enviarse por escrito consume la reunión. El tiempo juntos se aprovecha para decidir y resolver."
-    },
-    {
-     "question": "En una reunión, el director da su opinión primero y después nadie lo contradice. ¿Qué te conviene hacer la próxima vez?",
-     "answer": "Recoger opiniones en ronda empezando por quien tiene menos jerarquía, o pedir que todos escriban su postura antes de discutir.",
-     "why": "Cuando la persona de más jerarquía habla primero, los demás tienden a alinearse. Invertir el orden o pedir opiniones por escrito protege la diversidad de ideas."
-    },
-    {
-     "question": "La reunión terminó con una buena conversación, pero una semana después nadie hizo nada. ¿Qué faltó?",
-     "answer": "Cerrar con acuerdos explícitos: qué se decidió, quién lo hace y para cuándo, enviados por escrito.",
-     "why": "Sin responsables ni fechas, las buenas conversaciones no se convierten en acciones."
-    }
-   ],
+   "quiz": [],
    "assignment": {
     "prompt": "La apertura de tu reunión (propósito, resultado esperado y agenda en preguntas) y su cierre con tres acuerdos con responsable y fecha.",
     "duration": "de 1 min 10 s a 1 min 40 s.",
@@ -2595,23 +2508,7 @@
      "text": "**Autodidacta:** haz el mismo ejercicio por tu cuenta. Presenta tu pitch a una persona real de tu trabajo esta semana y anota qué respondió a tu petición. Autoevalúate con el criterio “Petición concreta” de la rúbrica."
     }
    ],
-   "quiz": [
-    {
-     "question": "Tienes 60 segundos con el director general en un evento. ¿Qué petición te conviene hacer?",
-     "answer": "Una reunión breve para mostrarle los datos.",
-     "why": "En un pitch breve, la petición pequeña y concreta tiene más probabilidades de aceptarse y abre la puerta a la decisión mayor."
-    },
-    {
-     "question": "Tu pitch dice: “Mi propuesta va a revolucionar por completo la forma en que trabajamos”. ¿Qué riesgo tiene?",
-     "answer": "Una promesa exagerada despierta desconfianza; es mejor un beneficio concreto y verificable.",
-     "why": "Las afirmaciones grandilocuentes restan credibilidad. Un beneficio concreto, como horas ahorradas o devoluciones evitadas, convence más."
-    },
-    {
-     "question": "Te piden presentar tu idea en cinco minutos y solo tienes el pitch de 60 segundos. ¿Qué haces?",
-     "answer": "Mantener las cinco piezas y profundizar cada una: historia del problema, cómo funciona, evidencia y objeción, beneficios con números, y petición con costos y fechas.",
-     "why": "El pitch largo es el mismo pitch con más profundidad en cada pieza, no uno distinto."
-    }
-   ],
+   "quiz": [],
    "assignment": {
     "prompt": "Tu pitch de 60 segundos: problema, propuesta, prueba, beneficio y una petición pequeña y concreta.",
     "duration": "de 50 a 70 segundos.",
@@ -2780,23 +2677,7 @@
      "text": "**Autodidacta:** haz el mismo ejercicio por tu cuenta. Pide a alguien de confianza que te haga diez preguntas difíciles sobre tu proyecto y grábate respondiendo. Autoevalúate con el criterio “Manejo de preguntas” de la rúbrica."
     }
    ],
-   "quiz": [
-    {
-     "question": "Al terminar tu presentación, alguien te pregunta por un dato que no tienes. ¿Qué haces?",
-     "answer": "Dices que no lo tienes, explicas lo que sí sabes y te comprometes a enviarlo en una fecha concreta.",
-     "why": "Inventar o evadir puede descubrirse y daña tu credibilidad. Reconocer el límite con un compromiso concreto la protege."
-    },
-    {
-     "question": "Un directivo te hace una pregunta en tono agresivo frente a todos. ¿Qué te conviene primero?",
-     "answer": "Confirmar la pregunta, reconocer la preocupación legítima y responder al contenido con calma.",
-     "why": "Responder al contenido y no al tono, reconociendo lo legítimo, muestra calidez y competencia y baja la tensión."
-    },
-    {
-     "question": "Te hacen una pregunta larga que mezcla el costo, los tiempos y quién será responsable. ¿Cómo empiezas?",
-     "answer": "Separas la pregunta: “Escucho tres preguntas; empiezo por el costo”.",
-     "why": "Separar una pregunta múltiple te da orden, muestra que escuchaste y evita que olvides una parte."
-    }
-   ],
+   "quiz": [],
    "assignment": {
     "prompt": "Dos preguntas difíciles de tu matriz de objeciones, una de ellas hostil, respondidas con los cuatro pasos: escuchar, confirmar, responder y verificar.",
     "duration": "de 1 min 20 s a 2 min.",
@@ -2967,23 +2848,7 @@
      "text": "**Autodidacta:** haz el mismo ejercicio por tu cuenta. Escribe las tres reacciones más difíciles que podría tener la persona real y grábate respondiendo a cada una con el paso 5. Autoevalúate con el criterio “Presencia” de la rúbrica."
     }
    ],
-   "quiz": [
-    {
-     "question": "Debes avisar a un colaborador que no será promovido este año. ¿Cuál es el mejor inicio?",
-     "answer": "Preparar un momento privado, anunciar que la noticia no es buena y decirla en una o dos frases claras.",
-     "why": "Claridad con respeto, en un momento adecuado. Los rodeos largos aumentan la ansiedad y el correo quita la oportunidad de atender su reacción."
-    },
-    {
-     "question": "Anuncias un cambio de horario en una reunión y nadie hace preguntas. ¿Qué te conviene hacer después?",
-     "answer": "Repetir el mensaje por otro medio (correo y conversaciones uno a uno) y abrir un canal para dudas.",
-     "why": "El silencio no significa comprensión. Los cambios se comunican más de una vez y por más de un medio."
-    },
-    {
-     "question": "¿Cuál de estas frases es una retroalimentación útil?",
-     "answer": "“El reporte del lunes llegó el miércoles y el cliente tuvo que posponer su reunión. ¿Qué necesitas para entregarlo a tiempo la próxima semana?”",
-     "why": "Describe una situación y una conducta concretas, explica el impacto y acuerda un siguiente paso, sin juzgar a la persona."
-    }
-   ],
+   "quiz": [],
    "assignment": {
     "prompt": "Tu mala noticia o tu cambio, como si la persona o el equipo estuviera frente a ti: anuncio, noticia clara, porqué, reconocimiento de la emoción y lo que sigue.",
     "duration": "de 1 min 10 s a 1 min 40 s.",
@@ -3161,19 +3026,34 @@
    ],
    "quiz": [
     {
-     "question": "Al comparar tu proyecto final con tu diagnóstico, ¿qué tipo de conclusión es más útil?",
-     "answer": "“Mi decisión aparece en el segundo 10 y en el diagnóstico aparecía en el minuto 1:20.”",
-     "why": "Un avance con evidencia concreta te permite saber qué funcionó y qué seguir practicando. Las impresiones generales no se pueden medir ni repetir."
+     "question": "Conduces una presentación híbrida: ocho personas en la sala y seis conectadas. Llega la ronda de preguntas. ¿Qué haces?",
+     "answer": "Das la palabra primero a una persona conectada, repites en voz alta las preguntas de la sala antes de responder y compartes los materiales en pantalla.",
+     "why": "En formato híbrido las personas conectadas se vuelven invisibles con facilidad; preguntarles primero, repetir lo que se dice en la sala y compartir en pantalla las mantiene incluidas."
     },
     {
-     "question": "¿Cuál de estos planes tiene más probabilidades de cumplirse?",
-     "answer": "“Si es el primer lunes del mes a las 8:00, entonces preparo mi presentación del mes con el Planificador y me grabo.”",
-     "why": "Las intenciones de implementación, con situación y acción concretas, se cumplen con más frecuencia que las intenciones generales."
+     "question": "En tus juntas de equipo, cuando pides opiniones, todos terminan apoyando lo que dijo primero el gerente. ¿Qué cambias?",
+     "answer": "Pides que cada quien piense y escriba sus ideas antes de discutir, y abres la ronda empezando por quien tiene menos jerarquía.",
+     "why": "Empezar por quien tiene menos jerarquía evita que el grupo se alinee con el jefe, y pensar por separado antes de discutir genera más ideas; agradecer la discrepancia construye la seguridad psicológica para seguir hablando."
     },
     {
-     "question": "En tu proyecto final, el comité pregunta algo que no esperabas y no sabes la respuesta exacta. ¿Qué haces?",
-     "answer": "Confirmas la pregunta, explicas lo que sí sabes y te comprometes a enviar el dato con una fecha.",
-     "why": "Los cuatro pasos y la honestidad con un compromiso concreto protegen tu credibilidad incluso ante lo inesperado."
+     "question": "En el pitch de tu proyecto, el director pregunta si funcionará con los clientes internacionales. Aún no lo has probado con ellos. ¿Qué respondes?",
+     "answer": "“Todavía no lo he probado con clientes internacionales; por eso propongo un piloto con dos cuentas antes de ampliarlo.”",
+     "why": "Reconocer un límite de tu propuesta suele aumentar tu credibilidad, mientras que las promesas infladas despiertan desconfianza y cambiar de tema es una evasión que un directivo atento detecta."
+    },
+    {
+     "question": "Un gerente te dice con tono molesto: “¿Cuánto nos va a costar esto y por qué tardaron tanto la vez pasada?”. ¿Cómo respondes?",
+     "answer": "“Escucho dos preguntas: el costo y el retraso anterior. Empiezo por el costo…”, respondes al contenido y no al tono, y reconoces la preocupación legítima.",
+     "why": "Las preguntas que mezclan varias se separan, y ante una pregunta hostil se responde al contenido, no al tono, reconociendo lo legítimo sin defenderte de más ni devolver el ataque."
+    },
+    {
+     "question": "Vas a anunciar que el equipo pasará a trabajar con un nuevo sistema de gestión. ¿Cómo lo comunicas?",
+     "answer": "Explicas por qué cambian, qué cambia y desde cuándo, qué no cambia y qué sigue, y lo repites en reunión, correo y uno a uno.",
+     "why": "Las personas resisten menos un cambio cuando entienden el porqué y saben qué esperar; lo que tú procesaste durante semanas tu equipo lo escucha por primera vez, y los líderes suelen comunicarlo mucho menos de lo necesario y por un solo medio."
+    },
+    {
+     "question": "Terminas el curso y quieres conservar lo que lograste. ¿Qué plan tiene más respaldo?",
+     "answer": "Un plan de 90 días con días y horas: una presentación real grabada al mes, una reunión semanal con agenda en preguntas, un pitch y una revisión mensuales.",
+     "why": "Las intenciones con día, hora y situación concreta se cumplen más que las intenciones generales, y el avance sostenido viene de la práctica deliberada con retroalimentación, no de la experiencia acumulada ni del repaso de apuntes."
     }
    ],
    "assignment": {

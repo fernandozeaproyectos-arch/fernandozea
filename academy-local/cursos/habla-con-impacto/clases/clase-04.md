@@ -97,26 +97,6 @@ Mientras lo ves, observa:
 - **Lo que practicaste:** armaste tu banco de historias y presentaste en 90 segundos una historia unida a un dato verificable.
 - **En la siguiente clase:** aprenderás a abrir con fuerza y a ordenar tus ideas con una estructura clara.
 
-## Comprueba lo aprendido
-
-P: Tu presentación tiene cifras correctas, pero el público la escucha sin interés. ¿Qué te conviene agregar?
-a) Más cifras para reforzar el argumento.
-b) Un caso concreto que muestre a quién afecta el problema, seguido de tus datos.
-c) Un tono más fuerte para imponer tu postura.
-R: b · Un caso concreto despierta interés y los datos demuestran que no es una excepción.
-
-P: Quieres usar una historia que escuchaste, pero no sabes si es verdadera. ¿Qué haces?
-a) La cuentas como si te hubiera pasado a ti.
-b) La presentas como un ejemplo hipotético o buscas un caso documentado.
-c) La cuentas sin aclarar nada, porque todas las historias se exageran.
-R: b · Una historia presentada como real que resulta falsa destruye tu credibilidad.
-
-P: Según la investigación de Damasio, ¿qué papel tiene la emoción en las decisiones?
-a) Ninguno: las buenas decisiones son solo racionales.
-b) Participa en el buen juicio; sin ella decidir se vuelve muy difícil.
-c) Siempre distorsiona las decisiones y hay que eliminarla.
-R: b · Las personas con daño en áreas emocionales razonaban, pero no lograban decidir en su vida diaria.
-
 ## Mi fortaleza de hoy y mi siguiente mejora
 
 ? Mi fortaleza de hoy fue…

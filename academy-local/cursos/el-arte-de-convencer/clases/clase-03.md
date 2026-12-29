@@ -94,26 +94,6 @@ Mientras lo ves, observa:
 - **Lo que practicaste:** convertir un mensaje desordenado en pirámide y grabarlo en 60 segundos con la conclusión al inicio.
 - **En la siguiente clase:** comprobarás que tus argumentos resisten preguntas difíciles.
 
-## Comprueba lo aprendido
-
-P: Tienes cinco minutos con un director para proponer un proyecto. ¿Cómo empiezas?
-a) Con la historia de cómo surgió la idea, para generar interés.
-b) Con la propuesta y lo que necesitas de él, y después las razones.
-c) Con todos los datos del diagnóstico para que vea que estudiaste el tema.
-R: b · Con poco tiempo, la conclusión primero permite que quien decide entienda de inmediato qué se le pide y evalúe las razones con ese contexto.
-
-P: Preparaste ocho razones a favor de tu propuesta. ¿Qué te conviene hacer al presentarla oralmente?
-a) Decir las ocho para demostrar que tu propuesta es muy sólida.
-b) Agruparlas en tres familias o elegir las tres más fuertes.
-c) Decirlas rápido para que alcance el tiempo.
-R: b · La memoria de trabajo mantiene alrededor de cuatro unidades a la vez. Más ideas sueltas se pierden y diluyen las más fuertes.
-
-P: En una junta, explicas tu propuesta y notas que la gente se pierde a la mitad. ¿Qué recurso ayuda más en ese momento?
-a) Una señal de ruta y una recapitulación breve: “Llevamos dos razones; falta la última”.
-b) Hablar más rápido para terminar antes.
-c) Agregar un dato nuevo que sorprenda.
-R: a · Al hablar, la audiencia no puede volver atrás. Las señales de ruta le muestran dónde está y le devuelven el mapa.
-
 ## Mi fortaleza de hoy y mi siguiente mejora
 
 ? Mi fortaleza de hoy fue…

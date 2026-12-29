@@ -98,6 +98,8 @@ const introductionOrder = [
   "intro-3",
   "intro-4",
   "intro-7-diagnostico",
+  // The graded diagnostic exam closes the starting point.
+  "intro-9",
   "intro-6",
   "intro-6-contexto",
   "intro-7",
@@ -289,7 +291,8 @@ function indexPart(unit: { id: string; kind?: string }) {
     const part = annexParts[unit.id];
     return part === undefined ? 30 : 20 + part;
   }
-  if (["intro-2", "intro-3", "intro-4", "intro-7-diagnostico"].includes(unit.id)) return 1;
+  if (["intro-2", "intro-3", "intro-4", "intro-7-diagnostico", "intro-9"].includes(unit.id))
+    return 1;
   if (["intro-6", "intro-6-contexto", "intro-7"].includes(unit.id)) return 2;
   return 0;
 }

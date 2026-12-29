@@ -99,26 +99,6 @@ Mientras lo ves, observa:
 - **Lo que practicaste:** tu propuesta de tres minutos con Monroe, un simulacro de objeciones y la estructura PREP.
 - **En la siguiente clase:** harás que tus ideas se recuerden.
 
-## Comprueba lo aprendido
-
-P: Tienes 3 minutos frente a un comité que no conoce el problema que quieres resolver. Empiezas a explicar tu solución desde el primer minuto. ¿Qué es lo más probable?
-a) El comité valora que vayas directo al punto.
-b) El comité no siente la necesidad y tu solución parece innecesaria; debiste construir el problema primero.
-c) El comité te pide más detalles técnicos de la solución.
-R: b · Sin necesidad sentida, la solución no tiene a qué responder; en la secuencia de Monroe la necesidad va antes de la satisfacción. La conclusión primero funciona mejor cuando la audiencia ya conoce el problema.
-
-P: En una junta te preguntan de improviso por qué conviene cambiar de proveedor. ¿Qué estructura usas?
-a) PREP: tu respuesta, la razón, un ejemplo y repites la respuesta.
-b) La secuencia completa de Monroe con visualización.
-c) Una lista de todas las ventajas que recuerdes.
-R: a · Para respuestas cortas, PREP da una idea clara en menos de un minuto; Monroe es para propuestas completas y una lista larga diluye los argumentos fuertes.
-
-P: Te objetan: “Eso ya se intentó hace dos años y no funcionó”. ¿Cuál es la mejor primera respuesta?
-a) “Esta vez es diferente, confíen en mí.”
-b) “Eso no tiene nada que ver.”
-c) “Tiene razón en revisarlo. ¿Qué fue lo que no funcionó entonces?”
-R: c · Reconocer y aclarar antes de responder te permite conocer la objeción real y contestarla con evidencia, en lugar de discutir a ciegas.
-
 ## Mi fortaleza de hoy y mi siguiente mejora
 
 ? Mi fortaleza de hoy fue…

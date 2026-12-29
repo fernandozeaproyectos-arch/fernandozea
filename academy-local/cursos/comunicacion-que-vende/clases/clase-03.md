@@ -83,26 +83,6 @@ Un consultor de capacitación recibe la llamada de la gerente de ventas de una e
 - **Lo que practicaste:** describir tu cliente ideal, crear tu banco de preguntas, resumir lo que escuchas y grabar una conversación simulada.
 - **En la siguiente clase:** convertirás lo que escuchaste en una propuesta de valor clara en una frase.
 
-## Comprueba lo aprendido
-
-P: Un posible cliente te llama y tú le explicas durante diez minutos todo lo que ofreces. Al final dice que lo pensará. ¿Qué faltó probablemente?
-a) Explicar con más detalle el producto.
-b) Preguntar primero por su situación, su problema y lo que quiere lograr.
-c) Ofrecer un descuento.
-R: b · Sin entender al cliente, hablas de cosas que tal vez no le importan. Las preguntas te dicen qué necesita escuchar.
-
-P: ¿Cuál de estas es una pregunta de impacto?
-a) “¿Cuántas personas trabajan en su empresa?”
-b) “¿Qué le cuesta a su empresa que los vendedores nuevos tarden tres meses en cerrar su primera venta?”
-c) “¿Le interesa nuestro programa?”
-R: b · Las preguntas de impacto ayudan al cliente a dimensionar lo que significa su problema. La primera es de situación y la tercera pide una decisión antes de tiempo.
-
-P: Durante la conversación descubres que la persona no tiene el problema que tú resuelves. ¿Qué haces?
-a) Intentar venderle de todas formas.
-b) Decírselo con honestidad y, si puedes, recomendarle otra opción.
-c) Terminar la llamada sin explicación.
-R: b · La honestidad ahorra tiempo a los dos y construye una reputación que trae recomendaciones.
-
 ## Mi fortaleza de hoy y mi siguiente mejora
 
 ? Mi fortaleza de hoy fue…

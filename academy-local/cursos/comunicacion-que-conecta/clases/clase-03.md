@@ -98,26 +98,6 @@ Mientras lo ves, observa:
 - **Lo que practicaste:** cazar mensajes vagos, reescribirlos con precisión y bajar la escalera de inferencias en voz alta.
 - **En la siguiente clase:** descubrirás lo que comunica tu cuerpo, sin mitos.
 
-## Comprueba lo aprendido
-
-P: Un compañero llega tarde a dos juntas seguidas y piensas: “No le importa este proyecto”. ¿Qué conviene hacer antes de hablar con él?
-a) Decirle directamente que notas su falta de compromiso.
-b) Bajar la escalera: separar el dato (llegó tarde dos veces) de la conclusión y preguntarle qué pasó.
-c) Ignorarlo para no generar conflicto.
-R: b · “No le importa” es una conclusión de lo alto de la escalera (Argyris, 1990). Compartir el dato y preguntar abre la conversación sin acusar.
-
-P: Terminas de explicar un procedimiento a una persona nueva en el equipo. ¿Cuál es la mejor forma de comprobar que te entendió?
-a) Preguntar “¿quedó claro?”.
-b) Pedirle que te explique con sus palabras cómo lo va a hacer.
-c) Enviarle después el manual completo.
-R: b · Casi todos responden “sí” a “¿quedó claro?”. La maldición del conocimiento hace que quien explica sobreestime lo que se entendió (Camerer, Loewenstein y Weber, 1989); el resumen lo revela.
-
-P: ¿Cuál de estas peticiones es más clara?
-a) “A ver si alguien puede ver lo del proveedor pronto.”
-b) “Necesitamos más proactividad con los proveedores.”
-c) “¿Puedes llamar tú hoy antes de las tres al proveedor de papel para confirmar la entrega del jueves?”
-R: c · Se dirige a una persona concreta y dice qué y para cuándo. Las otras dos dejan a cada persona interpretar quién actúa, qué hacer y en qué plazo.
-
 ## Mi fortaleza de hoy y mi siguiente mejora
 
 ? Mi fortaleza de hoy fue…

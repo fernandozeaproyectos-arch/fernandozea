@@ -267,70 +267,6 @@
     },
     {
      "kind": "heading",
-     "text": "Comprueba lo aprendido"
-    },
-    {
-     "kind": "paragraph",
-     "text": "Tienes cinco minutos en la junta para pedir más presupuesto. ¿Cómo te conviene empezar?"
-    },
-    {
-     "kind": "paragraph",
-     "text": "a) Con la historia completa del proyecto para que entiendan el contexto."
-    },
-    {
-     "kind": "paragraph",
-     "text": "b) Con la cantidad que necesitas, para qué y qué pasa si se aprueba."
-    },
-    {
-     "kind": "paragraph",
-     "text": "c) Con una broma para relajar el ambiente y luego los antecedentes."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Respuesta: b) Quien decide necesita saber primero qué se le pide y por qué. El contexto llega después, si lo piden."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Un colega muy preparado expone con datos impecables, pero el equipo lo describe como “frío” y nadie se compromete con sus propuestas. ¿Qué dimensión le conviene reforzar?"
-    },
-    {
-     "kind": "paragraph",
-     "text": "a) Competencia: necesita más datos."
-    },
-    {
-     "kind": "paragraph",
-     "text": "b) Calidez: mostrar que entiende y le importan las preocupaciones del equipo."
-    },
-    {
-     "kind": "paragraph",
-     "text": "c) Ninguna: el problema es del equipo."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Respuesta: b) Percibimos a las personas por calidez y competencia. Con mucha competencia y poca calidez se gana respeto, pero no compromiso."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Terminas una presentación de avance con “eso es todo, gracias”. ¿Qué le faltó?"
-    },
-    {
-     "kind": "paragraph",
-     "text": "a) Un cierre más emotivo."
-    },
-    {
-     "kind": "paragraph",
-     "text": "b) Una decisión o acción concreta: qué se aprueba, quién lo hace y para cuándo."
-    },
-    {
-     "kind": "paragraph",
-     "text": "c) Repetir los antecedentes."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Respuesta: b) En el trabajo, una presentación sin siguiente paso deja el tema en el aire. Cierra con una decisión, un responsable y una fecha."
-    },
-    {
-     "kind": "heading",
      "text": "Mi fortaleza de hoy y mi siguiente mejora"
     },
     {
@@ -426,38 +362,7 @@
      "text": "**Cómo se revisa:** el Coach Interactivo analiza tu entrega al instante (ritmo, pausas, muletillas, mensaje y estructura). En autodidacta, tu instructor evalúa tu avance en vivo en las clases 1, 6 y 12; en la mentoría en vivo, además revisa cada entrega con la rúbrica del curso y te envía un informe. Entregar la práctica de cada clase es requisito para tu diploma."
     }
    ],
-   "quiz": [
-    {
-     "question": "Tienes cinco minutos en la junta para pedir más presupuesto. ¿Cómo te conviene empezar?",
-     "options": [
-      "Con la historia completa del proyecto para que entiendan el contexto.",
-      "Con la cantidad que necesitas, para qué y qué pasa si se aprueba.",
-      "Con una broma para relajar el ambiente y luego los antecedentes."
-     ],
-     "answer": "b",
-     "explanation": "Quien decide necesita saber primero qué se le pide y por qué. El contexto llega después, si lo piden."
-    },
-    {
-     "question": "Un colega muy preparado expone con datos impecables, pero el equipo lo describe como “frío” y nadie se compromete con sus propuestas. ¿Qué dimensión le conviene reforzar?",
-     "options": [
-      "Competencia: necesita más datos.",
-      "Calidez: mostrar que entiende y le importan las preocupaciones del equipo.",
-      "Ninguna: el problema es del equipo."
-     ],
-     "answer": "b",
-     "explanation": "Percibimos a las personas por calidez y competencia. Con mucha competencia y poca calidez se gana respeto, pero no compromiso."
-    },
-    {
-     "question": "Terminas una presentación de avance con “eso es todo, gracias”. ¿Qué le faltó?",
-     "options": [
-      "Un cierre más emotivo.",
-      "Una decisión o acción concreta: qué se aprueba, quién lo hace y para cuándo.",
-      "Repetir los antecedentes."
-     ],
-     "answer": "b",
-     "explanation": "En el trabajo, una presentación sin siguiente paso deja el tema en el aire. Cierra con una decisión, un responsable y una fecha."
-    }
-   ],
+   "quiz": [],
    "assignment": {
     "prompt": "Autopresentación y diagnóstico: preséntate en unos 20 segundos (tu nombre, tu puesto y qué te trajo al curso) y después presenta tu proyecto real a la persona que decide, con la decisión que buscas, la razón principal, un dato y el siguiente paso.",
     "minSeconds": 100,
@@ -670,70 +575,6 @@
     },
     {
      "kind": "heading",
-     "text": "Comprueba lo aprendido"
-    },
-    {
-     "kind": "paragraph",
-     "text": "Tu idea principal es “Quiero hablar del nuevo sistema de nómina”. ¿Qué problema tiene?"
-    },
-    {
-     "kind": "paragraph",
-     "text": "a) Es demasiado corta."
-    },
-    {
-     "kind": "paragraph",
-     "text": "b) Es un tema, no una afirmación: no dice qué piensas ni qué necesitas."
-    },
-    {
-     "kind": "paragraph",
-     "text": "c) No tiene datos."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Respuesta: b) Una idea principal afirma algo: “Recomiendo posponer el nuevo sistema de nómina un mes para capacitar a las sucursales”. Un tema solo anuncia de qué vas a hablar."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Tienes nueve razones para justificar un cambio. ¿Qué te conviene hacer?"
-    },
-    {
-     "kind": "paragraph",
-     "text": "a) Decir las nueve para que vean que lo pensaste bien."
-    },
-    {
-     "kind": "paragraph",
-     "text": "b) Agruparlas en tres categorías y presentar las categorías con su mejor evidencia."
-    },
-    {
-     "kind": "paragraph",
-     "text": "c) Decir solo la primera."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Respuesta: b) La memoria de trabajo de quien escucha es limitada. Tres grupos con su mejor evidencia se recuerdan y se evalúan mejor que nueve puntos sueltos."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Tu director te pregunta en el elevador si el proyecto va a estar a tiempo. ¿Cuál es la mejor respuesta?"
-    },
-    {
-     "kind": "paragraph",
-     "text": "a) “Depende de varios factores; déjame contarte cómo empezamos…”."
-    },
-    {
-     "kind": "paragraph",
-     "text": "b) “Va a tener una semana de retraso por el proveedor; ya tengo un plan para recuperar tres días y te lo mando hoy”."
-    },
-    {
-     "kind": "paragraph",
-     "text": "c) “Todo bien, no te preocupes”."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Respuesta: b) Conclusión primero, honesta y con un siguiente paso. La primera hace esperar; la tercera oculta un riesgo que después dañará tu credibilidad."
-    },
-    {
-     "kind": "heading",
      "text": "Mi fortaleza de hoy y mi siguiente mejora"
     },
     {
@@ -829,38 +670,7 @@
      "text": "**Cómo se revisa:** el Coach Interactivo analiza tu entrega al instante (ritmo, pausas, muletillas, mensaje y estructura). En autodidacta, tu instructor evalúa tu avance en vivo en las clases 1, 6 y 12; en la mentoría en vivo, además revisa cada entrega con la rúbrica del curso y te envía un informe. Entregar la práctica de cada clase es requisito para tu diploma."
     }
    ],
-   "quiz": [
-    {
-     "question": "Tu idea principal es “Quiero hablar del nuevo sistema de nómina”. ¿Qué problema tiene?",
-     "options": [
-      "Es demasiado corta.",
-      "Es un tema, no una afirmación: no dice qué piensas ni qué necesitas.",
-      "No tiene datos."
-     ],
-     "answer": "b",
-     "explanation": "Una idea principal afirma algo: “Recomiendo posponer el nuevo sistema de nómina un mes para capacitar a las sucursales”. Un tema solo anuncia de qué vas a hablar."
-    },
-    {
-     "question": "Tienes nueve razones para justificar un cambio. ¿Qué te conviene hacer?",
-     "options": [
-      "Decir las nueve para que vean que lo pensaste bien.",
-      "Agruparlas en tres categorías y presentar las categorías con su mejor evidencia.",
-      "Decir solo la primera."
-     ],
-     "answer": "b",
-     "explanation": "La memoria de trabajo de quien escucha es limitada. Tres grupos con su mejor evidencia se recuerdan y se evalúan mejor que nueve puntos sueltos."
-    },
-    {
-     "question": "Tu director te pregunta en el elevador si el proyecto va a estar a tiempo. ¿Cuál es la mejor respuesta?",
-     "options": [
-      "“Depende de varios factores; déjame contarte cómo empezamos…”.",
-      "“Va a tener una semana de retraso por el proveedor; ya tengo un plan para recuperar tres días y te lo mando hoy”.",
-      "“Todo bien, no te preocupes”."
-     ],
-     "answer": "b",
-     "explanation": "Conclusión primero, honesta y con un siguiente paso. La primera hace esperar; la tercera oculta un riesgo que después dañará tu credibilidad."
-    }
-   ],
+   "quiz": [],
    "assignment": {
     "prompt": "Tu mensaje en pirámide: introducción breve, idea principal, tres razones agrupadas y tu petición.",
     "minSeconds": 70,
@@ -1121,70 +931,6 @@
     },
     {
      "kind": "heading",
-     "text": "Comprueba lo aprendido"
-    },
-    {
-     "kind": "paragraph",
-     "text": "Tu propuesta convenció al director, pero el equipo operativo la recibe con resistencia y la implementación se atrasa. ¿Qué faltó probablemente?"
-    },
-    {
-     "kind": "paragraph",
-     "text": "a) Más datos para el director."
-    },
-    {
-     "kind": "paragraph",
-     "text": "b) Tomar en cuenta las preocupaciones de quien ejecuta: esfuerzo, viabilidad y participación."
-    },
-    {
-     "kind": "paragraph",
-     "text": "c) Presentar con más energía."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Respuesta: b) Quien ejecuta tiene preocupaciones distintas a las de quien decide. Ignorarlas convierte una aprobación en un proyecto estancado."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Explicas tu proyecto y usas cinco siglas de tu área. Nadie pregunta nada. ¿Qué es lo más probable?"
-    },
-    {
-     "kind": "paragraph",
-     "text": "a) Que todos entendieron perfectamente."
-    },
-    {
-     "kind": "paragraph",
-     "text": "b) Que varias personas se perdieron y no quisieron interrumpir."
-    },
-    {
-     "kind": "paragraph",
-     "text": "c) Que el tema no les interesa."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Respuesta: b) La maldición del conocimiento hace que lo obvio para ti parezca obvio para todos. El silencio no confirma que te entendieron."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Debes presentar el mismo proyecto a finanzas y al equipo que lo hará. ¿Qué cambia entre una versión y otra?"
-    },
-    {
-     "kind": "paragraph",
-     "text": "a) La conclusión."
-    },
-    {
-     "kind": "paragraph",
-     "text": "b) El énfasis, el nivel de detalle y las objeciones que anticipas; la conclusión es la misma."
-    },
-    {
-     "kind": "paragraph",
-     "text": "c) Nada: una buena presentación sirve para todos."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Respuesta: b) Cambiar la conclusión según la audiencia daña tu credibilidad. Lo que adaptas es qué destacas y qué preguntas respondes."
-    },
-    {
-     "kind": "heading",
      "text": "Mi fortaleza de hoy y mi siguiente mejora"
     },
     {
@@ -1280,38 +1026,7 @@
      "text": "**Cómo se revisa:** el Coach Interactivo analiza tu entrega al instante (ritmo, pausas, muletillas, mensaje y estructura). En autodidacta, tu instructor evalúa tu avance en vivo en las clases 1, 6 y 12; en la mentoría en vivo, además revisa cada entrega con la rúbrica del curso y te envía un informe. Entregar la práctica de cada clase es requisito para tu diploma."
     }
    ],
-   "quiz": [
-    {
-     "question": "Tu propuesta convenció al director, pero el equipo operativo la recibe con resistencia y la implementación se atrasa. ¿Qué faltó probablemente?",
-     "options": [
-      "Más datos para el director.",
-      "Tomar en cuenta las preocupaciones de quien ejecuta: esfuerzo, viabilidad y participación.",
-      "Presentar con más energía."
-     ],
-     "answer": "b",
-     "explanation": "Quien ejecuta tiene preocupaciones distintas a las de quien decide. Ignorarlas convierte una aprobación en un proyecto estancado."
-    },
-    {
-     "question": "Explicas tu proyecto y usas cinco siglas de tu área. Nadie pregunta nada. ¿Qué es lo más probable?",
-     "options": [
-      "Que todos entendieron perfectamente.",
-      "Que varias personas se perdieron y no quisieron interrumpir.",
-      "Que el tema no les interesa."
-     ],
-     "answer": "b",
-     "explanation": "La maldición del conocimiento hace que lo obvio para ti parezca obvio para todos. El silencio no confirma que te entendieron."
-    },
-    {
-     "question": "Debes presentar el mismo proyecto a finanzas y al equipo que lo hará. ¿Qué cambia entre una versión y otra?",
-     "options": [
-      "La conclusión.",
-      "El énfasis, el nivel de detalle y las objeciones que anticipas; la conclusión es la misma.",
-      "Nada: una buena presentación sirve para todos."
-     ],
-     "answer": "b",
-     "explanation": "Cambiar la conclusión según la audiencia daña tu credibilidad. Lo que adaptas es qué destacas y qué preguntas respondes."
-    }
-   ],
+   "quiz": [],
    "assignment": {
     "prompt": "Tu propuesta para la persona que decide: conclusión, lo que gana, la objeción que anticipas con su respuesta y tu petición.",
     "minSeconds": 70,
@@ -1572,70 +1287,6 @@
     },
     {
      "kind": "heading",
-     "text": "Comprueba lo aprendido"
-    },
-    {
-     "kind": "paragraph",
-     "text": "Quieres mostrar cómo cambiaron las ventas mes a mes durante el año. ¿Qué gráfica conviene?"
-    },
-    {
-     "kind": "paragraph",
-     "text": "a) Una gráfica de pastel con doce rebanadas."
-    },
-    {
-     "kind": "paragraph",
-     "text": "b) Una gráfica de líneas con los doce meses."
-    },
-    {
-     "kind": "paragraph",
-     "text": "c) Una tabla con todas las cifras."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Respuesta: b) Para mostrar una tendencia en el tiempo, la línea es la forma más clara. Un pastel con doce partes no permite comparar."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Tu dato es “la rotación de personal fue de 22 % anual”. ¿Cuál es la mejor traducción para dirección?"
-    },
-    {
-     "kind": "paragraph",
-     "text": "a) “Una rotación de 22 % anual”."
-    },
-    {
-     "kind": "paragraph",
-     "text": "b) “Cada año se va más de una de cada cinco personas que contratamos; es como reemplazar a todo el equipo de ventas cada año”, si el tamaño del equipo lo confirma."
-    },
-    {
-     "kind": "paragraph",
-     "text": "c) “Una rotación preocupante”."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Respuesta: b) La proporción y la comparación con algo conocido hacen imaginable el dato. Solo usa la comparación si es exacta."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Una diferencia entre dos sucursales es pequeña, pero quieres que se vea grande. ¿Qué haces?"
-    },
-    {
-     "kind": "paragraph",
-     "text": "a) Cortas el eje vertical para que la diferencia parezca enorme."
-    },
-    {
-     "kind": "paragraph",
-     "text": "b) Muestras la diferencia real y explicas por qué, aunque sea pequeña, importa."
-    },
-    {
-     "kind": "paragraph",
-     "text": "c) Usas una gráfica en 3D."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Respuesta: b) Exagerar visualmente una diferencia puede funcionar un día y destruir tu credibilidad cuando alguien lo note. Explica por qué la diferencia importa."
-    },
-    {
-     "kind": "heading",
      "text": "Mi fortaleza de hoy y mi siguiente mejora"
     },
     {
@@ -1731,38 +1382,7 @@
      "text": "**Cómo se revisa:** el Coach Interactivo analiza tu entrega al instante (ritmo, pausas, muletillas, mensaje y estructura). En autodidacta, tu instructor evalúa tu avance en vivo en las clases 1, 6 y 12; en la mentoría en vivo, además revisa cada entrega con la rúbrica del curso y te envía un informe. Entregar la práctica de cada clase es requisito para tu diploma."
     }
    ],
-   "quiz": [
-    {
-     "question": "Quieres mostrar cómo cambiaron las ventas mes a mes durante el año. ¿Qué gráfica conviene?",
-     "options": [
-      "Una gráfica de pastel con doce rebanadas.",
-      "Una gráfica de líneas con los doce meses.",
-      "Una tabla con todas las cifras."
-     ],
-     "answer": "b",
-     "explanation": "Para mostrar una tendencia en el tiempo, la línea es la forma más clara. Un pastel con doce partes no permite comparar."
-    },
-    {
-     "question": "Tu dato es “la rotación de personal fue de 22 % anual”. ¿Cuál es la mejor traducción para dirección?",
-     "options": [
-      "“Una rotación de 22 % anual”.",
-      "“Cada año se va más de una de cada cinco personas que contratamos; es como reemplazar a todo el equipo de ventas cada año”, si el tamaño del equipo lo confirma.",
-      "“Una rotación preocupante”."
-     ],
-     "answer": "b",
-     "explanation": "La proporción y la comparación con algo conocido hacen imaginable el dato. Solo usa la comparación si es exacta."
-    },
-    {
-     "question": "Una diferencia entre dos sucursales es pequeña, pero quieres que se vea grande. ¿Qué haces?",
-     "options": [
-      "Cortas el eje vertical para que la diferencia parezca enorme.",
-      "Muestras la diferencia real y explicas por qué, aunque sea pequeña, importa.",
-      "Usas una gráfica en 3D."
-     ],
-     "answer": "b",
-     "explanation": "Exagerar visualmente una diferencia puede funcionar un día y destruir tu credibilidad cuando alguien lo note. Explica por qué la diferencia importa."
-    }
-   ],
+   "quiz": [],
    "assignment": {
     "prompt": "Tus tres datos más importantes, cada uno con su fuente, lo que significa en palabras de tu audiencia y lo que implica para tu propuesta.",
     "minSeconds": 70,
@@ -2035,70 +1655,6 @@
     },
     {
      "kind": "heading",
-     "text": "Comprueba lo aprendido"
-    },
-    {
-     "kind": "paragraph",
-     "text": "Tu diapositiva dice “Resultados del trimestre” y tiene ocho viñetas. ¿Cuál es el mejor cambio?"
-    },
-    {
-     "kind": "paragraph",
-     "text": "a) Reducir el tamaño de la letra para que quepa todo."
-    },
-    {
-     "kind": "paragraph",
-     "text": "b) Escribir como título la conclusión principal, mostrar una evidencia visual y llevar el resto a un documento de respaldo."
-    },
-    {
-     "kind": "paragraph",
-     "text": "c) Agregar una animación para cada viñeta."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Respuesta: b) Un título que afirma la conclusión y una sola evidencia visual se entienden mejor. El detalle no se pierde: va al documento de respaldo."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Mientras presentas, la pantalla muestra exactamente el texto que estás diciendo. ¿Qué principio no estás respetando?"
-    },
-    {
-     "kind": "paragraph",
-     "text": "a) Señalización."
-    },
-    {
-     "kind": "paragraph",
-     "text": "b) Redundancia: la audiencia lee y escucha lo mismo, y ambas cosas compiten."
-    },
-    {
-     "kind": "paragraph",
-     "text": "c) Segmentación."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Respuesta: b) Cuando el texto en pantalla duplica la narración, la audiencia procesa peor. Deja en pantalla la evidencia y di tú la explicación."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Te piden que tu presentación “también sirva como documento” para quien no asistió. ¿Qué haces?"
-    },
-    {
-     "kind": "paragraph",
-     "text": "a) Llenar las diapositivas de texto para que se entiendan solas."
-    },
-    {
-     "kind": "paragraph",
-     "text": "b) Preparar diapositivas para presentar y un documento breve de respaldo para consultar."
-    },
-    {
-     "kind": "paragraph",
-     "text": "c) No hacer diapositivas."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Respuesta: b) Una sola pieza no puede ser buena presentación y buen documento al mismo tiempo. Separarlas mejora las dos."
-    },
-    {
-     "kind": "heading",
      "text": "Mi fortaleza de hoy y mi siguiente mejora"
     },
     {
@@ -2194,38 +1750,7 @@
      "text": "**Cómo se revisa:** el Coach Interactivo analiza tu entrega al instante (ritmo, pausas, muletillas, mensaje y estructura). En autodidacta, tu instructor evalúa tu avance en vivo en las clases 1, 6 y 12; en la mentoría en vivo, además revisa cada entrega con la rúbrica del curso y te envía un informe. Entregar la práctica de cada clase es requisito para tu diploma."
     }
    ],
-   "quiz": [
-    {
-     "question": "Tu diapositiva dice “Resultados del trimestre” y tiene ocho viñetas. ¿Cuál es el mejor cambio?",
-     "options": [
-      "Reducir el tamaño de la letra para que quepa todo.",
-      "Escribir como título la conclusión principal, mostrar una evidencia visual y llevar el resto a un documento de respaldo.",
-      "Agregar una animación para cada viñeta."
-     ],
-     "answer": "b",
-     "explanation": "Un título que afirma la conclusión y una sola evidencia visual se entienden mejor. El detalle no se pierde: va al documento de respaldo."
-    },
-    {
-     "question": "Mientras presentas, la pantalla muestra exactamente el texto que estás diciendo. ¿Qué principio no estás respetando?",
-     "options": [
-      "Señalización.",
-      "Redundancia: la audiencia lee y escucha lo mismo, y ambas cosas compiten.",
-      "Segmentación."
-     ],
-     "answer": "b",
-     "explanation": "Cuando el texto en pantalla duplica la narración, la audiencia procesa peor. Deja en pantalla la evidencia y di tú la explicación."
-    },
-    {
-     "question": "Te piden que tu presentación “también sirva como documento” para quien no asistió. ¿Qué haces?",
-     "options": [
-      "Llenar las diapositivas de texto para que se entiendan solas.",
-      "Preparar diapositivas para presentar y un documento breve de respaldo para consultar.",
-      "No hacer diapositivas."
-     ],
-     "answer": "b",
-     "explanation": "Una sola pieza no puede ser buena presentación y buen documento al mismo tiempo. Separarlas mejora las dos."
-    }
-   ],
+   "quiz": [],
    "assignment": {
     "prompt": "Tu propuesta en dos minutos con tres a cinco diapositivas de afirmación y evidencia, sin leerlas.",
     "minSeconds": 100,
@@ -2446,67 +1971,203 @@
     },
     {
      "kind": "heading",
-     "text": "Comprueba lo aprendido"
+     "text": "Evaluación de mitad de curso"
     },
     {
      "kind": "paragraph",
-     "text": "En tu presentación, un miembro del comité pregunta algo cuya respuesta no conoces. ¿Qué haces?"
+     "text": "Esta evaluación revisa lo que trabajaste en las clases 1 a 6: comunicación ejecutiva, conclusión primero, audiencia, datos, diapositivas y tu reto ante un comité. Responde pensando en cómo lo aplicarías hoy."
     },
     {
      "kind": "paragraph",
-     "text": "a) Respondes algo parecido con mucha seguridad para no quedar mal."
+     "text": "Un colega es técnicamente brillante, pero en las juntas habla solo de cifras, interrumpe y no pregunta nada a los demás. Sus propuestas se aprueban poco. ¿Qué explica mejor su situación?"
     },
     {
      "kind": "paragraph",
-     "text": "b) Dices que no lo tienes en este momento, explicas qué sí sabes y te comprometes a enviarlo en una fecha concreta."
+     "text": "a) Que necesita mostrar todavía más datos para demostrar su competencia."
     },
     {
      "kind": "paragraph",
-     "text": "c) Cambias de tema."
+     "text": "b) Que el equipo tiene envidia de su capacidad técnica."
     },
     {
      "kind": "paragraph",
-     "text": "Respuesta: b) Evadir una pregunta puede pasar desapercibido a veces, pero un comité atento lo nota y evalúa peor a quien lo hace. La honestidad con un compromiso concreto protege tu credibilidad."
+     "text": "c) Que se le percibe con alta competencia pero poca calidez, y conviene que muestre también respeto por el tiempo y las preocupaciones de los demás."
     },
     {
      "kind": "paragraph",
-     "text": "Tu proyecto tiene un riesgo importante que el comité todavía no conoce. ¿Cuándo conviene mencionarlo?"
+     "text": "d) Que debería dejar de preparar tanto y ser más espontáneo."
     },
     {
      "kind": "paragraph",
-     "text": "a) Nunca, para que no rechacen la propuesta."
+     "text": "Respuesta: c) Juzgamos a los demás por calidez y competencia; quien solo muestra competencia puede parecer frío o lejano, y la meta es equilibrar preparación visible con respeto genuino por el grupo."
     },
     {
      "kind": "paragraph",
-     "text": "b) Dentro de tu presentación, con el plan para manejarlo."
+     "text": "Escribes la idea principal de tu presentación: “El inventario de temporada”. ¿Qué problema tiene?"
     },
     {
      "kind": "paragraph",
-     "text": "c) Solo si alguien pregunta."
+     "text": "a) Es un tema y no una afirmación: no dice qué quieres que la audiencia sepa, decida o haga."
     },
     {
      "kind": "paragraph",
-     "text": "Respuesta: b) Nombrar el riesgo tú mismo, con un plan, muestra competencia y honestidad. Si el comité lo descubre después, pierde confianza en todo lo demás."
+     "text": "b) Es demasiado corta; una idea principal debe ocupar al menos un párrafo."
     },
     {
      "kind": "paragraph",
-     "text": "Tienes tres días para preparar tu presentación ante el consejo. ¿Qué forma de ensayo da mejores resultados?"
+     "text": "c) Debería incluir todos los datos del inventario para ser más precisa."
     },
     {
      "kind": "paragraph",
-     "text": "a) Repasarla mentalmente varias veces."
+     "text": "d) No tiene ningún problema, porque deja claro de qué vas a hablar y permite que la audiencia se prepare para el tema."
     },
     {
      "kind": "paragraph",
-     "text": "b) Ensayarla en voz alta, cronometrada, grabarte y corregir un aspecto en cada ensayo."
+     "text": "Respuesta: a) La idea principal debe ser una afirmación que quepa en una frase, como “Necesitamos reducir el inventario de temporada en 20 % antes de octubre”; un tema solo anuncia de qué hablarás."
     },
     {
      "kind": "paragraph",
-     "text": "c) Memorizar el texto palabra por palabra."
+     "text": "Tu audiencia necesita algo de contexto antes de tu recomendación. ¿Cuál es el orden correcto de la introducción breve?"
     },
     {
      "kind": "paragraph",
-     "text": "Respuesta: b) La práctica deliberada (en voz alta, con retroalimentación y un objetivo de mejora por ensayo) produce más avance que repasar en la mente o memorizar un texto."
+     "text": "a) Pregunta, complicación, situación y, al final, la respuesta después de explicar todo el detalle."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) Complicación, respuesta, situación y pregunta."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) Antecedentes completos del área, metodología, hallazgos y respuesta, para que la audiencia entienda cómo llegaste a tu recomendación."
+    },
+    {
+     "kind": "paragraph",
+     "text": "d) Situación que todos conocen, complicación que cambió algo, pregunta que eso genera e inmediatamente tu respuesta."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: d) Situación, complicación y pregunta dan el contexto en tres frases y enseguida llega la respuesta; los antecedentes extensos hacen esperar a quien tiene poco tiempo."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Llevas diez años en el área de sistemas y vas a explicar un cambio técnico a todo el personal. ¿Cómo evitas perder a tu audiencia?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) Usas los términos técnicos correctos, porque simplificar te hará ver poco preparado."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) Ensayas frente a alguien ajeno a tu área para que te diga en qué momento se perdió, y traduces siglas y abstracciones a consecuencias concretas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) Repartes un glosario al inicio para que consulten las siglas mientras hablas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "d) Hablas más despacio, porque el problema suele ser la velocidad."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: b) La maldición del conocimiento hace que quien domina un tema dé por obvio lo que no lo es; la prueba del extraño revela los pasos omitidos, y “el pedido llega en dos días en lugar de cinco” se entiende mejor que “optimizar procesos”."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Tu propuesta de nuevo sistema de turnos convenció a la dirección y se aprobó, pero fracasó en la operación porque los supervisores no la adoptaron. ¿Qué faltó?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) Considerar a quienes ejecutan: si era viable, cuánto esfuerzo implicaba y si se les tomó en cuenta."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) Un mejor diseño de diapositivas para la presentación a dirección."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) Presentarla con más datos financieros, para que la dirección la impusiera con más fuerza a los supervisores desde el inicio."
+    },
+    {
+     "kind": "paragraph",
+     "text": "d) Nada: una vez aprobada, la ejecución ya no depende de la comunicación."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: a) En casi toda decisión hay quien decide, quien influye y quien ejecuta; una propuesta que convence a quien decide, pero ignora a quien ejecuta, se aprueba y luego fracasa."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Quieres mostrar cómo han cambiado las quejas de clientes mes a mes durante el último año. ¿Qué gráfica eliges y cómo la titulas?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) Una gráfica de pastel en 3D titulada “Quejas 2026”."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) Una tabla con las 12 cifras mensuales y su variación porcentual, para que nadie dude de tu precisión ni de tu análisis."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) Una gráfica de líneas con el título “Las quejas bajaron a la mitad desde que cambiamos el proceso”."
+    },
+    {
+     "kind": "paragraph",
+     "text": "d) Una gráfica de barras de colores distintos para cada mes, titulada “Quejas por mes”."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: c) Para una tendencia en el tiempo se usan líneas, y el título debe decir la conclusión; el 3D y los colores decorativos restan tinta de datos, y un título de tema obliga a la audiencia a descifrar el mensaje."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Uno de tus datos no favorece tu propuesta: el costo del primer año sube 15 %. ¿Qué haces?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) Cortas el eje de la gráfica para que el aumento se vea menor."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) Lo presentas y explicas qué harás al respecto."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) Lo mezclas con datos de otro periodo para que el promedio se vea mejor."
+    },
+    {
+     "kind": "paragraph",
+     "text": "d) Lo dejas fuera, porque no es tu responsabilidad mostrar los puntos débiles."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: b) Elegir solo los datos favorables, cortar ejes o mezclar periodos puede ganar una junta y perder tu credibilidad para siempre; presentar el dato desfavorable con un plan la refuerza."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Tu presentación tiene 25 diapositivas llenas de texto que lees en voz alta, porque “así nadie se pierde”. ¿Qué te recomienda el curso?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) Mantenerlas, pero leer más rápido para que la audiencia no se adelante."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) Reducir el tamaño de letra para que quepa todo en menos diapositivas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) Agregar animaciones para que el texto aparezca poco a poco, línea por línea, y así mantener la atención mientras lees cada diapositiva."
+    },
+    {
+     "kind": "paragraph",
+     "text": "d) Dejar en pantalla solo afirmaciones con evidencia visual y llevar el detalle a un documento de respaldo que entregas aparte."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: d) Si hablas y la audiencia lee lo mismo, compiten (principio de redundancia); las diapositivas sirven para presentar y el documento de respaldo para consultar, y mezclarlos produce pantallas ilegibles."
     },
     {
      "kind": "heading",
@@ -2603,34 +2264,92 @@
    ],
    "quiz": [
     {
-     "question": "En tu presentación, un miembro del comité pregunta algo cuya respuesta no conoces. ¿Qué haces?",
+     "question": "Un colega es técnicamente brillante, pero en las juntas habla solo de cifras, interrumpe y no pregunta nada a los demás. Sus propuestas se aprueban poco. ¿Qué explica mejor su situación?",
      "options": [
-      "Respondes algo parecido con mucha seguridad para no quedar mal.",
-      "Dices que no lo tienes en este momento, explicas qué sí sabes y te comprometes a enviarlo en una fecha concreta.",
-      "Cambias de tema."
+      "Que necesita mostrar todavía más datos para demostrar su competencia.",
+      "Que el equipo tiene envidia de su capacidad técnica.",
+      "Que se le percibe con alta competencia pero poca calidez, y conviene que muestre también respeto por el tiempo y las preocupaciones de los demás.",
+      "Que debería dejar de preparar tanto y ser más espontáneo."
      ],
-     "answer": "b",
-     "explanation": "Evadir una pregunta puede pasar desapercibido a veces, pero un comité atento lo nota y evalúa peor a quien lo hace. La honestidad con un compromiso concreto protege tu credibilidad."
+     "answer": "c",
+     "explanation": "Juzgamos a los demás por calidez y competencia; quien solo muestra competencia puede parecer frío o lejano, y la meta es equilibrar preparación visible con respeto genuino por el grupo."
     },
     {
-     "question": "Tu proyecto tiene un riesgo importante que el comité todavía no conoce. ¿Cuándo conviene mencionarlo?",
+     "question": "Escribes la idea principal de tu presentación: “El inventario de temporada”. ¿Qué problema tiene?",
      "options": [
-      "Nunca, para que no rechacen la propuesta.",
-      "Dentro de tu presentación, con el plan para manejarlo.",
-      "Solo si alguien pregunta."
+      "Es un tema y no una afirmación: no dice qué quieres que la audiencia sepa, decida o haga.",
+      "Es demasiado corta; una idea principal debe ocupar al menos un párrafo.",
+      "Debería incluir todos los datos del inventario para ser más precisa.",
+      "No tiene ningún problema, porque deja claro de qué vas a hablar y permite que la audiencia se prepare para el tema."
      ],
-     "answer": "b",
-     "explanation": "Nombrar el riesgo tú mismo, con un plan, muestra competencia y honestidad. Si el comité lo descubre después, pierde confianza en todo lo demás."
+     "answer": "a",
+     "explanation": "La idea principal debe ser una afirmación que quepa en una frase, como “Necesitamos reducir el inventario de temporada en 20 % antes de octubre”; un tema solo anuncia de qué hablarás."
     },
     {
-     "question": "Tienes tres días para preparar tu presentación ante el consejo. ¿Qué forma de ensayo da mejores resultados?",
+     "question": "Tu audiencia necesita algo de contexto antes de tu recomendación. ¿Cuál es el orden correcto de la introducción breve?",
      "options": [
-      "Repasarla mentalmente varias veces.",
-      "Ensayarla en voz alta, cronometrada, grabarte y corregir un aspecto en cada ensayo.",
-      "Memorizar el texto palabra por palabra."
+      "Pregunta, complicación, situación y, al final, la respuesta después de explicar todo el detalle.",
+      "Complicación, respuesta, situación y pregunta.",
+      "Antecedentes completos del área, metodología, hallazgos y respuesta, para que la audiencia entienda cómo llegaste a tu recomendación.",
+      "Situación que todos conocen, complicación que cambió algo, pregunta que eso genera e inmediatamente tu respuesta."
+     ],
+     "answer": "d",
+     "explanation": "Situación, complicación y pregunta dan el contexto en tres frases y enseguida llega la respuesta; los antecedentes extensos hacen esperar a quien tiene poco tiempo."
+    },
+    {
+     "question": "Llevas diez años en el área de sistemas y vas a explicar un cambio técnico a todo el personal. ¿Cómo evitas perder a tu audiencia?",
+     "options": [
+      "Usas los términos técnicos correctos, porque simplificar te hará ver poco preparado.",
+      "Ensayas frente a alguien ajeno a tu área para que te diga en qué momento se perdió, y traduces siglas y abstracciones a consecuencias concretas.",
+      "Repartes un glosario al inicio para que consulten las siglas mientras hablas.",
+      "Hablas más despacio, porque el problema suele ser la velocidad."
      ],
      "answer": "b",
-     "explanation": "La práctica deliberada (en voz alta, con retroalimentación y un objetivo de mejora por ensayo) produce más avance que repasar en la mente o memorizar un texto."
+     "explanation": "La maldición del conocimiento hace que quien domina un tema dé por obvio lo que no lo es; la prueba del extraño revela los pasos omitidos, y “el pedido llega en dos días en lugar de cinco” se entiende mejor que “optimizar procesos”."
+    },
+    {
+     "question": "Tu propuesta de nuevo sistema de turnos convenció a la dirección y se aprobó, pero fracasó en la operación porque los supervisores no la adoptaron. ¿Qué faltó?",
+     "options": [
+      "Considerar a quienes ejecutan: si era viable, cuánto esfuerzo implicaba y si se les tomó en cuenta.",
+      "Un mejor diseño de diapositivas para la presentación a dirección.",
+      "Presentarla con más datos financieros, para que la dirección la impusiera con más fuerza a los supervisores desde el inicio.",
+      "Nada: una vez aprobada, la ejecución ya no depende de la comunicación."
+     ],
+     "answer": "a",
+     "explanation": "En casi toda decisión hay quien decide, quien influye y quien ejecuta; una propuesta que convence a quien decide, pero ignora a quien ejecuta, se aprueba y luego fracasa."
+    },
+    {
+     "question": "Quieres mostrar cómo han cambiado las quejas de clientes mes a mes durante el último año. ¿Qué gráfica eliges y cómo la titulas?",
+     "options": [
+      "Una gráfica de pastel en 3D titulada “Quejas 2026”.",
+      "Una tabla con las 12 cifras mensuales y su variación porcentual, para que nadie dude de tu precisión ni de tu análisis.",
+      "Una gráfica de líneas con el título “Las quejas bajaron a la mitad desde que cambiamos el proceso”.",
+      "Una gráfica de barras de colores distintos para cada mes, titulada “Quejas por mes”."
+     ],
+     "answer": "c",
+     "explanation": "Para una tendencia en el tiempo se usan líneas, y el título debe decir la conclusión; el 3D y los colores decorativos restan tinta de datos, y un título de tema obliga a la audiencia a descifrar el mensaje."
+    },
+    {
+     "question": "Uno de tus datos no favorece tu propuesta: el costo del primer año sube 15 %. ¿Qué haces?",
+     "options": [
+      "Cortas el eje de la gráfica para que el aumento se vea menor.",
+      "Lo presentas y explicas qué harás al respecto.",
+      "Lo mezclas con datos de otro periodo para que el promedio se vea mejor.",
+      "Lo dejas fuera, porque no es tu responsabilidad mostrar los puntos débiles."
+     ],
+     "answer": "b",
+     "explanation": "Elegir solo los datos favorables, cortar ejes o mezclar periodos puede ganar una junta y perder tu credibilidad para siempre; presentar el dato desfavorable con un plan la refuerza."
+    },
+    {
+     "question": "Tu presentación tiene 25 diapositivas llenas de texto que lees en voz alta, porque “así nadie se pierde”. ¿Qué te recomienda el curso?",
+     "options": [
+      "Mantenerlas, pero leer más rápido para que la audiencia no se adelante.",
+      "Reducir el tamaño de letra para que quepa todo en menos diapositivas.",
+      "Agregar animaciones para que el texto aparezca poco a poco, línea por línea, y así mantener la atención mientras lees cada diapositiva.",
+      "Dejar en pantalla solo afirmaciones con evidencia visual y llevar el detalle a un documento de respaldo que entregas aparte."
+     ],
+     "answer": "d",
+     "explanation": "Si hablas y la audiencia lee lo mismo, compiten (principio de redundancia); las diapositivas sirven para presentar y el documento de respaldo para consultar, y mezclarlos produce pantallas ilegibles."
     }
    ],
    "assignment": {
@@ -2885,70 +2604,6 @@
     },
     {
      "kind": "heading",
-     "text": "Comprueba lo aprendido"
-    },
-    {
-     "kind": "paragraph",
-     "text": "Tienes una presentación importante en línea y solo puedes mejorar una cosa de tu equipo técnico. ¿Cuál conviene priorizar?"
-    },
-    {
-     "kind": "paragraph",
-     "text": "a) Un fondo virtual elegante."
-    },
-    {
-     "kind": "paragraph",
-     "text": "b) El audio: audífonos con micrófono o un micrófono externo."
-    },
-    {
-     "kind": "paragraph",
-     "text": "c) Una cámara de mayor resolución."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Respuesta: b) La calidad del audio influye en cómo se evalúa a quien habla. Un buen audio con imagen regular funciona mejor que lo contrario."
-    },
-    {
-     "kind": "paragraph",
-     "text": "En una reunión híbrida, alguien de la sala hace una pregunta. ¿Qué te conviene hacer antes de responder?"
-    },
-    {
-     "kind": "paragraph",
-     "text": "a) Responder rápido para no perder tiempo."
-    },
-    {
-     "kind": "paragraph",
-     "text": "b) Repetir la pregunta para que la escuchen las personas conectadas."
-    },
-    {
-     "kind": "paragraph",
-     "text": "c) Pedir que la escriban en el chat."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Respuesta: b) Quien está conectado suele no escuchar bien a la sala. Repetir la pregunta lo incluye en la conversación."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Llevas quince minutos presentando en línea y nadie ha hablado. ¿Qué haces?"
-    },
-    {
-     "kind": "paragraph",
-     "text": "a) Seguir hasta el final y preguntar si hay dudas."
-    },
-    {
-     "kind": "paragraph",
-     "text": "b) Hacer una pregunta directa a una persona por su nombre o pedir una respuesta breve en el chat."
-    },
-    {
-     "kind": "paragraph",
-     "text": "c) Hablar más rápido para terminar antes."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Respuesta: b) En línea la atención se pierde más rápido. Invitar a participar de forma concreta reactiva al grupo."
-    },
-    {
-     "kind": "heading",
      "text": "Mi fortaleza de hoy y mi siguiente mejora"
     },
     {
@@ -3044,38 +2699,7 @@
      "text": "**Cómo se revisa:** el Coach Interactivo analiza tu entrega al instante (ritmo, pausas, muletillas, mensaje y estructura). En autodidacta, tu instructor evalúa tu avance en vivo en las clases 1, 6 y 12; en la mentoría en vivo, además revisa cada entrega con la rúbrica del curso y te envía un informe. Entregar la práctica de cada clase es requisito para tu diploma."
     }
    ],
-   "quiz": [
-    {
-     "question": "Tienes una presentación importante en línea y solo puedes mejorar una cosa de tu equipo técnico. ¿Cuál conviene priorizar?",
-     "options": [
-      "Un fondo virtual elegante.",
-      "El audio: audífonos con micrófono o un micrófono externo.",
-      "Una cámara de mayor resolución."
-     ],
-     "answer": "b",
-     "explanation": "La calidad del audio influye en cómo se evalúa a quien habla. Un buen audio con imagen regular funciona mejor que lo contrario."
-    },
-    {
-     "question": "En una reunión híbrida, alguien de la sala hace una pregunta. ¿Qué te conviene hacer antes de responder?",
-     "options": [
-      "Responder rápido para no perder tiempo.",
-      "Repetir la pregunta para que la escuchen las personas conectadas.",
-      "Pedir que la escriban en el chat."
-     ],
-     "answer": "b",
-     "explanation": "Quien está conectado suele no escuchar bien a la sala. Repetir la pregunta lo incluye en la conversación."
-    },
-    {
-     "question": "Llevas quince minutos presentando en línea y nadie ha hablado. ¿Qué haces?",
-     "options": [
-      "Seguir hasta el final y preguntar si hay dudas.",
-      "Hacer una pregunta directa a una persona por su nombre o pedir una respuesta breve en el chat.",
-      "Hablar más rápido para terminar antes."
-     ],
-     "answer": "b",
-     "explanation": "En línea la atención se pierde más rápido. Invitar a participar de forma concreta reactiva al grupo."
-    }
-   ],
+   "quiz": [],
    "assignment": {
     "prompt": "Tu apertura en línea: espacio preparado, mirada a la cámara, conclusión de tu propuesta y una interacción con tu equipo.",
     "minSeconds": 70,
@@ -3344,70 +2968,6 @@
     },
     {
      "kind": "heading",
-     "text": "Comprueba lo aprendido"
-    },
-    {
-     "kind": "paragraph",
-     "text": "Tu reunión semanal consiste en que cada persona lee su avance. ¿Qué cambio tiene más impacto?"
-    },
-    {
-     "kind": "paragraph",
-     "text": "a) Hacerla más larga para que todos tengan tiempo."
-    },
-    {
-     "kind": "paragraph",
-     "text": "b) Pedir los avances por escrito antes y usar la reunión para decidir lo que necesita conversación."
-    },
-    {
-     "kind": "paragraph",
-     "text": "c) Cancelar todas las reuniones."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Respuesta: b) Leer información que podría enviarse por escrito consume la reunión. El tiempo juntos se aprovecha para decidir y resolver."
-    },
-    {
-     "kind": "paragraph",
-     "text": "En una reunión, el director da su opinión primero y después nadie lo contradice. ¿Qué te conviene hacer la próxima vez?"
-    },
-    {
-     "kind": "paragraph",
-     "text": "a) Pedir que el director hable primero para orientar al grupo."
-    },
-    {
-     "kind": "paragraph",
-     "text": "b) Recoger opiniones en ronda empezando por quien tiene menos jerarquía, o pedir que todos escriban su postura antes de discutir."
-    },
-    {
-     "kind": "paragraph",
-     "text": "c) Votar a mano alzada después de que hable el director."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Respuesta: b) Cuando la persona de más jerarquía habla primero, los demás tienden a alinearse. Invertir el orden o pedir opiniones por escrito protege la diversidad de ideas."
-    },
-    {
-     "kind": "paragraph",
-     "text": "La reunión terminó con una buena conversación, pero una semana después nadie hizo nada. ¿Qué faltó?"
-    },
-    {
-     "kind": "paragraph",
-     "text": "a) Más tiempo de conversación."
-    },
-    {
-     "kind": "paragraph",
-     "text": "b) Cerrar con acuerdos explícitos: qué se decidió, quién lo hace y para cuándo, enviados por escrito."
-    },
-    {
-     "kind": "paragraph",
-     "text": "c) Una presentación más visual."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Respuesta: b) Sin responsables ni fechas, las buenas conversaciones no se convierten en acciones."
-    },
-    {
-     "kind": "heading",
      "text": "Mi fortaleza de hoy y mi siguiente mejora"
     },
     {
@@ -3503,38 +3063,7 @@
      "text": "**Cómo se revisa:** el Coach Interactivo analiza tu entrega al instante (ritmo, pausas, muletillas, mensaje y estructura). En autodidacta, tu instructor evalúa tu avance en vivo en las clases 1, 6 y 12; en la mentoría en vivo, además revisa cada entrega con la rúbrica del curso y te envía un informe. Entregar la práctica de cada clase es requisito para tu diploma."
     }
    ],
-   "quiz": [
-    {
-     "question": "Tu reunión semanal consiste en que cada persona lee su avance. ¿Qué cambio tiene más impacto?",
-     "options": [
-      "Hacerla más larga para que todos tengan tiempo.",
-      "Pedir los avances por escrito antes y usar la reunión para decidir lo que necesita conversación.",
-      "Cancelar todas las reuniones."
-     ],
-     "answer": "b",
-     "explanation": "Leer información que podría enviarse por escrito consume la reunión. El tiempo juntos se aprovecha para decidir y resolver."
-    },
-    {
-     "question": "En una reunión, el director da su opinión primero y después nadie lo contradice. ¿Qué te conviene hacer la próxima vez?",
-     "options": [
-      "Pedir que el director hable primero para orientar al grupo.",
-      "Recoger opiniones en ronda empezando por quien tiene menos jerarquía, o pedir que todos escriban su postura antes de discutir.",
-      "Votar a mano alzada después de que hable el director."
-     ],
-     "answer": "b",
-     "explanation": "Cuando la persona de más jerarquía habla primero, los demás tienden a alinearse. Invertir el orden o pedir opiniones por escrito protege la diversidad de ideas."
-    },
-    {
-     "question": "La reunión terminó con una buena conversación, pero una semana después nadie hizo nada. ¿Qué faltó?",
-     "options": [
-      "Más tiempo de conversación.",
-      "Cerrar con acuerdos explícitos: qué se decidió, quién lo hace y para cuándo, enviados por escrito.",
-      "Una presentación más visual."
-     ],
-     "answer": "b",
-     "explanation": "Sin responsables ni fechas, las buenas conversaciones no se convierten en acciones."
-    }
-   ],
+   "quiz": [],
    "assignment": {
     "prompt": "La apertura de tu reunión (propósito, resultado esperado y agenda en preguntas) y su cierre con tres acuerdos con responsable y fecha.",
     "minSeconds": 70,
@@ -3763,70 +3292,6 @@
     },
     {
      "kind": "heading",
-     "text": "Comprueba lo aprendido"
-    },
-    {
-     "kind": "paragraph",
-     "text": "Tienes 60 segundos con el director general en un evento. ¿Qué petición te conviene hacer?"
-    },
-    {
-     "kind": "paragraph",
-     "text": "a) Que apruebe tu proyecto completo con su presupuesto."
-    },
-    {
-     "kind": "paragraph",
-     "text": "b) Una reunión breve para mostrarle los datos."
-    },
-    {
-     "kind": "paragraph",
-     "text": "c) Ninguna: solo darte a conocer."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Respuesta: b) En un pitch breve, la petición pequeña y concreta tiene más probabilidades de aceptarse y abre la puerta a la decisión mayor."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Tu pitch dice: “Mi propuesta va a revolucionar por completo la forma en que trabajamos”. ¿Qué riesgo tiene?"
-    },
-    {
-     "kind": "paragraph",
-     "text": "a) Ninguno: muestra entusiasmo."
-    },
-    {
-     "kind": "paragraph",
-     "text": "b) Una promesa exagerada despierta desconfianza; es mejor un beneficio concreto y verificable."
-    },
-    {
-     "kind": "paragraph",
-     "text": "c) Es demasiado corto."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Respuesta: b) Las afirmaciones grandilocuentes restan credibilidad. Un beneficio concreto, como horas ahorradas o devoluciones evitadas, convence más."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Te piden presentar tu idea en cinco minutos y solo tienes el pitch de 60 segundos. ¿Qué haces?"
-    },
-    {
-     "kind": "paragraph",
-     "text": "a) Hablar más despacio el pitch de 60 segundos."
-    },
-    {
-     "kind": "paragraph",
-     "text": "b) Mantener las cinco piezas y profundizar cada una: historia del problema, cómo funciona, evidencia y objeción, beneficios con números, y petición con costos y fechas."
-    },
-    {
-     "kind": "paragraph",
-     "text": "c) Agregar temas nuevos para llenar el tiempo."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Respuesta: b) El pitch largo es el mismo pitch con más profundidad en cada pieza, no uno distinto."
-    },
-    {
-     "kind": "heading",
      "text": "Mi fortaleza de hoy y mi siguiente mejora"
     },
     {
@@ -3922,38 +3387,7 @@
      "text": "**Cómo se revisa:** el Coach Interactivo analiza tu entrega al instante (ritmo, pausas, muletillas, mensaje y estructura). En autodidacta, tu instructor evalúa tu avance en vivo en las clases 1, 6 y 12; en la mentoría en vivo, además revisa cada entrega con la rúbrica del curso y te envía un informe. Entregar la práctica de cada clase es requisito para tu diploma."
     }
    ],
-   "quiz": [
-    {
-     "question": "Tienes 60 segundos con el director general en un evento. ¿Qué petición te conviene hacer?",
-     "options": [
-      "Que apruebe tu proyecto completo con su presupuesto.",
-      "Una reunión breve para mostrarle los datos.",
-      "Ninguna: solo darte a conocer."
-     ],
-     "answer": "b",
-     "explanation": "En un pitch breve, la petición pequeña y concreta tiene más probabilidades de aceptarse y abre la puerta a la decisión mayor."
-    },
-    {
-     "question": "Tu pitch dice: “Mi propuesta va a revolucionar por completo la forma en que trabajamos”. ¿Qué riesgo tiene?",
-     "options": [
-      "Ninguno: muestra entusiasmo.",
-      "Una promesa exagerada despierta desconfianza; es mejor un beneficio concreto y verificable.",
-      "Es demasiado corto."
-     ],
-     "answer": "b",
-     "explanation": "Las afirmaciones grandilocuentes restan credibilidad. Un beneficio concreto, como horas ahorradas o devoluciones evitadas, convence más."
-    },
-    {
-     "question": "Te piden presentar tu idea en cinco minutos y solo tienes el pitch de 60 segundos. ¿Qué haces?",
-     "options": [
-      "Hablar más despacio el pitch de 60 segundos.",
-      "Mantener las cinco piezas y profundizar cada una: historia del problema, cómo funciona, evidencia y objeción, beneficios con números, y petición con costos y fechas.",
-      "Agregar temas nuevos para llenar el tiempo."
-     ],
-     "answer": "b",
-     "explanation": "El pitch largo es el mismo pitch con más profundidad en cada pieza, no uno distinto."
-    }
-   ],
+   "quiz": [],
    "assignment": {
     "prompt": "Tu pitch de 60 segundos: problema, propuesta, prueba, beneficio y una petición pequeña y concreta.",
     "minSeconds": 50,
@@ -4182,70 +3616,6 @@
     },
     {
      "kind": "heading",
-     "text": "Comprueba lo aprendido"
-    },
-    {
-     "kind": "paragraph",
-     "text": "Al terminar tu presentación, alguien te pregunta por un dato que no tienes. ¿Qué haces?"
-    },
-    {
-     "kind": "paragraph",
-     "text": "a) Das un número aproximado con seguridad para no quedar mal."
-    },
-    {
-     "kind": "paragraph",
-     "text": "b) Dices que no lo tienes, explicas lo que sí sabes y te comprometes a enviarlo en una fecha concreta."
-    },
-    {
-     "kind": "paragraph",
-     "text": "c) Respondes otra cosa relacionada."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Respuesta: b) Inventar o evadir puede descubrirse y daña tu credibilidad. Reconocer el límite con un compromiso concreto la protege."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Un directivo te hace una pregunta en tono agresivo frente a todos. ¿Qué te conviene primero?"
-    },
-    {
-     "kind": "paragraph",
-     "text": "a) Responder en el mismo tono para no parecer débil."
-    },
-    {
-     "kind": "paragraph",
-     "text": "b) Confirmar la pregunta, reconocer la preocupación legítima y responder al contenido con calma."
-    },
-    {
-     "kind": "paragraph",
-     "text": "c) Ignorar el tono y la pregunta, y seguir con la presentación."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Respuesta: b) Responder al contenido y no al tono, reconociendo lo legítimo, muestra calidez y competencia y baja la tensión."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Te hacen una pregunta larga que mezcla el costo, los tiempos y quién será responsable. ¿Cómo empiezas?"
-    },
-    {
-     "kind": "paragraph",
-     "text": "a) Respondes lo que recuerdes."
-    },
-    {
-     "kind": "paragraph",
-     "text": "b) Separas la pregunta: “Escucho tres preguntas; empiezo por el costo”."
-    },
-    {
-     "kind": "paragraph",
-     "text": "c) Pides que la repitan más corta."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Respuesta: b) Separar una pregunta múltiple te da orden, muestra que escuchaste y evita que olvides una parte."
-    },
-    {
-     "kind": "heading",
      "text": "Mi fortaleza de hoy y mi siguiente mejora"
     },
     {
@@ -4341,38 +3711,7 @@
      "text": "**Cómo se revisa:** el Coach Interactivo analiza tu entrega al instante (ritmo, pausas, muletillas, mensaje y estructura). En autodidacta, tu instructor evalúa tu avance en vivo en las clases 1, 6 y 12; en la mentoría en vivo, además revisa cada entrega con la rúbrica del curso y te envía un informe. Entregar la práctica de cada clase es requisito para tu diploma."
     }
    ],
-   "quiz": [
-    {
-     "question": "Al terminar tu presentación, alguien te pregunta por un dato que no tienes. ¿Qué haces?",
-     "options": [
-      "Das un número aproximado con seguridad para no quedar mal.",
-      "Dices que no lo tienes, explicas lo que sí sabes y te comprometes a enviarlo en una fecha concreta.",
-      "Respondes otra cosa relacionada."
-     ],
-     "answer": "b",
-     "explanation": "Inventar o evadir puede descubrirse y daña tu credibilidad. Reconocer el límite con un compromiso concreto la protege."
-    },
-    {
-     "question": "Un directivo te hace una pregunta en tono agresivo frente a todos. ¿Qué te conviene primero?",
-     "options": [
-      "Responder en el mismo tono para no parecer débil.",
-      "Confirmar la pregunta, reconocer la preocupación legítima y responder al contenido con calma.",
-      "Ignorar el tono y la pregunta, y seguir con la presentación."
-     ],
-     "answer": "b",
-     "explanation": "Responder al contenido y no al tono, reconociendo lo legítimo, muestra calidez y competencia y baja la tensión."
-    },
-    {
-     "question": "Te hacen una pregunta larga que mezcla el costo, los tiempos y quién será responsable. ¿Cómo empiezas?",
-     "options": [
-      "Respondes lo que recuerdes.",
-      "Separas la pregunta: “Escucho tres preguntas; empiezo por el costo”.",
-      "Pides que la repitan más corta."
-     ],
-     "answer": "b",
-     "explanation": "Separar una pregunta múltiple te da orden, muestra que escuchaste y evita que olvides una parte."
-    }
-   ],
+   "quiz": [],
    "assignment": {
     "prompt": "Dos preguntas difíciles de tu matriz de objeciones, una de ellas hostil, respondidas con los cuatro pasos: escuchar, confirmar, responder y verificar.",
     "minSeconds": 80,
@@ -4605,70 +3944,6 @@
     },
     {
      "kind": "heading",
-     "text": "Comprueba lo aprendido"
-    },
-    {
-     "kind": "paragraph",
-     "text": "Debes avisar a un colaborador que no será promovido este año. ¿Cuál es el mejor inicio?"
-    },
-    {
-     "kind": "paragraph",
-     "text": "a) Hablar primero de lo bien que ha trabajado durante diez minutos."
-    },
-    {
-     "kind": "paragraph",
-     "text": "b) Preparar un momento privado, anunciar que la noticia no es buena y decirla en una o dos frases claras."
-    },
-    {
-     "kind": "paragraph",
-     "text": "c) Enviarle un correo para que lo lea con calma."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Respuesta: b) Claridad con respeto, en un momento adecuado. Los rodeos largos aumentan la ansiedad y el correo quita la oportunidad de atender su reacción."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Anuncias un cambio de horario en una reunión y nadie hace preguntas. ¿Qué te conviene hacer después?"
-    },
-    {
-     "kind": "paragraph",
-     "text": "a) Dar el tema por comunicado."
-    },
-    {
-     "kind": "paragraph",
-     "text": "b) Repetir el mensaje por otro medio (correo y conversaciones uno a uno) y abrir un canal para dudas."
-    },
-    {
-     "kind": "paragraph",
-     "text": "c) Preguntar en la siguiente reunión si alguien tiene problemas."
-    },
-    {
-     "kind": "paragraph",
-     "text": "Respuesta: b) El silencio no significa comprensión. Los cambios se comunican más de una vez y por más de un medio."
-    },
-    {
-     "kind": "paragraph",
-     "text": "¿Cuál de estas frases es una retroalimentación útil?"
-    },
-    {
-     "kind": "paragraph",
-     "text": "a) “Eres muy desorganizado con tus entregas.”"
-    },
-    {
-     "kind": "paragraph",
-     "text": "b) “El reporte del lunes llegó el miércoles y el cliente tuvo que posponer su reunión. ¿Qué necesitas para entregarlo a tiempo la próxima semana?”"
-    },
-    {
-     "kind": "paragraph",
-     "text": "c) “Tienes que mejorar.”"
-    },
-    {
-     "kind": "paragraph",
-     "text": "Respuesta: b) Describe una situación y una conducta concretas, explica el impacto y acuerda un siguiente paso, sin juzgar a la persona."
-    },
-    {
-     "kind": "heading",
      "text": "Mi fortaleza de hoy y mi siguiente mejora"
     },
     {
@@ -4764,38 +4039,7 @@
      "text": "**Cómo se revisa:** el Coach Interactivo analiza tu entrega al instante (ritmo, pausas, muletillas, mensaje y estructura). En autodidacta, tu instructor evalúa tu avance en vivo en las clases 1, 6 y 12; en la mentoría en vivo, además revisa cada entrega con la rúbrica del curso y te envía un informe. Entregar la práctica de cada clase es requisito para tu diploma."
     }
    ],
-   "quiz": [
-    {
-     "question": "Debes avisar a un colaborador que no será promovido este año. ¿Cuál es el mejor inicio?",
-     "options": [
-      "Hablar primero de lo bien que ha trabajado durante diez minutos.",
-      "Preparar un momento privado, anunciar que la noticia no es buena y decirla en una o dos frases claras.",
-      "Enviarle un correo para que lo lea con calma."
-     ],
-     "answer": "b",
-     "explanation": "Claridad con respeto, en un momento adecuado. Los rodeos largos aumentan la ansiedad y el correo quita la oportunidad de atender su reacción."
-    },
-    {
-     "question": "Anuncias un cambio de horario en una reunión y nadie hace preguntas. ¿Qué te conviene hacer después?",
-     "options": [
-      "Dar el tema por comunicado.",
-      "Repetir el mensaje por otro medio (correo y conversaciones uno a uno) y abrir un canal para dudas.",
-      "Preguntar en la siguiente reunión si alguien tiene problemas."
-     ],
-     "answer": "b",
-     "explanation": "El silencio no significa comprensión. Los cambios se comunican más de una vez y por más de un medio."
-    },
-    {
-     "question": "¿Cuál de estas frases es una retroalimentación útil?",
-     "options": [
-      "“Eres muy desorganizado con tus entregas.”",
-      "“El reporte del lunes llegó el miércoles y el cliente tuvo que posponer su reunión. ¿Qué necesitas para entregarlo a tiempo la próxima semana?”",
-      "“Tienes que mejorar.”"
-     ],
-     "answer": "b",
-     "explanation": "Describe una situación y una conducta concretas, explica el impacto y acuerda un siguiente paso, sin juzgar a la persona."
-    }
-   ],
+   "quiz": [],
    "assignment": {
     "prompt": "Tu mala noticia o tu cambio, como si la persona o el equipo estuviera frente a ti: anuncio, noticia clara, porqué, reconocimiento de la emoción y lo que sigue.",
     "minSeconds": 70,
@@ -5076,67 +4320,155 @@
     },
     {
      "kind": "heading",
-     "text": "Comprueba lo aprendido"
+     "text": "Evaluación final"
     },
     {
      "kind": "paragraph",
-     "text": "Al comparar tu proyecto final con tu diagnóstico, ¿qué tipo de conclusión es más útil?"
+     "text": "Esta evaluación integra todo el curso, con énfasis en las clases 7 a 12: presentaciones en línea e híbridas, reuniones, pitch, preguntas difíciles, malas noticias y tu plan de liderazgo. Cada pregunta es un caso: decide como lo haría alguien que ya domina el método."
     },
     {
      "kind": "paragraph",
-     "text": "a) “Me siento mucho más seguro.”"
+     "text": "Conduces una presentación híbrida: ocho personas en la sala y seis conectadas. Llega la ronda de preguntas. ¿Qué haces?"
     },
     {
      "kind": "paragraph",
-     "text": "b) “Mi decisión aparece en el segundo 10 y en el diagnóstico aparecía en el minuto 1:20.”"
+     "text": "a) Das la palabra primero a una persona conectada, repites en voz alta las preguntas de la sala antes de responder y compartes los materiales en pantalla."
     },
     {
      "kind": "paragraph",
-     "text": "c) “Todo salió mejor.”"
+     "text": "b) Respondes primero a la sala, porque las personas presentes son las que más participan."
     },
     {
      "kind": "paragraph",
-     "text": "Respuesta: b) Un avance con evidencia concreta te permite saber qué funcionó y qué seguir practicando. Las impresiones generales no se pueden medir ni repetir."
+     "text": "c) Pides a las personas conectadas que escriban sus dudas en el chat para responderlas por correo después."
     },
     {
      "kind": "paragraph",
-     "text": "¿Cuál de estos planes tiene más probabilidades de cumplirse?"
+     "text": "d) Respondes las preguntas de la sala de inmediato, sin repetirlas, para ahorrar tiempo."
     },
     {
      "kind": "paragraph",
-     "text": "a) “Voy a practicar más mis presentaciones.”"
+     "text": "Respuesta: a) En formato híbrido las personas conectadas se vuelven invisibles con facilidad; preguntarles primero, repetir lo que se dice en la sala y compartir en pantalla las mantiene incluidas."
     },
     {
      "kind": "paragraph",
-     "text": "b) “Si es el primer lunes del mes a las 8:00, entonces preparo mi presentación del mes con el Planificador y me grabo.”"
+     "text": "En tus juntas de equipo, cuando pides opiniones, todos terminan apoyando lo que dijo primero el gerente. ¿Qué cambias?"
     },
     {
      "kind": "paragraph",
-     "text": "c) “Cuando tenga tiempo, voy a revisar mis grabaciones.”"
+     "text": "a) Pides que el gerente hable primero, para que el equipo tenga una referencia clara y la conversación no se disperse en ideas sin rumbo ni prioridad."
     },
     {
      "kind": "paragraph",
-     "text": "Respuesta: b) Las intenciones de implementación, con situación y acción concretas, se cumplen con más frecuencia que las intenciones generales."
+     "text": "b) Dejas de pedir opiniones y decides tú para no perder tiempo."
     },
     {
      "kind": "paragraph",
-     "text": "En tu proyecto final, el comité pregunta algo que no esperabas y no sabes la respuesta exacta. ¿Qué haces?"
+     "text": "c) Pides que cada quien piense y escriba sus ideas antes de discutir, y abres la ronda empezando por quien tiene menos jerarquía."
     },
     {
      "kind": "paragraph",
-     "text": "a) Respondes con seguridad aunque no estés seguro."
+     "text": "d) Pides opiniones por correo después de la junta, sin conversación."
     },
     {
      "kind": "paragraph",
-     "text": "b) Confirmas la pregunta, explicas lo que sí sabes y te comprometes a enviar el dato con una fecha."
+     "text": "Respuesta: c) Empezar por quien tiene menos jerarquía evita que el grupo se alinee con el jefe, y pensar por separado antes de discutir genera más ideas; agradecer la discrepancia construye la seguridad psicológica para seguir hablando."
     },
     {
      "kind": "paragraph",
-     "text": "c) Dices que la pregunta no viene al caso."
+     "text": "En el pitch de tu proyecto, el director pregunta si funcionará con los clientes internacionales. Aún no lo has probado con ellos. ¿Qué respondes?"
     },
     {
      "kind": "paragraph",
-     "text": "Respuesta: b) Los cuatro pasos y la honestidad con un compromiso concreto protegen tu credibilidad incluso ante lo inesperado."
+     "text": "a) “Sin duda funcionará igual; es el mismo proceso, y los clientes internacionales tienen necesidades muy parecidas a las nacionales.”"
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) “Todavía no lo he probado con clientes internacionales; por eso propongo un piloto con dos cuentas antes de ampliarlo.”"
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) “Es una muy buena pregunta”, y pasas a hablar de los beneficios generales del proyecto."
+    },
+    {
+     "kind": "paragraph",
+     "text": "d) “Eso no es lo importante ahora; lo resolveremos más adelante.”"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: b) Reconocer un límite de tu propuesta suele aumentar tu credibilidad, mientras que las promesas infladas despiertan desconfianza y cambiar de tema es una evasión que un directivo atento detecta."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Un gerente te dice con tono molesto: “¿Cuánto nos va a costar esto y por qué tardaron tanto la vez pasada?”. ¿Cómo respondes?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) Le pides que baje el tono antes de responder, para marcar un límite."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) Respondes primero sobre el retraso pasado, defendiendo a tu equipo con detalle."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) Das una respuesta general que cubra ambos temas a la vez, para no alargarte."
+    },
+    {
+     "kind": "paragraph",
+     "text": "d) “Escucho dos preguntas: el costo y el retraso anterior. Empiezo por el costo…”, respondes al contenido y no al tono, y reconoces la preocupación legítima."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: d) Las preguntas que mezclan varias se separan, y ante una pregunta hostil se responde al contenido, no al tono, reconociendo lo legítimo sin defenderte de más ni devolver el ataque."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Vas a anunciar que el equipo pasará a trabajar con un nuevo sistema de gestión. ¿Cómo lo comunicas?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) Explicas por qué cambian, qué cambia y desde cuándo, qué no cambia y qué sigue, y lo repites en reunión, correo y uno a uno."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) Envías un correo detallado con el manual del sistema, la fecha de inicio y una liga para dudas, para que cada quien lo revise a su ritmo."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) Lo anuncias una vez en la junta general con un eslogan motivador."
+    },
+    {
+     "kind": "paragraph",
+     "text": "d) Esperas a que el sistema esté instalado para anunciarlo y evitar resistencia anticipada."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: a) Las personas resisten menos un cambio cuando entienden el porqué y saben qué esperar; lo que tú procesaste durante semanas tu equipo lo escucha por primera vez, y los líderes suelen comunicarlo mucho menos de lo necesario y por un solo medio."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Terminas el curso y quieres conservar lo que lograste. ¿Qué plan tiene más respaldo?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) Repasar tus apuntes del curso cada vez que tengas una presentación importante."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) Proponerte “presentar mejor” de ahora en adelante y confiar en que la experiencia que vayas acumulando en cada junta y cada presentación te hará mejorar sola."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) Un plan de 90 días con días y horas: una presentación real grabada al mes, una reunión semanal con agenda en preguntas, un pitch y una revisión mensuales."
+    },
+    {
+     "kind": "paragraph",
+     "text": "d) Tomar otro curso intensivo dentro de un año para refrescar todo de golpe."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: c) Las intenciones con día, hora y situación concreta se cumplen más que las intenciones generales, y el avance sostenido viene de la práctica deliberada con retroalimentación, no de la experiencia acumulada ni del repaso de apuntes."
     },
     {
      "kind": "heading",
@@ -5237,34 +4569,70 @@
    ],
    "quiz": [
     {
-     "question": "Al comparar tu proyecto final con tu diagnóstico, ¿qué tipo de conclusión es más útil?",
+     "question": "Conduces una presentación híbrida: ocho personas en la sala y seis conectadas. Llega la ronda de preguntas. ¿Qué haces?",
      "options": [
-      "“Me siento mucho más seguro.”",
-      "“Mi decisión aparece en el segundo 10 y en el diagnóstico aparecía en el minuto 1:20.”",
-      "“Todo salió mejor.”"
+      "Das la palabra primero a una persona conectada, repites en voz alta las preguntas de la sala antes de responder y compartes los materiales en pantalla.",
+      "Respondes primero a la sala, porque las personas presentes son las que más participan.",
+      "Pides a las personas conectadas que escriban sus dudas en el chat para responderlas por correo después.",
+      "Respondes las preguntas de la sala de inmediato, sin repetirlas, para ahorrar tiempo."
      ],
-     "answer": "b",
-     "explanation": "Un avance con evidencia concreta te permite saber qué funcionó y qué seguir practicando. Las impresiones generales no se pueden medir ni repetir."
+     "answer": "a",
+     "explanation": "En formato híbrido las personas conectadas se vuelven invisibles con facilidad; preguntarles primero, repetir lo que se dice en la sala y compartir en pantalla las mantiene incluidas."
     },
     {
-     "question": "¿Cuál de estos planes tiene más probabilidades de cumplirse?",
+     "question": "En tus juntas de equipo, cuando pides opiniones, todos terminan apoyando lo que dijo primero el gerente. ¿Qué cambias?",
      "options": [
-      "“Voy a practicar más mis presentaciones.”",
-      "“Si es el primer lunes del mes a las 8:00, entonces preparo mi presentación del mes con el Planificador y me grabo.”",
-      "“Cuando tenga tiempo, voy a revisar mis grabaciones.”"
+      "Pides que el gerente hable primero, para que el equipo tenga una referencia clara y la conversación no se disperse en ideas sin rumbo ni prioridad.",
+      "Dejas de pedir opiniones y decides tú para no perder tiempo.",
+      "Pides que cada quien piense y escriba sus ideas antes de discutir, y abres la ronda empezando por quien tiene menos jerarquía.",
+      "Pides opiniones por correo después de la junta, sin conversación."
      ],
-     "answer": "b",
-     "explanation": "Las intenciones de implementación, con situación y acción concretas, se cumplen con más frecuencia que las intenciones generales."
+     "answer": "c",
+     "explanation": "Empezar por quien tiene menos jerarquía evita que el grupo se alinee con el jefe, y pensar por separado antes de discutir genera más ideas; agradecer la discrepancia construye la seguridad psicológica para seguir hablando."
     },
     {
-     "question": "En tu proyecto final, el comité pregunta algo que no esperabas y no sabes la respuesta exacta. ¿Qué haces?",
+     "question": "En el pitch de tu proyecto, el director pregunta si funcionará con los clientes internacionales. Aún no lo has probado con ellos. ¿Qué respondes?",
      "options": [
-      "Respondes con seguridad aunque no estés seguro.",
-      "Confirmas la pregunta, explicas lo que sí sabes y te comprometes a enviar el dato con una fecha.",
-      "Dices que la pregunta no viene al caso."
+      "“Sin duda funcionará igual; es el mismo proceso, y los clientes internacionales tienen necesidades muy parecidas a las nacionales.”",
+      "“Todavía no lo he probado con clientes internacionales; por eso propongo un piloto con dos cuentas antes de ampliarlo.”",
+      "“Es una muy buena pregunta”, y pasas a hablar de los beneficios generales del proyecto.",
+      "“Eso no es lo importante ahora; lo resolveremos más adelante.”"
      ],
      "answer": "b",
-     "explanation": "Los cuatro pasos y la honestidad con un compromiso concreto protegen tu credibilidad incluso ante lo inesperado."
+     "explanation": "Reconocer un límite de tu propuesta suele aumentar tu credibilidad, mientras que las promesas infladas despiertan desconfianza y cambiar de tema es una evasión que un directivo atento detecta."
+    },
+    {
+     "question": "Un gerente te dice con tono molesto: “¿Cuánto nos va a costar esto y por qué tardaron tanto la vez pasada?”. ¿Cómo respondes?",
+     "options": [
+      "Le pides que baje el tono antes de responder, para marcar un límite.",
+      "Respondes primero sobre el retraso pasado, defendiendo a tu equipo con detalle.",
+      "Das una respuesta general que cubra ambos temas a la vez, para no alargarte.",
+      "“Escucho dos preguntas: el costo y el retraso anterior. Empiezo por el costo…”, respondes al contenido y no al tono, y reconoces la preocupación legítima."
+     ],
+     "answer": "d",
+     "explanation": "Las preguntas que mezclan varias se separan, y ante una pregunta hostil se responde al contenido, no al tono, reconociendo lo legítimo sin defenderte de más ni devolver el ataque."
+    },
+    {
+     "question": "Vas a anunciar que el equipo pasará a trabajar con un nuevo sistema de gestión. ¿Cómo lo comunicas?",
+     "options": [
+      "Explicas por qué cambian, qué cambia y desde cuándo, qué no cambia y qué sigue, y lo repites en reunión, correo y uno a uno.",
+      "Envías un correo detallado con el manual del sistema, la fecha de inicio y una liga para dudas, para que cada quien lo revise a su ritmo.",
+      "Lo anuncias una vez en la junta general con un eslogan motivador.",
+      "Esperas a que el sistema esté instalado para anunciarlo y evitar resistencia anticipada."
+     ],
+     "answer": "a",
+     "explanation": "Las personas resisten menos un cambio cuando entienden el porqué y saben qué esperar; lo que tú procesaste durante semanas tu equipo lo escucha por primera vez, y los líderes suelen comunicarlo mucho menos de lo necesario y por un solo medio."
+    },
+    {
+     "question": "Terminas el curso y quieres conservar lo que lograste. ¿Qué plan tiene más respaldo?",
+     "options": [
+      "Repasar tus apuntes del curso cada vez que tengas una presentación importante.",
+      "Proponerte “presentar mejor” de ahora en adelante y confiar en que la experiencia que vayas acumulando en cada junta y cada presentación te hará mejorar sola.",
+      "Un plan de 90 días con días y horas: una presentación real grabada al mes, una reunión semanal con agenda en preguntas, un pitch y una revisión mensuales.",
+      "Tomar otro curso intensivo dentro de un año para refrescar todo de golpe."
+     ],
+     "answer": "c",
+     "explanation": "Las intenciones con día, hora y situación concreta se cumplen más que las intenciones generales, y el avance sostenido viene de la práctica deliberada con retroalimentación, no de la experiencia acumulada ni del repaso de apuntes."
     }
    ],
    "assignment": {
@@ -5901,6 +5269,373 @@
     {
      "kind": "prompt",
      "text": "¿Qué requisito del diploma te va a costar más trabajo y cómo te vas a organizar para cumplirlo?"
+    }
+   ]
+  },
+  {
+   "id": "intro-9",
+   "kind": "introduction",
+   "title": "Evaluación diagnóstica",
+   "blocks": [
+    {
+     "kind": "heading",
+     "text": "Evaluación diagnóstica"
+    },
+    {
+     "kind": "paragraph",
+     "text": "Este es tu punto de partida: no cuenta para tu calificación, así que responde sin consultar nada y con lo que hoy harías de verdad en tu trabajo. Al final del curso volverás a estas mismas preguntas para ver cuánto avanzaste."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Te encuentras a tu directora en el pasillo y te pregunta: “¿Cómo va el proyecto de inventario?”. Tienes unos 30 segundos. ¿Cómo respondes?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) Le cuentas en orden lo que han hecho desde el inicio del proyecto, para que tenga todo el contexto antes de pedirle algo."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) “Vamos a tiempo y necesito que apruebes el proveedor antes del viernes; te explico por qué en dos razones.”"
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) Le dices que va bien y que en la próxima junta le das todos los detalles."
+    },
+    {
+     "kind": "paragraph",
+     "text": "d) Le explicas los problemas que han enfrentado, para que valore el esfuerzo del equipo."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: b) La comunicación ejecutiva empieza por la conclusión y termina en una decisión o acción; el orden cronológico obliga a esperar el final, que muchas veces no llega, y “va bien” no le da nada para decidir."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Debes presentar el mismo proyecto a la directora de finanzas y, después, al equipo que lo va a ejecutar. ¿Qué cambias entre una presentación y otra?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) Nada: una buena presentación sirve para cualquier público."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) La conclusión, porque cada audiencia necesita escuchar una recomendación distinta según sus intereses y su nivel de responsabilidad en la empresa."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) Solo la duración: a dirección le das menos tiempo y al equipo más."
+    },
+    {
+     "kind": "paragraph",
+     "text": "d) El énfasis, el nivel de detalle y las objeciones: a finanzas, resultado, costo y riesgo; al equipo, quién, cómo y cuándo."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: d) La conclusión no cambia; cambian el énfasis y el nivel según el papel de cada quien en la decisión, y presentar lo mismo a ambos casi garantiza que uno se aburra y el otro se pierda."
+    },
+    {
+     "kind": "paragraph",
+     "text": "En tu reporte trimestral tienes este dato: “Perdimos 340 clientes”. ¿Cuál es la mejor forma de presentarlo?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) “Según el sistema, perdimos 340 clientes: uno de cada diez que nos compraban. Por eso propongo empezar por el programa de retención.”"
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) “Perdimos 340 clientes”, y pasas al siguiente dato para no detenerte en lo negativo."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) Una tabla con la pérdida de clientes mes por mes, por región y por producto, para que vean todo el detalle y saquen sus propias conclusiones."
+    },
+    {
+     "kind": "paragraph",
+     "text": "d) “Perdimos el 9.73 % de la cartera”, porque la precisión decimal demuestra rigor."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: a) Cada dato tiene tres pasos: fuente, significado en palabras de la audiencia e implicación para la decisión; una tabla extensa traslada el análisis a la audiencia y “9.73 %” se entiende peor que “uno de cada diez”."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Preparas una diapositiva sobre el nuevo proceso de entregas. ¿Cuál funciona mejor?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) Título “Proceso nuevo” y seis viñetas que resumen, paso por paso, todo lo que vas a decir durante la presentación."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) Título “Proceso nuevo” con un párrafo detallado, por si alguien no escucha bien."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) Título “El nuevo proceso reduce el tiempo de entrega a la mitad” y una gráfica que lo muestra."
+    },
+    {
+     "kind": "paragraph",
+     "text": "d) Una diapositiva con todo el texto de tu presentación, para que puedas leerlo sin olvidar nada."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: c) El formato de afirmación y evidencia produce mejor comprensión que el título de tema con viñetas; si la pantalla duplica lo que dices, la audiencia lee y deja de escucharte."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Presentarás resultados ante el comité y sabes que tu proyecto tiene un riesgo importante: depende de un proveedor que ya se retrasó una vez. ¿Qué haces?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) No lo mencionas, para no dar argumentos en contra de tu propuesta."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) Lo nombras tú y explicas cómo lo vas a manejar."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) Esperas a ver si alguien del comité pregunta y, en ese caso, lo explicas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "d) Lo mencionas brevemente al final, sin plan, para cumplir con la transparencia."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: b) Mencionar tú el riesgo con un plan da credibilidad; si lo descubre el comité, la credibilidad se pierde, y nombrarlo sin explicar cómo lo manejarás deja la duda abierta."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Darás una presentación importante por videollamada desde tu casa. Solo tienes tiempo de mejorar una cosa. ¿Cuál priorizas?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) El audio: unos audífonos con micrófono y un espacio sin eco."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) Un fondo virtual profesional con el logotipo de la empresa."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) Una cámara de alta resolución, aunque uses el micrófono de la laptop."
+    },
+    {
+     "kind": "paragraph",
+     "text": "d) Más diapositivas, para compensar la falta de presencia física."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: a) La gente tolera una imagen regular, pero se desconecta con un audio malo, y en experimentos las mismas charlas con mal audio se evaluaron peor y a sus ponentes como menos competentes."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Tienes que convocar a tu equipo para revisar varios pendientes. ¿Cuál es la mejor agenda?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) “Presupuesto, contrataciones, varios.”"
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) Una lista detallada de todos los temas del mes, para aprovechar que están todos."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) Ninguna: es mejor que la conversación fluya y surjan los temas importantes."
+    },
+    {
+     "kind": "paragraph",
+     "text": "d) “¿Aprobamos el presupuesto de la campaña de otoño? (15 min, decidir)” y “¿Contratamos a una persona más para soporte o redistribuimos el trabajo? (20 min, decidir)”."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: d) Una agenda en preguntas, con tiempo y tipo de resultado, permite saber cuándo terminó cada punto: cuando está respondido; una lista de temas no dice qué hay que lograr, y las reuniones más largas no producen más decisiones."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Coincides en el elevador con el director general y tienes 60 segundos para presentarle tu idea de automatizar la conciliación de facturas. ¿Qué le pides al final?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) Que apruebe el presupuesto completo del proyecto en ese momento, aprovechando que lo tienes enfrente sin intermediarios."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) Que lo piense y te diga qué le parece cuando tenga tiempo."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) Treinta minutos la próxima semana para mostrarle el piloto con las demás cuentas."
+    },
+    {
+     "kind": "paragraph",
+     "text": "d) Nada: en un encuentro tan breve basta con que conozca la idea."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: c) En un pitch breve no pides todo, sino el siguiente paso, pequeño y concreto; es más fácil decir que sí a algo así, y aceptar una petición pequeña abre la puerta a la decisión mayor."
+    },
+    {
+     "kind": "paragraph",
+     "text": "En la ronda de preguntas, un miembro del comité te pide un dato que no tienes. ¿Qué haces?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) “No tengo ese dato en este momento. Lo que sí sé es… y te lo envío mañana antes del mediodía.”"
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) Das una cifra aproximada con seguridad, para no perder credibilidad frente al comité, y después la corriges por correo si hace falta."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) Respondes con otro dato que sí tienes y que se parece a lo que te preguntaron."
+    },
+    {
+     "kind": "paragraph",
+     "text": "d) Le dices que esa información no es relevante para la decisión de hoy."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: a) Pierdes credibilidad cuando inventas, no cuando reconoces un límite con un compromiso concreto; responder otra pregunta parecida es una evasión que un comité atento nota y castiga."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Debes decirle a tu equipo que el cliente principal no renovará el contrato. ¿Cómo lo comunicas?"
+    },
+    {
+     "kind": "paragraph",
+     "text": "a) Con muchos rodeos y frases positivas, para que la noticia duela menos."
+    },
+    {
+     "kind": "paragraph",
+     "text": "b) En una reunión con tiempo suficiente: anuncias que viene algo difícil, lo dices en una o dos frases claras, haces una pausa, reconoces la emoción y acuerdan qué sigue."
+    },
+    {
+     "kind": "paragraph",
+     "text": "c) Por correo, para que cada quien lo procese a su ritmo y en privado."
+    },
+    {
+     "kind": "paragraph",
+     "text": "d) Lo dices claro y pasas de inmediato a las soluciones, para que nadie se quede en lo negativo."
+    },
+    {
+     "kind": "paragraph",
+     "text": "Respuesta: b) Los seis pasos para una mala noticia combinan claridad y atención a la reacción; los rodeos confunden, el correo quita la posibilidad de atender la emoción y saltar a las soluciones sin pausa ignora lo que siente el equipo."
+    }
+   ],
+   "quiz": [
+    {
+     "question": "Te encuentras a tu directora en el pasillo y te pregunta: “¿Cómo va el proyecto de inventario?”. Tienes unos 30 segundos. ¿Cómo respondes?",
+     "options": [
+      "Le cuentas en orden lo que han hecho desde el inicio del proyecto, para que tenga todo el contexto antes de pedirle algo.",
+      "“Vamos a tiempo y necesito que apruebes el proveedor antes del viernes; te explico por qué en dos razones.”",
+      "Le dices que va bien y que en la próxima junta le das todos los detalles.",
+      "Le explicas los problemas que han enfrentado, para que valore el esfuerzo del equipo."
+     ],
+     "answer": "b",
+     "explanation": "La comunicación ejecutiva empieza por la conclusión y termina en una decisión o acción; el orden cronológico obliga a esperar el final, que muchas veces no llega, y “va bien” no le da nada para decidir."
+    },
+    {
+     "question": "Debes presentar el mismo proyecto a la directora de finanzas y, después, al equipo que lo va a ejecutar. ¿Qué cambias entre una presentación y otra?",
+     "options": [
+      "Nada: una buena presentación sirve para cualquier público.",
+      "La conclusión, porque cada audiencia necesita escuchar una recomendación distinta según sus intereses y su nivel de responsabilidad en la empresa.",
+      "Solo la duración: a dirección le das menos tiempo y al equipo más.",
+      "El énfasis, el nivel de detalle y las objeciones: a finanzas, resultado, costo y riesgo; al equipo, quién, cómo y cuándo."
+     ],
+     "answer": "d",
+     "explanation": "La conclusión no cambia; cambian el énfasis y el nivel según el papel de cada quien en la decisión, y presentar lo mismo a ambos casi garantiza que uno se aburra y el otro se pierda."
+    },
+    {
+     "question": "En tu reporte trimestral tienes este dato: “Perdimos 340 clientes”. ¿Cuál es la mejor forma de presentarlo?",
+     "options": [
+      "“Según el sistema, perdimos 340 clientes: uno de cada diez que nos compraban. Por eso propongo empezar por el programa de retención.”",
+      "“Perdimos 340 clientes”, y pasas al siguiente dato para no detenerte en lo negativo.",
+      "Una tabla con la pérdida de clientes mes por mes, por región y por producto, para que vean todo el detalle y saquen sus propias conclusiones.",
+      "“Perdimos el 9.73 % de la cartera”, porque la precisión decimal demuestra rigor."
+     ],
+     "answer": "a",
+     "explanation": "Cada dato tiene tres pasos: fuente, significado en palabras de la audiencia e implicación para la decisión; una tabla extensa traslada el análisis a la audiencia y “9.73 %” se entiende peor que “uno de cada diez”."
+    },
+    {
+     "question": "Preparas una diapositiva sobre el nuevo proceso de entregas. ¿Cuál funciona mejor?",
+     "options": [
+      "Título “Proceso nuevo” y seis viñetas que resumen, paso por paso, todo lo que vas a decir durante la presentación.",
+      "Título “Proceso nuevo” con un párrafo detallado, por si alguien no escucha bien.",
+      "Título “El nuevo proceso reduce el tiempo de entrega a la mitad” y una gráfica que lo muestra.",
+      "Una diapositiva con todo el texto de tu presentación, para que puedas leerlo sin olvidar nada."
+     ],
+     "answer": "c",
+     "explanation": "El formato de afirmación y evidencia produce mejor comprensión que el título de tema con viñetas; si la pantalla duplica lo que dices, la audiencia lee y deja de escucharte."
+    },
+    {
+     "question": "Presentarás resultados ante el comité y sabes que tu proyecto tiene un riesgo importante: depende de un proveedor que ya se retrasó una vez. ¿Qué haces?",
+     "options": [
+      "No lo mencionas, para no dar argumentos en contra de tu propuesta.",
+      "Lo nombras tú y explicas cómo lo vas a manejar.",
+      "Esperas a ver si alguien del comité pregunta y, en ese caso, lo explicas.",
+      "Lo mencionas brevemente al final, sin plan, para cumplir con la transparencia."
+     ],
+     "answer": "b",
+     "explanation": "Mencionar tú el riesgo con un plan da credibilidad; si lo descubre el comité, la credibilidad se pierde, y nombrarlo sin explicar cómo lo manejarás deja la duda abierta."
+    },
+    {
+     "question": "Darás una presentación importante por videollamada desde tu casa. Solo tienes tiempo de mejorar una cosa. ¿Cuál priorizas?",
+     "options": [
+      "El audio: unos audífonos con micrófono y un espacio sin eco.",
+      "Un fondo virtual profesional con el logotipo de la empresa.",
+      "Una cámara de alta resolución, aunque uses el micrófono de la laptop.",
+      "Más diapositivas, para compensar la falta de presencia física."
+     ],
+     "answer": "a",
+     "explanation": "La gente tolera una imagen regular, pero se desconecta con un audio malo, y en experimentos las mismas charlas con mal audio se evaluaron peor y a sus ponentes como menos competentes."
+    },
+    {
+     "question": "Tienes que convocar a tu equipo para revisar varios pendientes. ¿Cuál es la mejor agenda?",
+     "options": [
+      "“Presupuesto, contrataciones, varios.”",
+      "Una lista detallada de todos los temas del mes, para aprovechar que están todos.",
+      "Ninguna: es mejor que la conversación fluya y surjan los temas importantes.",
+      "“¿Aprobamos el presupuesto de la campaña de otoño? (15 min, decidir)” y “¿Contratamos a una persona más para soporte o redistribuimos el trabajo? (20 min, decidir)”."
+     ],
+     "answer": "d",
+     "explanation": "Una agenda en preguntas, con tiempo y tipo de resultado, permite saber cuándo terminó cada punto: cuando está respondido; una lista de temas no dice qué hay que lograr, y las reuniones más largas no producen más decisiones."
+    },
+    {
+     "question": "Coincides en el elevador con el director general y tienes 60 segundos para presentarle tu idea de automatizar la conciliación de facturas. ¿Qué le pides al final?",
+     "options": [
+      "Que apruebe el presupuesto completo del proyecto en ese momento, aprovechando que lo tienes enfrente sin intermediarios.",
+      "Que lo piense y te diga qué le parece cuando tenga tiempo.",
+      "Treinta minutos la próxima semana para mostrarle el piloto con las demás cuentas.",
+      "Nada: en un encuentro tan breve basta con que conozca la idea."
+     ],
+     "answer": "c",
+     "explanation": "En un pitch breve no pides todo, sino el siguiente paso, pequeño y concreto; es más fácil decir que sí a algo así, y aceptar una petición pequeña abre la puerta a la decisión mayor."
+    },
+    {
+     "question": "En la ronda de preguntas, un miembro del comité te pide un dato que no tienes. ¿Qué haces?",
+     "options": [
+      "“No tengo ese dato en este momento. Lo que sí sé es… y te lo envío mañana antes del mediodía.”",
+      "Das una cifra aproximada con seguridad, para no perder credibilidad frente al comité, y después la corriges por correo si hace falta.",
+      "Respondes con otro dato que sí tienes y que se parece a lo que te preguntaron.",
+      "Le dices que esa información no es relevante para la decisión de hoy."
+     ],
+     "answer": "a",
+     "explanation": "Pierdes credibilidad cuando inventas, no cuando reconoces un límite con un compromiso concreto; responder otra pregunta parecida es una evasión que un comité atento nota y castiga."
+    },
+    {
+     "question": "Debes decirle a tu equipo que el cliente principal no renovará el contrato. ¿Cómo lo comunicas?",
+     "options": [
+      "Con muchos rodeos y frases positivas, para que la noticia duela menos.",
+      "En una reunión con tiempo suficiente: anuncias que viene algo difícil, lo dices en una o dos frases claras, haces una pausa, reconoces la emoción y acuerdan qué sigue.",
+      "Por correo, para que cada quien lo procese a su ritmo y en privado.",
+      "Lo dices claro y pasas de inmediato a las soluciones, para que nadie se quede en lo negativo."
+     ],
+     "answer": "b",
+     "explanation": "Los seis pasos para una mala noticia combinan claridad y atención a la reacción; los rodeos confunden, el correo quita la posibilidad de atender la emoción y saltar a las soluciones sin pausa ignora lo que siente el equipo."
     }
    ]
   }

@@ -99,25 +99,50 @@ Mientras lo ves, observa:
 - **Lo que practicaste:** tu simulación integral, la comparación con tu diagnóstico y tu plan de 30 días.
 - **Lo que sigue:** el Club de Oratoria es el espacio para seguir practicando cada mes con retroalimentación.
 
-## Comprueba lo aprendido
+## Evaluación final
+Esta evaluación integra todo el curso, con énfasis en las clases 7 a 12: criterio y debate, lenguaje corporal, medios, entrevista, pregunta final y tu plan hacia el certamen. Cada pregunta es un caso: decide como lo haría una candidata preparada.
 
-P: Faltan cuatro semanas para tu certamen. ¿Qué plan de práctica es más efectivo?
-a) Practicar todo el día anterior al certamen.
-b) Sesiones breves varios días a la semana, con ejercicios y horarios definidos.
-c) Esperar a sentirte inspirada para practicar.
-R: b · La práctica distribuida y planeada fija mejor lo aprendido.
+P: Preparas tu postura sobre el uso de redes sociales en adolescentes y notas que solo has leído artículos que confirman lo que ya pensabas. ¿Qué haces antes de la entrevista?
+a) Nada: si tu postura es firme, eso es lo que el jurado quiere ver.
+b) Memorizas los mejores argumentos de esos artículos para sonar más convincente.
+c) Te haces las preguntas socráticas, como “¿qué diría quien piensa distinto?” y “¿qué me haría cambiar de opinión?”, y buscas la mejor versión de la postura contraria.
+d) Cambias tu postura por la contraria para mostrar que tienes una mente abierta.
+R: c · Leer solo lo que te da la razón es sesgo de confirmación; las preguntas socráticas activan el pensamiento lento y te preparan para reconocer la otra postura con respeto, que es lo que demuestra criterio.
 
-P: ¿Para qué sirve comparar tu diagnóstico con tu simulación final?
-a) Para ver con evidencia qué cambió y decidir qué seguir entrenando.
-b) Para demostrar que ya no necesitas practicar.
-c) Para borrar la grabación de la clase 1.
-R: a · La comparación con la misma rúbrica muestra tu avance y tus siguientes prioridades.
+P: Te entrevistan en vivo en un programa de radio sobre tu proyecto de huertos escolares. ¿Qué ajuste es el más importante?
+a) Describir con imágenes verbales lo que haces y sonreír al hablar, porque nadie te ve.
+b) Señalar tus fotos en redes sociales para que la audiencia las busque mientras hablas.
+c) Hablar como en un auditorio, con mucho volumen y pausas muy largas.
+d) Leer un texto preparado palabra por palabra para no equivocarte, ya que en radio nadie verá que estás leyendo.
+R: a · En radio la voz carga todo el mensaje: describe, evita referencias visuales y deja que la sonrisa se escuche; cada medio cambia la forma de recibir una idea y adaptarte a él es parte de comunicar bien.
 
-P: ¿Cuál de estas intenciones tiene más probabilidad de cumplirse?
-a) “Voy a practicar más”.
-b) “Ojalá tenga tiempo para practicar”.
-c) “Los lunes a las 8 p. m. practico la pregunta final durante 15 minutos”.
-R: c · Definir cuándo, dónde y qué harás aumenta la probabilidad de cumplirlo.
+P: En la entrevista privada dices que quieres ampliar tu programa a todo el estado. Un jurado repregunta: “¿Y si no tuvieras presupuesto?”. ¿Cómo respondes?
+a) Le aseguras que conseguirás patrocinadores y el apoyo del gobierno estatal, aunque todavía no tengas ningún compromiso firme de su parte.
+b) Repites tu propuesta original con más énfasis, para mostrar convicción.
+c) Te defiendes explicando que el presupuesto no es responsabilidad de una candidata.
+d) Agradeces con la mirada, piensas un momento, reconoces lo que tiene de razón y respondes con calma qué harías.
+R: d · Una repregunta no es un ataque, es una oportunidad para mostrar criterio; prometer lo que no tienes es inventar, repetir no responde y ponerte a la defensiva resta credibilidad.
+
+P: Terminas tu respuesta a “¿por qué deberíamos elegirte?” con una frase clara, pero el jurado se queda en silencio unos segundos. ¿Qué haces?
+a) Sigues hablando y agregas más razones para llenar el silencio.
+b) Guardas silencio, sostienes la mirada con calma y esperas la siguiente pregunta.
+c) Preguntas al jurado si tu respuesta fue suficiente o si quieren que la amplíes con otro ejemplo de tu experiencia.
+d) Repites tu respuesta con otras palabras para asegurarte de que quedó clara.
+R: b · El cuarto paso del método es cerrar y entregar la palabra: terminar con una frase clara y guardar silencio; seguir hablando por nervios diluye tu cierre y transmite inseguridad.
+
+P: En la pregunta final te dan 30 segundos. ¿Cómo entrenas y respondes?
+a) Entrenas para terminar en unos 25 segundos con postura, desarrollo con un recurso y un cierre propio, sin frases de relleno.
+b) Empiezas con “Es una excelente pregunta” para ganar unos segundos de reflexión.
+c) Usas los 30 segundos completos y, si te cortan, el jurado entiende que tenías más que decir.
+d) Cierras con “todos debemos unirnos para luchar por nuestros sueños”, porque es una idea universal.
+R: a · Si te cortan pierdes tu frase más importante, y por la regla del pico y el final el cierre pesa mucho en la memoria; las frases vacías las ha escuchado el jurado cientos de veces y no dicen nada tuyo.
+
+P: Faltan 30 días para tu certamen. ¿Qué plan te prepara mejor según lo que aprendiste?
+a) Practicar poco las primeras semanas y hacer un maratón de ensayos los últimos tres días.
+b) Estudiar temas nuevos de actualidad la víspera para llegar con información fresca.
+c) Una pregunta de la ruleta grabada cada día con día y hora fijos, una simulación completa por semana y, la víspera, solo repasar tu primera frase, respirar y dormir.
+d) Ensayar solo la pregunta final, porque es el momento que más pesa en la calificación.
+R: c · La práctica distribuida fija mejor que la concentrada y las intenciones de implementación con día y hora aumentan el cumplimiento; la víspera no se aprende nada nuevo, y el jurado te evalúa en presentación, entrevista y pregunta final.
 
 ## Mi fortaleza de hoy y mi siguiente mejora
 

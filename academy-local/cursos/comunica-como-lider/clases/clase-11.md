@@ -86,26 +86,6 @@ Un gerente debe avisar a su equipo que el bono anual no se pagará completo.
 - **Lo que practicaste:** estructurar una mala noticia real, anunciar un cambio, escribir una retroalimentación y grabar tu comunicación difícil.
 - **En la siguiente clase:** presentarás tu proyecto final y lo compararás con tu diagnóstico.
 
-## Comprueba lo aprendido
-
-P: Debes avisar a un colaborador que no será promovido este año. ¿Cuál es el mejor inicio?
-a) Hablar primero de lo bien que ha trabajado durante diez minutos.
-b) Preparar un momento privado, anunciar que la noticia no es buena y decirla en una o dos frases claras.
-c) Enviarle un correo para que lo lea con calma.
-R: b · Claridad con respeto, en un momento adecuado. Los rodeos largos aumentan la ansiedad y el correo quita la oportunidad de atender su reacción.
-
-P: Anuncias un cambio de horario en una reunión y nadie hace preguntas. ¿Qué te conviene hacer después?
-a) Dar el tema por comunicado.
-b) Repetir el mensaje por otro medio (correo y conversaciones uno a uno) y abrir un canal para dudas.
-c) Preguntar en la siguiente reunión si alguien tiene problemas.
-R: b · El silencio no significa comprensión. Los cambios se comunican más de una vez y por más de un medio.
-
-P: ¿Cuál de estas frases es una retroalimentación útil?
-a) “Eres muy desorganizado con tus entregas.”
-b) “El reporte del lunes llegó el miércoles y el cliente tuvo que posponer su reunión. ¿Qué necesitas para entregarlo a tiempo la próxima semana?”
-c) “Tienes que mejorar.”
-R: b · Describe una situación y una conducta concretas, explica el impacto y acuerda un siguiente paso, sin juzgar a la persona.
-
 ## Mi fortaleza de hoy y mi siguiente mejora
 
 ? Mi fortaleza de hoy fue…

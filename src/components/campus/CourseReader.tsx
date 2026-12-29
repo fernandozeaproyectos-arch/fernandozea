@@ -60,6 +60,7 @@ import {
   type CourseSlide,
 } from "./course-fields";
 import type { Course, CourseUnit } from "./types";
+import { ExamSlide, readExamRecord } from "./ExamSlide";
 
 /** "CLASE 01 · Título" and "ANEXO A · Título" repeat what the eyebrow above the title already says. */
 function displayTitle(unit: Course["units"][number]) {
@@ -118,7 +119,7 @@ const sectionStyles: Record<
 function sectionGroup(unit: Course["units"][number]) {
   if (unit.kind === "session") return "Clases";
   if (unit.kind === "annex") return "Anexos";
-  if (["intro-2", "intro-3", "intro-4", "intro-7-diagnostico"].includes(unit.id))
+  if (["intro-2", "intro-3", "intro-4", "intro-7-diagnostico", "intro-9"].includes(unit.id))
     return "Tu punto de partida";
   if (["intro-6", "intro-6-contexto", "intro-7"].includes(unit.id)) return "Herramientas base";
   return "Bienvenida";
@@ -190,6 +191,14 @@ export function CourseReader({
       ),
     [course.units, course.questionEdits, courseComplete, preview],
   );
+  // The final exam asks the diagnostic's questions again, to show the change since day one.
+  const diagnosticExam = useMemo(() => {
+    for (const [position, item] of course.units.entries()) {
+      const found = slidesByUnit[position]?.find((entry) => entry.exam?.kind === "diagnostico");
+      if (found?.exam) return { unitId: item.id, exam: found.exam };
+    }
+    return null;
+  }, [course.units, slidesByUnit]);
   const legacyKeys = useMemo(() => {
     const keys = new Map<string, string>();
     course.units.forEach((unit, index) => {
@@ -362,6 +371,7 @@ export function CourseReader({
   const visibleBlocks = activity || isPractice ? [] : currentSlide.blocks;
   const activeField = activity || isPractice ? undefined : currentSlide.field;
   const activeQuiz = activity || isPractice ? undefined : currentSlide.quiz;
+  const activeExam = activity || isPractice ? undefined : currentSlide.exam;
   const activeRecording = activity || isPractice ? undefined : currentSlide.record;
   const leadText =
     activeField || activeQuiz
@@ -435,7 +445,8 @@ export function CourseReader({
       // Without storage the hint stays hidden.
     }
   }, []);
-  const canNarrate = visibleBlocks.length > 0 && !isCover && !activeField && !activeQuiz;
+  const canNarrate =
+    visibleBlocks.length > 0 && !isCover && !activeField && !activeQuiz && !activeExam;
   useEffect(() => {
     // The "new" hint introduces narration once and then gets out of the way.
     if (narrationSeen) return;
@@ -1461,6 +1472,25 @@ export function CourseReader({
                       />
                       {!!activity.fields?.length && saveStatus}
                     </>
+                  ) : activeExam ? (
+                    <ExamSlide
+                      key={`${unit.id}:exam:${activeExam.kind}`}
+                      exam={activeExam}
+                      saved={readExamRecord(answers[`${unit.id}:exam:${activeExam.kind}`])}
+                      diagnostic={diagnosticExam?.exam.questions}
+                      diagnosticRecord={
+                        diagnosticExam
+                          ? readExamRecord(answers[`${diagnosticExam.unitId}:exam:diagnostico`])
+                          : null
+                      }
+                      onSave={(record) =>
+                        answer(
+                          unit.id,
+                          `${unit.id}:exam:${activeExam.kind}`,
+                          JSON.stringify(record),
+                        )
+                      }
+                    />
                   ) : activeQuiz ? (
                     <QuizSlide key={`${unit.id}:${slide}`} quiz={activeQuiz} lead={leadText} />
                   ) : activeField ? (

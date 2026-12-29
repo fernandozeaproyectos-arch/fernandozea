@@ -109,26 +109,6 @@ Mientras lo ves, observa:
 - **Lo que practicaste:** las cinco preguntas socráticas sobre una creencia propia, la búsqueda de sesgos y un debate guiado grabado.
 - **En la siguiente clase:** trabajarás tu lenguaje corporal para que exprese lo mismo que tus palabras.
 
-## Comprueba lo aprendido
-
-P: “Todas las jóvenes de mi generación piensan igual”. ¿Qué tipo de afirmación es?
-a) Un hecho comprobado.
-b) Una generalización que debería cuestionarse con evidencia.
-c) Una estadística oficial.
-R: b · Es una generalización; antes de usarla conviene preguntarte cómo lo sabes.
-
-P: Te preguntan tu postura sobre un tema polémico. ¿Qué estrategia es más sólida?
-a) Exponer la mejor versión de la postura contraria y después explicar la tuya.
-b) Evitar responder para no comprometerte.
-c) Descalificar a quienes piensan distinto.
-R: a · Reconocer la otra postura demuestra criterio y hace más creíble tu argumento.
-
-P: ¿Qué es el sesgo de confirmación?
-a) La tendencia a cambiar de opinión con facilidad.
-b) Confirmar cada dato con dos fuentes.
-c) La tendencia a buscar y recordar la información que confirma lo que ya pensamos.
-R: c · Por eso conviene buscar a propósito argumentos que contradigan tu postura.
-
 ## Mi fortaleza de hoy y mi siguiente mejora
 
 ? Mi fortaleza de hoy fue…

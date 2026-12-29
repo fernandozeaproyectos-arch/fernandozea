@@ -84,25 +84,64 @@ Cuando un miembro del comité pregunta: “¿Cuánto cuesta extenderlo?”, el j
 - **Lo que practicaste:** preparaste, ensayaste y grabaste tu reto intermedio, y lo comparaste con tu diagnóstico.
 - **En la siguiente clase:** aprenderás a presentar en línea y en formato híbrido con la misma presencia que en persona.
 
-## Comprueba lo aprendido
+## Evaluación de mitad de curso
+Esta evaluación revisa lo que trabajaste en las clases 1 a 6: comunicación ejecutiva, conclusión primero, audiencia, datos, diapositivas y tu reto ante un comité. Responde pensando en cómo lo aplicarías hoy.
 
-P: En tu presentación, un miembro del comité pregunta algo cuya respuesta no conoces. ¿Qué haces?
-a) Respondes algo parecido con mucha seguridad para no quedar mal.
-b) Dices que no lo tienes en este momento, explicas qué sí sabes y te comprometes a enviarlo en una fecha concreta.
-c) Cambias de tema.
-R: b · Evadir una pregunta puede pasar desapercibido a veces, pero un comité atento lo nota y evalúa peor a quien lo hace. La honestidad con un compromiso concreto protege tu credibilidad.
+P: Un colega es técnicamente brillante, pero en las juntas habla solo de cifras, interrumpe y no pregunta nada a los demás. Sus propuestas se aprueban poco. ¿Qué explica mejor su situación?
+a) Que necesita mostrar todavía más datos para demostrar su competencia.
+b) Que el equipo tiene envidia de su capacidad técnica.
+c) Que se le percibe con alta competencia pero poca calidez, y conviene que muestre también respeto por el tiempo y las preocupaciones de los demás.
+d) Que debería dejar de preparar tanto y ser más espontáneo.
+R: c · Juzgamos a los demás por calidez y competencia; quien solo muestra competencia puede parecer frío o lejano, y la meta es equilibrar preparación visible con respeto genuino por el grupo.
 
-P: Tu proyecto tiene un riesgo importante que el comité todavía no conoce. ¿Cuándo conviene mencionarlo?
-a) Nunca, para que no rechacen la propuesta.
-b) Dentro de tu presentación, con el plan para manejarlo.
-c) Solo si alguien pregunta.
-R: b · Nombrar el riesgo tú mismo, con un plan, muestra competencia y honestidad. Si el comité lo descubre después, pierde confianza en todo lo demás.
+P: Escribes la idea principal de tu presentación: “El inventario de temporada”. ¿Qué problema tiene?
+a) Es un tema y no una afirmación: no dice qué quieres que la audiencia sepa, decida o haga.
+b) Es demasiado corta; una idea principal debe ocupar al menos un párrafo.
+c) Debería incluir todos los datos del inventario para ser más precisa.
+d) No tiene ningún problema, porque deja claro de qué vas a hablar y permite que la audiencia se prepare para el tema.
+R: a · La idea principal debe ser una afirmación que quepa en una frase, como “Necesitamos reducir el inventario de temporada en 20 % antes de octubre”; un tema solo anuncia de qué hablarás.
 
-P: Tienes tres días para preparar tu presentación ante el consejo. ¿Qué forma de ensayo da mejores resultados?
-a) Repasarla mentalmente varias veces.
-b) Ensayarla en voz alta, cronometrada, grabarte y corregir un aspecto en cada ensayo.
-c) Memorizar el texto palabra por palabra.
-R: b · La práctica deliberada (en voz alta, con retroalimentación y un objetivo de mejora por ensayo) produce más avance que repasar en la mente o memorizar un texto.
+P: Tu audiencia necesita algo de contexto antes de tu recomendación. ¿Cuál es el orden correcto de la introducción breve?
+a) Pregunta, complicación, situación y, al final, la respuesta después de explicar todo el detalle.
+b) Complicación, respuesta, situación y pregunta.
+c) Antecedentes completos del área, metodología, hallazgos y respuesta, para que la audiencia entienda cómo llegaste a tu recomendación.
+d) Situación que todos conocen, complicación que cambió algo, pregunta que eso genera e inmediatamente tu respuesta.
+R: d · Situación, complicación y pregunta dan el contexto en tres frases y enseguida llega la respuesta; los antecedentes extensos hacen esperar a quien tiene poco tiempo.
+
+P: Llevas diez años en el área de sistemas y vas a explicar un cambio técnico a todo el personal. ¿Cómo evitas perder a tu audiencia?
+a) Usas los términos técnicos correctos, porque simplificar te hará ver poco preparado.
+b) Ensayas frente a alguien ajeno a tu área para que te diga en qué momento se perdió, y traduces siglas y abstracciones a consecuencias concretas.
+c) Repartes un glosario al inicio para que consulten las siglas mientras hablas.
+d) Hablas más despacio, porque el problema suele ser la velocidad.
+R: b · La maldición del conocimiento hace que quien domina un tema dé por obvio lo que no lo es; la prueba del extraño revela los pasos omitidos, y “el pedido llega en dos días en lugar de cinco” se entiende mejor que “optimizar procesos”.
+
+P: Tu propuesta de nuevo sistema de turnos convenció a la dirección y se aprobó, pero fracasó en la operación porque los supervisores no la adoptaron. ¿Qué faltó?
+a) Considerar a quienes ejecutan: si era viable, cuánto esfuerzo implicaba y si se les tomó en cuenta.
+b) Un mejor diseño de diapositivas para la presentación a dirección.
+c) Presentarla con más datos financieros, para que la dirección la impusiera con más fuerza a los supervisores desde el inicio.
+d) Nada: una vez aprobada, la ejecución ya no depende de la comunicación.
+R: a · En casi toda decisión hay quien decide, quien influye y quien ejecuta; una propuesta que convence a quien decide, pero ignora a quien ejecuta, se aprueba y luego fracasa.
+
+P: Quieres mostrar cómo han cambiado las quejas de clientes mes a mes durante el último año. ¿Qué gráfica eliges y cómo la titulas?
+a) Una gráfica de pastel en 3D titulada “Quejas 2026”.
+b) Una tabla con las 12 cifras mensuales y su variación porcentual, para que nadie dude de tu precisión ni de tu análisis.
+c) Una gráfica de líneas con el título “Las quejas bajaron a la mitad desde que cambiamos el proceso”.
+d) Una gráfica de barras de colores distintos para cada mes, titulada “Quejas por mes”.
+R: c · Para una tendencia en el tiempo se usan líneas, y el título debe decir la conclusión; el 3D y los colores decorativos restan tinta de datos, y un título de tema obliga a la audiencia a descifrar el mensaje.
+
+P: Uno de tus datos no favorece tu propuesta: el costo del primer año sube 15 %. ¿Qué haces?
+a) Cortas el eje de la gráfica para que el aumento se vea menor.
+b) Lo presentas y explicas qué harás al respecto.
+c) Lo mezclas con datos de otro periodo para que el promedio se vea mejor.
+d) Lo dejas fuera, porque no es tu responsabilidad mostrar los puntos débiles.
+R: b · Elegir solo los datos favorables, cortar ejes o mezclar periodos puede ganar una junta y perder tu credibilidad para siempre; presentar el dato desfavorable con un plan la refuerza.
+
+P: Tu presentación tiene 25 diapositivas llenas de texto que lees en voz alta, porque “así nadie se pierde”. ¿Qué te recomienda el curso?
+a) Mantenerlas, pero leer más rápido para que la audiencia no se adelante.
+b) Reducir el tamaño de letra para que quepa todo en menos diapositivas.
+c) Agregar animaciones para que el texto aparezca poco a poco, línea por línea, y así mantener la atención mientras lees cada diapositiva.
+d) Dejar en pantalla solo afirmaciones con evidencia visual y llevar el detalle a un documento de respaldo que entregas aparte.
+R: d · Si hablas y la audiencia lee lo mismo, compiten (principio de redundancia); las diapositivas sirven para presentar y el documento de respaldo para consultar, y mezclarlos produce pantallas ilegibles.
 
 ## Mi fortaleza de hoy y mi siguiente mejora
 

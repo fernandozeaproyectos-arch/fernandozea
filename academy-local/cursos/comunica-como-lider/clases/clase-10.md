@@ -86,26 +86,6 @@ Un líder de tecnología presenta la migración a un nuevo sistema. Una gerente 
 - **Lo que practicaste:** tu matriz de objeciones, la confirmación de preguntas, la ronda de las cuatro preguntas incómodas y tu respuesta grabada.
 - **En la siguiente clase:** aprenderás a comunicar cambios y malas noticias a tu equipo con claridad y respeto.
 
-## Comprueba lo aprendido
-
-P: Al terminar tu presentación, alguien te pregunta por un dato que no tienes. ¿Qué haces?
-a) Das un número aproximado con seguridad para no quedar mal.
-b) Dices que no lo tienes, explicas lo que sí sabes y te comprometes a enviarlo en una fecha concreta.
-c) Respondes otra cosa relacionada.
-R: b · Inventar o evadir puede descubrirse y daña tu credibilidad. Reconocer el límite con un compromiso concreto la protege.
-
-P: Un directivo te hace una pregunta en tono agresivo frente a todos. ¿Qué te conviene primero?
-a) Responder en el mismo tono para no parecer débil.
-b) Confirmar la pregunta, reconocer la preocupación legítima y responder al contenido con calma.
-c) Ignorar el tono y la pregunta, y seguir con la presentación.
-R: b · Responder al contenido y no al tono, reconociendo lo legítimo, muestra calidez y competencia y baja la tensión.
-
-P: Te hacen una pregunta larga que mezcla el costo, los tiempos y quién será responsable. ¿Cómo empiezas?
-a) Respondes lo que recuerdes.
-b) Separas la pregunta: “Escucho tres preguntas; empiezo por el costo”.
-c) Pides que la repitan más corta.
-R: b · Separar una pregunta múltiple te da orden, muestra que escuchaste y evita que olvides una parte.
-
 ## Mi fortaleza de hoy y mi siguiente mejora
 
 ? Mi fortaleza de hoy fue…
