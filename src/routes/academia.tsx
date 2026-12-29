@@ -12,6 +12,8 @@ import {
   AUTODIDACTA_USD,
   CONTINUOUS_FORMATS,
   CONTINUOUS_MODALITIES,
+  ZOOM_GROUP_FROM_MXN,
+  ZOOM_GROUP_FROM_USD,
   ZOOM_PERSONAL_MXN,
   ZOOM_PERSONAL_USD,
   bothCurrencies,
@@ -24,6 +26,8 @@ import {
   ACADEMY_PHILOSOPHY,
   HOW_IT_WORKS,
   INCLUDED,
+  INCLUDED_GROUPS,
+  TAX_NOTE,
   INSTRUCTOR,
   LEARNING_OUTCOMES,
 } from "@/lib/academy-content";
@@ -210,7 +214,11 @@ const METHOD = [
 ];
 
 const COMPARISON: { label: string; self: string; live: string }[] = [
-  { label: "Clases en vivo", self: "Clases 1, 6 y 12", live: "Las 12 clases" },
+  {
+    label: "Clases en vivo",
+    self: "Sesiones individuales en las clases 1, 6 y 12",
+    live: "Las 12 clases, personalizadas",
+  },
   {
     label: "Duración en vivo",
     self: "60 min por Zoom",
@@ -221,7 +229,12 @@ const COMPARISON: { label: string; self: string; live: string }[] = [
     self: "Evaluación de tu discurso en las clases 6 y 12",
     live: "En cada clase",
   },
-  { label: "Campus, fichas, anexos y Videoteca", self: "Incluido", live: "Incluido" },
+  {
+    label: "Campus, Laboratorio, Estudio de Voz y Videoteca",
+    self: "Incluido",
+    live: "Incluido",
+  },
+  { label: "Acceso a la plataforma", self: "6 meses", live: "6 meses" },
   {
     label: "Coach Interactivo",
     self: "12 análisis al mes",
@@ -231,7 +244,7 @@ const COMPARISON: { label: string; self: string; live: string }[] = [
   {
     label: "Inversión",
     self: bothCurrencies(AUTODIDACTA_MXN, AUTODIDACTA_USD),
-    live: bothCurrencies(ZOOM_PERSONAL_MXN, ZOOM_PERSONAL_USD),
+    live: `1 a 1: ${bothCurrencies(ZOOM_PERSONAL_MXN, ZOOM_PERSONAL_USD)} · En grupo propio, desde ${paymentAmount(ZOOM_GROUP_FROM_MXN, "mxn")} MXN por persona`,
   },
 ];
 
@@ -338,10 +351,10 @@ function Academia() {
         <div className="container-px relative z-10 mx-auto max-w-7xl py-12 sm:py-16 lg:py-24">
           <div data-motion-sequence className="max-w-2xl">
             <SectionLabel textClassName="tracking-[0.16em] sm:tracking-[0.25em]">
-              {academyName}
+              {COURSE_NAME}
             </SectionLabel>
             <h1 className="font-display text-[2.15rem] leading-[1.1] sm:text-5xl lg:text-6xl">
-              {COURSE_NAME}
+              Aprende a hablar en público con un coach que te escucha en vivo
             </h1>
             <p className="mt-5 font-display text-xl text-gold sm:text-2xl">
               <span data-motion-emphasis data-motion-gold-type>
@@ -354,16 +367,15 @@ function Academia() {
             </p>
             <div className="mt-7 border-l-2 border-gold py-1 pl-4 sm:pl-5">
               <p className="font-display text-2xl text-gold">
-                Desde {paymentAmount(AUTODIDACTA_MXN, "mxn")} MXN{" "}
+                Desde {paymentAmount(AUTODIDACTA_MXN, "mxn")} MXN + IVA{" "}
                 <span className="whitespace-nowrap text-lg">
                   · {paymentAmount(AUTODIDACTA_USD, "usd")}
                 </span>
               </p>
               <p className="mt-1 text-sm leading-relaxed text-foreground">
                 Cursos personalizados · Autodidacta con tres sesiones individuales en vivo ·
-                Mentoría personalizada de 12 clases{" "}
-                {bothCurrencies(ZOOM_PERSONAL_MXN, ZOOM_PERSONAL_USD)} · En grupo, hasta 50 % menos
-                por persona
+                Mentoría de 12 clases en vivo desde{" "}
+                {bothCurrencies(ZOOM_GROUP_FROM_MXN, ZOOM_GROUP_FROM_USD)} por persona en grupo
               </p>
             </div>
             <div
@@ -560,7 +572,7 @@ function Academia() {
 
           <div id="modalidades" className="mt-14 scroll-mt-28">
             <h3 className="font-display text-2xl leading-tight lg:text-3xl">
-              Autodidacta con clases en vivo o mentoría en vivo
+              Autodidacta o mentoría personalizada
             </h3>
             <p className="mt-3 max-w-3xl leading-relaxed text-muted-foreground">
               A diferencia de los cursos que solo son grabados, en la modalidad autodidacta tu
@@ -574,7 +586,7 @@ function Academia() {
               >
                 <span className="p-3 sm:p-4" />
                 <span className="p-3 text-gold sm:p-4">Autodidacta</span>
-                <span className="p-3 text-gold sm:p-4">Mentoría en vivo</span>
+                <span className="p-3 text-gold sm:p-4">Mentoría personalizada</span>
               </div>
               <dl>
                 {COMPARISON.map((row) => (
@@ -588,7 +600,7 @@ function Academia() {
                       {row.self}
                     </dd>
                     <dd className="p-3 text-muted-foreground sm:p-4">
-                      <span className="sr-only">Mentoría en vivo: </span>
+                      <span className="sr-only">Mentoría personalizada: </span>
                       {row.live}
                     </dd>
                   </div>
@@ -670,23 +682,33 @@ function Academia() {
         <div className="container-px mx-auto max-w-7xl">
           <SectionLabel>Tu experiencia de aprendizaje</SectionLabel>
           <Heading id="incluye-titulo">Qué incluye cada curso</Heading>
-          <ul className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-            {INCLUDED.map((item) => (
-              <li
-                key={item.title}
-                data-motion-card
-                data-motion-pointer
-                className="rounded-md border border-border bg-background p-4 sm:p-5"
-              >
-                <h3 className="font-display text-lg leading-snug">
-                  {item.title}
-                  {item.soon && (
-                    <span className="ml-2 inline-block rounded-full border border-gold/50 px-2 py-0.5 align-middle font-sans text-[0.7rem] font-medium uppercase tracking-wide text-gold">
-                      Próximamente
-                    </span>
-                  )}
-                </h3>
-                <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{item.detail}</p>
+          <ul className="mt-8 grid gap-8 lg:grid-cols-3 lg:gap-6">
+            {INCLUDED_GROUPS.map((group) => (
+              <li key={group.title} className="min-w-0">
+                <h3 className="font-display text-xl text-gold">{group.title}</h3>
+                <p className="mt-1 text-sm text-muted-foreground">{group.intro}</p>
+                <ul className="mt-4 space-y-3">
+                  {INCLUDED.filter((item) => item.group === group.title).map((item) => (
+                    <li
+                      key={item.title}
+                      data-motion-card
+                      data-motion-pointer
+                      className="rounded-md border border-border bg-background p-4 sm:p-5"
+                    >
+                      <h4 className="font-display text-lg leading-snug">
+                        {item.title}
+                        {item.soon && (
+                          <span className="ml-2 inline-block rounded-full border border-gold/50 px-2 py-0.5 align-middle font-sans text-[0.7rem] font-medium uppercase tracking-wide text-gold">
+                            Próximamente
+                          </span>
+                        )}
+                      </h4>
+                      <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
+                        {item.detail}
+                      </p>
+                    </li>
+                  ))}
+                </ul>
               </li>
             ))}
           </ul>
@@ -927,9 +949,8 @@ function Academia() {
               <div>
                 <h3 className="font-medium">Pagos en México</h3>
                 <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
-                  Transferencia bancaria en pesos mexicanos. Los precios publicados no incluyen el
-                  IVA que legalmente corresponda. Se emiten comprobantes fiscales conforme a la
-                  normativa aplicable.
+                  Transferencia bancaria en pesos mexicanos. Se emiten comprobantes fiscales
+                  conforme a la normativa aplicable. {TAX_NOTE}
                 </p>
               </div>
               <div>

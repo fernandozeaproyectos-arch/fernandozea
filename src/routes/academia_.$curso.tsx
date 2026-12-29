@@ -20,8 +20,8 @@ import {
   CONTINUOUS_MODALITIES,
   FORMATS,
   paymentAmount,
-  ZOOM_PERSONAL_MXN,
-  ZOOM_PERSONAL_USD,
+  ZOOM_GROUP_FROM_MXN,
+  ZOOM_GROUP_FROM_USD,
   bothCurrencies,
 } from "@/lib/academy-pricing";
 import { CoursePlans, PriceHeader } from "@/components/academy/CoursePlans";
@@ -177,7 +177,7 @@ function AcademyCoursePage() {
               </strong>
               {continuous
                 ? "Personalizado por Zoom · 4 sesiones individuales por mensualidad"
-                : `Curso personalizado · Autodidacta con tres sesiones individuales en vivo · Mentoría personalizada de 12 clases ${bothCurrencies(ZOOM_PERSONAL_MXN, ZOOM_PERSONAL_USD)} · En grupo, hasta 50 % menos por persona`}
+                : `Curso personalizado · Autodidacta con tres sesiones individuales en vivo · Mentoría de 12 clases en vivo desde ${bothCurrencies(ZOOM_GROUP_FROM_MXN, ZOOM_GROUP_FROM_USD)} por persona en grupo`}
             </p>
             {course.parent && (
               <p className="mt-5 max-w-2xl rounded-md border border-gold/40 p-4 text-sm leading-relaxed">

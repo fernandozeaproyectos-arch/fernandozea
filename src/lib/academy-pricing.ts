@@ -128,6 +128,10 @@ export const AUTODIDACTA_USD = planTotal(AUTODIDACTA_PLAN, "usd");
 export const ZOOM_PERSONAL_PLAN = COURSE_MODALITIES[1].plans[0];
 export const ZOOM_PERSONAL_MXN = planTotal(ZOOM_PERSONAL_PLAN, "mxn");
 export const ZOOM_PERSONAL_USD = planTotal(ZOOM_PERSONAL_PLAN, "usd");
+/** Mentoría por Zoom en grupo propio de 3 a 6: el precio por persona más bajo de la mentoría. */
+export const ZOOM_GROUP_FROM_PLAN = COURSE_MODALITIES[1].plans[2];
+export const ZOOM_GROUP_FROM_MXN = planTotal(ZOOM_GROUP_FROM_PLAN, "mxn");
+export const ZOOM_GROUP_FROM_USD = planTotal(ZOOM_GROUP_FROM_PLAN, "usd");
 /** Descuentos por persona al formar un grupo cerrado (sobre el personalizado). */
 export const GROUP_DISCOUNTS = [
   { people: "2 personas", percent: 30 },
@@ -170,10 +174,14 @@ const usdFormat = new Intl.NumberFormat("en-US", {
   maximumFractionDigits: 2,
 });
 
+/** Sesión individual adicional para la modalidad autodidacta (60 min por Zoom). */
+export const EXTRA_SESSION = { mxn: 1400, usd: 92 } as const;
+
 /** Fecha hasta la que están vigentes los precios publicados (ISO, para datos estructurados). */
 export const PRICES_VALID_UNTIL = "2027-02-28";
 /** Texto de vigencia, visible junto a cada tabla de precios. */
-export const PRICE_VALIDITY_NOTE = "Precios vigentes hasta el 28 de febrero de 2027.";
+export const PRICE_VALIDITY_NOTE =
+  "Precios en pesos más IVA, vigentes hasta el 28 de febrero de 2027.";
 
 /** $6,490 · US$212.00 (los dólares siempre con dos decimales). */
 export function paymentAmount(amount: number, currency: "mxn" | "usd") {

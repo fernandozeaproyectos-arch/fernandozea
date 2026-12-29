@@ -2,6 +2,7 @@ import { ChevronDown, Laptop, MapPin, Video } from "lucide-react";
 import {
   COURSE_MODALITIES,
   type CourseModality,
+  EXTRA_SESSION,
   GROUP_DISCOUNT_NOTE,
   PRICE_VALIDITY_NOTE,
   paymentAmount,
@@ -72,7 +73,7 @@ export function CoursePlans({ detailed = false }: { detailed?: boolean }) {
                       {paymentAmount(planTotal(plan, currency), currency)}
                     </span>{" "}
                     <span className="text-sm">
-                      {currency === "mxn" ? "MXN · curso completo" : "· curso completo"}
+                      {currency === "mxn" ? "MXN + IVA · curso completo" : "· curso completo"}
                     </span>
                   </p>
                   <p className="mt-1 text-sm text-muted-foreground">
@@ -109,6 +110,16 @@ export function CoursePlans({ detailed = false }: { detailed?: boolean }) {
                   )}
                 </div>
               ))}
+              {mode.id === "autodidacta" && (
+                <p className="mt-4 border-t border-border pt-4 text-sm leading-relaxed text-muted-foreground">
+                  <strong className="font-medium text-foreground">
+                    ¿Quieres más tiempo en vivo?
+                  </strong>{" "}
+                  Agrega sesiones individuales de 60 minutos cuando las necesites:{" "}
+                  {paymentAmount(EXTRA_SESSION[currency], currency)}
+                  {currency === "mxn" ? " MXN + IVA" : ""} por sesión.
+                </p>
+              )}
             </article>
           );
         })}

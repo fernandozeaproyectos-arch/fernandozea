@@ -3,6 +3,7 @@ import { TRAJECTORY } from "./site-metrics";
 import {
   AUTODIDACTA_MXN,
   AUTODIDACTA_USD,
+  EXTRA_SESSION,
   ZOOM_PERSONAL_MXN,
   ZOOM_PERSONAL_USD,
   paymentAmount,
@@ -10,7 +11,15 @@ import {
 
 /** Plazo de acceso de cada curso (también en la sección de precios y en llms.txt). */
 export const ACCESS_POLICY =
-  "Tienes 3 meses para completar tus 12 clases, con al menos una clase por semana, y durante ese periodo usas el Coach Interactivo y el Simulador. Después tienes 3 meses más de acceso al campus para repasar: 6 meses en total desde tu primera clase. Tu diploma con folio se puede verificar siempre.";
+  "Tienes 3 meses para completar tus 12 clases, con al menos una clase por semana, y durante ese periodo usas el Coach Interactivo y el Simulador. Después tienes 3 meses más de acceso al campus para repasar: 6 meses en total desde tu primera clase. Si al terminar los 3 meses te quedan clases pendientes, las reprogramamos dentro de los 3 meses de repaso. Tu diploma con folio se puede verificar siempre.";
+
+/** Reglas de reprogramación y reembolso (preguntas frecuentes y llms.txt). */
+export const CLASS_POLICY =
+  "Puedes reprogramar una clase en vivo si avisas con al menos 24 horas de anticipación; la reponemos en otro horario. Si avisas con menos tiempo o no te conectas, la clase se considera tomada. No hay reembolsos: lo que garantizamos es la reposición de las clases que reprogramas a tiempo.";
+
+/** IVA y facturación. */
+export const TAX_NOTE =
+  "Los precios en pesos son más IVA. El impuesto, y en su caso las retenciones, se calculan en tu factura según factures como persona física o como persona moral; te damos el total exacto al confirmar tu inscripción.";
 
 export const ACADEMY_PHILOSOPHY =
   "Desarrolla una comunicación auténtica, segura y convincente a través de un entrenamiento que transforma tu manera de expresarte.";
@@ -92,36 +101,70 @@ export const HOW_IT_WORKS = [
   },
 ];
 
-export const INCLUDED: { title: string; detail: string; soon?: boolean }[] = [
+export type IncludedGroup = "Aprendes" | "Practicas" | "Recibes retroalimentación";
+export const INCLUDED_GROUPS: { title: IncludedGroup; intro: string }[] = [
+  { title: "Aprendes", intro: "El método, a tu ritmo y en cualquier dispositivo." },
+  { title: "Practicas", intro: "Herramientas para entrenar entre clase y clase." },
   {
+    title: "Recibes retroalimentación",
+    intro: "De tu maestro en vivo y del Coach Interactivo.",
+  },
+];
+
+export const INCLUDED: { title: string; detail: string; group: IncludedGroup; soon?: boolean }[] = [
+  {
+    group: "Aprendes",
     title: "Campus interactivo",
     detail:
       "Las 12 clases con lecturas, ejercicios y respuestas que se guardan en tu cuenta. Disponible en computadora y celular.",
   },
   {
+    group: "Aprendes",
     title: "Introducción, fichas y anexos",
     detail:
       "Material de consulta común a todos los cursos: fichas de técnica, guías y anexos de práctica.",
   },
   {
+    group: "Aprendes",
     title: "Videoteca de Oratoria",
     detail:
-      "Discursos reales con análisis profesional para observar técnicas y guardar tus reflexiones, abierta a todo el alumnado.",
+      "Discursos reales con análisis profesional para observar técnicas y guardar tus reflexiones.",
   },
   {
-    title: "Prácticas orales con retroalimentación",
+    group: "Practicas",
+    title: "Laboratorio de Retórica",
     detail:
-      "Entregas tus prácticas en video y el instructor te indica qué conservar y qué ajustar.",
+      "56 recursos retóricos en 6 etapas, con ejemplos, dinámicas y un reto diario para usarlos en tus propios mensajes.",
   },
   {
+    group: "Practicas",
+    title: "Estudio de Voz",
+    detail:
+      "Ejercicios de voz con un reto de 21 días, dicción con trabalenguas por sonido y teleprompter para practicar tus discursos.",
+  },
+  {
+    group: "Practicas",
+    title: "Mi Repertorio",
+    detail:
+      "Guarda tus datos, frases e historias y tenlos listos para cualquier discurso, con práctica al azar.",
+  },
+  {
+    group: "Recibes retroalimentación",
+    title: "Clases en vivo con tu maestro",
+    detail:
+      "Autodidacta: sesiones individuales en las clases 1, 6 y 12, donde presentas tu discurso y recibes evaluación y guía. Mentoría: retroalimentación en cada una de las 12 clases.",
+  },
+  {
+    group: "Recibes retroalimentación",
     title: "Coach Interactivo del Método Fernando Zea",
     detail:
-      "Herramienta de práctica que analiza tu ritmo, tus pausas, tus muletillas, tu mensaje y tu estructura para que llegues a clase con más preparación. Autodidacta: 12 análisis al mes; mentoría: 20.",
+      "Analiza tus prácticas orales grabadas: ritmo, pausas, muletillas, mensaje y estructura, para que llegues a cada clase con más preparación. Autodidacta: 12 análisis al mes; mentoría: 20.",
   },
   {
-    title: "Diploma con folio y código QR",
+    group: "Recibes retroalimentación",
+    title: "Examen final y diploma con folio",
     detail:
-      "Al acreditar el curso recibes un diploma con horas, fechas y competencias trabajadas, firmado por la dirección de la academia, con folio y código QR que cualquier persona puede verificar en fernandozea.com/verificar.",
+      "En la clase 12 presentas tu exposición final y recibes un dictamen con rúbrica, revisado por tu maestro. Al acreditar obtienes un diploma con folio y código QR verificable en fernandozea.com/verificar.",
   },
 ];
 
@@ -137,7 +180,7 @@ export const ACADEMY_FAQ = [
       "No. Los cursos parten de un diagnóstico de tu punto de partida y avanzan paso a paso, tanto si nunca has hablado en público como si ya lo haces y quieres perfeccionarte.",
   },
   {
-    question: "¿Qué diferencia hay entre la modalidad autodidacta y la mentoría en vivo?",
+    question: "¿Qué diferencia hay entre la modalidad autodidacta y la mentoría personalizada?",
     answer: `En la modalidad autodidacta (${paymentAmount(AUTODIDACTA_MXN, "mxn")} MXN) avanzas a tu ritmo en el campus y tienes tres sesiones individuales en vivo con tu maestro, en las clases 1, 6 y 12. En la mentoría personalizada (${paymentAmount(ZOOM_PERSONAL_MXN, "mxn")} MXN por Zoom) las 12 clases son en vivo, contigo, con práctica y retroalimentación en cada sesión.`,
   },
   {
@@ -160,6 +203,14 @@ export const ACADEMY_FAQ = [
     answer: ACCESS_POLICY,
   },
   {
+    question: "¿Puedo reprogramar una clase? ¿Hay reembolsos?",
+    answer: CLASS_POLICY,
+  },
+  {
+    question: "¿Puedo agregar sesiones en vivo a la modalidad autodidacta?",
+    answer: `Sí. Además de tus tres sesiones individuales (clases 1, 6 y 12), puedes agregar las sesiones de 60 minutos que necesites por ${paymentAmount(EXTRA_SESSION.mxn, "mxn")} MXN más IVA (${paymentAmount(EXTRA_SESSION.usd, "usd")} si pagas en dólares) cada una. Las agendas con tu maestro dentro de tu periodo de acceso.`,
+  },
+  {
     question: "¿Cuánto dura cada clase?",
     answer:
       "Las clases por Zoom duran 60 minutos y las presenciales, que se imparten en Guadalajara, Jalisco, México, duran 75 minutos.",
@@ -167,7 +218,7 @@ export const ACADEMY_FAQ = [
   {
     question: "¿Dónde se imparten las clases presenciales?",
     answer:
-      "La modalidad presencial se imparte únicamente en Guadalajara, Jalisco, México. Desde cualquier otra ciudad o país puedes tomar el curso por Zoom, en modalidad autodidacta o en mentoría en vivo.",
+      "La modalidad presencial se imparte únicamente en Guadalajara, Jalisco, México. Desde cualquier otra ciudad o país puedes tomar el curso por Zoom, en modalidad autodidacta o en mentoría personalizada.",
   },
   {
     question: "¿Cómo se paga el curso?",
@@ -191,7 +242,8 @@ export const ACADEMY_FAQ = [
   {
     question: "¿Emiten factura?",
     answer:
-      "Sí. Los pagos en México se realizan por transferencia en pesos mexicanos; los precios publicados no incluyen el IVA que corresponda y se emiten comprobantes fiscales conforme a la normativa aplicable.",
+      "Sí. Los pagos en México se realizan por transferencia en pesos mexicanos y se emiten comprobantes fiscales conforme a la normativa aplicable. " +
+      TAX_NOTE,
   },
   {
     question: "¿Qué hago al terminar un curso?",
