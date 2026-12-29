@@ -38,6 +38,7 @@ type TestimonialEntry = {
 // Formato uniforme de cada video: vertical 576×1024, H.264 a 30 cps, audio AAC normalizado
 // (-16 LUFS), portada .webp del segundo 1 y subtítulos WebVTT de hasta dos líneas.
 const TESTIMONIALS: TestimonialEntry[] = [
+  { id: "testimonio-8", title: "La comunicación como marca personal", uploadDate: "2026-12-29" },
   {
     id: "testimonio-7",
     title: "Comunicar ideas y transmitir seguridad",
