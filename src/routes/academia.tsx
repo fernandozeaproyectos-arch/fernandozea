@@ -604,7 +604,7 @@ function Academia() {
                 >
                   <figure className="w-full max-w-xs overflow-hidden rounded-md border border-border bg-background">
                     <video
-                      aria-label={item.title}
+                      aria-label={`Testimonio de ${item.name}: ${item.title}`}
                       data-testimonial-video
                       width={576}
                       height={1024}
@@ -627,7 +627,10 @@ function Academia() {
                       <a href={item.video}>Abrir el video</a>
                     </video>
                     <figcaption className="p-4">
-                      <p className="font-display text-lg leading-snug">{item.title}</p>
+                      <p className="text-xs font-semibold uppercase tracking-[0.18em] text-gold">
+                        {item.name}
+                      </p>
+                      <p className="mt-1 font-display text-lg leading-snug">{item.title}</p>
                       {item.transcript && (
                         <details className="group mt-1 text-sm">
                           <summary className="inline-flex min-h-11 cursor-pointer list-none items-center gap-1 text-gold [&::-webkit-details-marker]:hidden">

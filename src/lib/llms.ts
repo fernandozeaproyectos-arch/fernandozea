@@ -109,7 +109,7 @@ ${continuousText}
 ${ACADEMY_FAQ.map(({ question, answer }) => `### ${question}\n${answer}`).join("\n\n")}
 
 ## Testimonios (transcripción)
-${academyTestimonials.map((item) => `- "${item.transcript}"`).join("\n")}
+${academyTestimonials.map((item) => `- ${item.name}: "${item.transcript}"`).join("\n")}
 
 ## Enlaces
 - Academia: ${siteUrl}/academia
