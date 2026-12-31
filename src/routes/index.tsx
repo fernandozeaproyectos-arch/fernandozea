@@ -22,8 +22,6 @@ const HERO_DESTINATIONS = [
     title: "Comunicación corporativa",
     text: "Estrategia, relaciones públicas y medios",
     cta: "Conocer la agencia",
-    image: imgComunicacionPR.url,
-    imageClass: "object-[50%_70%]",
     track: "inicio-portada-agencia",
   },
   {
@@ -33,8 +31,6 @@ const HERO_DESTINATIONS = [
     title: "Aprende a hablar en público",
     text: "Cursos en línea por Zoom, desde cualquier país",
     cta: "Ver cursos",
-    image: "/inicio-academia-campus.webp",
-    imageClass: "object-[20%_35%] brightness-125",
     track: "inicio-portada-academia",
   },
 ] as const;
@@ -201,19 +197,9 @@ function Home() {
                     key={d.to}
                     to={d.to}
                     data-track-location={d.track}
-                    className="group flex overflow-hidden rounded-[3px] bg-black/50 ring-1 ring-white/10 backdrop-blur-sm transition-[box-shadow] duration-500 hover:ring-gold/70 sm:block"
+                    className="group block rounded-[3px] bg-black/40 ring-1 ring-white/15 backdrop-blur-sm transition-[box-shadow,background-color] duration-500 hover:bg-black/60 hover:ring-gold/70"
                   >
-                    <span className="relative block w-28 shrink-0 overflow-hidden sm:aspect-[16/9] sm:w-full">
-                      <img
-                        src={d.image}
-                        alt=""
-                        aria-hidden="true"
-                        loading="eager"
-                        className={`absolute inset-0 h-full w-full object-cover transition duration-[1200ms] ease-out group-hover:scale-[1.06] ${d.imageClass}`}
-                      />
-                      <span className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent sm:from-black/40" />
-                    </span>
-                    <span className="block min-w-0 flex-1 border-l border-white/10 p-4 sm:border-l-0 sm:border-t sm:p-5">
+                    <span className="block min-w-0 flex-1 p-5">
                       <span className="flex items-baseline gap-3 text-xs text-white/55">
                         <span className="font-display text-gold">{d.index}</span>
                         <span className="h-px flex-1 bg-white/15" />
