@@ -35,7 +35,12 @@ export function trackLead(params: Record<string, unknown> = {}) {
 
 export function trackPageView(path: string) {
   if (typeof window === "undefined") return;
-  if (GA4_ID) window.gtag?.("config", GA4_ID, { page_path: path });
+  if (GA4_ID)
+    window.gtag?.("event", "page_view", {
+      page_path: path,
+      page_location: window.location.href,
+      page_title: document.title,
+    });
   if (META_PIXEL_ID) window.fbq?.("track", "PageView");
 }
 

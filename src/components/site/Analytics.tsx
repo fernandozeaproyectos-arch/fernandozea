@@ -1,6 +1,12 @@
 import { useEffect, useRef } from "react";
 import { useRouterState } from "@tanstack/react-router";
-import { GA4_ID, META_PIXEL_ID, trackPageView, trackWhatsAppClick, trackContactClick } from "@/lib/analytics";
+import {
+  GA4_ID,
+  META_PIXEL_ID,
+  trackPageView,
+  trackWhatsAppClick,
+  trackContactClick,
+} from "@/lib/analytics";
 
 function injectGA4() {
   if (!GA4_ID || document.getElementById("ga4-src")) return;
@@ -10,9 +16,11 @@ function injectGA4() {
   s.src = `https://www.googletagmanager.com/gtag/js?id=${GA4_ID}`;
   document.head.appendChild(s);
   window.dataLayer = window.dataLayer || [];
-  window.gtag = function gtag(...args: unknown[]) {
-    window.dataLayer!.push(args);
-  };
+  // gtag.js only processes the Arguments object; pushing a plain array is silently ignored.
+  window.gtag = function gtag() {
+    // eslint-disable-next-line prefer-rest-params
+    window.dataLayer!.push(arguments);
+  } as (...args: unknown[]) => void;
   window.gtag("js", new Date());
   window.gtag("config", GA4_ID, { send_page_view: false });
 }
@@ -52,7 +60,10 @@ export function Analytics() {
     injectMetaPixel();
   }, []);
 
+  const lastPath = useRef<string | null>(null);
   useEffect(() => {
+    if (lastPath.current === pathname) return;
+    lastPath.current = pathname;
     trackPageView(pathname);
   }, [pathname]);
 
@@ -62,12 +73,14 @@ export function Analytics() {
       const el = (e.target as HTMLElement | null)?.closest?.("a[href]") as HTMLAnchorElement | null;
       if (!el) return;
       const href = el.getAttribute("href") || "";
-      const where = el.closest("[data-track-location]")?.getAttribute("data-track-location")
-        || el.getAttribute("data-track-location")
-        || window.location.pathname;
+      const where =
+        el.closest("[data-track-location]")?.getAttribute("data-track-location") ||
+        el.getAttribute("data-track-location") ||
+        window.location.pathname;
       if (/^https?:\/\/(api\.whatsapp\.com|wa\.me)/i.test(href)) trackWhatsAppClick(where, href);
       else if (href.startsWith("tel:")) trackContactClick("phone", where, href.slice(4));
-      else if (href.startsWith("mailto:")) trackContactClick("email", where, href.slice(7).split("?")[0]);
+      else if (href.startsWith("mailto:"))
+        trackContactClick("email", where, href.slice(7).split("?")[0]);
     }
     document.addEventListener("click", onClick, true);
     return () => document.removeEventListener("click", onClick, true);
