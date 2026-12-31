@@ -30,7 +30,7 @@ export const PRESS_VIDEOS: readonly PressVideo[] = [
     title: "Cómo monetizar tus proyectos",
     date: "2024-04-02",
     seconds: 468,
-    thumbAt: 400,
+    thumbAt: 41,
   },
   {
     slug: "2024-03-05-gastos-innecesarios",
