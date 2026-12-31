@@ -1,4 +1,10 @@
-import { publicSeo } from "@/lib/public-seo";
+import { publicSeo, personId, siteUrl, structuredData } from "@/lib/public-seo";
+import { PressVideos } from "@/components/site/PressVideos";
+import {
+  PRESS_VIDEOS,
+  PRESS_VIDEOS_OUTLET,
+  pressVideoIsoDuration,
+} from "@/lib/press-videos";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useState } from "react";
 import { ExternalLink } from "lucide-react";
@@ -93,7 +99,22 @@ const CATS: Cat[] = ["Entrevistas y perfiles", "Prensa, radio y video", "Confere
 
 export const Route = createFileRoute("/prensa")({
   head: () => ({
-    ...publicSeo("/prensa", "Fernando Zea en Medios | Entrevistas y Trayectoria", "Consulta entrevistas, colaboraciones de radio, menciones en prensa y participaciones públicas de Fernando Zea, con enlaces a las fuentes."),
+    ...publicSeo("/prensa", "Fernando Zea en Medios | Entrevistas y Trayectoria", "Consulta entrevistas, colaboraciones de radio y televisión, menciones en prensa y participaciones públicas de Fernando Zea, con enlaces a las fuentes."),
+    scripts: [
+      structuredData({
+        "@graph": PRESS_VIDEOS.map((v) => ({
+          "@type": "VideoObject",
+          name: `${v.title} | Fernando Zea en ${PRESS_VIDEOS_OUTLET}`,
+          description: `Fernando Zea participa como especialista financiero en Telediario de Multimedios Guadalajara: ${v.title.toLowerCase()}.`,
+          thumbnailUrl: `${siteUrl}/press/multimedios/${v.slug}.webp`,
+          contentUrl: `${siteUrl}/press/multimedios/${v.slug}.mp4`,
+          uploadDate: `${v.date}T20:00:00-06:00`,
+          duration: pressVideoIsoDuration(v.seconds),
+          inLanguage: "es",
+          actor: { "@id": personId },
+        })),
+      }),
+    ],
   }),
   component: Prensa,
 });
@@ -170,6 +191,8 @@ function Prensa() {
           {list.length === 0 && (
             <p className="mt-6 text-muted-foreground">No hay referencias con estos filtros. <button className="text-foreground underline" onClick={() => setCat("Todas")}>Ver todas</button></p>
           )}
+
+          <PressVideos />
         </div>
       </section>
     </PageShell>
