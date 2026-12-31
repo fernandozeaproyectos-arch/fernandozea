@@ -1,20 +1,11 @@
 import { OWNED_MEDIA } from "@/lib/owned-media";
 import { agencyId, personId, publicSeo, siteUrl, structuredData } from "@/lib/public-seo";
 import { createFileRoute, Link } from "@tanstack/react-router";
-import {
-  Mail,
-  ArrowRight,
-  Mic,
-  Briefcase,
-  Globe,
-  Radio,
-  ShieldAlert,
-  Code2,
-  Brain,
-  Newspaper,
-} from "lucide-react";
+import { Mail, ArrowRight, Globe, Radio, ShieldAlert, Code2, Brain, Newspaper } from "lucide-react";
 import { PageShell, SectionLabel } from "@/components/site/PageShell";
 import { WhatsAppButton } from "@/components/site/WhatsAppButton";
+import { WhatsAppIcon } from "@/components/site/WhatsAppIcon";
+import { whatsappUrl } from "@/lib/contact";
 import fzPortraitHero from "@/assets/fz-hero-portrait-bw.jpg.asset.json";
 import fzPortraitAbout from "@/assets/fz-portrait-about.png.asset.json";
 import imgComunicacionPR from "@/assets/pr-microfonos-medios.jpeg.asset.json";
@@ -26,20 +17,24 @@ import { TRAJECTORY } from "@/lib/site-metrics";
 const HERO_DESTINATIONS = [
   {
     to: "/agencia",
-    icon: Briefcase,
-    eyebrow: "Agencia",
+    index: "01",
+    kicker: "Agencia",
     title: "Comunicación corporativa",
     text: "Estrategia, relaciones públicas y medios",
     cta: "Conocer la agencia",
+    image: imgComunicacionPR.url,
+    imageClass: "object-[50%_70%]",
     track: "inicio-portada-agencia",
   },
   {
     to: "/academia",
-    icon: Mic,
-    eyebrow: "Academia de Oratoria",
+    index: "02",
+    kicker: "Academia de Oratoria",
     title: "Aprende a hablar en público",
     text: "Cursos en línea por Zoom, desde cualquier país",
     cta: "Ver cursos",
+    image: "/inicio-academia-campus.webp",
+    imageClass: "object-[20%_35%] brightness-125",
     track: "inicio-portada-academia",
   },
 ] as const;
@@ -200,57 +195,68 @@ function Home() {
                 Comunicación estratégica, relaciones de valor y medios propios.
               </p>
               {/* Dos destinos principales: la Agencia y la Academia. */}
-              <div className="mt-8 grid max-w-xl gap-3 sm:grid-cols-2 sm:gap-4">
+              <div className="mt-9 grid max-w-xl gap-3 sm:grid-cols-2 sm:gap-4">
                 {HERO_DESTINATIONS.map((d) => (
                   <Link
                     key={d.to}
                     to={d.to}
-                    data-motion-border
-                    data-motion-sweep
                     data-track-location={d.track}
-                    className="group relative flex items-center gap-4 overflow-hidden rounded-md border border-gold/60 bg-gradient-to-br from-gold/20 via-gold/[0.07] to-background/40 p-4 shadow-gold backdrop-blur-sm transition duration-300 hover:-translate-y-0.5 hover:border-gold hover:from-gold/30 sm:flex-col sm:items-start sm:gap-0 sm:p-5"
+                    className="group flex overflow-hidden rounded-[3px] bg-black/50 ring-1 ring-white/10 backdrop-blur-sm transition-[box-shadow] duration-500 hover:ring-gold/70 sm:block"
                   >
-                    <span className="grid size-11 shrink-0 place-items-center rounded-full bg-gradient-gold text-primary-foreground shadow-gold sm:size-12">
-                      <d.icon aria-hidden="true" className="size-5" />
+                    <span className="relative block w-28 shrink-0 overflow-hidden sm:aspect-[16/9] sm:w-full">
+                      <img
+                        src={d.image}
+                        alt=""
+                        aria-hidden="true"
+                        loading="eager"
+                        className={`absolute inset-0 h-full w-full object-cover transition duration-[1200ms] ease-out group-hover:scale-[1.06] ${d.imageClass}`}
+                      />
+                      <span className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent sm:from-black/40" />
                     </span>
-                    <span className="min-w-0 flex-1 sm:mt-4">
-                      <span className="block text-[11px] font-medium uppercase tracking-[0.2em] text-gold">
-                        {d.eyebrow}
+                    <span className="block min-w-0 flex-1 border-l border-white/10 p-4 sm:border-l-0 sm:border-t sm:p-5">
+                      <span className="flex items-baseline gap-3 text-xs text-white/55">
+                        <span className="font-display text-gold">{d.index}</span>
+                        <span className="h-px flex-1 bg-white/15" />
+                        <span>{d.kicker}</span>
                       </span>
-                      <span className="mt-1 block font-display text-lg leading-snug text-foreground sm:text-xl">
+                      <span className="mt-2.5 block font-display text-lg leading-tight text-white sm:text-xl">
                         {d.title}
                       </span>
-                      <span className="mt-1 block text-sm leading-snug text-muted-foreground">
+                      <span className="mt-1 block text-sm leading-snug text-white/60">
                         {d.text}
                       </span>
+                      <span className="mt-3 flex items-center gap-2 text-sm text-gold sm:mt-4">
+                        <span className="relative">
+                          {d.cta}
+                          <span className="absolute -bottom-0.5 left-0 h-px w-full origin-left scale-x-0 bg-gold transition-transform duration-500 group-hover:scale-x-100" />
+                        </span>
+                        <ArrowRight
+                          aria-hidden="true"
+                          className="size-3.5 transition-transform duration-500 group-hover:translate-x-1"
+                        />
+                      </span>
                     </span>
-                    <span className="hidden items-center gap-1.5 text-sm font-medium text-gold sm:mt-4 sm:inline-flex">
-                      {d.cta}
-                      <ArrowRight
-                        aria-hidden="true"
-                        className="size-4 transition-transform group-hover:translate-x-1"
-                      />
-                    </span>
-                    <ArrowRight
-                      aria-hidden="true"
-                      className="size-5 shrink-0 text-gold sm:hidden"
-                    />
                   </Link>
                 ))}
               </div>
               {/* Contacto directo, en segundo plano. */}
-              <div className="mt-4 flex max-w-xl flex-wrap gap-3">
+              <div className="mt-5 flex max-w-xl flex-wrap items-center gap-x-7 gap-y-1 text-sm">
                 <Link
                   to="/contacto"
-                  className="inline-flex items-center gap-2 rounded-sm border border-border bg-background/60 px-5 py-3 text-sm font-medium text-foreground transition hover:border-gold hover:text-gold"
+                  className="inline-flex min-h-11 items-center gap-2 text-white/80 underline decoration-white/25 underline-offset-[6px] transition hover:text-gold hover:decoration-gold"
                 >
                   <Mail aria-hidden="true" className="h-4 w-4" /> Habla con nosotros
                 </Link>
-                <WhatsAppButton
-                  asunto="mi proyecto"
-                  variant="outline"
-                  className="bg-background/60 px-5 py-3 text-sm sm:text-sm hover:border-gold hover:text-gold"
-                />
+                <a
+                  href={whatsappUrl("mi proyecto")}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex min-h-11 items-center gap-2 text-white/80 underline decoration-white/25 underline-offset-[6px] transition hover:text-gold hover:decoration-gold"
+                >
+                  <WhatsAppIcon className="h-4 w-4" />
+                  <span className="sm:hidden">WhatsApp</span>
+                  <span className="hidden sm:inline">Escríbenos por WhatsApp</span>
+                </a>
               </div>
               <div className="mt-10 grid grid-cols-3 gap-3 max-w-xl">
                 {[
