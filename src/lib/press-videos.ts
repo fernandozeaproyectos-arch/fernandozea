@@ -23,7 +23,7 @@ export const PRESS_VIDEOS: readonly PressVideo[] = [
     title: "Finanzas para niños",
     date: "2024-04-30",
     seconds: 329,
-    thumbAt: 71,
+    thumbAt: 154,
   },
   {
     slug: "2024-04-02-monetizar-tus-proyectos",
