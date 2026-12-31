@@ -1,7 +1,17 @@
 import { OWNED_MEDIA } from "@/lib/owned-media";
 import { agencyId, personId, publicSeo, siteUrl, structuredData } from "@/lib/public-seo";
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { Mail, ArrowRight, Globe, Radio, ShieldAlert, Code2, Brain, Newspaper } from "lucide-react";
+import {
+  Mail,
+  ArrowRight,
+  Mic,
+  Globe,
+  Radio,
+  ShieldAlert,
+  Code2,
+  Brain,
+  Newspaper,
+} from "lucide-react";
 import { PageShell, SectionLabel } from "@/components/site/PageShell";
 import { WhatsAppButton } from "@/components/site/WhatsAppButton";
 import fzPortraitHero from "@/assets/fz-hero-portrait-bw.jpg.asset.json";
@@ -186,6 +196,38 @@ function Home() {
                   Conoce la Agencia <ArrowRight data-motion-arrow className="h-4 w-4" />
                 </Link>
               </div>
+              {/* Acceso destacado a la Academia de Oratoria. */}
+              <Link
+                to="/academia"
+                data-motion-border
+                data-motion-sweep
+                data-track-location="inicio-portada-academia"
+                className="group relative mt-5 flex max-w-xl items-center gap-4 overflow-hidden rounded-md border border-gold/70 bg-gradient-to-r from-gold/20 via-gold/10 to-transparent p-4 shadow-gold transition hover:border-gold hover:from-gold/25 sm:p-5"
+              >
+                <span className="grid size-12 shrink-0 place-items-center rounded-full bg-gradient-gold text-primary-foreground shadow-gold">
+                  <Mic aria-hidden="true" className="size-5" />
+                </span>
+                <span className="min-w-0 flex-1">
+                  <span className="block text-xs font-medium uppercase tracking-[0.18em] text-gold">
+                    Academia de Oratoria
+                  </span>
+                  <span className="mt-1 block font-display text-lg leading-snug text-foreground sm:text-xl">
+                    Aprende a hablar en público
+                  </span>
+                  <span className="mt-0.5 block text-sm text-muted-foreground">
+                    Cursos en línea por Zoom, desde cualquier país
+                  </span>
+                </span>
+                <span className="hidden shrink-0 items-center gap-1.5 text-sm font-medium text-gold sm:inline-flex">
+                  Ver cursos
+                  <ArrowRight
+                    data-motion-arrow
+                    aria-hidden="true"
+                    className="size-4 transition-transform group-hover:translate-x-1"
+                  />
+                </span>
+                <ArrowRight aria-hidden="true" className="size-5 shrink-0 text-gold sm:hidden" />
+              </Link>
               <div className="mt-10 grid grid-cols-3 gap-3 max-w-xl">
                 {[
                   [TRAJECTORY.years, "Años de trayectoria", ""],

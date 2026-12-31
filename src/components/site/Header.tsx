@@ -170,7 +170,7 @@ export function Header() {
                 <Link
                   key={n.to}
                   to={n.to}
-                  className={`${n.to === "/medios-propios" ? "text-foreground" : "text-muted-foreground"} hover:text-gold transition-colors`}
+                  className={`${n.to === "/academia" ? "font-medium text-gold" : n.to === "/medios-propios" ? "text-foreground" : "text-muted-foreground"} hover:text-gold transition-colors`}
                   activeProps={{ className: "text-foreground" }}
                 >
                   {n.label}
