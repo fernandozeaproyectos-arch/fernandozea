@@ -37,7 +37,7 @@ export const PRESS_VIDEOS: readonly PressVideo[] = [
     title: "Gastos innecesarios",
     date: "2024-03-05",
     seconds: 436,
-    thumbAt: 400,
+    thumbAt: 71.5,
   },
   {
     slug: "2024-02-22-presupuesto-familiar",
