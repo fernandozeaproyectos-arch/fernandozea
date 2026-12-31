@@ -5,6 +5,7 @@ import {
   Mail,
   ArrowRight,
   Mic,
+  Briefcase,
   Globe,
   Radio,
   ShieldAlert,
@@ -21,6 +22,27 @@ import imgManejoCrisis from "@/assets/manejo-crisis-v2.jpeg.asset.json";
 import imgWebDigital from "@/assets/web-digital.jpg.asset.json";
 import imgIAAplicada from "@/assets/ia-aplicada-v2.jpeg.asset.json";
 import { TRAJECTORY } from "@/lib/site-metrics";
+
+const HERO_DESTINATIONS = [
+  {
+    to: "/agencia",
+    icon: Briefcase,
+    eyebrow: "Agencia",
+    title: "Comunicación corporativa",
+    text: "Estrategia, relaciones públicas y medios",
+    cta: "Conocer la agencia",
+    track: "inicio-portada-agencia",
+  },
+  {
+    to: "/academia",
+    icon: Mic,
+    eyebrow: "Academia de Oratoria",
+    title: "Aprende a hablar en público",
+    text: "Cursos en línea por Zoom, desde cualquier país",
+    cta: "Ver cursos",
+    track: "inicio-portada-academia",
+  },
+] as const;
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -177,57 +199,59 @@ function Home() {
               <p className="mt-6 text-base lg:text-lg text-muted-foreground max-w-xl leading-relaxed">
                 Comunicación estratégica, relaciones de valor y medios propios.
               </p>
-              <div className="mt-8 flex flex-wrap gap-4">
-                <Link
-                  data-motion-border
-                  data-motion-sweep
-                  to="/contacto"
-                  className="inline-flex items-center gap-2 bg-gradient-gold text-primary-foreground px-7 py-4 rounded-sm font-medium shadow-gold hover:opacity-90 transition"
-                >
-                  <Mail className="h-4 w-4" /> Habla con nosotros
-                </Link>
-                <WhatsAppButton asunto="mi proyecto" />
-                <Link
-                  data-motion-link
-                  data-motion-border
-                  to="/agencia"
-                  className="inline-flex items-center gap-2 border border-border text-foreground px-7 py-4 rounded-sm font-medium hover:bg-gold/10 transition"
-                >
-                  Conoce la Agencia <ArrowRight data-motion-arrow className="h-4 w-4" />
-                </Link>
+              {/* Dos destinos principales: la Agencia y la Academia. */}
+              <div className="mt-8 grid max-w-xl gap-3 sm:grid-cols-2 sm:gap-4">
+                {HERO_DESTINATIONS.map((d) => (
+                  <Link
+                    key={d.to}
+                    to={d.to}
+                    data-motion-border
+                    data-motion-sweep
+                    data-track-location={d.track}
+                    className="group relative flex items-center gap-4 overflow-hidden rounded-md border border-gold/60 bg-gradient-to-br from-gold/20 via-gold/[0.07] to-background/40 p-4 shadow-gold backdrop-blur-sm transition duration-300 hover:-translate-y-0.5 hover:border-gold hover:from-gold/30 sm:flex-col sm:items-start sm:gap-0 sm:p-5"
+                  >
+                    <span className="grid size-11 shrink-0 place-items-center rounded-full bg-gradient-gold text-primary-foreground shadow-gold sm:size-12">
+                      <d.icon aria-hidden="true" className="size-5" />
+                    </span>
+                    <span className="min-w-0 flex-1 sm:mt-4">
+                      <span className="block text-[11px] font-medium uppercase tracking-[0.2em] text-gold">
+                        {d.eyebrow}
+                      </span>
+                      <span className="mt-1 block font-display text-lg leading-snug text-foreground sm:text-xl">
+                        {d.title}
+                      </span>
+                      <span className="mt-1 block text-sm leading-snug text-muted-foreground">
+                        {d.text}
+                      </span>
+                    </span>
+                    <span className="hidden items-center gap-1.5 text-sm font-medium text-gold sm:mt-4 sm:inline-flex">
+                      {d.cta}
+                      <ArrowRight
+                        aria-hidden="true"
+                        className="size-4 transition-transform group-hover:translate-x-1"
+                      />
+                    </span>
+                    <ArrowRight
+                      aria-hidden="true"
+                      className="size-5 shrink-0 text-gold sm:hidden"
+                    />
+                  </Link>
+                ))}
               </div>
-              {/* Acceso destacado a la Academia de Oratoria. */}
-              <Link
-                to="/academia"
-                data-motion-border
-                data-motion-sweep
-                data-track-location="inicio-portada-academia"
-                className="group relative mt-5 flex max-w-xl items-center gap-4 overflow-hidden rounded-md border border-gold/70 bg-gradient-to-r from-gold/20 via-gold/10 to-transparent p-4 shadow-gold transition hover:border-gold hover:from-gold/25 sm:p-5"
-              >
-                <span className="grid size-12 shrink-0 place-items-center rounded-full bg-gradient-gold text-primary-foreground shadow-gold">
-                  <Mic aria-hidden="true" className="size-5" />
-                </span>
-                <span className="min-w-0 flex-1">
-                  <span className="block text-xs font-medium uppercase tracking-[0.18em] text-gold">
-                    Academia de Oratoria
-                  </span>
-                  <span className="mt-1 block font-display text-lg leading-snug text-foreground sm:text-xl">
-                    Aprende a hablar en público
-                  </span>
-                  <span className="mt-0.5 block text-sm text-muted-foreground">
-                    Cursos en línea por Zoom, desde cualquier país
-                  </span>
-                </span>
-                <span className="hidden shrink-0 items-center gap-1.5 text-sm font-medium text-gold sm:inline-flex">
-                  Ver cursos
-                  <ArrowRight
-                    data-motion-arrow
-                    aria-hidden="true"
-                    className="size-4 transition-transform group-hover:translate-x-1"
-                  />
-                </span>
-                <ArrowRight aria-hidden="true" className="size-5 shrink-0 text-gold sm:hidden" />
-              </Link>
+              {/* Contacto directo, en segundo plano. */}
+              <div className="mt-4 flex max-w-xl flex-wrap gap-3">
+                <Link
+                  to="/contacto"
+                  className="inline-flex items-center gap-2 rounded-sm border border-border bg-background/60 px-5 py-3 text-sm font-medium text-foreground transition hover:border-gold hover:text-gold"
+                >
+                  <Mail aria-hidden="true" className="h-4 w-4" /> Habla con nosotros
+                </Link>
+                <WhatsAppButton
+                  asunto="mi proyecto"
+                  variant="outline"
+                  className="bg-background/60 px-5 py-3 text-sm sm:text-sm hover:border-gold hover:text-gold"
+                />
+              </div>
               <div className="mt-10 grid grid-cols-3 gap-3 max-w-xl">
                 {[
                   [TRAJECTORY.years, "Años de trayectoria", ""],
